@@ -217,18 +217,10 @@ table.fwalk thead tr.supra th{font-size:.68rem;text-transform:uppercase;letter-s
 table.fwalk thead tr.supra th.al{color:#5b4a8a}
 .xw-fw.al{background:#f7f5fb;border-color:#ddd6ee}
 .altag{font-family:system-ui,sans-serif;font-size:.65rem;text-transform:uppercase;letter-spacing:.05em;color:#5b4a8a;background:#e9e3f6;border-radius:3px;padding:.1em .4em;vertical-align:2px}
-.legend{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1.2rem;font-size:.82rem;color:#444;background:#fff;border:1px solid #e3e3df;border-radius:6px;padding:.45rem .8rem;margin:.6rem 0 .8rem}
-.lg-title{font-size:.68rem;text-transform:uppercase;letter-spacing:.06em;color:#777;font-weight:600}
-.lg-item{display:inline-flex;align-items:center;gap:.4rem}
-.lg-sw{display:inline-block;width:14px;height:14px;border-radius:3px}
-.lg-math{background:#fff1e8;border-left:4px solid var(--math)}
-.lg-gen{background:#eef1f5;border-left:4px solid var(--gen)}
-.lg-align{background:#f1eef8;border:1px solid #ddd6ee}
-.lg-chip{font-size:.72rem;border-radius:999px;padding:.05em .55em;border:1px solid}
-.lg-chip-math{color:var(--math);background:#fff1e8;border-color:#f4c9ad}
-.lg-chip-gen{color:var(--gen);background:#eef1f5;border-color:#d5dbe3}
-.lg-dot{color:var(--gen);font-size:.9rem}
-.lg-dom{font-size:.74rem;font-weight:600;padding:.15em .6em;border-radius:3px}
-.lg-dom-math{color:#9a3412;background:#fff1e8;border-left:4px solid var(--math)}
-.lg-dom-gen{color:#1f2937;background:#eef1f5;border-left:4px solid var(--gen)}
-.lg-al{font-size:.72rem;padding:.15em .6em;border-radius:3px;background:#f1eef8;border:1px solid #ddd6ee;color:#5b4a8a}
+.legend{font-size:.85rem;color:#333;margin:.5rem 0 .8rem;line-height:1.9}
+.legend .lg-title{margin-right:.4rem;color:#555}
+.legend .lg-item{white-space:nowrap;margin-right:1.4rem}
+.legend .lg-sw{display:inline-block;width:.95em;height:.95em;border-radius:2px;vertical-align:-.12em;margin-right:.4rem}
+.legend .lg-math{background:#fff1e8;border:2px solid var(--math)}
+.legend .lg-gen{background:#eef1f5;border:2px solid var(--gen)}
+.legend .lg-align{background:#f1eef8;border:2px solid #b8acd9}

@@ -86,6 +86,9 @@ def load_pool():
 
 
 POOL = load_pool()
+# cache-busting stamp so browsers fetch new CSS/JS as soon as a page changes
+import hashlib
+ASSET_V = hashlib.md5(b"".join((ROOT / "assets" / f).read_bytes() for f in ("style.css", "filter.js"))).hexdigest()[:8]
 EV_TITLES = {p.stem: json.loads(p.read_text())["title"] for p in (D / "evidence").glob("*.json")}
 DOMS_TRACK_NAME = {t["id"]: t["name"] for t in json.loads((D / "domains.json").read_text())["tracks"]}
 # Broken DOI landing pages: send readers to a working link instead (data/link_overrides.json)
@@ -140,18 +143,17 @@ NAV = [("index.html", "Home"), ("program.html", "Program design"), ("general.htm
 
 
 LEGEND_ITEMS = {
-    "math-dom": ('<span class="lg-dom lg-dom-math">Domain</span>', "Mathematics-specific domain"),
-    "gen-dom": ('<span class="lg-dom lg-dom-gen">Domain</span>', "General (content-general) domain"),
-    "math-tool": ('<span class="lg-chip lg-chip-math">Tool</span>', "Mathematics-specific tool"),
-    "gen-tool": ('<span class="lg-chip lg-chip-gen">Tool</span>', "Content-general or STEM-wide tool"),
-    "align": ('<span class="lg-al">Shaded column</span>', "Evaluation rubric (TEAM, FFT): mapped afterward for alignment, not used to derive the domains"),
-    "dot": ('<span class="lg-dot">●</span>', "The tool gives evidence on the domain"),
+    "math-dom": ("lg-math", "Orange: mathematics-specific domain"),
+    "gen-dom": ("lg-gen", "Grey: content-general domain"),
+    "math-tool": ("lg-math", "Orange: mathematics-specific tool"),
+    "gen-tool": ("lg-gen", "Grey: content-general or STEM-wide tool"),
+    "align": ("lg-align", "Purple shading: evaluation rubrics (TEAM, FFT), mapped afterward for alignment only"),
 }
 
 
 def legend(*keys):
-    return '<div class="legend"><span class="lg-title">Key</span>' + "".join(
-        f'<span class="lg-item">{LEGEND_ITEMS[k][0]}{e(LEGEND_ITEMS[k][1])}</span>' for k in keys) + "</div>"
+    return ('<p class="legend"><b class="lg-title">Key:</b> ' + "".join(
+        f'<span class="lg-item"><span class="lg-sw {LEGEND_ITEMS[k][0]}"></span>{e(LEGEND_ITEMS[k][1])}</span>' for k in keys) + "</p>")
 
 
 def page(title, body, depth=0, active=""):
@@ -159,11 +161,11 @@ def page(title, body, depth=0, active=""):
     links = "".join(f'<a href="{up}{h}"{" class=on" if h == active else ""}>{t}</a>' for h, t in NAV)
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(title)}</title><link rel="stylesheet" href="{up}assets/style.css"></head>
+<title>{e(title)}</title><link rel="stylesheet" href="{up}assets/style.css?v={ASSET_V}"></head>
 <body><header class="site-header"><div class="wrap"><a class="brand" href="{up}index.html">{e(SITE['short'])}</a><nav>{links}</nav></div></header>
 <main class="wrap">{body}</main>
 <footer class="site-footer wrap">Literature harvested from <a href="https://openalex.org">OpenAlex</a> and <a href="https://www.semanticscholar.org">Semantic Scholar</a>. Summaries were drafted with AI assistance from harvested abstracts; check primary sources before relying on any claim. · <a href="{up}lenses.html">Teacher-quality and PBTE lenses</a></footer>
-<script src="{up}assets/filter.js"></script></body></html>"""
+<script src="{up}assets/filter.js?v={ASSET_V}"></script></body></html>"""
 
 
 def cite(p, why=""):
@@ -326,8 +328,8 @@ def build_track(t, by_id, writeups):
 <p class="lede">{e(t['intro'])}</p>
 <p class="note">See also: <a href="{TRACK_PAGE[other['id']]}">{e(other['name'])}</a> · <a href="methods.html#domains">How these domains were chosen</a></p>
 <div class="dgrid">{cards}</div>
-<h2>Tools × domains</h2>{legend("math-tool", "gen-tool", "dot")}
-<p class="note">Rows are tools in the catalog; a dot means the tool gives evidence on the domain. Mathematics-specific tools are orange; content-general and STEM-wide tools are grey.</p>
+<h2>Tools × domains</h2>{legend("math-tool", "gen-tool")}
+<p class="note">Rows are tools in the catalog; a dot means the tool gives evidence on the domain.</p>
 <div class="xwrap"><table class="xwalk x-{t['id']}"><thead><tr><th></th>{head}</tr></thead><tbody>{''.join(rows)}</tbody></table></div>"""
     (OUT / TRACK_PAGE[t["id"]]).write_text(page(t["name"], body, active=TRACK_PAGE[t["id"]]))
 
