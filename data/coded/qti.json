@@ -1,0 +1,68 @@
+{
+  "id": "qti",
+  "name": "Questionnaire on Teacher Interaction and student surveys of teacher behaviour",
+  "short": "QTI",
+  "kind": "measure",
+  "category": "Practical measure / formative tool",
+  "subject": "Content-general",
+  "grades": "Elementary, secondary and higher education versions",
+  "developer": "Theo Wubbels and colleagues in the Netherlands (with Mieke Brekelmans, Perry den Brok and others); adapted by Barry Fraser, Darrell Fisher and others",
+  "summary": "The QTI asks students how their teacher behaves toward them. It rests on a model of interpersonal teacher behaviour with two dimensions, Influence (dominance–submission) and Proximity (cooperation–opposition), which define eight sectors such as Leadership, Understanding and Strict behaviour. Teachers can complete the same items about themselves and about their ideal teacher, so the gaps become feedback. This entry also covers the related My Teacher Questionnaire (MTQ), a student survey of observable teaching behaviour that is linked to the ICALT observation instrument.",
+  "dimensions": [
+    "Influence (dominance–submission)",
+    "Proximity (cooperation–opposition)",
+    "Eight sectors: Leadership, Helping/Friendly, Understanding, Student responsibility/Freedom, Uncertain, Dissatisfied, Admonishing, Strict"
+  ],
+  "format": "Students rate their teacher on Likert-type items; a 48-item version is common, and elementary and translated versions exist in more than 40 languages. Teacher self-perception and 'ideal teacher' versions allow comparisons. Results are reported as sector and dimension scores and as a graphic profile. The MTQ is a separate student survey of teaching behaviour; a 10-item short form has been validated.",
+  "practice_domains": [
+    "Relational & emotional support",
+    "Classroom environment & management",
+    "Student sense-making & agency"
+  ],
+  "tq_layer": [
+    "Student experience",
+    "Classroom interactions & climate"
+  ],
+  "pbte_uses": [
+    "Feedback & coaching",
+    "Field observation (practicum/student teaching)",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Used or adapted with PSTs",
+  "preservice_notes": "Pre-service use is mostly indirect. Student teachers have used the QTI to rate their teacher educators, and in Iran the educators overestimated their own cooperative behaviour compared with what student teachers saw (W2994386476, W4382449845). An early adaptation, the Questionnaire on Supervisor Interaction, mapped cooperating teachers' interpersonal behaviour and related it to student teachers' satisfaction with supervision (W233222084). A self-assessment version has been given to 515 pre-service teachers in a study of competencies and personality (W4410185692). The developers describe giving (prospective) teachers feedback from pupils' QTI profiles (W4416895543), but no harvested study had pupils rate candidates' own placement teaching. The MTQ has been used to study beginning teachers, where classroom management and activating teaching related most to student engagement (W7134286227).",
+  "evidence_notes": "Influence and Proximity related positively to cognitive and affective outcomes in secondary physics and EFL classes (W2144766820). Validations in Singapore, Turkey, Korea and China supported reliability and the two-dimensional model (W2051863737, W2161453915, W2102652833, W2013777188), but a Greek study found the circumplex only partly held because students had difficulty distinguishing proximity behaviours (W4200427897). Teachers' self-perceptions often diverge from students' (W4323041599). For the MTQ, most items showed differential functioning across five countries, so raw scores should not be compared across countries (W3195435741); MTQ items and ICALT observation items could largely be placed on one scale (W2972299391).",
+  "access": "Varies/unclear",
+  "access_note": "Items have been reproduced in research publications (one early bulletin includes a reproducible copy); versions are available in many languages through the research groups.",
+  "considerations": [
+    "Pupil surveys are the most direct way to see the interpersonal climate from the learner's side and are cheap to run, but pupils in a short placement may know the candidate too briefly for stable ratings.",
+    "The comparison between a candidate's self-ratings and pupils' ratings is the most useful feedback, since teachers commonly misjudge how they come across (W4323041599, W2994386476).",
+    "A teacher-education program can turn the tool on itself: candidates' ratings of their educators and supervisors model the practice and reveal the climate of the program (W233222084, W4382449845).",
+    "Use QTI for relationships and climate and MTQ (or ICALT) for broader teaching behaviour such as management and activation (W7134286227).",
+    "Reflection on QTI results with a critical friend led in-service teachers to change their interactions, a model for supervised use (W2804624383)."
+  ],
+  "key_papers": [
+    {"openalex": "https://openalex.org/W2144766820", "why": "Influence and Proximity related to student cognitive and affective outcomes"},
+    {"openalex": "https://openalex.org/W2051863737", "why": "Elementary version: eight-sector circumplex, reliability and validity"},
+    {"openalex": "https://openalex.org/W2154179690", "why": "Review of two decades of research on teacher–student relationships (abstract not available)"},
+    {"openalex": "https://openalex.org/W2040534964", "why": "Multilevel issues in analysing QTI student perceptions (abstract not available)"},
+    {"openalex": "https://openalex.org/W4200427897", "why": "Test of the circumplex structure in Greece"},
+    {"openalex": "https://openalex.org/W4323041599", "why": "Divergence between teacher and student perceptions"},
+    {"openalex": "https://openalex.org/W4416895543", "why": "Developers' chapter on using the QTI for feedback"},
+    {"openalex": "https://openalex.org/W3195435741", "why": "My Teacher Questionnaire: measurement invariance across five countries"}
+  ],
+  "pst_papers": [
+    {"openalex": "https://openalex.org/W233222084", "why": "Supervisor version used by student teachers to rate cooperating teachers"},
+    {"openalex": "https://openalex.org/W2994386476", "why": "Student teachers' and educators' perceptions of educator interpersonal behaviour"},
+    {"openalex": "https://openalex.org/W4382449845", "why": "B.Ed. student teachers rate their teacher educators with QTI and WIHIC"},
+    {"openalex": "https://openalex.org/W4410185692", "why": "QTI self-assessment completed by 515 pre-service teachers"},
+    {"openalex": "https://openalex.org/W3020122851", "why": "Education students and teachers completed the QTI alongside an interpersonal competence test"},
+    {"openalex": "https://openalex.org/W7134286227", "why": "MTQ: pupils' perceptions of beginning teachers' teaching behaviour and engagement"}
+  ],
+  "related": ["tripod", "icalt", "class", "basicdims", "sjt", "profvision"],
+  "verify": [
+    "Current item counts for the main versions (48 items for the Australian/American version; the Dutch original was longer) and whether a shorter 24-item version is standard.",
+    "Exact MTQ scales and their alignment with the six ICALT domains.",
+    "Whether the students in W3020122851 were pre-service teachers; the abstract says students from General and Special Education Departments.",
+    "How the QTI and MTQ are currently distributed."
+  ]
+}

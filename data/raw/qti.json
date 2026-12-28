@@ -1,0 +1,1111 @@
+{
+ "id": "qti",
+ "name": "Questionnaire on Teacher Interaction (QTI)",
+ "query": "\"Questionnaire on Teacher Interaction\"",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 318,
+  "preservice": 38,
+  "preservice_math": 3
+ },
+ "by_year": {
+  "2023": 24,
+  "2017": 18,
+  "2005": 16,
+  "2015": 16,
+  "2026": 15,
+  "2025": 14,
+  "2004": 13,
+  "2007": 13,
+  "2009": 13,
+  "2003": 12,
+  "2018": 12,
+  "2021": 12,
+  "2024": 11,
+  "1998": 10,
+  "2010": 10,
+  "2022": 10,
+  "2001": 9,
+  "2013": 9,
+  "2016": 9,
+  "2012": 8,
+  "2000": 7,
+  "2006": 7,
+  "2020": 7,
+  "2011": 6,
+  "2014": 6,
+  "2019": 6,
+  "2008": 5,
+  "1993": 4,
+  "1997": 4,
+  "1995": 3,
+  "1996": 3,
+  "1999": 2,
+  "1989": 1,
+  "1992": 1,
+  "2002": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W1493920851",
+   "doi": "https://doi.org/10.1023/a:1009932514731",
+   "title": "Classroom Environment Instruments: Development, Validity and Applications",
+   "year": 1998,
+   "cited_by": 1269,
+   "authors": [
+    "Barry J. Fraser"
+   ],
+   "venue": "Learning Environments Research",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9e2a55173e23400aee4e270f8a2cf1b0339e0c59",
+   "tldr": null,
+   "influential": 164,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2154179690",
+   "doi": "https://doi.org/10.1016/j.ijer.2006.03.003",
+   "title": "Two decades of research on teacher–student relationships in class",
+   "year": 2005,
+   "cited_by": 817,
+   "authors": [
+    "Theo Wubbels",
+    "Mieke Brekelmans"
+   ],
+   "venue": "International Journal of Educational Research",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3fbeca21f1a090a1412f9e4780f883af695ed324",
+   "tldr": null,
+   "influential": 48,
+   "oa_pdf": "https://dspace.library.uu.nl/handle/1874/19054"
+  },
+  {
+   "openalex": "https://openalex.org/W2144766820",
+   "doi": "https://doi.org/10.1080/09243450512331383262",
+   "title": "Interpersonal Teacher Behaviour and Student Outcomes",
+   "year": 2004,
+   "cited_by": 518,
+   "authors": [
+    "Perry J. Den Brok",
+    "Mieke Brekelmans",
+    "Theo Wubbels"
+   ],
+   "venue": "School Effectiveness and School Improvement",
+   "type": "article",
+   "abstract": "In this study, the effectiveness of secondary education teachers' interpersonal behaviour is investigated by analysing data from 2 samples: a study on 45 Physics teachers and their 3rd-year classes and a study on 32 English as a Foreign Language (EFL) teachers and their 3rd-year classes. Teacher interpersonal behaviour was studied by means of students' perceptions of this behaviour, collected with the Questionnaire on Teacher Interaction (QTI). These perceptions include 2 important dimensions: Influence and Proximity. Results of multilevel analyses with various covariates indicated that Influence and Proximity were positively related to both cognitive and affective outcomes. Interpersonal behaviour explained up to more than half of the variance in student outcomes at the teacher-class level. The outcomes suggest that interpersonal behaviour as perceived by students may be an important variable for educational effectiveness researchers.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b28d182ee6a5764dbb67af9a5da367acf18d937a",
+   "tldr": null,
+   "influential": 11,
+   "oa_pdf": "https://dspace.library.uu.nl/handle/1874/29517"
+  },
+  {
+   "openalex": "https://openalex.org/W2085719617",
+   "doi": "https://doi.org/10.1016/j.tate.2013.01.005",
+   "title": "Job satisfaction and teacher–student relationships across the teaching career: Four case studies",
+   "year": 2013,
+   "cited_by": 323,
+   "authors": [
+    "Ietje Veldman",
+    "Jan van Tartwijk",
+    "Mieke Brekelmans",
+    "Theo Wubbels"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5eb931c2c644a4a702101883d2791f1e2f6b9cd8",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": "https://dspace.library.uu.nl/handle/1874/309539"
+  },
+  {
+   "openalex": "https://openalex.org/W1643601242",
+   "doi": null,
+   "title": "Do you know what you look like? : interpersonal relationships in education",
+   "year": 1993,
+   "cited_by": 319,
+   "authors": [
+    "Theo Wubbels",
+    "Jack Lévy"
+   ],
+   "venue": "Falmer Press eBooks",
+   "type": "book",
+   "abstract": "Much of the work in this book has originated from an international project called Education for Teachers. Educational researchers from Holland, USA, Australia and Israel look at an important element of teacher behaviour - that is the interpersonal actions which create and maintain a positive classroom atmosphere. The book uses systems theory and family therapy to analyze what happens in classrooms, looking at classes as big families. It provides a simple way to collect feedback from participants in communication in education (students, teachers, principles, student-teacher supervisors). Thus for example, differences between students' perceptions and the teachers self-perception of the teacher communication style are are formed. This feedback can be used to improve teaching. The book reviews research on communication styles of teachers in secondary education with the help of the questionnaire on teacher interaction and includes implications for teacher programs.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4316096067",
+   "doi": "https://doi.org/10.1007/s10984-022-09447-5",
+   "title": "Enhancing teacher–student interactions and student online engagement in an online learning environment",
+   "year": 2023,
+   "cited_by": 309,
+   "authors": [
+    "Sharmaine Gek Teng Ong",
+    "Gwendoline Choon Lang Quek"
+   ],
+   "venue": "Learning Environments Research",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c2b1b6fae33dff7b184b465adfa71e1bd128cffd",
+   "tldr": "This mixed-methods study investigated students’ online learning experiences, social needs, and teacher–student relationships and explored effective teaching strategies used in online classrooms with 99 secondary two students.",
+   "influential": 9,
+   "oa_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9839950/pdf/10984_2022_Article_9447.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2102652833",
+   "doi": "https://doi.org/10.1080/09500790008666958",
+   "title": "Classroom Environment and Teacher Interpersonal Behaviour in Secondary Science Classes in Korea",
+   "year": 2000,
+   "cited_by": 289,
+   "authors": [
+    "Heui‐Baik Kim",
+    "Darrell L. Fisher",
+    "Barry J. Fraser"
+   ],
+   "venue": "Evaluation & Research in Education",
+   "type": "article",
+   "abstract": "The What is Happening in this Class (WIHIC) questionnaire and the Questionnaire on Teacher Interaction (QTI) were used to describe classroom learning environment and the teachers' behaviour in Korea. The three objectives of the study were to provide validation data for the Korean versions of the WIHIC and QTI, investigate associations between students' attitude to science and their perceptions of the classroom environment as assessed by the WIHIC and the QTI, and investigate gender-related differences in the students' perceptions. The questionnaires were administered to 543 students in 12 different Korean schools. The cross-cultural validity of the WIHIC and the QTI was supported. There were positive relationships of classroom environment and interpersonal teacher behaviour with students' attitudinal outcome. Relative to girls, boys perceived their learning environments and their teachers' interpersonal behaviour more favourably and reported more favourable attitudes toward their science classes. Generally, students' perceptions of the learning environment and the teachers' interpersonal behaviour suggest that students should receive more teacher support and involvement in the teaching/learning process and cooperate with other students more than at present. Also, teachers' behaviours could be changed to be more helping/friendly and understanding in order to cater for the students' interests.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/33e80011f6b19347a074f2a5a9e6613d17ef48e7",
+   "tldr": null,
+   "influential": 21,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2055279507",
+   "doi": "https://doi.org/10.1016/j.ijer.2006.03.001",
+   "title": "Research on teacher–student relationships and learning environments: Context, retrospect and prospect",
+   "year": 2005,
+   "cited_by": 239,
+   "authors": [
+    "Barry J. Fraser",
+    "Herbert J. Walberg"
+   ],
+   "venue": "International Journal of Educational Research",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d6ca1963dfb8d38322a4973e22779ee78a5aa0f0",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2040534964",
+   "doi": "https://doi.org/10.1007/s10984-006-9013-9",
+   "title": "Multilevel issues in research using students’ perceptions of learning environments: The case of the Questionnaire on Teacher Interaction",
+   "year": 2006,
+   "cited_by": 213,
+   "authors": [
+    "Perry J. Den Brok",
+    "Mieke Brekelmans",
+    "Theo Wubbels"
+   ],
+   "venue": "Learning Environments Research",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/177c72ba32b27f86e378eaa409cc318d4d832cad",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1990842320",
+   "doi": "https://doi.org/10.1002/(sici)1098-2736(200001)37:1<26::aid-tea3>3.0.co;2-i",
+   "title": "Interpersonal Behavior, Laboratory Learning Environments, and Student Outcomes in Senior Biology Classes",
+   "year": 2000,
+   "cited_by": 190,
+   "authors": [
+    "David Henderson",
+    "Darrell L. Fisher",
+    "Barry J. Fraser"
+   ],
+   "venue": "Journal of Research in Science Teaching",
+   "type": "article",
+   "abstract": "The purpose of this study was to investigate associations between students' perceptions of their biology teachers' interpersonal behavior and their laboratory learning environments and their attitudinal, achievement, and performance outcomes. A sample of 489 students from 28 senior biology classes in eight schools in Tasmania, Australia completed the Questionnaire on Teacher Interaction (QTI) and the Science Laboratory Environment Inventory (SLEI). Responses to two attitude questionnaires, achievement on an external written examination, and performance in laboratory practical tests were used as student outcome measures. Statistical analyses supported the reliability and validity of the QTI and the SLEI when used with senior secondary biology students. We investigated associations between students' perceptions of teacher behavior and their laboratory learning environment with student outcomes, including the unique and common contributions of the QTI and SLEI to variance in student outcomes. Associations with students' perceptions of the learning environment were stronger for the attitudinal outcomes than for the cognitive or practical skills outcomes. Some commonality between the QTI and SLEI scales was found in their contributions to the variance in attitudinal outcomes, but not in their contributions to variance in cognitive and practical skill outcomes. © 1999 John Wiley & Sons, Inc. J Res Sci Teach 37: 26–43, 2000",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/56919cb8e9fb673354111b00875ea4d1b8cab739",
+   "tldr": "Ass associations between students' perceptions of teacher behavior and their laboratory learning environment with student outcomes were investigated, including the unique and common contributions of the QTI and SLEI to variance in student outcomes.",
+   "influential": 8,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2080188910",
+   "doi": "https://doi.org/10.1007/s11165-005-0093-9",
+   "title": "Student Perceptions of Chemistry Laboratory Learning Environments, Student–Teacher Interactions and Attitudes in Secondary School Gifted Education Classes in Singapore",
+   "year": 2005,
+   "cited_by": 180,
+   "authors": [
+    "Quek Choon Lang",
+    "Angela F. L. Wong",
+    "Barry J. Fraser"
+   ],
+   "venue": "Research in Science Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e59029ac7088c64a5991b920f59a88e43e1b6a3e",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2088218368",
+   "doi": "https://doi.org/10.1007/bf02356447",
+   "title": "Interpersonal behaviour in senior high school biology classes",
+   "year": 1995,
+   "cited_by": 166,
+   "authors": [
+    "Darrell L. Fisher",
+    "David Henderson",
+    "Barry J. Fraser"
+   ],
+   "venue": "Research in Science Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4f75e5d9fd5b6a9711cca134e7d5b6501d06874f",
+   "tldr": "The first use of the Questionnaire on Teacher Interaction in senior biology classes is described and students' perceptions of their interpersonal relationships with their teachers in the classroom environment are described.",
+   "influential": 7,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2003334284",
+   "doi": "https://doi.org/10.1007/s10984-005-7252-9",
+   "title": "Cultural Background and Students’ Perceptions of Science Classroom Learning Environment and Teacher Interpersonal Behaviour in Jammu, India",
+   "year": 2005,
+   "cited_by": 162,
+   "authors": [
+    "Rekha Bhan Koul",
+    "Darrell L. Fisher"
+   ],
+   "venue": "Learning Environments Research",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/46dc32d21cbeed3cc6e857fee0f764d213c37e3c",
+   "tldr": null,
+   "influential": 11,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1612184971",
+   "doi": null,
+   "title": "Drawing from Teacher Effectiveness Research and Research into Teacher Interpersonal Behaviour to Establish a Teacher Evaluation System: A Study on the Use of Student Ratings to Evaluate Teacher Behaviour.",
+   "year": 2005,
+   "cited_by": 139,
+   "authors": [
+    "Leonidas E. Kyriakides"
+   ],
+   "venue": "The Journal of classroom interaction",
+   "type": "article",
+   "abstract": "This paper presents results of a study attempting to identify the extent to which teacher effectiveness research and research into teacher interpersonal behavior can help us collect valid and reliable evaluative data from students about their teacher behavior. The major findings of teacher effectiveness research are outlined and the process that was followed in order to design questionnaire measuring student views of their teacher behavior in the classroom is presented. The main findings of research into teacher interpersonal behavior are also presented, and the process that was followed in order to translate, to Greek, the Questionnaire on Teacher Interaction (QTI) and examine its content validity is described. A stratified sample of 38 primary schools in Cyprus was selected and the two questionnaires were administered to all year-6 students (N=1973) from each class (N=92) of the school sample. Evidence supporting the reliability, discriminate validity, and construct validity of each questionnaire is provided. Data collected from most of the scales of each questionnaire were associated with student achievement gains in both cognitive (Mathematics and Greek Language) and affective outcomes of schooling. Implications of findings for the development of a teacher evaluation system based on the main findings of teacher effectiveness research and research into teacher interpersonal behavior are drawn. Suggestions for further research are also provided.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2013777188",
+   "doi": "https://doi.org/10.1007/s10984-009-9059-6",
+   "title": "Teacher interpersonal behaviour and student achievement in English as a Foreign Language classrooms in China",
+   "year": 2009,
+   "cited_by": 138,
+   "authors": [
+    "Michael Wei",
+    "Perry J. Den Brok",
+    "Yalun Zhou"
+   ],
+   "venue": "Learning Environments Research",
+   "type": "article",
+   "abstract": "We examined the relationship between English as a Foreign Language (EFL) teachers’ interpersonal behaviour and students’ fluency in English in secondary education in China. A total of 160 students from four classes in the southwest part of China were asked to assess their teachers’ interpersonal behaviour using the Questionnaire on Teacher Interaction (QTI). This was the first time that the QTI was successfully translated and used (in EFL classrooms) in China. Cronbach’s α reliability coefficients for the scales were adequate, while confirmatory factor analyses provided support for the theoretical framework behind the questionnaire. Results showed that teacher uncertainty was negatively correlated with student achievement. Furthermore, the degree of teacher cooperation with students was the only significant predictor for student achievement, but its effect disappeared when student background variables were taken into account. Results also indicated a discrepancy between students’ perceptions of preferred and actual teacher interpersonal behaviour. The tolerant-authoritative profile was the most common interpersonal style based on Chinese students’ perceptions.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/01b1fb5b1bbad82e61f59b63df9d16e0338bc16f",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10984-009-9059-6.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2085740332",
+   "doi": "https://doi.org/10.1080/09500690500038488",
+   "title": "The importance of teacher interpersonal behaviour for student attitudes in Brunei primary science classes",
+   "year": 2005,
+   "cited_by": 136,
+   "authors": [
+    "Perry J. Den Brok",
+    "Darrell L. Fisher",
+    "Rowena H. Scott"
+   ],
+   "venue": "International Journal of Science Education",
+   "type": "article",
+   "abstract": "This study investigated relationships between students' perceptions of their teachers' interpersonal behaviour and their subject‐related attitude in primary science classes in Brunei. Teacher–student interpersonal behaviour was mapped with the Questionnaire on Teacher Interaction (QTI) and reported in terms of two independent dimensions called Influence (teacher dominance vs submission) and Proximity (teacher cooperation vs opposition). While prior research using the QTI mainly focused on secondary education, the present study was one of the first in Brunei and in primary education and one of few studies to use multilevel analysis. Data from 1305 students from 64 classes were used in this study. Results indicated strong and positive effects of Influence and Proximity on students' enjoyment of their science class and supported findings of earlier work with the QTI.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7dbd283e15bd79f5f75ff31fd442f66aae9d40e1",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://espace.curtin.edu.au/bitstream/20.500.11937/21341/2/160786_160786-160786.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W1517541014",
+   "doi": "https://doi.org/10.1023/a:1009976529957",
+   "title": "Changes in Learning Environment during the Transition from Primary to Secondary School",
+   "year": 1998,
+   "cited_by": 125,
+   "authors": [
+    "Peter D. Ferguson",
+    "Barry J. Fraser"
+   ],
+   "venue": "Learning Environments Research",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f02a1ee5eecf838e013cb809b7fbbf4deeae4e2d",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W14124643",
+   "doi": null,
+   "title": "Teacher-Student Relationships in Science and Mathematics Classes. What Research Says to the Science and Mathematics Teacher. Number 11.",
+   "year": 1993,
+   "cited_by": 124,
+   "authors": [
+    "Theo Wubbels"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "report",
+   "abstract": "This bulletin presents research findings about the interpersonal relationships between science and mathematics teachers and their students. This research is based on studies that used the Questionnaire on Teacher Interaction which gathers data on students' and teachers' perceptions of interpersonal teacher behavior. A reproducible copy of the questionnaire is included and discussed. A study in Australia used a model for interpersonal teacher behavior with two axes--dominance/submission and cooperation/opposition. Results focused on actual classroom behavior and students' perceptions of ideal teachers. A study in the Netherlands investigated interpersonal teacher behavior and its relationship to student achievement and attitudes. Conclusions from both studies show that interpersonal teacher behavior is an important aspect of the learning environment, and is strongly related to student outcomes.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2051863737",
+   "doi": "https://doi.org/10.2466/pr0.1996.79.2.515",
+   "title": "Validation of an Elementary School Version of the Questionnaire on Teacher Interaction",
+   "year": 1996,
+   "cited_by": 118,
+   "authors": [
+    "Swee Chiew Goh",
+    "Barry J. Fraser"
+   ],
+   "venue": "Psychological Reports",
+   "type": "article",
+   "abstract": "This article is a report of the adaptation of the high school version of the Questionnaire on Teacher Interaction for use in elementary schools. Based on an eight-sector circumplex defined by the two axes of Dominance-Submission and Cooperation-Opposition, the questionnaire assesses interpersonal behavior of teachers and students for the eight dimensions of Leadership, Helping-Friendly, Understanding, Student Responsibility-Freedom, Uncertain, Dissatisfied, Admonishing, and Strict behavior. When the revised questionnaire was administered to 1,512 students in 39 fifth-grade classes of 13 randomly selected elementary schools in Singapore, each scale exhibited satisfactory internal consistency reliability and predictive validity for two levels of analysis (the student and the class mean) and differentiated between classes. Girls consistently rated the teachers' interpersonal behavior more favorably than did boys.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d536f39a50063f46d441a7af32737d060c753122",
+   "tldr": null,
+   "influential": 11,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2161453915",
+   "doi": "https://doi.org/10.1007/s10984-007-9023-2",
+   "title": "Students’ perceptions of science teachers’ interpersonal behaviour in secondary schools: Development of a Turkish version of the Questionnaire on Teacher Interaction",
+   "year": 2007,
+   "cited_by": 113,
+   "authors": [
+    "Sibel Telli",
+    "Perry J. Den Brok",
+    "Jale Çakıroğlu"
+   ],
+   "venue": "Learning Environments Research",
+   "type": "article",
+   "abstract": "The purpose of the study was to investigate the reliability and validity of a Turkish adaptation of an existing instrument for measuring teacher interpersonal behaviour. The Questionnaire on Teacher Interaction (QTI) maps teacher behaviour in terms of two dimensions: Influence (Dominance–Submission) and Proximity (Cooperation–Opposition). A sample of 674 students from 24 classes (Grades 9–11) of experienced teachers in two Turkish secondary schools participated in the study. Development of the instrument involved several steps: translation and back translation by teacher educators; piloting of different versions while refining the items; interviews with students and teachers to establish the importance of teacher interpersonal behaviour in the Turkish context; and a final administration of the questionnaire to the sample described. Interview data and statistical analyses supported the reliability and validity of the instrument. Turkish teachers were perceived by their students as very cooperative and moderately dominant.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/106c7f4a5abb0c3ddc7f117b9efb78eb1465aa44",
+   "tldr": null,
+   "influential": 7,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10984-007-9023-2.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2036980829",
+   "doi": "https://doi.org/10.1016/j.ijer.2006.03.005",
+   "title": "Teacher interpersonal behavior and adolescents’ motivation in mathematics: A comparison of learning disabled, average, and talented students",
+   "year": 2005,
+   "cited_by": 106,
+   "authors": [
+    "Judith M. Lapointe",
+    "Frédéric Legault",
+    "Seth J. Batiste"
+   ],
+   "venue": "International Journal of Educational Research",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/212dc73ee4bd539124c0e2696ed0c2605cc90af8",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2062308947",
+   "doi": "https://doi.org/10.1023/a:1026191226676",
+   "title": "Teacher–Student Interactions in Korean High School Science Classrooms",
+   "year": 2003,
+   "cited_by": 105,
+   "authors": [
+    "Sunny S. U. Lee",
+    "Barry J. Fraser",
+    "Darrell L. Fisher"
+   ],
+   "venue": "International Journal of Science and Mathematics Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/11522ca874ad0e66b7d74807199f7ee7b99a27ca",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2083609267",
+   "doi": "https://doi.org/10.1023/b:rise.0000033759.09807.50",
+   "title": "Development, Validation and Application of a Malay Translation of an Elementary Version of the Questionnaire on Teacher Interaction",
+   "year": 2004,
+   "cited_by": 96,
+   "authors": [
+    "Rowena H. Scott",
+    "Darrell L. Fisher"
+   ],
+   "venue": "Research in Science Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5db29a24f3d3444ac70c0f82b5384e8915f072e8",
+   "tldr": null,
+   "influential": 10,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1511430899",
+   "doi": "https://doi.org/10.2174/1874920801003010021",
+   "title": "Instructor-Student Interpersonal Interaction and Student Outcomes at the University Level in Indonesia~!2009-08-15~!2009-01-08~!2010-03-09~!",
+   "year": 2010,
+   "cited_by": 94,
+   "authors": [
+    "Barry J. Fraser",
+    "Jill M. Aldridge",
+    "Widia Soerjaningsih"
+   ],
+   "venue": "The Open Education Journal",
+   "type": "article",
+   "abstract": "This article reports the validity of the Questionnaire on Teacher Interaction (QTI), (developed to assess studentteacher interpersonal interaction) when modified, translated and used at the university level in Indonesia. We also investigated relationships between students' outcomes (achievement and attitudes) and the quality of teacher-student interactions among 422 students in 12 classes in a private university in Indonesia. Data analyses supported the QTI's validity, revealed differences between a computer science and a management department in terms of instructor-student interactions, and identified which types of instructor-student interactions are most likely to promote student outcomes at the university level.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c64a7ba0ad8b2b4f57ee748e4b7c9fe0dbe3da07",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": "https://benthamopen.com/contents/pdf/TOEDUJ/TOEDUJ-3-21.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2022753058",
+   "doi": "https://doi.org/10.1080/02635143.2010.501750",
+   "title": "The importance of teacher–student interpersonal relationships for Turkish students’ attitudes towards science",
+   "year": 2010,
+   "cited_by": 90,
+   "authors": [
+    "Sibel Telli",
+    "Perry J. Den Brok",
+    "Jale Çakıroğlu"
+   ],
+   "venue": "Research in Science & Technological Education",
+   "type": "article",
+   "abstract": "The purpose of this study was to examine associations between Turkish high school students’ perceptions of their science teachers’ interpersonal behaviour and their attitudes towards science. Students’ perceptions of the teacher–student interpersonal relationship were mapped with the Questionnaire on Teacher Interaction (QTI), which uses two relational dimensions: influence and proximity. Data on Students’ subject‐related attitudes were collected with the Test of Science Related Attitudes (TOSRA). A total of 7484 students (Grades 9 to 11) from 278 science classes (55 public schools) in 13 major Turkish cities participated in the study. Multilevel analyses of variance indicated that influence was related with student enjoyment, while proximity was associated with attitudes towards inquiry and with enjoyment.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5b5dc5abdb8c84e5eb81d13278d437c881bd66ed",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://hdl.handle.net/11511/37153"
+  },
+  {
+   "openalex": "https://openalex.org/W1981544955",
+   "doi": "https://doi.org/10.1177/0143034398192001",
+   "title": "Relationships between Teacher-Student Interpersonal Behaviour and Teacher Personality",
+   "year": 1998,
+   "cited_by": 55,
+   "authors": [
+    "Darrell L. Fisher",
+    "Barry J. Fraser",
+    "Harry Kent"
+   ],
+   "venue": "School Psychology International",
+   "type": "article",
+   "abstract": "Past learning environment studies have shown the importance of teacher-student interpersonal behaviour in determining student learning outcomes. This study provides a distinctive contribution to learning environment research in that it investigated the relationship between student and teacher perceptions of teacher-student interpersonal behaviour using the Questionnaire on Teacher Interaction (QTI) and teacher personality using the Myers-Briggs Type Indicator (MBTI). A sample of 108 teachers from eight secondary colleges (Grades 11 and 12) in Tasmania, Australia completed the MBTI and QTI and the students in one of the classes of each teacher completed the QTI. A greater positive association was found between teacher personality and self-perception of student-teacher interpersonal behaviour than between teacher personality and their students' perceptions. Teacher personality appeared to be consistently associated with teacher self-perception of being friendly, helpful, giving freedom, responsibility and opportunity for independent work in class, uncertainty, maintaining a low profile and being passive. Students' perceptions of their teacher's interpersonal behaviour were related to the personality of the teacher in regard to how much freedom and responsibility students thought they were allowed. The relative proportions of the 16 personality types of the MBTI in the sample were determined and the college teachers were heavily represented by TJ (Thinking-Judging) types of personality (47.5 percent).",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b6c09d238fb0ecc6093e26dbee3106de1c9d41e2",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W85116642",
+   "doi": null,
+   "title": "High School Science Classroom Learning Environments in Korea.",
+   "year": 2001,
+   "cited_by": 38,
+   "authors": [
+    "Sunny S. U. Lee",
+    "Barry J. Fraser"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "conference-paper",
+   "abstract": "This paper reports on an investigation examining science classrooms in Korea from two perspectives: constructivism and student-teacher interaction patterns. The constructivist Learning Environment Survey (CLES) and the Questionnaire on Teacher Interaction (QTI) were used to obtain comprehensive information on science classroom environments. The study involved 10th and 11th grade students from three different streams, 145 grade 11 students from the humanities stream, 195 grade 11 students from the science-oriented stream, and 99 grade 10 students from the science-independent stream. Results indicate distinctive perceptions depending upon which stream students were members of. (Contains 41 references.)",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2510684995",
+   "doi": null,
+   "title": "A study of students' cultural background and teacher-student interpersonal behaviour in secondary science classrooms in Australia.",
+   "year": 1998,
+   "cited_by": 33,
+   "authors": [
+    "Heather Evans"
+   ],
+   "venue": "eSpace (Curtin University)",
+   "type": "dissertation",
+   "abstract": "This thesis examines the cultural background of students and investigates differences in the way teachers interact with students of different cultural backgrounds. The study comprises three parts. Firstly, it validates the new classroom environment measuring instrument, the Cultural Learning Environment Questionnaire (CLEQ). This instrument is used for the first time to assess the cultural factors that students bring to their classrooms. Secondly, as well as providing validation data for the use of the Questionnaire on Teacher Interaction (QTI), it investigates associations between students' cultural background and their perceptions of student-teacher interactions. The third part of the study looks at whether the students' cultural background affects their attitudes and achievement. This study is significant because teachers in multicultural classrooms need to be informed about how cultural factors interact with student perceptions of their preferred student-teacher interpersonal behaviours. As a result of this study, a tool is now available that can be used by teachers to monitor what is occurring in their own classrooms and to guide improvements in their teaching, thereby leading to improved learning among students.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2168093689",
+   "doi": "https://doi.org/10.1142/9789812774651_0003",
+   "title": "FACTORS INFLUENCING STUDENTS' PERCEPTIONS OF THEIR TEACHERS' INTERPERSONAL BEHAVIOUR: A MULTILEVEL ANALYSIS",
+   "year": 2006,
+   "cited_by": 32,
+   "authors": [
+    "Darrell L. Fisher",
+    "Perry J. Den Brok",
+    "Tony Rickards"
+   ],
+   "venue": "WORLD SCIENTIFIC eBooks",
+   "type": "book-chapter",
+   "abstract": "This chapter describes a study in which student, teacher and class characteristics were associated with students' perceptions of their teachers' interpersonal behaviour. Using the Questionnaire on Teacher Interaction (QTI), two important dimensions of teacher interpersonal behaviour were investigated: influence (dominance vs. submission) and proximity (cooperation vs. opposition). Earlier work with the QTI in the USA and the Netherlands has shown that, in those countries, several factors affect students' perceptions of their teachers. These factors include student and teacher gender, student and teacher ethnic background, student age, teacher experience, class size, student achievement and subject. It has been found that each of these variables has a distinctive effect, but also that they interact with each other when determining students' perceptions. In this study, a meta-analysis was performed on a large Australian secondary student and teacher QTI data set. QTI dimension scores were examined against factors such as: gender, class size and subject. To investigate separate and combined effects of variables, a hierarchical analysis of variance (distinguishing between the school, class and student level) was conducted with ML3E software. This chapter discusses the effect sizes and variance explained by these variables.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bd6b9c7cb82de74e870536daf3ec069c4a2c5e31",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://dspace.library.uu.nl/handle/1874/12653"
+  },
+  {
+   "openalex": "https://openalex.org/W4384575611",
+   "doi": "https://doi.org/10.12973/eu-jer.12.4.1657",
+   "title": "Generational Differences in Teachers’ Professional Competencies",
+   "year": 2023,
+   "cited_by": 29,
+   "authors": [
+    "Eva Ballová Mikušková"
+   ],
+   "venue": "European Journal of Educational Research",
+   "type": "article",
+   "abstract": "The study focused on generational differences in teachers’ professional competencies (interaction styles, teaching styles and didactic competencies) and motivation for the teaching profession. A total of 462 teachers (20 students with at least a bachelor’s degree; age: M = 43.36, SD = 11.05) participated in the study. The Questionnaire on Teacher Interaction (Slovak version), the Slovak Teaching Style Questionnaire, the Didactic Competencies Questionnaire and the Scale of Motivations for Choosing Teaching as a Career were administered. Teachers were divided into generations (Baby Boomers, born up through 1964; Generation X, born 1965 – 1980; Generation Y, born 1981 – 1996; Generation Z, born 1997 and later). The main finding of the study was that there were significant generational differences in professional competencies but no differences in motivation for the teaching profession. On the other hand, there were strong preferences for the leadership, helpful, student-teacher responsibility, understanding interaction styles and the supporting teaching style. Baby Boomers were also knowledge-oriented, Generations X and Y also goal-oriented, and Generation Z also preferred a managerial style. From didactic competencies, Baby Boomers were best in self-reflection and the realization of teaching; Generations X and Y were best in self-reflection and maintaining a positive classroom climate, and Generation Z was good in the realization of teaching.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W233222084",
+   "doi": null,
+   "title": "Interpersonal Relationships of Cooperation Teachers and Student Teachers' Satisfaction with Supervision.",
+   "year": 1992,
+   "cited_by": 24,
+   "authors": [
+    "Lya Kremer‐Hayon",
+    "Theo Wubbels"
+   ],
+   "venue": "The Journal of classroom interaction",
+   "type": "article",
+   "abstract": "Describes adaptation of a questionnaire on teacher interaction to map cooperating teachers' behavior and relationships between their interpersonal behavior and student teachers' satisfaction with supervision. Student teachers completed the Questionnaire on Supervisor Interaction (QSI) and Student Teacher Satisfaction Questionnaire. Results found the QSI scales reliable in the context of supervision.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4323041599",
+   "doi": "https://doi.org/10.1007/s10984-023-09459-9",
+   "title": "Comparing students’ and teachers’ perceptions about teachers’ interpersonal behaviour in Greek secondary education",
+   "year": 2023,
+   "cited_by": 21,
+   "authors": [
+    "Effimia Karamane",
+    "Anastasia Vatou",
+    "Nikolaos Tsigilis",
+    "Athanasios Gregoriadis"
+   ],
+   "venue": "Learning Environments Research",
+   "type": "article",
+   "abstract": "Τeachers’ interpersonal behaviour is considered important for the quality of the student–teacher relationship. The present study examined teachers’ and students’ perceptions regarding teachers’ interpersonal behaviour and the degree of their agreement at the class level. Moreover, this study investigated whether possible differences between them are associated with the teachers’ and classes’ characteristics. Participants were 1669 students and 43 secondary teachers within 85 secondary classrooms in Greece. The Greek version of the Questionnaire on Teacher Interaction was used to assess eight aspects of teachers’ interpersonal behaviour. A high degree of divergence between teachers’ self-perceptions and students’ perceptions about their teachers’ interpersonal behaviour was found. Multiple regression analyses showed that the differences among teachers’ and students’ perceptions can partially be explained by teachers’ years of teaching experience and the degree level, as well as the class educational level. Findings of this study provide specific practical implications.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2153f9375473ad7ad8385c770a098c25e07e636f",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10984-023-09459-9.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W1545599720",
+   "doi": "https://doi.org/10.1142/9789812774651_0011",
+   "title": "A CONTEMPORARY STUDY OF LEARNING ENVIRONMENTS IN JAMMU, INDIA",
+   "year": 2006,
+   "cited_by": 18,
+   "authors": [
+    "Rekha Bhan Koul",
+    "Darrell L. Fisher"
+   ],
+   "venue": "WORLD SCIENTIFIC eBooks",
+   "type": "book-chapter",
+   "abstract": "One of the earliest learning environment studies reported from India was nearly three decades ago. Although since then lot of studies have been carried out in different parts of the world, little has been reported about Indian learning environments apart from some small-scale studies conducted by local students whose work was never published. The study described in this chapter is the first ever large-scale study conducted in Jammu (India) where multiple research methods were used to explore the nature of classroom environments and student-teacher interactions. A sample of 1,021 students from 32 science classes in seven co-educational private schools completed the questionnaires, What is Happening in This Class (WIHIC), Questionnaire on Teacher Interaction (QTI) and an attitude scale. The quantitative data provided a starting point from which other qualitative methods (interviews and observations) were used to gain a more in-depth understanding of the classroom environments. The findings from the quantitative data were supported by the findings of interviews and observations. It is hoped that the information in this chapter will give readers an understanding of the existing learning environments in Jammu, India.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/812bd33d0339b95ee2c609d9ebfdb29c3bbd0c16",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4251612036",
+   "doi": "https://doi.org/10.4324/9780203975565",
+   "title": "Do You Know What You Look Like?",
+   "year": 1993,
+   "cited_by": 9,
+   "authors": [
+    "Jack Levy"
+   ],
+   "venue": "Routledge eBooks",
+   "type": "book",
+   "abstract": "Much of the work in this book has originated from an international project called \"Education for Teachers\". Educational researchers from Holland, USA, Australia and Israel look at an important element of teacher behaviour - that is the interpersonal actions which create and maintain a positive classroom atmosphere. The book uses systems theory and family therapy to analyze what happens in classrooms, looking at classes as \"big families\". It provides a simple way to collect feedback from participants in communication in education (students, teachers, principles, student-teacher supervisors). Thus for example, differences between students' perceptions and the teachers self-perception of the teacher communication style are are formed. This feedback can be used to improve teaching. The book reviews research on communication styles of teachers in secondary education with the help of the questionnaire on teacher interaction and includes implications for teacher programs.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/09a81483437fd299dc4ff88b5a6c82e9cff0c0e5",
+   "tldr": null,
+   "influential": 33,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4410185692",
+   "doi": "https://doi.org/10.3389/feduc.2025.1576918",
+   "title": "Professional competencies, motivation, cognitive abilities and personality in pre-service teachers",
+   "year": 2025,
+   "cited_by": 8,
+   "authors": [
+    "Eva Ballová Mikušková",
+    "Marcela Verešová",
+    "Viktor Gatial",
+    "Radim Badošek",
+    "Tereza Kimplová"
+   ],
+   "venue": "Frontiers in Education",
+   "type": "article",
+   "abstract": "The main aim of the study was twofold: to measure the personality traits, motivation to study, cognitive abilities and professional competencies of pre-service teachers from the Czech Republic and Slovakia and to examine their mutual relationships. A total of 515 pre-service teachers (194 Czechs, 321 Slovaks) aged 17–37 (M = 20.40; SD = 1.74; 21% men) filled out the Executive Skills Questionnaire-Revised, the Questionnaire on Teacher Interaction – Self-assessment, the Cognitive Reflection Test, the Didactic Competencies Questionnaire, the Scientific Reasoning Scale, the Slovak Teaching Style Questionnaire, the Scale of Motivation for Choosing Teaching Profession and the Big Five Inventory. Significant differences between Slovak and Czech pre-service teachers were identified in their motivation for choosing the teaching profession, cognitive abilities and executive functions and personality traits. Personality traits (agreeableness, negative emotionality and open-mindedness) and motivation for choosing the teaching profession (prosocial behavior, interest) were factors more strongly associated with professional competencies than country.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bc06015535475046052049fe1a312f73fb6f15cf",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2025.1576918/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4200427897",
+   "doi": "https://doi.org/10.1177/00332941211061078",
+   "title": "Examination of Student–Teacher Interpersonal Relationships Circumplex Model in the Greek Educational Context",
+   "year": 2021,
+   "cited_by": 8,
+   "authors": [
+    "Nikolaos Tsigilis",
+    "Efthimia Karamane",
+    "Athanasios Gregoriadis"
+   ],
+   "venue": "Psychological Reports",
+   "type": "article",
+   "abstract": "Student-teacher interpersonal relationships contribute significantly to the academic trajectory and achievement of children and adolescents. The Questionnaire on Teacher Interaction (QTI) is one of the most widely applied measures for assessing students' perceptions about the teachers' interpersonal behaviour. QTI comprises eight subscales that are assumed to follow a circumplex model. Prior studies on QTI's psychometric properties are inconclusive and report mixed findings. The purpose of this study was to examine the applicability of QTI in the Greek cultural context, by testing its circumplex structure and levels of reliability. QTI was administered to 1669 secondary education students, from 85 different classrooms. A cross-validation approach and a variety of statistical techniques were employed. Subscales' internal consistency and their ability to discriminate among classes were satisfactory. Exploratory statistical techniques provided initial support of the circular pattern. Application of a specifically designed package for testing the circumplex structure of an instrument, showed that a model in which the eight QTI subscales are placed on the circumference of a circle with equal distances form the centre was tenable. However, the assumption of equal distances was not confirmed. Deviation from the theoretical position of the subscales was mainly due to students' difficulty to discriminate teachers' proximity behaviour, a finding reported in various studies and across different cultural contexts. Suggestions for improving the psychometric properties of the QTI are discussed.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f0543cc8dca36a10ea37932ea9f388be8b5d5fae",
+   "tldr": "Application of a specifically designed package for testing the circumplex structure of an instrument showed that a model in which the eight QTI subscales are placed on the circumference of a circle with equal distances form the centre was tenable, however, the assumption of equal distances was not confirmed.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2184741773",
+   "doi": null,
+   "title": "A study of students' perceptions of science classroom learning environment and teacher-student interaction in Jammu : A cultural perspective.",
+   "year": 2004,
+   "cited_by": 8,
+   "authors": [
+    "Rekha Bhan Koul",
+    "Darrell L. Fisher"
+   ],
+   "venue": null,
+   "type": "article",
+   "abstract": "This paper is a part of a larger study to investigate student-teacher interactions and science classroom learning environments in Jammu, India The present study reports on the research findings on associations between students cultural background and their perceptions of their teacher interaction and classroom learning environment, as measured by a standardised test. A sample of 1,021 students from 31 classes in seven co-educational private schools completed a survey including the Questionnaire on Teacher Interaction (QTI), What is Happening in This Class (WIHIC) and a question relating to the cultural background. Statistical analysis shows that the Kashmiri group of students perceived their classrooms and teacher interaction more positively than those from the other cultural groups identified in the study.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2736616168",
+   "doi": null,
+   "title": "Perceptions of interpersonal teacher behaviour in secondary science classrooms: A cross-national story",
+   "year": 1996,
+   "cited_by": 6,
+   "authors": [
+    "Darrell L. Fisher",
+    "Swee Chiew Goh",
+    "Angela F. L. Wong",
+    "Tony Rickards"
+   ],
+   "venue": "NIE Digital Repository (National Institute of Education, Nanyang Technological University)",
+   "type": "conference-paper",
+   "abstract": "This paper examines an important aspect of classroom learning environment: student teacher relationships. Information was obtained through the use of the 48-item version of the Questionnaire on Teacher Interaction (QTI). Twenty secondary science classes in each of Singapore and Australia provided the sample of teachers and students. Students responded to the QTI indicating their perceptions of their science teachers' interpersonal behaviours while their teachers responded to two versions of the QTI. The teachers provided their perceptions of their own personal behaviour with their students and their perceptions of an ideal science teacher. Validation data is provided on the use of the QTI in the two countries. Comparisons are made between the students' and teachers' perceptions in each country and the science classrooms of the two countries are compared.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2551021173",
+   "doi": null,
+   "title": "Student outcomes, learning environment, logical thinking and motivation among computing students in an Indonesian university.",
+   "year": 2001,
+   "cited_by": 5,
+   "authors": [
+    "Widia Soerjaningsih"
+   ],
+   "venue": "eSpace (Curtin University)",
+   "type": "dissertation",
+   "abstract": "This study involved examining differences and similarities between the learning environment perceptions of students attending the Computer Science department and the Management department at an information technology university in Jakarta, Indonesia. In doing so, the study investigated which types of learning environments were most likely to strengthen student outcomes in computer-related courses and identify ways in which the university could enhance the teaching and learning process. The study examined whether relationships exist between students' cognitive and affective outcomes and four productivity factors: the learning environment; the quality of teacher-student interactions; students' aptitude; and students' motivation to select their chosen subject. To measure the four productivity factors, 422 students from 12 classes were asked to respond to four questionnaires that were modified to suit tertiary-level computing students: (1) the What is Happening in this Class? questionnaire (WIHIC) to measure students' perceptions of the learning environment, (2) the Questionnaire on Teacher Interaction (QTI) to measure students' perceptions of the student-teacher interaction; (3) the Test of Logical Thinking (TOLT) to measure the students' aptitude; and (4) a scale that was developed to measure students' motivation towards their course. To measure students' cognitive outcomes, information was retrieved from the university database and, to measure students' attitudes towards their computer-related subjects, four modified scales from the Test of Science Related Attitudes (TOSRA) were used. Each of the instruments was found to be valid and reliable in the Indonesian language for use at the university level in terms of factor structure, internal consistency reliability, and ability to differentiate between the perceptions of students in different classrooms. These instruments provide a, means by which lecturers can monitor their classroom environments, their lecturer interaction behaviour and their students' logical thinking, motivation and attitudes. Generally, it was found that computer science students perceived the classroom environments more favourably than management students. These findings related to departmental differences at the university level provide insights into how students from different departments perceive the learning environment. Also, the study pointed to departmental differences in students' logical thinking which could influence the types ",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2804624383",
+   "doi": null,
+   "title": "Enhancing teachers' understanding of their interpersonal behaviour in the classroom: An action learning project",
+   "year": 2014,
+   "cited_by": 4,
+   "authors": [
+    "Atara Sivan",
+    "Dennis W. K. Chan"
+   ],
+   "venue": "HKBU Institutional Repository (Hong Kong Baptist University)",
+   "type": "article",
+   "abstract": "Interpersonal teacher behaviour is as an important aspect of classroom environment which is conducive to student learning. This paper reports on a project aiming at enhancing teachers' interpersonal behaviour in the classroom by arousing their awareness of their interaction with students. Twenty-one Hong Kong secondary school teachers and their students participated in two cycles of action learning involving the completion of Questionnaire on Teacher Interaction (QTI) and teachers' refection on the data with the investigators serving as 'critical friend'. Results indicated that teachers were perceived as exhibiting more leadership, friendliness and understanding than uncertain, dissatisfied and admonishing behaviour. Some changes in teachers' interpersonal behaviour were identified between the two cycles, with teachers' consciously making changes in their interactions with their students. Teachers' feedback on the project showed its contribution to their understanding of interpersonal teacher behaviour and awareness of its possible impact on student learning.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W108224600",
+   "doi": null,
+   "title": "The Characteristics of Better Primary Science Teachers.",
+   "year": 2003,
+   "cited_by": 3,
+   "authors": [
+    "Darrell L. Fisher",
+    "Bruce G. Waldrip",
+    "Dan Chuarch"
+   ],
+   "venue": null,
+   "type": "conference-paper",
+   "abstract": "Uses the Questionnaire on Teacher Interaction (QTI) to identify and describe better primary science teachers. With a sample of 753 science students, the reliability of the QTI scales ranged from 0.61 to 0.85. The better teachers were identified as those whose students' perceptions were more than one standard deviation above the mean on the scales of Leadership, Helping/Friendly, and Understanding and more than one standard deviation below the mean on the Dissatisfied and Admonishing scales. The construct validity of the QTI was confirmed through interviews with students and these views are reported in the paper. (Author) Reproductions supplied by EDRS are the best that can be made from the original document. The characteristics of better primary science teachers Darrell L Fisher' Bruce G Waldrip2 Dan Chuarchl 'Curtin University of Technology, Perth, WA, Australia 2The University of Southern Queensland, Toowoomba, Qld, Australia PERMISSION TO REPRODUCE AND DISSEMINATE THIS MATERIAL HAS BEEN GRANTED BY TO THE EDUCATIONAL RESOURCES INFORMATION CENTER (ERIC) 1 Email: waldrip@usq.edu.au d.fisher@smec.curtin.edu.au dchurach@parkercentre.crc.org.au U.S. DEPARTMENT OF EDUCATION Office of Educational Research and Improvement EDUCATIONAL RESOURCES INFORMATION CENTER (ERIC) This document has been reproduced as 'ved from the person or organization originating it. Minor changes have been made to improve reproduction quality. Points of view or opinions stated in this document do not necessarily represent official OERI position or policy. Paper presented at the annual meeting of the National Association for Research in Science Teaching, Philadelphia, March 23-26, 2003. BEST COPY AVALABLE 2 QTI & Better Primary Teaching 20 June 2003 IDENTIFYING BETTER PRIMARY SCIENCE TEACHERS USING STUDENT-TEACHER INTERACTIONS ABSTRACT. The purpose of the study described in this paper was to use the Questionnaire on Teacher Interaction (QTI) to identify and describe better primary science teachers. With a sample of 753 science students, the reliability of the QTI scales ranged from 0.61 to 0.85. The better teachers were identified as those whose students' perceptions were more than one standard deviation above the mean on the scales of Leadership, Helping/Friendly, and Understanding and more than one standard deviation below the mean on the Dissatisfied and Admonishing scales. The construct validity of the QTI to identify these better priamry science teachers was confirmed through intervi",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4382449845",
+   "doi": "https://doi.org/10.1007/978-3-031-31678-4_12",
+   "title": "An Assessment of the Learning Environment and Teacher Interpersonal Behaviour at the Teacher Education Level",
+   "year": 2023,
+   "cited_by": 2,
+   "authors": [
+    "Adit Gupta",
+    "Priya R Sharma"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book-chapter",
+   "abstract": "The Indian teacher education scenario has undergone numerous changes in the last few years especially with the shift to the two-year teacher preparation programmes. As a result of this change, both the teacher educators and the student teachers had to adapt to the modified curriculum, teaching methodologies and assessment process. This paper focuses on assessing student teachers’ perceptions about their classroom learning environments and teacher interpersonal behaviour. The study utilises the modified version of the What Is Happening In This Classroom (WIHIC) questionnaire and the Questionnaire on Teacher Interaction (QTI). The data was collected from 150 student teachers from a teacher education college studying in the third and fourth semester of the two-year B.Ed./B.Ed. Special Education programme. The results show that student teachers positively perceived their classroom learning environments. They expressed a lot of student cohesiveness, teacher support for the students, task orientation and involvement of students in the classroom activities. Students perceived an environment that promotes innovation, equity and a high level of cooperation. Results for teacher interpersonal behaviour show that student teachers perceived their teacher educators as good leaders who understand their needs. They are helpful and friendly and provided ample opportunities for students to express themselves freely. They also give responsibility to accomplish different tasks. The negative aspects of teacher interpersonal behaviour like uncertainty, admonishing and dissatisfied behaviour were given a low rating by the student teachers. They, however, felt that the teacher educators were strict in the class. Data analysis reveals that no significant associations exist between academic achievement and classroom learning environments and teacher interpersonal behaviour. Results also show that there were no significant gender differences in the learning environments. However, there were significant gender differences in the teacher interpersonal behaviour in favour of female student teachers. Also, no semester and programme based differences in the classroom learning environments and teacher interpersonal behaviour exist at the teacher education level.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/520cc50ac3c7e6ddcd9bd4217a2a17a25f65de88",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/978-3-031-31678-4_12.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2464556652",
+   "doi": null,
+   "title": "Associations between student levels of achievement and perceptions of teacher-student interactions",
+   "year": 2013,
+   "cited_by": 2,
+   "authors": [
+    "Lynley Ann Schofield"
+   ],
+   "venue": "eSpace (Curtin University)",
+   "type": "dissertation",
+   "abstract": "This thesis reports on a research study of the associations between the interpersonal interactions students have with their teachers and shifts in cognitive achievement. Effect sizes were calculated to determine the shifts students had in cognitive achievement and these were compared to the perceptions of the teacher student interactions that were gathered using the Questionnaire on Teacher Interaction (QTI). This was one of the first times that the QTI was used in a New Zealand Primary School. The 48-item QTI was used and shown to be both valid and reliable within the New Zealand Primary School context. The study found that there was a correlation between the interpersonal interactions and cognitive achievement of students. Students generally had better achievement shifts with teachers that matched the Tolerant/Authoritative typology and lower shifts with teachers who matched the Directive typology. The study also confirmed that there is variance of teachers within schools. It is this variance that needs addressing and the tools used in this research enable teachers and educators to make decisions about what is working within a classroom and what is not. This leads to opportunities for the professional development of teachers, which will in turn improve both the learning environment and cognitive achievement of the students. Teaching and learning are complex and determining what and where to improve can only happen effectively when you have evidence of what is occurring. The tools used in this study provide that evidence, and when you have the evidence, you have the ability to make powerful changes in the lives of students.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W1496281806",
+   "doi": null,
+   "title": "Teacher-Student Interactions and Teacher Competence in Primary Science",
+   "year": 2001,
+   "cited_by": 2,
+   "authors": [
+    "Darlene Fisher",
+    "Bruce G. Waldrip"
+   ],
+   "venue": "Academic exchange quarterly",
+   "type": "article",
+   "abstract": "The purpose of this study was to develop and validate an instrument to assess teacher-student interactions in the primary science classroom and to use it to examine associations between these interactions and teachers' perceived competence to teach primary science and explain science words. The measure of teacher-student interactions, the Questionnaire on Teacher Interaction (QTI), was used for the first time in a large number of primary classrooms in Australia. The model on which the QTI is based maps interpersonal behavior on an influence dimension and a proximity dimension. The questionnaire was administered in 121 Australian primary classrooms. Using a sample of 2,371 primary science students, the reliability of the QTI scales ranged from 0.62 to 0.83 and showed acceptable discrimination between the scales. Significant correlations existed between QTI scales and teachers' use of student outcome statements and students' attitudes. Introduction An Australian government-funded inquiry, the Discipline Review of Teacher Education in Mathematics and Science (1989), commonly known as the Speedy report, stated that science teaching in primary schools was in a state of crisis. The report noted that primary science was more honored in its breach than by its presence. While a number of primary teachers implement a highly effective science program in their schools, the majority appear to avoid or minimize the amount or type of science teaching that they undertake. A report of the National Board of Employment, Education and Training, Five to fifteen--Reviewing the compulsory years of schooling (1993) noted that science teaching is not receiving the importance that it warrants because primary teachers lack competence in teaching science. Many primary teachers view the preparation and teaching of science as being too difficult and too demanding (Goodrum, Cousins & Kinnear, 1992). However, a recent study, Matching Science and Technology to Future Needs: 2010 (Australian Science, Technology and Engineering Council, 1996) has identified the need to increase science literacy within the Australian community. It is during the primary school experience that many students begin to form ideas and attitudes towards science. Hence it is important to examine the effect that student-teacher interactions and teachers' self-perceived competence has on students' attitudes. A recent study, Foundations for Australia's Future--Science and Technology in Primary Schools (Stocker, 1997, p",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2114637160",
+   "doi": null,
+   "title": "Teachers' Self-Perceptions of Their Role as Generalist: A Study of the Interpersonal Skills Necessary For Effective Leadership and Counseling",
+   "year": 1999,
+   "cited_by": 2,
+   "authors": [
+    "Jr. Horace L. Falls"
+   ],
+   "venue": "VTechWorks (Virginia Tech)",
+   "type": "dissertation",
+   "abstract": "This study was designed to examine the various duties and roles teachers are called upon to play, and the potential effect of the teachers' behaviors on the relationships they establish with their students. It was thought that by examining teacher behaviors, a road map could be created for maximizing the productive relationships that could be used by all teachers. The focus of this road map was based on the notion of teacher as \"generalist,\" a term which denotes the multiple roles teachers play as a natural consequence of their vocation. The primary teaching roles considered in the study were leadership, and counseling. The Questionnaire on Teacher Interaction (QTI) was used to ascertain the teachers' opinion of their own interpersonal skills as determined by the Model of Interpersonal Teacher Behavior. This was achieved by having the teachers complete the 64-item questionnaire about how they perceived themselves as teachers. Secondly, the teachers were asked to give written responses to a case method narrative that depicts a problem classroom scenario wherein the teacher abandons her unruly classroom. Then, three evaluators with expertise in pedagogy, leadership, and counseling, (respectively) were asked to complete a QTI for each teacher's responses to the case method narrative. The evaluators were instructed to base their responses on their own particular area of expertise, either, pedagogy, leadership, or counseling. The QTI profiles produced by this process served as the basis for the conversations held individually with the teachers in Interview Two. The profiles also served as a tool that allowed the teachers to be grouped with other teachers having similar behavioral characteristics. Three focus groups were also created based on the teachers' QTI self-reports. Most of the teachers rated themselves highly in the areas of leadership and the counseling-type behaviors: helping & friendly, and understanding. They also agreed that leadership and counseling were necessary duties for a teacher. Thus, the importance of leadership and counseling as they apply to the performance requirements of a teacher was established. This fact was reiterated in all of the interviews and in each of the focus groups, as well as, in the review of the literature. The crucial dilemma arose from the fact that the teachers stated in the various methods of data collection that they were leaders and counselors. Further, the literature noted that the \"best\" teachers are generalist ",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4392469873",
+   "doi": "https://doi.org/10.53349/resource.2024.is1.a1260",
+   "title": "Teacher Interaction from the Perspective of University Students",
+   "year": 2024,
+   "cited_by": 1,
+   "authors": [
+    "László Dávid Szabó",
+    "Kinga Horváth"
+   ],
+   "venue": "R&E-SOURCE",
+   "type": "article",
+   "abstract": "From our previous research conducted among teacher candidates, we could conclude that attitude plays a prominent role in the student's relationship with the subject, to which the teacher's interpersonal behaviour contributes greatly. For this reason, our goal is to examine the characteristics of the teacher's interpersonal behaviour from the teacher's and student's perspectives. Our research aimed to determine the teacher's interaction style from the students' perspective using the QTI measurement tool (Questionnaire on Teacher Interaction). The research aimed to assess how students see the teacher's classroom activities. In our research, we used the QTI questionnaire revised by Wubbels among university students majoring in English. The questionnaire contained 48 items. With the help of our survey, we want to examine what the teacher's interaction activity is like according to themself, according to the students, and whether there is a difference between the teacher's point of view and that of the students. The QTI measurement tool can serve as a valuable source of information for teachers in comparing their self-assessment with the student's view, which can obviously enhance their professional development.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6ac7c66ff430525a1c6d6d27703a799d5f9115ad",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://journal.ph-noe.ac.at/index.php/resource/article/download/1260/1247"
+  },
+  {
+   "openalex": "https://openalex.org/W2994386476",
+   "doi": "https://doi.org/10.30479/jmrels.2019.11122.1390",
+   "title": "Student Teachers’ and Educators’ Perceptions of Educator Interpersonal Behavior at Teacher Education University in Iran",
+   "year": 2019,
+   "cited_by": 1,
+   "authors": [
+    "Abolfazl Khodamoradi",
+    "Mojtaba Maghsoudi",
+    "Seyed Hassan Talebi"
+   ],
+   "venue": "Journal of Modern Research in English Language Studies",
+   "type": "article",
+   "abstract": "Classroom is an environment where teachers and students as inhabitants of different worlds are supposed to experience some sort of daily give-and-take. Such inherent discrepancies between these two groups of interlocutors might be among the untouched areas of research. Therefore, this study aimed to explore the cords and discords between first-year student teachers’ and their educators’ perceptions of educator interpersonal behavior. The sample of the study included 4 EFL educators and 102 student teachers majoring in TEFL at two branches of Iranian Teacher Education University. Data were collected with the Australian version of the Questionnaire on Teacher Interaction (QTI) that was validated and modified into four formats for measuring the participants’ perceptions of the actual educators and an ideal educator interpersonal behavior. The results indicated that although both groups perceived an ideal educator interpersonal behavior in the same way, the educators generally overestimated their cooperative behaviors (Leadership and Students responsibility) but underestimate their oppositional ones (Uncertain) in comparison to what their student teachers perceived. The results also indicated that male and female student teachers perceived some cooperative behaviors in the educators from the opposite gender more significantly. Based on the findings, it can be concluded that there are some perceptual mismatches between student teachers’ and educators’ perceptions of actual educator interpersonal behavior. Therefore, the findings imply that educators should take some measures to locate these perceptual mismatches and eliminate them gradually.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/de2afe2321c31cadbbb5f5214517ad20833e98ff",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W7242615952",
+   "doi": "https://doi.org/10.56975/ijrar.v13i4.343171",
+   "title": "Relationship between Theory of Mind and Classroom Interaction Behaviour among Teacher Educators in Karur District",
+   "year": 2026,
+   "cited_by": 0,
+   "authors": [
+    "M. GANESAMOORTHY",
+    "V. VIJAYAKUMAR"
+   ],
+   "venue": "INTERNATIONAL JOURNAL OF RESEARCH AND ANALYTICAL REVIEWS",
+   "type": "article",
+   "abstract": "Theory of Mind (ToM) is a crucial socio-cognitive skill that helps individuals understand the thoughts, beliefs, emotions, and intentions of others. In teacher education, this skill can impact effective classroom interaction and professional practices. This case study investigated the relationship between Theory of Mind and classroom interaction behavior among teacher educators in the Karur district of Tamil Nadu. A Descriptive Correlational Research Design was utilized, and 100 teacher educators were selected through Stratified Random Sampling. Theory of Mind was assessed using the Reading the Mind in the Eyes Test (RMET), while classroom interaction behavior was measured using the Questionnaire on Teacher Interaction (QTI). The collected data were analyzed using descriptive statistics, Pearson's Product-Moment Correlation, and Independent-Samples t-Test. The findings of the study revealed a weak negative correlation between Theory of Mind and classroom interaction behavior, which was not statistically significant. Furthermore, no significant differences were found in either variable based on gender or habitat (rural/urban). This study contributes to understanding the importance of social cognition in teacher education. Additionally, it highlights that classroom interaction does not rely solely on Theory of Mind, but is rather influenced by a variety of pedagogical and contextual factors.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bd1b284a6706ff3b7e2d3ec49b039d0cf8343294",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.ijrar.org/download1.php?file=IJRAR26D1903.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4416904114",
+   "doi": "https://doi.org/10.59075/rjs.v3i4.269",
+   "title": "Gratitude, Student-Teacher Interaction and Academic Motivation in Undergraduate University Students",
+   "year": 2025,
+   "cited_by": 0,
+   "authors": [
+    "Ayesha Aftab",
+    "Muhammad Sohaib Aslam",
+    "Fiza Rehan",
+    "Fatima Noor",
+    "Abdul Hadi",
+    "Talia Qureshi"
+   ],
+   "venue": "Research Journal of Psychology",
+   "type": "article",
+   "abstract": "The present study examined the relationship among gratitude, student–teacher interaction, and academic motivation in undergraduate students at a private university in Lahore, Pakistan. Using a quantitative correlational research design, data were collected from 202 students through standardized instruments: the Gratitude Resentment and Appreciation Test (GRAT-16), Questionnaire on Teacher Interaction (QTI-48), and Academic Motivation Scale (AMS-28). Findings revealed that gratitude was positively associated with academic motivation and negatively associated with amotivation, with Simple Appreciation (SA) emerging as a significant predictor of motivation. Positive student–teacher interactions, particularly leadership and understanding behaviors, significantly predicted higher academic motivation, whereas negative teacher behaviors such as strictness and admonishing predicted greater amotivation. Regression analyses further showed that Appreciation for Others (AO) positively influenced perceptions of positive teacher interactions, while Lack of Sense of Deprivation (LSOD) had a negative effect. Gender differences were observed, with females reporting higher intrinsic motivation and gratitude levels. Overall, the results highlight the importance of emotional and relational factors in shaping students’ academic motivation. The study suggests that integrating gratitude-based practices and fostering supportive teacher–student relationships may enhance motivation, reduce disengagement, and contribute to improved academic outcomes in Pakistani higher education settings.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3b039398bac6936318a60de1a38c910dccefbb97",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.59075/rjs.v3i4.269"
+  },
+  {
+   "openalex": "https://openalex.org/W4416895543",
+   "doi": "https://doi.org/10.4324/9781003563464-4",
+   "title": "Gaining Insight into Behaviour, Interactions, and Relationships",
+   "year": 2025,
+   "cited_by": 0,
+   "authors": [
+    "Theo Wubbels",
+    "Perry J. Den Brok",
+    "Luce C. A. Claessens",
+    "Tim Mainhard",
+    "Jan van Tartwijk"
+   ],
+   "venue": "Routledge eBooks",
+   "type": "book-chapter",
+   "abstract": "For teachers, it is crucial to carefully assess whether what they intended to convey in the classroom is actually perceived by students in that way. This chapter discusses how you can investigate the state of your behaviour, interactions, and relationships with students in the classroom. First it is explained how you can observe teacher and student behaviours and interactions with the help of four simple scales representing the degree of Agency and Communion in the behaviours (two scales each). Then the chapter moves to mapping perceptions of students and teachers of teacher-student relationships and teacher-class relationships with the Questionnaire on Teacher Interaction (QTI), which is based on the Interpersonal Circle. Notably, this questionnaire is available in over 40 languages. The results provide (prospective) teachers with feedback on the interpersonal climate in their classrooms in terms of questions, sectors and dimensions scores, and graphic profiles. The chapter discusses how this questionnaire was developed, what it measures, what results look like, the extent to which the results are reliable, and the differences between teacher self-perceptions and students’ perceptions of the interpersonal climate.",
+   "groups": [
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4409414855",
+   "doi": "https://doi.org/10.59324/ejceel.2025.3(2).14",
+   "title": "Comparison of the Opinions of High School Students, Teachers, Parents and Pedagogue Students on Ideal Teacher Interaction",
+   "year": 2025,
+   "cited_by": 0,
+   "authors": [
+    "Dávid Szabó L.",
+    "Kinga Horváth"
+   ],
+   "venue": "European Journal of Contemporary Education and E-Learning",
+   "type": "article",
+   "abstract": "Based on Leary’s interpersonal model (Interpersonal Circumplex), Wubbels elaborated the scheme of interpersonal behaviour that was completed by questionnaires (Questionnaire on Teacher Interaction (QTI)). In this study, we compare the results of our previous research regarding the ideal teacher interaction. We would like to highlight the significant differences between the opinions of parents, teachers, high school students, and pedagogue students. Teacher interaction in the classroom is extremely important because quality teacher-student classroom interaction is crucial in promoting student learning, and research using the QTI measurement tool in the classroom environment has contributed significantly to the understanding of the complex interactions of teaching.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a0dd23cd52836d673f144fd0a2e9d36a5c79f1d1",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://ejceel.com/index.php/journal/article/download/195/149"
+  },
+  {
+   "openalex": "https://openalex.org/W4221128599",
+   "doi": "https://doi.org/10.21125/inted.2022.0654",
+   "title": "EXECUTIVE FUNCTIONS AND INTERACTION STYLE OF IN-SERVICE TEACHERS (PILOT STUDY)",
+   "year": 2022,
+   "cited_by": 0,
+   "authors": [
+    "Eva Ballová Mikušková"
+   ],
+   "venue": "INTED proceedings",
+   "type": "conference-paper",
+   "abstract": "The main aim of the study was to examine the executive functions and interaction style of in-service teachers in Slovakia. A total of 114 in-service teachers aged 23 – 63 (M = 43.11; SD = 8.91) and practice from 0 to 40 years (M = 17.65; SD = 9.49) participated in the study. Executive skills (plan management, time management, organization, emotional regulation, and behavioural regulation) were measured by The Executive Skills Questionnaire-Revised (Strait et al., 2020). Preferred interaction style (leadership, helpful, understanding, student-teacher responsibility, uncertain, dissatisfied, objecting, and strict) was measured by a revised self-reported version of Questionnaire on Teacher Interaction (Wubbels & Levy, 2005). The most strongly developed executive functions were plan management and organization. The most preferred interaction styles were helpful, understanding, student-teacher responsibility and leadership. There was no correlation between behavioural regulation and executive skills, nor between strict interaction style and executive skills. Other executive skills correlated positively with interaction style leadership and helpful (r = .214 – .476) and negatively with understanding interaction style (r = .299 – .447). Plan management, organization and emotional regulation skills were negatively associated with dissatisfied (r = .282 – .318) and objecting (r = .250 – .418) interaction style. Finally, understanding interaction styles related positively to plan management (r = .200) and emotional regulation (r = .298), and student-teacher responsibility related to time management (r = .204). The connection of weak executive skills and dissatisfied and objecting interaction styles should be an incentive to support executive skills development already during pre-graduate training of teachers.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e6dacb7adf092f6c07424944a9fc166a8c873c64",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  }
+ ]
+}

@@ -86,6 +86,7 @@ def load_pool():
 
 
 POOL = load_pool()
+DOMS_TRACK_NAME = {t["id"]: t["name"] for t in json.loads((D / "domains.json").read_text())["tracks"]}
 # Broken DOI landing pages: send readers to a working link instead (data/link_overrides.json)
 for _wid, _url in json.loads((D / "link_overrides.json").read_text()).items():
     if _wid.startswith("W"):
@@ -114,7 +115,7 @@ def load_measures():
         m["_raw"], m["_query"] = json.loads(rf.read_text()), s["q"]
         measures.append(m)
     order = {c: i for i, c in enumerate(CATEGORIES)}
-    measures.sort(key=lambda m: (order[m["category"]], m["name"].lower()))
+    measures.sort(key=lambda m: (order[m["category"]], m["subject"] == "Mathematics", m["name"].lower()))
     return measures
 
 
@@ -316,7 +317,8 @@ def build_track(t, by_id, writeups):
 
 def measured_table(items, by_id, how_label, depth=1):
     rows = []
-    for x in items:
+    # catalog tools first, then instruments not in the catalog (stable within each group)
+    for x in sorted(items, key=lambda x: not (x.get("tool") and x["tool"] in by_id)):
         if x.get("tool") and x["tool"] in by_id:
             m = by_id[x["tool"]]
             name, cls = mchip(m, depth), "r-math" if is_math(m) else "r-gen"
@@ -353,7 +355,7 @@ def build_domain(d, w, by_id):
     else:
         tools = " ".join(mchip(by_id[i], 1) for i in d["tools"] if i in by_id)
         main = f"""<p class="muted">The research write-up for this domain is being prepared.</p><p>Tools mapped to this domain: {tools}</p></div>{aside}</div>"""
-    body = f"""<p class="crumbs"><a href="../{TRACK_PAGE[t]}">{e(TRACK_LABEL[t])} domains</a></p>
+    body = f"""<p class="crumbs"><a href="../{TRACK_PAGE[t]}">{e(DOMS_TRACK_NAME[t])}</a></p>
 <header class="m-head"><div class="badges"><span class="badge {'subj-math' if t == 'math' else 'subj-gen'}">{'Mathematics domain' if t == 'math' else 'General domain'}</span></div><h1>{e(d['name'])}</h1></header>
 <p class="lede">{e(d['def'])}</p>{cp}
 <div class="two"><div>{main}
@@ -393,7 +395,7 @@ def build_catalog(ms):
 {''.join(f'<p>{e(p)}</p>' for p in SITE['intro'])}
 <form class="filters" onsubmit="return false">
 {chips('category', 'Type', [tag(c) for c in cats], {tag(c): c for c in cats})}
-{chips('subject', 'Subject', [tag(s) for s in sorted({m['subject'] for m in ms})], {tag(s): s for s in {m['subject'] for m in ms}})}
+{chips('subject', 'Subject', [tag(s) for s in sorted({m['subject'] for m in ms}, key=lambda s: (s == 'Mathematics', s))], {tag(s): s for s in {m['subject'] for m in ms}})}
 {chips('pst', 'Pre-service evidence', [tag(p) for p in PST], {tag(p): p for p in PST})}
 {chips('domain', 'Practice domain', gdom, names)}
 {chips('domain', 'Mathematics domain', mdom, names)}

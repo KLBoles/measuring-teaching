@@ -1,0 +1,88 @@
+{
+  "id": "farrop",
+  "name": "Formative assessment observation protocols (FARROP, AssessToday, HI-CAP)",
+  "short": "FA observation protocols",
+  "kind": "measure",
+  "category": "Observation protocol",
+  "subject": "Content-general",
+  "grades": "K–12 (studies in elementary, middle and high school)",
+  "developer": "Various. FARROP (Formative Assessment Rubrics, Reflection and Observation Protocol): E. Caroline Wylie, Christine Lyon and colleagues; AssessToday: Layne Heitz, Colleen Eddy and colleagues; HI-CAP: Christine Lyon and colleagues",
+  "summary": "This entry covers a small family of observation protocols that focus on formative assessment in the classroom: sharing learning goals, questioning to elicit evidence, feedback, student self-assessment and adjusting instruction. The harvest supports a family entry better than FARROP alone, because the few validation studies are spread across FARROP, AssessToday and HI-CAP. General observation tools capture formative assessment only partly, which is the rationale for these protocols. They are used for research, professional reflection and feedback to teachers, in mathematics, science and English language arts classrooms.",
+  "dimensions": [],
+  "format": "Trained observers rate a single lesson on several formative-assessment dimensions. AssessToday, for example, rates seven dimensions (learning target, question quality, nature of questioning, self-evaluation, observation of student affect, instructional adjustment and evidence of learning) at four proficiency levels (W2614027574). FARROP pairs rubrics with teacher reflection as well as observation (W4390541644). HI-CAP was scored by pairs of independent observers in its validation (W3034015598).",
+  "practice_domains": [
+    "Formative assessment & feedback",
+    "Eliciting & interpreting student thinking",
+    "Student sense-making & agency"
+  ],
+  "tq_layer": [
+    "Enacted instructional practice",
+    "Classroom interactions & climate"
+  ],
+  "pbte_uses": [
+    "Decomposition (naming components of practice)",
+    "Field observation (practicum/student teaching)",
+    "Feedback & coaching",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Little PST evidence found",
+  "preservice_notes": "None of the named protocols has a harvested study with pre-service teachers. The closest evidence is a design case in an undergraduate classroom-assessment course, where 53 pre-service teachers used a scaffolded formative-assessment observation protocol with 360-degree classroom video (W7151746763). An earlier project report mentions benchmarking assessment-for-learning practices with preservice teachers and comparing existing observation protocols (W2217825985). Teacher educators could use these rubrics as a shared language for candidates' observations and supervisors' feedback, but would need to gather their own evidence.",
+  "evidence_notes": "For AssessToday, content validity rested on a literature review, expert feedback and 98 observations; Cohen's kappa for observer pairs ranged from .62 to 1.00 (average about .75), and factor analysis supported the intended dimensions in middle and high school mathematics and science (W1119391761, W2614027574). The HI-CAP validity argument found modest evidence for its scoring inference across 65 ninth-grade ELA and mathematics lessons (W3034015598). A special issue introduction sets out why formative assessment needs dedicated protocols and compares approaches (W3035371957), and a biology study found that COPUS instructional styles did not differ in formative-assessment behaviours, underlining that general tools may miss them (W3153569156). FARROP itself appears in the harvest mainly as a qualitative lens (W4390541644).",
+  "access": "Varies/unclear",
+  "access_note": "Protocols are described in journal articles and reports; check with the developers for the full rubrics and training materials.",
+  "considerations": [
+    "Use these when formative assessment is the focus; broad protocols may not separate it from general student-centredness (W3153569156).",
+    "Most rate one lesson. Formative assessment may not show in every lesson, so plan several observations before judging a candidate.",
+    "Rater agreement was acceptable for AssessToday after training (W1119391761), but HI-CAP's evidence was modest (W3034015598). Train and calibrate supervisors before using scores.",
+    "Validation studies come from mathematics, science and English language arts, mostly in secondary grades. Check fit for other subjects and for elementary classrooms.",
+    "Recorded or 360-degree video can let candidates practice observing formative assessment before field placements (W7151746763)."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W3035371957",
+      "why": "Special-issue introduction: rationale for and comparison of formative-assessment observation protocols"
+    },
+    {
+      "openalex": "https://openalex.org/W3034015598",
+      "why": "HI-CAP protocol: validity argument and scoring inference in ELA and mathematics lessons"
+    },
+    {
+      "openalex": "https://openalex.org/W2614027574",
+      "why": "AssessToday protocol: construct validity in middle and secondary mathematics"
+    },
+    {
+      "openalex": "https://openalex.org/W1119391761",
+      "why": "AssessToday validation in mathematics and science: content validity, kappa and factor analysis"
+    },
+    {
+      "openalex": "https://openalex.org/W4390541644",
+      "why": "FARROP used to examine an elementary mathematics teacher's informal formative assessment"
+    },
+    {
+      "openalex": "https://openalex.org/W3153569156",
+      "why": "COPUS styles did not capture differences in formative-assessment behaviours (undergraduate biology)"
+    }
+  ],
+  "pst_papers": [
+    {
+      "openalex": "https://openalex.org/W7151746763",
+      "why": "Pre-service teachers used a scaffolded formative-assessment observation protocol with 360-degree video"
+    },
+    {
+      "openalex": "https://openalex.org/W2217825985",
+      "why": "Project report including benchmarking assessment-for-learning practices with preservice teachers"
+    }
+  ],
+  "related": [
+    "practical",
+    "class",
+    "fft",
+    "team",
+    "utop"
+  ],
+  "verify": [
+    "FARROP's developers, dimensions and scale; the harvest did not include the FARROP development paper.",
+    "Whether HI-CAP and FARROP are related instruments (both involve ETS researchers).",
+    "Availability of full rubrics and training for each protocol."
+  ]
+}

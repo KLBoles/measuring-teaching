@@ -42,7 +42,13 @@
             "team",
             "fft",
             "cpast",
-            "mixedreality"
+            "mixedreality",
+            "istof",
+            "csas",
+            "qti",
+            "profvision",
+            "sjt",
+            "mtp"
           ],
           "math_counterpart": [],
           "q": "(\"classroom management\" OR \"classroom organization\" OR \"behavior management\" OR \"behaviour management\")"
@@ -75,7 +81,13 @@
             "tripod",
             "team",
             "fft",
-            "gai"
+            "gai",
+            "qti",
+            "marzano",
+            "profvision",
+            "sjt",
+            "mtp",
+            "criop"
           ],
           "math_counterpart": [
             "m-equity"
@@ -108,7 +120,10 @@
             "utop",
             "tripod",
             "team",
-            "fft"
+            "fft",
+            "istof",
+            "qti",
+            "mtp"
           ],
           "math_counterpart": [
             "m-tasks"
@@ -138,7 +153,8 @@
             "team",
             "fft",
             "cpast",
-            "tripod"
+            "tripod",
+            "istof"
           ],
           "math_counterpart": [
             "m-representations"
@@ -170,7 +186,9 @@
             "corepractices",
             "team",
             "fft",
-            "mixedreality"
+            "mixedreality",
+            "tseda",
+            "rehearsal"
           ],
           "math_counterpart": [
             "m-discourse"
@@ -203,7 +221,11 @@
             "team",
             "fft",
             "cpast",
-            "tripod"
+            "tripod",
+            "csas",
+            "profvision",
+            "clinsim",
+            "farrop"
           ],
           "math_counterpart": [
             "m-eliciting"
@@ -259,7 +281,10 @@
             "hlp",
             "team",
             "fft",
-            "icalt"
+            "icalt",
+            "clinsim",
+            "sjt",
+            "criop"
           ],
           "math_counterpart": [
             "m-equity"

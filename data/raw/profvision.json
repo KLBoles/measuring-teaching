@@ -1,0 +1,1076 @@
+{
+ "id": "profvision",
+ "name": "Professional vision / Observer video assessment",
+ "query": "\"professional vision\" AND (teachers OR teacher OR classroom)",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 595,
+  "preservice": 325,
+  "preservice_math": 41
+ },
+ "by_year": {
+  "2026": 87,
+  "2025": 73,
+  "2024": 62,
+  "2023": 50,
+  "2020": 42,
+  "2019": 39,
+  "2021": 38,
+  "2022": 37,
+  "2017": 32,
+  "2018": 24,
+  "2016": 21,
+  "2015": 18,
+  "2012": 11,
+  "2010": 10,
+  "2011": 9,
+  "2013": 9,
+  "2001": 6,
+  "2014": 6,
+  "2007": 5,
+  "2008": 4,
+  "2000": 2,
+  "2004": 2,
+  "1947": 1,
+  "1972": 1,
+  "1997": 1,
+  "2002": 1,
+  "2005": 1,
+  "2006": 1,
+  "2009": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W1911902575",
+   "doi": "https://doi.org/10.1080/13540602.2015.1044325",
+   "title": "The role of beliefs in teacher agency",
+   "year": 2015,
+   "cited_by": 2331,
+   "authors": [
+    "Gert J. J. Biesta",
+    "Mark Priestley",
+    "Sarah Robinson"
+   ],
+   "venue": "Teachers and Teaching",
+   "type": "article",
+   "abstract": "There is an ongoing tension within educational policy worldwide between countries that seek to reduce the opportunities for teachers to exert judgement and control over their own work, and those who seek to promote it. Some see teacher agency as a weakness within the operation of schools and seek to replace it with evidence-based and data-driven approaches, whereas others argue that because of the complexities of situated educational practices, teacher agency is an indispensable element of good and meaningful education. While the ideological debate about the shape and form of teacher professionalism is important, it is equally important to understand the dynamics of teacher agency and the factors that contribute to its promotion and enhancement. In this paper, we draw from a two-year study into teacher agency against the backdrop of large-scale educational reform – the implementation of Scotland’s Curriculum for Excellence – in order to explore these questions. We focus on teachers’ beliefs in order to get a sense of the individual and collective discourses that inform teachers’ perceptions, judgements and decision-making and that motivate and drive teachers’ action. While the research suggests that beliefs play an important role in teachers’ work, an apparent mismatch between teachers’ individual beliefs and values and wider institutional discourses and cultures, and a relative lack of a clear and robust professional vision of the purposes of education indicate that the promotion of teacher agency does not just rely on the beliefs that individual teachers bring to their practice, but also requires collective development and consideration.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/743c2e505f2c0d3e04af8990ec86c97bd99914e4",
+   "tldr": null,
+   "influential": 162,
+   "oa_pdf": "https://www.tandfonline.com/doi/epdf/10.1080/13540602.2015.1044325?needAccess=true&role=button"
+  },
+  {
+   "openalex": "https://openalex.org/W1899755636",
+   "doi": "https://doi.org/10.1177/0022487108328155",
+   "title": "Effects of Video Club Participation on Teachers' Professional Vision",
+   "year": 2008,
+   "cited_by": 1765,
+   "authors": [
+    "Miriam Gamoran Sherin",
+    "Elizabeth A. van Es"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "This study investigates mathematics teacher learning in a video-based professional development environment called video clubs. In particular, the authors explore whether teachers develop professional vision, the ability to notice and interpret significant features of classroom interactions, as they participate in a video club. Analysis for the study is based on data from two year-long video clubs in which teachers met monthly to watch and discuss video excerpts from each others' classrooms. Participating in a video club was found to influence the teachers' professional vision as exhibited in the video club meetings, in interviews outside of the video club meetings, and in the teachers' instructional practices. These results suggest that professional vision is a productive lens for investigating teacher learning via video. In addition, this article illustrates that video clubs have the potential to support teacher learning in ways that extend beyond the boundaries of the video club meetings themselves.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/cfc79d8898d3914c9d4d45f8d5943833824c18d9",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2055795362",
+   "doi": "https://doi.org/10.3102/0002831214531321",
+   "title": "Modeling and Measuring the Structure of Professional Vision in Preservice Teachers",
+   "year": 2014,
+   "cited_by": 830,
+   "authors": [
+    "Tina Seidel",
+    "Kathleen Stürmer"
+   ],
+   "venue": "American Educational Research Journal",
+   "type": "article",
+   "abstract": "Professional vision has been identified as an important element of teacher expertise that can be developed in teacher education. It describes the use of knowledge to notice and interpret significant features of classroom situations. Three aspects of professional vision have been described by qualitative research: describe, explain, and predict classroom situations. We refer to these aspects in order to model professional vision. We developed a video-based instrument to empirically test the model. The results show that our measure to assess aspects of professional vision differentiates between description, explanation, and prediction. The study provides insight into the structure of professional vision, allowing us to conceptualize it theoretically and discuss the targeted use for teaching and formative assessment of preservice teachers.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7925ca59d220a19a59c65b9daa34952d6ba2f11b",
+   "tldr": null,
+   "influential": 46,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1977834472",
+   "doi": "https://doi.org/10.1016/j.tate.2010.08.009",
+   "title": "Teacher learning from analysis of videotaped classroom situations: Does it make a difference whether teachers observe their own teaching or that of others?",
+   "year": 2010,
+   "cited_by": 736,
+   "authors": [
+    "Tina Seidel",
+    "Kathleen Stürmer",
+    "Geraldine Blomberg",
+    "Mareike Kobarg",
+    "Katharina Schwindt"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/19442048de7d75304b55a924f1cfa43e1afa18c9",
+   "tldr": null,
+   "influential": 38,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2298609213",
+   "doi": "https://doi.org/10.1007/s11858-016-0775-y",
+   "title": "Teachers’ perception, interpretation, and decision-making: a systematic review of empirical mathematics education research",
+   "year": 2016,
+   "cited_by": 411,
+   "authors": [
+    "Rebekka Stahnke",
+    "Sven Schueler",
+    "Bettina Rösken-Winter"
+   ],
+   "venue": "ZDM",
+   "type": "review",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2fc887e98bfd7567fe597cac26e570165bfc6b03",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3037428434",
+   "doi": "https://doi.org/10.1007/s10648-020-09542-0",
+   "title": "Classroom Management Scripts: a Theoretical Model Contrasting Expert and Novice Teachers’ Knowledge and Awareness of Classroom Events",
+   "year": 2020,
+   "cited_by": 401,
+   "authors": [
+    "Charlotte Eliza Wolff",
+    "Halszka Jarodzka",
+    "Henny P. A. Boshuizen"
+   ],
+   "venue": "Educational Psychology Review",
+   "type": "article",
+   "abstract": "Dealing with the complexities of the classroom and the diversity of events in classroom situations presents a major challenge for classroom management. The knowledge a teacher has for processing this complexity depends a great deal on their level of experience, leading to differences in the way teachers perceive and interpret classroom events. This includes how they monitor events and how they maintain an ongoing awareness of classroom situations. It also impacts decisions about when and how to act in response to events. Research on classroom management has often focused on how to handle common classroom situations, but does not provide a theoretical description of how knowledge from experience affects teachers’ awareness and ability to manage the classroom. This article proposes a definition for classroom management scripts by contrasting expert and novice teachers’ knowledge and their decisions to act in response to classroom events. Classroom management scripts help clarify differences in teachers’ recognition and representation of events by considering how expertise influences visual perception and mental interpretation. The proposed model exposes the internal cognitive processing involved in classroom management. Such insights can be useful for helping teacher educators and teachers themselves analyze and make sense of puzzling events. In turn, this may help develop training approaches to improve teachers’ awareness of factors easily overlooked when considering classroom management, enhancing professional vision. This theory also underlines the centrality of facilitating and sustaining learning when grappling with the challenges of managing a classroom.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f4922e75450eb197b78f4eddf3d1f7d8d0455dbc",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10648-020-09542-0.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2611463473",
+   "doi": "https://doi.org/10.1016/j.tate.2017.04.010",
+   "title": "Teachers' professional vision, pedagogical content knowledge and beliefs: On its relation and differences between pre-service and in-service teachers",
+   "year": 2017,
+   "cited_by": 345,
+   "authors": [
+    "Nicola Meschede",
+    "Anja Fiebranz",
+    "Kornelia Möller",
+    "Mirjam Steffensky"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d63143badc1870b51872807879fc983c683c5898",
+   "tldr": null,
+   "influential": 19,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1924466084",
+   "doi": "https://doi.org/10.1111/j.2044-8279.2012.02075.x",
+   "title": "Declarative knowledge and professional vision in teacher education: Effect of courses in teaching and learning",
+   "year": 2012,
+   "cited_by": 322,
+   "authors": [
+    "Kathleen Stürmer",
+    "Karen D. Könings",
+    "Tina Seidel"
+   ],
+   "venue": "British Journal of Educational Psychology",
+   "type": "article",
+   "abstract": "BACKGROUND: Teachers' professional vision includes the ability to apply general pedagogical knowledge about components of effective teaching and learning to reason about significant features of classroom practice. It requires teachers to (a) describe, (b) explain, and (c) predict classroom situations. Although the acquisition of underling knowledge can be considered as a key element of university-based teacher education programmes, to date, there has been little empirical research on teacher candidates' development of professional vision. AIMS: This study aims to improve understanding of how different university-based courses in teaching and learning impact the development of professional vision. SAMPLE: Participants were teacher candidates (N= 53) attending the same teacher education programme at a German university. They were enrolled in one of three different compulsory courses in teaching and learning, lasting one semester. METHODS: In a pre-test-post-test design, participants' declarative knowledge about teaching and learning was measured with a test, professional vision with the online tool Observer. Analysis of covariance and multivariate analysis of variance were conducted. RESULTS: Teacher candidates in all three courses showed significant gains both in declarative knowledge and professional vision. Patterns of results differed depending on the course attended. A video-based course with a focus on effective teaching resulted in highest gains in prediction of the consequences of observed events for student learning processes, which is the highest level of knowledge transfer. CONCLUSION: The development of professional vision is a strongly knowledge-guided process. In line with their content and aims, university-based courses can enhance teaching-relevant knowledge for teacher candidates.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1921701229b01d0f51892a0bcb9ffe0b58f7b990",
+   "tldr": "The development of professional vision is a strongly knowledge-guided process and university-based courses can enhance teaching-relevant knowledge for teacher candidates in line with their content and aims.",
+   "influential": 13,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2038037357",
+   "doi": "https://doi.org/10.1016/j.tate.2011.04.008",
+   "title": "How pre-service teachers observe teaching on video: Effects of viewers’ teaching subjects and the subject of the video",
+   "year": 2011,
+   "cited_by": 304,
+   "authors": [
+    "Geraldine Blomberg",
+    "Kathleen Stürmer",
+    "Tina Seidel"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/caab2d63fd4108b8ed0309b88825b90fdd3ceae6",
+   "tldr": null,
+   "influential": 14,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2727028157",
+   "doi": "https://doi.org/10.1007/s10649-017-9775-2",
+   "title": "Culture and ideology in mathematics teacher noticing",
+   "year": 2017,
+   "cited_by": 275,
+   "authors": [
+    "Nicole L. Louie"
+   ],
+   "venue": "Educational Studies in Mathematics",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/597d82d22b333b94a3b71519a35dc3756a46e2cd",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1542451561",
+   "doi": null,
+   "title": "Linguistic anthropology : a reader",
+   "year": 2001,
+   "cited_by": 248,
+   "authors": [
+    "Alessandro Duranti"
+   ],
+   "venue": null,
+   "type": "book",
+   "abstract": "Acknowledgments to the Second Edition. Preface to the Second Edition. Linguistic Anthropology: History, Ideas, and Issues (Alessandro Duranti). Part I: Ideal and Real Speech Communities. Introduction. 1 The Speech Community (John J. Gumperz). 2 The African-American Speech Community: Reality and Sociolinguists (Marcyliena Morgan). 3 The Social Circulation of Media Discourse and the Mediation of Communities (Debra Spitulnik). 4 Communication of Respect in Interethnic Service Encounters (Benjamin Bailey). 5 The Idealised Native Speaker, Reified Ethnicities, and Classroom Realities (Constant Leung, Roxy Harris, and Ben Rampton). Part II: The Performance of Language: Events, Genres, and Narratives. Introduction. 6 Ways of Speaking (Dell Hymes). 7 Formality and Informality in Communicative Events (Judith T. Irvine) 8 Universal and Culture-Specific Properties of Greetings (Alessandro Duranti). 9 Genre, Intertextuality, and Social Power (Charles L. Briggs and Richard Bauman). 10 Narrating the Political Self in a Campaign for US Congress (Alessandro Duranti). 11 Hip Hop Nation Language (H. Samy Alim). Part III: Language Socialization and Literacy Practices. Introduction. 12 Language Acquisition and Socialization: Three Developmental Stories and Their Implications (Elinor Ochs and Bambi B. Schieffelin). 13 Participant Structures and Communicative Competence: Warm Springs Children in Community and Classroom (Susan U. Philips). 14 What No Bedtime Story Means: Narrative Skills at Home and School (Shirley Brice Heath). 15 Creating Social Identities through Doctrina Narratives (Patricia Baquedano-Lopez). Part IV: The Power of Language. Introduction. 16 Arizona Tewa Kiva Speech as a Manifestation of a Dominant Language Ideology (Paul V. Kroskrity). 17 Language Ideology and Linguistic Differentiation (Judith T. Irvine and Susan Gal). 18 The Father Knows Best Dynamic in Dinnertime Narratives (Elinor Ochs and Carolyn Taylor). 19 Professional Vision (Charles Goodwin). 20 Language, Race, and White Public Space (Jane H. Hill). 21 No (Don Kulick). Index.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2888524687",
+   "doi": "https://doi.org/10.1016/j.tate.2018.08.008",
+   "title": "Promoting pre-service teachers' professional vision of classroom management during practical school training: Effects of a structured online- and video-based self-reflection and feedback intervention",
+   "year": 2018,
+   "cited_by": 244,
+   "authors": [
+    "Kira Elena Weber",
+    "Bernadette Gold",
+    "Christopher Neil Prilop",
+    "Marc Kleinknecht"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ff9c36113eeb696fe87e46c1473ed1575776cbac",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4389451960",
+   "doi": "https://doi.org/10.3389/frai.2023.1255089",
+   "title": "Integrating AI tools in teacher professional learning: a conceptual model and illustrative case",
+   "year": 2023,
+   "cited_by": 228,
+   "authors": [
+    "Kairit Tammets",
+    "Tobias Ley"
+   ],
+   "venue": "Frontiers in Artificial Intelligence",
+   "type": "review",
+   "abstract": "This conceptual paper aims to explore the complex nature of integrating AI technologies in teacher professional learning, highlighting the potential for AI to synergize teacher noticing and decision-making processes, support adaptive teaching, foster alignment with competence frameworks, and cultivate professional vision, thereby framing teacher practices within the framework of professional vision. We argue that rather than looking at the process of adopting AI solutions by teachers from a technology perspective or how teachers contribute to designing and developing such tools, we take the perspective of the teacher and ask how such tools are meaningfully integrated into teacher practices. In our conceptual paper, we illustrate the case of a novel approach to the teacher training model where the development of teacher' professional vision and professional learning is combined with the design of the AI solutions. We argue the importance of involving teachers into the design of AI solutions through professional learning models to support teachers to develop knowledge-based reasoning skills and at the same time to learn about pedagogical concepts and develop new mental models.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d8842c5176f41dd4e23d3cc81289a2c3d47a2e2e",
+   "tldr": "This conceptual paper argues the importance of involving teachers into the design of AI solutions through professional learning models to support teachers to develop knowledge-based reasoning skills and at the same time to learn about pedagogical concepts and develop new mental models.",
+   "influential": 6,
+   "oa_pdf": "https://www.frontiersin.org/articles/10.3389/frai.2023.1255089/pdf?isPublishedV2=False"
+  },
+  {
+   "openalex": "https://openalex.org/W2595291697",
+   "doi": null,
+   "title": "The Development of Teachers’ Professional Vision in Video Clubs",
+   "year": 2014,
+   "cited_by": 203,
+   "authors": [
+    "Miriam Gamoran Sherin"
+   ],
+   "venue": null,
+   "type": "article",
+   "abstract": "What is it that enables the archeologist to see a collection of stones as part of a\nlarger structure that once existed? Why is it that a meteorologist can look at the sky and\nrecognize patterns in the shape and coloring of clouds? Goodwin (1994) provides one\nanswer by introducing the notion of professional vision. As Goodwin explains, professional vision involves “socially organized ways of seeing and understanding events that\nare answerable to the distinctive interests of a particular social group,” (p. 606). In\nother words, members of a professional group develop specific ways to interpret the\nphenomena that are the focus of their work.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2606030662",
+   "doi": null,
+   "title": "Professional vision in action: An exploratory study",
+   "year": 2008,
+   "cited_by": 188,
+   "authors": [
+    "Miriam Gamoran Sherin",
+    "Rosemary S. Russ",
+    "Bruce L. Sherin",
+    "Adam A. Colestock"
+   ],
+   "venue": "Issues in teacher education",
+   "type": "article",
+   "abstract": "For the past two decades, much of mathematics teacher education and professional development has focused on helping teachers develop their subject matter knowledge and pedagogical content knowledge (Shulman, 1987). The idea has been that teachers need a deep under-standing of mathematics, and one that is pedagogical in nature. More recently, researchers and teacher educators have begun to consider how teachers apply this knowledge in planning for and carrying out instruc-tion (Franke, Carpenter, Levi, & Fennema, 2001; Lampert, 2001). Of particular concern are the ways in which teachers employ knowledge in the very moments of instruction, when they are leading discussions or interacting one-on-one with students. Given the current context of reform in the U.S, the in-the-moment demands that mathematics teachers encounter have become increasingly great. Rather than carefully follow a pre-planned lesson, mathematics teaching today calls for a great deal of on-the-fly decision making (Smith, 1996; Wallach & Even; 2005). Teachers must be able to quickly diagnose students ’ thinking, decide whether or not to pursue an unexpected tan-gent, and continually assess the progress of an on-going lesson. Other researchers have also noted the importance of this kind of expertise both",
+   "groups": [
+    "top",
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3083168559",
+   "doi": "https://doi.org/10.1007/s10648-020-09565-7",
+   "title": "Eye-Tracking in Educational Practice: Investigating Visual Perception Underlying Teaching and Learning in the Classroom",
+   "year": 2020,
+   "cited_by": 185,
+   "authors": [
+    "Halszka Jarodzka",
+    "Irene T. Skuballa",
+    "Hans G Gruber"
+   ],
+   "venue": "Educational Psychology Review",
+   "type": "article",
+   "abstract": "Classrooms full of pupils can be very overwhelming, both for teachers and students, as well as for their joint interactions. It is thus crucial that both can distil the relevant information in this complex scenario and interpret it appropriately. This distilling and interpreting happen to a large extent via visual perception, which is the core focus of the current Special Issue. Six empirical studies present examples of how to capture visual perception in the complexity of a classroom lesson. These examples open up new avenues that go beyond studying perception in restricted and artificial laboratory scenarios: some using video recordings from authentic lessons to others studying actual classrooms. This movement towards more realistic scenarios allows to study the visual perception in classrooms from new perspectives, namely that of the teachers, the learners, and their interactions. This in turn enables to shed novel light onto well-established theoretical concepts, namely students’ engagement during actual lessons, teachers’ professional vision while teaching, and establishment of joint attention between teachers and students in a lesson. Additionally, one theoretical contribution provides the very first model of teachers’ cognitions during teaching in relation to their visual perception, which in turn will allow future research to move beyond explorations towards hypothesis testing. However, to fully thrive, this field of research has to address two crucial challenges: (i) the heterogeneity of its methodological approaches (e.g., varying age groups, subjects taught, lesson formats) and (ii) the recording and processing of personal data of many people (often minors). Hence, these new approaches bear not only new chances for insights but also new responsibilities for the researchers.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e9f5a72083afdf4ff53cb3d058e215be2493e26a",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://doi.org/10.1007/s10648-020-09565-7"
+  },
+  {
+   "openalex": "https://openalex.org/W2565522908",
+   "doi": "https://doi.org/10.1016/j.compedu.2016.12.012",
+   "title": "Using digital video to measure the professional vision of elementary classroom management: Test validation and methodological challenges",
+   "year": 2016,
+   "cited_by": 177,
+   "authors": [
+    "Bernadette Gold",
+    "Manfred Holodynski"
+   ],
+   "venue": "Computers & Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/49677abac7e9dc4574e45f5063c57d8e9cb0b167",
+   "tldr": "A standardized, video-based test for assessing the professional vision of one of the main dimensions of teaching quality: classroom management is developed and the internal structure of the test, its sensitivity to differences in expertise, and its discriminant validity are investigated.",
+   "influential": 5,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2037425440",
+   "doi": "https://doi.org/10.1016/j.tate.2010.10.004",
+   "title": "Professional vision and the politics of teacher learning",
+   "year": 2010,
+   "cited_by": 175,
+   "authors": [
+    "Adam Lefstein",
+    "Julia Snell"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/721a15339d9ce96d0a2348af4244af019ad369d2",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1516666697",
+   "doi": "https://doi.org/10.4324/9780203877258",
+   "title": "Video Research in the Learning Sciences",
+   "year": 2007,
+   "cited_by": 168,
+   "authors": [
+    "Páva, Rita",
+    "Gordon Győri, János"
+   ],
+   "venue": "Routledge eBooks",
+   "type": "book",
+   "abstract": "Contents: R. Goldman, R. Pea, B. Barron, S.J. Derry, Preface. Part I: Theoretical Frameworks. R. Goldman, Video Representations & the Perspectivity Framework: Epistemology, Ethnography, Evaluation, and Ethics. J. Lemke, Video Epistemology In-and-Outside the Box: Traversing Attentional Spaces. F.V. Tochon, From Video Cases to Video Pedagogy: A Framework for Video Feedback and Reflection in Pedagogical Research Praxis. M.T. Hayes, Overwhelmed by the Image: The Role of Aesthetics in Ethnographic Filmmaking. J. Tobin, Y. Hsueh, The Poetics and Politics of Video Ethnography of Education. R. Spiro, B.P. Collins, A. Ramchandran, Reflections on a Post-Gutenberg Epistemology for Video Use in Ill-Structured Domains: Fostering Complex Learning and Cognitive Flexibility. S. Goldman, R. McDermott, Staying the Course With Video Analysis. J. Green, A. Skukauskaite, C. Dixon, R. Cordova, Epistemological Issues in the Analysis of Video Records: Interactional Ethnography as a Logic of Inquiry. T. Koschmann, G. Stahl, A. Zemel, The Video Analyst's Manifesto (or The Implications of Garfinkel's Policies for Studying Instructional Practice in Design-Based Research). F. Erickson, Ways of Seeing Video: Toward a Phenomenology of Viewing Minimally Edited Footage. Part II: Video Research on Peer, Family, and Informal Learning. B. Barron, Video as a Tool to Advance Understanding of Learning and Development in Peer, Family, and Other Informal Learning Contexts. C. Angelillo, B. Rogoff, P. Chavajay, Examining Shared Endeavors by Abstracting Video Coding Schemes With Fidelity to Cases. D. Ash, Using Video Data to Capture Discontinuous Science Meaning Making in Non-School Settings. M. Callanan, A. Valle, M. Azmitia, Expanding Studies of Family Conversations About Science Through Video Analysis. R.A. Engle, F.R. Conant, J.G. Greeno, Progressive Refinement of Hypotheses in Video-Supported Research. C.E. Hmelo-Silver, E. Katic, A. Nagarajan, E. Chernobilsky, Soft Leaders, Hard Artifacts, and the Groups We Rarely See: Using Video to Understand Peer Learning Processes. S.D. Palmquist, K. Crowley, Studying Dinosaur Learning on an Island of Expertise. D. vom Lehn, C. Heath, Social Interaction in Museums and Galleries: A Note on Video-Based Field Studies. Part III: Video Research on Classroom and Teacher Learning. S.J. Derry, Video Research in Classroom and Teacher Learning (Standardize That!). K. Miller, Learning From Classroom Video: What Makes It Compelling and What Makes It Hard. D. Schwartz",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/541da5edaf5b1baaa9f05f17c3918e18e87cfe3b",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3024343498",
+   "doi": "https://doi.org/10.1007/s10648-020-09532-2",
+   "title": "Student Characteristics in the Eyes of Teachers: Differences Between Novice and Expert Teachers in Judgment Accuracy, Observed Behavioral Cues, and Gaze",
+   "year": 2020,
+   "cited_by": 164,
+   "authors": [
+    "Tina Seidel",
+    "Katharina Schnitzler",
+    "Christian Kosel",
+    "Kathleen Stürmer",
+    "Doris Holzberger"
+   ],
+   "venue": "Educational Psychology Review",
+   "type": "article",
+   "abstract": "The present study investigates teacher diagnostic skills when observing student engagement and inferring to underlying student characteristic profiles. Five student profiles as empirically determined in previous studies are selected: three incoherent (overestimating, uninterested, and underestimating) and two coherent (strong and struggling) profiles. Teacher professional vision and underlying assumptions about processes of noticing and reasoning about the chosen diagnostic situation serve as a conceptual basis. In the empirical study (N = 41 participants), it is investigated to what extent expert and novice teachers differ with regard to judgment accuracy of underlying student profiles, observed student cues used for judgment, and teacher gaze as perceptual indicator. The study task involved observing a video clip and diagnosing five marked students based on their underlying profiles. First, findings of the study suggest that expert teachers are more accurate in judging incoherent profiles compared to novices. Second, both novices as well as experts state valid behavioral cues when inferring from student engagement to underlying student profile. Third, experts spend more teacher gaze on student profiles which might need adaptive pedagogical action (struggling, underestimating, uninterested student). The study provides first evidence on teacher gaze during the professional task of diagnosing individual students in the process of teaching. Regarding the conceptual model of teacher professional vision teacher gaze can serve as an additional operationalization of the noticing component of teacher professional vision.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bdb8ef18752cfe6a83b9deadee477ccfb8304e83",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10648-020-09532-2.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2605938344",
+   "doi": null,
+   "title": "Developing a professional vision of classroom events: Teaching elementary school mathematics",
+   "year": 2001,
+   "cited_by": 160,
+   "authors": [
+    "Miriam Gamoran Sherin"
+   ],
+   "venue": null,
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2401660837",
+   "doi": "https://doi.org/10.1007/s11251-016-9376-y",
+   "title": "What makes an expert teacher? Investigating teachers’ professional vision and discourse abilities",
+   "year": 2016,
+   "cited_by": 159,
+   "authors": [
+    "Andreas Lachner",
+    "Halszka Jarodzka",
+    "Matthias Nückles"
+   ],
+   "venue": "Instructional Science",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6b3d34552bea44b793a333c112ebd01e0b43fa8f",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2065904243",
+   "doi": "https://doi.org/10.1007/s10857-011-9170-3",
+   "title": "Learned adaptations: Teachers’ understanding and use of curriculum resources",
+   "year": 2011,
+   "cited_by": 155,
+   "authors": [
+    "Jeffrey Choppin"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/cdd93dc64ddb4207ae7254cb33a7747e29414cc6",
+   "tldr": null,
+   "influential": 12,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W61944306",
+   "doi": "https://doi.org/10.1007/s11612-013-0216-0",
+   "title": "Changes in professional vision in the context of practice: Preservice teachers’ professional vision changes following practical experience: a video-based approach in university-based teacher education",
+   "year": 2013,
+   "cited_by": 145,
+   "authors": [
+    "Kathleen Stürmer",
+    "Tina Seidel",
+    "Stefanie Schäfer"
+   ],
+   "venue": "Gruppe Interaktion Organisation Zeitschrift für Angewandte Organisationspsychologie (GIO)",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/55edaea92c2df1e018cea2db081f7c8ccdd3c861",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4238042749",
+   "doi": "https://doi.org/10.1007/s10763-014-9607-0",
+   "title": "Professional Vision of Classroom Management and Learning Support in Science Classrooms—Does Professional Vision Differ Across General and Content-Specific Classroom Interactions?",
+   "year": 2015,
+   "cited_by": 137,
+   "authors": [
+    "Mirjam Steffensky",
+    "Bernadette Gold",
+    "Manfred Holdynski",
+    "Kornelia Möller"
+   ],
+   "venue": "International Journal of Science and Mathematics Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f2835ea91b93cefe14dac416ccef8bddac27012c",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1927217713",
+   "doi": "https://doi.org/10.25656/01:11489",
+   "title": "Noticing and reasoning of teaching and learning components by pre-service teachers",
+   "year": 2015,
+   "cited_by": 131,
+   "authors": [
+    "Schäfer, Stefanie",
+    "Tina Seidel"
+   ],
+   "venue": "Journal for Educational Research Online / Journal für Bildungsforschung Online",
+   "type": "article",
+   "abstract": "It is important for pre-service teachers to develop professional vision - the ability to use professional knowledge to notice and reason about specific aspects of teaching and learning processes in classroom situations. Noticing and reasoning are considered to be interrelated processes; however, to date few studies have explored the interplay between them. To bridge this gap, we selected a video, on which experts in the field of teaching and learning research agreed on, that two pedagogical strategies – relevant for student learning - can be noticed and reasoned. After N = 109 pre-service teachers observed and commented on the video, we analyzed the quality of their noticing and reasoning abilities using an open question and a qualitative analysis approach which was validated by comparing the results to a second, quantitative measure of reasoning. Our results indicate that pre-service teachers intuitively noticed important classroom events representative of the two pedagogical strategies under investigation. However, they struggled when reasoning about those pedagogies and attempting to match their explanations and predictions with those of experts. The validation showed positive correlations between pre-service teachers’ reasoning as measured using the two approaches. Our study provides specific insights about the importance to consider both: the interrelation between noticing and reasoning as well as the content of reasoning and its match with expert opinions. (DIPF/Orig.)",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3120046631",
+   "doi": "https://doi.org/10.1016/j.tate.2020.103276",
+   "title": "The role of expert feedback in the development of pre-service teachers’ professional vision of classroom management in an online blended learning environment",
+   "year": 2021,
+   "cited_by": 130,
+   "authors": [
+    "Christopher Neil Prilop",
+    "Kira Elena Weber",
+    "Marc Kleinknecht"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1789aba76d9869a441b512fafb3212e6b9c413f6",
+   "tldr": "The results show that preservice teachers in the intervention group improved their PVCM, while members of the control group showed no significant increases.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3092845031",
+   "doi": "https://doi.org/10.1177/0022487120963681",
+   "title": "Promoting Professional Vision of Classroom Management Through Different Analytic Perspectives in Video-Based Learning Environments",
+   "year": 2020,
+   "cited_by": 129,
+   "authors": [
+    "Bernadette Gold",
+    "Christina Pfirrmann",
+    "Manfred Holodynski"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "This study investigated how taking different perspectives in teacher training courses influences the learning of professional vision, multiperspectivity, and strategic knowledge of classroom management. A total of 134 student teachers analyzed classroom management from one of three different perspectives: 36, from an observer perspective by viewing videos of unknown teachers (TG-V); 46, from only a protagonist perspective by remembering own teaching (TG-T); and 52, from both a protagonist and an observer perspective through videos of their own, their peers, and unknown teaching (TG-VT). An untreated control group (CG) received no classroom management training. Learning gains were investigated in a quasi-experimental pre–post–follow-up design using a mixed-methods approach. Results showed that all interventions fostered strategic knowledge of classroom management. Analyzing videos from own and unknown teachers (TG-VT) had the strongest positive effect on professional vision, but analyzing own teaching from memory also had higher effects on professional vision and multiperspectivity than analyzing stock videos.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3cc0c803314aa4cb3da8674ab35394c27b5fb516",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://journals.sagepub.com/doi/pdf/10.1177/0022487120963681"
+  },
+  {
+   "openalex": "https://openalex.org/W2941611998",
+   "doi": "https://doi.org/10.1111/jcal.12361",
+   "title": "Using 360‐degree videos in teacher education to improve preservice teachers' professional interpersonal vision",
+   "year": 2019,
+   "cited_by": 113,
+   "authors": [
+    "Hanneke Theelen",
+    "Antoine van den Beemt",
+    "Perry J. Den Brok"
+   ],
+   "venue": "Journal of Computer Assisted Learning",
+   "type": "article",
+   "abstract": "Noticing and interpreting classroom events (professional vision) is an important element of preservice teachers' (PSTs) interpersonal competence. This paper presents a mixed‐method study about a classroom simulation using 360‐degree videos combined with theoretical lectures in teacher education, intended to improve PSTs' interpretations of noticed events. Furthermore, this study examined how PSTs evaluate technological and educational affordances of 360‐degree videos. Results indicate that participating PSTs improved in noticing classroom events and in applying a more theory‐based terminology to describe these events. PSTs perceived observing other teachers teach as an educational affordance for mastering theory and for developing insights about interpersonal teacher behaviour. Concerning technological affordances, mainly physical discomforts and technical hindrances, was reported by PSTs. The results of this study imply that 360‐degree videos can be useful for teacher education to improve PSTs' interpretation of noticed events.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2fd1fb941b7f28a3cd297e4bdb0f5984eadffdf3",
+   "tldr": "It is implied that 360-degree videos can be useful for teacher education to improve preservice teachers' interpretation of noticed events and in applying a more theory-based terminology to describe these events.",
+   "influential": 8,
+   "oa_pdf": "https://doi.org/10.1111/jcal.12361"
+  },
+  {
+   "openalex": "https://openalex.org/W2342398205",
+   "doi": "https://doi.org/10.1007/s11251-016-9373-1",
+   "title": "Intra-individual differences in developing professional vision: preservice teachers’ changes in the course of an innovative teacher education program",
+   "year": 2016,
+   "cited_by": 112,
+   "authors": [
+    "Kathleen Stürmer",
+    "Tina Seidel",
+    "Doris Holzberger"
+   ],
+   "venue": "Instructional Science",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a3057f2a4fd540d6e615c11d84868bb1cb68dce8",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2033873010",
+   "doi": "https://doi.org/10.1007/s12186-014-9122-z",
+   "title": "Factors Within University-Based Teacher Education Relating to Preservice Teachers’ Professional Vision",
+   "year": 2014,
+   "cited_by": 101,
+   "authors": [
+    "Kathleen Stürmer",
+    "Karen D. Könings",
+    "Tina Seidel"
+   ],
+   "venue": "Vocations and Learning",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c9277229056e89e79b513f597691f13f65c0238a",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://cris.maastrichtuniversity.nl/en/publications/20fbb10f-9315-417e-ab9e-cf083572d7ad"
+  },
+  {
+   "openalex": "https://openalex.org/W1824636678",
+   "doi": "https://doi.org/10.1027/2151-2604/a000200",
+   "title": "Assessing Professional Vision in Teacher Candidates: Approaches to Validating the Observer Extended Research Tool",
+   "year": 2015,
+   "cited_by": 98,
+   "authors": [
+    "Kathleen Stürmer",
+    "Tina Seidel"
+   ],
+   "venue": "Zeitschrift für Psychologie",
+   "type": "article",
+   "abstract": "In this study, we present an approach to validating the video-based Observer Extended Research Tool, which empirically captures prospective teachers’ professional vision in a standardized yet contextualized way. We extended the original Observer tool with the aim of providing a reliable, efficient measure for subpopulations in different consecutive phases of teacher education (university and induction phase). Therefore, we expand the measure to include a broader spectrum of knowledge about effective teaching by drawing on a cognitive process-oriented teaching and learning model while at the same time the number of test items is shortened to ensure a economically manageable assessment tool. In the validation study, we tested the extent to which the extension meets the criteria of context validity, reliability, and sensitiveness for different subpopulations. The participants were 317 preservice teachers and teacher candidates who worked with the Observer Extended Research Tool. Measurement quality was investigated using methods of item response theory. Our results confirm that the Observer Extended Research Tool provides a reliable measure of description, explanation, and prediction as aspects of professional vision within and across different subpopulations in teacher education.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/87ef61bcc8810ebf724c65f891fa7ad67c1efed4",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3048924892",
+   "doi": "https://doi.org/10.1016/j.jslw.2020.100755",
+   "title": "Understanding L2 writing teacher expertise",
+   "year": 2020,
+   "cited_by": 97,
+   "authors": [
+    "Icy Lee",
+    "Rui Eric Yuan"
+   ],
+   "venue": "Journal of Second Language Writing",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f9b29ccec564ca649e1ae40a880ed6392db65f82",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2615825811",
+   "doi": "https://doi.org/10.1007/s11618-017-0731-9",
+   "title": "What is in the eye of preservice teachers while instructing? An eye-tracking study about attention processes in different teaching situations",
+   "year": 2017,
+   "cited_by": 95,
+   "authors": [
+    "Kathleen Stürmer",
+    "Tina Seidel",
+    "Katharina Müller",
+    "Janina Häusler",
+    "Kai S. Cortina"
+   ],
+   "venue": "Zeitschrift für Erziehungswissenschaft",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8c9b3af037d46fc9ce747b0268172f929a293c77",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3046148393",
+   "doi": "https://doi.org/10.1016/j.stueduc.2020.100912",
+   "title": "Professional vision of inclusive classrooms: A validation of teachers’ reasoning on differentiated instruction and teacher-student interactions",
+   "year": 2020,
+   "cited_by": 90,
+   "authors": [
+    "Wendelien Vantieghem",
+    "Iris Roose",
+    "Esther Gheyssens",
+    "Júlia Griful-Freixenet",
+    "Karolien Keppens",
+    "Ruben Vanderlinde",
+    "Katrien Struyven",
+    "Piet Van Avermaet"
+   ],
+   "venue": "Studies In Educational Evaluation",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b5622782392fcba86c036c1626c2dc456f68f029",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3025251328",
+   "doi": "https://doi.org/10.1007/s10648-020-09535-z",
+   "title": "Student Teachers’ and Teacher Educators’ Professional Vision: Findings from an Eye Tracking Study",
+   "year": 2020,
+   "cited_by": 88,
+   "authors": [
+    "Corinne Wyss",
+    "Katharina Rosenberger",
+    "Wolfgang Bührer"
+   ],
+   "venue": "Educational Psychology Review",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/174d8897cb11b69c742a93a9dd9122aafe5f5093",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2582503981",
+   "doi": "https://doi.org/10.1007/s11618-017-0727-5",
+   "title": "Effekte videobasierter Trainings zur Förderung der Selbstwirksamkeitsüberzeugungen über Klassenführung im Grundschulunterricht",
+   "year": 2017,
+   "cited_by": 88,
+   "authors": [
+    "Bernadette Gold",
+    "Christina Hellermann",
+    "Manfred Holodynski"
+   ],
+   "venue": "Zeitschrift für Erziehungswissenschaft",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2dcb5859f3cfb13f67f865b4a62360e2218d371d",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4390146831",
+   "doi": "https://doi.org/10.1016/j.edurev.2023.100586",
+   "title": "Eye-tracking research on teacher professional vision: A meta-analytic review",
+   "year": 2023,
+   "cited_by": 87,
+   "authors": [
+    "Özün Keskin",
+    "Tina Seidel",
+    "Kathleen Stürmer",
+    "Andreas Gegenfurtner"
+   ],
+   "venue": "Educational Research Review",
+   "type": "review",
+   "abstract": "",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9c3f6caa145c8ff539ee16a9a4ac1aad6bd129bc",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3030916164",
+   "doi": "https://doi.org/10.3389/feduc.2020.00059",
+   "title": "Teacher Expertise and Professional Vision: Examining Knowledge-Based Reasoning of Pre-Service Teachers, In-Service Teachers, and School Principals",
+   "year": 2020,
+   "cited_by": 87,
+   "authors": [
+    "Andreas Gegenfurtner",
+    "Doris Lewalter",
+    "Erno Lehtinen",
+    "Maria Schmidt",
+    "Hans G Gruber"
+   ],
+   "venue": "Frontiers in Education",
+   "type": "article",
+   "abstract": "Classroom professional vision is a teaching skill that refers to the ability of teachers to rapidly notice information in class and engage in knowledge-based reasoning about the noticed information. Knowledge-based reasoning includes three interrelated processes: description, explanation, and prediction. The present study aimed to examine how pre-service teachers, in-service teachers, and school principals differed in these three reasoning processes after viewing classroom photographs with varying presentation time and interactional complexity. A 3 × 2 × 4 factorial design was used. Teacher expertise (pre-service teachers vs. in-service teachers vs. school principals) was a between-group factor, presentation time (1 vs. 3 s) and complexity (teacher vs. dyad vs. small group vs. whole class) were within-group factors. Analysis of verbal reports suggested that in-service teachers and school principals used significantly more episodic knowledge, content knowledge, and pedagogical content knowledge in their reasoning than pre-service teachers did. Explanations with mathematical content knowledge were more frequent for in-service teachers, for shorter rather than longer presentation times, and for photographs showing the teacher only. Explanations with pedagogical content knowledge were more frequent for in-service teachers, for shorter rather than longer presentation times, and for photographs showing a small group. Across time and complexity, school principals verbalized less frequently what they noticed. In-service teachers and school principals verbalized significantly more self-monitoring and more predictions of teacher actions than pre-service teachers. The study findings contribute to the growing body of evidence on classroom professional vision, teacher noticing, and visual teacher expertise, and provide initial evidence on expert teachers' frequent metacognitive self-monitoring.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b7e34c9be6bf71a9002880c6f07a71d423c2048b",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://www.frontiersin.org/articles/10.3389/feduc.2020.00059/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4322627478",
+   "doi": "https://doi.org/10.1080/00220272.2023.2182650",
+   "title": "Lesson analysis and plan template: scaffolding preservice teachers’ application of professional knowledge to lesson planning",
+   "year": 2023,
+   "cited_by": 86,
+   "authors": [
+    "Adriana Zaragoza",
+    "Tina Seidel",
+    "Rossella Santagata"
+   ],
+   "venue": "Journal of Curriculum Studies",
+   "type": "article",
+   "abstract": "Teacher education programmes need to provide opportunities that support the integration of theory with practice. To date, there is little research on how to help preservice teachers apply professional knowledge to an important aspect of practice: lesson planning. The present research developed an educational approach to lesson planning by drawing on research on professional vision and analysis of teaching. The approach shows what kinds of connections may be established between professional knowledge and lesson planning decisions. These connections require reasoning about possible learning effects of instruction according to principles of teaching and learning. To help preservice teachers make connections, a scaffolded progression was created using research on lesson planning, case methods and pedagogies of practice. This progression suggests providing preservice teachers with opportunities for the gradual application of professional knowledge to iterative cycles of lesson plan analysis and lesson planning. A tool for the implementation of this approach, the Lesson Analysis and Plan template, was designed through a research-practice partnership in a teacher preparation programme. Advice to future implementers of the template is discussed based on field experience.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f010fe7d7f173a6b07a0449a0bd661525a5077d4",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3029487965",
+   "doi": "https://doi.org/10.1007/s10648-020-09536-y",
+   "title": "Student Teachers’ and Experienced Teachers’ Professional Vision of Students’ Understanding of the Rational Number Concept",
+   "year": 2020,
+   "cited_by": 85,
+   "authors": [
+    "Maikki Pouta",
+    "Erno Lehtinen",
+    "Tuire Palonen"
+   ],
+   "venue": "Educational Psychology Review",
+   "type": "article",
+   "abstract": "The aim of this study was to investigate differences in student teachers’ and experienced teachers’ professional vision in natural settings and to elicit clues of the relation of in-the-moment noticing and instruction quality of students’ understanding of rational number concept. Rational number concept challenges both students and teachers because of natural number bias that learning of rational numbers is vulnerable to. Accurate professional vision and adequate instructions are needed to enhance students’ understanding of rational number concept. Mobile eye-tracking technique enables video recording of natural teaching situations from a teacher’s perspective with more specific information of teacher’s in-the-moment noticing. Combined with cued retrospective reporting, this approach can gather more explicit evidence of teachers’ professional vision and instructions. Results indicated that both student teachers and experienced teachers attended to mathematical and fraction-related aspect similarly but differed in interpreting and instructing students’ fraction understanding. Student teachers made more advanced interpretations but their instructions were less adequate, whereas among experienced teachers, it was just the opposite. Furthermore, student teachers made more attempts to shared attention when using fraction understanding non-supporting instructions, whereas experienced teachers’ attempts to shared attention were related to fraction understanding supporting instructions. Results indicate student teachers’ difficulty to transfer pedagogical content knowledge from noticing to actions and experienced teachers to have more enhanced in-the-moment professional vision and its application to teaching. Practical implications for teacher training as well as methodological decisions of in-the-moment professional vision studies in natural settings are discussed.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b9f80a1153f1cb0ea04794178d590c02513d44e1",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.1007/s10648-020-09536-y"
+  },
+  {
+   "openalex": "https://openalex.org/W3214174331",
+   "doi": "https://doi.org/10.1007/s11409-021-09283-7",
+   "title": "Teacher support for metacognition and self-regulated learning: a compelling story and a prototypical model",
+   "year": 2021,
+   "cited_by": 75,
+   "authors": [
+    "Jeffrey Alan Greene"
+   ],
+   "venue": "Metacognition and Learning",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9743dcfec6bce47a1ac11b6ce29c4c9c65884f05",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3209829506",
+   "doi": "https://doi.org/10.1080/02619768.2021.1996558",
+   "title": "Exploring preservice teachers’ abilities to connect professional knowledge with lesson planning and observation",
+   "year": 2021,
+   "cited_by": 73,
+   "authors": [
+    "Adriana Zaragoza",
+    "Tina Seidel",
+    "James Hiebert"
+   ],
+   "venue": "European Journal of Teacher Education",
+   "type": "article",
+   "abstract": "Preservice teachers often find it difficult to apply professional knowledge to their teaching practice. The ability to connect professional knowledge with one aspect of practice – lesson planning – was assessed with the Lesson Analysis and Plan Template in (N = 18) preservice teachers after one year of teacher preparation. Lesson plans were analysed using qualitative and quantitative analyses. The results suggest that the Lesson Analysis and Plan Template can reveal several aspects of preservice teachers’ attention to connecting professional knowledge with their lesson plans as well as areas in which they would benefit from additional support. Furthermore, preservice teachers’ connections were compared with their ability to connect professional knowledge with another aspect of practice – observations of teaching – using a validated instrument that assesses professional vision. The relationships found between planning and observation abilities suggest ways for teacher education programmes to bring professional knowledge closer to practice.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/49fe97e056b064f9c594c83575c81a76c9714909",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3143272234",
+   "doi": "https://doi.org/10.1024/1010-0652/a000313",
+   "title": "Teachers' professional vision in action: Comparing expert and novice teacher's real-life eye movements in the classroom",
+   "year": 2021,
+   "cited_by": 69,
+   "authors": [
+    "Yizhen Huang",
+    "Kevin F. Miller",
+    "Kai S. Cortina",
+    "Dirk Richter"
+   ],
+   "venue": "Zeitschrift für Pädagogische Psychologie",
+   "type": "article",
+   "abstract": "In need of simultaneously tackling various tasks at a fast pace, teaching is a job that requires skillful attention allocation. Selective visual attention forms the basis of teacher's professional vision – the expertise of attending to and interpreting classroom features, but it is also a process mostly hidden from direct observation. Eye tracking can capture this otherwise invisible attentional process and has long been used in demonstrating the visual expertise in various skill domains. Yet, the relationship between expertise and teachers' eye movements during real-life teaching remains a seldom explored area. The current study investigated the distinctive features of teachers' gaze in relation to their expertise levels. Specifically, eye movements were collected from 25 pairs of expert and novice teachers, with each pair teaching in the same classroom and with the same content. The eye movements were analyzed using scanpath comparison and point pattern analysis method. Results revealed that compared with novices, expert teachers had overall shorter fixation durations and larger quantity of fixations. They also had smaller proportion of fixations directed to objects irrelevant to teaching and the distribution of their fixations were wider. These results demonstrated that teachers had distinctive eye movement features in relation to their expertise levels. Most importantly, expert teachers exhibited better selective attention – a key component of professional vision. The implications regarding teacher education and instruction were also discussed.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/fd680750823682435eafe8df5fd095dd6210aac7",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://osf.io/zr6h5"
+  },
+  {
+   "openalex": "https://openalex.org/W3216710481",
+   "doi": "https://doi.org/10.51383/ijonmes.2021.137",
+   "title": "Classroom management of pre-service and beginning teachers: From dispositions to performance",
+   "year": 2021,
+   "cited_by": 66,
+   "authors": [
+    "Robin Junker",
+    "Bernadette Gold",
+    "Manfred Holodynski"
+   ],
+   "venue": "International Journal of Modern Education Studies",
+   "type": "article",
+   "abstract": "Classroom management is a central aspect of effective teaching. It is related to student motivation and learning achievement. Unfortunately, pre-service and beginning teachers lack on classroom management competence. Therefore, this study aims to find out, which classroom management facets pre-service and beginning teachers struggle with and how they are associated with each other. Professional knowledge, self-efficacy, professional vision, and performance of 206 pre-service and beginning teachers were measured. As a result, medium to high levels of classroom management competence were found. Although self-efficacy and knowledge were partially associated with professional vision, professional vision was not significantly related to performance. Implications for further research on classroom management are discussed.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e163d733c6023fc6eb4f111017acbef9063f8e45",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://ijonmes.net/index.php/ijonmes/article/download/137/70"
+  },
+  {
+   "openalex": "https://openalex.org/W3128631935",
+   "doi": "https://doi.org/10.1080/00220272.2021.1881167",
+   "title": "Teacher beliefs, self-efficacy and professional vision: disentangling their relationship in the context of inclusive teaching",
+   "year": 2021,
+   "cited_by": 61,
+   "authors": [
+    "Karolien Keppens",
+    "Els Consuegra",
+    "Sven De Mæyer",
+    "Ruben Vanderlinde"
+   ],
+   "venue": "Journal of Curriculum Studies",
+   "type": "article",
+   "abstract": "Educating student teachers to teach highly diverse groups of pupils has become one of the central tasks of teacher education programmes. Research on inclusive education has pointed to the need for more studies around student teachers’ inclusive teaching competence. This study explores the extent to which student teachers’ beliefs and self-efficacy related to inclusive teaching practices predict their professional vision of two inclusive classrooms’ characteristics being (1) teacher-student interactions (TSI) and (2) differentiated instruction (DI). The data were collected from a sample of 1397 student teachers in Flemish primary teacher education institutions (N = 8). The video and survey data were combined through multiple regression analysis. The findings indicate that student teachers’ constructivist beliefs and self-efficacy in inclusive instruction contribute to the development of their professional vision of TSI and DI. The results are discussed with recommendations for teacher education programmes on inclusive teaching practices.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/afdc36a711a9ed7c392a5c0de386b6ee3372de44",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://biblio.ugent.be/publication/8691512/file/01HS91GTFNWKZP2C4FBMY8P1B8.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3027523811",
+   "doi": "https://doi.org/10.1080/19415257.2020.1763433",
+   "title": "How to prepare preservice teachers to deal with disruptions in the classroom? Differential effects of learning with functional and dysfunctional video scenarios",
+   "year": 2020,
+   "cited_by": 61,
+   "authors": [
+    "Felicitas Thiel",
+    "Anja Böhnke",
+    "Victoria Luise Barth",
+    "Diemut Ophardt"
+   ],
+   "venue": "Professional Development in Education",
+   "type": "article",
+   "abstract": "We designed a video-based intervention to prepare preservice teachers to deal with classroom disruptions. Using tandem cases, we produced staged videos showing a functional scenario, in which a teacher deals effectively with disruptive behaviour, and a dysfunctional scenario, in which a teacher’s behaviour leads to the escalation and spread of the disruption. We addressed two research questions. The first was whether video-based learning arrangements helped preservice teachers to develop three facets of professional vision: noticing critical incidents leading to disruptions, theoretical reflection on these incidents, and the development of appropriate strategies to deal with disruptions. The second was whether functional and dysfunctional video scenarios had different effects on knowledge acquisition, self-efficacy, noticing, reasoning, and the generation of strategies. We used a video test, a multiple-choice test, and a self-efficacy questionnaire to measure the effects in a pre-post design. Our findings show that both groups benefit from the video-based learning arrangements. Differential effects were only found for knowledge acquisition and (not significant) for reasoning.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3dbdc64e193c40d592fc32f8124dccc415f27898",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  }
+ ]
+}

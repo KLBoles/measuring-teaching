@@ -1,0 +1,283 @@
+{
+ "id": "myteacher",
+ "name": "My Teacher questionnaire (student perceptions of teaching behaviour)",
+ "query": "\"My Teacher\" AND questionnaire AND (\"teaching behaviour\" OR \"teaching behavior\" OR \"student perceptions\")",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 11,
+  "preservice": 0,
+  "preservice_math": 0
+ },
+ "by_year": {
+  "2020": 3,
+  "2023": 3,
+  "2018": 1,
+  "2021": 1,
+  "2022": 1,
+  "2025": 1,
+  "2026": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W2897730515",
+   "doi": "https://doi.org/10.1007/s10984-018-9275-z",
+   "title": "Validating a model of effective teaching behaviour and student engagement: perspectives from Spanish students",
+   "year": 2018,
+   "cited_by": 69,
+   "authors": [
+    "Mercedes Inda",
+    "Ridwan Maulana",
+    "Carmen María Fernández García",
+    "José Vicente Peña-Calvo",
+    "M. del Carmen Rodríguez-Menéndez",
+    "Michelle Helms‐Lorenz"
+   ],
+   "venue": "Learning Environments Research",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1599b9218e7568709fe96146b74bd1c4ba6a71a7",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://pure.rug.nl/ws/files/85869467/Inda_Caro2019_Article_ValidatingAModelOfEffectiveTea.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4382462311",
+   "doi": "https://doi.org/10.1007/978-3-031-31678-4_10",
+   "title": "Teaching Quality in Indonesia: What Needs to Be Improved?",
+   "year": 2023,
+   "cited_by": 47,
+   "authors": [
+    "Yulia Irnidayanti",
+    "Nurul Fadhilah"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book-chapter",
+   "abstract": "Based on international testing results (e.g., PISA, 2015; TIMSS, 2015), the performance of Indonesian students remains poor. The low quality of education in Indonesia is determined by many factors, including the teacher’s quality. Teachers have a very strategic role in the learning process. Effective teaching behavior is used as an indicator of teaching quality and is the main target of this study, which is needed to improve the teaching quality of teachers in Indonesia. Research on effective, evidence-based, teaching behavior has identified six domains of effective teaching behavior, which are relevant to the Indonesian context. In this chapter, we will describe Indonesian secondary school teachers’ teaching behavior based on trained observers’ and students’ reports. The ICALT and My Teacher Questionnaire were used to gather data across 13 provinces in Indonesia, covering about 375 teachers and 6410 students. The quality level of effective teaching behavior was examined, and similarities and differences between observers and student reports were discussed. This study result shows the profile of teacher teaching quality in Indonesia that can be used as a basis for policy making related to improving teaching and professional development of teachers in Indonesia.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6c856f644516e39ad8b898009694659644531532",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/978-3-031-31678-4_10.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3116543949",
+   "doi": "https://doi.org/10.1016/j.psicoe.2020.11.006",
+   "title": "University students and their perception of teaching effectiveness. Effects on students’ engagement",
+   "year": 2020,
+   "cited_by": 37,
+   "authors": [
+    "Carmen María Fernández García",
+    "Marcos Rodríguez Álvarez",
+    "María Paulina Viñuela Hernández"
+   ],
+   "venue": "Revista de Psicodidáctica (English ed )",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/da26d1e52f67f773935a6f091ef602390e6de141",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://zenodo.org/records/14632671"
+  },
+  {
+   "openalex": "https://openalex.org/W3117020058",
+   "doi": "https://doi.org/10.1016/j.psicod.2020.11.005",
+   "title": "La percepción de los estudiantes universitarios acerca de la eficacia docente. Efectos sobre el compromiso de los estudiantes",
+   "year": 2020,
+   "cited_by": 33,
+   "authors": [
+    "Carmen María Fernández García",
+    "Marcos Rodríguez Álvarez",
+    "María Paulina Viñuela Hernández"
+   ],
+   "venue": "Revista de Psicodidáctica",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ef45d04c683ded18860df09c3355c21c6627f66b",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3195435741",
+   "doi": "https://doi.org/10.1177/21582440211040121",
+   "title": "Student Perceptions of Teaching Quality in Five Countries: A Partial Credit Model Approach to Assess Measurement Invariance",
+   "year": 2021,
+   "cited_by": 24,
+   "authors": [
+    "Rikkert M. van der Lans",
+    "Ridwan Maulana",
+    "Michelle Helms‐Lorenz",
+    "Carmen María Fernández García",
+    "Seyeoung Chun",
+    "Thelma DE JAGER",
+    "Yulia Irnidayanti",
+    "Mercedes Inda",
+    "Okhwa Lee",
+    "Thys Coetzee",
+    "Nurul Fadhilah",
+    "Me-ae Jeon",
+    "Pieter Moorer"
+   ],
+   "venue": "SAGE Open",
+   "type": "article",
+   "abstract": "This study examines measurement invariance of student perceptions of teaching quality collected in five countries: Indonesia (n students = 6,331), the Netherlands (n students = 6,738), South Africa (n students = 3,422), South Korea (n students = 6,997) and Spain (n students = 4,676). The administered questionnaire was the My Teacher Questionnaire (MTQ). Student perceived teachers’ teaching quality was estimated using the partial credit model (PCM). Tests for differential item functioning (DIF) were used to assess measurement invariance. Furthermore, if DIF was found, it was explored whether an application of a quasi-international calibration, which estimates country-unique parameters for DIF items, can provide more valid estimates for between-country comparisons. Results indicate the absence of non-uniform DIF, but presence of uniform DIF among most items. This suggests that direct comparisons of raw mean or sum scores between countries is not advisable. Details of the set of invariant items are provided. Furthermore, results suggest that the quasi-international calibration is promising, but also that this approach needs further exploration in the context of student perceptions of teaching quality.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c3c4d7b0c7d27c2f7d70d224aaa9a25e6ba58410",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://journals.sagepub.com/doi/pdf/10.1177/21582440211040121"
+  },
+  {
+   "openalex": "https://openalex.org/W3048634055",
+   "doi": "https://doi.org/10.1007/s10984-020-09329-8",
+   "title": "Students’ perceptions of teaching behaviour in Turkish secondary education: a Mokken Scaling of My Teacher Questionnaire",
+   "year": 2020,
+   "cited_by": 21,
+   "authors": [
+    "Sibel Telli",
+    "Ridwan Maulana",
+    "Michelle Helms‐Lorenz"
+   ],
+   "venue": "Learning Environments Research",
+   "type": "article",
+   "abstract": "Teacher behaviour has significant impact on student learning and outcomes and determines the teaching quality in learning environments. The My Teacher Questionnaire (MTQ) has been used to assess students’ perceptions of teaching behaviour in national and international studies with well-cited outcomes. In this cross-sectional survey study, we adjusted and shortened the MTQ for diverse settings in Turkish secondary education, using the nonparametric IRT model, Mokken Scaling (MS). The sample consisted of 12,036 students (grade 9–12, age 15–19 years) involving 446 classes/teachers from 24 general public high schools in Turkey. More than half of the students (n = 6544, 54.40%) were females, while 306 students (2.5%) did not report their gender. The MS polytomous Double Monotonicity Model (DMM) was employed for scaling the individual student data. The ten selected items (MTQ10) showed a strong unidimensional structure (H = 0.61) with good internal reliability (Cronbach’s α = 0.93, Molenaar Sijtsma ρ = 0.93) and construct validity. The final structure was tested on three random data sets and convergent validity of the MTQ10 was examined using student engagement in learning. The scale MTQ10 functioned well across various groups (random samples, genders, grades, subjects). Based on these results, MTQ10 reveals strong psychometric quality for the assessment of students’ perceptions of teaching behaviour with the potential to deepen our understanding of teaching behaviours and teaching quality in Turkey.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7355b9ea2c37e8a8154bfe8c4cebc8dd9a0b0dab",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10984-020-09329-8.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4382467273",
+   "doi": "https://doi.org/10.1007/978-3-031-31678-4_20",
+   "title": "The Mediated Relationship Between Secondary School Student Perceptions of Teaching Behaviour and Self-Reported Academic Engagement Across Six Countries",
+   "year": 2023,
+   "cited_by": 12,
+   "authors": [
+    "Ridwan Maulana",
+    "Rikkert M. van der Lans",
+    "Michelle Helms‐Lorenz",
+    "Sibel Telli",
+    "Yulia Irnidayanti",
+    "Nurul Fadhilah",
+    "Carmen María Fernández García",
+    "Mercedes Inda",
+    "Seyeoung Chun",
+    "Okhwa Lee",
+    "Thelma DE JAGER",
+    "Thys Coetzee"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book-chapter",
+   "abstract": "Limitations in the current knowledge base on the importance of perceived teaching behaviour and student engagement are visible. Past studies on this topic specifically take place in certain contexts (usually the Western context) using various instruments. The current study aims to extend our understanding of the link between perceived teaching behaviour and student engagement based on students’ perceptions using uniform measures across six contrasting national contexts. It also aims to explore the role of certain personal variables in the interplay between students’ perceived teaching behaviour and engagement. In total, 40,788 students in The Netherlands, Spain, Indonesia, South Korea, South Africa, and Turkey participated in the survey using the My Teacher Questionnaire (MTQ) and the Student Engagement scale. Item Response Theory (IRT) and Classical Test Theory (CTT) analyses were used to analyse the student data. Results show that, in general, perceived teaching behaviour is positively related, and mostly strongly, to student engagement across the six educational contexts. This means the higher the perceived teaching behaviour, the higher students reported their academic engagement, and vice versa. Slight differences in the magnitude of relationships between perceived teaching behaviour and engagement are evident. The strongest link was found in the Netherlands, followed by South Korea, South Africa, Indonesia, Turkey, and Spain. Student gender, age, and school subject hardly show effects on the interplay between perceived teaching behaviour and engagement. Implications for research and practice are discussed.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0f856817b2bbf78cd25b46adee6e0e5422c0bf94",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/978-3-031-31678-4_20.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4293055514",
+   "doi": "https://doi.org/10.15366/reice2022.20.3.006",
+   "title": "Docencia Universitaria en Pandemia. Peculiaridades en los Grados de Educación",
+   "year": 2022,
+   "cited_by": 5,
+   "authors": [
+    "Carmen María Fernández García",
+    "Mercedes Inda",
+    "Susana Torío López",
+    "Omar García‐Pérez"
+   ],
+   "venue": "REICE Revista Iberoamericana sobre Calidad Eficacia y Cambio en Educación",
+   "type": "article",
+   "abstract": "The main objective of this paper is to study university students’ perception about teaching effectiveness, during 2020 confinement. Based on the general framework stablished by the ICALT- International Comparative Analysis of Learning and Teaching project, the research will focus on a theoretical model made up by six domains (safe learning climate, efficient classroom management, clarity of instruction, activating teaching, differentiation and teaching-learning strategies). The influence of all these factors on students’ behavioral and emotional engagement will also be studied, trying to verify the existence of differences between Education degrees’ students and all the others. 782 university students made up the sample. The instrument used to collect information was an adaptation to the Spanish university context of the My Teacher questionnaire (Van de Grift, 2007). Results suggest differences between the subjects of the first and second semester, and also in the evaluations carried out by the students of Education vs. other degrees. Among all teaching effectiveness domains, two are the most decisive due to their relationship with students' behavioral and emotional engagement: efficient classroom management and differentiation.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W7134286227",
+   "doi": "https://doi.org/10.3390/bs16030399",
+   "title": "Secondary School Student Perceptions of Beginning Teachers’ Teaching Behaviours and Their Academic Engagement: Multilevel Modelling",
+   "year": 2026,
+   "cited_by": 3,
+   "authors": [
+    "Ridwan Maulana",
+    "Michelle Helms‐Lorenz",
+    "Cor J. M. Suhre"
+   ],
+   "venue": "Behavioral Sciences",
+   "type": "article",
+   "abstract": "Past research has shown engagement during lessons to be pivotal for secondary education students to develop learning skills and to master curriculum objectives. Knowing which teaching behaviours matter most in creating sustainable student engagement is of the utmost importance for schools and school managers to be able to decide on the nature of the support beginning teachers need during their induction period to become competent teachers. Which dimensions of beginning teachers' teaching behaviours are most in need of monitoring and support to guarantee active student engagement are still unclear. To provide some light on this issue, this study used data from a large database containing data of Dutch students' perceptions of their teachers' teaching behaviours during lessons, measured with the My Teacher Questionnaire, and data about self-reports of their own emotional and behavioural engagement during lessons. Our findings, based on multilevel analyses, indicate that differences between teachers' classroom management skills and activating learning practices are the most salient components of teaching behaviour that impact the level of student engagement, regardless of student gender and family background. These findings suggest that, in general, students in Dutch secondary education seem to benefit in terms of academic engagement from efficient classroom management and more intensive and activating instruction practices of their beginning teachers.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e486bfdfc101dc2d8f4689873cae448aa152c2e6",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.mdpi.com/2076-328X/16/3/399/pdf?version=1773139190"
+  },
+  {
+   "openalex": "https://openalex.org/W4417092897",
+   "doi": "https://doi.org/10.55057/ajress.2025.7.9.27",
+   "title": "Students’ Perception on Teachers’ Emotional Support and its Influence on Academic Emotional Well-Being in Seri Insan Borneo Secondary School",
+   "year": 2025,
+   "cited_by": 0,
+   "authors": [],
+   "venue": "Asian Journal of Research in Education and Social Sciences",
+   "type": "article",
+   "abstract": "In recent years, a decline in academic performance among secondary school students at Seri Insan Borneo School in Kota Kinabalu has raised concerns about overlooked factors that may affect learning outcomes particularly students' emotional well-being. Emotional support from teachers, though often undervalued, is increasingly recognized as a key factor influencing students' academic emotions and engagement. The purpose of this study was to investigate the relationship between teacher emotional support and students’ academic emotional well-being, based on the perceptions of secondary school students. A mixed-methods research design was employed to provide a comprehensive understanding of the issue. Quantitative data were collected through a validated questionnaire (My Teacher Questionnaire) administered to 80 secondary school students selected via stratified random sampling across Forms 1 to 5. Qualitative data were gathered through semi-structured interviews with five students to capture deeper insights into their lived experiences with teacher support. Findings from the quantitative analysis revealed a statistically significant but modest positive correlation (r = 0.451, p < 0.05) between teacher support and students' academic emotions. Students consistently reported high levels of satisfaction with teachers who demonstrated attentiveness, provided encouragement, and offered clear explanations. Qualitative analysis further revealed that teacher support fostered motivation, emotional resilience, and self-confidence, while a lack of support often led to disengagement, anxiety, and academic frustration. The study’s findings have several important implications. For educators, the results underscore the need to adopt emotionally supportive teaching strategies that go beyond academic instruction. For school administrators and policymakers especially within the Ministry of Education, this research offers evidence supporting the integration of emotional well-being into teacher training programs and curriculum development, particularly in underrepresented regions like Sabah. This study contributes novel insights to the field of educational research in East Malaysia and highlights the critical role of emotional support in shaping students’ academic journeys.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/fadf9ac294dedac5dfb90d3661bba2925f842c54",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W7132232832",
+   "doi": null,
+   "title": "The Mediated Relationship Between Secondary School Student Perceptions of Teaching Behaviour and Self-Reported Academic Engagement Across Six Countries",
+   "year": 2023,
+   "cited_by": 0,
+   "authors": [
+    "Thys Coetzee",
+    "Thelma DE JAGER",
+    "Okhwa Lee",
+    "Seyeoung Chun",
+    "Mercedes Inda",
+    "Carmen-María Fernández-García",
+    "Nurul Fadhilah",
+    "Yulia Irnidayanti",
+    "Michelle Hemls-Lorenz",
+    "Rikkert M. van der Lans",
+    "Ridwan Maulana",
+    "Sibel Telli"
+   ],
+   "venue": "Çanakkale Onsekiz Mart University AVESIS",
+   "type": "book-chapter",
+   "abstract": "Abstract Limitations in the current knowledge base on the importance of perceived teaching behaviour and student engagement are visible. Past studies on this topic specifically take place in certain contexts (usually the Western context) using various instruments. The current study aims to extend our understanding of the link between perceived teaching behaviour and student engagement based on students’ perceptions using uniform measures across six contrasting national contexts. It also aims to explore the role of certain personal variables in the interplay between students’ perceived teaching behaviour and engagement. In total, 40,788 students in The Netherlands, Spain, Indonesia, South Korea, South Africa, and Turkey participated in the survey using the My Teacher Questionnaire (MTQ) and the Student Engagement scale. Item Response Theory (IRT) and Classical Test Theory (CTT) analyses were used to analyse the student data. Results show that, in general, perceived teaching behaviour is positively related, and mostly strongly, to student engagement across the six educational contexts. This means the higher the perceived teaching behaviour, the higher students reported their academic engagement, and vice versa. Slight differences in the magnitude of relationships between perceived teaching behaviour and engagement are evident. The strongest link was found in the Netherlands, followed by South Korea, South Africa, Indonesia, Turkey, and Spain. Student gender, age, and school subject hardly show effects on the interplay between perceived teaching behaviour and engagement. Implications for research and practice are discussed. Keywords Cross-national study · Secondary education · Student engagement · Student perceptions · Teaching behaviour",
+   "groups": [
+    "top"
+   ]
+  }
+ ]
+}

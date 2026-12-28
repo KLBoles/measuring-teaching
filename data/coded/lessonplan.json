@@ -4,12 +4,12 @@
   "short": "Lesson-plan rubrics",
   "kind": "measure",
   "category": "Planning & task tool",
-  "subject": "Mathematics",
+  "subject": "Content-general",
   "grades": "K–12",
   "developer": "Various; no single developer",
-  "summary": "This entry covers rubrics and coding schemes for judging the quality of mathematics lesson plans, rather than a single instrument. Examples in the literature score plans for technology integration (TPACK-based rubrics), for knowledge for teaching shown in the plan, for attention to student thinking, or for culturally responsive features. Lesson plans are among the most common artifacts in teacher preparation, so these tools are a practical way to assess planning, but plans do not always predict enactment.",
+  "summary": "This entry covers rubrics and coding schemes for judging the quality of lesson plans, rather than a single instrument. Content-general examples score plans for pedagogical adaptivity to learners, for the cognitive demands of planning (the CODE-PLAN model), for implementing collaborative learning, or for technology integration (TPACK-based rubrics). Mathematics-specific tools score plans for knowledge for teaching, attention to student thinking or culturally responsive features. Lesson plans are among the most common artifacts in teacher preparation in every subject, so these tools are a practical way to assess planning, but plans do not always predict enactment.",
   "dimensions": [],
-  "format": "Rubrics or coding schemes applied to written plans, sometimes alongside video of the taught lesson. Content and scales vary by tool. A systematic review frames planning competence with a process model of planning and a view of competence as a continuum.",
+  "format": "Rubrics or coding schemes applied to written plans, sometimes alongside video of the taught lesson. Content and scales vary by tool. Examples include a 17-criterion rubric in three domains (instruction, organization and evaluation) for collaborative-learning plans (W2080475746), content-analysis indicators of pedagogical adaptivity (W3017508431) and six cognitive demands of planning (W3173382873). A systematic review in mathematics frames planning competence with a process model of planning and a view of competence as a continuum.",
   "practice_domains": [
     "Planning",
     "Task selection & cognitive demand",
@@ -26,78 +26,96 @@
     "Program improvement & research"
   ],
   "preservice_status": "Used or adapted with PSTs",
-  "preservice_notes": "Most harvested studies score PSTs' plans. Akyüz assessed 138 preservice mathematics teachers' TPACK through lesson plans, and Fitriati and colleagues used an MKT framework to track problems in prospective teachers' plans across lesson study (16 categories of issues fell to 6). Pepin and colleagues found that reform-oriented textbooks alone did not help PSTs plan for reasoning and proving. Newer studies examine PSTs planning with ChatGPT, where PSTs judged pedagogy fairly well but often missed incorrect mathematics.",
-  "evidence_notes": "A systematic review of 20 studies found that novice teachers have difficulty planning and that their competence is not at an expert level, though it can be developed. Akyüz found lesson-plan (performance) and self-report measures of TPACK largely agreed, except for pedagogy-related domains. Lyublinskaya and Kaplon-Schilis revised the TPACK Levels Rubric and supported its structure with factor analysis of 175 lesson plans and videos. Zazkis and colleagues caution that standard lesson-plan formats may not reflect how teachers actually prepare, and propose 'lesson plays' (scripted dialogue) as an alternative.",
+  "preservice_notes": "Most harvested studies score PSTs' plans. Content-general work includes German studies of plans for demonstration lessons written by 172 and 337 teacher candidates (W3017508431, W3173382873) and a rubric applied to 323 second-year PSTs' collaborative-learning plans (W2080475746); science studies scored PSTs' plans for TPACK, including plans that used ChatGPT (W2315183156, W4396941333). In mathematics, Akyüz assessed 138 preservice teachers' TPACK through lesson plans (W2808190467), Fitriati and colleagues tracked problems in prospective teachers' plans across lesson study (W4322628604), and Pepin and colleagues found that reform-oriented textbooks alone did not help PSTs plan for reasoning and proving (W4410207987). Newer mathematics studies examine PSTs planning with ChatGPT, where PSTs judged pedagogy fairly well but often missed incorrect mathematics (W4403656925).",
+  "evidence_notes": "Across subjects, PSTs' general pedagogical knowledge of adaptivity predicted adaptivity in their written plans, which in turn related to their self-reported teaching of the lesson (W3017508431), and the CODE-PLAN study reported construct, curricular and predictive validity evidence for planning-competence measures (W3173382873). A scoping review of 16 studies found that ICT integration in plans is predicted by teacher knowledge and beliefs and predicts observed teaching (W4308145581), though better design justifications did not always produce better plans (W2914350328). In mathematics, a systematic review of 20 studies found that novices have difficulty planning (W4367179938); Akyüz found plan-based and self-report TPACK measures largely agreed except in pedagogy-related domains (W2808190467); and the revised TPACK Levels Rubric was supported by factor analysis of 175 mathematics lesson plans and videos (W4210758959). Zazkis and colleagues caution that standard plan formats may not reflect how teachers actually prepare (W177223955).",
   "access": "Varies/unclear",
   "access_note": "Most rubrics are published in articles; some require contacting the authors.",
   "considerations": [
-    "Decide what you want plans to show (task demand, anticipated student thinking, use of representations) and pick or build a rubric for that, rather than scoring format compliance.",
+    "Decide what you want plans to show (adaptation to learners, task demand, anticipated student thinking, grouping, use of technology) and pick or build a rubric for that, rather than scoring format compliance.",
     "Plans can under- or over-represent what candidates do; pair plan scores with a rehearsal or observed lesson.",
-    "Lesson plays or anticipated-dialogue sections can reveal candidates' thinking about student responses better than a template.",
-    "With AI-assisted planning, add criteria for checking the mathematics and cognitive demand of generated material."
+    "Content-general rubrics travel across subjects, but add subject-specific criteria (for example, mathematical accuracy or scientific practices) where disciplinary quality matters.",
+    "Lesson plays or anticipated-dialogue sections can reveal candidates' thinking about student responses better than a template (W177223955).",
+    "With AI-assisted planning, add criteria for checking the accuracy and cognitive demand of generated material (W4403656925, W4396941333)."
   ],
   "key_papers": [
     {
+      "openalex": "https://openalex.org/W3017508431",
+      "why": "Standardised content analysis of pedagogical adaptivity in PSTs' written plans; links to knowledge and practice (content-general)."
+    },
+    {
+      "openalex": "https://openalex.org/W3173382873",
+      "why": "CODE-PLAN model: six cognitive demands of planning, applied to 337 candidates' plans (content-general)."
+    },
+    {
+      "openalex": "https://openalex.org/W2080475746",
+      "why": "17-criterion rubric for plans implementing collaborative learning, applied to 323 PST plans (content-general)."
+    },
+    {
+      "openalex": "https://openalex.org/W4308145581",
+      "why": "Scoping review of measures of ICT integration in lesson plans (content-general)."
+    },
+    {
       "openalex": "https://openalex.org/W4367179938",
-      "why": "Systematic review of empirical research on teacher competence in mathematics lesson planning."
+      "why": "Systematic review of empirical research on teacher competence in lesson planning (mathematics)."
     },
     {
       "openalex": "https://openalex.org/W2808190467",
-      "why": "Performance assessment of PSTs' TPACK through lesson plans, compared with self-report."
+      "why": "Performance assessment of PSTs' TPACK through lesson plans, compared with self-report (mathematics)."
     },
     {
       "openalex": "https://openalex.org/W4210758959",
-      "why": "Revision and validation of the TPACK Levels Rubric on lesson plans and videos."
-    },
-    {
-      "openalex": "https://openalex.org/W2998678747",
-      "why": "Teachers' knowledge and motivation as predictors of technology-enhanced lesson plan quality."
+      "why": "Revision and validation of the TPACK Levels Rubric on mathematics lesson plans and videos."
     },
     {
       "openalex": "https://openalex.org/W177223955",
       "why": "Lesson plays as an alternative to traditional lesson plans."
-    },
-    {
-      "openalex": "https://openalex.org/W2066391064",
-      "why": "CRMT lesson analysis tool, a rubric that can be applied to lesson plans."
     }
   ],
   "pst_papers": [
+    {
+      "openalex": "https://openalex.org/W3017508431",
+      "why": "172 preservice teachers' demonstration-lesson plans analysed for pedagogical adaptivity."
+    },
+    {
+      "openalex": "https://openalex.org/W2080475746",
+      "why": "323 second-year PSTs' collaborative-learning plans scored with a rubric."
+    },
+    {
+      "openalex": "https://openalex.org/W2315183156",
+      "why": "Pre-service science teachers' plans and microteaching assessed for TPACK."
+    },
+    {
+      "openalex": "https://openalex.org/W4396941333",
+      "why": "29 pre-service elementary teachers' ChatGPT-integrated science plans scored with a TPACK-based rubric."
+    },
     {
       "openalex": "https://openalex.org/W2808190467",
       "why": "138 preservice mathematics teachers' lesson plans scored for TPACK."
     },
     {
       "openalex": "https://openalex.org/W4322628604",
-      "why": "Prospective teachers' lesson plans analyzed with an MKT framework across lesson study."
-    },
-    {
-      "openalex": "https://openalex.org/W4410207987",
-      "why": "PSTs planned reasoning-and-proving lessons with curriculum resources."
+      "why": "Prospective mathematics teachers' lesson plans analyzed with an MKT framework across lesson study."
     },
     {
       "openalex": "https://openalex.org/W4403656925",
-      "why": "Secondary PSTs used ChatGPT as a lesson-planning assistant and evaluated its output."
+      "why": "Secondary mathematics PSTs used ChatGPT as a lesson-planning assistant and evaluated its output."
     },
     {
-      "openalex": "https://openalex.org/W4387501783",
-      "why": "Planning to support rigorous questioning sequences for eliciting student thinking."
-    },
-    {
-      "openalex": "https://openalex.org/W2013854944",
-      "why": "Pre-service mathematics teachers' revisions of their own projects in a learning portfolio."
+      "openalex": "https://openalex.org/W4410207987",
+      "why": "Mathematics PSTs planned reasoning-and-proving lessons with curriculum resources."
     }
   ],
   "related": [
     "taskanalysis",
+    "cpast",
     "fivepractices",
     "crmt",
-    "artzt",
-    "nctm"
+    "rehearsal"
   ],
   "verify": [
     "This entry is a category, not one instrument; decide whether the site should feature a specific rubric.",
+    "The harvest query for this entry (data/seed.json) requires 'mathematics'; the content-general papers cited here come from the planning-domain harvest (data/raw/dom_g-planning.json). Consider re-running the lessonplan harvest without the mathematics term.",
     "Abstracts were missing for Orr & Bieda (2023), Backfisch et al. (2019) and Cáceres et al. (2010); 'why' lines rely on titles or TLDRs.",
-    "Whether Orr & Bieda studied PSTs specifically."
+    "Whether Orr & Bieda studied PSTs specifically (W4387501783, no longer listed as a PST paper)."
   ]
 }

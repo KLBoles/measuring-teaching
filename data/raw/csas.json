@@ -1,0 +1,607 @@
+{
+ "id": "csas",
+ "name": "Classroom Strategies Assessment System (CSAS)",
+ "query": "\"Classroom Strategies Assessment System\"",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 28,
+  "preservice": 0,
+  "preservice_math": 0
+ },
+ "by_year": {
+  "2018": 8,
+  "2019": 5,
+  "2020": 3,
+  "2024": 3,
+  "2017": 2,
+  "2021": 2,
+  "2023": 2,
+  "2014": 1,
+  "2016": 1,
+  "2022": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W2890117257",
+   "doi": "https://doi.org/10.1177/0143034318798045",
+   "title": "Relation of teacher self-efficacy and classroom practices: A preliminary investigation",
+   "year": 2018,
+   "cited_by": 294,
+   "authors": [
+    "Maria S. Poulou",
+    "Linda A. Reddy",
+    "Christopher M. Dudek"
+   ],
+   "venue": "School Psychology International",
+   "type": "article",
+   "abstract": "Teachers’ perceptions of self-efficacy are one of the few individual characteristics that predict teacher practice. There is limited research linking teachers’ perceptions of self-efficacy and actual classroom practices. The study examined teacher’ perceptions of self-efficacy and actual instructional and behavior management practices using the Classroom strategies assessment system (CSAS), a multidimensional validated observation system. Fifty-eight Greek teachers completed the Teacher sense of efficacy scale (TSES) and were observed using the CSAS by independent observers. Significant differences between teachers’ self-reported self-efficacy and observers’ ratings were found in the domain of instructional strategies. Implications for research, professional development and school psychological practice are discussed.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/976e1c69b2d929975bbd3511cacb9dcf44863d77",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2833296325",
+   "doi": "https://doi.org/10.1037/spq0000268",
+   "title": "Measuring teacher practices and student academic engagement: A convergent validity study.",
+   "year": 2019,
+   "cited_by": 162,
+   "authors": [
+    "Adam J. Lekwa",
+    "Linda A. Reddy",
+    "Elisa Steele Shernoff"
+   ],
+   "venue": "School Psychology",
+   "type": "article",
+   "abstract": "We examined the convergent validity of observer ratings of teachers' use of evidence-based instructional and behavior management practices using the Classroom Strategies Assessment System (CSAS; Reddy & Dudek, 2014) with student academic engagement as measured by the Cooperative Learning Observational Code for Kids (CLOCK; Volpe & DiPerna, 2010). This study was conducted with a sample of 107 teachers and 2,000 students in 11 urban elementary schools serving students in a community with high concentrations of poverty. Correlational and multiple linear regression analyses examined whether CSAS instructional and behavior management scores predicted classwide academic engagement. Results provide initial evidence of the relationship between observer ratings of teacher practices and student engagement. Specifically, CSAS scores indicating higher quality instruction and behavior management were associated with higher student engagement. Multiple linear regression revealed that instructional practice scores (as measured by the CSAS) uniquely predicted student academic engagement (i.e., attention and participation during instruction) while behavior management practice scores did not. Implications for future research and practice are discussed. (PsycINFO Database Record (c) 2019 APA, all rights reserved).",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/af0b3a1c22376a0238bd8c6c10e188c7d4f977d4",
+   "tldr": "Results provide initial evidence of the relationship between observer ratings of teacher practices and student engagement, and CSAS scores indicating higher quality instruction and behavior management were associated with higher student engagement.",
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2797492311",
+   "doi": "https://doi.org/10.1037/spq0000223",
+   "title": "Teacher coaching supported by formative assessment for improving classroom practices.",
+   "year": 2018,
+   "cited_by": 119,
+   "authors": [
+    "Gregory A. Fabiano",
+    "Linda A. Reddy",
+    "Christopher M. Dudek"
+   ],
+   "venue": "School Psychology Quarterly",
+   "type": "article",
+   "abstract": "The present study is a wait-list controlled, randomized study investigating a teacher coaching approach that emphasizes formative assessment and visual performance feedback to enhance elementary school teachers' classroom practices. The coaching model targeted instructional and behavioral management practices as measured by the Classroom Strategies Assessment System (CSAS) Observer and Teacher Forms. The sample included 89 general education teachers, stratified by grade level, and randomly assigned to 1 of 2 conditions: (a) immediate coaching, or (b) waitlist control. Results indicated that, relative to the waitlist control, teachers in immediate coaching demonstrated significantly greater improvements in observations of behavior management strategy use but not for observations of instructional strategy use. Observer- and teacher-completed ratings of behavioral management strategy use at postassessment were significantly improved by both raters; ratings of instructional strategy use were significantly improved for teacher but not observer ratings. A brief coaching intervention improved teachers' use of observed behavior management strategies and self-reported use of behavior management and instructional strategies. (PsycINFO Database Record",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c002b00a4be67ae4641c0c9929459e30d4dab43f",
+   "tldr": "A wait-list controlled, randomized study investigating a teacher coaching approach that emphasizes formative assessment and visual performance feedback to enhance elementary school teachers’ classroom practices indicated that teachers in immediate coaching demonstrated significantly greater improvements in observations of behavior management strategy use but not for observations of instructional strategy use.",
+   "influential": 5,
+   "oa_pdf": "https://doi.org/10.1037/spq0000223"
+  },
+  {
+   "openalex": "https://openalex.org/W3163842347",
+   "doi": "https://doi.org/10.1016/j.jsp.2021.04.001",
+   "title": "A randomized controlled trial of instructional coaching in high-poverty urban schools: Examining teacher practices and student outcomes",
+   "year": 2021,
+   "cited_by": 101,
+   "authors": [
+    "Linda A. Reddy",
+    "Elisa Steele Shernoff",
+    "Adam J. Lekwa"
+   ],
+   "venue": "Journal of School Psychology",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f264ec011fc177e634ed9f66098765da7e6deb00",
+   "tldr": "Investigation of the effectiveness of the Classroom Strategies Coaching Model in 14 high-poverty urban elementary schools found teachers in the CSC coaching condition demonstrated significant improvements in quality of instruction, behavior management, and class wide student academic engagement.",
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2902638016",
+   "doi": "https://doi.org/10.1037/spq0000293",
+   "title": "Assessment of teaching to predict gains in student achievement in urban schools.",
+   "year": 2019,
+   "cited_by": 83,
+   "authors": [
+    "Adam J. Lekwa",
+    "Linda A. Reddy",
+    "Christopher M. Dudek",
+    "Anh N. Hua"
+   ],
+   "venue": "School Psychology",
+   "type": "article",
+   "abstract": "We examined the degree to which assessment of teachers' instructional and behavior management practices, as measured by the Classroom Strategies Assessment System (CSAS; Reddy & Dudek, 2014), relates to gains in student achievement as measured by the Measures of Academic Progress (Northwest Evaluation Association [NWEA], 2011). Two-level hierarchical linear modeling was applied to achievement scores from 2,771 students in 130 kindergarten through 8th-grade classrooms in 13 urban schools serving students in communities with high concentrations of poverty. Results suggest that teachers' use of evidence-based instructional and behavior management strategies, as measured by the CSAS, were associated with reading and mathematics gains. In general, students in classrooms with higher quality use of evidence-based teaching strategies exhibited greater gains, whereas students in classrooms with lower quality use of effective strategies exhibited lesser gains. Implications of these findings for research and educational practice are presented. (PsycINFO Database Record (c) 2019 APA, all rights reserved).",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1d950c1d883750a719ae51e1dc51d3a4fa7e6e0d",
+   "tldr": "Teachers' use of evidence-based instructional and behavior management strategies, as measured by the CSAS, were associated with reading and mathematics gains and students in classrooms with lower quality use of effective strategies exhibited lesser gains.",
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.1037/spq0000293"
+  },
+  {
+   "openalex": "https://openalex.org/W2904651758",
+   "doi": "https://doi.org/10.1037/spq0000302",
+   "title": "Coaching to improve teacher instruction and behavior management in a high poverty school: A case study.",
+   "year": 2019,
+   "cited_by": 69,
+   "authors": [
+    "Linda A. Reddy",
+    "Elisa Steele Shernoff",
+    "Adam J. Lekwa",
+    "Christian Matthews",
+    "William Jeffrey Davis",
+    "Christopher M. Dudek"
+   ],
+   "venue": "School Psychology",
+   "type": "article",
+   "abstract": "This case study describes in depth the actions and processes associated with implementing the Classroom Strategies Coaching (CSC) model with a 3rd-grade teacher, Sara. The CSC model uses formative assessment data to support teachers' use of evidenced-based instructional and behavior management practices. The CSC model took place across 8 weeks in a high poverty school. Findings highlight increased use of behavior praise and concept summaries by Sara (single subject effect sizes of 8.49, .56) and reduced need for practice changes in academic performance feedback and behavior praise (as measured by Classroom Strategies Assessment System discrepancy scores [i.e., ∑ recommended frequency-observed frequency]; effect sizes of -1.21, -1.77). Improvements in student academic engagement (effect size of 2.55) and teacher reported instructional support were also found. (PsycINFO Database Record (c) 2019 APA, all rights reserved).",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ca10292e53257d7f0a805d4a57d842eee1c9969d",
+   "tldr": "This case study describes in depth the actions and processes associated with implementing the Classroom Strategies Coaching (CSC) model with a 3rd-grade teacher, Sara, and highlights increased use of behavior praise and concept summaries by Sara.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2810038177",
+   "doi": "https://doi.org/10.1007/s40688-018-0196-8",
+   "title": "Measuring Teacher Practices to Inform Student Achievement in High Poverty Schools: a Predictive Validity Study",
+   "year": 2018,
+   "cited_by": 69,
+   "authors": [
+    "Christopher M. Dudek",
+    "Linda A. Reddy",
+    "Adam J. Lekwa"
+   ],
+   "venue": "Contemporary School Psychology",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5b344f9d55ecd187f3e67c87bfb5f3bb615cb562",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4321601147",
+   "doi": "https://doi.org/10.3389/fpsyg.2023.1074278",
+   "title": "Teachers and school administrators’ experiences with professional development feedback: The classroom strategies assessment system implementation",
+   "year": 2023,
+   "cited_by": 61,
+   "authors": [
+    "Maria S. Poulou",
+    "Linda A. Reddy",
+    "Christopher M. Dudek"
+   ],
+   "venue": "Frontiers in Psychology",
+   "type": "article",
+   "abstract": "To support teachers' evaluation and professional development valid assessments that measure teachers' classroom practices and capture teachers' strengths and areas in need of improvement are needed. The current study examined school administrators' and teachers' experiences of Professional Development (PD), with the use of the Classroom Strategies Assessment System (CSAS), a classroom observational assessment that measures universal classroom instructional and behavioral practices, and their perceptions of the usability of CSAS for supporting PD. The study also examined school administrators' ratings of elementary school teachers' use of evidence-based instructional and behavior management practices, as an illustrative example of how performance feedback was implemented. Three school administrators observed 31 elementary school teachers three times each using the CSAS Greek version. Following each observation, teachers received brief performance feedback based on CSAS scores from their school administrator. School administrators and teachers completed the System Usability Scale to assess the usability of the CSAS administration. Semi-structured interviews with 19 of the participating teachers were conducted to further explore teachers' professional development experiences. Overall, teacher interviews expressed their need for professional development in the areas of instructional and behavior management practices and perceived CSAS feedback helpful for instructional improvement. Findings also suggest some improvements in the frequency and quality of teacher instructional and behavior management practices as measured by the CSAS. Implications for practices and research are discussed.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f580f41d2bfc94dc8bd574761ff95bc103b72f03",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://www.frontiersin.org/articles/10.3389/fpsyg.2023.1074278/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2804637877",
+   "doi": "https://doi.org/10.1177/1534508418772919",
+   "title": "Improving Universal Classroom Practices Through Teacher Formative Assessment and Coaching",
+   "year": 2018,
+   "cited_by": 55,
+   "authors": [
+    "Christopher M. Dudek",
+    "Linda A. Reddy",
+    "Adam J. Lekwa",
+    "Anh N. Hua",
+    "Gregory A. Fabiano"
+   ],
+   "venue": "Assessment for Effective Intervention",
+   "type": "article",
+   "abstract": "This article presents the Classroom Strategies Coaching (CSC) Model, a data-driven coaching approach that uses teacher formative assessment data to drive improvements in universal practices. The classroom strategies assessment system (CSAS), a formative assessment of evidence-based instructional and behavioral management practices was used to facilitate the coaching process. Results from 32 elementary school teachers who received brief coaching after participating as waitlist controls in a randomized controlled trial are presented. Teachers’ practices remained stable across baseline periods. Following coaching, teachers displayed improvements toward their behavioral management goals (e.g., ds = .50–.83). Results also showed meaningful reductions in the overall need for change in instruction ( d = .88) and in behavior management practices ( d = .68) at postintervention. Findings illustrate the benefits of integrating teacher formative assessment in coaching to improve teaching practices. Implications for practice and future directions are outlined.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/75a1b62a6ec85d2009fdc56f23b7895edfefed44",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2507811023",
+   "doi": "https://doi.org/10.4018/978-1-5225-0669-0.ch003",
+   "title": "Advancing Instructional Coaching with Teacher Formative Assessment and Input",
+   "year": 2016,
+   "cited_by": 43,
+   "authors": [
+    "Adam J. Lekwa",
+    "Linda A. Reddy",
+    "Elisa Steele Shernoff"
+   ],
+   "venue": "Advances in educational marketing, administration, and leadership book series",
+   "type": "book-chapter",
+   "abstract": "With increased attention to teacher quality and accountability, instructional coaching has emerged as a popular form of teacher support and professional development in literacy and other areas of instruction. Despite significant interest from school personnel, researchers, and federal funders, there remains a lack of consensus around the key components and activities of instructional coaching. To that end, studies that use quantitative and qualitative methods can offer valuable information on the development and validation of coaching practices. This chapter briefly describes the Classroom Strategies Assessment System Coaching Model that draws on the adult learning and formative assessment literature. We offer key observations of educators' knowledge of and experience in instructional coaching from focus groups conducted with teachers in high-poverty, urban elementary schools. Directions for practice and research are discussed.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/40610708f812bb8e92bbf36da348b008ebbca2c4",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.7282/t3833v4w"
+  },
+  {
+   "openalex": "https://openalex.org/W3107213759",
+   "doi": "https://doi.org/10.1177/0022219420970194",
+   "title": "Comparison of the Effects of Coaching for General and Special Education Teachers in High-Poverty Urban Elementary Schools",
+   "year": 2020,
+   "cited_by": 36,
+   "authors": [
+    "Linda A. Reddy",
+    "Adam J. Lekwa",
+    "Elisa Steele Shernoff"
+   ],
+   "venue": "Journal of Learning Disabilities",
+   "type": "article",
+   "abstract": "Research that examines coaching approaches for special education teachers is very limited. This study, a secondary analysis of a wait-list controlled, randomized trial (106 teachers, 2,195 students, 18 schools), investigated the effects of a data-driven coaching that integrated observational assessment and performance feedback on general education (GE) versus special education (SE) teacher practices and student outcomes in high-poverty urban elementary schools. Coaches used observational data via the Classroom Strategies Assessment System to identify practice needs, set goals, create plans, and monitor progress toward goals. Prior to coaching, GE and SE teachers were observed using evidence-based instructional and behavior management practices; however, some practices were at rates lower than recommended by the research literature. Results suggest that goal selection and frequency and quality of practices were generally comparable between GE and SE teachers. However, SE teachers used 30% fewer behavior corrective feedback statements, on average, than GE teachers (p = .04). Overall, the effect of the coaching intervention did not differ across GE and SE teachers; both had significantly improved instructional and behavior management practices and student outcomes when compared with teachers in the control condition. Limitations and future directions for research and practice are discussed.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e005e277a01a8475f255ef43aea9c54930ef6eef",
+   "tldr": "Overall, the effect of the coaching intervention did not differ across GE and SE teachers; both had significantly improved instructional and behavior management practices and student outcomes when compared with teachers in the control condition.",
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3014394747",
+   "doi": "https://doi.org/10.1177/0734282920913394",
+   "title": "Evaluation of Teacher Practices and Student Achievement in High-Poverty Schools",
+   "year": 2020,
+   "cited_by": 27,
+   "authors": [
+    "Linda A. Reddy",
+    "Adam J. Lekwa",
+    "Christopher M. Dudek",
+    "Ryan J. Kettler",
+    "Anh N. Hua"
+   ],
+   "venue": "Journal of Psychoeducational Assessment",
+   "type": "article",
+   "abstract": "This investigation examined whether teacher practices, as measured by the Classroom Strategies Assessment System (CSAS), were associated with students’ proficiency and gain scores, as measured by the Measure of Academic Progress (MAP), in 13 high-poverty charter schools in New Jersey. Results from two-level hierarchical linear models, fitted to a sample of 2,188 Kindergarteners through eighth-grade students in 110 classrooms, revealed that instructional and behavior management strategies on the CSAS were associated with (a) MAP gains in mathematics but not in reading and (b) MAP Rasch Unit (RIT) (proficiency) scores in mathematics and reading. The relationship between CSAS scores and student achievement did not differ across grade levels. In general, students in classrooms with higher quality use of classroom strategies exhibited higher gains in mathematics and proficiency scores in mathematics and reading. Implications for research and educational practices are discussed.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c4d98aa166371ff401185d337ee8efb4d25d9f5d",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2954235616",
+   "doi": "https://doi.org/10.1016/j.stueduc.2019.05.001",
+   "title": "Use of observational measures to predict student achievement",
+   "year": 2019,
+   "cited_by": 25,
+   "authors": [
+    "Linda A. Reddy",
+    "Anh N. Hua",
+    "Christopher M. Dudek",
+    "Ryan J. Kettler",
+    "Adam J. Lekwa",
+    "Ilona Arnold-Berkovits",
+    "Kevin Crouse"
+   ],
+   "venue": "Studies In Educational Evaluation",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1745a68eb90bb069da8732dd75725cd622dfc413",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4288535382",
+   "doi": "https://doi.org/10.1177/15345084221112858",
+   "title": "Convergence Between Teacher Self-Report and School Administrator Observation Ratings Using the Classroom Strategies Assessment System",
+   "year": 2022,
+   "cited_by": 23,
+   "authors": [
+    "Nicole B. Wiggs",
+    "Linda A. Reddy",
+    "Ryan J. Kettler",
+    "Anh N. Hua",
+    "Christopher M. Dudek",
+    "Adam J. Lekwa",
+    "Briana Bronstein"
+   ],
+   "venue": "Assessment for Effective Intervention",
+   "type": "article",
+   "abstract": "The Classroom Strategies Assessment System (CSAS) is a multi-rater, multi-method (direct observation and rating scale methodology) assessment of teachers’ use of research-based instructional and behavior management strategies. The present study investigated the association between teacher self-report and school administrator ratings using the CSAS Teacher (CSAS-T) and Observer (CSAS-O) Forms in 15 high-poverty U.S. charter schools. The CSAS-T and CSAS-O were designed to be used concurrently as a valid formative assessment of teacher practice. Findings include small, but statistically significant correlations between the CSAS-T and CSAS-O. Analysis of a multi-trait–multi-method (MTMM) matrix found teachers and observers to be measuring different constructs. No mean score differences were found between teacher self-reported instruction and behavior management strategy use compared with school administrators’ observed ratings. Furthermore, school administrators and teachers have similar ratings of overall effectiveness, with the majority of teachers in the sample being rated at or above effective. Overall, findings offer support for using the CSAS-O and CSAS-T for guiding professional development conversations.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/df84c6ba3349e65dee33299b1ed62c21352ce3de",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4388639455",
+   "doi": "https://doi.org/10.1037/spq0000593",
+   "title": "Are “well” teachers “better” teachers? A look into the relationship between first-year teacher emotion and use of evidence-based instructional strategies.",
+   "year": 2024,
+   "cited_by": 21,
+   "authors": [
+    "Hannah Mennes",
+    "Nathaniel P. von der Embse",
+    "Eunsook Kim",
+    "Padmavati Sundar",
+    "Daijah Hines",
+    "Megan Welliver"
+   ],
+   "venue": "School Psychology",
+   "type": "article",
+   "abstract": "Teachers experience significant stress with 93% reported high levels of stress (Herman et al., 2018), and literature examining teacher stress levels during the COVID-19 pandemic reveals that 30 percent of teachers experience significantly high levels of stress (Silva et al., 2021). Low levels of teacher well-being and higher levels of stress have been linked to punitive behavior management (Jennings & Greenberg, 2009) and lower student academic achievement (Goddard et al., 2000). The aim of the present study is to explore the relationship between teacher emotion and use of evidence-based instructional strategies that promote student success. In this study, 17 first-year teachers completed a novel measurement, inclusive of single-item scales intended to assess feelings of stress, efficacy, and school connectedness, several times a day, each day of the week, for 1 month. The classroom strategies assessment system of evidence-based academic and behavioral instructional strategies was used in weekly teacher observations. Results indicated validity between these single-item scales and established measures of teacher well-being. A positive relationship between teachers' in-the-moment well-being and evidence-based instruction was found, as well as substantial variation in teacher emotional response across days and weeks. Implications and future directions are discussed. (PsycInfo Database Record (c) 2024 APA, all rights reserved).",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c2f445e927b9772f1d9af2d8ecd3800de18b28e5",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2524038471",
+   "doi": "https://doi.org/10.1037/spq0000176",
+   "title": "Observer and student ratings of the class environment: A preliminary investigation of convergence.",
+   "year": 2017,
+   "cited_by": 18,
+   "authors": [
+    "Peter M. Nelson",
+    "Linda A. Reddy",
+    "Christopher M. Dudek",
+    "Adam J. Lekwa"
+   ],
+   "venue": "School Psychology Quarterly",
+   "type": "article",
+   "abstract": "The present study examined the relationship between student and observer ratings of the class environment. More specifically, class responses on the Responsive Environmental Assessment for Classroom Teaching (REACT; Theodore J. Christ & Colleagues, 2015) were compared with observer ratings on the Classroom Strategies Assessment System-Observer Form (Reddy, Fabiano, & Dudek, 2013). This study included 38 teachers and 582 students from 5 high-poverty schools. Observational data were reported as discrepancy scores, which reflect the difference between the recommended frequency and observed frequency of specific instructional and behavioral management strategies for classroom teachers. Pearson correlations were used to evaluate the relationship between the 6 subscales included on the REACT and the 9 subscales included on the CSAS-O. Results provide preliminary evidence for the relationship between observer and student ratings of the class environment. More specifically, as discrepancy scores decreased, student ratings of the class environment tended to be more positive. The relationship between the REACT and the CSAS-O differed across subscales; however, in general, subscales that were conceptually similar tended to demonstrate stronger relationships than subscales that were conceptually distinct. Thus, the observed results also provide preliminary evidence that students are capable of discriminating between the quality of different components of the class environment. The potential use of both observer and student ratings of the class environment to provide teachers with a more robust and comprehensive reference for professional development purposes is discussed within the context of a tiered model of support. (PsycINFO Database Record",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bda1da470326ee3b4abf3873a08df2841f1b1e44",
+   "tldr": "As discrepancy scores decreased, student ratings of the class environment tended to be more positive, providing preliminary evidence that students are capable of discriminating between the quality of different components of theclass environment.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2964126756",
+   "doi": "https://doi.org/10.1177/1534508419862863",
+   "title": "The Relationship Between School Administrator and Teacher Ratings of Classroom Practices and Student Achievement in High-Poverty Schools",
+   "year": 2019,
+   "cited_by": 15,
+   "authors": [
+    "Linda A. Reddy",
+    "Anh N. Hua",
+    "Christopher M. Dudek",
+    "Ryan J. Kettler",
+    "Ilona Arnold-Berkovits",
+    "Adam J. Lekwa",
+    "Kevin Crouse",
+    "Alexander Kurz",
+    "Jiefang Hu"
+   ],
+   "venue": "Assessment for Effective Intervention",
+   "type": "article",
+   "abstract": "This study examined the relationship of school administrator and teacher self-ratings of instructional and behavioral management practices to student growth on statewide achievement tests (Partnership for Assessment of Readiness for College and Career [PARCC]). The study included 78 teachers and 1,594 students from fourth through eighth grades in nine high-poverty charter schools. Observation scores completed by school administrator and teacher self-ratings were collected on the Classroom Strategies Assessment System (CSAS), an observational assessment that reports outcomes as discrepancy scores: differences between recommended frequency and observed frequency of specific instructional and behavior management strategies for teachers. Correlations revealed negative relations between both informants’ discrepancy scores and PARCC growth scores, demonstrating that teachers with lower discrepancy scores tended to have students with greater PARCC growth scores. Hierarchical multiple regression analyses revealed school administrator and teacher CSAS total discrepancy scores were related to student performance on PARCC mathematics, but not English Language Arts (ELA), and teachers’ CSAS Total discrepancy scores explained an additional 4.8% of variance in PARCC mathematics. Implications of findings for professional development and research are offered.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e9a51d60c36c59ac4e3977918bc4f2810343c881",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2889642237",
+   "doi": "https://doi.org/10.1016/j.stueduc.2018.08.004",
+   "title": "Multi-method teacher evaluation for high poverty schools: Observations and self-ratings of instructional and behavioral management",
+   "year": 2018,
+   "cited_by": 15,
+   "authors": [
+    "Ryan J. Kettler",
+    "Ilona Arnold-Berkovits",
+    "Linda A. Reddy",
+    "Alexander Kurz",
+    "Christopher M. Dudek",
+    "Anh N. Hua",
+    "Adam J. Lekwa"
+   ],
+   "venue": "Studies In Educational Evaluation",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6447969f2d635f557e9df7b945c93851259037f0",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3008692035",
+   "doi": "https://doi.org/10.1037/spq0000355",
+   "title": "The magnitude and precision of estimates of change in formative teacher assessment.",
+   "year": 2020,
+   "cited_by": 14,
+   "authors": [
+    "Adam J. Lekwa",
+    "Linda A. Reddy",
+    "Elisa Steele Shernoff"
+   ],
+   "venue": "School Psychology",
+   "type": "article",
+   "abstract": "Despite growing interest in formative assessment of teacher practices, research on rates of change in teachers' practices is sparse. This is the first study to examine the characteristics of observed change in classroom practices using the Classroom Strategies Assessment System (CSAS) across alternative schedules of data collection during instructional coaching. Our primary objectives included examining (a) the magnitude, variability, and precision of estimates of average rates of change in teacher practices and (b) the impact of data collection duration (i.e., number of weeks of data collection) and density (i.e., the number of classroom observations per week) on the precision of estimates of rates of change over time. A sample of teachers (N = 63) participating in instructional coaching was observed 14 times during coaching using the CSAS. Findings revealed a significant gradual improvement in strategy use, with significant between-teacher variation in rates of change. The frequency of observations was associated with the precision of estimates for average rates of change across teachers and for individual teachers, providing initial guidance on minimum number of observations required to monitor change in practice over time. (PsycINFO Database Record (c) 2020 APA, all rights reserved).",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/66694df684f1296e066f5b311a9e72c69d7df342",
+   "tldr": "The frequency of observations was associated with the precision of estimates for average rates of change across teachers and for individual teachers, providing initial guidance on minimum number of observations required to monitor change in practice over time.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4405080768",
+   "doi": "https://doi.org/10.3389/fpsyg.2024.1529198",
+   "title": "Editorial: Highlights in educational psychology: teacher-student relationship",
+   "year": 2024,
+   "cited_by": 9,
+   "authors": [
+    "Claudio Longobardi",
+    "Elisabetta Sagone",
+    "Alberto Crescentini"
+   ],
+   "venue": "Frontiers in Psychology",
+   "type": "editorial",
+   "abstract": "another Chinese study, Xu and colleagues found that perceived teacher support indirectly fosters student engagement by fulfilling psychological needs. These studies collectively highlight that teacher-student relationships and perceived support promote greater school engagement and adjustment across diverse cultural settings. Student characteristics also influence teacher-student dynamics. Studies suggest that certain student behaviors and qualities affect teacher perceptions and interaction styles. Shi et al. investigated which traits make preschool children \"teacher's pets\" and found proactive, enthusiastic, and obedient children were favored, while vulnerable or anxious children were less so. Understanding how student traits impact teacher perception and relationship quality could help educators develop strategies to ensure all students benefit equally from positive teacher interactions. Most research on teacher-student relationships has focused on the primary and secondary school levels. However, recent studies have begun to explore these dynamics in universities. Yin and Lou identified self-regulation as a mediating factor between teacher support and online learning engagement among Chinese university students. Wang and colleagues, drawing on attachment theory, found that reciprocity in teacher-student interactions fosters a sense of belonging to the university, with social group attachment further strengthening this effect. Another study by Pan and Yao demonstrated that teacher support and positive teacherstudent relationships significantly influence student engagement in China. Similarly, Li's research showed that promoting positive teacher-student relationships and a growth mindset enhances enjoyment and engagement in language learning among college students. Research is also uncovering the impact of teacher-student relationships on teachers' wellbeing. Zheng et al., for instance, found that positive teacher-student relationships mediate the relationship between gratitude, job crafting, and well-being among Chinese English teachers, who often face high burnout risks. In Shanghai, Wang and colleagues linked positive teacher-student relationships to reduced emotional exhaustion, finding that such relationships enhance teachers' motivation, a protective factor against burnout. This special issue also highlights tools that can aid in researching and enhancing teacherstudent relationships. For example, Poulou and colleagues presented the Classroom Strat",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/af2f8e544333244e9079d08a94a97c33758bfbd6",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2024.1529198/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4321763838",
+   "doi": "https://doi.org/10.1007/s11092-023-09405-6",
+   "title": "One size does not fit all: a concurrent analysis of the framework for teaching and the Classroom Strategies Assessment System",
+   "year": 2023,
+   "cited_by": 8,
+   "authors": [
+    "Christopher M. Dudek",
+    "Linda A. Reddy",
+    "Ryan J. Kettler"
+   ],
+   "venue": "Educational Assessment, Evaluation and Accountability",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/11135e23ee0f4ba60492b7391a51a9bc08bb8db2",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3131588241",
+   "doi": "https://doi.org/10.1080/21683603.2020.1871454",
+   "title": "Assessment of teacher instructional and behavior management practices in Greek elementary schools: An initial investigation",
+   "year": 2021,
+   "cited_by": 8,
+   "authors": [
+    "Maria S. Poulou",
+    "Linda A. Reddy",
+    "Christopher M. Dudek"
+   ],
+   "venue": "International Journal of School & Educational Psychology",
+   "type": "article",
+   "abstract": "Extensive research has been conducted on teachers’ classroom practices, particularly instructional and behavior management practices that are linked to students’ learning. However, research on teaching practices in Greece is very limited due to the unavailability of valid, and reliable assessments. To support teachers’ evaluation and professional development in Greece, valid assessments that measure teachers’ classroom practice and capture teachers’ strengths, and areas in need of improvement are urgently needed. The current study presents the Greek translation and initial validation of the Classroom Strategy Assessment System (CSAS), a multi-rater, multi-source observational assessment of teachers’ evidence-based instructional and behavior management strategies. Trained school administrators observed 31 elementary school teachers (age range of students 6–12 years), three times each for 30 minutes in Greek Language Arts and mathematics lessons. Internal consistency, test–retest reliability, and interobserver reliability of the translated Greek CSAS were examined. Results revealed strong internal consistency, adequate test-retest, and interobserver reliability, and support the use of the CSAS in Greek classrooms. Overall, findings indicate that Greek teachers were rated as utilizing evidence-based classroom practices, but rates for some practices were lower than recommended by the literature. Implications for research and professional development are discussed.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b6c2b964fffc09739d324b0af2122e3a541bb997",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2902689381",
+   "doi": "https://doi.org/10.1007/s11092-018-9288-2",
+   "title": "Teacher log of students’ opportunity to learn and classroom observation: an initial investigation of convergence",
+   "year": 2018,
+   "cited_by": 8,
+   "authors": [
+    "Ilona Arnold-Berkovits",
+    "Alexander Kurz",
+    "Linda A. Reddy"
+   ],
+   "venue": "Educational Assessment, Evaluation and Accountability",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e5b3a0399e4bd0feebfcd3e8104c18b5ecaa042a",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2907153396",
+   "doi": "https://doi.org/10.30845/ijhss.v8n10p2",
+   "title": "Use of Multiple Assessments for Measuring Teacher Practice: An Initial Investigation for Educational Practice",
+   "year": 2018,
+   "cited_by": 6,
+   "authors": [
+    "Christopher M. Dudek",
+    "Ryan J. Kettler",
+    "Linda A. Reddy",
+    "Alexander Kurz"
+   ],
+   "venue": "International Journal of Humanities and Social Science",
+   "type": "article",
+   "abstract": "The present study examined the relationship between observer scores on three unique classroom observational assessments: the Danielson Framework for Teaching, the Classroom Strategies Assessment System, and the Instructional Learning Opportunities Guidance System. Each observational assessment measures teaching practices from a different theoretical perspective and methodological framework. Nine observers were trained to criterion for each measure and independently coded a series of ten classroom videos from teachers in Grades K to 12 using the FFT, CSAS, and MyiLOGS. Viewing order of the videos and measure completion for each observer was randomized to prevent presentation order bias. Pearson correlations were computed between measures. Findings indicated that the measures offer conceptually similar and dissimilar constructs, and yield complementary information for educator evaluation practices. Implications for research, practice, and policy are presented.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/636adc6b8ff8e13839bad433fe7a17b061560231",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.ijhssnet.com/journals/Vol_8_No_10_October_2018/2.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4405319873",
+   "doi": "https://doi.org/10.12973/ejper.7.4.207",
+   "title": "Ηow Teachers’ Instructional and Behavior Management Practices Relate to Students’ Emotional and Behavioral Difficulties Following Teachers’ Observations and Performance Feedback: An Initial Study of Greek Classrooms",
+   "year": 2024,
+   "cited_by": 5,
+   "authors": [
+    "Maria S. Poulou",
+    "Linda A. Reddy",
+    "Christopher M. Dudek",
+    "Adam J. Lekwa"
+   ],
+   "venue": "European Journal of Psychology and Educational Research",
+   "type": "article",
+   "abstract": "Addressing and managing the disruptive behavior of students is a major classroom management concern for teachers. These concerns become even more important when, in addition to normal classroom disruptions, teachers must also address the behaviors of students’ at risk for emotional and behavioral difficulties. Although ample bodies of evidence-based instructional and behavior management practices exist, teachers have expressed difficulties implementing these practices into their daily classroom praxis. One method for supporting teachers’ practice implementation is through ongoing classroom observations that measure classroom practices and yield data to support direct implementation feedback to teachers. The current study investigated relations between observational assessment of instructional and behavior management practices and students’ emotional and behavior risk as part of a brief observation and feedback process. We also examined how brief teacher performance feedback may change the relationships between teacher practices and student emotional and behavioral risk. Participants included 31 Greek elementary school teachers who were observed with the Classroom Strategies Assessment System (CSAS) by their school administrators for three-30 minutes observations and received brief performance feedback following each observation period. Following the third observation period, teachers also completed the Behavioral and Emotional Screening System (BESS) Teacher Form for 115 students. Multilevel analyses revealed that assessment of instructional and behavior management strategies were significantly associated with student risk for emotional and behavior difficulties prior to feedback, but nonsignificant findings were found following brief performance feedback. Results illustrate a shift in the relationships between observer ratings of teachers’ instructional and behavior management practices and teacher ratings of student emotional and behavioral risk following brief performance feedback. Implications for practice and research are discussed.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4d041f21ddd422813aea50d1f81cf007832885d4",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://pdf.ejper.com/EJPER_7_4_207.pdf"
+  }
+ ]
+}

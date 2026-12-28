@@ -3,7 +3,7 @@
 Each measure in `data/seed.json` is coded into `data/coded/<id>.json`, using its harvested literature in `data/raw/<id>.json`.
 
 ## Audience and lens
-The site is for mathematics teacher educators who are designing pre-service teacher (PST) education. It reads measures through two lenses:
+The site is for teacher educators who are designing pre-service teacher (PST) education across subjects. Content-general measures are the core; mathematics is an additional branch. It reads measures through two lenses:
 - **Teacher quality:** what layer of teaching a measure captures.
 - **Practice-based teacher education (PBTE):** Grossman et al.'s representations, decompositions and approximations of practice, plus core and high-leverage practices.
 

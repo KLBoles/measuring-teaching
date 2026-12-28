@@ -1,0 +1,503 @@
+{
+ "id": "marzano",
+ "name": "Marzano Teacher Evaluation Model",
+ "query": "\"Marzano Teacher Evaluation Model\" OR \"Marzano Focused Teacher Evaluation\" OR (Marzano AND \"teacher evaluation\")",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 55,
+  "preservice": 4,
+  "preservice_math": 0
+ },
+ "by_year": {
+  "2013": 8,
+  "2015": 6,
+  "2012": 5,
+  "2014": 5,
+  "2016": 5,
+  "2023": 4,
+  "2017": 3,
+  "2019": 3,
+  "2025": 3,
+  "2003": 2,
+  "2018": 2,
+  "2026": 2,
+  "1997": 1,
+  "2000": 1,
+  "2011": 1,
+  "2021": 1,
+  "2022": 1,
+  "2024": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W2061221060",
+   "doi": null,
+   "title": "Classroom assessment : principles and practice for effective instruction",
+   "year": 1997,
+   "cited_by": 188,
+   "authors": [
+    "James H. McMillan"
+   ],
+   "venue": "Allyn and Bacon eBooks",
+   "type": "book",
+   "abstract": "All chapters conclude with 'Summary,' 'Self-Instructional Review Exercises,' 'Answers to Self-Instructional Review Exercises,' and 'Suggestions for Action Research.' 1. The Role of Assessment in Teaching. Integrating Instruction and Assessment. The Realities of Teaching Instructional Decision-Making and Assessment. What Is Classroom Assessment? Purpose Measurement Evaluation Use. Research on Learning, Motivation, and Instruction: Implications for Assessment. Recent Trends in Classroom Assessment. Assessment Standards for Teachers. Whats Coming. 2. Establishing Learning Targets. What Are Learning Targets? Educational Goals Objectives Standards-Based Education Expectations Criteria Learning Targets. Types of Learning Targets. Knowledge Learning Targets Reasoning Learning Targets Skill Learning Targets Product Learning Targets Affective Learning Targets. Sources of Learning Targets. Blooms Taxonomy Professional Preparation Textbooks Existing Lists of Objectives National Standards. Criteria for Selecting Learning Targets. 3. Establishing High Quality Classroom Assessments. What Is High Quality Classroom Assessment? Clear and Appropriate Learning Targets. Appropriateness of Assessment Methods. Types of Assessment Methods Matching Targets with Methods. Validity. What Is a Valid Assessment? How Is Validity Determined? Reliability. Fairness. Student Knowledge of Learning Tasks and Assessments Opportunity to Learn Prerequisite Knowledge and Skills Avoiding Teacher Stereotypes Avoiding Bias in Assessment Tasks and Procedures. Positive Consequences. Positive Consequences on Students Positive Consequences on Teachers. Practicality and Efficiency. Teacher Familiarity with the Method Time Required Complexity of Administration Ease of Scoring Ease of Interpretation Cost. 4. Assessment Prior to Instruction. Before School Begins: What Do You Know About Your Students? School Records Standardized Tests State and District Achievement Tests Use of Standardized, State, and District Tests Information Cards. After the First Week: Now What Do You Know About Your Students? Informal Observation Structured Exercises Pretests. Teacher Expectations. High Quality Pre-Instructional Assessment. Clear and Appropriate Learning Targets Appropriateness of Assessment Methods Validity Reliability Fairness Positive Consequences Practicality and Efficiency. 5. Assessing Student Progress. Formative and Summative Assessment. Informal Observation. Assessing Nonverbal Behavior Assessing Voice-Related",
+   "groups": [
+    "top",
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2921332105",
+   "doi": null,
+   "title": "Teaching the Whole Child: Instructional Practices That Support Social-Emotional Learning in Three Teacher Evaluation Frameworks. Research-to-Practice Brief. Revised Edition",
+   "year": 2014,
+   "cited_by": 163,
+   "authors": [
+    "Nicholas P. Yoder"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "report",
+   "abstract": "Teachers help promote the social and emotional learning skills students need to be college and career ready, such as collaborating with others, monitoring their own behavior, and making responsible decisions. Social-emotional learning (SEL) is critical to the introduction of college and career readiness standards. To bridge the connection between social-emotional learning and the work that educators are already doing, educators need access to tools, supports, and resources on social-emotional learning that are integrated into existing teacher evaluation and professional development systems. Not only does this reinforce the importance of social-emotional learning, it avoids overburdening educators by layering on yet another separate initiative. Ensuring that the teacher evaluation systems privilege and reinforce the successful teaching of these competencies is, therefore, of critical importance. To aid this critical work, this Research-to-Practice Brief aims to do the following: (1) Identify the teaching practices that promote student social-emotional learning, which in turn are critical for student academic learning; and (2) Showcase how three popular professional teaching frameworks (the Danielson \"Framework for Teaching,\" the Classroom Assessment Scoring System observation instrument, and the Marzano observation protocol) embed practices that influence not only student academic learning but also student social and emotional competencies. Although this Research-to-Practice Brief discusses one approach to connect social-emotional learning to other initiatives (connecting general teaching practices that promote SEL to current professional teaching frameworks), there are multiple ways to integrate SEL. Action steps to help states better support educators as they teach the whole child are provided.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W1555676902",
+   "doi": "https://doi.org/10.5860/choice.40-3550",
+   "title": "Handbook of research on teaching the English language arts",
+   "year": 2003,
+   "cited_by": 113,
+   "authors": [],
+   "venue": "Choice Reviews Online",
+   "type": "book-review",
+   "abstract": "Contents: J. Flood, D. Lapp, J.R. Squire, J.M. Jensen, Preface. Part I:Historical and Theoretical Perspectives for English Language Arts Teaching and Learning. J.R. Squire, The History of the Profession. J. Dixon, Historical Considerations: An International Perspective. P. Menyuk, Linguistics and Teaching the Language Arts. D.L. Schallert, D.B. Martin, A Psychological Analysis of What Teachers and Students Do in the Language Arts Classroom. M.M. Clay, Child Development. D. Bloome, Anthropology and Research on Teaching the English Language Arts. L.M. Rosenblatt, Literary Theory. L. Baines, E.J. Farrell, The Tao of Instructional Models. L.P. Ruth, Who Has the Power? Policymaking and Politics in the English Language Arts. K. Smith, P.L. Stock, Trends and Issues in Research in the Teaching of the English Language Arts. Part II:Methods of Research on English Language Arts Teaching. S. Stotsky, C. Mall, Understanding Research on Teaching the English Language Arts: An Introduction for Teachers. A. DiPardo, Teacher Professionalism and the Rise of Multiple Literacies: How to Describe Our Specialized Knowledge? R.C. Calfee, M. Chambliss, The Design of Empirical Research. R.J. Tierney, M. Sheehy, What Longitudinal Studies Say About Literacy Development/What Literacy Development Says About Longitudinal Studies. J. Birnbaum, J. Emig, D. Fisher, Case Studies: Placing Literacy Phenomena Within Their Actual Context. J.L. Green, C.N. Dixon, A. Zaharlick, Ethnography as a Logic of Inquiry. F.R. Burton, B.L. Seidl, Teacher Researcher Projects: From the Elementary School Teacher's Perspective. B. Fecho, J. Allen, Teacher Inquiry Into Literacy, Social Justice, and Power. C.B. Smith, S.S. Klein, Synthesis Research in Language Arts Instruction. D.E. Alvermann, G.G. Hruby, Fictive Representation: An Alternative Method for Reporting Research. M.C. Wittrock, Contemporary Methodological Issues and Future Directions in Research on the Teaching of English. Part III:Research on Language Learners. R.S. Brause, J.S. Mayher, Who Really Goes to School? Teaching and Learning for the Students We Really Have. E. Sulzby, W.H. Teale, The Development of the Young Child and the Emergence of Literacy. K.L. Dahl, P.L. Scharer, L.L. Lawson, P.R. Grogan, Student Achievement and Classroom Case Studies of Phonics in Whole Language First Grades. D.S. Strickland, J.T. Feeley, Development in the Elementary School Years. J. Simmons, P.S. Carroll, Today's Middle Grades: Different Structures, Students, and C",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W12648568",
+   "doi": null,
+   "title": "Keeping Improvement in Mind",
+   "year": 2012,
+   "cited_by": 63,
+   "authors": [
+    "Paul Mielke",
+    "Tony Frontier"
+   ],
+   "venue": "Educational leadership",
+   "type": "article",
+   "abstract": "Like high-stakes student assessment, high-stakes teacher evaluation threatens to be an occasional event that is disconnected from day-to-day teaching and learning, producing results that do not help teachers improve their performance and placing teachers in a passive role as recipients of external judgment. For several years, the authors have worked with teams of teachers, helping them develop their capacity for self-assessment using two prominent, comprehensive frameworks for effective practice: Robert Marzano's Art and Science of Teaching model (2007) and Charlotte Danielson's Framework for Teaching (2007). Both of these models systematically describe various components of research-based effective classroom practices. Through this work, the authors have come to understand that as valuable as such comprehensive frameworks can be, it's not enough to simply put them in place as rubrics that supervisors use to rate teachers' effectiveness. Just as students need to be actively involved and empowered as partners in classroom assessment (Stiggins, 2004), teachers need to be actively involved and empowered as leaders in the formative use of the tools that will be the basis for their own summative evaluation. The most effective supervision and evaluation systems empower teachers to accurately assess their own practice and self-diagnose areas for growth. In such systems, teachers use comprehensive frameworks throughout the school year to collect data related to their teaching, reflect on their practice, and identify specific instructional strategies they can work on to improve their repertoire of skills. The school culture in such systems supports teachers by recognizing the need for improvement as an asset rather than a liability. Some of the beliefs that are central to such supervision and evaluation systems are highlighted.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2974105364",
+   "doi": "https://doi.org/10.7275/cc5b-6j43",
+   "title": "A State Level Analysis of the Marzano Teacher Evaluation Model: Predicting Teacher Value-Added Measures with Observation Scores",
+   "year": 2019,
+   "cited_by": 22,
+   "authors": [
+    "Lindsey Devers Basileo",
+    "Michael D. Toth"
+   ],
+   "venue": "Practical assessment, research & evaluation",
+   "type": "article",
+   "abstract": "The purpose of the study is to close the gap in the literature regarding the Marzano Teacher Evaluation Model (MTEM) that lacks large scale empirical investigations to assess the predictability of the model. The study thoroughly reviews the extant literature from all teacher evaluation frameworks, particularly focusing on the large body of published studies that have investigated the correlations between teacher observation ratings and teacher value-added measures, then outlines the literature specific to the MTEM. The study extracted observation ratings from a collection platform and linked it to the Florida Department of Education teacher value-added measure, which controls for prior testing history and student-level characteristics. The study sample included over 12,000 teachers and validated the use of the MTEM, particularly in Florida, by upholding the magnitude of correlations found in other instructional frameworks and demonstrating that observation ratings were the largest predictor in multilevel models accounting for student, teacher and school level characteristics. Accessed 429 times on https://pareonline.net from July 25, 2019 to December 31, 2019. For downloads from January 1, 2020 forward, please click on the PlumX Metrics link to the right.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2993412126",
+   "doi": null,
+   "title": "Looking at the Bigger Picture with Dr. Robert Marzano: Teacher Evaluation and Development for Improved Student Learning",
+   "year": 2014,
+   "cited_by": 16,
+   "authors": [
+    "Angela Quinn"
+   ],
+   "venue": "The Delta Kappa Gamma bulletin",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2728383574",
+   "doi": null,
+   "title": "Handbook of Research on Teaching the English Language Arts. Second Edition.",
+   "year": 2003,
+   "cited_by": 14,
+   "authors": [
+    "James Flood",
+    "Diane Lapp",
+    "James R. Squire",
+    "Julie M. Jensen"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "book",
+   "abstract": "This updated second edition reflects developments in educational research and new information within the areas of language learning and instruction since the publication of the first edition in 1991. Its 75 essays assess the significance of research, evaluates new developments, and examines current conflicts, controversies, and issues, while linking the work in one area to related work in others. Coverage includes the theoretical bases for English language arts teaching; different methodological perspectives; the early years of language acquisition; the multiple aspects of the language arts; teaching specific aspects of the English language arts curriculum; oral and written discourse; computer applications to language learning; and current approaches to studying the many ways and contexts in which people learn language. Some of the essays included in Part I, Historical and Theoretical Perspectives for English Language Arts Teaching and Learning, are: \"The History of the Profession\" (James R. Squire); \"Historical Considerations: An International Perspective\" (John Dixon); \"Linguistics and Teaching the Language Arts\" (Paula Menyuk); \"A Psychological Analysis of What Teachers and Students Do in the Language Arts Classroom\" (Diane Lemonnier Schallert and Debra Bayles Martin); and \"Child Development\" (Marie M. Clay). Some of the essays included in Part II, Methods of Research on English Language Arts Teaching, are: \"Understanding Research on Teaching the English Language Arts: An Introduction for Teachers\" (Sandra Stotsky and Cindy Mall); \"Ethnography as a Logic of Inquiry\" (Judith L. Green, Carol N. Dixon, and Amy Zabarlick); \"Teacher Inquiry Into Literacy, Social Justice, and Power\" (Bob Fecho and JoBeth Allen); \"Synthesis Research in Language Arts\" (Carl B. Smith and Susan S. Klein); and Contemporary Methodological Issues and Future Directions in Research on the Teaching of English\" (M.C. Wittrock). Some of the essays in Part III, Research on Language Learners are: \"Who Really Goes to School? Teaching and Learning for the Students We Really Have\" (Rita S. Brause and John S. Mayher); \"Development in the Elementary School Years\" (Dorothy S. Strickland and Joan T. Feeley); \"The Learner Develops: The High School Years\" (Thomas Newkirk); \"Children with Reading Difficulties\" (Jeanne S. Chall and Mary E. Curtis); \"Teacher Evaluation\" (Sheila Fitzgerald); and \"Pursuing Diversity\" (Jerome C. Harste and Robert F. Carey). Some of the essays in Part IV, Environments for",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W1966419527",
+   "doi": "https://doi.org/10.1177/0013175x15570854",
+   "title": "Measuring Up",
+   "year": 2015,
+   "cited_by": 13,
+   "authors": [
+    "Jacqueline Sánchez Carrero"
+   ],
+   "venue": "Educational Horizons",
+   "type": "article",
+   "abstract": "The author discusses how teachers can measure their effectiveness and discusses three frameworks they can use to do so: the National Board for Professional Teaching Standards’s Core Propositions, Robert J. Marzano’s Teacher Evaluation Model, and John Hattie’s eight mind frames. She also gives examples from her own experience to show how she applied the frameworks to improve her teaching.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8ab38e2b446bf825f802e5e0113401acc6a47b47",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2098680022",
+   "doi": null,
+   "title": "A qualitative study of teacher and principal perceptions of Washington State teacher evaluation instruments: Danielson, Marzano, and CEL 5D+",
+   "year": 2013,
+   "cited_by": 9,
+   "authors": [
+    "Matthew Paul Coulter"
+   ],
+   "venue": "Research Exchange (Washington State University)",
+   "type": "dissertation",
+   "abstract": "The purpose of this study was to describe the level of support teachers and principals have toward the new mandated teacher evaluation instruments in the state of Washington. In 2010, the Washington state legislature passed SB 6696 which essentially overhauled the system of how principals evaluate teachers in the state. The bill did away with the old satisfactory or unsatisfactory evaluation and used a multi-tier model with a long list of specific criteria that teachers must now meet. The new law ultimately allowed each school district to select among three state approved evaluation models and unions were allowed to bargain with school districts about the way student performance would be used. The three evaluation models approved include the Danielson Model, Marzano Model, and CEL 5D+ Model. The philosophical support of teachers and principals was really not included in the re-shaping of teacher evaluation laws. This study explored whether or not this current course of action is what was best for teachers and principals. This study challenged the political support of teacher evaluation reform with the philosophical support of the teachers and principals who were the most impacted by the change. A qualitative study based on participant interviews was completed in six school districts from the state of Washington during a two-month period. The districts were selected based on equal representation of three evaluations instruments used in that state (Danielson, Marzano, and CEL 5D+). A total of six school districts participated by providing a willing teacher and principal for an interview. There were a total of twelve participants interviewed. The results of the study found the new evaluation too cumbersome and unrealistic with the current structure of time and resources allocated in the educational system. The new teacher evaluation instruments are good tools in fostering the development of teachers but lack in the ability to fairly evaluate teachers. Implications involved lawmakers and principals. Lawmakers are advised to implement educational change cautiously. The complexity of education requires educator input on time, resources, reality, and fairness. Principals need more support.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2727546425",
+   "doi": null,
+   "title": "District Leadership for Effective Principal Evaluation and Support",
+   "year": 2015,
+   "cited_by": 7,
+   "authors": [
+    "Steven M. Kimball",
+    "Jessica Arrigoni",
+    "Matthew A. Clifford",
+    "Maureen Yoder",
+    "Anthony Milanowski"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "report",
+   "abstract": "Research demonstrating principals' impact on student learning outcomes has fueled the shift from principals as facilities managers to an emphasis on instructional leadership (Hallinger & Heck, 1996; Leithwood, Louis, Anderson, & Wahlstrom, 2004; Marzano, Waters, & McNulty, 2005). Principals are under increasing pressure to carry out effective instructional leadership practices, including those needed to adopt college- and career-ready standards and more comprehensive teacher evaluation approaches. To improve instructional leadership performance, districts are stepping up principal support and oversight by increasing the focus of principal supervisors on principal evaluation and school leadership support functions (Canole & Richardson, 2014; Corcoran, Casserly, Price-Baugh, Walston, Hall, & Simon, 2013; Honig, 2012, 2013; Honig, Copland, Rainey, Lorton, & Newton, 2010). Teacher Incentive Fund (TIF) sites, like many schools and districts nationwide, are implementing new principal evaluation systems intended to be meaningful for both accountability and leadership improvement purposes. We explore in this brief how four TIF grantees are: 1. Training principal evaluators and monitoring principal evaluations to promote rating accuracy and improved performance feedback; 2. Using principal evaluation processes and measures to support principal professional learning and performance; and 3. Providing other supports for principals to improve their leadership. The grantees featured include Broward County School District, Miami-Dade County School District, two districts participating in the Ohio TIF project, and Denver Public Schools. We begin with a brief review of literature about supporting principal evaluators and using evaluation to support principal development. We then provide a summary of each site's evaluation process and describe how the four sites support principal evaluators and principal performance improvement. The brief concludes with questions current and future TIF grantees should consider as they reflect on how their systems are working or plan changes to better support principal supervisors and principals in order to improve supervision and instructional leadership. Principal Evaluation System Summaries are appended.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W1487849278",
+   "doi": null,
+   "title": "A Study of Teacher Effectiveness Evaluation Models in American Schools",
+   "year": 2013,
+   "cited_by": 6,
+   "authors": [
+    "Lacey Bowman"
+   ],
+   "venue": "Purdue e-Pubs (Purdue University System)",
+   "type": "dissertation",
+   "abstract": "Bowman, Lacey C. M.A., Purdue University, December 2013. A Study of Teacher Evaluation Effectiveness Models in American Schools. Major Professor: F. Robert Sabol, Ph.D. The quality of education in America is an issue currently being examined through various perspectives. The use of a teacher effectiveness evaluation model is one method used to determine the link between student achievement and the instructional practices of the teacher. The study reported here will focus on the factors leading up to the increased attention on student achievement in American schools, the role of teacher effectiveness evaluation models in delivering a quality education, and the consequences of using such evaluation models. A comparison will be made between the models developed by Charlotte Danielson and Robert Marzano. In addition, the study compares these models to three teacher effectiveness evaluation models being used in public school systems across America. The relationship between teacher effectiveness evaluation models and delivering a quality education will be discussed in terms of how it relates to what is known about how students learn effectively.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2760364128",
+   "doi": null,
+   "title": "All Students Are Not Equal: A Case Study of Geometry Teachers' Instructional Strategies When Trained in Multiple-Intelligence-Based Practices in Secondary Classrooms.",
+   "year": 2017,
+   "cited_by": 5,
+   "authors": [
+    "Cassandre Y. Davis"
+   ],
+   "venue": "NSUWorks (Nova Southeastern University)",
+   "type": "dissertation",
+   "abstract": "Over 50% of secondary students failed the geometry end-of-course test in a Florida school district, indicating a need to improve academic performance. Secondary school students’ learning characteristics and the effectiveness of teachers’ instructional strategies are imperative to educational success. In this qualitative case study, geometry teachers’ instructional strategies, as defined by the Marzano Causal Teacher Evaluation Model, were explored once teachers were informed of students’ multiple intelligences and trained in multiple-intelligence-based lessons. Participants were 2 geometry teachers and 15 secondary geometry students in a traditional public school. Using Howard Gardner’s multiple intelligences theory and the van Hiele model of learning geometry, the researcher analyzed interviews, observations, and teachers’ lesson plans to shed light on teachers’ use of multiple intelligence data and training. Significant conclusions emerged from the findings of the case study. First, teachers’ dominant intelligences shape the use of instructional strategies. Second, multiple intelligences were used to personalize instruction, create a student-centered classroom environment, and nurture student engagement among secondary geometry learners. Lastly, when instructors taught based on students’ van Hiele levels, 5 of 8 intelligences are excluded. Teachers used strategies steeped in spatial, logical, and linguistic intelligences to teach students how to draw, think, and write. Strategies for students with interpersonal, intrapersonal, musical, naturalist, and kinesthetic intelligences were excluded. Based on the conclusions of the study, educators have new information on ways to make geometry instruction more inclusive for their diverse learning population. Education stakeholders are also enlightened with what may be missing in geometry classrooms and impeding student success.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2583370936",
+   "doi": null,
+   "title": "An Exploration of Teacher Perception of the Marzano Causal Teacher Evaluation Model and Its Impact on Professional Practices",
+   "year": 2016,
+   "cited_by": 5,
+   "authors": [
+    "Susan Kathryn Graziano"
+   ],
+   "venue": "Seton Hall University eRepository (Seton Hall University)",
+   "type": "dissertation",
+   "abstract": "Teacher evaluation practices have been a common topic of discussion at the federal, state, and local levels in recent years. The literature asserts that teacher evaluation has a dual purpose: (1) to improve teacher instructional practice, and (2) to inform personnel decisions (retention and dismissal) (Donaldson & Papay, 2014; Gabriel, 2015; Garrett & Steinberg, 2015; Marzano & Toth, 2013). While districts are certainly utilizing evaluation instruments for the purpose of making personnel decisions, there is little research to support the claim that teacher growth is occurring as a direct result of teacher evaluation practices. It is essential that educational leaders consider teacher perception of teacher evaluation practices if the evaluation practices are to effectively address and fulfill a purpose of teacher evaluation: improvement of teacher instructional practice. Perception represents an individual’s reality and influences one’s interactions with and opinions of a particular phenomenon. For these reasons, the researcher explored teacher perceptions of a widely utilized evaluation model: The Marzano Causal Teacher Evaluation Model. This study focused specifically on the ways in which teachers perceive the Marzano model has or has not influenced professional practices and relationships since its adoption in 2012 at a New Jersey high school. Further, this study is an investigation of teachers’ beliefs regarding the accuracy of their evaluations ascertained by the use of the Marzano Model. The results of this study speak to the complexity of the change process, the importance of the perceived validity of the evaluation instrument, the influence of perceived credibility of and support from evaluators, and the overwhelming desire for educators to hone and improve their craft. The results of this study also suggest that if administrators are viewed as coaches instead of solely as assessors, teacher evaluation practices have the potential of improving teacher practice and, ultimately, student achievement.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3083026446",
+   "doi": null,
+   "title": "Invasion of the Body Snatchers: Pedagogicide and Teacher Evaluation in the Age of Accountability",
+   "year": 2016,
+   "cited_by": 5,
+   "authors": [
+    "Michael R. Bailey"
+   ],
+   "venue": "Curriculum and Teaching Dialogue",
+   "type": "article",
+   "abstract": "The contemporary era of educational accountability is marked by a renewal of faith in the principles of scientific management. This article uses Critical Discourse Analysis to explore how new Taylorism (Au, 2011) manifests in, and is reproduced by, the widely used Marzano Teacher Evaluation Model. Through this analysis, the implications such evaluations systems have on pedagogical practice are explored and suggestions for alternative approaches to teacher evaluation are offered.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2803767531",
+   "doi": "https://doi.org/10.18848/1835-9795/cgp/v05i01/40365",
+   "title": "Digitized Judgment: The Seductions of Teacher Evaluation Technologies",
+   "year": 2013,
+   "cited_by": 5,
+   "authors": [
+    "Helen M. Hazi"
+   ],
+   "venue": "Ubiquitous Learning: An International Journal",
+   "type": "article",
+   "abstract": "Teacher evaluation has become the national avenue for improving teacher effectiveness, without research to indicate its link to teacher quality and its improvement or to student test scores and learning. New technologies of teacher evaluation have been adopted by states in the rush to receive R2T funds and waivers before the 2014 NCLB deadline, even though they are unproven for improving teacher quality. Entrepreneurs sell convincing narratives on the merits of teacher evaluation technologies, appealing to the time-challenged administrator, the professional status-seeking teacher, and the politically pressured state policymaker. These claims, however, represent a Catch 22—they seduce, but limit judgment about teaching. They result in “digitized judgment,” i.e. judgment fit to a computer. Technologies of two of the more popular systems (Danielson & Marzano) provide examples of claims such as: 24/7 access, unobtrusive, easy to use, cutting edge technology transforms and provides courage, easy to change behavior, and the system judges. This paper examines the seductive claims of teacher evaluation technologies that will influence the next decade of public school education and the continued learning of in-service teachers.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/db5b34c839c6b9db4e76521dcc9dadbe059b2031",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4391583208",
+   "doi": "https://doi.org/10.46300/9109.2023.17.13",
+   "title": "Dialogue-interaction-respect as Key Elements of Pedagogical Partnership and Their Significance for the Development of Teachers' Competence",
+   "year": 2023,
+   "cited_by": 4,
+   "authors": [
+    "Olha Tretiak",
+    "Halyna Smolnykova",
+    "Yaroslav Yakunin",
+    "Maryna Shopina",
+    "Світлана Цибульська",
+    "Oksana Kuziv"
+   ],
+   "venue": "International Journal of Education and Information Technologies",
+   "type": "article",
+   "abstract": "The current educational environment should be conducive to the students' development, open to innovation, interactive, and stimulating the active participation of all participants in the educational process. However, in this context, it is important to design such an environment that would be developmental not only for students but also for teachers. Therefore, this study aimed to check how the observance of the principles of pedagogical partnership in the educational process affects the development of the teachers' competence. The Marzano Teacher Evaluation Model (2017) and the Classroom Assessment Scoring System (CLASS) were used to identify the professional competence level. The implementation of the Pedagogy of Partnership program in general secondary education institutions had a positive effect on the development of teachers' methodological professional competence, namely: it increased by 10% among teachers of the English language, by 14% among teachers of the Ukrainian Language and Literature, and Mathematics — by 9%. It was also determined that there is a statistically significant relationship between the teachers' experience and their level of competence: the highest correlation is observed between the level of competence and experience from 5 to 10 years (0.988). The study revealed that teachers working according to the principles of the Pedagogy of Partnership use new forms of interaction and teaching methods, which helps to improve their methodological competence. Future research could focus on analyzing the use of information and communication technologies to support pedagogical partnerships.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0f5a53427671b65e7f358161d615b03298f4cf31",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "http://dx.doi.org/10.46300/9109.2023.17.13"
+  },
+  {
+   "openalex": "https://openalex.org/W2467449501",
+   "doi": null,
+   "title": "Feedback for Teachers: Focused, Specific, and Constructive",
+   "year": 2013,
+   "cited_by": 4,
+   "authors": [
+    "Tim Westerberg"
+   ],
+   "venue": "Principal leadership",
+   "type": "article",
+   "abstract": "Across the country, there is a renewed emphasis on using teacher evaluation not only to rate teachers but also to give them formative feedback that will help them improve classroom instruction. Recent research shows that applying the strategies that teachers use to give students effective feedback to the teacher evaluation process produces promising results. Tim Westerberg begins this article by asking the reader to take the short diagnostic assessment presented in figure 1. He then asks readers to use the results from the assessment to compare their own beliefs about teacher evaluation with best practices as identified in the professional literature. The survey can also be used to help identify inconsistencies in philosophies and beliefs among members of a school or a district administrative team and introduce a discussion about teacher evaluation and its purposes to a school faculty. Regarding question 1, in opinion surveys that involved thousands of educators, Marzano (2012) found that the vast majority (81%) identified teacher development as the primary purpose of teacher evaluation. The implications of the research for principals and assistant principals who are responsible for conducting evaluations are significant. Administrators who hope to make an impact on classroom instruction are advised to conduct classroom observations by employing several short, unannounced visits, rather than scheduling one or two full period observations; focus on a limited number of improvement targets over the long haul, rather than bombard teachers with different improvement targets after every classroom visit; and involve teachers as partners in the teacher evaluation and development process. To accomplish those goals, feedback to teachers following classroom observations must be focused, specific, and constructive. Principals and assistant principals have precious little time to waste, especially when it comes to the time carved out of their jobs for improving classroom instruction. Feedback to teachers following classroom observations can be one of the most powerful tools for increasing student learning, but only if it is conducted in accordance with the research on effective feedback.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W205716277",
+   "doi": "https://doi.org/10.15760/etd.984",
+   "title": "Developing the Instructional Leadership Skills of High School Principals in Tanzania: A Problem-Based Learning Approach",
+   "year": 2000,
+   "cited_by": 4,
+   "authors": [
+    "Peter N. Siamoo"
+   ],
+   "venue": null,
+   "type": "report",
+   "abstract": "Underachievement among secondary students in Tanzania is tragic: the failure rate on the national exams after the fourth year is between 65 to 100 percent (Mushi, 2011). The literature affirms that student learning is primarily improved by enhancing quality classroom instruction while the second most impactful strategy is consistent school leadership to ensure that effective practices are utilized in the classroom (Blase & Blase, 2004; Chenoweth & Everhart, 2002; Fink & Markholt, 2011; Leithwood, Louis, Anderson, & Wahlstrom, 2004; Leithwood, Harris, & Strauss, 2010; Marzano, Waters, & McNulty, 2005). Despite the research, the researcher's pilot study revealed that there is currently little or no oversight of classroom instruction in most Tanzanian secondary schools. This paradox yielded two research questions: 1. Can Tanzanian schools leaders improve the quality of classroom instruction in order to enhance student learning and performance by employing systematic, fair, and culturally relevant teacher evaluation techniques? 2. Are the teacher evaluation tools developed for American school systems suitable to serve the Tanzanian school system or must they be adapted into the Tanzanian cultural context? Using a Problem-Based Learning [PBL] method, the researcher field-tested and refined The Curriculum for Training Secondary School Leaders, and a workshop in which it was taught. The workshop and its curriculum provided instruction in Evaluation and Supervision of Classroom Instruction (ESCI) to Tanzanian Head Masters and Mistresses (HMs), or as commonly referred to as principals in America, in an effort to develop their pedagogical leadership skills. During the workshop, HMs refined the American-designed evaluation tools to make them culturally relevant to a Tanzanian context. After attending the six-day intensive ESCI workshop, participants indicated in surveys that they felt capable of providing support and coaching to their teachers and capable of assisting teachers in their efforts to improve their pedagogical skills. The researcher provided additional workshops for teachers and HMs at their school sites to support educators in the implementation of ESCI. Qualitative research demonstrated teachers also had favorable post-workshop reactions to ESCI. Though the implementation of the product and training will be further assessed in 2014, the initial qualitative results from post-workshop surveys strongly confirmed that HMs developed confidence, skill, and co",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5209ee4e2d130c6e807a8d8b6380cb5bbc487c54",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://pdxscholar.library.pdx.edu/cgi/viewcontent.cgi?article=1983&context=open_access_etds"
+  },
+  {
+   "openalex": "https://openalex.org/W2920837307",
+   "doi": null,
+   "title": "Teacher Evaluation Instruments and Processes: A Special Education Perspective",
+   "year": 2018,
+   "cited_by": 3,
+   "authors": [
+    "Hyuk Jin Hong"
+   ],
+   "venue": "KU ScholarWorks (The University of Kansas)",
+   "type": "dissertation",
+   "abstract": "The purpose of this study was to identify the perceptual differences between general education teachers and special education teachers on teacher evaluation, and among special education teachers evaluated according to three different teacher evaluation systems (CEL 5D+ Teacher Evaluation Rubric, Charlotte Danielson’s Framework for Teaching, and Marzano Teacher Evaluation Model) adapted by the districts in Washington State. The study also examined factors that may improve the special education teacher evaluation. A total of 234 certified teachers, including 37 special education teachers, in Washington State participated in the study. An online survey form of the modified Teacher Evaluation Profile (TEP) questionnaire was utilized to collect the perceptions of certified teachers on the teacher evaluation process. Significant response differences were found to exist between the perceptions of special education and general education teachers, particularly elementary school teachers, on their evaluators. The perceptions of special education teachers evaluated based on three different teacher evaluation systems were included in this study for descriptive purposes only due to about 76 percent of special education teachers participated in the study were evaluated based on Danielson, which implemented an alternative approach to evaluate the performance of special education teachers. Special education teachers perceived that the evaluation standards and the purpose of the evaluation were relatively clear to them, and the evaluation process promoted accountability and teacher growth. Recommendations for future studies are to examine the effect of the professional relations between special education teachers and their evaluators on the quality of the special education teacher evaluation, and the perceptions of special education teachers on teacher evaluation systems with different approaches to evaluate special education teachers.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2336143219",
+   "doi": null,
+   "title": "The implementation of a new teacher evaluation model: a qualitative case study of how teachers make sense of the Marzano Evaluation Model",
+   "year": 2016,
+   "cited_by": 3,
+   "authors": [
+    "Brian P Donahue"
+   ],
+   "venue": "Rowan Digitals Works (Rowan University)",
+   "type": "dissertation",
+   "abstract": "The purpose of this qualitative case study was to explore how teachers understood and changed their instructional practice in response to imposed teacher evaluation requirements. The strategy of inquiry was a single case study, representative of a large suburban high school adapting to the changes required under the provisions of Achieve NJ, the policy mandating new teacher evaluation (Yin, 2009). The theoretical framework of sensemaking and sensegiving guided the analysis of how teachers processed the changes to their evaluation system and the role the context played in the implementation of the MTEM (Weick, 1995, Gioia & Chittipeddi, 1991). Data was collected in the form of archival documents, participant interviews and field notes from observations which produced clear and coherent themes around the implementation of the MTEM. The findings of this study indicate that teachers perceive only incremental shifts in their instructional practice, that they perceive significant barriers to implementation, that a compliance orientation exists towards the MTEM, also that contextual messages influence teacher’s perceptions of the MTEM, and that school leadership acts as capacity builders. In this setting change is framed by a teacher’s experience, and providing support that is context specific, especially for veteran teachers, is critical to the implementation process. Teacher’s resistance to change is also influenced by the context, and supportive leadership designed to mitigate resistance must take into account the contextual factors impacting change.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W7128585846",
+   "doi": "https://doi.org/10.36550/2415-7988-2025-1-221-485-493",
+   "title": "FOREIGN MODELS OF TEACHER COMPETENCE AS A METHODOLOGICAL BASIS FOR PROFESSIONAL STANDARDS",
+   "year": 2025,
+   "cited_by": 2,
+   "authors": [
+    "Vasyl Haluziak"
+   ],
+   "venue": "Academic Notes Series Pedagogical Science",
+   "type": "article",
+   "abstract": "The article presents a systematic analysis of contemporary international concepts of teacher competence, in particular the models of Pedagogical Content Knowledge (PCK) by L. Shulman and Technological Pedagogical and Content Knowledge (TPACK) by P. Mishra and M. Koehler, as well as the framework approaches of the Danielson Framework for Teaching by C. Danielson and the Marzano Teacher Evaluation Model by R. Marzano. It is established that teacher competence is considered by international researchers as a multidimensional, integrative phenomenon that combines subject-specific, pedagogical, technological, socio-emotional, and reflective components, and is realized in teaching practice through lesson planning, organization of the learning environment, application of effective didactic strategies, formative assessment, and professional reflection. The study analyzes the role of international models in shaping national standards of teacher professional preparation, including InTASC (USA), APST (Australia), Teachers’ Standards (UK), as well as European competency frameworks and international initiatives by OECD and UNESCO. The generalization of international experience made it possible to identify a shared conceptual core of teacher competence, which includes the ability to design and organize the learning process, create a safe and inclusive educational environment, apply didactic and technological strategies, conduct formative assessment, and engage in continuous professional development. It is noted that international models of teacher competence perform a dual function: they serve both as tools for assessing teacher effectiveness and as conceptual guidelines for modernizing the content of teacher education. This provides a methodological basis for the development of national professional standards, integrating international experience with local educational traditions and the needs of modern schools. The research findings can be applied for further comparative analyses, development of curricula, and the creation of effective mechanisms for professional growth of teachers.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a83c5860ba366caa1a6546b0efb97e7bf66bc708",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.36550/2415-7988-2025-1-221-485-493"
+  },
+  {
+   "openalex": "https://openalex.org/W4390466813",
+   "doi": "https://doi.org/10.61326/bes.v2i2.125",
+   "title": "Beyond Standard Measures: Crafting an Inclusive Evaluation Tool for Special Education Teachers in Self-Contained Settings",
+   "year": 2023,
+   "cited_by": 2,
+   "authors": [
+    "Kareem Thompson",
+    "Jennifer J Lesh"
+   ],
+   "venue": "Bulletin of Educational Studies",
+   "type": "article",
+   "abstract": "Self-contained special education teacher evaluations are investigated in this study. The perceptions of special education teachers and building administrators are explored and the suitability of standard teacher evaluation tools, such as the Marzano Teacher Evaluation System, for special education teachers in self-contained classrooms are discussed. This study highlights the significant gap in these tools’ relevance and efficacy due to the unique challenges and individualized instruction required in special education settings. The study utilizes a quantitative survey method to gather perceptions from teachers and administrators, revealing widespread dissatisfaction with current evaluation processes and a lack of alignment with special education needs. Results indicate a pressing need for tailored evaluation frameworks that accurately reflect the pedagogical realities of special education. The article advocates for reforming evaluation systems to foster professional growth and improve educational outcomes for students with disabilities, thus transforming the approach to educator accountability and development in specialized teaching environments.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/445598da4a03906656e0c782d962c5f1489a88ea",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://prensipjournals.com/ojs/index.php/bules/article/download/125/90"
+  },
+  {
+   "openalex": "https://openalex.org/W3007470261",
+   "doi": null,
+   "title": "Promoting Success for Teachers of English Learners through Structured Observations",
+   "year": 2019,
+   "cited_by": 2,
+   "authors": [
+    "Diane L. August",
+    "Tracy Blackburn"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "report",
+   "abstract": "The Elementary and Secondary Education Act, as amended by the Every Student Succeeds Act (ESSA) in 2015, recognizes the important role educators play in improving education outcomes for students of color and students from low-income families--groups that historically have included large numbers of English learners (ELs). ESSA requires state education agencies (SEAs) to have a plan to ensure that these students are not served disproportionately by \"ineffective, out-of-field, or inexperienced\" teachers. One way to ensure that all students have equitable access to well-prepared, effective teachers is to establish evidence-based systems that clearly articulate the competencies a teacher must possess to be successful in educating all students to high standards and that encourage, guide, and support teachers as they work to improve their knowledge base and instructional practices. This document reports on a three-year collaboration among three organizations--the American Institutes for Research (AIR), Education Northwest, and the Council of Chief State School Officers (CCSSO) English Language Learner State Collaborative on Assessment and Student Standards (ELL SCASS). The two widely used teacher evaluation and support systems are the Danielson Group's Framework for Teaching and the Marzano Focused Teacher Evaluation Model. The goal of the collaboration was to integrate attributes that are characteristic of effective teachers of ELs (i.e., critical attributes) and exemplars of effective instructional practices (i.e., examples, resources, and exhibits) for ELs into two widely used teacher evaluation and support systems. This document begins with an overview highlighting the transformational impact that targeted, iterative, and regular observation and feedback can have on improving teaching practice. It also highlights the need to provide specialized support for teachers with ELs in their classrooms. It then turns to a description of the process that the two working groups engaged in to produce the tools and concludes with the competencies that well-prepared teachers of ELs should demonstrate.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2767997651",
+   "doi": "https://doi.org/10.18666/tpe-2017-v74-i4-7509",
+   "title": "A Document Analysis of Teacher Evaluation Systems Specific to Physical Education",
+   "year": 2017,
+   "cited_by": 2,
+   "authors": [
+    "Jason M. Norris",
+    "Hans van der Mars",
+    "Pamela Hodges Kulinna",
+    "Jayoun Kwon",
+    "Audrey Amrein‐Beardsley"
+   ],
+   "venue": "The Physical Educator",
+   "type": "article",
+   "abstract": "Purpose: The purpose of this document analysis study was to examine current teacher evaluation systems, understand current practices, and determine whether the instrumentation is a valid measure of teaching quality as reflected in teacher behavior and effectiveness specific to physical education (PE). Method: An interpretive document analysis study was conducted on three teacher evaluation systems with documents collected from 10 school districts from the western United States. The three teacher evaluation systems were (a) the Danielson Framework for Teaching (FFT), (b) the Teacher Advancement Program (TAP), and (c) Marzano’s Teacher Evaluation Model. The National Association of Sport and Physical Education (NASPE) PE teacher evaluation instrument was used in this study as a comparative tool to determine whether the targeted knowledge, skills, and behaviors within PE settings were present within the three teacher evaluation systems. Findings: Two systems had a high percentage of the NASPE key items present (TAP 87.5%, FFT 82.5%). The Marzano model had the least number of NASPE key items present within its system (62.5%). Conclusion: The TAP and FFT tools appear to be appropriate for use in evaluating PE teachers, contingent on at least two criteria: (a) school administrators having completed proper training on the use of the evaluation tool and (b) the evaluator having adequate PE-specific content knowledge and pedagogical content knowledge. Subscribe to TPE",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/42f4a765cd2c0fbc5b990f007e05faaffe79116d",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2555879245",
+   "doi": "https://doi.org/10.1007/978-981-10-2987-5_12",
+   "title": "Effective Teaching and Jesus: Do Jesus’ Instructional Methods Align with Effective Teaching Research?",
+   "year": 2016,
+   "cited_by": 2,
+   "authors": [
+    "Calvin G. Roso"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e1122da763ad231485980f96457a026e04364f13",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2763002713",
+   "doi": null,
+   "title": "An Examination Of The Relationship Between Marzano's Causal Teacher Evaluation Model And Student Achievement At Nine High Schools In A Large Suburban School District In Central Florida",
+   "year": 2013,
+   "cited_by": 0,
+   "authors": [
+    "Dana Jacobson"
+   ],
+   "venue": "STARS (University of Central Florida)",
+   "type": "dissertation",
+   "abstract": "This study focused on the relationship between student achievement and teacher evaluation during the first year of implementation of the Marzano Causal Teacher Evaluation model in a large suburban school district in Central Florida. The population included high school level teachers and students. Teacher evaluation and performance data were collected and analyzed for relationships using Spearman Rho and Chi-Square Analysis. Variables reviewed included: (a) Marzano‟s Causal Teacher Evaluation Model iObservation© protocol, (b) categorized teacher years of experience, (c) student growth scores based on a teacher‟s student success on statewide assessments as calculated using VAM or an administered pre- and posttest, (d) school reported teacher demographics on school improvement plans and (e) historical 9th - and 10th -grade student achievement data on FCAT 2.0 Reading and 9 th - grade student achievement data on the Algebra 1 End-ofCourse (EOC) Examinations.",
+   "groups": [
+    "top_preservice"
+   ]
+  }
+ ]
+}

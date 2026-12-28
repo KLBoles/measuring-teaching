@@ -1,6 +1,6 @@
 # Brief: writing practice-domain and evidence pages
 
-The site is for mathematics teacher educators (pre-service focus). It is organized around practice domains, with two tracks: mathematics (`m-*`) and content-general (`g-*`). Read `data/domains.json` for each domain's definition, the frameworks it appears in, and the catalog tools mapped to it. Catalog entries are in `data/coded/<id>.json`; read the relevant ones so you describe the tools accurately.
+The site is for teacher educators (pre-service focus), across subjects; mathematics is an additional branch. It is organized around practice domains, with two tracks: mathematics (`m-*`) and content-general (`g-*`). Read `data/domains.json` for each domain's definition, the frameworks it appears in, and the catalog tools mapped to it. Catalog entries are in `data/coded/<id>.json`; read the relevant ones so you describe the tools accurately.
 
 The user does NOT want evidence ratings. Each page is a factual map of the research.
 

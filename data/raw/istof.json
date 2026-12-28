@@ -1,0 +1,483 @@
+{
+ "id": "istof",
+ "name": "International System for Teacher Observation and Feedback (ISTOF)",
+ "query": "\"International System for Teacher Observation and Feedback\" OR ISTOF",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 23,
+  "preservice": 0,
+  "preservice_math": 0
+ },
+ "by_year": {
+  "2012": 3,
+  "2018": 3,
+  "2023": 3,
+  "2008": 2,
+  "2017": 2,
+  "2006": 1,
+  "2009": 1,
+  "2010": 1,
+  "2011": 1,
+  "2013": 1,
+  "2014": 1,
+  "2016": 1,
+  "2019": 1,
+  "2021": 1,
+  "2025": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W2078498232",
+   "doi": "https://doi.org/10.2466/09.10.11.pr0.109.4.259-284",
+   "title": "Relationship between Learning Environment Characteristics and Academic Engagement",
+   "year": 2011,
+   "cited_by": 119,
+   "authors": [
+    "Marie‐Christine Opdenakker",
+    "Alexander E. M. G. Minnaert"
+   ],
+   "venue": "Psychological Reports",
+   "type": "article",
+   "abstract": "The relationship between learning environment characteristics and academic engagement of 777 Grade 6 children located in 41 learning environments was explored. Questionnaires were used to tap learning environment perceptions of children, their academic engagement, and their ethnic-cultural background. The basis of the learning environment questionnaire was the International System for Teacher Observation and Feedback (ISTOF). Factor analysis indicated three factors: the teacher as a helpful and good instructor (having good instructional skills, clear instruction), the teacher as promoter of active learning and differentiation, and the teacher as manager and organizer of classroom activities. Multilevel analysis indicated that about 12% of the differences in engagement between children was related to the learning environment. All the mentioned learning environment characteristics mattered, but the teacher as a helpful, good instructor was most important followed by the teacher as promoter of active learning and differentiation.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a442e9e63e1fc1c3f1f9e747d520d0a84ca0249c",
+   "tldr": "The relationship between learning environment characteristics and academic engagement of 777 Grade 6 children located in 41 learning environments was explored and it was indicated that about 12% of the differences in engagement between children was related to the learning environment.",
+   "influential": 0,
+   "oa_pdf": "https://research.rug.nl/files/150369367/Relationship_between_learning_environment_characteristics_and_academic.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2094693546",
+   "doi": "https://doi.org/10.1080/13803610600874067",
+   "title": "The international system for Teacher Observation and Feedback: Evolution of an international study of teacher effectiveness constructs",
+   "year": 2006,
+   "cited_by": 117,
+   "authors": [
+    "Charles B. Teddlie",
+    "Bert Creemers",
+    "Leonidas E. Kyriakides",
+    "Daniël Muijs",
+    "Fen Yu"
+   ],
+   "venue": "Educational Research and Evaluation",
+   "type": "article",
+   "abstract": "This article presents information on 2 international educational effectiveness studies, one completed and the other ongoing. The 2nd study is, to a large degree, a reaction to a methodological problem encountered in the 1st study, the lack of an internationally valid instrument measuring teacher effectiveness. This article presents 4 reasons for conducting the 2nd study (International System for Teacher Observation and Feedback (ISTOF)) and then details the overall work plan for ISTOF-I (2004 – 2006) and ISTOF-II (2006 – 2007). The sample of 20 fully participating country teams in ISTOF is very diverse with representatives from nearly all geographic areas of the world (North and South America, Europe, Africa, Asia), many of which have never participated in teacher or school effectiveness research. This article summarizes progress made on the development of the ISTOF protocol, including the generation of components and indicators of teacher effectiveness. In many ways, the study is already a success, due to the diversity of the participating countries and their generation of major parts of the protocol during ISTOF-I. Nevertheless, this article concludes with a discussion of some of the major challenges that the research team will face as it begins ISTOF-II.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e780b94f87bb3a109c826bbced292efae0b17ed0",
+   "tldr": null,
+   "influential": 10,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3160343233",
+   "doi": "https://doi.org/10.1016/j.stueduc.2021.101028",
+   "title": "Conceptualizing and exploring the quality of teaching using generic frameworks: A way forward",
+   "year": 2021,
+   "cited_by": 70,
+   "authors": [
+    "A. Panayiotou",
+    "Benjamin Herbert",
+    "Pam Sammons",
+    "Leonidas E. Kyriakides"
+   ],
+   "venue": "Studies In Educational Evaluation",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6c0365ea6315829cfba2a4bf61d80e5485b33bc6",
+   "tldr": "The main characteristics of three dominant frameworks within the field of educational effectiveness are summarized and possibilities for combining different generic frameworks of effective teaching to provide a more complete view of teaching quality are discussed.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2790199605",
+   "doi": "https://doi.org/10.1007/s11858-018-0921-9",
+   "title": "Assessing individual lessons using a generic teacher observation instrument: how useful is the International System for Teacher Observation and Feedback (ISTOF)?",
+   "year": 2018,
+   "cited_by": 68,
+   "authors": [
+    "Daniël Muijs",
+    "David Reynolds",
+    "Pam Sammons",
+    "Leonidas E. Kyriakides",
+    "Bert Creemers",
+    "Charles B. Teddlie"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bad2a0563fd91ee30fb75410c48ab0ca9bb8d710",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": "https://hdl.handle.net/11370/29eacbee-809c-4dd3-9000-4dc040d49bb6"
+  },
+  {
+   "openalex": "https://openalex.org/W2943005982",
+   "doi": null,
+   "title": "Observing Effective Mathematics Teaching: A Review of the Literature",
+   "year": 2018,
+   "cited_by": 17,
+   "authors": [
+    "Jenni Ingram",
+    "Pam Sammons",
+    "Ariel Mariah Lindorff"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "report",
+   "abstract": "This review examines a range of lesson observation frameworks designed for and used in the observation of teaching in mathematics. This includes frameworks specifically designed for international comparisons of teaching practices and teacher effectiveness, as well as those used for teaching development. Five chapters focus on: (1) Introduction (different frameworks for classroom observations; breadth of focus; reliability; validity; and observation frameworks); (2) Tools for the Observation of Effective Teaching (The International System for Teacher Observation and Feedback; the Quality of Teaching Framework; and The Mathematics Education Traditions of Europe Project); (3) The Use of Frameworks for Research in the UK (comparing the three frameworks; (4) Alternative Frameworks (the Knowledge Quartet; Mathematical Quality of Instruction; and Watson's Framework); and (5) Observing to Improve Teaching (observing effective mathematics teaching and observing to develop teaching).",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2776232433",
+   "doi": "https://doi.org/10.15366/reice2018.16.1.006",
+   "title": "Aplicación del Sistema Internacional de Observación y Feedback Docente (istof-ii) en un Contexto Educativo No-Anglosajón",
+   "year": 2018,
+   "cited_by": 16,
+   "authors": [
+    "Begoña de la Iglesia Mayol",
+    "María Rosa Rosselló Ramón"
+   ],
+   "venue": "REICE Revista Iberoamericana sobre Calidad Eficacia y Cambio en Educación",
+   "type": "article",
+   "abstract": "The objective of this study is to identify which schools and which teachers can be considered effective, based on an observation tool that evaluates the effectiveness of the school and the teacher. The International System for Teacher Observation and Feedback (istof-ii) was used in a non-Anglo Saxon educational context for the first time. Research techniques were used that combine qualitative (interviews with teachers and head teachers in the selected schools) and quantitative (observation protocol) analysis. Twenty-one teachers were observed teaching languages (Spanish, Catalan and English) and mathematics in 15 primary schools. The results showed negative links between the age and experience of the teachers and their practices and between the percentage of students at a low socio-economic level and the quality of teaching they receive. The study proves that an internationally valid observation system, such as the istof-ii, is a useful tool in in identifying effective practices and schools. Discussion concerns the importance of identifying and spreading effective centers and practices through international systems of assessment.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a82f58827180d17e03d685b13313f9ceee877de5",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://revistas.uam.es/index.php/reice/article/download/9025/9276"
+  },
+  {
+   "openalex": "https://openalex.org/W1578370726",
+   "doi": "https://doi.org/10.1016/b978-0-08-044894-7.01636-5",
+   "title": "The International System for Teacher Observation and Feedback: A Theoretical Framework for Developing International Instruments",
+   "year": 2010,
+   "cited_by": 15,
+   "authors": [
+    "Leonidas E. Kyriakides",
+    "Bert Creemers",
+    "Charles B. Teddlie",
+    "Daniël Muijs"
+   ],
+   "venue": "Elsevier eBooks",
+   "type": "reference-entry",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5a61119a2b4c11a7af79dce5b2ad6b11c0ef63d5",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4411948675",
+   "doi": "https://doi.org/10.1109/jsen.2025.3583291",
+   "title": "ISTOF-Net: An ISTA-Based Deep Unfolding Network With Optimized Feature Aggregation Architecture for Image Compressed Sensing",
+   "year": 2025,
+   "cited_by": 4,
+   "authors": [
+    "Shuo cui",
+    "Jingjing Dai",
+    "Sisi Zhao",
+    "Haifeng Luo"
+   ],
+   "venue": "IEEE Sensors Journal",
+   "type": "article",
+   "abstract": "Compressed Sensing (CS) has emerged as an efficient framework for sensor-based data acquisition and reconstruction, and is now widely employed in image processing. Deep unfolding networks integrate deep neural networks with optimization algorithms, emerging as a prevalent approach for image CS by enhancing interpretability and reconstruction performance. However, most existing deep unfolding networks suffer from insufficient integration and utilization of feature information during the iterative process. To address this limitation and achieve the goal of fusing complementary information to form a richer and finer feature representation, we propose an Iterative Shrinking-Threshold Algorithm (ISTA)-based deep unfolding network with optimized feature aggregation architecture for high-quality image CS, dubbed ISTOF-Net. By introducing a feature aggregation architecture, ISTOF-Net enhances both the integration and utilization of local detail features and global structural features. Specifically, in the reconstruction module, we design a novel Optimized Feature Aggregation Module (OFAM), which combines global structural features with local detail features, enhancing their integration and utilization through feature modulation and attention mechanisms. Moreover, we introduce auxiliary Convolutional Module (CM) to further refine and enhance fine image details. In addition, we adopt a lightweight network design, effectively reducing both computational complexity and reconstruction time. Experimental results on datasets acquired by image sensors and on remote sensing image demonstrate that ISTOF-Net outperforms state-of-the-art methods in both reconstruction quality and efficiency. Its high performance and lightweight design make ISTOF-Net ideal for sensor-based imaging systems that demand data compression and rapid imaging.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4b984af43a13f4d440fc42a6e90246676516ef7a",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2989882855",
+   "doi": "https://doi.org/10.37506/ijop.v7i4.62",
+   "title": "Platelet Count and its Correlation with Blood Sugar Level in Type 2 Diabetes Mellitus Patients",
+   "year": 2019,
+   "cited_by": 3,
+   "authors": [
+    "Jabir PK",
+    "U Madhusudhan",
+    "R Venugopal"
+   ],
+   "venue": "International Journal of Physiology",
+   "type": "article",
+   "abstract": "Introduction Diabetes Mellitus (DM) is defined as a complex disease with chronic hyperglycemiaand is a global public health problem; the long-term sequelae of which are long-term macrovascular and microvascular complications. Studies show role of hematological indices especially platelet indices in contributing to the vascular injury in diabetic patients. Thus, the aim of this study was to determine platelet indices and their correlation with fasting blood glucose levelin type 2 DM patients in comparison with healthy controls. Method A retrospective study was conducted at DM Wayanad Institute of Medical Sciences, Kerala, India from Istof January 2018 to 31st of June. A total of 238 participants (119 cases and 119 healthy controls) were selected using systematic random sampling technique. Data is retrieved from Medical Records Department. Parameters are lab investigation values those are already done on patients who came to DM WIMS. FBS was estimated using (Cobasintegra 400 plus) automated clinical chemistry analyzer and hematological parameters using fully automated (Sysmex XT-1800i) analyzer. Independent sample t-test. The sample size required to study the correlation is 90 at 5% level of significance and 80% power assuming the population correlation to be. 3 (moderate correlation). The statistical analysis was done using SPSS 15.0 version. After checking for normality Pearson's or Spearman correlation analysis is carried out to study the correlation. A P-value, 0.05 was considered as statistically significant. Result There was no significant correlation between platelet indices, mean platelet volume, platelet distribution width in the diabetic patients. Conclusion Even though previous study showed statistically significant difference in platelet indices of diabetic patients compared to controls in our study there is no such statistical significance. Further studies should be done in large population.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2605517912",
+   "doi": null,
+   "title": "Inspiring Teaching: What We Can Learn from Exemplary Practitioners",
+   "year": 2014,
+   "cited_by": 2,
+   "authors": [
+    "Pam Sammons",
+    "Alison Kington",
+    "Ariel Mariah Lindorff",
+    "Lorena Ortega"
+   ],
+   "venue": "Worcester Research and Publications (University of Worcester)",
+   "type": "conference-paper",
+   "abstract": "This paper discusses findings from a small-scale, mixed methods study of ‘inspiring’ teaching. The study, commissioned and funded by CfBT, included case studies of a purposive sample of 17 primary and secondary teachers in England who were nominated by their head teachers as exemplary practitioners whose practice could be viewed as inspirational for their colleagues and pupils. The entire project was comprised of two phases. In the first phase, experienced inspectors visited schools to observe and interview teachers and speak with their pupils. The second phase, on which this paper focuses, was conducted by a research team from two major UK universities. The mixed methods design for this phase of the project included integration of qualitative and quantitative approaches across the data collection, analysis, and interpretation stages. Quantitative data collection methods included two research-based structured classroom observation schedules, specifically the International System of Teacher Observation and Feedback (ISTOF) and the Lesson Observation Form for Evaluating the Quality of Teaching (QoT), ranking grids listing a variety of teacher characteristics, and pupil surveys. Qualitative data sources included semi-structured teacher interviews, qualitative notes from classroom observations, and one open-response pupil survey item. Several common themes emerged across the teacher perspectives, pupil responses, and researcher observations, indicating that inspiring practice may relate to the following: positive relationships, good classroom management, positive and supportive classroom climate, formative feedback, enjoyment, and a high quality learning experience overall. Additionally, evidence from this study suggests that inspiring and effective practice are complementary; effective practices may facilitate inspiring teaching, though inspiring practice is linked to additional features beyond those associated with effective teaching. These findings have both theoretical and practical significance. Besides informing understandings about what ‘inspiring’ teaching means, the results of the project will also be disseminated among CfBT schools and teachers.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W173796707",
+   "doi": "https://doi.org/10.3306/irie.informe.recerca.n1.2013",
+   "title": "La aplicación del ISTOF para el estudio de la eficacia escolar y del docente",
+   "year": 2013,
+   "cited_by": 2,
+   "authors": [
+    "David Reynolds",
+    "Kika Salom",
+    "Begoña de la Iglesia Mayol",
+    "María Rosa Rosselló Ramón"
+   ],
+   "venue": "Biblioteca Digital de les Illes Balears (Universitat de les Illes Balears)",
+   "type": "book",
+   "abstract": "En España existen pocos estudios basados en la observación de la función docente con instrumentos para evaluar la eficacia escolar. Un grupo de escuelas con diferentes resultados en las pruebas de evaluación de diagnóstico de 2009 (cuarto curso de Educación Primaria), fueron seleccionadas en Mallorca, y los datos utilizados fueron: el rendimiento escolar de los alumnos (proporcionado por IAQSE), las características de las escuelas en la opinión de los maestros, los antecedentes de las escuelas y una serie de datos cualitativos obtenidos a partir de diversas visitas a las escuelas. Los observadores que recogieron los datos dentro de las escuelas recibieron capacitación de alta calidad. Se encontró un gran número de correlaciones, de moderadas a altas, entre las características de la enseñanza en las escuelas y los resultados directos de los alumnos y también con los resultados con “valor añadido” (resultados ajustados por factores del entorno). Hubo casos de fuertes asociaciones negativas entre la edad/experiencia de los profesores y sus comportamientos docentes, y entre el porcentaje de estudiantes de bajo nivel socio-económico y la calidad de la enseñanza de los profesores. Sin embargo, dado que las muestras son pequeñas, sólo un reducido número de esas relaciones son estadísticamente significativas. La discusión, por lo tanto, gira en torno a la importancia de los hallazgos de investigación educativa en Mallorca/España y al respecto de las políticas educativas.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2523782106",
+   "doi": null,
+   "title": "The International System for Teacher Observation and Feedback questionnaire in the biology assessment– theory, evaluation, utility",
+   "year": 2012,
+   "cited_by": 2,
+   "authors": [
+    "Joanna A. Marciniak",
+    "Rianne Janssen"
+   ],
+   "venue": null,
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2183880687",
+   "doi": null,
+   "title": "Variations in effective classroom practices: confirmatory factor analysis Results from analysis of measures from the International System for Teacher Observation and Feedback (ISTOF) Scale and Quality and Teaching Lesson Observation Indicator (GRIFT) Scale",
+   "year": 2008,
+   "cited_by": 2,
+   "authors": [
+    "James Ko",
+    "Pam Sammons"
+   ],
+   "venue": null,
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4383820539",
+   "doi": "https://doi.org/10.4324/9781003127925-7",
+   "title": "Achievement in mathematics",
+   "year": 2023,
+   "cited_by": 1,
+   "authors": [
+    "Zhenzhen Miao",
+    "Christian Bokhove",
+    "David Reynolds"
+   ],
+   "venue": "Routledge eBooks",
+   "type": "book-chapter",
+   "abstract": "This chapter presents the cognitive outcomes in mathematics and explores the teaching-learning mechanisms underpinning strong achievement in mathematics. Focal mathematics is one of the most challenging topics in primary mathematics – rational numbers and proportional reasoning. The Rasch analysis results show that the data fit the model adequately (infit MNSQ ⊰ [0.7, 1.3]). The results show that master mathematics teachers’ students have relatively high correct rates on each of the 28 items. The multilevel analysis shows that 29% of variance in mathematics achievement is situated at the teacher level. Controlling for age, gender and SES, we found the quality of mathematics teaching as measured with the MQI or the quality of teaching as measured with the ISTOF explains 15% to 16% of variance at Level 2. Multilevel structural equation modelling indicates that metacognitively oriented teaching (ISTOF5) significantly affects achievement in mathematics through its effect on metacognitive performance.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W7221510659",
+   "doi": "https://doi.org/10.4324/9780203815564-40",
+   "title": "What makes teachers effective?",
+   "year": 2012,
+   "cited_by": 1,
+   "authors": [
+    "Alison Kington",
+    "Christopher W. Day",
+    "Pam Sammons",
+    "Elaine Regan",
+    "Eleanor Marie Lawrence Brown"
+   ],
+   "venue": "Routledge eBooks",
+   "type": "book-chapter",
+   "abstract": "This chapter reflects on the Effective Classroom Practice (ECP) project, a two-year, multidisciplinary study, which used an integrated, mixed method design ( Day et al . 2008a ; Kington et al . 2011 ). The project investigated variations in teachers’ classroom practice, and relationships with school phase and school context, which built on and extended a four-year longitudinal research study ( Day et al . 2007 ) into variations in teachers’ work, lives and effectiveness (VITAE). The ECP study identified key factors that contribute to effective and highly effective teaching in primary and secondary phases of schooling. The project aimed to: (i) describe, analyse and explain the variation in effective primary and secondary school teachers’ classroom behaviours and practice, focusing on English and mathematics teaching; (ii) explore effective and highly effective classroom practice of teachers in Years 2, 6 and 9, across different school contexts, professional life phases and ages in relation to observation of practice and professional, situated and/or personal factors; and (iii) draw out implications from the findings of (i) and (ii) for policymakers concerned with raising standards, for schools and for teacher development. The identification of these teachers as effective or highly effective was based on a combination of factors: value-added data collected over three years or more (as expected OR above expectation); social, affective and behavioural data collected via a pupil questionnaire survey (neither +ve or −ve OR most +ve); and judgement ratings based on the ISTOF and QoT observation schedules (more strengths than weaknesses OR predominantly strong) .",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4383695156",
+   "doi": "https://doi.org/10.4324/9781003127925-3",
+   "title": "Getting into master mathematics teachers' classrooms",
+   "year": 2023,
+   "cited_by": 0,
+   "authors": [
+    "Zhenzhen Miao",
+    "Christian Bokhove",
+    "David Reynolds"
+   ],
+   "venue": "Routledge eBooks",
+   "type": "book-chapter",
+   "abstract": "This chapter shows the integration of a collection of quantitative and qualitative methods in collecting and analysing data to serve the research purposes. A case study over 40 school days offers an ethnographic insight into a master teacher’s work. Teaching is measured quantitatively with a hybrid of three existing observation systems, the OTL, ISTOF and MQI, and interpreted qualitatively through the grounded theory approach. Learning is both observed in lessons and measured in the affective, metacognitive and cognitive dimensions. Teaching and learning mechanisms are estimated with multilevel modelling and multilevel structural equation modelling. Teacher knowledge and beliefs are collected and analysed both quantitatively with a questionnaire and qualitatively through post-lesson interviews. Teacher PD is seen through dual lenses: the historical lens (PD trajectories written by teachers) and the ‘livestreaming’ lens (PD in-action observed by researchers). Under the Integrated Paradigm, results and findings from ‘hard’ measurements and ‘soft’ perspectives will be interwoven into multiple levels and multiple layers, which generates deeper insight into the intertwined reality of masterly mathematics teaching and learning, master teachers’ work routine, PD, knowledge and beliefs.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4383819409",
+   "doi": "https://doi.org/10.4324/9781003127925-4",
+   "title": "Masterly mathematics teaching in everyday classrooms",
+   "year": 2023,
+   "cited_by": 0,
+   "authors": [
+    "Zhenzhen Miao",
+    "Christian Bokhove",
+    "David Reynolds"
+   ],
+   "venue": "Routledge eBooks",
+   "type": "book-chapter",
+   "abstract": "This chapter presents systematic analyses of master maths teachers’ teaching in both quantitative and qualitative terms. The analyses are realised through an optimal combination of multiple observation systems, both content general and mathematics specific, that are well recognised in research and practice worldwide as well as in-depth qualitative interpretation of key themes of teaching and learning identified across classrooms. With the Opportunity to Learn observation system, we measure the quantity of teaching; with the ISTOF and MQI protocols, we measure the quality of teaching in general and mathematics teaching in particular. The confirmatory factor analyses identify the latent variable models that fit better and get them ready for further analysis in the multilevel structural equation models in Chapter 7 . The in-depth qualitative analyses of lessons show 16 features of masterly teaching. Rich descriptions and lesson examples are provided for eight, and in-depth summaries are made on the remaining eight. This chapter thus forms a picture of the reality of masterly mathematics teaching that is neither absolutely quantitative nor entirely qualitative – but both.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2904100870",
+   "doi": "https://doi.org/10.4324/9781315563763-6",
+   "title": "Evaluating and correlating maths teaching and learning",
+   "year": 2017,
+   "cited_by": 0,
+   "authors": [
+    "Zhenzhen Miao",
+    "David Reynolds"
+   ],
+   "venue": "Routledge eBooks",
+   "type": "book-chapter",
+   "abstract": "This chapter focuses on the effects of maths teaching on learning. It discusses the effective and ineffective maths teaching factors. The chapter presents test results in three ways to generate insight from different angles such as: test results by item, test results by domain, and overall test results. Pooling the teaching and learning data from all 19 classrooms together, it evaluates the impact of maths teaching upon learning cross-nationally. The correlational results have suggested a list of effective or ineffective maths teaching behaviours/factors that may work positively or negatively upon children's learning in classrooms of both countries namely: England and China. The chapter shows large inter-country differences in the quantity and quality of teaching as measured with Online Teaching and Learning (OTL) and International System for Teacher Observation and Feedback (ISTOF) and, in either measurement, a bigger intra-country difference in England than in China.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8d7456151164b70344b40375017c24696bd0c29b",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4249474790",
+   "doi": "https://doi.org/10.4324/9781315563763-8",
+   "title": "Connecting the dots",
+   "year": 2017,
+   "cited_by": 0,
+   "authors": [
+    "Zhenzhen Miao",
+    "David Reynolds"
+   ],
+   "venue": "Routledge eBooks",
+   "type": "book-chapter",
+   "abstract": "This chapter addresses the research questions by interconnecting key results and findings from quantitative and qualitative parts of the study. It evaluates the quantity and quality of teacher behaviours, as observed in nineteen maths lessons in Southampton and Nanjing, with two internationally validated observation systems – Opportunity to Learn (OTL) and International System for Teacher Observation and Feedback (ISTOF). Individual interviews with teachers collected teachers' perspectives in three main aspects: teacher beliefs in EMT, self-evaluation of the observed lesson and international awareness and attitude to change. The most significant distinction between the English and the Chinese approaches perhaps lies in the way of teacher questioning. English teachers tended to re-teach multiple times in a lesson the same content after the first input, whereas Chinese teachers were more likely to ask pupils to find the solution(s) and then re-explain it/them at different points in the lesson.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W7236924173",
+   "doi": null,
+   "title": "En valideringsstudie av observasjonsinstrumentet ISTOF i norsk kontekst",
+   "year": 2016,
+   "cited_by": 0,
+   "authors": [
+    "Kristina Thorarensen Svindland"
+   ],
+   "venue": "NVA (Nasjonalt vitenarkiv)",
+   "type": "dissertation",
+   "abstract": "Hensikten med denne eksplorerende studien var å undersøke validiteten av observasjonsinstrumentet The International System for Teacher Observation and Feedback (ISTOF). Dette ettersom det er behov for systematiske observasjonsinstrumenter på klasseromsforskning på fenomenet klasseledelse. Klasseledelse har stor betydning for elevenes faglige og sosiale utvikling, men også for læreres trivsel i arbeidet, og det er derfor nødvendig med kvalitetssikrede instrumenter. Som del av valideringsprosessen tas instrumentet Classroom Assessment Scoring System Secondary(CLASS-S). Dette for å undersøke samsvar i resultatene mellom de to instrumentene. CLASS-S og denne studien bygger på Pianta og kollegaenes teori om klasseromsinteraksjoner som består av tre domener; emosjonell støtte, klasseromsorganisering og læringsstøtte. Materialet, som består av videoobservasjon, er samlet inn fra 10 ulike skoler i Norge, hvor utvalget består av 52 lærere og en klasse hver enkelt underviser i. Datainnsamlingen er baset på kvantitativ metode der kvanititative analyser er gjennomført i SPSS. Det ble gjennomført faktoranalyser, deskriptiv analyser, bivariate korrelasjonsanalyser og regresjonsanalyser. Resultatene viser at den originale faktorstrukturen til ISTOF ikke har støtte i data i norsk kontekst. Derimot fant studien støtte i faktorstrukturen til en modifisert versjon av ISTOF-protokollen. Gjennom faktoranalyse og korrelasjonsanalyser blir konstruksjonsvaliditet av den modifiserte versjonen av ISTOF støttet. Videre støtter resultatene i regresjonsanalysene indre validitet. Denne svekkes derimot når det blir kontrollert for ytre faktorer. På grunn av lite utvalg (n= 52) svekkes også ytre validitet. Studien bidrar med informasjon om et systematisk observasjonsinstrument som kan brukes i norsk kontekst til å kartlegge klasseledelse. Dette kan videre bidra til kompetanseløft lokalt og nasjonalt.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3215149903",
+   "doi": null,
+   "title": "Observación de prácticas docentes que favorecen el aprendizaje de todo el alumnado",
+   "year": 2012,
+   "cited_by": 0,
+   "authors": [
+    "Begoña de la Iglesia Mayol",
+    "María Rosa Rosselló Ramón"
+   ],
+   "venue": "Dialnet (Universidad de la Rioja)",
+   "type": "book-chapter",
+   "abstract": "El objetivo de la investigación que presentamos es analizar los procesos de enseñanza-aprendizaje en las aulas de 15 escuelas de educación primaria de Mallorca y ver hasta qué punto el Sistema Internacional de Observación y Feedback Docente (ISTOF) funciona en un contexto no-anglosajón. Este sistema de observación sirve para identificar qué prácticas docentes son más efectivas para favorecer el aprendizaje de todo el alumnado. Se ha aplicado en numerosas escuelas de Reino Unido, EEUU y Australia, pero nunca en el contexto español. Mallorca sería así pionera en cuanto a este tipo de investigación.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2604590288",
+   "doi": null,
+   "title": "Observing Effective Classroom Practice",
+   "year": 2009,
+   "cited_by": 0,
+   "authors": [
+    "Alison Kington",
+    "Christopher W. Day",
+    "P. Sammons",
+    "Elizabeth Regan"
+   ],
+   "venue": null,
+   "type": "article",
+   "abstract": "This paper reflects on a two-year project which used an integrated mixed-method design. The project investigated variations in teachers' classroom practice, and relationships with professional life phase, professional identity and school context which builds on and extends a previous four-year, longitudinal research study (Day et al, 2006). The study sought to identify key factors that contribute to effective teaching and pupil outcomes in elementary and secondary phases of schooling in a sample of 83 effective teachers (45 elementary and 38 secondary), 39 school leaders and approximately 3000 pupils.\r\n\r\nThe project had three broad objectives: (1) to describe, analyse and explain the variation in elementary and secondary school teachers' classroom behaviours and practice using two observational instruments, detailed fieldnotes, and pupil and teachers' perceptions, focusing on English and mathematics teaching; (2) to explore 'typical' and 'more effective' classroom practice of teachers across different school contexts, professional life phases and ages in relation to observation of practice and professional, situated and/or personal factors which are perceived to affect observed practice over time; and, (3) to draw out implications from the findings of (1) and (2) for policymakers concerned with raising standards, and for school and teacher development.\r\n\r\nHaving examined the relevant literature, a set of guiding questions was developed which formed the basis of an initial conceptualisation for the development of a research design. However, the concepts were kept sufficiently broad in order that, as the research advanced, a process of progressive focusing could be applied (Hammersley & Atkinson, 1983; Strauss & Corbin, 1998). The questions the study sought to address were: \r\n1. What are the factors which influence typical and more effective teachers’ classroom practices?\r\n2. What are the relationships between typical and more effective teachers’ perceived effectiveness and their classroom practice and organisation? \r\n3. What are the similarities and differences in the factors that influence classroom practice in different school phases and subjects? \r\n4. What are the relationships between observed classroom practice and policy, school context, teacher professional life phase, and professional identity?\r\n5. What are the implications of this for key stakeholders who are involved in raising standards in schools?\r\n\r\nIn order to examine the complexities of effec",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2582921569",
+   "doi": null,
+   "title": "Using Systematic Observation Schedules to Explore Variations in Effective Classroom Practice: Preliminary Results From Analysis of Measures From the International System for Teacher Observation and Feedback (ISTOF) Scale and Quality of Teaching (QoT)Lesson Observation Indicator Working Paper ECP/04",
+   "year": 2008,
+   "cited_by": 0,
+   "authors": [
+    "Jeong-hee Ko",
+    "Pam Sammons",
+    "Alison Kington",
+    "Elizabeth Regan",
+    "Christopher W. Day",
+    "Judith Gunraj"
+   ],
+   "venue": "Worcester Research and Publications (University of Worcester)",
+   "type": "report",
+   "abstract": "",
+   "groups": [
+    "top"
+   ]
+  }
+ ]
+}

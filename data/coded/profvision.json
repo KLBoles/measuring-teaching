@@ -1,0 +1,117 @@
+{
+  "id": "profvision",
+  "name": "Professional vision video assessments (e.g., Observer tool)",
+  "short": "Professional vision / Observer",
+  "kind": "measure",
+  "category": "Noticing / video-based assessment",
+  "subject": "Content-general",
+  "grades": "K–12 (video clips from primary and secondary classrooms)",
+  "developer": "The Observer tool was developed by Tina Seidel, Kathleen Stürmer and colleagues (TU Munich); related video tests of professional vision of classroom management come from Bernadette Gold and Manfred Holodynski (University of Münster). The term comes from Goodwin and was brought into teacher education by Sherin and van Es.",
+  "summary": "Professional vision is the ability to notice and interpret significant features of classroom situations using professional knowledge. Video-based assessments ask candidates to watch authentic classroom clips and then describe, explain and predict what is happening, and their responses are compared with expert judgments. The Observer tool is the best-known content-general version, built on general knowledge about effective teaching and learning; other tests focus on classroom management or on inclusive teaching. They are the content-general counterpart of the mathematics-specific noticing measures.",
+  "dimensions": [
+    "Noticing (selecting significant classroom events)",
+    "Knowledge-based reasoning: describe",
+    "Knowledge-based reasoning: explain",
+    "Knowledge-based reasoning: predict"
+  ],
+  "format": "Candidates watch short classroom video clips (online in the Observer tool) and respond either to rating items that are scored against an expert norm or to open prompts that are coded. The Observer Extended Research Tool was shortened for efficiency and scaled with item response theory. Other studies use classroom photographs, 360-degree video or eye tracking to study what teachers attend to.",
+  "practice_domains": [
+    "Classroom environment & management",
+    "Relational & emotional support",
+    "Eliciting & interpreting student thinking"
+  ],
+  "tq_layer": [
+    "Situated perception & decision-making",
+    "Knowledge for teaching"
+  ],
+  "pbte_uses": [
+    "Representation (making practice visible)",
+    "Decomposition (naming components of practice)",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Designed for PSTs",
+  "preservice_notes": "The Observer tool was built to assess professional vision in teacher candidates and has been used in pre-test/post-test designs to show that university courses on teaching and learning raise both declarative knowledge and professional vision (W2055795362, W1924466084, W1824636678). Pre-service teachers tend to notice important events but struggle to explain and predict them as experts do (W1927217713). Several studies use video-based professional vision as an outcome of teacher education interventions, for example classroom management courses that compare analysing one's own, peers' and unknown teachers' videos (W3092845031), expert feedback in an online setting (W3120046631) and 360-degree video simulations (W2941611998). A large Flemish study linked student teachers' beliefs and self-efficacy to their professional vision of teacher–student interactions and differentiated instruction (W3128631935).",
+  "evidence_notes": "Item response analyses supported description, explanation and prediction as distinguishable aspects and showed the extended Observer tool was reliable across phases of teacher education (W2055795362, W1824636678). Expert–novice comparisons show differences in judgment accuracy, use of knowledge in reasoning and gaze patterns (W3024343498, W3030916164, W3143272234). A caution for teacher educators: in one study of 206 pre-service and beginning teachers, professional vision of classroom management was not significantly related to observed classroom management performance (W3216710481), so the measure should not be treated as a proxy for enacted practice.",
+  "access": "Varies/unclear",
+  "access_note": "The Observer tool and the classroom management video tests are research instruments; access to the videos and expert norms is usually arranged with the developers.",
+  "considerations": [
+    "These tools measure perception and reasoning about practice, not enactment; pair them with an observation of teaching (W3216710481).",
+    "The describe–explain–predict structure is easy to adopt as a framework for structured video analysis in methods courses, even without the formal instrument (W2055795362).",
+    "Expert-norm scoring depends on the clips and the expert ratings; local or translated versions need fresh expert agreement.",
+    "Content-general tools focus on general teaching and learning components; for attention to students' mathematical thinking, see the mathematics noticing and CVA entries.",
+    "Analysing video of candidates' own and peers' teaching appears to build professional vision more than stock video alone (W3092845031)."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W2055795362",
+      "why": "Models and measures the structure of professional vision (describe, explain, predict) in pre-service teachers"
+    },
+    {
+      "openalex": "https://openalex.org/W1824636678",
+      "why": "Validation of the Observer Extended Research Tool with item response theory"
+    },
+    {
+      "openalex": "https://openalex.org/W1924466084",
+      "why": "Observer used to measure change in professional vision across teacher education courses"
+    },
+    {
+      "openalex": "https://openalex.org/W2565522908",
+      "why": "Video-based test of professional vision of elementary classroom management: validation and challenges (TLDR only)"
+    },
+    {
+      "openalex": "https://openalex.org/W1899755636",
+      "why": "Foundational video club study defining teachers' professional vision (mathematics teachers)"
+    },
+    {
+      "openalex": "https://openalex.org/W3030916164",
+      "why": "Expertise differences in knowledge-based reasoning among pre-service teachers, in-service teachers and principals"
+    },
+    {
+      "openalex": "https://openalex.org/W3216710481",
+      "why": "Links professional vision to knowledge, self-efficacy and observed classroom management performance"
+    }
+  ],
+  "pst_papers": [
+    {
+      "openalex": "https://openalex.org/W1924466084",
+      "why": "53 teacher candidates assessed with Observer before and after courses in teaching and learning"
+    },
+    {
+      "openalex": "https://openalex.org/W1824636678",
+      "why": "317 pre-service teachers and candidates in the validation study"
+    },
+    {
+      "openalex": "https://openalex.org/W1927217713",
+      "why": "109 pre-service teachers' noticing and reasoning about a video"
+    },
+    {
+      "openalex": "https://openalex.org/W3092845031",
+      "why": "134 student teachers in classroom management courses using different video perspectives"
+    },
+    {
+      "openalex": "https://openalex.org/W3120046631",
+      "why": "Expert feedback and pre-service teachers' professional vision of classroom management (TLDR only)"
+    },
+    {
+      "openalex": "https://openalex.org/W2941611998",
+      "why": "360-degree video simulation to improve PSTs' interpersonal professional vision"
+    },
+    {
+      "openalex": "https://openalex.org/W3128631935",
+      "why": "1,397 student teachers' professional vision of inclusive classrooms"
+    }
+  ],
+  "related": [
+    "noticing",
+    "cva",
+    "pid",
+    "gai",
+    "sjt"
+  ],
+  "verify": [
+    "The Observer tool's three teaching components (commonly cited as goal clarity, teacher support and learning climate) are not named in the harvested abstracts.",
+    "Rating format and expert-norm scoring details of the Observer tool.",
+    "How researchers or programs can currently obtain the Observer tool and the Gold and Holodynski classroom management video test.",
+    "Several key papers (e.g., W2565522908, W3120046631) have only TLDRs; check their full findings."
+  ]
+}

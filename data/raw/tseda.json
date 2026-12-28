@@ -1,0 +1,783 @@
+{
+ "id": "tseda",
+ "name": "Dialogue analysis schemes (T-SEDA, SEDA, CDAS)",
+ "query": "\"Teacher Scheme for Educational Dialogue Analysis\" OR \"Scheme for Educational Dialogue Analysis\" OR \"Cambridge Dialogue Analysis Scheme\" OR T-SEDA",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 450,
+  "preservice": 5,
+  "preservice_math": 1
+ },
+ "by_year": {
+  "2014": 27,
+  "2026": 26,
+  "2015": 23,
+  "2016": 23,
+  "2013": 22,
+  "2017": 21,
+  "2023": 21,
+  "2021": 20,
+  "2018": 19,
+  "2019": 19,
+  "2025": 18,
+  "2020": 16,
+  "2022": 15,
+  "2012": 13,
+  "2024": 13,
+  "2006": 9,
+  "2003": 7,
+  "2007": 7,
+  "2011": 7,
+  "2002": 6,
+  "2004": 6,
+  "1995": 5,
+  "1999": 5,
+  "1964": 4,
+  "1981": 4,
+  "2008": 4,
+  "2010": 4,
+  "1958": 3,
+  "1960": 3,
+  "1962": 3,
+  "1966": 3,
+  "1985": 3,
+  "1993": 3,
+  "1996": 3,
+  "1998": 3,
+  "2000": 3,
+  "1925": 2,
+  "1935": 2,
+  "1946": 2,
+  "1961": 2,
+  "1967": 2,
+  "1972": 2,
+  "1977": 2,
+  "1982": 2,
+  "1987": 2,
+  "1990": 2,
+  "1992": 2,
+  "1994": 2,
+  "1997": 2,
+  "2001": 2,
+  "2009": 2,
+  "1864": 1,
+  "1879": 1,
+  "1902": 1,
+  "1906": 1,
+  "1924": 1,
+  "1927": 1,
+  "1928": 1,
+  "1929": 1,
+  "1930": 1,
+  "1932": 1,
+  "1934": 1,
+  "1939": 1,
+  "1940": 1,
+  "1941": 1,
+  "1944": 1,
+  "1953": 1,
+  "1954": 1,
+  "1957": 1,
+  "1963": 1,
+  "1968": 1,
+  "1969": 1,
+  "1970": 1,
+  "1973": 1,
+  "1979": 1,
+  "1980": 1,
+  "1983": 1,
+  "1988": 1,
+  "1991": 1,
+  "2005": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W2300065122",
+   "doi": "https://doi.org/10.1016/j.lcsi.2015.12.001",
+   "title": "Developing a coding scheme for analysing classroom dialogue across educational contexts",
+   "year": 2016,
+   "cited_by": 532,
+   "authors": [
+    "Sara Hennessy",
+    "Sylvia Rojas‐Drummond",
+    "Rupert John Edward Higham",
+    "Ana María Márquez",
+    "Fiona Maine",
+    "Rosa María Ríos",
+    "Rocío García-Carrión",
+    "Omar Torreblanca",
+    "María José Barrera"
+   ],
+   "venue": "Learning, Culture and Social Interaction",
+   "type": "article",
+   "abstract": "The research reported sought to develop a framework for systematically analysing classroom dialogue for application across a range of educational settings. The paper outlines the development and refinement of a coding scheme that attempts to represent and operationalise commonalities amongst some key theorists in the field concerning productive forms of educational dialogue. The team has tested it using video recordings from classroom settings in the UK and Mexico, across age phases, subject areas, and different interactional contexts including whole class, group and paired work. Our Scheme for Educational Dialogue Analysis (SEDA) is situated within a sociocultural paradigm, and draws on Hymes' Ethnography of Communication to highlight the importance of context. We examined how such a tool could be used in practice. We found that concentrating on the ‘communicative act’ to explore dialogue between participants was an appropriate level of granularity, while clustering the 33 resulting codes according to function of the acts helped to highlight dialogic sequences within lessons. We report on the application of the scheme in two different learning contexts and reflect on its fitness for purpose, including perceived limitations. Development of specialised sub-schemes and a version for teachers is underway.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/84a366fae94ce822123d016830a14790cede4bb3",
+   "tldr": null,
+   "influential": 28,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S2210656115300507/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3196044239",
+   "doi": "https://doi.org/10.1002/rev3.3269",
+   "title": "Supporting practitioner‐led inquiry into classroom dialogue with a research‐informed professional learning resource: A design‐based approach",
+   "year": 2021,
+   "cited_by": 91,
+   "authors": [
+    "Sara Hennessy",
+    "Ruth Kershner",
+    "Elisa Calcagni",
+    "Farah Ahmed"
+   ],
+   "venue": "Review of Education",
+   "type": "article",
+   "abstract": "Research indicating the educational value of classroom dialogue, in which participants engage critically and constructively with other perspectives, is long established but classroom practice evolves slowly. Outcomes of practitioner professional development in this area are inconsistent and often dependent on costly, external input. Our study aimed to understand whether and how practitioner‐led inquiry may offer an alternative, sustainable and scalable way of developing dialogic practices, characterising effective organisational models. The Teacher Scheme for Educational Dialogue Analysis (T‐SEDA) resource pack was designed to support iterative cycles of practitioner inquiry based on systematic analysis of classroom dialogue and reflecting critically with peers, using customisable coding tools and templates. This open resource embeds research findings about dialogue forms that are productive for student learning. We report our design‐based research comprising nested inquiry cycles involving 74 practitioners from early years to tertiary levels. Data were derived from surveys, inquiry reports and interviews. Participants successfully used and adapted the resources for their own goals, needs and diverse contexts across seven countries. The largely autonomous process was typically supported by local facilitators working with groups of practitioners; data analysis focused on illuminating models of institutional organisation of inquiry, uses of T‐SEDA resources, participant perceptions and factors underlying (dis)engagement. The findings offer insights into knowledge mobilisation and educational change processes. They yield design principles for scalability and sustainability based on a non‐prescriptive model of local ownership and facilitation of self‐directed practitioner inquiry and purpose‐driven adaptation in complex educational circumstances.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ac094c6c69d35210a2567889bdbd8ec30f30ed12",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://doi.org/10.1002/rev3.3269"
+  },
+  {
+   "openalex": "https://openalex.org/W135771108",
+   "doi": null,
+   "title": "Assessment for Learning in Higher Education. Staff and Educational Development Series.",
+   "year": 1995,
+   "cited_by": 87,
+   "authors": [
+    "Peter Knight"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "book",
+   "abstract": "The Staff and Educational Development Association (SEDA) organized a conference in May 1994 around the theme of assessment for better student learning. The chapters in this collection constitute a selection of the 32 conference presentations. All have been rewritten for this book, although Dary Erwin's chapter (chapter 3) was especially written for this book. These 13 essays focus on the assessment of assessment, making assessment and learning complementary, staff and educational development for assessment reform, feedback to and from students, and the United Kingdom's National Council for Vocational Qualifications (NCVQ) model of assessment. They include: (1) \"What Should We Be Assessing?\" (Madeleine Atkins); (2) \"Assessment and Learning: Contradictory or Complementary?\" (David Boud); (3) \"Attending to Assessment: A Process for Faculty\" (T. Dary Erwin); (4) \"What Has Assessment Done for Us--and to Us?\" (Phil Race); (5) \"Using and Experiencing Assessment\" (Sally Brown and others); (6) \"Making Assessment a Positive Experience\" (Bob Farmer and Diana Eastcott); (7) \"Staff and Educational Development for Assessment Reform: A Case Study\" (Ivan Moore); (8) \"Embedding Alternative Approaches in Assessment\" (Hazel Fullerton); (9) \"When Tutors Assess: Who Can Help and How?\" (Kate Day and Dai Hounsell); (10) \"Assessing 'Seminar' Work: Students as Teachers\" (Phyllis Creme); (11) \"Learning Contracts: Related Assessment Issues\" (Irene Harris); (12) \"Improving Feedback To and From Students\" (Nancy Falchikov); and (13) \"The NCVQ Model of Assessment at Higher Levels\" (Romla Hadrill). (Contains 109 references.)",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4239805945",
+   "doi": "https://doi.org/10.1080/1743727x.2018.1467890",
+   "title": "The teacher scheme for educational dialogue analysis (T-SEDA): developing a research-based observation tool for supporting teacher inquiry into pupils’ participation in classroom dialogue",
+   "year": 2018,
+   "cited_by": 86,
+   "authors": [
+    "Maria Vrikki",
+    "Ruth Kershner",
+    "Elisa Calcagni",
+    "Sara Hennessy",
+    "Lisa K. Lee",
+    "Flora Hernández-Carrillo",
+    "Nube Estrada",
+    "Farah Ahmed"
+   ],
+   "venue": "International Journal of Research & Method in Education",
+   "type": "article",
+   "abstract": "In this paper we examine two systematic observation methods intended to be used by pre-service and in-service teachers to help increase their awareness of children's participation in productive classroom dialogue. We identify the affordances of these methods for supporting teachers’ reflective practice, focusing in this case on students’ equitable participation in science groupwork activities. This involves the use of Teacher-SEDA (T-SEDA), a sub-scheme of SEDA (Cam-UNAM Scheme for Educational Dialogue Analysis), which was empirically trialled by a mixed group of researchers and teachers, using video-recordings from primary science classrooms in the UK and Mexico. The T-SEDA trials reported in this paper compare a ‘simulated live’ approach based on time-sampling techniques, with a ‘follow-up analysis’ approach, which uses audio-recordings and transcripts. The findings suggest that using either technique regularly can aid teachers in noticing classroom events and adjusting teaching accordingly. The ‘live’ coding approach appears to be the more practical method that teachers could use to audit the development of classroom equitable participation. However, the follow-up analysis emerged as a more informative approach, shedding light on more ambiguous cases of relative participation.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c73da1eecca1f08cefec55daf20a7447baefb835",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://doi.org/10.17863/cam.24161"
+  },
+  {
+   "openalex": "https://openalex.org/W2531101686",
+   "doi": "https://doi.org/10.1016/j.lcsi.2016.09.005",
+   "title": "Dialogic literacy: Talking, reading and writing among primary school children",
+   "year": 2016,
+   "cited_by": 73,
+   "authors": [
+    "Sylvia Rojas‐Drummond",
+    "Fiona Maine",
+    "Mariana Alarcón",
+    "Ana Laura Trigo-Clapés",
+    "María José Barrera",
+    "Nancy Mazón",
+    "Maricela Vélez",
+    "Riikka Hofmann"
+   ],
+   "venue": "Learning, Culture and Social Interaction",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/812d03a5b9fc9bb20091fc652b6e2a38ebc06d16",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://doi.org/10.17863/cam.6504"
+  },
+  {
+   "openalex": "https://openalex.org/W1782528655",
+   "doi": "https://doi.org/10.1590/1983-21252015v28n309rc",
+   "title": "EFICIÊNCIA AGRONÔMICA DO CONSÓRCIO ALFACE-RÚCULA FERTILIZADO COM FLOR-DE-SEDA",
+   "year": 2015,
+   "cited_by": 67,
+   "authors": [
+    "Antônio Ewerton da Silva Almeida",
+    "Francisco Bezerra Neto",
+    "Lucas Ramos da Costa",
+    "Maiele Leandro da Silva",
+    "Jailma Suerda Silva de Lima",
+    "Aurélio Paes Barros Júnior"
+   ],
+   "venue": "Revista Caatinga",
+   "type": "article",
+   "abstract": "Resumo: O presente trabalho teve como objetivo avaliar o desempenho agronômico do consórcio de alface e rúcula fertilizado com diferentes quantidades de biomassa de flor-de-seda incorporadas ao solo. O experimento foi conduzido no período de setembro a novembro de 2011, na área de pesquisa da Fazenda Experimental Rafael Fernandes da Universidade Federal Rural do Semi-Árido, Mossoró-RN. O delineamento experimental utilizado foi em blocos ao acaso com cinco tratamentos e quatro repetições. Os tratamentos consistiram das seguintes quantidades de biomassa de flor-de-seda incorporadas ao solo (5,15, 25, 35 e 45 t ha-1 em base seca). As características avaliadas nas hortaliças foram: altura e diâmetro de plantas (alface), número de folhas por planta, produtividade (alface), rendimento de massa verde (rúcula) e massa seca da parte aérea. A eficiência do cultivo consorciado foi determinada pelo escore da variável canônica. A otimização do desempenho agronômico da alface consorciada com rúcula foi viabilizada com a incorporação de aproximadamente 37 t ha-1 de flor-de-seda ao solo. O uso de flor-de-seda como adubo verde é viável agronomicamente no cultivo associado de alface e rúcula, além de contribuir para um melhor aproveitamento dos recursos ambientais.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3fd67bd32a094e9de0a79a88bbfd2f2302ac4c99",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.scielo.br/pdf/rcaat/v28n3/1983-2125-rcaat-28-03-00079.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4323662158",
+   "doi": "https://doi.org/10.1016/j.tate.2023.104067",
+   "title": "Developing dialogic classroom practices through supporting professional agency: Teachers’ experiences of using the T-SEDA practitioner-led inquiry approach",
+   "year": 2023,
+   "cited_by": 66,
+   "authors": [
+    "Elisa Calcagni",
+    "Farah Ahmed",
+    "Ana Laura Trigo-Clapés",
+    "Ruth Kershner",
+    "Sara Hennessy"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "Classroom dialogue is considered productive for learning but rarely observed, and practitioner professional development is needed. This study investigated how 67 teachers across educational phases in six countries contextualised the T-SEDA inquiry toolkit to conduct classroom inquiries and develop new practices. Surveys and inquiry reports yielded insights into how practitioner agency was further developed, with implications for sustainability. Change was evident in self-reported enhanced awareness and understanding of dialogue and use of dialogic strategies. Increases in students’ dialogic participation and plans for dissemination to colleagues were reported.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/38dfe0f2b3663e3b1de68e7631dadfdbc7a740e7",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.1016/j.tate.2023.104067"
+  },
+  {
+   "openalex": "https://openalex.org/W2910303445",
+   "doi": "https://doi.org/10.1021/acs.macromol.8b02139",
+   "title": "Synergistic Effect of Sulfur and Chalcogen Atoms on the Enhanced Refractive Indices of Polyimides in the Visible and Near-Infrared Regions",
+   "year": 2019,
+   "cited_by": 62,
+   "authors": [
+    "Hyeonil Kim",
+    "Bon‐Cheol Ku",
+    "Munju Goh",
+    "Heung Cho Ko",
+    "Shinji Ando",
+    "Nam‐Ho You"
+   ],
+   "venue": "Macromolecules",
+   "type": "article",
+   "abstract": "To develop thermally stable optical polymers for visible and near-infrared sensor applications, a series of sulfur-containing polyimides (PIs) with chalcogen atoms were successfully synthesized via conventional two-step polycondensation of 4,4′-[ p -thiobis(phenylenesulfanyl)]diphthalic anhydride (3SDEA) with four diamines: 4,4′-oxidianiline (ODA), 4,4′-thiodianiline (TDA), 4,4′-selenodianiline (SEDA), and 4,4′-tellurodianiline (TEDA). Because of the large atomic polarizabilities of the sulfur, selenium, and tellurium atoms, the resultant PIs exhibited significantly high refractive indices in the 1.738–1.778 range at 637 nm along with a transmittance >90% at 650–1500 nm. In addition, the PIs exhibited good thermal stability, with high thermal decomposition and glass transition temperatures ( T d5% > 390 °C and T g = 183–217 °C, respectively). Owing to the good affinity of SEDA–3SDEA for TiO 2 nanoparticles, a nanocomposite film with a 3.0 wt % loading of TiO 2 nanoparticles exhibited a refractive index of 1.774 at 637 nm.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9e6f63f6fa748fb55989619f03b2ad9853889e24",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2063827280",
+   "doi": "https://doi.org/10.1590/s1806-66902013000400009",
+   "title": "Produção de cenoura fertilizada com flor-de-seda (Calotropis procera (Ait.) R.Br.)",
+   "year": 2013,
+   "cited_by": 58,
+   "authors": [
+    "Maiele Leandro da Silva",
+    "Francisco Bezerra Neto",
+    "Paulo César Ferreira Linhares",
+    "Anne Katherine de Holanda Bezerra"
+   ],
+   "venue": "Ciência Agronômica/Revista ciência agronômica",
+   "type": "article",
+   "abstract": "O trabalho foi conduzido na Fazenda Experimental Rafael Fernandes, no período de agosto 2011 a janeiro de 2012, com o objetivo de determinar a quantidade de flor-de-seda incorporada ao solo e o(s) tipo(s) de parcelamento (s) dessa quantidade que devem ser usados no desempenho agronômico da cenoura. O delineamento experimental usado foi de blocos completos casualizados com três repetições, em esquema fatorial 4 x 3 (4 quantidades e 3 parcelamentos). Os tratamentos consistiram de quatro quantidades de flor-de-seda (6; 19; 32 e 45 t ha-1 em base seca), parceladas em três proporções (30% 15 dias antes da semeadura (DAS) + 70% aos 30 dias depois da semeadura (DDS), 40% aos 15 DAS + 60% aos DDS e 50% aos 15 DAS + 50% aos 30 DDS). A cultivar de cenoura plantada foi a 'Brasília'. As características avaliadas foram: altura de plantas, número de hastes por planta, massa seca da parte aérea, produtividade comercial, total e classificada de raízes. A maior performance agronômica da cenoura foi obtida na quantidade de 45 t ha-1 de flor-de-seda incorporada ao solo no parcelamento de 30% 15 dias antes da semeadura + 70% 30 dias depois da semeadura.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d4940f436bb1267aa9791b2063e603ea4de05062",
+   "tldr": "The greatest agronomic performance of the carrot was obtained from the amount of 45 t ha-1 roostertree incorporated in the soil, divided into 30% 15 days before sowing + 70% 30 days after sowing.",
+   "influential": 2,
+   "oa_pdf": "https://www.scielo.br/j/rca/a/KFRCvwhyfHqtdvMRhHQbRky/?lang=pt&format=pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W1905477063",
+   "doi": null,
+   "title": "Probing new physics in e+e− annihilations into heavy particles via spin orientation effects",
+   "year": 2010,
+   "cited_by": 57,
+   "authors": [
+    "Hannes Liivat"
+   ],
+   "venue": "DSpace repository (University of Tartu)",
+   "type": "dissertation",
+   "abstract": "Uuritakse uue füüsika ühe võimaliku allika – anomaalsete, skalaarset tüüpi interaktsioonide – mõju protsessile e+e− → t ŧ. Ristpolariseeritud algkimpude korral on, erinevalt polariseerimata või pikipolariseeritud algkimpude juhust, skalaarset tüüpi anomaalsete interaktsioonide panused juba häiritusarvutuse esimest järku liikmetesse – Standardmudeli ja anomaalsete interaktsioonide interferentsliikmetesse – nullist erinevad. See asjaolu annabki anomaalsete skalaarset tüüpi interaktsioonide uurimisele toodud protsessis mõtte. Arvutatakse nende panuste analüütilised avaldised juhul, kui mõõdetakse kas t- või ŧ –kvargi polarisatsiooni. Tulemustest selgub, et panuste hulgas on CP-paarituid liikmeid, mistõttu protsessis rikutakse CP-invariantsust. Konstrueeritakse mitmeid CP-rikkumise suhtes tundlikke asümmeetriaid nii lõppkvarkide polarisatsiooniolekute mõõtmise kui mittemõõtmise korral. Näidatakse ka, kuidas reaktsioonitasandi ja t- (või ŧ -) kvargi polarisatsioonivektori vahelise nurga mõõtmine võimaldaks tuvastada anomaalsete interaktsioonide olemasolu. Samuti uuritakse algkimpude piki- ja ristpolarisatsiooni rolli võimalike anomaalsete omainteraktsioonide ZγZ ja Zγγ ilmingute tuvastamisel protsessis e+e− → Zγ. Leitakse analüütilised kujud Standardmudeli ja anomaalsete interaktsioonide piki- ja ristpolarisatsioonidest sõltuvatele panustele Z-bosoni polarisatsioonivektorisse ja reastustensorisse. Erinevalt pikipolarisatsioonidest toovad ristpolarisatsioonid teooriasse täiendavad suunad ja tänu nendele genereeritakse Z-bosoni polarisatsioonivektorile täiendavaid komponente. Kuna leitud avaldistest nähtub, et Standardmudeli interaktsioonid ei genereeri Z-bosoni polarisatsioonivektorisse ristpolarisat- sioonist sõltuvaid panuseid, siis iga Z-bosoni ristpolarisatsioonist sõltuv liige saab tulla vaid anomaalsetest panustest. Tänu anomaalsetele panustele saab polarisatsioonivektor täiendava osa, mis viib ta reaktsioonitasandist välja. Nurga olemasolu Z-bosoni polarisatsioonivektori ja reaktsioonitasandi vahel viitab anomaalsetele interaktsioonidele. Ristpolarisatsiooni vektorid τ− ja τ+ lisavad ka orientatsioonitensoritele täiendavaid liikmeid. Samuti on näidatud, kuidas nende vektorite abil saab konstrueerida uusi asümmeetriaid. Kõrgemate spinnide (s≥1) juhul kasutatakse eesti teadlaste poolt arendatavat \"dünaamilise\" vastastikmõju teooriat tuletamaks güromagnetilise kordaja väärtust spinn-1 alusosakeste jaoks. Relativistlikus kvantmehhaanikas tuleneb güromagnetili",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2167040046",
+   "doi": "https://doi.org/10.1590/s0102-695x2013000600008",
+   "title": "Evaluation of antihyperglycaemic activity of Calotropis procera leaves extract on streptozotocin-induced diabetes in Wistar rats",
+   "year": 2013,
+   "cited_by": 51,
+   "authors": [
+    "Mário Correia Lima Neto",
+    "Carlos Fernando Brasileiro de Vasconcelos",
+    "Valérium Thijan Nobre de Almeida e Castro",
+    "Germana Freire Rocha Caldas",
+    "Alice Valença Araújo",
+    "João Henrique Costa‐Silva",
+    "Elba Lúcia Cavalcanti de Amorim",
+    "Fabiano Ferreira",
+    "Antônio Fernando Morais de Oliveira",
+    "Almir Gonçalves Wanderley"
+   ],
+   "venue": "Revista Brasileira de Farmacognosia",
+   "type": "article",
+   "abstract": "Calotropis procera (Aiton) W. T. Aiton, Apocynaceae, popularly known as “algodão-de-seda”, is a wild African bush, rich in bioactive substances that determine the medicinal potential of this species. Diabetes mellitus is a disease that affects about 10% of the population. This study aimed to evaluate the antihyperglycaemic activity of the hydroalcoholic extract of the leaves of C. procera of occurrence in coast of Pernambuco, Brazil. The hydroalcholic extract of the leaves of C. procera (300 and 600 mg/kg/day), vehicle, insulin (6U, s.c.) or metformin (500 mg/ kg/day) were administered orally to streptozotocin-induced diabetic rats (n = 7/group) for four weeks. Changes in body weight, food and water intake, biochemical markers, fasting glucose levels and oral glucose tolerance test were evaluated. The results showed that the C. procera dried extract (300 and 600 mg/kg) reduced significantly the level of blood glucose throughout the evaluation period and improved metabolic status of the animals and ameliorate the oral tolerance glucose test. The phytochemical screening revealed and quantified the presence of phenolic compounds and flavonoids in a percentage of 29.1 and 2.9%, respectively. Thus, we conclude that the extract of the leaves of C. procera has antihyperglycemic activity.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4009e69fe6ede846ec2eb60c6281c45d60c54ad7",
+   "tldr": "The results showed that the C. procera dried extract reduced significantly the level of blood glucose throughout the evaluation period and improved metabolic status of the animals and ameliorate the oral tolerance glucose test.",
+   "influential": 0,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S0102695X13701224/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4321767627",
+   "doi": "https://doi.org/10.1016/j.lcsi.2023.100702",
+   "title": "Coding schemes and analytic indicators for dialogic teaching: A systematic review of the literature",
+   "year": 2023,
+   "cited_by": 48,
+   "authors": [
+    "Tao Yang",
+    "Gaowei Chen"
+   ],
+   "venue": "Learning, Culture and Social Interaction",
+   "type": "review",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a1a31627a76bd74448f8ba3791512c856651ac36",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2012595317",
+   "doi": "https://doi.org/10.1590/s0102-05362013000400013",
+   "title": "Atributos microbiológicos do solo e produtividade de rabanete influenciados pelo uso de espécies espontâneas",
+   "year": 2013,
+   "cited_by": 48,
+   "authors": [
+    "Marcos Antonio Vieira Batista",
+    "Francisco Bezerra Neto",
+    "Márcia Michelle de Queiroz Ambrósio",
+    "Louise Medeiros Silva Guimarães",
+    "João Paulo Bezerra Saraiva",
+    "Maiele L da Silva"
+   ],
+   "venue": "Horticultura Brasileira",
+   "type": "article",
+   "abstract": "O uso de espécies espontâneas da Caatinga como adubos verdes é uma técnica de manejo alternativa para a produção de hortaliças no Nordeste do Brasil, mas ainda escassas são as informações. O presente trabalho foi realizado de outubro a dezembro de 2009 em Mossoró-RN com o objetivo de avaliar o efeito de três espécies espontâneas da Caatinga em diferentes doses de biomassa nos atributos microbiológicos do solo e na produtividade do rabanete. O delineamento experimental foi em blocos casualizados com três repetições, sendo os tratamentos compostos de três espécies da Caatinga [jitirana (Merremia aegyptia); mata-pasto (Senna uniflora) e flor-de-seda (Calotropis procera)] utilizadas em cinco doses de massa seca (5,4; 8,8; 12,2; 15,6 e 21,0 t ha-1). As características microbiológicas avaliadas no solo foram o número de unidades formadoras de colônia (UFC) de actinomicetos, fungos e bactérias e no rabanete foram as produtividades total e comercial, massa seca de raízes, massa seca da parte aérea e percentagens de raízes comercial e refugo. O crescimento dos microorganismos no solo não foi influenciado pelas espécies estudadas, mas houve aumento no número de UFC de microrganismos com as doses aplicadas (1,025 x 10(4) para actinomicetos; 7,995 x 10² para fungos e 7,841 x 10(6) para bactérias). As maiores produtividades total e comercial e massa seca da parte aérea do rabanete foram obtidas com 21,0 t ha-1 de biomassa de jitirana. As maiores percentagens de raízes comercial e refugo do rabanete foram registradas nas espécies jitirana e mata-pasto. As percentagens máxima de raízes comercial e mínima de raízes refugo foram obtidas com a incorporação de 21,0 t ha-1 de biomassa dos adubos verdes.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ef90f0f372ffafefea2b438f95586bf0ddcad784",
+   "tldr": "O uso de especies espontâneas da Caatinga como adubos verdes e uma tecnica de manejo alternativa para a producao de hortalicas no Nordeste do Brasil, mas ainda escassas sao as informacoes.",
+   "influential": 2,
+   "oa_pdf": "https://www.scielo.br/j/hb/a/QV8gwBkNbnTKh6G5K99ggps/?lang=pt&format=pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2884311669",
+   "doi": "https://doi.org/10.1038/s41375-018-0211-0",
+   "title": "Rituximab primarily targets an intra-clonal BCR signaling proficient CLL subpopulation characterized by high CD20 levels",
+   "year": 2018,
+   "cited_by": 46,
+   "authors": [
+    "Gabriela Mladonická Pavlasová",
+    "Marek Borský",
+    "Veronika Svobodová",
+    "Jan Oppelt",
+    "Kateřina Amruz Černá",
+    "Jitka Novotná",
+    "Václav Šeda",
+    "Miloslava Fojtová",
+    "Jiří Fajkus",
+    "Yvona Brychtová",
+    "Michael Doubek",
+    "Šárka Pospíšilová",
+    "Jiří Mayer",
+    "Marek Mráz"
+   ],
+   "venue": "Leukemia",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9d142fd218619334ca899fe9505c925879acffb6",
+   "tldr": "Higher CD20 expression has a direct role in the BCR signaling in CLL cells, and a BCR-proficient intra-clonal CLL cell subpopulation is more efficiently eliminated by rituximab in vivo due to higher CD20 levels.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2344241954",
+   "doi": "https://doi.org/10.1590/s0102-053620160000100005",
+   "title": "Atributos de solo-planta e de produção de beterraba influenciados pela adubação com espécies da Caatinga",
+   "year": 2016,
+   "cited_by": 45,
+   "authors": [
+    "Marcos Antonio Vieira Batista",
+    "Francisco Bezerra Neto",
+    "Maiele L Silva",
+    "Márcia Michelle de Queiroz Ambrósio",
+    "Jorge Luíz Xavier Lins Cunha"
+   ],
+   "venue": "Horticultura Brasileira",
+   "type": "article",
+   "abstract": "RESUMO: Plantas da vegetação espontânea do bioma Caatinga têm sido usadas como adubo verde nos sistemas de produção de hortaliças na região Nordeste do Brasil com o intuito de aumentar a produtividade das oleráceas e melhorar a exploração do meio ambiente. O presente trabalho foi realizado com o objetivo de avaliar o efeito de três espécies espontâneas da Caatinga como adubo verde em diferentes quantidades de biomassa nos atributos químicos do solo-planta e na produtividade da beterraba. O delineamento experimental foi em blocos completos casualizados com três repetições, sendo os tratamentos compostos de três espécies espontâneas da Caatinga: jitirana (Merremia aegyptia); mata-pasto (Senna uniflora) e flor-de-seda (Calotropis procera) utilizadas em cinco quantidades de biomassa (5,4; 8,8; 12,2; 15,6 e 21,0 t/ha em base seca) incorporadas ao solo. As características avaliadas no solo foram teores de matéria orgânica, alumínio, macronutrientes, pH e número de unidades formadoras de colônia (UFC) de bactérias, fungos e actinomicetos após a colheita; na planta foram avaliados os teores de macronutrientes na folha diagnóstica, produtividade total e comercial de raízes, massa seca de raízes e produtividade classificada de raízes. De modo geral, pode-se concluir que a adubação verde com as espécies espontâneas da Caatinga (jitirana, mata-pasto e flor-de-seda), proporcionou melhoria nos atributos químicos do solo e das plantas de beterraba. Os adubos verdes provenientes das espécies jitirana e flor-de-seda foram aqueles que proporcionaram o melhor desempenho produtivo da beterraba, com valores médios de produtividade total e comercial de 17,57; 15,39 e 18,74 e 16,33 t/ha, respectivamente. A adição ao solo de 21,0 t/ha de biomassa dos adubos verdes propiciou as maiores produtividades total (21,94 t/ha) e comercial (20,58 t/ha) de beterraba.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c39a0099a34bb835ca046b7110abbc87a50f6824",
+   "tldr": "It can be concluded that the green manure using spontaneous species of the Caatinga biome (hairy woodrose, oneleaf senna and roostertree), provided improvement in the soil chemical properties and beet plants.",
+   "influential": 0,
+   "oa_pdf": "https://www.scielo.br/pdf/hb/v34n1/1806-9991-hb-34-01-00031.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4386820185",
+   "doi": "https://doi.org/10.1016/j.lcsi.2023.100742",
+   "title": "Disciplinary dialogues: Exploring the association between classroom dialogue and learning outcomes within and between subjects in English primary schools",
+   "year": 2023,
+   "cited_by": 41,
+   "authors": [
+    "Annabel Amodia-Bidakowska",
+    "Sara Hennessy",
+    "Paul Warwick"
+   ],
+   "venue": "Learning, Culture and Social Interaction",
+   "type": "article",
+   "abstract": "There is a large literature on the types of classroom dialogue that are theorised to be productive for learning; however, there is very little evidence for whether these forms of dialogue are more common, applicable or impactful in certain subjects. This mixed-methods study explored how dialogue unfolds in different curriculum contexts. Classroom dialogue was examined through naturalistic observations of English, mathematics and science lessons involving children aged 10–11 in primary schools in England. The Cambridge Dialogue Analysis Scheme (Vrikki, Wheatley, Howe, Hennessy, & Mercer, 2019) was used to investigate the frequency of key dialogue features in 72 lessons. Statistical analysis identified that reasoned dialogue is more frequent in mathematics and both English and mathematics have a proclivity towards more elaborated dialogue (clarifying/building on ideas) in comparison to science. Furthermore, relationships between student attainment and subject dialogues were examined in 63 lessons through multi-level modelling, revealing that elaboration of own and others' ideas (in conjunction with reference to the wider context) in English was associated with student attainment in reading and spelling, punctuation and grammar. No other significant associations between subject dialogues and student attainment emerged. The findings have highlighted that teacher professional development on dialogue should be sensitive to the disciplinary context.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ae866ca356ad8e50fa41bf0f3a23250576bb05a5",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://doi.org/10.1016/j.lcsi.2023.100742"
+  },
+  {
+   "openalex": "https://openalex.org/W4280637451",
+   "doi": "https://doi.org/10.15639/teflinjournal.v33i1/1-26",
+   "title": "TEACHERS’ PERCEPTIONS AND PRACTICES OF CRITICAL THINKING INSTRUCTION IN INDONESIAN SENIOR HIGH SCHOOLS: A CASE STUDY",
+   "year": 2022,
+   "cited_by": 39,
+   "authors": [
+    "Eka Anggraeny",
+    "Somruedee Khongput"
+   ],
+   "venue": "TEFLIN Journal - A publication on the teaching and learning of English",
+   "type": "article",
+   "abstract": "This study investigated how Indonesian teachers perceived and incorporated critical thinking concepts in English language classrooms. A case-study approach was set out to investigate teacher’s perceptions and practices of critical thinking in teaching English language to twelfth-grade students in Jambi Province, Indonesia. Semi-structured interviews, classroom observation, and stimulated-recall interviews were employed to collect data from six teachers in six different senior high schools. The semi-structured interview data were categorized and reported descriptively. Hennessy et al.’s (2016) Scheme for Educational Dialogue Analysis was adopted to analyze classroom observation data, and stimulated-recall interview data were analyzed as supplemental data. The findings show that teachers perceived skills, disposition, and knowledge as key attributes of critical thinking, and active learning activities were valued more than passive learning to promote students’ critical thinking. This study also reveals that all teachers employed various teaching strategies to encourage students’ critical thinking at a certain level. The findings imply that a professional development program that better equips teachers with understanding of critical thinking concepts and more teaching strategies should be urgently designed in order to produce critical global citizens.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1b7d8fe9781bafcfbd051265a7b47b0cbe91886f",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://journal.teflin.org/index.php/journal/article/download/1443/363"
+  },
+  {
+   "openalex": "https://openalex.org/W2304341760",
+   "doi": "https://doi.org/10.1093/oxfordjournals.aje.a113100",
+   "title": "GENETIC ANALYSIS OF THE STANFORD LRC FAMILY STUDY DATA. I. Structured exploratory data analysis of height and weight measurements",
+   "year": 1981,
+   "cited_by": 34,
+   "authors": [
+    "Samuel Karlin",
+    "Paul T. Williams",
+    "SHERRY JENSEN",
+    "John W. Farquhar"
+   ],
+   "venue": "American Journal of Epidemiology",
+   "type": "article",
+   "abstract": "Karlin, S. (Department of Mathematics, Stanford U., Stanford, CA 94305), P. T. Williams, S. Jensen and J. W. Farquhar. Genetic analysis of the Stanford LRC family study data. I. Structured exploratory data analysis of height and weight measurements. Am J Epidemiol 1981; 113: 307–24. A new methodology for determining mode of inheritance of continuously distributed traits in nuclear families, structured exploratory data analysis (SEDA), is described and applied to height and weight measurements. The family data were collected as part of the Lipid Research Clinic's collaborative study (LRC) and consists of first degree relatives of Stanford University employees who were selected either as a 2% random sample or were identified through a high lipid value. The variables are all standardized using three methods of age and sex adjustment based on two reference populations. The analysis and interpretations are based on the following statistics and indices: 1) the major gene Index (MGI (α)); 2) two measures of correlations between the midparental value and offspring (MPCC); and 3) the offspring between parent functions (OBP (β)). Consistent with a number of other studies, the results support that height shows multifactorlal inheritance while weight is principally under the influence of non-genetic environmental factors. In contrast to the random families, the male children of the probands who were selected due to their high lipid values exhibit height measurements which appear to involve environmental components or some major gene concomitants. The difference between the random and high lipid families is supported by all three statistical methods.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b3575f7e7795325d506812a868ddcb9e1d6ebb78",
+   "tldr": "The results support that height shows multifactorial inheritance while height is principally under the influence of non-genetic environmental factors.",
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2210542168",
+   "doi": "https://doi.org/10.1590/1983-21252015v28n413rc",
+   "title": "VIABILIDADE AGRONÔMICA DE POLICULTIVOS DE RÚCULA/CENOURA/ALFACE SOB QUANTIDADES DE FLOR-DE-SEDA E DENSIDADES POPULACIONAIS",
+   "year": 2015,
+   "cited_by": 33,
+   "authors": [
+    "Lenilton Alex de Araújo Oliveira",
+    "Francisco Bezerra Neto",
+    "Maiele Leandro da Silva",
+    "Ocimara Fernandes Negreiros Oliveira",
+    "Jailma Suerda Silva de Lima",
+    "Aurélio Paes Barros Júnior"
+   ],
+   "venue": "Revista Caatinga",
+   "type": "article",
+   "abstract": "RESUMO: Este trabalho teve como objetivo estudar a viabilidade agronômica do bicultivo de rúcula (R) e alface consorciado (A) com cenoura (C) sob diferentes quantidades de flor-de-seda incorporadas ao solo e de proporções de densidades populacionais entre as culturas componentes no semiárido do Estado do Rio Grande do Norte. O delineamento experimental foi de blocos completos casualizados com quatro repetições, com os tratamentos arranjados em esquema fatorial 4 x 4. O primeiro fator foi constituído pelas quantidades de flor-de-seda incorporadas ao solo (10, 25, 40 e 55 t ha-1 em base seca) e o segundo fator pelas proporções de densidades populacionais das culturas componentes em policultivo [(50R-50C-50A (%); 40R-50C-40A (%); 30R-50C-30A(%) e 20R-50C-20A (%) das populações recomendadas em cultivos solteiro - PRCS)]. As folhosas foram plantadas em dois cultivos no ciclo da cenoura e uma análise conjunta foi realizada envolvendo os dois cultivos da rúcula e da alface e o fatorial 4 x 4. As características avaliadas foram: rendimento de massa verde (rúcula); massa seca da parte aérea e produtividade (alface); produtividade total; comercial; e classificada de raízes de cenoura. A vantagem monetária corrigida foi usada para avaliar a viabilidade agronômica dos sistemas consorciados. O uso da flor-de-seda como adubo verde se mostrou viável no policultivo de rúcula, cenoura e alface. O melhor desempenho agronômico do policultivo de rúcula, cenoura e alface foi registrado na quantidade de 55 t ha-1 de flor-de-seda incorporada ao solo. As proporções de densidades populacionais de rúcula, cenoura e alface de 50-50-50 (%) das PRCS foram as que proporcionaram a maior viabilidade agronômica dos policultivos.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5aa19c04bc2103acb9dfd0d29e5d47a9f6b0b7ee",
+   "tldr": "The use of roostertree as green manure proved viable in the polyculture of arugula, carrot, and lettuce and were those that provided the greatest agronomic feasibility of the polycultures.",
+   "influential": 0,
+   "oa_pdf": "https://www.scielo.br/pdf/rcaat/v28n4/1983-2125-rcaat-28-04-00116.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W7114904956",
+   "doi": "https://doi.org/10.1016/j.mex.2025.103757",
+   "title": "Existence, Stability, and Control of Glucose-Insulin Dynamics via Caputo-Fabrizio Fractal-Fractional Operators",
+   "year": 2025,
+   "cited_by": 32,
+   "authors": [
+    "Sayed Saber",
+    "Abdullah A. Alahmari"
+   ],
+   "venue": "MethodsX",
+   "type": "article",
+   "abstract": "This study presents a novel numerical framework for simulating glucose-insulin regulatory dynamics using the Caputo-Fabrizio (CF) fractal-fractional operator with both constant and variable fractional orders. The model incorporates an exponential decay kernel to capture memory and hereditary effects in metabolic regulation. A Newton interpolation-based numerical scheme is developed to approximate the CF-FF derivatives, ensuring computational stability and accuracy. For the variable-order formulation, the fractional order β ( t ) dynamically evolves with time, reflecting physiological variability typically observed during intravenous glucose tolerance tests (IVGTT). Numerical experiments reproduce physiologically realistic glucose-insulin oscillations and demonstrate how feedback control stabilizes chaotic metabolic behavior. The results are based entirely on simulation evidence calibrated within clinically reported parameter ranges, providing conceptual validation rather than direct patient-data comparison. The proposed approach bridges mathematical fractional calculus with biomedical applications, offering new insights for personalized diabetes management and adaptive glucose control strategies.•Fractal-fractional model formulation capturing glucose-insulin memory and adaptation•Stable numerical scheme using Newton interpolation for accurate fractional integration•Linear feedback control applied to regulate chaotic glucose-insulin dynamics•Numerical Methodology for glucose-insulin dynamics. Our investigation of the fractal-fractional glucose-insulin system employs the following analytical framework:•Model Development: We formulate a fractal-fractional-order extension of the minimal glucose insulin model, incorporating an exponential decay type kernel to capture the system's memory effects and anomalous diffusion characteristics inherent in metabolic processes. The model accounts for both insulin-dependent and independent glucose utilization dynamics.•Computational Implementation: We develop a novel numerical solver based on Newton's interpolation polynomials, implementing the Atangana-Seda fractal-fractional derivative formulation. This method provides an efficient computational framework for solving the coupled nonlinear fractional differential equations while maintaining numerical stability across different fractional orders.•The purpose of this section is to define a mathematical model to study the dynamic behavior of glucose-insulin physiology.•With t",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/49d52966f86179173c6ee84f41c39c225513778c",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.1016/j.mex.2025.103757"
+  },
+  {
+   "openalex": "https://openalex.org/W4313421036",
+   "doi": "https://doi.org/10.1007/s10639-022-11556-w",
+   "title": "Using a teacher scheme for educational dialogue analysis to investigate student–student interaction patterns for optimal group activities in an artificial intelligence course",
+   "year": 2022,
+   "cited_by": 30,
+   "authors": [
+    "Xiaoyong Hu",
+    "Wei He",
+    "Thomas K. F. Chiu",
+    "Li Zhao"
+   ],
+   "venue": "Education and Information Technologies",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4cfcb8b5608ecd876fe2a5bd8f955a1697c23228",
+   "tldr": "This experimental study involved 37 middle school students and explored how they interacted within groups when learning AI through hands-on activities in the four group learning types, suggesting that the expert/novice group learning is the optimal approach to learning for younger students inhands-on AI activities.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3180447532",
+   "doi": "https://doi.org/10.1016/j.lcsi.2021.100535",
+   "title": "Quality of dialogue and emotion regulation in contentious discussions in higher education",
+   "year": 2021,
+   "cited_by": 27,
+   "authors": [
+    "Efrat Firer",
+    "Benzi Slakmon",
+    "Gideon Dishon",
+    "Baruch B. Schwarz"
+   ],
+   "venue": "Learning, Culture and Social Interaction",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/087afe02b575a67348fe599c160a014134fe25f4",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2569145658",
+   "doi": "https://doi.org/10.5935/1806-6690.20170039",
+   "title": "Productive and economic efficiency of carrot intercropped with cowpeavegetable resulting from green manure and different spatial arrangements",
+   "year": 2017,
+   "cited_by": 26,
+   "authors": [
+    "Fernando Sarmento Favacho",
+    "Jailma Suerda Silva de Lima",
+    "Francisco Bezerra Neto",
+    "Josimar Nogueora da Silva",
+    "Aurélio Paes Barros Júnior"
+   ],
+   "venue": "Ciência Agronômica/Revista ciência agronômica",
+   "type": "article",
+   "abstract": "The aim of this study was to evaluate the agro-economic efficiency of intercropping carrot with cowpea-vegetable in relation to the amounts of biomass of Calotropis procera (Ait.) R.Br. (known locally as flor-de-seda) incorporated into the soil, and to different spatial arrangements. The study was carried out under field conditions from August to November of 2014, at the Experimental Farm ‘Rafael Fernandes’ of the Rural Federal University of the Semi-Arid (RFUSA), in Mossoró, in the State of Rio Grande do Norte, Brazil. The experimental design was a randomised complete blocks in a 4 x 3 factorial, consisting of a combination of four different amounts of flor-de-seda biomass incorporated into the soil (20, 35, 50 and 65 t ha-1 of dry matter) and three spatial arrangements for the crop rows (2 x 2, 3 x 3 and 4 x 4). The carrot and cowpea cultivars used were ꞌBrasíliaꞌ and ꞌBRS Itaimꞌ. The characteristics under evaluation in the carrot were total, commercial and classified root production (scrap, short, medium and long). For the cowpea-vegetable, the following were evaluated: number, productivity and dry matter weight of green pods, number of grains per pod, 100-grain weight and yield of green grains. The agro-economic efficiency indices evaluated in the intercropping were: land equivalent ratio for the system and partial land equivalent ratios for the crops, monetary advantage and modified monetary advantage. The greatest agro-economic efficiency with the intercrop system was recorded in the biomass amount of 30 t ha-1 flor-de-seda. The 2 x 2 spatial arrangement resulted in greater system efficiency. The use of flor-de-seda as green manure is economically viable for the farmer when intercrop carrot with cowpea-vegetable.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e64a4f43f45f65359c491b8a459ec2c214724f94",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "http://ccarevista.ufc.br/seer/index.php/ccarevista/article/download/4925/1554"
+  },
+  {
+   "openalex": "https://openalex.org/W2541704437",
+   "doi": "https://doi.org/10.4322/rca.1761",
+   "title": "Rentabilidade do rabanete adubado com flor-de-seda em duas épocas de cultivo no semiárido de Pernambuco",
+   "year": 2015,
+   "cited_by": 26,
+   "authors": [
+    "Antônia Francilene Alves da Silva",
+    "Ênio Gomes Flôr Souza",
+    "Manoel Galdino dos Santos",
+    "Aurélio Paes Barros Júnior",
+    "Francisco H.R. Bezerra",
+    "Lindomar María da Silveira"
+   ],
+   "venue": "Revista de Ciências Agrarias - Amazon Journal of Agricultural and Environmental Sciences",
+   "type": "article",
+   "abstract": "RESUMO: Para obter produtos de qualidade e em quantidade ao longo do ano, é necessário o planejamento do plantio, observando a produtividade esperada, o preço praticado no comércio e os custos relativos aos fatores de produção, como despesas com mão de obra e aquisição de fertilizantes, os quais ditam o sucesso do investimento.O objetivo deste trabalho foi avaliar a rentabilidade do rabanete cv.Crimson Gigante adubado com diferentes quantidades de biomassa de flor-de-seda, em distintos tempos de incorporação ao solo e cultivado em duas épocas (outubro-dezembro e abril-julho), no semiárido de Pernambuco.O delineamento experimental utilizado em ambos os experimentos foi o de blocos completos casualizados com os tratamentos arranjados em esquema fatorial 4 × 4, com três repetições, sendo o primeiro fator: as quantidades de flor-de-seda (5,4; 8,8; 12,2 e 15,6 t ha -1 em base seca), e o segundo: os tempos de incorporação ao solo deste adubo (0, 10, 20 e 30 dias). Além da produtividade comercial de raízes e dos custos de produção, foram determinados os indicadores econômicos: renda bruta, renda líquida, taxa de retorno e índice de lucratividade. As maiores receitas bruta e líquida foram observadas com a quantidade de 15,6 t ha -1 de flor-de-seda.A incorporação da flor-de-seda 22 dias antes do plantio do rabanete foi considerada ideal à viabilidade econômica do investimento.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/29ab0407df149a6ba2354ec2024603398d5014ed",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://doi.org/10.4322/rca.1761"
+  },
+  {
+   "openalex": "https://openalex.org/W2140942522",
+   "doi": null,
+   "title": "La morera (Morus alba, Linn.): una especie de interés para la alimentación animal",
+   "year": 2007,
+   "cited_by": 26,
+   "authors": [
+    "G. Martín",
+    "Yolai Noda",
+    "Gertrudis Pentón",
+    "Danny E. García",
+    "F García",
+    "E. González",
+    "F. Ojeda",
+    "Milagros Milera",
+    "Lopez, O.",
+    "Julio Ly",
+    "Liliam Leiva",
+    "J. Arece"
+   ],
+   "venue": "HAL",
+   "type": "article",
+   "abstract": "La morera es una planta multipropósito originaria de China. Durante más de 5 000 años ha sido el único alimento del gusano de seda, debido a sus excelentes cualidades nutricionales, entre las que se destaca su alto contenido de proteína y de energía. Además, es utilizada en varias regiones del mundo para la alimentación del ganado. Por tales motivos, en el año 1996 los investigadores de la Estación Experimental de Pastos y Forrajes \"Indio Hatuey\", tomando en consideración la necesidad de buscar nuevas fuentes de forrajes para la alimentación animal, reconsideraron la posibilidad de introducir al país cuatro variedades de morera procedentes de Costa Rica, sobre la base de las relaciones establecidas con el Centro Agronómico Tropical de Investigación y Enseñanza (CATIE) de ese país, con el fin de evaluar su comportamiento en distintas condiciones edafoclimáticas y realizar ensayos con diferentes especies de animales. Para cumplir estos objetivos se formó un grupo multidisciplinario en el que participaron especialistas de varias instituciones y se realizaron investigaciones que han permitido caracterizar la composición bromatológica y fitoquímica de las variedades introducidas, conocer el efecto de los factores de manejo agronómico para determinar el potencial de producción de biomasa total y comestible, así como determinar el consumo, la digestibilidad y la respuesta animal. De esta manera, se demostró que dicha planta tiene una gran capacidad adaptativa a diferentes condiciones edafoclimáticas en todo el país; puede producir entre 10 y 12 t de MS/ha/año (biomasa comestible), posee una digestibilidad de la MS superior al 80%, y los valores de ganancia de peso vivo y de producción de leche son similares a los obtenidos con la utilización de concentrados importados. En la actualidad la morera se ha convertido en una especie conocida y utilizada en todo el país por los empresarios y los campesinos y es de gran aceptación, sobre todo para alimentar especies menores en los diferentes subprogramas pecuarios de la agricultura urbana. Mulberry is a multipurpose plant which originated in China. For more than 5 000 years it has been the only feedstuff for the silkworm, due to its excellent nutritional qualities, especially its high content of protein and energy. In addition, it is used in several regions of the world for livestock feeding. For such reasons, in 1996 the researchers of the Experimental Station of Pastures and Forages \"Indio Hatuey\", taking into consider",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3191071076",
+   "doi": "https://doi.org/10.1108/ijmce-01-2021-0011",
+   "title": "Representing teacher coaching sessions: understanding coaching that develops teachers' capability to design for learning",
+   "year": 2021,
+   "cited_by": 8,
+   "authors": [
+    "Steven Kickbusch",
+    "Nick Kelly"
+   ],
+   "venue": "International Journal of Mentoring and Coaching in Education",
+   "type": "article",
+   "abstract": "Purpose The purpose of this paper is to develop representations for teacher coaching sessions that are (1) useful for communicating the session to other coaches or researchers and (2) capture the roles of the coach as convener of dialogue for teacher development as well as facilitator of design for learning. Design/methodology/approach Two coaching sessions with preservice science teachers are analysed using two forms of discourse analysis: (1) the T-SEDA coding scheme (Vrikki et al., 2019) to analyse the dialogic interaction; and (2) a novel coding scheme to show the development of the design for learning over time. A synthetic representation is developed that combines and communicates the results of both analyses. Findings Results show a novel way of representing coaching sessions with teachers during design for learning. Theoretical claims about the utility of this representation are made with reference to the literature. Practical implications The representations and methods for developing them are useful to researchers in analysing coaching sessions. They have application for helping coaches to communicate their practice with one another. They are a step towards understanding the scalability and transferability of coaching programmes for school improvement. Originality/value The paper highlights shortcomings of existing representations for teacher coaching sessions and produces a novel representation that has value for researchers.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f2c07ec303869cb69d2ad770424a0d2264a81547",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://eprints.qut.edu.au/212408/1/89224114.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W7225730920",
+   "doi": "https://doi.org/10.29333/ejmste/19919",
+   "title": "Cognitive and dialogic patterns shaping strategic flexibility in collaborative mathematical problem-solving",
+   "year": 2026,
+   "cited_by": 0,
+   "authors": [
+    "Haydeé Ceballos",
+    "Jeroen G. Spandaw",
+    "Theo van den Bogaart",
+    "Stan O. van Ginkel",
+    "Paul H. M. Drijvers"
+   ],
+   "venue": "Eurasia Journal of Mathematics, Science and Technology Education",
+   "type": "article",
+   "abstract": "Little is known about strategic flexibility in collaborative mathematical problem-solving. In this study, we investigate how cognitive levels and dialogic moves, together with their collective uptake, relate to strategic flexibility. To do so, we combine the Florida taxonomy of cognitive behavior (FTCB) with the teacher scheme for educational dialogue analysis (T-SEDA) to analyze a 29-minute dialogue among four pre-service mathematics teachers solving a geometry problem. Most dialogue contributions involved lower-order thinking and surface-level dialogic moves. The combined framework distinguished actual strategy shifts, unrealized opportunities for strategic reconsideration, and local checking-and-correction moments. Opportunities to reconsider strategy arose when higher-order contributions coincided with making reasoning explicit or challenging a proposal, but were infrequent, largely steered by one participant, and rarely taken up collectively. From this, we conclude that strategic flexibility may benefit from the collective uptake of cognitively demanding contributions. Methodologically, integrating FTCB and T-SEDA traces how cognitive depth and dialogic function relate to such uptake.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3f63a48394ebce724b6f097e3ffe6a64d5f08900",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.ejmste.com/download/cognitive-and-dialogic-patterns-shaping-strategic-flexibility-in-collaborative-mathematical-19919.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W7129046603",
+   "doi": "https://doi.org/10.4324/9781003733638-4",
+   "title": "Bridging theory and practice through dialogic collaborative inquiry and online discussion in teacher education",
+   "year": 2026,
+   "cited_by": 0,
+   "authors": [
+    "Carol K. K. Chan",
+    "Anthony Ka Lok Cheng",
+    "Queenie A. Y. Lee"
+   ],
+   "venue": "Routledge eBooks",
+   "type": "book-chapter",
+   "abstract": "This chapter examines the design, implementation, and evaluation of the Education Inquiry course in a Postgraduate Diploma in Education programme, which aims to help pre-service teachers integrate theory and practice using dialogic collaborative inquiry and online discussion. We examine the challenges, particularly the everyday school learning divides and theory–practice gaps, exacerbated by new educational demands and the rise of generative AI, and argue for the necessity of developing inquiring teachers and learners. Grounded in social constructivist theories, this course emphasises supporting pre-service teachers’ co-construction of knowledge, reflective inquiry, and collaborative dialogue. Course design involves pre-service teachers observing and participating in school classroom life for reflective inquiry, supported by online Moodle discussions that tackle theory–practice dialectics. Various innovative elements include dialogic prompts from the Cambridge T-SEDA scheme and meta-reflection for Moodle discussions, enhanced with dashboards and generative AI for collaborative reflective inquiry. Using evidence-based research, we illustrate how dialogic collaborative inquiry and transformative assessment enable pre-service teachers to engage deeply with theory–practice connections, and we provide an inquiry design framework to inform future design and practice. Implications for developing collaboration, dialogue, and inquiry, enhanced with technology for teacher learning and professional education in the generative AI age, are discussed.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4410249026",
+   "doi": "https://doi.org/10.63529/ajpe.v3i1.7669",
+   "title": "Teacher’s contingent dialogic scaffolding practices for students’ expressions of argumentative agency",
+   "year": 2022,
+   "cited_by": 0,
+   "authors": [
+    "Sally B. Gutierez"
+   ],
+   "venue": "Asian Journal on Perspectives in Education",
+   "type": "article",
+   "abstract": "This qualitative multiple-case study explored how a biology teacher’s contingent dialogic scaffolding practices facilitated the students’ expressions of argumentative agency. Data such as classroom transcripts from audio and video recordings, interviews, and field notes were subjected to microlevel and macrolevel analyses using the constant comparison method. The micro-level analysis procedure was adapted from the Scheme for Educational Dialogue Analysis (SEDA) which proposes that communication has a hierarchy and nested levels at the micro (communicative acts), meso (communicative events), and macro (Communicative situations) levels. This coding scheme was chosen as it allowed for the interpretative diagnosis of how dialogic the sequences of interactions are between the teacher and the students at the micro level and the intentions of the teachers’ dialogues at the macro level. All data transcripts were segmented, and initial coding utilized some codes in the classroom observation guides that merged with codes from literature to establish the final themes. Results show that her dialogic practice can be collectively characterized as flexible affirmations of the students’ ideas for collective consensus, and this was implemented in two different but related strategies: 1) reinforcing a mutually contingent dialogic exercise, and 2) revoicing to increase students‟ backing and enhance their discursive identity. The study provides information on the possibility of implementing classroom argumentation in any classroom, provided that the teachers can dialogically scaffold the class and lessen the immediate evaluative responses to students’ dialogues. The study, therefore, recommends that teacher educators increase pre-service teachers’ exposure to inquiry approaches to science education, such as argumentation, as an investment for the development of their dialogic scaffolding for classroom argumentation.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1d3a9308da4eb288277d8ccf2c73f5ff0d28476d",
+   "tldr": "It is recommended that teacher educators increase pre-service teachers’ exposure to inquiry approaches to science education, such as argumentation, as an investment for the development of their dialogic scaffolding for classroom argumentation.",
+   "influential": 0,
+   "oa_pdf": "https://ajpe.feu.edu.ph/index.php/ajpe/article/download/7669/6173"
+  }
+ ]
+}

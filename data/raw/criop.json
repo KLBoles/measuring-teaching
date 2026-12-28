@@ -1,0 +1,562 @@
+{
+ "id": "criop",
+ "name": "Culturally Responsive Instruction Observation Protocol (CRIOP)",
+ "query": "\"Culturally Responsive Instruction Observation Protocol\" OR CRIOP",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 48,
+  "preservice": 2,
+  "preservice_math": 1
+ },
+ "by_year": {
+  "2025": 8,
+  "2026": 7,
+  "2017": 3,
+  "2020": 3,
+  "2021": 3,
+  "2023": 3,
+  "2024": 3,
+  "2000": 2,
+  "2008": 2,
+  "2010": 2,
+  "2013": 2,
+  "2022": 2,
+  "1981": 1,
+  "1984": 1,
+  "2004": 1,
+  "2007": 1,
+  "2009": 1,
+  "2011": 1,
+  "2015": 1,
+  "2016": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W2260741427",
+   "doi": "https://doi.org/10.1177/016146811611800107",
+   "title": "Operationalizing Culturally Responsive Instruction: Preliminary Findings of CRIOP Research",
+   "year": 2016,
+   "cited_by": 183,
+   "authors": [
+    "Rebecca Powell",
+    "Susan Chambers Cantrell",
+    "Victor Malo‐Juvera",
+    "Pamela Correll"
+   ],
+   "venue": "Teachers College Record: The Voice of Scholarship in Education",
+   "type": "article",
+   "abstract": "Background Many scholars have espoused the use of culturally responsive instruction (CRT) for closing achievement gaps, yet there is a paucity of research supporting its effectiveness. In this article, we share results of a mixed methods study that examined the use of the Culturally Responsive Instruction Observation Protocol (CRIOP) as a framework for teacher professional development. The CRIOP is a comprehensive model and evaluation tool that operationalizes culturally responsive instruction around seven elements: Classroom Relationships, Family Collaboration; Assessment; Curriculum/Planned Experiences; Instruction/Pedagogy; Discourse/Instructional Conversation; and Sociopolitical Consciousness/Diverse Perspectives. Focus of Study This study was designed to answer the following questions: (1) Do teachers increase their use of culturally responsive practices as they participate in CRIOP professional development? (2) What is the relationship between implementation of culturally responsive instruction and student achievement in reading and mathematics ?, and (3) What are teachers’ perceptions of their successes and challenges in implementing culturally responsive instruction? Participants Twenty-seven elementary teachers participated in this study. Of the 27 participants, all were female, 26 were White, and all were native speakers of English. Student achievement data were collected from students enrolled in classrooms of participating teachers at the two schools in the study that administered the Measures of Academic Progress (MAP) test. Of the 456 students who were participants, 397 (87.3%) received free or reduced lunch, and 128 (28 % of total sample) were classified as English Language Learners (ELLs). Intervention Three training sessions were held before school began and during the fall semester. Additionally, throughout the school year teachers received individual classroom coaching, on-site professional development, and instructional planning support. Participating teachers received an average of 50.4 hours of classroom-based coaching and mentoring during the intervention, which included observations, meetings with individual teachers and teacher teams, curriculum planning sessions, and collaborative creation of individualized action plans. The CRIOP was used as a professional development framework. The intended outcome of on-site support was to increase the incorporation of culturally responsive instruction in teachers’ daily practices, resulting in",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5d4406687781ae654d11c3378a17074fd00e6ebd",
+   "tldr": null,
+   "influential": 13,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4282965684",
+   "doi": "https://doi.org/10.1007/s13437-022-00278-y",
+   "title": "Human-centred risk assessment for a land-based control interface for an autonomous vessel",
+   "year": 2022,
+   "cited_by": 52,
+   "authors": [
+    "Åsa Snilstveit Hoem",
+    "Erik Aleksander Veitch",
+    "Kjetil Vasstein"
+   ],
+   "venue": "WMU Journal of Maritime Affairs",
+   "type": "article",
+   "abstract": "Autonomous ferries are providing new opportunities for urban transport mobility. With this change comes a new risk picture, which is characterised to a large extent by the safe transition from autonomous mode to manual model in critical situations. The paper presents a case study of applying an adapted risk assessment method based on the Scenario Analysis in the Crisis Intervention and Operability study (CRIOP) framework. The paper focuses on the applicability of the Scenario Analysis to address the human-automation interaction. This is done by presenting a case study applying the method on a prototype of a Human–Machine Interface (HMI) in the land-based control centre for an autonomous ferry. Hence, the paper presents findings on two levels: a method study and a case study. A concept of operation (CONOPS) and a preliminary hazard analysis lay the foundation for the scenario development, the analysis, and the discussion in a case study workshop. The case study involved a Scenario Analysis of a handover situation where the autonomous system asked for assistance from the operator in a land-based control centre. The results include a list of identified safety issues such as missing procedures, an alarm philosophy and an emergency preparedness plan, and a need for explainable AI. Findings from the study show that the Scenario Analysis method can be a valuable tool to address the human element in risk assessment by focusing on the operators’ ability to handle critical situations.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c29f005c5798f5fa3b00321b61b2fb2e117e0a4f",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s13437-022-00278-y.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2112388202",
+   "doi": "https://doi.org/10.1007/978-0-387-75462-8_7",
+   "title": "Reducing Risk in Oil and Gas Production Operations",
+   "year": 2007,
+   "cited_by": 26,
+   "authors": [
+    "Stig Ole Johnsen",
+    "Rune Ask",
+    "Randi Roisli"
+   ],
+   "venue": "Springer eBooks",
+   "type": "conference-paper",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b7a46ba85acb86985a1615fe6fda65413858628b",
+   "tldr": "Three techniques are described: ISO 27001 based information security requirements for process control, safety and support ICT systems; CRIOP, an ISO 11064 based methodology that provides a checklist and scenario analysis for remote operations centers; and CheckIT, a method for improving an organization’s safety and security culture.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W140577383",
+   "doi": "https://doi.org/10.1007/978-3-642-04468-7_20",
+   "title": "CRIOP: A Human Factors Verification and Validation Methodology That Works in an Industrial Setting",
+   "year": 2009,
+   "cited_by": 24,
+   "authors": [
+    "Andreas Lumbe Aas",
+    "Stig Ole Johnsen",
+    "Torbjørn Skramstad"
+   ],
+   "venue": "Lecture Notes in Computer Science",
+   "type": "conference-paper",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5c7b53910507539b88dfee93df8c2c4a6b7ad0a1",
+   "tldr": "It is concluded that CRIOP is an effective V&V tool, applied and appreciated by the Norwegian O&G industry.",
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4416422942",
+   "doi": "https://doi.org/10.1108/978-1-64113-918-2",
+   "title": "Culturally Responsive Pedagogy: Promising Practices for African American Male Students",
+   "year": 2020,
+   "cited_by": 11,
+   "authors": [
+    "Dennisha Murff"
+   ],
+   "venue": "Emerald Group Publishing Limited eBooks",
+   "type": "book",
+   "abstract": "In Culturally Responsive Pedagogy: Promising Practices for African American Male Students, I take us on a journey into teachers’ perceptions of the impact of implementing culturally responsive pedagogical (CRP) practices on the student learning outcomes of African American male students. The book also helps to identify teachers’ perceptions of the CRP strategies needed in the elementary school setting to address the diverse needs of African American male students. I share the story of educators from a large, diverse elementary school in an urban school district, who have made it their mission to provide African American male students with culturally responsive learning environments where they can thrive. Throughout the book, I make it clear that the implementation of CRP practices has a direct impact on the student learning outcomes of African American male students. The book provides additional research into the existing literature on CRP practices. Through a case study approach, my work allows for additional insight into the potential impact of CRP practices on the student learning outcomes of African American male students in an urban elementary school setting. The book takes us on a journey of highs and lows, ups and downs, and failures and successes. Throughout the book, rich, detailed stories and descriptions are shared based on classroom observations, interviews, and student learning outcomes collected from three elementary school teachers from diverse backgrounds and various years of experience. Classroom observations were conducted using the Culturally Responsive Instruction Observation Protocol™ (CRIOP) instrument to assess the practices being implemented in the classroom. As I focused on the hard realities that face African American male students in today’s classrooms, I identified six emerging themes, including one overarching emerging theme, and three promising practices that surfaced during my research. The CRP practices implemented proved helpful toward increasing learning outcomes for African American male students, and, ultimately, closing the achievement gap. As an African American educator, I have been able to see how the lack of culturally responsive practices creates learning obstacles for African American male students. These learning obstacles continue to plague a group that has been historically marginalized in our society. The implementation of CRP practices provides educators with an avenue to remedy a social justice issue that ha",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7c03766545cfba11b23548a748f08a591a60eabe",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3183786895",
+   "doi": "https://doi.org/10.1007/978-3-030-80288-2_26",
+   "title": "Adopting the CRIOP Framework as an Interdisciplinary Risk Analysis Method in the Design of Remote Control Centre for Maritime Autonomous Systems",
+   "year": 2021,
+   "cited_by": 10,
+   "authors": [
+    "Åsa Snilstveit Hoem",
+    "Ørnulf Jan Rødseth",
+    "Stig Ole Johnsen"
+   ],
+   "venue": "Lecture Notes in Networks and Systems",
+   "type": "conference-paper",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bdecfae47377b974e07d5406d7a15c68ddeebf53",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://nva.sikt.no/registration/0198cc65e372-dee49fbc-f766-4a09-bc42-aafdb358b749"
+  },
+  {
+   "openalex": "https://openalex.org/W4408419397",
+   "doi": "https://doi.org/10.1002/tesj.70023",
+   "title": "Empowering Education: Evaluating and Enhancing Culturally Responsive Instruction for Teachers of English Learners in K‐8 Classrooms",
+   "year": 2025,
+   "cited_by": 6,
+   "authors": [
+    "Shannon O. Sampson",
+    "Susan Chambers Cantrell",
+    "Kristen H. Perry",
+    "Olukemi Kolawole"
+   ],
+   "venue": "TESOL Journal",
+   "type": "article",
+   "abstract": "This study explores the validity of the Culturally Responsive Instruction Observation Protocol (CRIOP) an instrument that measures the implementation of culturally responsive instruction (CRI) in K‐8 classrooms with multilingual students. The validity study uses a Rasch measurement approach. With strong findings from analyses, including dimensionality and acceptable fit statistics, the instrument exhibits excellent internal structure, with stability and reliability across included categories. Furthermore, the instrument incorporates concepts specific to multilingual students across each pillar of culturally responsive instruction. The CRIOP offers a valuable means of evaluating CRI use in linguistically and culturally diverse K‐8 classrooms, serving as a guide for teachers implementing CRI and for informing professional development efforts.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b21f116f49c0824ae4cc6249cce17e0dfae25cd7",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1543090620",
+   "doi": "https://doi.org/10.4324/9780203838730",
+   "title": "Literacy for All Students",
+   "year": 2011,
+   "cited_by": 6,
+   "authors": [
+    "Rebecca Powell",
+    "Elizabeth Rightmyer"
+   ],
+   "venue": "Routledge eBooks",
+   "type": "book",
+   "abstract": "The Culturally Responsive Instruction Observation Protocol (CRIOP) is a framework for implementing culturally relevant literacy instruction and classroom observation. Drawing on research and theory reflecting a range of perspectives ─ multicultural instruction, literacy theory, equity pedagogy, language and discourse models, sheltered instruction, critical pedagogy ─ it provides a means for assessing the many variables of classroom literacy instruction and for guiding practitioners in their development as multicultural educators. Literacy for All Students Discusses issues in multicultural literacy instruction within the context of various essential instructional components (such as assessment, curriculum, parent collaboration) Provides a protocol for observing features of literacy instruction for culturally and linguistically diverse students Presents vignettes from real classrooms, written by elementary and middle school teachers, showing their victories and struggles as they attempt to implement a pedagogy that is culturally responsive within a climate of high stakes testing A highly effective instrument for assessing culturally responsive literacy instruction in schools, the CRIOP serves as a model for realizing a literacy that is both relevant and transformative.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1e62ec1e2606c2ebc6729f486ffa4d9373b38e85",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1232948785",
+   "doi": "https://doi.org/10.1007/978-3-319-15982-9_35",
+   "title": "Approaching Human-Robot Interaction with Resilience",
+   "year": 2015,
+   "cited_by": 5,
+   "authors": [
+    "Knut Robert Fossum",
+    "Abdul Basit Mohammad"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7b81dd8f295d107b0a2b9525970c0c4971b8ae48",
+   "tldr": "It is argued that today’s safety and reliability standards need to be rethought for future space exploration activities to realize their potential for increased efficiency and quality.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W7239127288",
+   "doi": null,
+   "title": "CRIOP: A scenario method for Crisis Intervention and Operability analysis",
+   "year": 2008,
+   "cited_by": 5,
+   "authors": [
+    "Stig Ole Johnsen",
+    "Christoph Alexander Thieme",
+    "Hedvig Aminoff",
+    "Jooyoung Park",
+    "Marius Fernander",
+    "María Borén",
+    "Ådne Kjøl",
+    "Barry Kirwan"
+   ],
+   "venue": "NVA (Nasjonalt vitenarkiv)",
+   "type": "report",
+   "abstract": "CRIOP is a methodology used to verify and validate the ability of a control centre to safely and efficiently handle all modes of operations including start up, normal operations, maintenance and revision maintenance, process disturbances, safety critical situations and shut down. The methodology can be applied to central control rooms, emergency control-rooms, drillers' cabins, cranes, ship bridges and other types of cabins, both onshore and offshore. The key elements of CRIOP are checklists covering relevant areas in design of a Control Centre (CC) i.e. “work as imagined”, scenario analysis of key scenarios exploring “work as done” and a learning arena where the workforce with operating experience, designers and management can meet and evaluate the optimal CC. A CRIOP analysis is initiated by a preparation and organisation phase, to identify stakeholders, gather necessary documentation, establish analysis group, and decide timing. This version of CRIOP was developed based on user requirements, experiences of use in actual projects and best practices from 2003, 2004, 2008, 2011, 2024 and 2025.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W349556354",
+   "doi": null,
+   "title": "Industrial Application of Human Factors Safety Standards",
+   "year": 2010,
+   "cited_by": 4,
+   "authors": [
+    "Andreas Lumbe Aas"
+   ],
+   "venue": "NVA (Nasjonalt vitenarkiv)",
+   "type": "dissertation",
+   "abstract": "The main objective of this thesis is to investigate how selected standards are applied within an industrial context and to suggest strategies to improve their application. This thesis focuses on the human part of large and complex systems. Humans are essential in any large and complex system, but their complexity makes it virtually impossible to fully predict their behaviour and impact on such systems. Safety standards should be an aid to handle such complexity in a safe, efficient and effective manner. Standards adapt several strategies, such as prescriptive or goal-based and process or product focus, to utilize advantages and manage challenges related to humans as parts of safety-critical and safety-related systems. A survey of selected HSE standards used in the Norwegian petroleum industry revealed that the standards differ in how goal-based or prescriptive and how process- or product-oriented they are and recent standards were not more goal-based than older ones. Studies of the application of ISO 11064 revealed that the standard is well appreciated measured by the opinion of its users. However, many users of the standard also found it to be too comprehensive to be used efficiently and effectively. Also, the application of the standard must be adapted to each project. Studies of the partly prescriptive CRIOP methodology revealed that it is well appreciated measured by the opinion of its users, but CRIOP also requires adaptation in its application to be effective and efficient in use. Even strictly prescriptive standards are adapted in their application to real world problems. An analysis of the application of the prescriptive standard ON-S1 in Australian rail occurrence reporting revealed that the introduction of this standard significantly increased the number of reported serious injuries. This was due to a mismatch between a prescriptive requirement and the corresponding application. Human operators as users of safety-related and safety-critical systems must make correct decisions and safe actions to avoid accidents. One reason for applying HF safety standards is to help operators achieve that goal. However, according to existing literature, human error is a causal or contributing factor in 60-90 percent of accidents and incidents. The validity of these figures will be discussed in the thesis. An adaptation of the Human Factors Assessment and Classification System (HFACS) for use in the Oil & Gas industry revealed that latent failures on the organizat",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4415041958",
+   "doi": "https://doi.org/10.3850/978-981-94-3281-3_esrel-sra-e2025-p3513-cd",
+   "title": "Challenges and Opportunities in Remote Operations of Automated Passenger Ferries Identified using the CRIOP Method",
+   "year": 2025,
+   "cited_by": 3,
+   "authors": [
+    "Jooyoung Park",
+    "Stig Ole Johnsen",
+    "Mina Saghafian",
+    "Ole Andreas Alsos"
+   ],
+   "venue": "European Safety and Reliability Conference (ESREL)",
+   "type": "conference-paper",
+   "abstract": "The launch of MF Estelle, the world's first commercial autonomous passenger ferry, in Stockholm in 2023 has accelerated the need to establish a Remote Operation Centre (ROC) to manage multiple vessels with fewer human supervisors, reducing operational costs. This transition, by technological development and practical insights from MF Estelle's operations, presents significant challenges - particularly in ensuring safety when replacing onboard human operators with remote systems. To address these challenges, the CRIOP method (Crisis Intervention and Operability Analysis) was applied for the first time to a ROC for autonomous ships, emphasizing Human Factors and a Human-Centred Design approach. This paper outlines MF Estelle's current operations, explores potential ROC concepts and development phases, and presents the CRIOP workshop activities. During the workshop, MF Estelle's operator shared his challenges and concerns regarding the ROC. Additionally, the checklist and scenario analysis identified key issues, including (1) conducting task analysis to support safer and more human-cantered ROC design and ferry operations, (2) ensuring situational awareness (SA) for ROC operators using tools like alarms and CCTV, (3) designing effective communication between ROC, passengers, and VTS/emergency centres, and (4) mitigating critical scenarios such as fires on the ferry, fires in the ROC, and high-traffic collisions through robust design, training, and organizational measures. Finally, the paper proposes recommendations for human factor engineering and design to mitigate these challenges and support the safe and reliable operation of autonomous ferries. Key human factors questions addressed include: (1) Who will the remote operators be, and what will their responsibilities entail? (2) How will passengers be managed when the vessel is unmanned? (3) How will ROC operations handle emergencies or dangerous situations?",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/08e6b1e64a0c76ab1320e90c75e6f8197f6e1373",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://rpsonline.com.sg/proceedings/esrel-sra-e2025/pdf/ESREL-SRA-E2025-P3513.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3102440264",
+   "doi": null,
+   "title": "Cultural responsiveness in Finnish education export : exploring curriculum localization in a primary school in Asia",
+   "year": 2020,
+   "cited_by": 3,
+   "authors": [
+    "Suvi Toivonen"
+   ],
+   "venue": "Jyväskylä University Digital Archive (University of Jyväskylä)",
+   "type": "dissertation",
+   "abstract": "Suomalaisen opetussuunnitelman vieminen uuteen maahan on monimutkainen prosessi ja sen lokalisoinnista paikallisia tarpeita vastaaviksi tiedetään vielä vähän. Tässä tutkimuksessa tarkasteltiin kuinka koulutusvientiä, erityisesti opetussuunnitelman ja pedagogiikan osalta, voidaan suunnitella ja lokalisoida kulttuurisesti responsiivisella tavalla kunnioittaen paikallisen kulttuurin erityispiirteitä. Tutkimus toteutettiin Aasiassa sijaitsevalla ala-asteella, jossa käytetään suomalaisen perusopetuksen opetussuunnitelman perusteiden lokalisoitua versiota. Tämä laadullinen tutkimus hyödynsi Geneva Gayn kulttuurisesti responsiivisen opetuksen lähestymistapaa. Luokkahuonehavainnot kerättiin CRIOP-observointityökalun avulla ja pyrkimyksenä oli tunnistaa mitkä opetuskäytännöt ovat yhteydessä kulttuuriseen responsiivisuuteen (noin 40 tuntia luokkahuonekäytäntöjen havainnointia). Lisäksi tutkimuksessa tarkasteltiin kuinka paikallinen konteksti ja erityisesti sen kulttuuriset ulottuvuudet huomioidaan opetussuunnitelman suunnittelussa ja lokalisoinnissa. Aineistona käytetään myös opettajille (N=11) laaditun kyselyn vastauksia. Kulttuurisesti responsiivisia opetuskäytäntöjä havaittiin kolmella temaattisella alueella ja aineistosta nostettiin esiin käytännön esimerkkejä responsiivisista luokkahuonekäytänteistä. Lokalisoituun opetussuunnitelmaan oli lisätty kolme uutta ainetta, mutta pääpiirteittään opetussuunnitelman lokalisointi tunnistettiin luokkahuonetason toiminnaksi sillä paikallisten kulttuuristen piirteiden sisällyttäminen opetussuunnitelmaan tapahtui pääasiassa luokkahuonetasolla. Johtopäätöksissä tarkastellaan paikallistamiseen liittyviä haasteita erityisesti kulttuuristen piirteiden osalta. Suomalaisen koulutusviennin ilmiötä tarkastellaan myös kriittisestä näkökulmasta tutkimuskohteen kautta, ja esiin nostetaan joitain ongelmia liittyen suomalaisuuden levittämiseen koulutusviennin kautta.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2789675502",
+   "doi": null,
+   "title": "Teachers' Perceptions of the Impact of Culturally Responsive Pedagogy on the Student Learning Outcomes of African American Male Students.",
+   "year": 2017,
+   "cited_by": 3,
+   "authors": [
+    "Dennisha Murff"
+   ],
+   "venue": "Purdue e-Pubs (Purdue University System)",
+   "type": "dissertation",
+   "abstract": "The purpose of this qualitative study was to explore teachers’ perceptions of the impact of implementing culturally responsive pedagogical practices on the student learning outcomes of African-American male students. The secondary purpose was to identify teachers’ perceptions of the culturally responsive pedagogy strategies needed in the classroom to address the diverse needs of African-American male students. The case study approach allowed for additional insight into the potential impact of culturally responsive pedagogical practices on the student learning outcomes of African-American male students in the elementary school setting. Data were collected from a large, diverse elementary school in an urban school district. Classroom observations, interviews, and student learning outcomes were collected from three elementary school teachers from diverse backgrounds and various years of experience. Classroom observations were conducted using the Culturally Responsive Instruction Observation Protocol™ (CRIOP) instrument to assess the practices being implemented in the classroom. There were six emerging themes, including one overarching emerging theme, and three assertions that surfaced during the research. During the data analysis process, it became clear that the emerging themes and assertions were interrelated. When looking at CRP practices, the emerging themes of high expectations, motivation to learn, student engagement, relationship building, empowerment, and parent/community partnerships transpired as practices necessary for student learning to take place. Looking at the emerging themes, it was evident that the three assertions of (a) holding high expectations for all students, especially African-American male students; (b) developing positive and strong relationships with African-American male students; and (c) developing curriculum and instructional practices that motivate and empower African-American male students to actively learn and participate in the classroom setting, are directly connected to the themes. The results of this study may prove helpful towards increasing learning outcomes for African-American male students, and ultimately closing the achievement gap.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2922873683",
+   "doi": "https://doi.org/10.13021/mars/4130",
+   "title": "Culturally Responsive Pedagogy in the Advanced Placement Classroom: A Case Study",
+   "year": 2017,
+   "cited_by": 3,
+   "authors": [
+    "Tracy Miller Maguire"
+   ],
+   "venue": "George Mason University",
+   "type": "dissertation",
+   "abstract": "There exists in our schools an excellence gap: an achievement gap at the highest levels of academic achievement between White and racial, ethnic, and linguistic minority students. Previous research has not looked at how culturally responsive pedagogy can be used to eliminate the Excellence Gap in Advanced Placement (AP) classes in order to create equity in achievement in AP. This dissertation examines the culturally responsive beliefs and practices of AP teachers whose racially, culturally, linguistically, and ethnically diverse (RCLED) students have historically been successful on the Advanced Placement (AP) end-of-course exam. The research questions for this study were: 1. What are the educational and professional development experiences of teachers of AP courses who have shown consistent success with Advanced Placement racially, culturally, linguistically, and ethnically diverse (RCLED) students? (“Success”= a score of 3+ on AP exam); 2. What are these teachers’ beliefs about teaching Advanced Placement RCLED students?; and, 3. In what ways do AP teachers who are successful with AP RCLED students exhibit aspects of culturally responsive pedagogy in their practice? I conducted a case study of five AP teachers using semi-structured interviews and classroom observations using the Culturally Responsive Instruction Observation Protocol (CRIOP), (3rd Edition) (Powell, Cantrell, Correll & Malo-Juvera, 2014). I found that the most salient factor of culturally responsive pedagogy for the teachers in this study to help their AP RCLED students reach success was the creation of caring and effective relationships between the teacher and his or her students. Other effective components of CRP in the AP context are also discussed. Teachers identified both student-related and school-related factors that they believe influence the success of RCLED students in AP courses. Finally, implications of this research and recommendations for school leaders, AP teachers, and AP program coordinators are offered.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4404129846",
+   "doi": "https://doi.org/10.54941/ahfe1005790",
+   "title": "Use of ANSI/HFES Human Readiness Level to ensure safety in automation",
+   "year": 2024,
+   "cited_by": 1,
+   "authors": [
+    "Stig Ole Johnsen",
+    "Hedvig Aminoff"
+   ],
+   "venue": "AHFE international",
+   "type": "conference-paper",
+   "abstract": "This paper explores and describes the Human Readiness Levels for implementing control centres managing automated system remotely. We have explored a case from the oil and gas industry managing production facilities and a case from an automated ferry in the maritime industry. The concept of Human Readiness Level (HRL) is inspired by the Technology Readiness Level (TRL) originally promoted by NASA in the ´70s. We have not found case description of HRL in the oil and gas industry or in the maritime industry. TRL was used to establish a common understanding of the state of technology development from concept to operations and has been adopted by government and industry. TRL has been adopted by API (API17N) to be used in the oil and gas industry to ensure good decisions about the inclusion, development, and integration of new technology in complex systems. The purpose of the HRL taxonomy is to assess the readiness of a technology to be used by the intended users in a defined operational context. As concepts of automation, AI and remote operations is continuously implemented we have observed the challenge of missing focus on human systems design, Human Factors (HF), and organizational readiness, leading to poor safety, productivity, and usability. Combining technology optimism with the knowledge of human factors as described by the HRL guidelines (ANSI/HFSE 400-2021) should help establish a common understanding of the state of human readiness from concept to operations. This is needed, as we have observed that poor focus on HF design has been a significant root cause (i.e., 60% to 80%) in accidents and failures. We have seen “human errors” as a cause i.e., a result of poor design and poor consideration of human possibilities and limitations. We see the need to prioritize the early phases of development (such as concept and design) since the cost of changes is increasing nearly exponentially as the development moves forward from concept through design. The lifecycle cost may be 100-1,000 higher in later phases than in concept or early design phase. We have used the standard ISO 11064/ISO 9241-200 as a framework for development, and the CRIOP method as a supporting tool to perform verification and validation of the development. The purpose of this paper is to describe key challenges related to automation and meaningful human control from the oil and gas industry and the maritime industry. How the HRL taxonomy can improve and support safety, productivity and usabil",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/28fb9f5cb0e903c3d507b5a9ba7a5a113a917092",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://hdl.handle.net/11250/5139584"
+  },
+  {
+   "openalex": "https://openalex.org/W4366778357",
+   "doi": "https://doi.org/10.4043/32185-ms",
+   "title": "Building the Assurance Case for Recovery of Autonomous Underwater Vehicles from Offshore Platforms",
+   "year": 2023,
+   "cited_by": 1,
+   "authors": [
+    "Amy Deeb",
+    "Toby Garner",
+    "Dipali Kuchekar"
+   ],
+   "venue": "Offshore Technology Conference",
+   "type": "conference-paper",
+   "abstract": "Digitalization was identified by the International Regulators’ Forum (IRF) as one of three key problems in 2021 due to the petroleum industry becoming increasingly reliant on automated systems. Autonomous underwater vehicles (AUVs) are of particular interest for inspection and maintenance of offshore platform infrastructure; however, the integration of such a complex system requires careful mitigation of safety health and environment risks associated with its operation. Analysis of human factors, including ergonomics, job organization, and cognitive considerations, has been recommended by the IRF to increase confidence that the interaction of the operators and the equipment (manually controlled, automated, or autonomous) permits safe delivery of the system capability in a safe working environment. The established CRitical Intervention and OPerability (CRIOP) analysis methodology is chosen as the basis for constructing an assurance case for an AUV control station on an offshore platform. CRIOP's goal is to show that the control center is able to safely manage all modes of operation. This paper proposes a CRIOP Assurance Case Template for a control station on an offshore platform. The proposed template uses goal structuring notation (GSN) with arguments, assumptions, and solutions, following the strategy of the CRIOP methodology. This template supports a critique of CRIOP's completeness arguments, goal-based structure, and solution acceptance criteria. Next, an assurance case for an AUV recovery operation is instantiated from the template for three cases with different autonomy levels: manual, automated with a human-in-the-loop, and autonomous. The increasing level of autonomy was shown to result in both technical and methodological variances to the assurance case including: layout changes as the control station moves from the open deck of a boat to a control room; changes in the acceptance criteria for the expertise of analysis team members; and the recommendation for additional scenarios that address situations in which the level of autonomy must be decreased due to safety concerns. Interviews with experienced AUV operators and developers revealed the value in including operators in the CRIOP analysis team to increase operator confidence in being able to maintain meaningful human control in all modes of operation. It is only with this confidence that autonomous systems will be used for the ambitious missions they can perform.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/db97022ff6cfc901806bf2faf2a1b244a0c51777",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2497473148",
+   "doi": "https://doi.org/10.1007/978-0-85729-410-4_287",
+   "title": "Development of a Scenario Analysis Method for the Analysis of Complex Changes",
+   "year": 2004,
+   "cited_by": 1,
+   "authors": [
+    "Knut Øien",
+    "Lars Bodsberg",
+    "Stig Ole Johnsen",
+    "Trygve Jakobsen Steiro",
+    "John Monsen"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ef5636108ae32aa6315aabdf31d5a5eea9c136b7",
+   "tldr": "A method for the analysis of safety effects of complex technical and organizational changes based on CRIOP 2003, which is a scenario analysis method focusing on the possibility and ability of the control room operators to handle crisis situations.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W7252628514",
+   "doi": "https://doi.org/10.4324/9781003796404-6",
+   "title": "Culturally Relevant Practices Used in STEM Education at HBCUs",
+   "year": 2026,
+   "cited_by": 0,
+   "authors": [
+    "Rihana Shiri Mason",
+    "Derrick M. Bryan",
+    "Curtis DeShon Byrd",
+    "U. S. A. Osujı",
+    "Shaneeka Favors",
+    "Adrian N. Neely",
+    "Channing Jamielle Mathews",
+    "Dante Jackson",
+    "Danielle D. Dickens"
+   ],
+   "venue": "Routledge eBooks",
+   "type": "book-chapter",
+   "abstract": "This chapter explores the various culturally relevant, responsive, and equitable pedagogical approaches used by faculty at Historically Black Colleges and Universities (HBCUs) in science, technology, engineering, and mathematics (STEM) education. Qualitative data from STEM Undergraduate Success (STEM-US) Research Center faculty fellows and STEM interventions included in the STEM-US database were analyzed for themes using the culturally responsive instructional observation protocol. This chapter parallels current practices across academic and student success approaches and provides suggestions as a starting point for future faculty professional development.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W7212120919",
+   "doi": "https://doi.org/10.1177/00336882261486477",
+   "title": "Culturally responsive instruction for writing courses in the UAE: Leveraging speaking skills for writing development",
+   "year": 2026,
+   "cited_by": 0,
+   "authors": [
+    "Laurence Craven",
+    "Vincent Greenier"
+   ],
+   "venue": "RELC Journal",
+   "type": "article",
+   "abstract": "At English Medium Instruction universities in the Arab Gulf and broader Middle East and North Africa (MENA) region, there is a lack of research on the tensions between Western academic writing pedagogies and local epistemologies and cultural practices. This exploratory lesson that took place at an American style university in the United Arab Emirates, demonstrates an alternative approach to teaching academic writing by foregrounding speaking and presentation skills oriented toward more Culturally Responsive Instruction (CRI) operationalized here through the Culturally Responsive Instruction Observation Protocol (CRIOP) model. By changing a persuasive essay to a business pitch project, it enabled students to draw upon their creative, collaborative, and narrative competencies which are deeply rooted in Gulf Arab communicative culture. The students effectively engaged with the assignment and ultimately achieved the learning outcomes; however, it was found that some dissonance exists between pedagogical innovations that embrace a CRI approach and Westen oriented assessment practices. Another finding was that in attempting to minimize the institutional norm of direct lecture, students struggled to fully understand the primary learning objectives in the early stages of the project. Thus, this paper calls for a more intercultural pedagogy that neither rejects nor replicates Western models but creates a shared space where Western and local ways of writing and learning meet and inform each other.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c5a751393062ccb64e344010414927d5e083e988",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W7163004517",
+   "doi": "https://doi.org/10.1201/9781003741824-25",
+   "title": "Safety and Efficiency in Automation, AI, and Remote Operations",
+   "year": 2026,
+   "cited_by": 0,
+   "authors": [
+    "Stig Ole Johnsen",
+    "Frøy Birte Bjørneseth"
+   ],
+   "venue": "CRC Press eBooks",
+   "type": "book-chapter",
+   "abstract": "This concluding chapter synthesises insights from all contributions in Safety by Design, highlighting how automation, digitalisation, artificial intelligence (AI), and remote operations are reshaping safety-critical systems. While these technologies promise efficiency and sustainability, they also introduce new vulnerabilities when organisational readiness, human-centred design, and regulatory oversight fail to keep pace. Drawing on Rasmussen’s risk management framework and Human Factors research, the chapter argues that safety emerges from the interaction between technical, organisational, and human components, not from frontline behaviour alone. Across industries – maritime, aviation, nuclear, oil and gas, and transport – accident investigations demonstrate that treating ‘human error’ as a root cause obscures underlying deficiencies in design, organisational learning, and Management of Change. Psychological safety and a robust reporting culture are also essential for learning, enabling organisations to detect weak signals and manage emerging risks. Poor learning abilities negatively impact the implementation and exploration of automation and AI. Meaningful Human Control (MHC) becomes a central principle: humans must remain able to monitor, understand, and influence automated behaviour, particularly when AI or autonomy behaves unexpectedly. A Safety-by-Design approach must integrate three lifecycle pillars: 1) robust front-end engineering grounded in Human Factors, standards, and the EU AI Act; 2) operational practices that respect human limitations and build situational awareness; and 3) systematic organisational learning that aligns work-as-imagined with work-as-done. The CRIOP methodology is noted as a practical tool that unifies these dimensions by supporting design verification and operational validation and aiding accident learning. The chapter concludes that safe and sustainable automation requires continual investment in human-centred engineering, organisational readiness, and systematic learning to ensure that future advanced systems remain effective, trustworthy, and under meaningful human control.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W7163015322",
+   "doi": "https://doi.org/10.1201/9781003741824-2",
+   "title": "Designing for the Night Watch",
+   "year": 2026,
+   "cited_by": 0,
+   "authors": [
+    "Ole Andreas Alsos",
+    "Frøy Birte Bjørneseth"
+   ],
+   "venue": "CRC Press eBooks",
+   "type": "book-chapter",
+   "abstract": "Despite significant advances in maritime technology, many modern ship bridges remain misaligned with the cognitive, physical, and operational needs of their users. This chapter examines the systemic Human Factors (HF) shortcomings that persist in ship bridge design and the maritime industry’s limited ability to learn effectively from accidents. Drawing on a series of marine accidents as case studies, we demonstrate how poor interface design, alarm mismanagement, and ergonomic flaws contribute to operator error and reduced situational awareness. We review the extensive body of standards, design processes, emerging tools, and design systems that already exist to support safer, more intuitive maritime systems. Furthermore, we argue that safety risks in the marine industry do not arise from a lack of available HF knowledge but from its inconsistent application. Contributing factors include a weak strategic emphasis on HF in shipbuilding, low organisational design maturity, and accident investigation practices that prioritise individual blame over systemic analysis. To illustrate that human-centred design is both feasible and practical, we present the Unified Bridge concept as an example of a holistic HF-driven approach that has demonstrably improved usability and operational safety. We conclude by calling for a systemic shift in the maritime industry: HF and human-centred design (HCD) should be considered early in the design process, usability should be treated as a core safety requirement, and accident investigations should focus on learning rather than blame. Strengthening HF competence, HCD capability, and analytical methods, such as task analysis, workload assessment, alarm engineering, and scenario-based verification (e.g., CRIOP), is essential for achieving this transition, especially with new technologies such as autonomy, AI, and remote operations.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W7163033561",
+   "doi": "https://doi.org/10.1201/9781003741824-7",
+   "title": "Human-Centred Design for Autonomy in Remote Ferry Operation",
+   "year": 2026,
+   "cited_by": 0,
+   "authors": [
+    "Jooyoung Park"
+   ],
+   "venue": "CRC Press eBooks",
+   "type": "book-chapter",
+   "abstract": "This chapter discusses Human-Centred Design (HCD) strategies and Human Factors challenges for remote operation of autonomous urban ferries, based on the development and operation of MF Estelle , the world’s first commercial autonomous passenger ferry. It demonstrates how iterative design, user participation, and safety validation can translate autonomy concepts into safe practice and exemplify the Safety by Design approach. The work unfolds through three main phases: (1) real-world trials with milliAmpere2 provided insights into user needs, operational contexts, and early interface requirements; (2) iterative Human–Machine Interface (HMI) design for MF Estelle focused on improving usability, automation transparency, and cognitive workload management through user testing and feedback; and (3) a CRIOP (Crisis Intervention and Operability Analysis) evaluation of HMI design and a prototype Remote Operation Centre (ROC), conducted to verify and validate the design against industry best practices and standards. Findings from the HMI design journey highlight the importance of intuitive interface layouts, standardised symbology, and practical information prioritisation to support operators’ situational awareness and decision-making. The CRIOP evaluation further revealed challenges related to maintaining meaningful human control (MHC), managing cognitive workload, training, and ensuring effective emergency response capabilities within the ROC. A key learning from this multi-phase process is that the iterative approach enables consistent, cumulative refinement of design solutions, with each phase informing the following and progressively embedding safety considerations from early trials to system-level validation. Finally, the chapter presents practical design and human factors engineering recommendations that operationalise Safety by Design in the development of autonomous ferries. It also explores key operational questions related to remote operator roles, passenger management, and emergency response, offering insights relevant for future ROC development.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W7126392314",
+   "doi": "https://doi.org/10.1007/978-3-031-40858-8_40-2",
+   "title": "System Change to Reduce Disproportionality in Special Education Tools",
+   "year": 2026,
+   "cited_by": 0,
+   "authors": [
+    "Kayla Larkin",
+    "Wendy Morrison Cavendish",
+    "Christina Rodriguez"
+   ],
+   "venue": "Springer eBooks",
+   "type": "reference-entry",
+   "abstract": "",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W7212080654",
+   "doi": "https://doi.org/10.3102/2289138",
+   "title": "Influence of CRIOP (Culturally Responsive Instruction Observation Protocol) Family Indicators on the Math Achievement of English Language Learner (ELL) Students",
+   "year": 2026,
+   "cited_by": 0,
+   "authors": [
+    "Jaylene T. Patterson",
+    "Olukemi Kolawole",
+    "Shannon O. Sampson"
+   ],
+   "venue": "American Educational Research Association Annual Meeting (AERA)",
+   "type": "conference-paper",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/34376bbf06b27df746a4864b497c46a1b605da52",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3191978328",
+   "doi": null,
+   "title": "Exploring educational practices in 8th grade mathematics classrooms: positive student-teacher relationships using culturally responsive pedagogy",
+   "year": 2021,
+   "cited_by": 0,
+   "authors": [
+    "Jonique Burton"
+   ],
+   "venue": "Cardinal Scholar (Ball State University)",
+   "type": "article",
+   "abstract": "public education, the opportunity gap, or the arbitrary circumstances in which students are born, limiting access to resources both inside and outside of school, in 8th grade mathematics by race, ethnicity, income and English learner status continues to persist. School leaders have implemented programs, adopted new curriculums, instituted various practices and strategies in the classrooms to mitigate the opportunity gap. It is believed when marginalized students are given the proper resources and opportunities, all students are capable of succeeding. One potential strategy to narrow the opportunity gap is culturally responsive teaching. The purpose of this qualitative research study was to explore teaching practices, specifically to the extent in which practices are culturally responsive. Furthermore, in this study I examined how these practices related to cultivating student-teacher relationships. Research questions were answered by conducting and analyzing observations and interviews in the fall semester with three 8th grade mathematics teachers in an urban, diverse populated Southern California middle school. During the observations, Culturally Responsive Instruction Observation Protocol (CRIOP) was used. It is devised of eight pillars but only seven of the pillars were used for this study due to limitations. Within the seven pillars, there are 31 culturally responsive indicators that were used as evidence based on the observations. Throughout the qualitative data analysis process, there were four overarching themes that emerged from the observations and interviews. The four themes are (a) personalized language, (b) humanistic approach, (c) communication and (d) collaboration. The data collected consistently connected with all four themes. The pillars that are associated with these themes are (a) classroom caring and teacher disposition, (b) discourse/ instructional conversation, and (c) pedagogy/ instructional practices.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ]
+  }
+ ]
+}

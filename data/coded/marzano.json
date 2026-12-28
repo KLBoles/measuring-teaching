@@ -1,0 +1,62 @@
+{
+  "id": "marzano",
+  "name": "Marzano Teacher Evaluation Model",
+  "short": "Marzano",
+  "kind": "measure",
+  "category": "Observation protocol",
+  "subject": "Content-general",
+  "grades": "K–12",
+  "developer": "Robert J. Marzano, with Learning Sciences International",
+  "summary": "The Marzano Teacher Evaluation Model (also called the Causal Teacher Evaluation Model, and later a Focused version) is a district and state teacher evaluation framework that grew out of Marzano's Art and Science of Teaching. It sets out research-based classroom strategies and behaviors that principals observe and rate, together with planning, reflection and professional responsibilities. It was adopted widely in US evaluation systems, including Florida and Washington.",
+  "dimensions": [
+    "Classroom strategies and behaviors",
+    "Planning and preparing",
+    "Reflecting on teaching",
+    "Collegiality and professionalism"
+  ],
+  "format": "School administrators observe lessons and rate teachers on the model's elements, often recording ratings on a commercial platform such as iObservation. Ratings feed into summative evaluation, often combined with student growth measures. Teachers can also use the framework for self-assessment.",
+  "practice_domains": [
+    "Classroom environment & management",
+    "Relational & emotional support",
+    "Planning",
+    "Explanation & representation of content"
+  ],
+  "tq_layer": [
+    "Enacted instructional practice",
+    "Classroom interactions & climate"
+  ],
+  "pbte_uses": [
+    "Decomposition (naming components of practice)",
+    "Field observation (practicum/student teaching)",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Little PST evidence found",
+  "preservice_notes": "No harvested study used the Marzano model to observe or assess pre-service teachers. A review discusses it, with Danielson's framework, as a basis for professional standards for teacher competence (W7128585846). Its main relevance to teacher preparation is that candidates may be evaluated against it once hired in districts that use it, so programs in those districts may want to align their placement language with it.",
+  "evidence_notes": "In a Florida sample of more than 12,000 teachers, Marzano observation ratings predicted state value-added scores at magnitudes similar to other frameworks and were the strongest predictor in multilevel models (W2974105364); a district study also examined ratings against student achievement (W2763002713). Independent research is thin, and much of the large-scale evidence comes from the model's own organization. Critics argue it reduces teaching to checklisted behaviors (W3083026446), and teachers and principals have found mandated frameworks like it cumbersome (W2098680022). Document analyses found it covered physical education practices less fully than FFT (W2767997651), and special educators in self-contained settings questioned its fit (W4390466813).",
+  "access": "Licensed or certification required",
+  "access_note": "Training, materials and the observation platform are sold commercially; district adoption usually comes with vendor training.",
+  "considerations": [
+    "It is an evaluation system for practising teachers, not a tool designed for candidates; using it in placements mainly prepares candidates for the evaluation they will meet on the job.",
+    "Large-scale validity evidence is largely from the developer's organization (W2974105364); look for independent evidence before relying on it for high-stakes decisions about candidates.",
+    "It has been mapped to practices that support social-emotional learning, which can help connect climate work in coursework to evaluation language (W2921332105).",
+    "Fit varies by setting: physical education and self-contained special education are less well covered (W2767997651, W4390466813).",
+    "Teachers have used it, alongside FFT, for structured self-assessment, which suggests a lower-stakes reflective use (W12648568)."
+  ],
+  "key_papers": [
+    {"openalex": "https://openalex.org/W2974105364", "why": "State-level validation: observation ratings and value-added in Florida"},
+    {"openalex": "https://openalex.org/W2763002713", "why": "District study of ratings and student achievement in high schools"},
+    {"openalex": "https://openalex.org/W2921332105", "why": "Maps SEL-supporting practices in FFT, CLASS and the Marzano protocol"},
+    {"openalex": "https://openalex.org/W12648568", "why": "Teacher self-assessment using the Marzano and Danielson frameworks"},
+    {"openalex": "https://openalex.org/W2098680022", "why": "Teacher and principal perceptions of Danielson, Marzano and CEL 5D+ in Washington"},
+    {"openalex": "https://openalex.org/W3083026446", "why": "Critical discourse analysis of the model"},
+    {"openalex": "https://openalex.org/W2767997651", "why": "Document analysis of coverage for physical education"}
+  ],
+  "pst_papers": [],
+  "related": ["fft", "team", "class"],
+  "verify": [
+    "Names of the four domains and the number of elements (often cited as 41 in Domain 1, 60 in total), and how the Focused model differs.",
+    "Rating scale levels (commonly Not Using to Innovating).",
+    "Relationship between Learning Sciences International and the authors of W2974105364.",
+    "Whether W7128585846 discusses pre-service teachers directly; it is a theoretical review of competence models."
+  ]
+}

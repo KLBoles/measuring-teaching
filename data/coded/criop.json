@@ -1,0 +1,92 @@
+{
+  "id": "criop",
+  "name": "Culturally Responsive Instruction Observation Protocol",
+  "short": "CRIOP",
+  "kind": "measure",
+  "category": "Observation protocol",
+  "subject": "Content-general",
+  "grades": "K–12 (most harvested studies are elementary and middle grades)",
+  "developer": "Rebecca Powell, Susan Chambers Cantrell and colleagues",
+  "summary": "The CRIOP is an observation tool and professional-development framework that makes culturally responsive instruction concrete enough to observe. It organizes culturally responsive teaching into seven elements, from classroom relationships and family collaboration to discourse and sociopolitical consciousness. It began as a protocol for culturally responsive literacy instruction and has since been used in mathematics, Advanced Placement, STEM and English-learner classrooms. Most published use is with practicing teachers, either as a lens for case studies or as the backbone of coaching.",
+  "dimensions": [
+    "Classroom Relationships",
+    "Family Collaboration",
+    "Assessment",
+    "Curriculum/Planned Experiences",
+    "Instruction/Pedagogy",
+    "Discourse/Instructional Conversation",
+    "Sociopolitical Consciousness/Diverse Perspectives"
+  ],
+  "format": "An observer records and rates evidence of culturally responsive practice across the seven elements during a lesson. The protocol has gone through several editions; one study cites the 3rd edition (2014). In the developers' professional-development study it was paired with training sessions and on-site coaching, so it doubles as a shared framework for planning and feedback, not only a rating tool.",
+  "practice_domains": [
+    "Equity & participation",
+    "Relational & emotional support",
+    "Orchestrating discussion & discourse",
+    "Formative assessment & feedback",
+    "Planning"
+  ],
+  "tq_layer": [
+    "Enacted instructional practice",
+    "Classroom interactions & climate"
+  ],
+  "pbte_uses": [
+    "Decomposition (naming components of practice)",
+    "Field observation (practicum/student teaching)",
+    "Feedback & coaching",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Little PST evidence found",
+  "preservice_notes": "None of the harvested abstracts report the CRIOP being used with pre-service teachers; the studies involve practicing elementary, middle and high school teachers (W2260741427, W4408419397, W2789675502, W2922873683). Its elements could still give candidates and supervisors a concrete vocabulary for culturally responsive teaching in methods courses and field placements, much as it served as a coaching framework for practicing teachers (W2260741427). Programs that try this would be breaking new ground and should collect their own evidence.",
+  "evidence_notes": "The developers' mixed-methods study used the CRIOP as the framework for a year of professional development and coaching with 27 elementary teachers and asked whether implementation was related to students' reading and mathematics achievement (W2260741427); the harvested abstract is cut off before the results. A Rasch analysis in K–8 classrooms with multilingual students reported good dimensionality, fit, stability and reliability across categories (W4408419397). Much of the remaining literature uses the CRIOP qualitatively, as a lens for case studies of teachers rather than as a scored measure (W2789675502, W2922873683, W3102440264).",
+  "access": "Varies/unclear",
+  "access_note": "The protocol is published by its developers (a book-length treatment appeared with Routledge); check current availability and any training requirements.",
+  "considerations": [
+    "The CRIOP is broad: seven elements cover relationships, families, assessment, curriculum, pedagogy, discourse and sociopolitical consciousness. Pick the elements that a single lesson observation can actually show; family collaboration, for example, is hard to see in one lesson.",
+    "It was built as a professional-development framework as much as a rating tool, so it suits coaching cycles and supervision conversations better than one-off evaluation (W2260741427).",
+    "Validation evidence comes from practicing teachers in K–8 classrooms with multilingual students (W4408419397); expect to check rater agreement locally before scoring candidates.",
+    "It is content-general and began in literacy. Pair it with a subject-specific tool, such as a culturally responsive mathematics rubric, if the focus is one discipline."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W2260741427",
+      "why": "Developers' mixed-methods study: CRIOP as a professional-development framework; names the seven elements"
+    },
+    {
+      "openalex": "https://openalex.org/W1543090620",
+      "why": "Book presenting the CRIOP as a framework and protocol for culturally responsive literacy instruction"
+    },
+    {
+      "openalex": "https://openalex.org/W4408419397",
+      "why": "Rasch validity study in K–8 classrooms with multilingual students"
+    },
+    {
+      "openalex": "https://openalex.org/W2922873683",
+      "why": "CRIOP (3rd edition) used to observe successful AP teachers of diverse students"
+    },
+    {
+      "openalex": "https://openalex.org/W2789675502",
+      "why": "CRIOP observations in a case study of elementary teachers of African American boys"
+    },
+    {
+      "openalex": "https://openalex.org/W3102440264",
+      "why": "CRIOP used for about 40 hours of observation in a primary school abroad (in Finnish)"
+    },
+    {
+      "openalex": "https://openalex.org/W7252628514",
+      "why": "Culturally responsive practices of STEM faculty at HBCUs analysed with the protocol"
+    }
+  ],
+  "pst_papers": [],
+  "related": [
+    "crmt",
+    "gai",
+    "class",
+    "fft"
+  ],
+  "verify": [
+    "Scale points, scoring rules and whether CRIOP ratings are holistic per element or per indicator.",
+    "Results of the 2016 professional-development study on the link with student achievement; the harvested abstract is truncated before the findings.",
+    "Current edition, publisher and training requirements.",
+    "An AERA paper on CRIOP family-collaboration indicators and English learners' mathematics achievement (W7212080654) has no abstract in the harvest."
+  ]
+}

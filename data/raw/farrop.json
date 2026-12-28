@@ -1,0 +1,724 @@
+{
+ "id": "farrop",
+ "name": "Formative assessment observation rubrics (FARROP)",
+ "query": "\"Formative Assessment Rubrics\" OR FARROP OR (\"formative assessment\" AND \"observation protocol\")",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 79,
+  "preservice": 9,
+  "preservice_math": 3
+ },
+ "by_year": {
+  "2026": 30,
+  "2021": 9,
+  "2023": 6,
+  "2024": 5,
+  "2025": 5,
+  "2017": 4,
+  "2020": 4,
+  "2018": 3,
+  "2019": 3,
+  "2022": 3,
+  "2003": 1,
+  "2009": 1,
+  "2010": 1,
+  "2013": 1,
+  "2014": 1,
+  "2015": 1,
+  "2016": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W2128310207",
+   "doi": "https://doi.org/10.1177/109821400402500105",
+   "title": "Utilizing Collaboration Theory to Evaluate Strategic Alliances",
+   "year": 2003,
+   "cited_by": 709,
+   "authors": [
+    "Rebecca Gajda"
+   ],
+   "venue": "American Journal of Evaluation",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a8d0f96f27977c88f606dff5107fd8aef69a1a2f",
+   "tldr": null,
+   "influential": 61,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3214555983",
+   "doi": "https://doi.org/10.1016/j.ijer.2021.101899",
+   "title": "Engagement with a formative assessment rubric: A case of mathematical reasoning",
+   "year": 2021,
+   "cited_by": 61,
+   "authors": [
+    "Sandra Herbert",
+    "Colleen Vale",
+    "Pennie White",
+    "Leicha A. Bragg"
+   ],
+   "venue": "International Journal of Educational Research",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9834163e0c2612ab73d231929db166d528f893bc",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4281780549",
+   "doi": "https://doi.org/10.1007/s10639-022-11113-5",
+   "title": "Rubric-based formative assessment to support students’ learning of organic chemistry in the selected secondary schools in Rwanda: A technology-based learning",
+   "year": 2022,
+   "cited_by": 38,
+   "authors": [
+    "Ezechiel Nsabayezu",
+    "Janvier Mukiza",
+    "Aloys Iyamuremye",
+    "Odile Umuhire Mukamanzi",
+    "Agnes Mbonyiryivuze"
+   ],
+   "venue": "Education and Information Technologies",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b713c2c2e186e7b02c7643a19429fe7756db1317",
+   "tldr": "The results from this study showed that rubric-based formative assessment supported students’ learning of organic chemistry via technology-based learning approach and students were motivated while doing their assessment and they were able to do self-assessment by applying the provided rubrics via technology.",
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3035371957",
+   "doi": "https://doi.org/10.1080/10627197.2020.1766955",
+   "title": "Observing Formative Assessment Practice: Learning Lessons Through Validation",
+   "year": 2020,
+   "cited_by": 33,
+   "authors": [
+    "E. Caroline Wylie"
+   ],
+   "venue": "Educational Assessment",
+   "type": "article",
+   "abstract": "This introductory essay provides a framing for and an overview of the papers contained in this special issue of the Educational Assessment journal. In it the author begins with a brief description of the history of classroom observation tools, and then articulates a rationale for observation protocols that target formative assessment. Examining similarities and differences across the protocols, the author orients the reader to the approaches to classroom observation that are the focus of the special issue.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f00f9297f467ecc1d497dbdc564a21b1c7c13437",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2964693920",
+   "doi": "https://doi.org/10.1080/02602938.2019.1645091",
+   "title": "Development of a formative peer observation protocol for STEM faculty reflection",
+   "year": 2019,
+   "cited_by": 33,
+   "authors": [
+    "Heather E. Dillon",
+    "Carolyn James",
+    "Tara E. Prestholdt",
+    "Valerie Peterson",
+    "Stephanie Salomone",
+    "Eric J. Anctil"
+   ],
+   "venue": "Assessment & Evaluation in Higher Education",
+   "type": "article",
+   "abstract": "Faculty peer observation has seen increasing uptake in recent years, in some cases as an alternative or supplement to student teaching evaluations. While many universities encourage faculty peer observation, it is not widely used in a formal way for formative assessment. This article outlines the development of a new faculty peer observation protocol designed for formative assessment of evidence-based educational practices. The goal of the protocol is to foster reflective teaching practices. The peer observation protocol has been designed to mitigate common faculty fears of classroom observation, with detailed assessment methods for specific topic areas. Preliminary testing of the protocol at one university indicated positive faculty outcomes with regard to personal reflection: all the faculty who tested the protocol reported that the observation process had been helpful for them to reflect on their teaching.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/61cb6cfa0cc84ce163f16cf3003a18cb9c2c0be4",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2614027574",
+   "doi": "https://doi.org/10.1080/19477503.2017.1308699",
+   "title": "An observation protocol of short-cycle formative assessment in the mathematics classroom",
+   "year": 2017,
+   "cited_by": 21,
+   "authors": [
+    "Colleen McLean Eddy",
+    "Pamela Esprívalo Harrell",
+    "Layne Heitz"
+   ],
+   "venue": "Investigations in Mathematics Learning",
+   "type": "article",
+   "abstract": "The AssessToday observation protocol was created to measure teachers’ use of short-cycle formative assessment through observation of teachers in a single instructional period. This classroom observation instrument utilized seven dimensions: learning target, question quality, nature of questioning, self-evaluation, observation of student affect, instructional adjustment, and evidence of learning. Each dimension is rated using one of four proficiency levels that are based on mastery. The purpose of the study was to examine the construct validity of the classroom observation protocol for middle and secondary mathematics teachers. Evidence is provided for content validity, criterion-based and interrater reliability, and exploratory factor analysis. Implications for using the instrument for research and practice in professional development and improvement of individual teacher use of short-cycle formative assessment are discussed.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/dd8d2d4e22e99480d19858f25a246f59c91fb5b3",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4295141362",
+   "doi": "https://doi.org/10.35923/jes.2022.1.09",
+   "title": "Teachers’ and students’ perceptions towards the utilization of formative assessment rubric for supporting students’ learning of organic chemistry",
+   "year": 2022,
+   "cited_by": 17,
+   "authors": [
+    "Ezechiel Nsabayezu",
+    "Aloys Iyamuremye",
+    "Janvier Mukiza",
+    "Jean Claude Habimana",
+    "Agnes Mbonyiryivuze",
+    "Emmanuel Gakub",
+    "Théophile Nsengimana",
+    "Francois Niyongabo Niyonzima"
+   ],
+   "venue": "Journal of Educational Sciences",
+   "type": "article",
+   "abstract": "This study aimed to investigate the use of formative assessment rubrics for supporting the learning of organic chemistry in secondary schools in Rwanda.A mixed research approach was used to collect and analyze data. The target population was 210 senior five chemistry students and 15 chemistry teachers. However, 140 senior five chemistry students and 10 senior five chemistry teachers were purposively selected to participate in the study. The qualitative data were obtained from the interview while quantitative data were obtained from the survey questionnaire. The qualitative data were analyzed by discourse and interpretive approaches while quantitative data were checked by descriptive statistics.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5e0c6e616b4e636c15cecaf587df417a99d9ee0e",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://doi.org/10.35923/jes.2022.1.09"
+  },
+  {
+   "openalex": "https://openalex.org/W3153569156",
+   "doi": "https://doi.org/10.1187/cbe.20-09-0218",
+   "title": "Interpret with Caution: COPUS Instructional Styles May Not Differ in Terms of Practices That Support Student Learning",
+   "year": 2021,
+   "cited_by": 17,
+   "authors": [
+    "Melody McConnell",
+    "Jeffrey Boyer",
+    "Lisa Marie Montplaisir",
+    "Jessie B. Arneson",
+    "Rachel Harding",
+    "Brian Farlow",
+    "Erika G. Offerdahl"
+   ],
+   "venue": "CBE—Life Sciences Education",
+   "type": "article",
+   "abstract": "There is a growing need for valid and reliable measures to monitor the efficacy of undergraduate science, technology, engineering, and mathematics (STEM) reform initiatives. The Classroom Observation Protocol for Undergraduate STEM (COPUS) is a widely used tool originally designed to measure the presence of overt instructor and student behaviors. It has subsequently been used to characterize instruction along a continuum from didactic to student centered, and more recently to categorize instruction into one of three styles. Initiatives focused on professional development often support instructors' progression from didactic to student-centered styles. There is a need to examine COPUS instructional styles in terms of behaviors that research has shown to improve student learning. Formative assessment is a research-based practice that involves behaviors accounted for by the COPUS (e.g., posing a question). We qualitatively compared the formative assessment behaviors in 16 biology class sessions categorized into each of the three COPUS styles. We were unable to detect differences in formative assessment behaviors between the COPUS styles. Caution should be taken when interpreting COPUS data to make inferences about the effects of reform efforts. This study underscores the need for additional measures to monitor national reform initiatives in undergraduate STEM.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3564b6492ccbe4ca8f28821da06e7e289b6e2c12",
+   "tldr": "The need for additional measures to monitor national reform initiatives in undergraduate STEM is highlighted, and qualitatively compared the formative assessment behaviors in 16 biology class sessions categorized into each of the three COPUS styles.",
+   "influential": 1,
+   "oa_pdf": "https://www.lifescied.org/doi/pdf/10.1187/cbe.20-09-0218"
+  },
+  {
+   "openalex": "https://openalex.org/W3123847274",
+   "doi": "https://doi.org/10.1089/bfm.2020.0253",
+   "title": "The Efficacy of Hybrid Telesimulation with Standardized Patients in Teaching Medical Students Clinical Lactation Skills: A Pilot Study",
+   "year": 2021,
+   "cited_by": 17,
+   "authors": [
+    "Olivia S. Anderson",
+    "Katrina Weirauch",
+    "Rosemary Roper",
+    "Julie P. Phillips",
+    "Carolyn F. McCabe",
+    "Samantha A. Chuisano",
+    "Anna Sadovnikova"
+   ],
+   "venue": "Breastfeeding Medicine",
+   "type": "article",
+   "abstract": "Introduction: Medical students lack competencies in clinical lactation. We determined the effect of hybrid telesimulation with a standardized patient (SP) on medical students' clinical performance in lactation support. We assessed students' engagement and satisfaction with the experience. Materials and Methods: Undergraduate medical students (n = 13) completed (1) preparatory case scenarios with multiple-choice questions and (2) three telesimulations with SPs wearing a high-fidelity breast model. Students had the option to complete the Encounter Documentation. SPs used the Formative Assessment Rubric (FAR) to evaluate students' interpersonal skills and clinical lactation experts used the Summative Assessment Rubric to evaluate documentation skills. Investigators collected satisfaction data from a focus group and written evaluation. Dunn's multiple comparison and Freidman tests were used to measure differences in FAR scores between cases and telesimulations. Qualitative data were analyzed using thematic analysis. Results: Most students (70%) attempted case questions multiple times and scores improved (p < 0.0001) between attempts. FAR scores suggest students were prepared for telesimulations (5.5/6-pt Likert) and interpersonal skills were appropriate (5.4/6), with no differences by case (p = 0.11). FAR scores increased between telesimulation 1-2 (+24.5/114, p = 0.002) and 2-3 (+17.5/114, p = 0.014). Students were satisfied with the experience and would recommend it to classmates (both 4.6/6). Thematic analysis revealed feedback regarding interpersonal skills was helpful. Conclusions: Medical students must develop skills to support breastfeeding in virtual settings. Telesimulation can be incorporated into existing curricula to support clinical lactation competencies.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6cd5d2f4fc7de9ed932d04217fb39c5b1de1453f",
+   "tldr": "Telesimulation can be incorporated into existing curricula to support clinical lactation competencies and develop skills to support breastfeeding in virtual settings.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3034015598",
+   "doi": "https://doi.org/10.4324/9781003787617-9",
+   "title": "A Formative Assessment Observation Protocol to Measure Implementation: Evaluating the Scoring Inference",
+   "year": 2020,
+   "cited_by": 14,
+   "authors": [
+    "Christine Jennifer Lyon",
+    "Leslie Nabors Oláh",
+    "Meghan W. Brenneman"
+   ],
+   "venue": "Routledge eBooks",
+   "type": "book-chapter",
+   "abstract": "There is currently a lack of instrumentation with sufficient technical quality focused on the implementation of classroom formative assessment at a grain-size appropriate for the provision of feedback to teachers and program developers. This paper details the development of a validity argument for the High-Impact Classroom Assessment Practices observation protocol (HI-CAP), and examines how to begin evaluating one inference in the interpretative argument. We present a conceptual framework for the HI-CAP and then articulate the interpretive argument. Finally we present evidence to evaluate one part of this argument, the scoring inference, using independent ratings of lessons from pairs of observers across 65 lessons in ninth-grade ELA and mathematics which suggest modest evidence for appropriateness, consistency, and preliminary evidence supporting the scoring model. We conclude with a discussion of the strengths and limitations of the current protocol and training procedures and implications for developing a validity argument for other similar protocols.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2752701090",
+   "doi": "https://doi.org/10.5951/mathteaceduc.3.1.0003",
+   "title": "Editorial: Tools as a Catalyst for Practitioners' Thinking",
+   "year": 2014,
+   "cited_by": 12,
+   "authors": [],
+   "venue": "Mathematics Teacher Educator",
+   "type": "editorial",
+   "abstract": "The word tool has many different meanings. The definition perhaps most relevant to mathematics teacher education is “something (as an instrument or apparatus) used in performing an operation or necessary in the practice of a vocation or profession” ( http://www.merriam-webster.com ). Mathematics teacher educators use a variety of tools in both conducting research and supporting the preparation and professional development of teachers. In research, we use tools (e.g., observation protocols, assessment instruments, surveys) to collect data that will inform the question that is under investigation in a particular study or set of related studies. In designing and conducting professional education experiences for preservice and practicing teachers, we use tools to provide a scaffold for teacher learning–a structure that allows them to do something that would otherwise be challenging or even impossible to do (e.g., a guide for analyzing instructional tasks, a protocol for lesson planning, formative assessment lessons). Tools can also be used to communicate a standard or shared understanding of practice across the community of mathematics teacher educators, particularly practices that have been shown to support students' learning. According the National Academy of Education(1999, p. 35),",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8339732555719923fbe3fe3c9c2b131169ab4e55",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4200108676",
+   "doi": "https://doi.org/10.47836/pjssh.29.s3.18",
+   "title": "Teaching CEFR-aligned Writing to Young Learners: Practices and Voices of Teachers",
+   "year": 2021,
+   "cited_by": 11,
+   "authors": [
+    "Mohd Dzaquan Imran Mohd Alias",
+    "Abdul Halim Abdul Raof",
+    "Tina Binti Abdullah"
+   ],
+   "venue": "Pertanika journal of social science & humanities",
+   "type": "article",
+   "abstract": "The introduction of the Common European Framework of Reference (CEFR)-aligned English syllabus into the Malaysian education system is a welcome initiative taken by the government as a part of “memartabatkan Bahasa Melayu, memperkukuhkan Bahasa Inggeris” to empower Malaysian citizens to compete in this era of globalization (Ministry of Education, 2015). The new initiative has also brought forth shifts in teaching approach and technique, and assessment method. Teachers must incorporate in their teaching, among others, formative assessment and differentiation techniques. It prompted a study to be carried out to obtain insights into the practice of teachers teaching CEFR-aligned syllabus. Five primary school teachers teaching five different writing classes to nine-year-olds participated in the study. Classroom observation protocol and guided reflective interview were used to obtain data for the study. The findings revealed that the classes were mainly teacher-centered, and teachers hardly used differentiation techniques. Several formative assessment elements were exhibited but not comprehensively. Teachers’ lack of training in CEFR and ineffective training system may be the cause of this observation.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2597597740",
+   "doi": "https://doi.org/10.33225/jbse/15.14.207",
+   "title": "EVALUATING THREE GRADING METHODS IN MIDDLE SCHOOL SCIENCE CLASSROOMS",
+   "year": 2015,
+   "cited_by": 10,
+   "authors": [
+    "Bo Zhang",
+    "Jacob Misiak"
+   ],
+   "venue": "Journal of Baltic Science Education",
+   "type": "article",
+   "abstract": "This study aims to fill a gap in middle school science education that no direct comparison has been conducted on three popular grading methods - point based, rubric based, and rubric plus written feedback based - on science achievement and motivation. Participants in this quasi-experimental study are 136 7th and 8th grade students from Midwest USA. Results indicate that for both grades, the written feedback group performs significantly better than the point-based and the rubric-only groups on both achievement and motivation measures. However, science achievement under rubric-based grading but without written feedback is not different from that under the traditional points-based grading, underscoring the important extra power that written feedback delivers. This study recommends that written feedback be highly relevant (to the academic standard being assessed), limited in number (to the major misconceptions students have), and giving a second chance (for students to act on to improve learning). Key words: feedback, formative assessment, rubric, motivation, science achievement.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/640f7fb37a5c24a1a275b83330bbf6045ec7d540",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.33225/jbse/15.14.207"
+  },
+  {
+   "openalex": "https://openalex.org/W4390541644",
+   "doi": "https://doi.org/10.26822/iejee.2024.326",
+   "title": "Implementation of Informal Formative Assessment in An Elementary Math Classroom: A Case Study",
+   "year": 2023,
+   "cited_by": 9,
+   "authors": [
+    "Xuexue Yang"
+   ],
+   "venue": "lnternational Electronic Journal of Elementary Education",
+   "type": "article",
+   "abstract": "A large body of research has shown the effectiveness of formative assessment on student learning. Yet research on teachers’ implementation of formative assessment is relatively underdeveloped. In addition, there has been a lack of effective instruments for observing teachers’ formative assessment practices. This study focuses on the ongoing informal formative assessment and explores the nature of one experienced elementary teacher’s formative assessment practices by drawing on a sociocultural perspective and the tool of Formative Assessment Rubrics, Reflection, and Observation Protocol. Primary data sources include classroom observations, interviews, and artifacts. Using inductive and deductive coding approaches, the study found the importance of creating a classroom culture of valuing and foregrounding student ideas when teachers communicate learning targets and elicit students’ thinking. In addition, the study sheds light on the teacher’s questioning practice with variations during informal FA. The study has implications for future research.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/85c0f6d3fdfd660a8d595468d6bc77002fe54196",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.iejee.com/index.php/IEJEE/article/download/2095/655/8763"
+  },
+  {
+   "openalex": "https://openalex.org/W4404300384",
+   "doi": "https://doi.org/10.1186/s12909-024-06317-x",
+   "title": "The impact of UTeach observation protocol-based multiple-source feedback on improving the quality of online teaching in medical education",
+   "year": 2024,
+   "cited_by": 7,
+   "authors": [
+    "Tongyan Zhang",
+    "Na Li",
+    "Qian Du",
+    "Yanyan Ren",
+    "Wei Mu",
+    "Yujie Duan",
+    "Xin Yang",
+    "Hailong Ran",
+    "Jiao Li"
+   ],
+   "venue": "BMC Medical Education",
+   "type": "article",
+   "abstract": "BACKGROUND: The ability to teach, as a core competency, has always suffered from a lack of systematic cultivation. OBJECTIVE: This study aimed to explore the difference in teaching quality before and after the application of the UTOP (UTeach observation protocol)-based multiple source feedback (MSF) formative assessment of the quality improvement of medical education classrooms. METHODS: This study retrospectively analyzed the teaching quality of the Second Affiliated Hospital of Tianjin University of Traditional Chinese Medicine and the Third Affiliated Hospital of Chongqing Medical University. The participants were divided into control and UTOP groups according to the actual training they took in the teaching. All the participants, including teachers and trainee teachers, who were under conventional teaching methods were in the control group, and those who were under MSF training were in the UTOP group. UTOP and New Teacher Assessment Scores (NTAS) were evaluated, and the differences between the two courses were analyzed. The UTOP group was divided into a teacher group and a practice group according to differences in the participants' teaching experience. The UTOP-MSF evaluation data were extracted and analyzed, and the differences in teaching quality were compared before and after the implementation of MSF training. RESULTS: The study was conducted for 10 months, with 43 participants completing 120 web-based lectures. In the control group, 32 participants were included, including 22 teachers with 27 courses and 10 trainee teachers who had no teaching experience with 13 courses. Eleven participants in the UTOP group received 9 rounds of MSF feedback training and completed 80 online lectures, including 3 teachers with 19 courses and 8 trainee teachers with 61 courses. A total of 324 evaluations from researchers were extracted and analyzed, including 162 UTOP scores and 162 NTAS; 575 MSF assessments were analyzed, including 438 from the teachers and 137 from the trainee teachers. The participants in the UTOP group had significantly higher UTOP and NTAS scores than did those in the control group did (59.84 ± 14.64 vs. 40.74 ± 6.80, p = 0.000; 73.00 (62.25, 80.00) vs. 53.00 (50.75, 57.00), p = 0.000, respectively). Among the participants who performed UTOP training, the UTOP-MSF scores increased for both teachers and trainee teachers (51.50 (37.75, 68.25) vs. 73.00 (68.00, 76.50), p = 0.022; 41.00 (36.00, 51.75) vs. 68.00 (59.75, 77.00), p = 0.000, respectiv",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/fbc4525a9f4f6fe9e720373324c00b2ebfa960d7",
+   "tldr": "UTOP-based MSF training significantly improved teaching quality in medical education, and it can be an effective tool for evaluating teaching quality.",
+   "influential": 0,
+   "oa_pdf": "https://bmcmededuc.biomedcentral.com/counter/pdf/10.1186/s12909-024-06317-x"
+  },
+  {
+   "openalex": "https://openalex.org/W4385999942",
+   "doi": "https://doi.org/10.1177/02557614231192189",
+   "title": "The development of formative assessment rubrics for enhancing students’ performance on Thai percussion instruments",
+   "year": 2023,
+   "cited_by": 7,
+   "authors": [
+    "Purin Thepsathit",
+    "Kamonwan Tangdhanakanond"
+   ],
+   "venue": "International Journal of Music Education",
+   "type": "article",
+   "abstract": "This research aimed to develop formative assessment rubrics for enhancing students’ performance on Thai percussion instruments using the Many-Facet Rasch Measurement Partial Credit model (MFRM-PCM). Samples were high-school students playing four types of Thai instruments and the raters who were qualified and properly trained. The research instrument was rubrics used for assessing students’ Thai percussion instruments skills. Each item contained five quality levels. The research methodology was divided into three phases, that is, the synthesis and verification of content validity, pre-testing of the psychometric properties and the assessment design, and the verification of the rubrics’ psychometric properties. Four facets of the MFRM-PCM including students, raters, musical instruments, and items facet were employed to analyze the psychometric properties of the developed rubrics. It was found that the rubrics developed for assessing performances of Thai percussion instruments with the MFRM-PCM contained eight criteria and 12 items. The quality levels of the items after the category’s effectiveness analysis were reduced ranging from two to three quality levels.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7ece534d8b55af73d39c53eeafae40cb1b327217",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2085103185",
+   "doi": "https://doi.org/10.1063/1.3515248",
+   "title": "Structuring Classroom Discourse Using Formative Assessment Rubrics",
+   "year": 2010,
+   "cited_by": 7,
+   "authors": [
+    "David T. Brookes",
+    "Yuhfen Lin",
+    "Chandralekha Singh",
+    "Mel S. Sabella",
+    "N. Sanjay Rebello"
+   ],
+   "venue": "AIP conference proceedings",
+   "type": "conference-paper",
+   "abstract": "There has been substantial attention paid to students’ abilities to engage in a scientific discussion and think critically in a science class. But what constitutes critical thinking in physics? We will discuss a view that critical thinking involves participants (students) becoming increasingly involved in a specialized form of argument that has fixed epistemic rules, but whose rules are seldom made explicit within the physics community that uses them. We will then discuss one method of making the epistemic rules of physics explicit for students by using formative assessment rubrics. We will provide some examples of how these rubrics can be implemented in a physics class and how students were able to transfer critical thinking abilities beyond the physics classroom.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4d5b3dcd251082ae2c8a5fcd641456de510656ea",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4220666102",
+   "doi": "https://doi.org/10.1089/bfm.2021.0229",
+   "title": "Development of Team Behavior Skills and Clinical Lactation Competence Among Medical Students Engaging in Telesimulations with Standardized Patients",
+   "year": 2022,
+   "cited_by": 6,
+   "authors": [
+    "Olivia S. Anderson",
+    "Julie P. Phillips",
+    "Katrina Weirauch",
+    "Samantha A. Chuisano",
+    "Anna Sadovnikova"
+   ],
+   "venue": "Breastfeeding Medicine",
+   "type": "article",
+   "abstract": "Objective: The aims of this pilot feasibility study were to determine if telesimulations with standardized patients (SPs) wearing high-fidelity breast models impact students' team behavior and clinical competence in lactation support. Materials and Methods: Medical students (N = 19) completed five telesimulations: Cases 1, 2, 5 in a team, 3 as individual, and 4 randomized. SPs used the Formative Assessment Rubric (FAR) to evaluate interpersonal and clinical competence. Collaboration skills within team-based telesimulations (Cases 2 and 4) were rated using the Interprofessional Collaborator Assessment Rubric (ICAR). Satisfaction data were collected from a focus group and written evaluation. Descriptive statistics were calculated for FAR, ICAR, and written evaluations. Appropriate nonparametric tests were used to measure FAR and ICAR differences over time or between team and individual telesimulations and the relationship between FAR and ICAR scores. Content analysis was used to generate themes from focus group data. Results: Learners' interpersonal and lactation-specific competence improved over time (p = 0.003 and 0.009, respectively). Learners were able \"to accept responsibility for their actions\" more but spent less time \"seeking perspectives from peers\" in Case 4 compared with Case 2 (p = 0.01 and p < 0.001, respectively). Themes from the focus group related to the value of team telesimulations to learn clinical lactation skills and learn about one's role in a team. Learners agreed they developed clinical lactation skills (>4.5/5-pt). Conclusions: Opportunities to work collaboratively in telesimulations with a SP prepare learners for professional collaborations to effectively care for breast/chestfeeding dyads.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0aa5e13d20df9e5167f6ec96c89af5af6bd99a62",
+   "tldr": "Opportunities to work collaboratively in telesimulations with a SP prepare learners for professional collaborations to effectively care for breast/chestfeeding dyads.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3203704814",
+   "doi": null,
+   "title": "Silent video tasks – their definition, development, and implementation in upper secondary school mathematics classrooms",
+   "year": 2021,
+   "cited_by": 6,
+   "authors": [
+    "Bjarnheiður Kristinsdóttir"
+   ],
+   "venue": "Opin vísindi (Opin vísindi)",
+   "type": "dissertation",
+   "abstract": "This thesis introduces results from a design-based, task design research study in mathematics education, within which silent video tasks were defined, developed, and implemented in upper secondary school mathematics classrooms. It discusses a research problem concerning the identification of opportunities and challenges that arise from the use of silent video tasks. To tackle that problem, the researcher worked with seven teachers in six Icelandic upper secondary schools who implemented silent video tasks in their classrooms. In short, silent video tasks involve the presentation of a short silent mathematics video clip that students are asked to discuss in pairs as they prepare and record their voice-over to the video. On the basis of students’ recorded responses to the task, that are listened to by the whole group, the teacher leads a discussion with the aim to deepen and widen students’ understanding of the mathematical topic presented in the video. The idea of silent video tasks is grounded in social constructivist theories. It is considered important that interaction happens between teacher and learners and among learners themselves, who work together (support each other) toward richer understanding of mathematical content. The learner is seen as an active participant in the teaching and learning process and in the case of silent video tasks, learners get an opportunity to become aware of their own and their peers’ current ways of describing or explaining mathematical phenomena. Two implementation phases were conducted in 2017 and 2019, during which interview data on teachers’ expectations and experiences of using silent video tasks was collected and analysed. In the first phase, four mathematics teachers in randomly selected upper secondary schools in Iceland assigned a silent video task to their 17-year-old students. Results from the first phase indicated that silent video tasks might be a helpful tool for formative assessment. Thus, teachers in the second phase were purposefully selected to work at schools that aim for active use of formative assessment. One teacher assigned three silent video tasks to his 16-year-old students and two teachers assigned one silent video task to their 16-year-old students. Besides interview data, classroom observation protocols were collected during the second phase. Influenced by theory and empirical results, the process of assigning a silent video task developed. To conclude the project, some characteristics that ma",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2587697011",
+   "doi": null,
+   "title": "Formative assessment : Enriching teaching and learning with formative assesment",
+   "year": 2016,
+   "cited_by": 6,
+   "authors": [
+    "van Migchiel Diggelen",
+    "CM Morgan",
+    "Mathias Funk",
+    "M Miguel Bruns"
+   ],
+   "venue": "TU/e Research Portal",
+   "type": "book",
+   "abstract": "Formative assessment is a valuable aspect in teaching and learning, and is proven to be an e ective learning method. There is evidence that adding formative assessment to your teaching increases students’ learning results (Black and William, 1998), but in practice many of the possibilities are left unused (Sluijsmans, Joosten-Ten Brinke, & Van der Vleuten, 2013). For this reason we made a second iteration of Feedback. Camp, which is a tool developed by researchers in the Department of Industrial Design (TU/e) to support (a) teachers in providing timely, targeted and dialogical feedback, and (b) students to engage with the teachers in low-threshold, focused feedback conversations. In the latest version we included elements of formative assessment: rubrics. This booklet was written to accompany the tool, as background information on formative assessment. We will outline a vision on what formative assessment entails for contemporary Industrial Design education and beyond, and how formative assessment can be embedded in practice. In writing this booklet, we presume that the reader has some background knowledge and experience in designing and teaching courses. What we aim for is to give you insight into di erent forms of formative assessment and strategies. On the one hand, this will most likely help you to realize that you already apply elements of formative assessment in your practice. On the other hand, this might support you in systematically, structurally and intentionally embedding formative assessment in your practice in such a way that student learning is enhanced. We hope to inspire you to try things out in practice, and thus further enrich your teaching and learning with the use of formative assessment. We are very interested to hear back from you about your experiences with formative assessment, and invite you to send us your feedback and comments. Also, if you are interested in experimenting with our tool Feedback. Camp, you are very welcome to. Please contact us, and we can make it available to you.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W1119391761",
+   "doi": "https://doi.org/10.12794/metadc407820",
+   "title": "The Validation of a Short-cycle Formative Assessment Observation Protocol for Science and Mathematics Instruction",
+   "year": 2013,
+   "cited_by": 5,
+   "authors": [
+    "Layne Heitz"
+   ],
+   "venue": "University of North Texas Digital Library (University of North Texas)",
+   "type": "dissertation",
+   "abstract": "Over the years, teachers, administrators, and policy makers have been concerned with optimizing learning for all students. The No Child Left Behind Act put an emphasis on summative assessments, which measure what students have learned. In contrast, formative assessment has been shown in many studies to improve student achievement and motivation because it is applied while students are learning. The purpose of this study was to investigate, for middle and high school mathematics and science instruction, the validity and reliability of a newly developed observation instrument called AssessToday, which is used in a single class period to assess a teacher’s use of short-cycle formative assessment. The content validity of the instrument was supported through an extensive literature review, feedback from experts in the field of formative assessment, and an examination of 98 classroom observations. For assessing reliability of the instrument, inter-rater reliability coefficients were calculated using data collected by trained observers who independently rated teachers during the same class period using three measures: percentage of agreement between raters, Cohen’s kappa, and Fleiss kappa. Cohen’s kappa (N = 36 pairs) ranged from .62 to 1.00 for all observer pairs with an average kappa of .75 for mathematics (n = 16 pairs) and .76 for science (n = 20 pairs). The recommended threshold for kappa is k = .70. An exploratory factor analysis was conducted on the observation data and the determined factors related to the theoretical framework established in the literature. The results affirmed that the instrument is a tool to be utilized in short-cycle formative assessment with middle and high school science and mathematics teachers.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9cbc64a9fee4d23ca5f281b5281630d6967027b0",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://digital.library.unt.edu/ark:/67531/metadc407820/m2/1/high_res_d/dissertation.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3196494832",
+   "doi": "https://doi.org/10.3138/jvme-2021-0015",
+   "title": "Development of a Formative Assessment Rubric for Peer Evaluation of Teaching (FARPET) and Pilot Use in Veterinary Online Teaching",
+   "year": 2021,
+   "cited_by": 4,
+   "authors": [
+    "Stacey A. Fox‐Alvarez",
+    "Laura D. Hostnik",
+    "Bobbi J. Conner",
+    "Jesse S. Watson"
+   ],
+   "venue": "Journal of Veterinary Medical Education",
+   "type": "article",
+   "abstract": "Peer evaluation of teaching (PET) serves an important role as a component of faculty development in the medical education field. With the emergence of COVID-19, the authors recognized the need for a flexible tool that could be used for a variety of lecture formats, including virtual instruction, and that could provide a framework for consistent and meaningful PET feedback. This teaching tip describes the creation and pilot use of a PET rubric, which includes six fixed core items (lesson structure, content organization, audiovisual facilitation, concept development, enthusiasm, and relevance) and items to be assessed separately for asynchronous lectures (cognitive engagement-asynchronous) and synchronous lectures (cognitive engagement-synchronous, discourse quality, collaborative learning, and check for understanding). The instrument packet comprises the rubric, instructions for use, definitions, and examples of each item, plus three training videos for users to compare with authors' consensus training scores; these serve as frame-of-reference training. The instrument was piloted among veterinary educators, and feedback was sought in a focus group setting. The instrument was well received, and training and use required a minimum time commitment. Inter-rater reliability within 1 Likert scale point (adjacent agreement) was assessed for each of the training videos, and consistency of scoring was demonstrated between focus group members using percent agreement (0.82, 0.85, 0.88) and between focus members and the authors' consensus training scores (all videos: 0.91). This instrument may serve as a helpful resource for institutions looking for a framework for PET. We intend to continually adjust the instrument in response to feedback from wider use.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/120ddc394296640b209fe1866b4a8353cd9c11bf",
+   "tldr": "This teaching tip describes the creation and pilot use of a PET rubric, which includes six fixed core items (lesson structure, content organization, audiovisual facilitation, concept development, enthusiasm, and relevance) and items to be assessed separately for asynchronous and synchronous lectures.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4255981167",
+   "doi": "https://doi.org/10.18260/1-2--32890",
+   "title": "How Analogies Fit in a Framework for Supporting the Entrepreneurial Mind-set in an Electric Circuits Course",
+   "year": 2019,
+   "cited_by": 4,
+   "authors": [
+    "Heath J. LeBlanc",
+    "Khalid Al-Olimat",
+    "Muhammad Ajmal Khan",
+    "Firas Hassan"
+   ],
+   "venue": "ASEE Annual Conference & Exposition",
+   "type": "conference-paper",
+   "abstract": "This paper discusses the integration of curiosity, creating connections, and creating value of the entrepreneurial mindset (the so-called 3Cs of the entrepreneurial mindset) in an electric circuits course with a lab component with an emphasis on how analogies support connections. We describe how a few key modifications that are reinforced continuously throughout the course can transform the course to support the 3Cs. Each of the 3Cs is targeted by a specific approach. Curiosity is targeted through the formulation of exploratory questions and deeper exploration of those questions. For each lecture topic, a question has been generated by the instructor designed to stimulate student thought and to show students examples of good questions designed for deeper exploration of the topics. The first couple of minutes of class is spent discussing how the question is graded across five dimensions: grammar, clarity, relevance, topic orientation and potential for depth of exploration. Students submit their own sets of exploratory questions three times throughout the course. A single point formative assessment rubric has been created to provide students feedback on their questions. A brief research paper is assigned that requires students to formulate an exploratory question, identify at least one credible and relevant source to use to explore the topic of the question, identify new questions that arise during the research process, and report their findings. It is important for students to demonstrate they are aware of what they do not know by formulating follow-up questions during the research. Doing so demonstrates an ability for students to engage in effective self-study, which supports life-long learning. Students complete the short report with an assessment of their sources found during the research process. Connections is targeted by circuit analogies related to more familiar topics. Connecting new topics to established student knowledge is a well-researched pedagogical approach firmly grounded in the science of learning. A dozen novel circuit analogies are provided that are used in the course. An analogy reflection assignment is given that allows students to select either one of the analogies given throughout the course or to create their own analogy that connects the circuit content to a life experience or other topic. In either case, students are required to describe the underlying deep structure that is shared between the analogs of the analogy. It has been sh",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1e483fb26842796d0df3eddc4b88382f76947fcb",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://peer.asee.org/32890.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2893032251",
+   "doi": "https://doi.org/10.1558/wap.31176",
+   "title": "Professional development through a formative assessment rubric in a K-5 bilingual program",
+   "year": 2018,
+   "cited_by": 4,
+   "authors": [
+    "Lillian A. Stevens",
+    "Miriam Eisenstein Ebsworth"
+   ],
+   "venue": "Writing & Pedagogy",
+   "type": "article",
+   "abstract": "This case study uses an action research approach to the implementation of a systematic bilingual writing assessment that K-5 teachers administered over a two-year period in an inner-city public school with a two-way bilingual English-Spanish program. The study reflects the importance of developing an awareness of academic discourse over time, as teachers participated in a writing assessment project that included the administration of writing prompts and corresponding analysis of student writing through use of grade level rubrics, three times each year. The instrument was developed by the first author, a participant-observer who in the role of writing coordinator also led professional development workshops, and provided mentorship to teacher participants. The second researcher is an outside expert on bilingual writing who participated in the retrospective interview stage of the study. This paper will focus on insights from semi-structured interviews with teachers that reveal their current views on aspects of the writing assessment project. The questions prompted teachers to review the rubrics and associated assessment materials to garner insights about their participation in the assessment project. Thematic analysis of the interviews indicates that teachers enhanced their awareness of discourse structure and the writing process, as they incorporated the rubrics for several pedagogical purposes: more targeted whole group instruction, strategic and flexible grouping of students, and more deliberate selection of topics to support writers during individual conferences. Furthermore, teachers appreciated the ability to systematically track writing growth across the academic year, an option that had formerly been used solely for documentation of reading development in this setting. The influence of standards in providing goals for instructional outcomes is also discussed. Changes in the form of assessment are unlikely to enhance equity unless we change the ways in which assessments are used: from sorting mechanisms to diagnostic supports; from external monitors of performance to locally generated tools for inquiring deeply into teaching and learning, (Darling- Hammond, 1994: 7)",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7637bc57fb4335f50e4dc1ad3f2e2b9015eed0a7",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2217825985",
+   "doi": "https://doi.org/10.56645/jmde.v6i12.245",
+   "title": "Current Developments in Assessment for Learning in Universities and High Schools in Michigan: Problems and Perspectives in Mathematics and Science Education",
+   "year": 2009,
+   "cited_by": 4,
+   "authors": [
+    "Steven W. Ziebarth",
+    "Herb Fynewever",
+    "George Akom",
+    "Katharine E. Cummings",
+    "Amy Bentz",
+    "Jonathan A. Engelman",
+    "Matthew A. Ludwig",
+    "Lindsay A. Noakes",
+    "Emily Rusiecki"
+   ],
+   "venue": "Journal of MultiDisciplinary Evaluation",
+   "type": "article",
+   "abstract": "Assessment for Learning (AfL) or formative assessment has the potential for raising standards and student achievement. This article describes research conducted by graduate students in an NSF-funded capacity-building project with goals to increase research in the disciplines of science and mathematics education. As background, a literature review shows parallels between assessment for learning research developed over the past two decades in England with assessment reform efforts in school mathematics and science in the U.S. A series of five research projects, conducted by Western Michigan University (WMU) AfL project scholars in fall 2008, examines (1) the prominence of assessment for learning in university course syllabi at WMU and (2) at public universities across the state of Michigan, (3) its prominence in policy statements in a sample of Michigan high schools, (4) the development of benchmarking practices with preservice teachers, and (5) a comparison of existing AfL observation protocols used in classroom research. These reports represent the range of potentially important areas that may prove fruitful for moving research on assessment in mathematics and science education forward. This material is based upon work supported by the National Science Foundation under Grant No. 0733590.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2d0143792df014736dec6d8e2cea936d8f84709e",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://journals.sfu.ca/jmde/index.php/jmde_1/article/download/245/605"
+  },
+  {
+   "openalex": "https://openalex.org/W7134169601",
+   "doi": "https://doi.org/10.36719/2663-4619/126/94-100",
+   "title": "Udl-Informed Teacher Preparation to Strengthen Language Access in Mixed-Ability Efl Classrooms: A Conceptual Model and a School-Based Evaluation Framework",
+   "year": 2026,
+   "cited_by": 1,
+   "authors": [
+    "Nijat Salimov"
+   ],
+   "venue": "SCIENTIFIC WORK",
+   "type": "article",
+   "abstract": "Mixed-ability EFL classrooms display predictable variability in learners’ proficiency, vocabulary depth, processing speed, self-efficacy, and willingness to communicate. Yet, instruction and assessment are frequently built on a uniform design: one task format, one expected output mode, and participation patterns shaped by volunteers. This commonly produces unequal language access—higher-proficiency learners generate most classroom talk and most visible learning evidence, while lower-proficiency learners reduce risk-taking, remain peripheral in interaction, and receive fewer opportunities to practice and refine output. This article proposes a UDL-informed teacher preparation model aimed at improving language access in mixed-ability EFL classrooms by translating UDL principles into measurable classroom processes and trainable teacher competencies. Language access is operationalized through three observable dimensions: (1) participation equity, (2) opportunity-to-respond (OTR) density and distribution, and (3) multiple means of representation and expression that allow learners to demonstrate understanding through alternative pathways aligned to the same learning goal. The model integrates structured classroom talk routines, reusable scaffolds, and formative assessment micro-cycles. To support evaluation under school constraints, the paper outlines a feasible framework with fidelity indicators, observation protocols, and outcome measures for participation, engagement, and language performance, and discusses implications for teacher education and school monitoring systems seeking measurable inclusion.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3700aeae4efdcbc6813dc6b1d2bbd5782149c26f",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.36719/2663-4619/126/94-100"
+  },
+  {
+   "openalex": "https://openalex.org/W7125801293",
+   "doi": "https://doi.org/10.36312/dvg2qf14",
+   "title": "Integrated Instructional Approaches to Foster Critical Thinking in Science Teacher Education: A Systematic Literature Review",
+   "year": 2025,
+   "cited_by": 1,
+   "authors": [
+    "Taufik Samsuri",
+    "Made Hery Santosa",
+    "I Gde Wawan Sudatha",
+    "I Kadek Suartama",
+    "Herdiyana Fitriani"
+   ],
+   "venue": "Empiricism Journal",
+   "type": "review",
+   "abstract": "This study presents a systematic literature review of recent research on the impact of integrated instructional approaches in strengthening critical thinking skills among prospective science teachers. Through an in-depth analysis of selected publications, the findings indicate that reflective learning strategies such as explicit rubric-based simulations, argument mapping, journaling, project-based learning, and the integration of socio-scientific contexts consistently enhance the cognitive, metacognitive, and affective dimensions of critical thinking. The review further demonstrates that emotional engagement and metacognitive awareness function as essential conditions for the effectiveness of reflective instruction. In addition, embedding local cultural contexts is shown to increase the relevance and meaningfulness of science learning. From a practical perspective, these findings imply that teacher education programs should systematically integrate reflective instructional designs, formative assessment rubrics, and culturally responsive learning tasks into their curricula. Moreover, institutions are encouraged to strengthen lecturer professional development, improve digital learning infrastructure, and adopt flexible curriculum policies to address implementation challenges such as institutional resistance and variability in student engagement. Collectively, these implications support the development of adaptive, inclusive, and context-sensitive science teacher education aligned with the demands of 21st-century learning.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c1574f20d791b662e10354103a1e98508e60c542",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://journal-center.litpam.com/index.php/empiricism/article/download/3265/2969"
+  },
+  {
+   "openalex": "https://openalex.org/W4414461772",
+   "doi": "https://doi.org/10.36550/2415-7988-2025-1-220-345-350",
+   "title": "PRIMARY SCHOOL TEACHER PREPARATION FOR WORKING IN DIVERSITY: A PEOPLE-CENTERED, INCLUSIVE AND DIGITAL COMPETENCE MODEL",
+   "year": 2025,
+   "cited_by": 1,
+   "authors": [
+    "Сергій Олександрович Терепищий"
+   ],
+   "venue": "Academic Notes Series Pedagogical Science",
+   "type": "article",
+   "abstract": "This article proposes a human-centred, inclusive, and digital competence model for pre-service primary-school teachers designed to meet the demands of culturally diverse classrooms and disrupted learning contexts. The study synthesises recent international and Ukrainian scholarship, comparative evidence on culturally responsive teacher education, and practice-oriented insights from schools working with displaced and multilingual learners. Methodologically, it combines analytical review, conceptual modelling, and design of implementation/assessment mechanisms. The model is structured along three interlocking dimensions – values (human-centred ethos), pedagogy (inclusion and universal design), and technology (purposeful, safe use of digital tools) – and operationalised through eight competence clusters: empathy and ethical sensitivity; differentiation and universal design for learning; intercultural communication and school–family–community partnership; digital pedagogy and safety; instructional content design; creative inquiry in early mathematics; innovation readiness; and reflective assessment. A stepwise implementation roadmap is outlined: foundational courses, micro-modules, simulations, micro-teaching, extended school placements, mentoring, and peer observation. Quality assurance relies on e-portfolios, rubrics, observation protocols, and indicators of teacher–student relationships, cultural sensitivity, and belonging. The model translates humanistic principles into concrete routines–co-planning with families, multimodal content for young learners, formative assessment with feedback loops, and classroom micro-experiments driven by learning analytics. Practical implications include updating teacher-education curricula, launching “school support centres” for mentoring and resource sharing, and strengthening cooperation with host communities. The contribution lies in integrating ethical, inclusive, and digital strands into a single, actionable framework that links beliefs to practices and enables measurable improvement in participation and learning outcomes. The model is adaptable across institutions and contexts and offers a basis for longitudinal evaluation of teacher preparedness in diverse primary classrooms.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/552bf62c3e3a0f5f04ebaa7d480c2494fa988d1c",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://pednauk.cusu.edu.ua/index.php/pednauk/article/download/2384/2399"
+  },
+  {
+   "openalex": "https://openalex.org/W7253993766",
+   "doi": "https://doi.org/10.56278/asten.v10i2.4243",
+   "title": "An Aptis-Aligned Task-Based Training Model to Improve Language Proficiency of Trainee Teachers",
+   "year": 2026,
+   "cited_by": 0,
+   "authors": [
+    "Lalitha Devi Bommanaboina",
+    "Ramya Devi Bommanaboina",
+    "Sakiba Binte Yusuf"
+   ],
+   "venue": "AsTEN Journal of Teacher Education",
+   "type": "article",
+   "abstract": "This study designed, developed, and evaluated a task-based language teaching (TBLT) program aligned with Aptis for Teachers, a British Council test referenced to the Common European Framework of Reference for Languages (CEFR), for Bachelor of Education (B.Ed.) trainees with limited English language proficiency (ELP) in semi-rural India. The researcher used Aptis for Teachers task types to design the tasks, CEFR descriptors to set the task targets, and criteria from the formative assessment rubrics and language learning strategy categories to inform explicit strategy instruction; the researcher-developed proficiency test was examined for content validity and reliability. Following a design and development research approach, the program was evaluated using a mixed-methods, non-equivalent groups design with 202 low-proficiency trainees: an experimental group (n = 101) and a control group (n = 101). The experimental group achieved significantly higher post-intervention ELP scores than the control group. Semi-structured interviews with 15 experimental-group trainees described increased confidence, greater use of learning strategies, and more collaboration. B.Ed. programs are therefore encouraged to include structured proficiency development modules, explicit strategy instruction, and CEFR-aligned formative assessment. For ASEAN teacher education, embedding CEFR-referenced, task-based proficiency modules in pre-service programs is recommended.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/67c352d0d3c2bc6b45c39a068e72fb5d50f14a41",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://po.pnuresearchportal.org/ejournal/index.php/asten/article/download/4243/762"
+  },
+  {
+   "openalex": "https://openalex.org/W7234434294",
+   "doi": "https://doi.org/10.67620/sai.510b0001",
+   "title": "COMPONENTS OF LEARNING TO LEARN COMPETENCE AND A STUDY OF THE PSYCHOLOGICAL-PEDAGOGICAL CHARACTERISTICS OF ITS DEVELOPMENT AT SCHOOL AGE",
+   "year": 2026,
+   "cited_by": 0,
+   "authors": [
+    "Zamanova Irada"
+   ],
+   "venue": "Science and Innovation",
+   "type": "article",
+   "abstract": "This study aimed to identify the components of learning to learn competence among school-age students and to reveal its psychological and pedagogical characteristics during school-age development. A convergent parallel mixed-methods design was employed. The sample consisted of 120 students from Grades 5, 8, and 10 (aged 10-16) and 15 teachers from three state secondary schools. Data collection tools included an adapted version of Deakin Crick’s Learning Power Scale, semi-structured interview forms, and classroom observation protocols. Quantitative data were analyzed using SPSS 27.0 through descriptive statistics, one-way ANOVA, and Pearson correlation, while qualitative data were analyzed through content analysis. Results indicated that learning to learn competence comprises four main components: (1) metacognitive awareness, (2) self-regulation, (3) motivation and attitude toward learning, and (4) information processing skills. Metacognitive planning was at a low level in 62% of students (n = 74). Self-regulation scores showed a significant positive correlation with grade level (r = .41, p < .01), and ANOVA results revealed significant grade-level differences in metacognitive planning, F(2, 117) = 14.25, p < .001. Classroom observations showed that 73% of teachers did not systematically use reflective questioning techniques to foster metacognitive processes. The findings suggest that learning to learn competence does not develop spontaneously but requires intentional pedagogical support through reflective learning environments, formative assessment, and explicit strategy instruction. The study provides empirical evidence for integrating metacognitive training into teacher education programs and curriculum reforms.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f08326a2b79de8f6f87075bef78b1588d0a57124",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://zenodo.org/records/23968318/files/B-1.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W7151746763",
+   "doi": "https://doi.org/10.14434/ijdl.v17i1.41423",
+   "title": "Beyond Traditional Observation: Observing Formative Assessment Through 360-Degree Video in Teacher Education",
+   "year": 2026,
+   "cited_by": 0,
+   "authors": [
+    "Jessica Herring Watson",
+    "Kayla Waters",
+    "Jason Trumble"
+   ],
+   "venue": "International Journal of Designs for Learning",
+   "type": "article",
+   "abstract": "This design case documents the development, implementation, and refinement of a structured 360-degree video observation activity for preservice teachers learning about formative assessment practices. The activity was designed and tested across two semesters in an undergraduate Classroom Assessment course with 53 total students. Through an iterative design process, we developed a scaffolded observation protocol that leveraged the unique affordances of 360-degree video technology. Student feedback revealed that the immersive format enhanced observation capabilities by providing comprehensive classroom views, multiple perspectives, student-centered observation opportunities, and greater autonomy in directing attention. Our design process highlighted important design decisions: the need for explicit technological modeling, structured guidance balanced with exploratory freedom, and the importance of high-quality recording.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5ffd9e689ab3b910ab9c4503198a73b033830f9c",
+   "tldr": "This design case documents the development, implementation, and refinement of a structured 360-degree video observation activity for preservice teachers learning about formative assessment practices that enhanced observation capabilities by providing comprehensive classroom views, multiple perspectives, student-centered observation opportunities, and greater autonomy in directing attention.",
+   "influential": 0,
+   "oa_pdf": "https://scholarworks.iu.edu/journals/index.php/ijdl/article/download/41423/44246"
+  }
+ ]
+}

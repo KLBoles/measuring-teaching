@@ -1,0 +1,111 @@
+{
+  "id": "sjt",
+  "name": "Situational judgment tests for teaching",
+  "short": "SJTs",
+  "kind": "measure",
+  "category": "Knowledge assessment",
+  "subject": "Content-general",
+  "grades": "Varies by test (early childhood, primary and secondary versions exist)",
+  "developer": "Many teams. Teacher-selection SJTs have been developed by Robert Klassen and colleagues (UK, with a version developed in Oman); others include Taiwan's Situational Judgment Tests for Teachers (Chao, Sung and colleagues), a classroom management SJT (Gold and Holodynski), the TRUST social-emotional competence test (Aldrup and colleagues) and an emotion regulation SJT built into a teacher education admission exam (Koschmieder and Neubauer).",
+  "summary": "A situational judgment test presents short, realistic teaching scenarios and asks the test taker to judge how effective several possible responses would be. In teacher education SJTs are used mainly to screen applicants for non-academic attributes such as empathy, resilience, emotion regulation and conscientiousness, and also to assess practical knowledge, for example strategic knowledge of classroom management or of managing relationships with students. Scenarios can be presented as text or video.",
+  "dimensions": [],
+  "format": "Written or video scenarios, each followed by a set of response options that candidates rate or rank; scores are keyed against expert or experienced-teacher judgments. Many are administered online. Test lengths vary (for example, a 22-item emotion regulation SJT with four options per item, W3083138394). Dimensions are set by each test's developers.",
+  "practice_domains": [
+    "Classroom environment & management",
+    "Relational & emotional support",
+    "Equity & participation"
+  ],
+  "tq_layer": [
+    "Knowledge for teaching",
+    "Situated perception & decision-making"
+  ],
+  "pbte_uses": [
+    "Representation (making practice visible)",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Designed for PSTs",
+  "preservice_notes": "Most teacher SJTs were built for applicants to or candidates in initial teacher education. Klassen and colleagues developed SJTs for selection into primary and secondary programs in the UK, tested them with hundreds to thousands of applicants, and found them reliable and predictive of later assessment-centre results (W2581850909, W3163349358, W2980402621). Similar selection SJTs were developed in Oman and Taiwan (W2956736190, W2950682031). Other SJTs assess candidates' practical knowledge during a program, such as strategic knowledge of classroom management (W2163568718) or social-emotional competence, validated partly with 107 pre-service teachers (W3032409938). Think-aloud studies used SJT items to examine how pre-service teachers reason through challenging scenarios (W2967136074, W3198145674).",
+  "evidence_notes": "Reported reliabilities range widely, from good internal consistency (for example α = .75 in Oman, W2956736190) to booklet reliabilities as low as .19 in Taiwan (W2950682031). One selection SJT was intended to measure six attributes but turned out to be unidimensional (W3163349358). Fairness is a live concern: in 2,808 UK applicants, ethnic-majority applicants outscored minority applicants on the overall test and on every domain, and women outscored men on emotion regulation (W3125348688); video formats removed the gender gap but not the ethnicity gap (W3012334007). Applicants could fake good on a Taiwanese SJT under instructions to do so, though not in real screening data (W4415380601). Applicant reactions are generally favourable (W1500321175).",
+  "access": "Varies/unclear",
+  "access_note": "Selection SJTs are usually proprietary to the program or research team; some development steps and sample items are published.",
+  "considerations": [
+    "SJTs measure judgment about what to do, not the ability to do it; they fit early screening or course diagnostics better than judgments of readiness to teach.",
+    "Check adverse impact by ethnicity, gender and socio-economic status in your own applicant pool before using scores for decisions (W3125348688).",
+    "Scenarios and keys need to fit the local context; tests developed in one country or phase (primary vs secondary) may not transfer (W1500321175).",
+    "Used formatively, SJT items work well as discussion prompts about reasoning and values in a methods or professional practice course (W2967136074).",
+    "Several SJTs target teachers' own attributes (emotion regulation, conscientiousness) rather than instructional practice; choose a test whose construct matches your purpose (W4387213417)."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W2581850909",
+      "why": "Proof-of-concept SJT for selection into primary teacher education"
+    },
+    {
+      "openalex": "https://openalex.org/W2980402621",
+      "why": "Three-phase development of a screening SJT for a large UK ITE program"
+    },
+    {
+      "openalex": "https://openalex.org/W3163349358",
+      "why": "Online SJT administered to 3,341 applicants; reliability, factor structure and links to assessment centre"
+    },
+    {
+      "openalex": "https://openalex.org/W3125348688",
+      "why": "Adverse impact by ethnicity, gender and SES in 2,808 applicants"
+    },
+    {
+      "openalex": "https://openalex.org/W3012334007",
+      "why": "Video versus text formats: scores, subgroup differences and applicant reactions"
+    },
+    {
+      "openalex": "https://openalex.org/W2163568718",
+      "why": "SJT of strategic knowledge of classroom management in elementary schools"
+    },
+    {
+      "openalex": "https://openalex.org/W3032409938",
+      "why": "TRUST: SJT of teachers' social-emotional competence"
+    },
+    {
+      "openalex": "https://openalex.org/W4387213417",
+      "why": "Scoping review of traits measured by teacher-selection SJTs"
+    }
+  ],
+  "pst_papers": [
+    {
+      "openalex": "https://openalex.org/W2581850909",
+      "why": "124 primary ITE candidates"
+    },
+    {
+      "openalex": "https://openalex.org/W3012334007",
+      "why": "290 prospective teachers randomly assigned to video or text SJT formats"
+    },
+    {
+      "openalex": "https://openalex.org/W2163568718",
+      "why": "Cross-validation with pre-service and in-service teachers"
+    },
+    {
+      "openalex": "https://openalex.org/W3032409938",
+      "why": "107 pre-service teachers in the validation of TRUST"
+    },
+    {
+      "openalex": "https://openalex.org/W3083138394",
+      "why": "Emotion regulation SJT used in the admission exam for teacher education"
+    },
+    {
+      "openalex": "https://openalex.org/W4225384983",
+      "why": "Intercultural judgment SJT validated with 245 pre-service teachers and education specialists"
+    },
+    {
+      "openalex": "https://openalex.org/W2967136074",
+      "why": "Think-aloud study of 12 pre-service teachers responding to SJT scenarios"
+    }
+  ],
+  "related": [
+    "profvision",
+    "pid"
+  ],
+  "verify": [
+    "Whether any teacher SJT is commercially or openly available for program use, and which UK program used the Klassen screening SJT.",
+    "Predictive validity of selection SJTs for later teaching performance (beyond assessment-centre outcomes) was not established in the harvested abstracts.",
+    "Whether teacher selection SJTs fall within the site's scope or are closer to excluded summative instruments."
+  ]
+}

@@ -1,0 +1,662 @@
+{
+ "id": "mtp",
+ "name": "MyTeachingPartner (CLASS-based video coaching)",
+ "query": "\"MyTeachingPartner\" OR \"My Teaching Partner\"",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 75,
+  "preservice": 5,
+  "preservice_math": 0
+ },
+ "by_year": {
+  "2011": 7,
+  "2015": 7,
+  "2016": 6,
+  "2014": 5,
+  "2009": 4,
+  "2010": 4,
+  "2012": 4,
+  "2017": 4,
+  "2020": 4,
+  "2021": 4,
+  "2006": 3,
+  "2008": 3,
+  "2013": 3,
+  "2019": 3,
+  "2022": 3,
+  "2025": 3,
+  "2023": 2,
+  "1996": 1,
+  "2002": 1,
+  "2004": 1,
+  "2018": 1,
+  "2024": 1,
+  "2026": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W2016489294",
+   "doi": "https://doi.org/10.1016/j.ecresq.2008.02.001",
+   "title": "Effects of web-mediated professional development resources on teacher–child interactions in pre-kindergarten classrooms",
+   "year": 2008,
+   "cited_by": 867,
+   "authors": [
+    "Robert C. Pianta",
+    "Andrew J. Mashburn",
+    "Jason Troy Downer",
+    "Bridget K. Hamre",
+    "Laura Marie Justice"
+   ],
+   "venue": "Early Childhood Research Quarterly",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3a2b6f2b12715d03faa5388a88672d7cc2a415ea",
+   "tldr": "Effects of MyTeachingPartner (MTP), a web-based system of professional development resources that include video exemplars and web-mediated consultation on specific dimensions of interactions with children for 113 teachers in a state-funded pre-k program, are described.",
+   "influential": 57,
+   "oa_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4337032/pdf/nihms177805.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2065785262",
+   "doi": "https://doi.org/10.1126/science.1207998",
+   "title": "An Interaction-Based Approach to Enhancing Secondary School Instruction and Student Achievement",
+   "year": 2011,
+   "cited_by": 796,
+   "authors": [
+    "Joseph P. Allen",
+    "Robert C. Pianta",
+    "Anne Gregory",
+    "Amori Yee Mikami",
+    "Janetta Lun"
+   ],
+   "venue": "Science",
+   "type": "article",
+   "abstract": "Improving teaching quality is widely recognized as critical to addressing deficiencies in secondary school education, yet the field has struggled to identify rigorously evaluated teacher-development approaches that can produce reliable gains in student achievement. A randomized controlled trial of My Teaching Partner-Secondary--a Web-mediated approach focused on improving teacher-student interactions in the classroom--examined the efficacy of the approach in improving teacher quality and student achievement with 78 secondary school teachers and 2237 students. The intervention produced substantial gains in measured student achievement in the year following its completion, equivalent to moving the average student from the 50th to the 59th percentile in achievement test scores. Gains appeared to be mediated by changes in teacher-student interaction qualities targeted by the intervention.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/06c108f520738f6c58cf0a2811bc5b878d4159dc",
+   "tldr": "A randomized controlled trial of My Teaching Partner–Secondary—a Web-mediated approach focused on improving teacher-student interactions in the classroom—examined the efficacy of the approach in improving teacher quality and student achievement.",
+   "influential": 39,
+   "oa_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3387786/pdf/nihms386733.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2497026836",
+   "doi": "https://doi.org/10.17105/spr45-2.171-191",
+   "title": "Closing the Racial Discipline Gap in Classrooms by Changing Teacher Practice",
+   "year": 2016,
+   "cited_by": 344,
+   "authors": [
+    "Anne Gregory",
+    "Christopher A. Hafen",
+    "Erik A. Ruzek",
+    "Amori Yee Mikami",
+    "Joseph P. Allen",
+    "Robert C. Pianta"
+   ],
+   "venue": "School Psychology Review",
+   "type": "article",
+   "abstract": "Black students are issued school discipline sanctions at rates higher than members of other racial and ethnic groups, underscoring the need for professional development that addresses this gap. In 86 secondary classrooms, a randomized controlled trial examined the effects of a 2-year teacher coaching program, My Teaching Partner Secondary (MTP-S). Results from the second year of coaching and the year after coaching was discontinued replicated previous findings from the first year of coaching-intervention teachers had no significant disparities in discipline referral between Black students and their classmates, compared to teachers in the control condition, for whom racial discipline gaps remained. Thus, MTP-S effects were replicated in the second year of coaching and maintained when coaching was withdrawn. Mediational analyses identified mechanisms for these effects; Black students had a low probability of receiving disciplinary referrals with teachers who increased skills to engage students in high-level analysis and inquiry.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9b9700d8744bc98616fa20c034d9e662c5d6c5b2",
+   "tldr": "MTP-S effects were replicated in the second year of coaching and maintained when coaching was withdrawn; Black students had a low probability of receiving disciplinary referrals with teachers who increased skills to engage students in high-level analysis and inquiry.",
+   "influential": 10,
+   "oa_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5302858/pdf/nihms847406.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2530454014",
+   "doi": "https://doi.org/10.1016/j.ecresq.2016.08.005",
+   "title": "Improving teacher-child interactions: A randomized controlled trial of Making the Most of Classroom Interactions and My Teaching Partner professional development models",
+   "year": 2016,
+   "cited_by": 271,
+   "authors": [
+    "Diane M. Early",
+    "Kelly L. Maxwell",
+    "Bentley D. Ponder",
+    "Yi Pan"
+   ],
+   "venue": "Early Childhood Research Quarterly",
+   "type": "article",
+   "abstract": "The effectiveness of two professional development interventions, each designed to strengthen teacher-child interactions in preschool classrooms, was tested using a teacher-level randomized controlled trial. Georgia’s Pre-K teachers (n = 486 in 336 schools/centers) were randomly selected from specified regions and randomly assigned to one of three conditions: 1) Making the Most of Classroom Interactions (MMCI), a cohort-model where small groups of teachers met for five days of instruction and support; 2) My Teaching Partner (MTP), in which teachers worked one-on-one with a coach using cycles of videotaped observations of teaching, review, and feedback; or 3) control. Each participating teacher received a Classroom Assessment Scoring System (CLASS; Pianta, La Paro, & Hamre, 2008) visit before and after the intervention from a trained, independent, blinded observer. Posttest scores were estimated as a linear function of condition and pretest score, using 2-level hierarchical linear models (HLMs). Findings indicated MMCI resulted in significantly higher posttest scores on Emotional Support and Instructional Support, and marginally higher posttest scores on Classroom Organization, as compared to controls. MTP resulted in significantly higher scores on Emotional Support. Findings are discussed in terms of implications for large-scale interventions to improve teacher-child interactions in early childhood programs.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9a65be6d79acf555728f124788b301aebf68e273",
+   "tldr": "The effectiveness of two professional development interventions, each designed to strengthen teacher-child interactions in preschool classrooms, was tested using a teacher-level randomized controlled trial, and indicated MMCI resulted in significantly higher post test scores on Emotional Support and Instructional Support, and marginally higher posttest scores on Classroom Organization, as compared to controls.",
+   "influential": 11,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S0885200616300758/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W1900779880",
+   "doi": "https://doi.org/10.1002/pits.21741",
+   "title": "EFFECTS OF A PROFESSIONAL DEVELOPMENT PROGRAM ON BEHAVIORAL ENGAGEMENT OF STUDENTS IN MIDDLE AND HIGH SCHOOL",
+   "year": 2013,
+   "cited_by": 244,
+   "authors": [
+    "Anne Gregory",
+    "Joseph P. Allen",
+    "Amori Yee Mikami",
+    "Christopher A. Hafen",
+    "Robert C. Pianta"
+   ],
+   "venue": "Psychology in the Schools",
+   "type": "article",
+   "abstract": "Student behavioral engagement is a key condition supporting academic achievement, yet student disengagement in middle and high schools is all too common. The current study used a randomized controlled design to test the efficacy of the My Teaching Partner-Secondary program to increase behavioral engagement. The program offers teachers personalized coaching and systematic feedback on teachers' interactions with students, based on systematic observation of videorecordings of teacher-student interactions in the classroom. The study found that intervention teachers had significantly higher increases, albeit to a modest degree, in student behavioral engagement in their classrooms after 1 year of involvement with the program compared to the teachers in the control group (explaining 4% of variance). In exploratory analyses, two dimensions of teachers' interactions with students-their focus on analysis and problem solving during instruction and their use of diverse instructional learning formats-acted as mediators of increased student engagement. The findings offer implications for new directions in teacher professional development and for understanding the classroom as a setting for adolescent development.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/77a3a504867ec1a1e7783af892ab1efd96f3f3ad",
+   "tldr": "It is found that intervention teachers had significantly higher increases, albeit to a modest degree, in student behavioral engagement in their classrooms after 1 year of involvement with the program compared to the teachers in the control group.",
+   "influential": 11,
+   "oa_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5319794/pdf/nihms847424.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2093068666",
+   "doi": "https://doi.org/10.1016/j.ecresq.2009.07.002",
+   "title": "Implementation fidelity of MyTeachingPartner literacy and language activities: Association with preschoolers’ language and literacy growth",
+   "year": 2009,
+   "cited_by": 214,
+   "authors": [
+    "Bridget K. Hamre",
+    "Laura Marie Justice",
+    "Robert C. Pianta",
+    "Carolyn R. Kilday",
+    "Beverly D. Sweeney",
+    "Jason Troy Downer",
+    "Allison Leach"
+   ],
+   "venue": "Early Childhood Research Quarterly",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/84c71d031b40cd0de8dad87c91010100a1ac2cb5",
+   "tldr": "Findings indicate that teachers reported using the curriculum fairly often and that they were observed to generally follow curricular lesson plans (adherence), and the quality of delivery, defined as the use of evidence-based teacher-child interactions for teaching literacy and language, was much lower.",
+   "influential": 9,
+   "oa_pdf": "https://europepmc.org/articles/PMC8442550"
+  },
+  {
+   "openalex": "https://openalex.org/W2500528196",
+   "doi": "https://doi.org/10.1093/acprof:oso/9780195327892.003.0002",
+   "title": "Building Capacity for Positive Youth Development in Secondary School Classrooms: Changing Teachers’ Interactions With Students",
+   "year": 2008,
+   "cited_by": 195,
+   "authors": [
+    "Robert C. Pianta",
+    "Joseph P. Allen"
+   ],
+   "venue": "Oxford University Press eBooks",
+   "type": "book-chapter",
+   "abstract": "This chapter describes how teachers' social and instructional interactions with students affect their learning and social development, and how a professional development intervention can improve the quality of these interactions. Three particularly important classroom processes are described: supportive relationships between teachers and students; supports for autonomy; and relevance to youth's everyday lives. A teacher professional-development (My Teaching Partner) that targets these classroom processes for improvement is described, as well as a well-validated measure of them (the Classroom Assessment Scoring System, or CLASS).",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b2c08ddb7f62c384c91034a755db92f00f581bd3",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2167901064",
+   "doi": "https://doi.org/10.1080/10409289.2011.607360",
+   "title": "Promoting Young Children's Social Competence through the Preschool PATHS Curriculum and MyTeachingPartner Professional Development Resources",
+   "year": 2012,
+   "cited_by": 146,
+   "authors": [
+    "Bridget K. Hamre",
+    "Robert C. Pianta",
+    "Andrew J. Mashburn",
+    "Jason Troy Downer"
+   ],
+   "venue": "Early Education and Development",
+   "type": "article",
+   "abstract": "RESEARCH FINDINGS: Children's (n = 980) social competence during prekindergarten was assessed as a function of their teachers' (n = 233) exposure to the Preschool Promoting Alternative Thinking Strategies (PATHS) curriculum and 2 levels of support through MyTeachingPartner, a Web-based approach to professional development. Children in classrooms that implemented PATHS had increased levels of teacher-reported social competence over the course of the year. There were no associations between the use of PATHS and reductions in teacher-reported social problems. The results also suggested that teachers who used the MyTeachingPartner website more often reported greater gains in children's social competence. PRACTICE OR POLICY: These findings have implications for the development and dissemination of social-emotional learning curricula and the provision of effective implementation supports for teachers. Continued work on the best ways to integrate technology into the professional development of teachers, both in service and preservice, is likely to enhance the accessibility and quality of supports for teachers.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/221fd637e43e20f29eaac24bbc127037ded095c1",
+   "tldr": "Children in classrooms that implemented PATHS had increased levels of teacher-reported social competence over the course of the year and teachers who used the MyTeachingPartner website more often reported greater gains in children's social competence.",
+   "influential": 4,
+   "oa_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8423357/pdf/nihms-1725390.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2065536151",
+   "doi": "https://doi.org/10.1080/10888691.2010.516187",
+   "title": "Consultation for Teachers and Children's Language and Literacy Development during Pre-Kindergarten",
+   "year": 2010,
+   "cited_by": 141,
+   "authors": [
+    "Andrew J. Mashburn",
+    "Jason Troy Downer",
+    "Bridget K. Hamre",
+    "Laura Marie Justice",
+    "Robert C. Pianta"
+   ],
+   "venue": "Applied Developmental Science",
+   "type": "article",
+   "abstract": "MyTeachingPartner (MTP) is a teacher professional development program designed to improve the quality of teacher-child interactions in pre-kindergarten classrooms and children's language and literacy development. The program includes language/literacy activities and two Web-based resources-video exemplars of effective interactions and individualized consultation-designed to support teachers' high quality implementation of these activities. This study examined the impacts of the MTP Web-based resources on the language and literacy development of 1,165 children during pre-kindergarten. Children whose teachers were randomly assigned to receive access to both the video exemplars and participated in consultation (MTP Consultancy n=65) made greater gains in receptive language skills during pre-kindergarten compared to children whose teachers were randomly assigned to receive access to the video exemplars only (MTP Video Library n=69). Further, among MTP Consultancy teachers, more hours of participating in the consultation process was positively associated with children's receptive language development, and more hours implementing the language/literacy activities was positively associated with children's language and literacy development. Implications for improving children's school readiness and promoting teachers' participation in professional development programs are discussed.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/37eb4a091850554ad584c6488454fdb14b493e02",
+   "tldr": "Examination of the impacts of the MTP Web-based resources on the language and literacy development of 1,165 children during pre-kindergarten found that among MTP Consultancy teachers, more hours of participating in the consultation process was positively associated with children's receptive language development, and more hours implementing the language/literacy activities was positively related to children's language and Literacy development.",
+   "influential": 6,
+   "oa_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8412437/pdf/nihms-1725401.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W1974857108",
+   "doi": "https://doi.org/10.1080/19345747.2015.1017680",
+   "title": "Enhancing Secondary School Instruction and Student Achievement: Replication and Extension of the My Teaching Partner-Secondary Intervention",
+   "year": 2015,
+   "cited_by": 132,
+   "authors": [
+    "Joseph P. Allen",
+    "Christopher A. Hafen",
+    "Anne Gregory",
+    "Amori Yee Mikami",
+    "Robert C. Pianta"
+   ],
+   "venue": "Journal of Research on Educational Effectiveness",
+   "type": "article",
+   "abstract": "My Teaching Partner-Secondary (MTP-S) is a web-mediated coaching intervention, which an initial randomized trial, primarily in middle schools, found to improve teacher-student interactions and student achievement. Given the dearth of validated teacher development interventions showing consistent effects, we sought to both replicate and extend these findings with a modified version of the program in a predominantly high school population, and in a more urban, sociodemographically diverse school district. MTP-S produced substantial gains in student achievement across 86 secondary school classrooms involving 1,194 students. Gains were robust across subject areas and equivalent to moving the average student from the 50th to the 59th percentile in achievement scores. Results suggest that MTP-S can enhance student outcomes across diverse settings and implementation modalities.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/edfcf9fca981b13ad8b4a73b846f751042066880",
+   "tldr": "My Teaching Partner-Secondary can enhance student outcomes across diverse settings and implementation modalities, and is found to improve teacher–student interactions and student achievement.",
+   "influential": 2,
+   "oa_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5323067/pdf/nihms847421.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2079296502",
+   "doi": "https://doi.org/10.1080/10409280802595425",
+   "title": "Ongoing, Web-Mediated Professional Development Focused on Teacher–Child Interactions: Early Childhood Educators' Usage Rates and Self-Reported Satisfaction",
+   "year": 2009,
+   "cited_by": 130,
+   "authors": [
+    "Jason Troy Downer",
+    "Marcia E. Kraft-Sayre",
+    "Robert C. Pianta"
+   ],
+   "venue": "Early Education and Development",
+   "type": "article",
+   "abstract": "As the pre-kindergarten teacher workforce continues to grow in the United States, the promise of early childhood education depends in large part on in-service professional development. Given mounting evidence that the quality of teacher-child interactions is a fundamental ingredient for young children's learning in classrooms, the challenge becomes how to develop and test models of teacher education that facilitate teachers' development of these instructional interaction skills. In this paper, we describe how an innovative program, MyTeachingPartner (MTP), addresses the challenge of providing an enduring, classroom-focused, and scalable professional development experience that focuses on facilitating high quality teacher-child interactions. Feasibility and usability results from two years of MTP implementation suggest high levels of teacher engagement, buy-in and satisfaction, as well as some challenges related to sustaining these levels over time. Implications for scalable implementation of interaction-focused professional development in early childhood are discussed.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6187ed7b4507ba3fffd1ed579ad254defffe5075",
+   "tldr": "This article describes how an innovative program, MyTeachingPartner (MTP), addresses the challenge of providing an enduring, classroom-focused, and scalable professional development experience that focuses on facilitating high-quality teacher–child interactions.",
+   "influential": 3,
+   "oa_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8412435/pdf/nihms609966.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4322703508",
+   "doi": "https://doi.org/10.1080/02796015.2011.12087704",
+   "title": "Effects of a Teacher Professional Development Intervention on Peer Relationships in Secondary Classrooms",
+   "year": 2011,
+   "cited_by": 129,
+   "authors": [
+    "Amori Yee Mikami",
+    "Anne Gregory",
+    "Joseph P. Allen",
+    "Robert C. Pianta",
+    "Janetta Lun"
+   ],
+   "venue": "School Psychology Review",
+   "type": "article",
+   "abstract": "We investigated the effects of My Teaching Partner-Secondary (MTP-S), a teacher professional development intervention, on students' peer relationships in middle and high school classrooms. MTP-S targets increasing teachers' positive interactions with students and sensitive instructional practices and has demonstrated improvements in students' academic achievement and motivation. The current study tested the prediction from systems theory that effects of MTP-S on students would extend beyond the academic domain-that is, the ecology of teachers' behaviors towards students should also influence the ecology of students' behaviors towards one another. Participants were 88 teachers (43 randomly assigned to MTP-S and 45 assigned to a control group that received the regular professional development offerings in their school) and 1423 students in their classrooms. Observations and student self-report of classroom peer interactions were collected at the start and at the end of the course. Results indicated that in MTP-S classrooms, students were observed to show improvement in positive peer interactions, although this pattern was not found in self-report data. However, moderation analyses suggested that for students with high disruptive behavior at the start of the course, teacher participation in MTP-S mitigated a typical decline towards poorer self-reported peer relationships. The relevance of findings for the social ecology of classrooms is discussed.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e6c7add1eecc8d64b03f1a83ca40962a4a3d8b12",
+   "tldr": "Results indicated that in MTP-S classrooms, students were observed to show improvement in positive peer interactions, although this pattern was not found in self-report data, and moderation analyses suggested that for students with high disruptive behavior at the start of the course, teacher participation in M TP-S mitigated a typical decline towards poorer self-reported peer relationships.",
+   "influential": 7,
+   "oa_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3379816/pdf/nihms382102.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W1997223653",
+   "doi": "https://doi.org/10.1080/10409280802688626",
+   "title": "Teacher Characteristics Associated With Responsiveness and Exposure to Consultation and Online Professional Development Resources",
+   "year": 2009,
+   "cited_by": 121,
+   "authors": [
+    "Jason Troy Downer",
+    "Jennifer LoCasale‐Crouch",
+    "Bridget K. Hamre",
+    "Robert C. Pianta"
+   ],
+   "venue": "Early Education and Development",
+   "type": "article",
+   "abstract": "This paper is a natural follow-up to intent-to-treat findings indicating that the MyTeachingPartner Consultancy, inclusive of on-line video resources and web-mediated consultation, improved the quality of pre-k teachers' interactions with children. This study takes a close look at implementation fidelity within the effective MTP Consultancy condition over both years of implementation, in order to learn more about the ingredients of professional development that may have contributed to the success of the intervention. Variation in teachers' responsiveness (e.g., ratings of Consultancy worth) and exposure to the intervention (e.g., number of consultation cycles completed) are examined, with particular interest in the identification of teacher factors that may serve as supports or barriers to successfully implementing consultation supports and on-line professional development resources.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4960e9d9025027ed3e874c1b07d74367758b71be",
+   "tldr": "A close look is taken at implementation fidelity within the effective MTP Consultancy condition over both years of implementation, in order to learn more about the ingredients of professional development that may have contributed to the success of the intervention.",
+   "influential": 2,
+   "oa_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4240009/pdf/nihms-609969.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2000306901",
+   "doi": "https://doi.org/10.1080/15240754.2011.613129",
+   "title": "Effects of Web-Mediated Teacher Professional Development on the Language and Literacy Skills of Children Enrolled in Prekindergarten Programs",
+   "year": 2011,
+   "cited_by": 87,
+   "authors": [
+    "Jason Troy Downer",
+    "Robert C. Pianta",
+    "Xitao Fan",
+    "Bridget K. Hamre",
+    "Andrew J. Mashburn",
+    "Laura Marie Justice"
+   ],
+   "venue": "NHSA Dialog",
+   "type": "article",
+   "abstract": "As early education grows in the United States, in-service professional development in key instructional and interaction skills is a core component of capacity-building in early childhood education. In this paper, we describe results from an evaluation of the effects of MyTeachingPartner, a web-based system of professional development, on language and literacy development during pre-kindergarten for 1338 children in 161 teachers' classrooms. High levels of support for teachers' implementation of language/literacy activities showed modest but significant effects for improving early language and literacy for children in classrooms in which English was the dominant language spoken by the students and teachers. The combination of web-based supports, including video-based consultation and web-based video teaching exemplars, was more effective at improving children's literacy and language skills than was only making available to teachers a set of instructional materials and detailed lesson guides. These results suggest the importance of targeted, practice-focused supports for teachers in designing professional development systems for effective teaching in early childhood programs.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6dcd0aa8db352453df660551ce610eb7fbe70af3",
+   "tldr": "An evaluation of the effects of MyTeachingPartner, a web-based system of professional development, on language and literacy development during pre-kindergarten for 1338 children in 161 teachers’ classrooms suggests the importance of targeted, practice-focused supports for teachers in designing professional development systems for effective teaching in early childhood programs.",
+   "influential": 1,
+   "oa_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3491358/pdf/nihms354064.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W182845791",
+   "doi": null,
+   "title": "Teaching Children Well: New Evidence-Based Approaches to Teacher Professional Development and Training",
+   "year": 2011,
+   "cited_by": 87,
+   "authors": [
+    "Robert C. Pianta"
+   ],
+   "venue": "Center for American Progress",
+   "type": "report",
+   "abstract": "There is widespread acknowledgement that the production of effective teaching and teachers is perhaps the critical component of education reform and innovation for improvement of student learning. This aim requires a serious investment of time, rigor, and evaluation to produce professional-development programs that actually work. This report illustrates features of new evidence-supported approaches to professional development that have promise for closing not only the evidence gap, but the achievement gap as well. The focus is on one web-based, scalable approach to professional development--MyTeachingPartner, or MTP--that illustrates how evidence-driven professional development can be designed and used to improve teacher effectiveness and student learning. MTP uses a standardized method of online, individualized coaching and a library of highly focused video clips showing effective teachers in action that are tightly coupled with a standardized metric for observing teacher practice in the classroom, called the Classroom Assessment Scoring System, or CLASS. This report provides background information on the broader challenges of building effective professional development for teachers, the theory of action that undergirds the CLASS-MTP system, and a description of the CLASS-MTP tools and evidence base. The report closes with a discussion of the policy and practice challenges of implementing effective systems of teacher professional development on a district or statewide level based on the evidence gleaned and lessons learned from this work. (Contains 2 figures, 1 table, and 27 endnotes.) [Preparation of this paper was supported in part by the Eunice K. Shriver National Institute for Child Health and Human Development.]",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2574585885",
+   "doi": "https://doi.org/10.1080/00405841.2016.1260402",
+   "title": "My Teaching Partner-Secondary: A Video-Based Coaching Model",
+   "year": 2017,
+   "cited_by": 84,
+   "authors": [
+    "A. Gregory",
+    "Erik A. Ruzek",
+    "Christopher A. Hafen",
+    "Amori Yee Mikami",
+    "Joseph P. Allen",
+    "Robert C. Pianta"
+   ],
+   "venue": "Theory Into Practice",
+   "type": "article",
+   "abstract": "In the My Teaching Partner (MTP) program, coaches engage teachers in six to nine coaching cycles across a school year. Guided by the program's theory, coaches help teachers reflect on the emotional, organizational, and instructional features of classrooms. MTP was originally developed for Pre-K and early elementary classrooms (MTP Pre-K), but the current paper focuses on the secondary school version of this program, MTP-Secondary (MTP-S), given the need for coaching models with middle and high school teachers. The paper presents the guiding theory of MTP-S and how it relates to key components of the coaching cycle. We then offer a brief synthesis of research demonstrating its effectiveness in raising achievement, promoting positive peer interactions, and reducing racial disparities in teachers' discipline practices. We provide ideas for future research that would help advance theory on the essential components of effective coaching programs in secondary schools.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c02a639a07e52c01714e9db627d544a0ed844cb1",
+   "tldr": "The article presents the guiding theory of MTP-S and how it relates to key components of the coaching cycle and offers a brief synthesis of research demonstrating its effectiveness in raising achievement, promoting positive peer interactions, and reducing racial disparities in teachers’ discipline practices.",
+   "influential": 1,
+   "oa_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5571870/pdf/nihms844807.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2083538474",
+   "doi": "https://doi.org/10.1016/j.ecresq.2014.06.007",
+   "title": "MyTeachingPartner-Math/Science pre-kindergarten curricula and teacher supports: Associations with children's mathematics and science learning",
+   "year": 2014,
+   "cited_by": 82,
+   "authors": [
+    "Mable B. Kinzie",
+    "Jessica Vick Whittaker",
+    "Amanda P. Williford",
+    "Jamie DeCoster",
+    "Patrick McGuire",
+    "Young-Ju Lee",
+    "Carolyn R. Kilday"
+   ],
+   "venue": "Early Childhood Research Quarterly",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d0293f1cfc06ffd62bf841c5487176f261603dae",
+   "tldr": "Examination of the impacts of the inter- vention on the development of mathematics and science skills of 444 children during pre-kindergarten found children in Plus classrooms made greater gains in geometry and measurement, compared with those in BaU class- rooms.",
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2106672237",
+   "doi": "https://doi.org/10.1177/0165025415579455",
+   "title": "Focusing on teacher–student interactions eliminates the negative impact of students’ disruptive behavior on teacher perceptions",
+   "year": 2015,
+   "cited_by": 77,
+   "authors": [
+    "Christopher A. Hafen",
+    "Erik A. Ruzek",
+    "Anne Gregory",
+    "Joseph P. Allen",
+    "Amori Yee Mikami"
+   ],
+   "venue": "International Journal of Behavioral Development",
+   "type": "article",
+   "abstract": "This study tests the impact of a randomly assigned professional development coaching intervention (MyTeachingPartner-Secondary; MTP-S) on teacher projections of their students' educational attainment. Results indicate that students who report more behavior problems in the Fall of the academic year are projected by teachers to have lower future educational attainment in the Spring of the academic year. However, analyses further indicate that participation in the MTP-S intervention moderates the association between Fall student behavior problems and teachers' Spring projections for student attainment, such that this link is not significant for students in classrooms where the teacher is participating in MTP-S. In fact, results indicate that teachers who participate in the intervention project better educational attainment for their students than teachers who are in a business-as-usual control condition, regardless of their students' behavior. Findings are discussed in terms of the role that interventions targeting classroom interactions may play in altering teachers' internal view of students, thus ultimately promoting adolescent development.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ba94140ed60029a9f2b380ff8914f53d3b060993",
+   "tldr": "Results indicate that teachers who participate in the MTP-S intervention project better educational attainment for their students than teachers who are in a business-as-usual control condition, regardless of their students’ behavior.",
+   "influential": 0,
+   "oa_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5279890/pdf/nihms836996.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3167403750",
+   "doi": "https://doi.org/10.1111/cdev.13600",
+   "title": "Coaching Teachers to Improve Students’ School Readiness Skills: Indirect Effects of Teacher–Student Interaction",
+   "year": 2021,
+   "cited_by": 76,
+   "authors": [
+    "Robert C. Pianta",
+    "Daniel William Lipscomb",
+    "Erik A. Ruzek"
+   ],
+   "venue": "Child Development",
+   "type": "article",
+   "abstract": "This study examined indirect associations of MyTeachingPartner coaching with pre-K students' (N = 1,570; 73% low income) school readiness, via improvements of teachers' (N = 393; 47% Black; 41% Head Start) classroom interactions. Data were collected across 2008-2009 and 2009-2010 in 10 urban sites across the eastern United States. The number of completed coaching cycles was examined as a predictor of teacher-student interactions, as were direct or indirect associations with students' literacy, receptive language, and working memory skills. Significant findings indicated that teachers engaged in more feedback cycles showed greater improvements in instructional interactions, in turn predicting greater increases in students' early literacy and working memory. Results confirm the theory of change for coaching and an ecological-developmental conceptualization of school readiness.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/642f54cd72b532931ece9e8cdb511e76d24be275",
+   "tldr": "This study examined indirect associations of MyTeachingPartner coaching with pre-K students' school readiness, via improvements of teachers' classroom interactions, to confirm the theory of change for coaching and an ecological-developmental conceptualization of school readiness.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1980962469",
+   "doi": "https://doi.org/10.1007/s10643-006-0142-7",
+   "title": "Use and Evaluation of Web-based Professional Development Services Across Participant Levels of Support",
+   "year": 2006,
+   "cited_by": 54,
+   "authors": [
+    "Steve Whitaker",
+    "Mable B. Kinzie",
+    "Marcia E. Kraft-Sayre",
+    "Andrew J. Mashburn",
+    "Robert C. Pianta"
+   ],
+   "venue": "Early Childhood Education Journal",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/baac7039a51ccc627f27b7cbb02038e1e1f52b9d",
+   "tldr": "Key data sources are compared, including web navigation logs and teacher survey responses, to describe the relationship between teachers’ perceptions of support, their specific project interactions, and the level of service they receive.",
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3005183378",
+   "doi": "https://doi.org/10.1016/j.jsp.2019.12.002",
+   "title": "Randomized trial testing the integration of the Good Behavior Game and MyTeachingPartner™: The moderating role of distress among new teachers on student outcomes",
+   "year": 2020,
+   "cited_by": 52,
+   "authors": [
+    "Patrick H. Tolan",
+    "Lauren Molloy Elreda",
+    "Catherine P. Bradshaw",
+    "Jason Troy Downer",
+    "Nicholas S. Ialongo"
+   ],
+   "venue": "Journal of School Psychology",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a300f1a0ebd9d17757d66c76b30e6928680261b7",
+   "tldr": "Findings from a randomized trial of a teacher training program that combined two evidence-based programs to determine their impact on novice teachers and their students highlight effects during a critical window of training and coaching for early career teachers and the need to consider teacher and classroom contextual factors that may moderate professional development efforts.",
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4206308833",
+   "doi": "https://doi.org/10.1016/j.jsp.2021.12.003",
+   "title": "Indirect effects of coaching on pre-K students' engagement and literacy skill as a function of improved teacher–student interaction",
+   "year": 2022,
+   "cited_by": 51,
+   "authors": [
+    "Robert C. Pianta",
+    "Daniel William Lipscomb",
+    "Erik A. Ruzek"
+   ],
+   "venue": "Journal of School Psychology",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f1c7b869c75ce0785110c6ce9d120886e9ee8d10",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/am/pii/S002244052100087X"
+  },
+  {
+   "openalex": "https://openalex.org/W1999524351",
+   "doi": "https://doi.org/10.1080/10627197.2011.638884",
+   "title": "Occasions and the Reliability of Classroom Observations: Alternative Conceptualizations and Methods of Analysis",
+   "year": 2011,
+   "cited_by": 51,
+   "authors": [
+    "Joseph P. Meyer",
+    "Anne Henry Cash",
+    "Andrew J. Mashburn"
+   ],
+   "venue": "Educational Assessment",
+   "type": "article",
+   "abstract": "Student–teacher interactions are dynamic relationships that change and evolve over the course of a school year. Measuring classroom quality through observations that focus on these interactions presents challenges when observations are conducted throughout the school year. Variability in observed scores could reflect true changes in the quality of student–teacher interaction or simply reflect measurement error. Classroom observation protocols should be designed to minimize measurement error while allowing measureable changes in the construct of interest. Treating occasions as fixed multivariate outcomes allows true changes to be separated from random measurement error. These outcomes may also be summarized through trend score composites to reflect different types of growth over the school year. We demonstrate the use of multivariate generalizability theory to estimate reliability for trend score composites, and we compare the results to traditional methods of analysis. Reliability estimates computed for average, linear, quadratic, and cubic trend scores from 118 classrooms participating in the MyTeachingPartner study indicate that universe scores account for between 57% and 88% of observed score variance.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e945382fd6abc9657b67fe8fcd029433071ca75e",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2136751817",
+   "doi": null,
+   "title": "Innovative Web-Based Professional Development for Teachers of At-Risk Preschool Children",
+   "year": 2006,
+   "cited_by": 50,
+   "authors": [
+    "Mable B. Kinzie",
+    "Stephen D. Whitaker",
+    "Kathy Neesen",
+    "Michael F. Kelley",
+    "Michael Matera",
+    "Robert C. Pianta"
+   ],
+   "venue": "Educational Technology & Society",
+   "type": "article",
+   "abstract": "Research suggests the importance of professional development for teachers of at-risk children, and while educational technologies can be harnessed to help support teaching practice in innovative ways, such programs are often limited in scale. My Teaching Partner (MTP) was designed to deliver a targeted program of professional development for teaching quality, integrated with early childhood curricula, to large numbers of teachers. It has been used by 235 teachers of at-risk preschool children across the commonwealth of Virginia. MTP links curricula with layers of web-based support, including an on-line consultant--a teaching expert who regularly observes, de-briefs, and extends teachers ’ educational practice. The research-based curricula support the needs of at-risk Pre-K students in language, literacy, and social relationships; numerous video clips demonstrate effective teaching practice. In this paper, we describe the user-centered design process used and the support services and curricula delivered. The dynamic nature of the website is emphasized, including development practices which enable non-developers to easily contribute and maintain website contents. We discuss the strengths and weaknesses of this approach, and describe the field trial now underway, which includes examination of child outcomes, teaching quality, and teacher reflectivity. Evaluation data from the project are also summarized.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3010558800",
+   "doi": "https://doi.org/10.1080/19345747.2019.1710884",
+   "title": "Impacts of an Early Childhood Mathematics and Science Intervention on Teaching Practices and Child Outcomes",
+   "year": 2020,
+   "cited_by": 49,
+   "authors": [
+    "Jessica Vick Whittaker",
+    "Mable B. Kinzie",
+    "Virginia E. Vitiello",
+    "Jamie DeCoster",
+    "Christina Mulcahy",
+    "Emily A. Barton"
+   ],
+   "venue": "Journal of Research on Educational Effectiveness",
+   "type": "article",
+   "abstract": "This randomized controlled trial examined effects of the MyTeachingPartner-Math/Science intervention on the quality and quantity of teachers’ mathematics and science instruction, and children’s mathematics and science outcomes in 140 pre-kindergarten classrooms. Teachers participated in the intervention for two years with consecutive cohorts of children. Results from Year 1 are considered experimental, however due to high levels of attrition, results from Year 2 are considered quasi-experimental. Across both years, intervention teachers exhibited higher quality and quantity of instruction. In Year 1, there were no significant effects of the intervention on children’s outcomes. In Year 2, children in intervention classrooms made greater gains in teachers’ ratings of mathematics and science skills and performed better on a spring assessment of science skills. These results have implications for designing and evaluating professional development aimed at supporting children’s mathematics and science knowledge and skills.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/85ad0ce1900f5fe4e575ce7e7574a1a7abdf09b0",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2516641485",
+   "doi": "https://doi.org/10.21890/ijres.43179",
+   "title": "Pre-school Teachers’ Opinions about Professional Development Applications and Teaching Partnership",
+   "year": 2016,
+   "cited_by": 4,
+   "authors": [
+    "Tülin Güler Yıldız",
+    "Hatice Gözde Ertürk Kara"
+   ],
+   "venue": "International Journal of Research in Education and Science",
+   "type": "article",
+   "abstract": "The purpose of the current study is to determine pre-school teachers’ opinions about the current applications to promote their professional development and level of readiness to Teaching Partnership system to be constructed through the adaptation of My Teaching Partner-MTP implemented in America to Turkey. My Teaching Partner was planned to promote teachers’ professional development and to enhance the quality of their instruction. The study group of the current research employing a qualitative research method is comprised of 8 pre-school teachers working in a city of Central Anatolia. The participants were administered a structured interview form developed by the researchers. The data collected through the interview form aiming to elicit the teachers’ opinions about the current applications were organized and interpreted within the themes of teacher education, graduated university and evaluation. The data collected to elicit the participants’ opinions about teaching partnership were analyzed on the basis of positive and negative perceptions. It was concluded that the teachers experience many problems during the existing professional development applications and cannot obtain the desired benefits from these applications. Three of the participants were found to be both positively viewing teaching partnership and willing to participate in the construction of such a system.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2ef158e0ed96b10aafb15365996b816ea78e4714",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.21890/ijres.43179"
+  },
+  {
+   "openalex": "https://openalex.org/W111042261",
+   "doi": null,
+   "title": "Lessons on Literacy: An Experience in Co-Teaching",
+   "year": 2004,
+   "cited_by": 0,
+   "authors": [
+    "Jacqueline Palka",
+    "Mercedes S. Tichenor"
+   ],
+   "venue": "Academic exchange quarterly",
+   "type": "article",
+   "abstract": "Many elementary classrooms are moving toward a co-teaching model. This paper, through a series of questions and responses, examines one elementary teacher's experiences in a co-taught classroom. Specifics about the organization and evolution of the co-teaching experience are shared. The interviewed teacher reflects upon how this experience shaped, and continues to shape, her thinking about literacy instruction. Recommendations to enhance literacy in co-taught classes are shared. Introduction Two teachers working together in one classroom is becoming a popular option in many school districts around the country (Welch, Brownell, and Sheridan (1999). This approach, often referred to as co-teaching, is defined as two or more professionals delivering substantive instruction to a diverse or blended group of students in a single physical space (Cook & Friend, 1995, p. 2). Cook and Friend (1996) contend that coteaching increases students' instructional options, improves programs, reduces stigmas for special needs students, and provides for more professional collaboration. Recently, this teaching approach, which emphasizes shared responsibility, has been routinely utilized by a special education and a regular education teacher (Ripley, 1997); however, it can also be an effective model for two general education teachers. This paper examines one elementary teacher's experience in a co-taught classroom and explores how this experience shaped, and continues to shape, her thinking about literacy instruction. We share this experience through a series of questions and responses. What was your first experience with co-teaching? My first experience with co-teaching began quite by accident. My pre-service education had not really prepared me to handle a regular classroom but I always assumed that I would be the sole teacher, not sharing my classroom with another professional. I had been hired to teach in a local school district. On the first day of teacher inservice, my principal explained that she had an influx of new students and that available classroom space did not match her needs. There would be 100 third grade students, four third grade teachers, but only two third grade classrooms. She explained how she planned to put two teachers and 50 students together in each of the two third grade classrooms. She said that we would be team teaching. My first response was, What is team teaching? Her answer was a simple, You will just teach together. I was too naive to be scared. ",
+   "groups": [
+    "top_preservice"
+   ]
+  }
+ ]
+}

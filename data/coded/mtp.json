@@ -1,0 +1,84 @@
+{
+  "id": "mtp",
+  "name": "MyTeachingPartner (CLASS-based video coaching)",
+  "short": "MTP",
+  "kind": "measure",
+  "category": "Practical measure / formative tool",
+  "subject": "Content-general",
+  "grades": "Pre-K (MTP) and secondary (MTP-Secondary); a math/science pre-K version also exists",
+  "developer": "Robert Pianta, Bridget Hamre, Jason Downer and colleagues at the University of Virginia; MTP-Secondary with Joseph Allen, Anne Gregory, Amori Mikami and colleagues",
+  "summary": "MyTeachingPartner is a coaching program that uses the CLASS observation framework to improve teacher–student interactions. Teachers record their lessons, a coach selects clips and gives feedback and prompts tied to CLASS dimensions, and teachers also have a library of video exemplars of effective interactions. It is included here because it shows CLASS used formatively: the observation measure supplies the language and targets for coaching, and CLASS scores are used to track change.",
+  "dimensions": [
+    "Emotional Support",
+    "Classroom Organization",
+    "Instructional Support"
+  ],
+  "format": "Six to nine web-mediated coaching cycles across a school year (W2574585885). In each cycle the teacher video-records a lesson, the coach reviews it and selects clips with prompts, the teacher responds, and the two meet to discuss and plan. Coaches are trained in CLASS. Outcomes are usually measured with CLASS ratings by independent observers.",
+  "practice_domains": [
+    "Relational & emotional support",
+    "Classroom environment & management",
+    "Student sense-making & agency",
+    "Formative assessment & feedback"
+  ],
+  "tq_layer": [
+    "Classroom interactions & climate",
+    "Enacted instructional practice"
+  ],
+  "pbte_uses": [
+    "Feedback & coaching",
+    "Representation (making practice visible)",
+    "Field observation (practicum/student teaching)"
+  ],
+  "preservice_status": "Little PST evidence found",
+  "preservice_notes": "None of the harvested MTP studies involve pre-service teachers; all are with practising pre-K or secondary teachers. A trial that combined MTP with the Good Behavior Game focused on new teachers and found effects that depended on teacher distress (W3005183378, TLDR only). One abstract notes that web-based approaches like MTP could also serve preservice teacher development (W2167901064). For teacher educators, the transferable idea is the coaching cycle: candidates record their teaching in placement, and a supervisor gives clip-based feedback organized by the CLASS dimensions.",
+  "evidence_notes": "Randomized trials of MTP-Secondary found gains in student achievement equivalent to moving the average student from the 50th to the 59th percentile, mediated by changes in teacher–student interactions, and a replication in a more diverse, mainly high school district found similar gains (W2065785262, W1974857108). MTP-S also eliminated racial disparities in discipline referrals and modestly increased student engagement (W2497026836, W1900779880). In pre-K, MTP consultation improved teacher–child interactions and children's receptive language, with more coaching cycles linked to larger improvements (W2016489294, W2065536151, W3167403750). In a large Georgia trial, MTP improved Emotional Support but not the other CLASS domains (W2530454014).",
+  "access": "Licensed or certification required",
+  "access_note": "MTP coaching is delivered by coaches trained through the developers; CLASS observer certification is separate.",
+  "considerations": [
+    "The program assumes coaches who are trained and reliable on CLASS; supervisors would need that training to adapt it for placements.",
+    "Video-recording in placement classrooms requires school and family consent.",
+    "Effects in the trials came from repeated cycles over a year; a single feedback session is unlikely to have the same effect (W3167403750).",
+    "There is no pre-service evidence in the harvest; treat use with candidates as an adaptation that needs evaluation.",
+    "MTP builds on general interaction quality; mathematics-specific feedback needs another lens."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W2016489294",
+      "why": "First pre-K trial of MTP's web-mediated video consultation (TLDR only)"
+    },
+    {
+      "openalex": "https://openalex.org/W2065785262",
+      "why": "Randomized trial of MTP-Secondary: student achievement gains mediated by interactions"
+    },
+    {
+      "openalex": "https://openalex.org/W1974857108",
+      "why": "Replication and extension of MTP-S in a diverse high school district"
+    },
+    {
+      "openalex": "https://openalex.org/W2574585885",
+      "why": "Description of the MTP-S coaching cycle and synthesis of its research"
+    },
+    {
+      "openalex": "https://openalex.org/W2497026836",
+      "why": "MTP-S and racial disparities in discipline referrals"
+    },
+    {
+      "openalex": "https://openalex.org/W2530454014",
+      "why": "Large pre-K trial comparing MTP with a group workshop model, with CLASS outcomes"
+    },
+    {
+      "openalex": "https://openalex.org/W3167403750",
+      "why": "Number of coaching cycles linked to interaction quality and pre-K outcomes"
+    }
+  ],
+  "pst_papers": [],
+  "related": [
+    "class",
+    "mixedreality"
+  ],
+  "verify": [
+    "Whether MTP has been adapted for student teaching or other pre-service settings (none found in the harvest).",
+    "Current availability, cost and coach-training requirements for MTP and MTP-Secondary.",
+    "Details of the new-teacher trial combining MTP with the Good Behavior Game (W3005183378 has only a TLDR)."
+  ]
+}

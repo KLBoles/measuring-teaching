@@ -1,0 +1,114 @@
+{
+  "id": "clinsim",
+  "name": "Clinical simulations with standardized individuals",
+  "short": "Clinical simulations",
+  "kind": "measure",
+  "category": "Approximation of practice / performance task",
+  "subject": "Content-general",
+  "grades": "K–12",
+  "developer": "Adapted from medical education's standardized patients; Benjamin Dotger and colleagues at Syracuse University developed the model for teacher education (the 'simulated interaction model'). Later work includes Walker (parent–teacher conferences), Levin and Frei-Landau (Israel), De Coninck and colleagues (Belgium) and the Teacher Moments digital platform (MIT).",
+  "summary": "In a clinical simulation a teacher candidate has a one-on-one conversation with a trained actor who plays a parent, student, colleague or community member in a scripted but responsive way. The best-known uses are simulated parent–teacher conferences on problems such as academic progress, behavior, a concern about curriculum or signs of abuse. The encounters are recorded and debriefed, and some programs score them as an assessment. Digital versions run the scenarios online or as text or audio prompts.",
+  "dimensions": [],
+  "format": "A candidate reads a brief, then holds a live (in person or online) conversation of a few minutes with a trained standardized individual; the conversation is video-recorded and followed by reflection and a debrief. Programs often run several cases across a course. Scoring tools are project-specific, such as a behavior-based counseling competence instrument (W2315658584) or a video-based parent–teacher communication measure (W3194901636).",
+  "practice_domains": [
+    "Relational & emotional support",
+    "Equity & participation",
+    "Formative assessment & feedback"
+  ],
+  "tq_layer": [
+    "Enacted instructional practice",
+    "Situated perception & decision-making"
+  ],
+  "pbte_uses": [
+    "Approximation (scoring rehearsals/simulations)",
+    "Representation (making practice visible)",
+    "Feedback & coaching",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Designed for PSTs",
+  "preservice_notes": "Clinical simulations in teacher education were designed for candidates, who rarely get to practise conversations with families during placements (W2103502925, W2588629281). Dotger's book provides training procedures and materials for twelve simulations (W4417037445), and the model has been used in five preparation programs (W2109082669). PST studies cover parent–teacher conferences about student progress and partnering with families (W2799813680, W2797114236), a concern about teaching evolution (W2093264965), a mother showing signs of abuse (W2563630920), a refugee mother (W3005002046) and a colleague using deficit language about multilingual learners (W4411185381). Discipline-specific uses include music, mathematics and literature teacher education (W2588629281, W1996371474, W4377194504).",
+  "evidence_notes": "Assessment evidence is limited but growing. A German study validated a behavior-based instrument using counseling talks with standardized parents in 51 prospective teachers and found the simulations worked as both assessment and intervention (W2315658584). A Belgian pre/post study of 276 student teachers found that online and face-to-face simulations improved parent–teacher communication competence on a video-based measure and on self-efficacy (W3194901636). Khasnabis and colleagues used a simulated conference as a pre-assessment of interns' partnering practices (W2797114236). Much of the rest of the literature is qualitative or relies on participants' perceptions (W4319789337, W4407134766, W4411365259), and stress during simulations is noted (W4411365259).",
+  "access": "Varies/unclear",
+  "access_note": "Dotger's published book includes case materials and actor-training procedures; programs must recruit and train actors. Teacher Moments is open source (W4238825887).",
+  "considerations": [
+    "Budget for recruiting and training actors; authenticity depends on how well standardized individuals are prepared (W2103502925, W4287377269).",
+    "Decide what you will score before running the simulation; most published cases are pedagogical, and only a few studies report a validated scoring tool (W2315658584, W3194901636).",
+    "Simulations are a good place for situations candidates rarely meet in placements, such as family conferences, concerns about curriculum or student welfare (W2563630920).",
+    "Record and debrief; video review supports reflection but can add stress (W4411365259).",
+    "Online versions appear to produce similar gains to face-to-face ones in the studies harvested (W3194901636, W4304163431)."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W4417037445",
+      "why": "Dotger's book: background, actor training and materials for twelve clinical simulations"
+    },
+    {
+      "openalex": "https://openalex.org/W1988292906",
+      "why": "Origins of the simulated interaction model in a partnership with a medical school (TLDR only)"
+    },
+    {
+      "openalex": "https://openalex.org/W2109082669",
+      "why": "Clinical simulations as a core pedagogy across five preparation programs"
+    },
+    {
+      "openalex": "https://openalex.org/W2315658584",
+      "why": "Validation of a behavior-based counseling competence assessment using standardized parents"
+    },
+    {
+      "openalex": "https://openalex.org/W3194901636",
+      "why": "Pre/post study of online and face-to-face simulations on parent–teacher communication competence"
+    },
+    {
+      "openalex": "https://openalex.org/W2797114236",
+      "why": "Simulated parent–teacher conference used as a pre-assessment of partnering practices"
+    },
+    {
+      "openalex": "https://openalex.org/W4238825887",
+      "why": "Teacher Moments: an open-source digital clinical simulation platform"
+    }
+  ],
+  "pst_papers": [
+    {
+      "openalex": "https://openalex.org/W2315658584",
+      "why": "51 prospective teachers assessed and trained with simulated counseling talks"
+    },
+    {
+      "openalex": "https://openalex.org/W3194901636",
+      "why": "276 student teachers in online or face-to-face simulations"
+    },
+    {
+      "openalex": "https://openalex.org/W2797114236",
+      "why": "Interns' partnering practices in a simulated parent–teacher conference"
+    },
+    {
+      "openalex": "https://openalex.org/W2040077308",
+      "why": "Preservice teachers' emotional responses across six simulated parent conferences"
+    },
+    {
+      "openalex": "https://openalex.org/W2093264965",
+      "why": "Preservice science teachers with standardized parents questioning evolution"
+    },
+    {
+      "openalex": "https://openalex.org/W3005002046",
+      "why": "Pre-service teachers' encounters with an actor playing a refugee mother"
+    },
+    {
+      "openalex": "https://openalex.org/W4411185381",
+      "why": "Teacher candidates responding to a colleague's deficit talk about multilingual learners"
+    },
+    {
+      "openalex": "https://openalex.org/W1996371474",
+      "why": "Prospective mathematics teachers working with a standardized student (TLDR only)"
+    }
+  ],
+  "related": [
+    "mixedreality",
+    "spt",
+    "rehearsal"
+  ],
+  "verify": [
+    "Typical length of a simulated encounter and the number of cases per course are not given in the harvested abstracts.",
+    "Whether published scoring rubrics exist for Dotger's simulation cases.",
+    "The harvest also returned many nursing and medical 'clinical simulation' papers, which were excluded; only teacher-education papers are cited here."
+  ]
+}

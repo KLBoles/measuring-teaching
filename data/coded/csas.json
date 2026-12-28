@@ -1,0 +1,60 @@
+{
+  "id": "csas",
+  "name": "Classroom Strategies Assessment System",
+  "short": "CSAS",
+  "kind": "measure",
+  "category": "Observation protocol",
+  "subject": "Content-general",
+  "grades": "K–8 (most studies in elementary schools)",
+  "developer": "Linda A. Reddy, Christopher M. Dudek and colleagues (Reddy & Dudek, 2014)",
+  "summary": "CSAS is a multi-rater, multi-method assessment of how often and how well teachers use research-based instructional and behavior management strategies. It has an Observer Form and a Teacher (self-rating) Form. It reports discrepancy scores, the gap between the recommended and the observed frequency of each strategy, so that results point directly to practices to change. It was designed as a formative assessment and is the data source for the Classroom Strategies Coaching model.",
+  "dimensions": [
+    "Instructional strategies",
+    "Behavior management strategies"
+  ],
+  "format": "An observer (a researcher, coach or school administrator) watches a lesson, for example for 30 minutes, then rates the frequency and quality of specific strategies; the Observer Form has nine subscales in one study. Teachers can complete a parallel self-rating form. Scores are reported as discrepancy scores. Repeated observations are used to monitor change during coaching.",
+  "practice_domains": [
+    "Classroom environment & management",
+    "Formative assessment & feedback",
+    "Explanation & representation of content"
+  ],
+  "tq_layer": [
+    "Enacted instructional practice",
+    "Classroom interactions & climate"
+  ],
+  "pbte_uses": [
+    "Decomposition (naming components of practice)",
+    "Field observation (practicum/student teaching)",
+    "Feedback & coaching",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Little PST evidence found",
+  "preservice_notes": "The harvest contains no studies of CSAS with pre-service teachers. The nearest is a study of 17 first-year teachers observed weekly with CSAS, which linked their day-to-day well-being to their use of evidence-based strategies (W4388639455). Its design as a coaching tool, with goals set from discrepancy scores and progress monitored over repeated observations, matches what supervisors do in placements (W2804637877, W3008692035), but that use with candidates is untested here.",
+  "evidence_notes": "CSAS scores predicted classwide student engagement (W2833296325) and gains in reading and mathematics in high-poverty K–8 schools (W2902638016, W3014394747), and discrepancy scores related to student growth on state tests (W2964126756). The Greek translation showed strong internal consistency and adequate test–retest and interobserver reliability (W3131588241). Teacher self-ratings correlated only weakly with administrator ratings and seemed to measure different constructs (W4288535382, W2890117257). Alongside FFT it captured both similar and different aspects of practice (W2907153396).",
+  "access": "Varies/unclear",
+  "access_note": "Developed and studied by one research group; how to obtain forms and observer training is not stated in the harvested abstracts.",
+  "considerations": [
+    "Discrepancy scores name specific strategies to use more often, which suits short coaching cycles with candidates (W2804637877).",
+    "In a randomized trial, coaching with CSAS feedback improved behavior management more clearly than instruction (W2797492311); a later trial found gains in both (W3163842347).",
+    "Do not rely on self-ratings alone: teacher and observer forms agree only weakly (W4288535382).",
+    "Change is gradual and varies by teacher, and more frequent observations give more precise estimates of growth (W3008692035).",
+    "It focuses on generic instructional and behavioral strategies, not on the quality of subject content or student thinking."
+  ],
+  "key_papers": [
+    {"openalex": "https://openalex.org/W2833296325", "why": "Convergent validity with observed student academic engagement"},
+    {"openalex": "https://openalex.org/W2902638016", "why": "Predictive validity: CSAS scores and reading and mathematics gains"},
+    {"openalex": "https://openalex.org/W2797492311", "why": "Randomized trial of coaching supported by CSAS formative assessment"},
+    {"openalex": "https://openalex.org/W3163842347", "why": "Randomized trial of the Classroom Strategies Coaching model (TLDR only)"},
+    {"openalex": "https://openalex.org/W2804637877", "why": "Describes the coaching model and how CSAS data drive goals"},
+    {"openalex": "https://openalex.org/W4288535382", "why": "Agreement between teacher self-ratings and administrator observations"},
+    {"openalex": "https://openalex.org/W3008692035", "why": "Precision of change estimates across observation schedules"},
+    {"openalex": "https://openalex.org/W3131588241", "why": "Greek translation: internal consistency, test–retest and interobserver reliability"}
+  ],
+  "pst_papers": [],
+  "related": ["fft", "class", "team", "practical"],
+  "verify": [
+    "Names of the Observer Form subscales and how many items each form has.",
+    "Developer affiliation (believed to be Rutgers University) and how forms and training are obtained.",
+    "Grade range the forms are normed for."
+  ]
+}

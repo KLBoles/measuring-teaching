@@ -1,0 +1,921 @@
+{
+ "id": "sjt",
+ "name": "Situational judgment tests for teaching",
+ "query": "(\"situational judgment test\" OR \"situational judgement test\" OR \"situational judgment tests\" OR \"situational judgement tests\") AND (teacher OR teachers OR teaching)",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 162,
+  "preservice": 55,
+  "preservice_math": 4
+ },
+ "by_year": {
+  "2026": 38,
+  "2025": 19,
+  "2024": 17,
+  "2021": 14,
+  "2019": 11,
+  "2020": 11,
+  "2022": 11,
+  "2023": 10,
+  "2016": 5,
+  "2017": 5,
+  "2013": 4,
+  "2018": 4,
+  "2014": 3,
+  "2015": 3,
+  "2010": 2,
+  "2012": 2,
+  "2001": 1,
+  "2008": 1,
+  "2011": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W2057193432",
+   "doi": "https://doi.org/10.7326/0003-4819-135-3-200108070-00022",
+   "title": "“Let Me See If I Have This Right …”: Words That Help Build Empathy",
+   "year": 2001,
+   "cited_by": 393,
+   "authors": [
+    "John L. Coulehan",
+    "Frederic W. Platt",
+    "Barry Egener",
+    "Richard M. Frankel",
+    "Chen‐Tan Lin",
+    "Beth A. Lown",
+    "William H. Salazar"
+   ],
+   "venue": "Annals of Internal Medicine",
+   "type": "book-review",
+   "abstract": "Medical Writings7 August 2001\"Let Me See If I Have This Right …\": Words That Help Build EmpathyJohn L. Coulehan, MD, Frederic W. Platt, MD, Barry Egener, MD, Richard Frankel, PhD, Chen-Tan Lin, MD, Beth Lown, MD, and William H. Salazar, MDJohn L. Coulehan, MDDr. Coulehan: State University of New York at Stony Brook; Stony Brook, NY 11794-8036Dr. Platt: University of Colorado Health Sciences Center; Denver, CO 80222Dr. Egener: American Academy on Physician and Patient; Portland, OR 97210Dr. Frankel: Highland Hospital; Rochester, NY 14620Dr. Lin: University of Colorado Health Sciences Center; Denver, CO 80222Dr. Lown: Mount Auburn Hospital; Cambridge, MA 02238Dr. Salazar: Medical College of Georgia; Augusta, GA 30902, Frederic W. Platt, MDDr. Coulehan: State University of New York at Stony Brook; Stony Brook, NY 11794-8036Dr. Platt: University of Colorado Health Sciences Center; Denver, CO 80222Dr. Egener: American Academy on Physician and Patient; Portland, OR 97210Dr. Frankel: Highland Hospital; Rochester, NY 14620Dr. Lin: University of Colorado Health Sciences Center; Denver, CO 80222Dr. Lown: Mount Auburn Hospital; Cambridge, MA 02238Dr. Salazar: Medical College of Georgia; Augusta, GA 30902, Barry Egener, MDDr. Coulehan: State University of New York at Stony Brook; Stony Brook, NY 11794-8036Dr. Platt: University of Colorado Health Sciences Center; Denver, CO 80222Dr. Egener: American Academy on Physician and Patient; Portland, OR 97210Dr. Frankel: Highland Hospital; Rochester, NY 14620Dr. Lin: University of Colorado Health Sciences Center; Denver, CO 80222Dr. Lown: Mount Auburn Hospital; Cambridge, MA 02238Dr. Salazar: Medical College of Georgia; Augusta, GA 30902, Richard Frankel, PhDDr. Coulehan: State University of New York at Stony Brook; Stony Brook, NY 11794-8036Dr. Platt: University of Colorado Health Sciences Center; Denver, CO 80222Dr. Egener: American Academy on Physician and Patient; Portland, OR 97210Dr. Frankel: Highland Hospital; Rochester, NY 14620Dr. Lin: University of Colorado Health Sciences Center; Denver, CO 80222Dr. Lown: Mount Auburn Hospital; Cambridge, MA 02238Dr. Salazar: Medical College of Georgia; Augusta, GA 30902, Chen-Tan Lin, MDDr. Coulehan: State University of New York at Stony Brook; Stony Brook, NY 11794-8036Dr. Platt: University of Colorado Health Sciences Center; Denver, CO 80222Dr. Egener: American Academy on Physician and Patient; Portland, OR 97210Dr. Frankel: Highland Hospital; Rochester, NY 14620Dr. Lin: Universi",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7a726c7533e91510283df2536e4b7fdfbf3cdb33",
+   "tldr": "Empathy is the ability to understand the patient's situation, perspective, and feelings and to communicate that understanding to the patient and the effective use of empathy promotes diagnostic accuracy, therapeutic adherence, and patient satisfaction, while remaining time-efficient.",
+   "influential": 8,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3032409938",
+   "doi": "https://doi.org/10.3389/fpsyg.2020.00892",
+   "title": "Measuring Teachers’ Social-Emotional Competence: Development and Validation of a Situational Judgment Test",
+   "year": 2020,
+   "cited_by": 295,
+   "authors": [
+    "Karen Aldrup",
+    "Bastian Carstensen",
+    "Michaela M. Köller",
+    "Uta Klusmann"
+   ],
+   "venue": "Frontiers in Psychology",
+   "type": "article",
+   "abstract": "Teachers' social-emotional competence is considered important in order to master the social and emotional challenges inherent in their profession and to build positive teacher-student relationships. In turn, this is key to both teachers' occupational well-being and positive student development. Nonetheless, an instrument assessing the profession-specific knowledge and skills that teachers need to master the social and emotional demands in the classroom is still lacking. Therefore, we developed the Test of Regulation in and Understanding of Social Situations in Teaching (TRUST), which is a theory-based situational judgment test measuring teachers' knowledge about strategies for emotion regulation and relationship management in emotionally and socially challenging situations with students. Results from three studies (N = 166 in-service teachers, N = 73 in-service teachers, N = 107 pre-service teachers) showed satisfactory internal consistency for both the emotion regulation and relationship management subtests. Furthermore, confirmatory factor analyses supported the differentiation between the two facets of social-emotional competence. Regarding convergent validity, results from Study 3 revealed a positive association between the profession-specific TRUST and pre-service teachers' general emotional intelligence. Furthermore, small to moderate correlations with the Big Five personality traits provided evidence for the discriminant validity of TRUST. In Studies 1 and 2, we found evidence for a correlation with external criteria, that is, teachers with higher test scores reported providing more emotional support for students and having better teacher-student relationships. For teachers' occupational well-being, we found a link with symptoms of depersonalization and job satisfaction, but none for emotional exhaustion. We will discuss the use of TRUST in research, for the evaluation of interventions, in teacher education, and professional development and will illustrate ideas for enhancing the tool.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1975b97cdae98968a64d8bd65b5cea65ea24d9cc",
+   "tldr": "The Test of Regulation in and Understanding of Social Situations in Teaching (TRUST), which is a theory-based situational judgment test measuring teachers’ knowledge about strategies for emotion regulation and relationship management in emotionally and socially challenging situations with students, is developed.",
+   "influential": 14,
+   "oa_pdf": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00892/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2144039996",
+   "doi": "https://doi.org/10.3102/0002831212443077",
+   "title": "The Role of Knowledge and Skills for Managing Emotions in Adaptation to School: Social Behavior and Misconduct in the Classroom",
+   "year": 2012,
+   "cited_by": 133,
+   "authors": [
+    "Paulo Nuno Lopes",
+    "José Miguel Mestre Navas",
+    "Rocío Guil Bozal",
+    "Janet Pickard Kremenitzer",
+    "Peter Salovey"
+   ],
+   "venue": "American Educational Research Journal",
+   "type": "article",
+   "abstract": "Students’ ability to evaluate emotionally challenging situations and identify effective strategies for managing emotions in themselves and others was negatively related to poor classroom social behavior across three studies. These studies, involving 463 students from two Spanish high schools and one American university, examined indicators of adaptation to school based on teacher ratings and official school records. Relationships between the ability to manage emotions, measured with a situational judgment test, and indicators of social adaptation to school remained significant or marginally significant after controlling for demographic factors, personality traits, and indicators of cognitive ability. These findings suggest that emotion regulation knowledge and skills that can be taught explain important aspects of socio-emotional adaptation to school over and above other relevant constructs.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/aa5c876ada4a06c8d155d9de34aba60b6363c4b3",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2980402621",
+   "doi": "https://doi.org/10.1016/j.tate.2019.102949",
+   "title": "Can we improve how we screen applicants for initial teacher education?",
+   "year": 2019,
+   "cited_by": 103,
+   "authors": [
+    "Robert M. Klassen",
+    "Lisa E. Kim",
+    "Jade V. Rushby",
+    "Lisa Bardach"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "Identifying the best possible candidates for initial teacher education (ITE) programs is one of the first steps in building a strong teacher workforce. We report three phases of development and testing of a contextualized teaching-focused situational judgment test (SJT) designed to screen applicants at a large and competitive ITE program in the U.K. Results showed that the SJT was a reliable and predictive tool that enhanced existing screening methods. We suggest that using state-of-the art methods to help make admissions decisions could improve the reliability, validity, and fairness of selection into ITE.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/49616fc84c35b81bde0347111a9c1605ea16e05c",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S0742051X18322030/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2589690694",
+   "doi": "https://doi.org/10.1097/acm.0000000000001591",
+   "title": "Beyond Selection: The Use of Situational Judgement Tests in the Teaching and Assessment of Professionalism",
+   "year": 2017,
+   "cited_by": 63,
+   "authors": [
+    "Barbara D. Goss",
+    "Anna Ryan",
+    "Joshua M. Waring",
+    "Terry S. Judd",
+    "Neville G. Chiavaroli",
+    "Richard Charles O’Brien",
+    "Stephen Trumble",
+    "Geoff McColl"
+   ],
+   "venue": "Academic Medicine",
+   "type": "article",
+   "abstract": "PROBLEM: Professionalism is a critical attribute of medical graduates. Its measurement is challenging. The authors sought to assess final-year medical students' knowledge of appropriate professional behavior across a broad range of workplace situations. APPROACH: Situational judgement tests (SJTs) are used widely in applicant selection to assess judgement or decision making in work-related settings as well as attributes such as empathy, integrity, and resilience. In 2014, the authors developed three 40-item SJTs with scenarios relevant to interns (first-year junior doctors) and delivered the tests to final-year medical students to assess aspects of professionalism. As preparation, students discussed SJT-style scenarios; after the tests they completed an evaluation. The authors applied the Angoff method for the standard-setting process, delivered electronic individualized feedback reports to students post test, and provided remediation for students failing to meet the cut score. OUTCOMES: Evaluation revealed that the tests positively affected students' learning and that students accepted them as an assessment tool. Validity and reliability were acceptable. Implementation costs were initially high but will be recouped over time. NEXT STEPS: Recent improvements include changes to pass requirements, question revision based on reliability testing, and provision of detailed item-level feedback. Work is currently under way to expand the item bank and to introduce tests earlier in the course. Future research will explore correlation of SJT performance with other measures of professionalism and focus on the impact of SJTs on professionalism and interns' ability to deal with challenging workplace situations.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b65638bad25b5186b64eba61b95aadd26bb1899e",
+   "tldr": "Evaluated SJTs revealed that the tests positively affected students' learning and that students accepted them as an assessment tool, and correlation of SJT performance with other measures of professionalism was explored.",
+   "influential": 5,
+   "oa_pdf": "https://links.lww.com/ACADMED/A429"
+  },
+  {
+   "openalex": "https://openalex.org/W2163568718",
+   "doi": "https://doi.org/10.1080/10627197.2015.1062087",
+   "title": "Development and Construct Validation of a Situational Judgment Test of Strategic Knowledge of Classroom Management in Elementary Schools",
+   "year": 2015,
+   "cited_by": 62,
+   "authors": [
+    "Bernadette Gold",
+    "Manfred Holodynski"
+   ],
+   "venue": "Educational Assessment",
+   "type": "article",
+   "abstract": "The current study describes the development and construct validation of a situational judgment test for assessing the strategic knowledge of classroom management in elementary schools. Classroom scenarios and accompanying courses of action were constructed, of which 17 experts confirmed the content validity. A pilot study and a cross-validation with preservice teachers and inservice teachers revealed the assumed factor structure and sensitivity of the test to differences in expertise. The results indicate that the situational judgment test for assessing strategic knowledge of classroom management in elementary schools is a valid assessment tool for investigating the acquisition and promotion of classroom management knowledge during teacher education.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/28dd17aa79a25dcd02ffdef0fdffbd89143a6996",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3012334007",
+   "doi": "https://doi.org/10.1080/1359432x.2020.1736619",
+   "title": "Using video- and text-based situational judgement tests for teacher selection: a quasi-experiment exploring the relations between test format, subgroup differences, and applicant reactions",
+   "year": 2020,
+   "cited_by": 61,
+   "authors": [
+    "Lisa Bardach",
+    "Jade V. Rushby",
+    "Lisa E. Kim",
+    "Robert M. Klassen"
+   ],
+   "venue": "European Journal of Work and Organizational Psychology",
+   "type": "article",
+   "abstract": "The present study examines whether video-based situational judgement test (SJT) formats provide benefits over “traditional” text-based SJTs. Focusing on three SJT conditions – two video-based conditions (with and without text), and a text-based condition – we investigated mean differences in applicant reactions and SJT scores, subgroup differences (ethnicity and gender), and relations between SJT scores and applicant reactions. Using a quasi-experimental design, 290 prospective teachers (56.6% female) were randomly assigned to one of the three SJT conditions. SJT scores did not significantly differ between conditions, but both video-based formats were perceived as more engaging than the text-based format. Results from a multigroup path model indicated that there were statistically significant gender effects for the text-based condition (females outperforming males), but not for the two video-based conditions. However, ethnicity effects (members from majority groups outperforming members from minority groups) occurred in all conditions. Differentiated patterns of relations were found between applicant reactions and SJT performance, with engagement statistically significantly predicting SJT performance in the video without text condition. Implications for future research and teacher selection practice are discussed.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/11ca45091ae4e871fc3314c7b22cf1faa0087876",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/1359432X.2020.1736619?needAccess=true"
+  },
+  {
+   "openalex": "https://openalex.org/W4405193605",
+   "doi": "https://doi.org/10.1177/01492063241288545",
+   "title": "An Integrative, Systematic Review of the Situational Judgment Test Literature",
+   "year": 2024,
+   "cited_by": 57,
+   "authors": [
+    "Sven Kepes",
+    "Sheila K. Keener",
+    "Filip Lievens",
+    "Michael A. McDaniel"
+   ],
+   "venue": "Journal of Management",
+   "type": "review",
+   "abstract": "Situational judgment tests (SJTs) are popular assessment approaches that present scenarios describing situations that one may experience in a job. Due to its long history and cross-disciplinary nature, today’s SJT literature is quite fragmented. In this integrative review, we start by systematically taking stock and synthesizing the SJT literature from the different scientific disciplines via bibliometric techniques on 524 unique documents. We identify six literature clusters (i.e., SJTs in the medical sciences, SJTs in personnel selection, methodological issues and SJTs for specific constructs, SJTs to assess emotional intelligence and related constructs, technological advances in SJTs, SJTs for teacher assessment and development) that correspond to academic disciplines and research streams within them. We also identify current trends in SJT research by examining the clusters formed by a recent subset of the SJT literature. We then build on the bibliometric analysis by categorizing the identified themes in an organizing framework with two fundamental dimensions: the main purpose of a study (i.e., conceptual understanding, prediction, other [e.g., understanding mean group differences, applicant reactions]) and its research focus (i.e., SJTs holistically, content, and design and methods). Finally, on the basis of this framework, we provide recommendations to encourage greater knowledge sharing between scientific disciplines. In addition, we outline an agenda for future research in terms of four broad directions: SJT theory, SJT constructs, SJT design and methods, and SJT application domains.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/fc5eccb3e87cb489d6f180bd883e1c4b2a04d3f0",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://ink.library.smu.edu.sg/lkcsb_research/7699"
+  },
+  {
+   "openalex": "https://openalex.org/W2581850909",
+   "doi": "https://doi.org/10.21449/ijate.275772",
+   "title": "Developing a Proof-of-Concept Selection Test for Entry into Primary Teacher Education Programs",
+   "year": 2016,
+   "cited_by": 57,
+   "authors": [
+    "Robert M. Klassen",
+    "Tracy L. Durksen",
+    "Lisa E. Kim",
+    "Fiona Patterson",
+    "Emma Rowett",
+    "Jane Warwick",
+    "Paul Warwick",
+    "Mary Anne Wolpert"
+   ],
+   "venue": "International Journal of Assessment Tools in Education",
+   "type": "article",
+   "abstract": "The purpose of this article is to report on the development of a proof-of-concept situational judgment test (SJT) to assist in the selection of candidates for primary teacher education (ITE) programs. Nine development steps involving practising teachers, teacher educators, and applicants to ITE programs were carried out to establish target attributes and to develop content for the test. The results from administering the test to 124 primary ITE candidates showed a near-normal distribution, high levels of reliability, and significant positive correlations with a range of concurrently administered interview scores. We conclude with a description of the necessary next steps needed to implement evidence-supported teacher education selection processes in a range of international settings.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a7ede2fc3b095d995c5a439554c81e68b2a8483d",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://dergipark.org.tr/en/download/article-file/256970"
+  },
+  {
+   "openalex": "https://openalex.org/W2018673991",
+   "doi": "https://doi.org/10.1002/j.2333-8504.2008.tb02136.x",
+   "title": "DEVELOPMENT AND VALIDITY EVIDENCE SUPPORTING A TEAMWORK AND COLLABORATION ASSESSMENT FOR HIGH SCHOOL STUDENTS",
+   "year": 2008,
+   "cited_by": 56,
+   "authors": [
+    "Xiaohua Zhuang",
+    "Carolyn MacCann",
+    "Lijuan Wang",
+    "Lydia Y. Liu",
+    "Richard D. Roberts"
+   ],
+   "venue": "ETS Research Report Series",
+   "type": "article",
+   "abstract": "Various policy papers and research studies assert that teamwork is one of the most important skills for students to learn if they are to become meaningful contributors to the 21st century workforce. However, outside of organizational psychology and adult populations, few reliable assessments of this construct exist, with suitable validity evidence scant or nonexistent. To redress this imbalance, teamwork assessments for high school students were developed using multiple methods: self‐report ratings, situational judgment testing, and teacher reports. Exploratory factor, confirmatory factor, and latent class analyses were used to determine the structure of the scales. Measures showed reasonable reliability and promising validity evidence, relating to each other and to academic achievement, while remaining relatively independent from personality. The advantages and disadvantages of each methodology and the potential applications for identification and intervention, selection, and evaluation of training programs are discussed. This report also serves as an archival document for the teamwork and collaboration assessments that have been developed at ETS for high school students.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3ac895f260700d0d132cb2d5646b3b685a3e4712",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3083138394",
+   "doi": "https://doi.org/10.1016/j.paid.2020.110363",
+   "title": "Measuring emotion regulation for preservice teacher selection: A theory-driven development of a situational judgment test",
+   "year": 2020,
+   "cited_by": 51,
+   "authors": [
+    "Corinna Koschmieder",
+    "Aljoscha C. Neubauer"
+   ],
+   "venue": "Personality and Individual Differences",
+   "type": "article",
+   "abstract": "Competencies to manage one's own and others' emotions are highly relevant in teacher education but to assess them in the context of a selection personality questionnaires are subject to faking. Situational judgment tests (SJTs) are considered to be less biased by faking, therefore we developed a novel SJT for emotion regulation that is implemented in the admission exam for teacher education. Often SJT development is criticized to be too a theoretical; therefore, we aimed at a theory-driven SJT of interpersonal vs. intrapersonal emotion regulation in pedagogical situations. We used a mixed approach of inductive and deductive item construction to improve test quality (item homogeneity and measurement fairness). The final test comprises 22 items with four response alternatives, each expressing one of four emotion regulation strategies. In two studies, we examined psychometric quality, fairness and validity of the test and relations with cognitive ability and personality. Results support a psychometrically sound and gender-fair measurement according to the 1PL Rasch model. Correlations with tests for emotion regulation, openness, agreeableness and the dark triad were observed. Interpersonal emotion regulation predicted higher altruistic professional motives, whereas intrapersonal emotion regulation predicted higher teacher self-efficacy. Both are (negative) predictors of the intention to quit teacher education.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8e8c283d46973e581abbf3cea83572e354c09d08",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S0191886920305547/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W1500321175",
+   "doi": "https://doi.org/10.4471/ijep.2014.07",
+   "title": "Applicant Reactions to a Situational Judgment Test used for Selection into Initial Teacher Training",
+   "year": 2014,
+   "cited_by": 49,
+   "authors": [
+    "Robert M. Klassen",
+    "Tracy L. Durksen",
+    "Emma Rowett",
+    "Fiona Patterson"
+   ],
+   "venue": "International Journal of Educational Psychology",
+   "type": "article",
+   "abstract": "We considered applicants’ perceptions of the use of a pilot situational judgment test (SJT) designed for selection into primary and secondary teacher training programs in the UK. Quantitative and qualitative data were collected from 304 applicants (73% female) to two postgraduate (PGCE) training programs in the 2013-2014 application cycle. Participants were asked to provide feedback on the content of the SJTs and on the appropriateness of the tests for selection into teacher training. Results from the rating scales showed that most of the applicants (76.7%) found the content and format of the pilot selection tool favourable. Results from open-ended questions suggested that applicants were aware of issues of procedural justice and fairness in selection for teacher training, with a recommendation that separate selection tests should be created for primary and secondary applicants.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a0643ba40c19db8dc3bbe9fee0a0a11f2b191ab0",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://hipatiapress.com/hpjournals/index.php/ijep/article/download/1093/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2771495189",
+   "doi": "https://doi.org/10.1007/s13384-017-0248-5",
+   "title": "The development of a situational judgement test of personal attributes for quality teaching in rural and remote Australia",
+   "year": 2017,
+   "cited_by": 43,
+   "authors": [
+    "Tracy L. Durksen",
+    "Robert M. Klassen"
+   ],
+   "venue": "The Australian Educational Researcher",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ceca0adff32430d1979579526a1d3ba5cf3aa8af",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1029481874",
+   "doi": "https://doi.org/10.1016/j.ijintrel.2015.07.002",
+   "title": "Addressing and assessing critical thinking in intercultural contexts: Investigating the distance learning outcomes of military leaders",
+   "year": 2015,
+   "cited_by": 38,
+   "authors": [
+    "John W. Miller",
+    "Jennifer S. Tucker"
+   ],
+   "venue": "International Journal of Intercultural Relations",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/57b93c911a6d57a3808f374a0213d54e3cd35cbe",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2805469182",
+   "doi": "https://doi.org/10.1186/s12909-018-1208-0",
+   "title": "Validity evidence for the Hamburg multiple mini-interview",
+   "year": 2018,
+   "cited_by": 37,
+   "authors": [
+    "Mirjana Knorr",
+    "Anja Schwibbe",
+    "Maren Ehrhardt",
+    "Janina Lackamp",
+    "Stefan Zimmermann",
+    "Wolfgang Hampe"
+   ],
+   "venue": "BMC Medical Education",
+   "type": "article",
+   "abstract": "BACKGROUND: Multiple mini-interviews (MMI) become increasingly popular for the selection of medical students. In this work, we examine the validity evidence for the Hamburg MMI. METHODS: We conducted three follow-up studies for the 2014 cohort of applicants to medical school over the course of two years. We calculated Spearman's rank correlation (ρ) between MMI results and (1) emotional intelligence measured by the Trait Emotional Intelligence Questionnaire (TEIQue-SF) and the Situational Test of Emotion Management (STEM), (2) supervisors' and practice team members' evaluations of psychosocial competencies and suitability for the medical profession after a one-week 1:1 teaching in a general practice (GP) and (3) objective structured clinical examination (OSCE) scores. RESULTS: There were no significant correlations between MMI results and the TEIQue-SF (ρ = .07, p > .05) or the STEM (ρ = .05, p > .05). MMI results could significantly predict GP evaluations of psychosocial competencies (ρ = .32, p < .05) and suitability for the medical profession (ρ = .42, p < .01) as well as OSCE scores (ρ = .23, p < .05). The MMI remained a significant predictor of these outcomes in a robust regression model including gender and age as control variables. CONCLUSIONS: Our findings suggest that MMIs can measure competencies that are relevant in a practical context. However, these competencies do not seem to be related to emotional intelligence as measured by self-report or situational judgement test.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/dbb42712dca6e9fe449b932eea7fead2a00fd5dd",
+   "tldr": "The findings suggest that MMIs can measure competencies that are relevant in a practical context, however, these competencies do not seem to be related to emotional intelligence as measured by self-report or situational judgement test.",
+   "influential": 0,
+   "oa_pdf": "https://bmcmededuc.biomedcentral.com/track/pdf/10.1186/s12909-018-1208-0"
+  },
+  {
+   "openalex": "https://openalex.org/W3125348688",
+   "doi": "https://doi.org/10.1111/bjep.12405",
+   "title": "The selection gap in teacher education: Adverse effects of ethnicity, gender, and socio‐economic status on situational judgement test performance",
+   "year": 2021,
+   "cited_by": 33,
+   "authors": [
+    "Lisa Bardach",
+    "Jade V. Rushby",
+    "Robert M. Klassen"
+   ],
+   "venue": "British Journal of Educational Psychology",
+   "type": "article",
+   "abstract": "BACKGROUND: Situational judgement tests (SJTs) measure non-cognitive attributes and have recently drawn attention as a selection method for initial teacher education programmes. To date, very little is known about adverse impact in teacher selection SJT performance. AIMS: This study aimed to shed light on adverse effects of gender, ethnicity, and socio-economic status (SES) on SJT scores, by exploring both main effects and interactions, and considering both overall SJT performance and separate SJT domain scores (mindset, emotion regulation, and conscientiousness). SAMPLE: A total of 2,808 prospective teachers from the United Kingdom completed the SJTs as part of the initial stage of selection into a teacher education programme. METHODS: In addition to SJT scores, the variables gender (female vs. male), ethnicity (majority group vs. minority group), and home SES background (higher SES status vs. lower SES status) were used in the analyses. Regression models and moderated regression models were employed. RESULTS AND CONCLUSIONS: Results from the regression models revealed that gender effects (females scoring higher than males) were restricted to emotion regulation, while ethnicity effects (ethnic majority group members scoring higher than ethnic minority group members) emerged for SJT overall scores and all three domains. Moderated regression modelling results furthermore showed significant interactions (gender and ethnicity) for SJT overall scores and two domains. Considering the importance of reducing subgroup differences in selection test scores to ensure equal access to teacher education, this study's findings are a critical contribution. The partially differentiated results for overall vs. domain-specific scores point towards the promise of applying a domain-level perspective in research on teacher selection SJTs.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a449bce92b7b3630b76d512fe24d425e5977f4ee",
+   "tldr": "Results from the regression models revealed that gender effects were restricted to emotion regulation, while ethnicity effects emerged for SJT overall scores and all three domains, and partially differentiated results for overall vs. domain-specific scores point towards the promise of applying a domain-level perspective in research on teacher selection SJTs.",
+   "influential": 2,
+   "oa_pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/bjep.12405"
+  },
+  {
+   "openalex": "https://openalex.org/W4387213417",
+   "doi": "https://doi.org/10.3389/fpsyg.2023.1217321",
+   "title": "Broad vs. narrow traits: a scoping review of measuring personality traits in teacher selection using the situational judgment test",
+   "year": 2023,
+   "cited_by": 32,
+   "authors": [
+    "Azad Iqram Nadmilail",
+    "Mohd Effendi Ewan Mohd Matore",
+    "Siti Mistima Maat",
+    "Lynn Sheridan"
+   ],
+   "venue": "Frontiers in Psychology",
+   "type": "review",
+   "abstract": "Situational Judgment Tests (SJTs) have gained popularity and are commonly used as a measurement technique in a variety of professions, particularly those that include hiring, promoting, and professional development. In various educational sectors around the world, SJTs are being utilized as a measure by which to choose individuals who possess the requisite non-academic attributes for the profession. The objective of this review is to identify and analyze the traits that are measured in teacher selection using SJTs, in terms of both broad and narrow traits. This review uses a scoping review approach comprising five stages which are: identifying the research question, identifying relevant studies, selecting the studies, charting the data and reporting the results. Seven empirical research studies on teacher selection using SJTs were identified in which broad and narrow traits are used differently in selection. In the studies, a broad trait-conscientiousness-and seven narrow traits-organization and planning; empathy and communication; adaptability and resilience; mindset; emotional regulation; professional ethics; and enthusiasm and motivation-were recognized. Analysis revealed, in line with other prior studies, that the traits discovered tended to be used as the foundation for teacher selection criteria. The use of broad and narrow traits as the basis for teacher selection criteria has implications for the selection of the \"best\" teacher candidates because both broad and narrow traits generally do not accurately measure the precise characteristics needed. Future studies should focus on measuring more precise characteristics without overlap between the targeted characteristics, in light of the conclusions from this review.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2514a66971a185ead929271a559674e25c595232",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.frontiersin.org/articles/10.3389/fpsyg.2023.1217321/pdf?isPublishedV2=False"
+  },
+  {
+   "openalex": "https://openalex.org/W2436679907",
+   "doi": "https://doi.org/10.1016/j.pec.2016.06.006",
+   "title": "Development and validation of a computer-based situational judgement test to assess medical students’ communication skills in the field of shared decision making",
+   "year": 2016,
+   "cited_by": 30,
+   "authors": [
+    "Claudia Kiessling",
+    "Johannes Bauer",
+    "Martin Gartmeier",
+    "Peter Iblher",
+    "Gudrun Karsten",
+    "Jan Kiesewetter",
+    "Grit E. Moeller",
+    "Anne B. Wiesbeck",
+    "Michaela Zupanic",
+    "Martin Rudolf Fischer"
+   ],
+   "venue": "Patient Education and Counseling",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/95564f10556865a75cf2b789510d7556e83a44c6",
+   "tldr": "The CBT was reliable enough to test for group differences and was encourage teachers who particularly work with large student numbers to consider CBT as a feasible assessment method for cognitive aspects of communication skills.",
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1860181226",
+   "doi": "https://doi.org/10.1007/s10671-015-9184-1",
+   "title": "Cultivating teacher thinking: ideas and practice",
+   "year": 2015,
+   "cited_by": 30,
+   "authors": [
+    "Jia-Li Huang"
+   ],
+   "venue": "Educational Research for Policy and Practice",
+   "type": "article",
+   "abstract": "This paper aims to develop, through a literature analysis, a portrait of the functioning and practice of teacher thinking at government and university levels. Teacher thinking is defined as habits and strategies or the habit of thinking used to collect information, analyze, understand institution, reflect, solve problems, inform decisions, initiate action, and accumulate practical wisdom. Teachers develop the habit of accumulating practical wisdom to make good decisions for student learning. To cultivate thinking skills, governments can enact teacher professional standards and teacher education curricula. Field experience at the university level should also be designed to involve multiple teaching strategies and a coherent and consistent learning experience in different educational courses, which will help foster thinking habits to accumulate practical wisdom. Portfolio assessment, performance-based assessment, and teacher situational judgment tests can be used to assess teacher candidates’ thinking and cognition regarding teaching and learning.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e01b8ec0804434e52a7ccf948de42c0606343083",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10671-015-9184-1.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3107530448",
+   "doi": "https://doi.org/10.3205/zma001350",
+   "title": "How can communicative competence instruction in medical studies be improved through digitalization?",
+   "year": 2020,
+   "cited_by": 27,
+   "authors": [
+    "Kristina Schick",
+    "Sabine Reiser",
+    "Katharina Mosene",
+    "Laura Schacht",
+    "Laura Janssen",
+    "Eva Thomm",
+    "Andreas Dinkel",
+    "Andreas Fleischmann",
+    "Pascal Oliver Berberat",
+    "Johannes Bauer",
+    "Martin Gartmeier"
+   ],
+   "venue": "GMS journal for medical education",
+   "type": "article",
+   "abstract": "The teaching of communicative competence plays an increasingly important role in medical education. In addition to traditional teaching formats, such as role-plays with simulated patients, technology-based approaches become more important in medical education. Teaching materials are increasingly augmented by videos of simulated doctor-patient conversations. This combination allows the content of teaching materials to be demonstrated with video or for videos to create a basis for reflection activities. In addition, conversation videos can illustrate different qualities of clinical communication and serve as illustrative material for describing particular issues in more detail. In addition to teaching clinical communicative competence, the assessment of this competence also plays an important role in medical educational research. So far, this has mainly been conducted through direct observation using checklists or rating scales. Relatively little is known about the assessment of communicative competence using standardized online-based tests. Situational Judgement Tests (SJTs) offer a promising approach in this respect. The BMBF-funded (BMBF = Bundesministerium für Bildung und Forschung - Federal Ministry of Education and Research) joint project voLeA (Entwicklung videobasierter Lehr- und Assessmentmodule zur Gesprächskompetenz im Medizinstudium = Development of video-based teaching and assessment modules for communicative competence in medical studies) addresses these two issues. Specifically, the project is engaged in developing e-learning modules to promote communicative competence and an assessment of this competence using an SJT. The present paper focuses on the benefits of technology-based learning and assessment units for clinical communicative competence in medical studies, using the voLeA project as an example.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3840e16be421b7e9ba366dad5163f360084a4af7",
+   "tldr": "The present paper focuses on the benefits of technology-based learning and assessment units for clinical communicative competence in medical studies, using the voLeA project as an example.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2956736190",
+   "doi": "https://doi.org/10.1080/21683603.2019.1630042",
+   "title": "Developing a situational judgement test for admission into initial teacher education in Oman: An exploratory study",
+   "year": 2019,
+   "cited_by": 27,
+   "authors": [
+    "Waleed Al Hashmi",
+    "Robert M. Klassen"
+   ],
+   "venue": "International Journal of School & Educational Psychology",
+   "type": "article",
+   "abstract": "In Oman, applicants are selected for initial teacher education programs (ITEPs) based mainly on their academic achievements. Applicants’ non-cognitive attributes (NCAs) (e.g., resilience and motivation) receive less attention. Situational judgment tests (SJTs) are a type of simulation test that are used in the candidate selection process for different professions. We aim to (a) develop an SJT for selecting ITEP applicants in Oman, (b) explore its psychometric properties, and (c) explore applicants’ reactions to the test. There were four study phases. Phase 1 used a multi-step design to explore the NCAs’ underlying teacher effectiveness. Phase 2 used these NCAs to develop an SJT with working teachers (N = 116). The developed SJT was initially piloted in Phase 3 with new ITEP candidates (N = 171) and was then piloted with other criterion measures in Phase 4 (N = 142). Results demonstrated good SJT internal consistency (α = .75). SJT scores correlated significantly with scores on two facets of the Big Five personality measure (i.e., conscientiousness and agreeableness). Additionally, SJT scores were positively correlated with participants’ GPA, but not with their interview scores. Participants’ reactions to the SJT were positive. With further research, SJTs could prove helpful for selecting teachers in Oman.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a0d0dd37e466301e12ea154d488bc916ec2f02c7",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://etheses.whiterose.ac.uk/24212/1/Waleed%20Al%20Hashmi%27s%20Thesis%20-FINAL.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2950682031",
+   "doi": "https://doi.org/10.1080/1359866x.2019.1633621",
+   "title": "Construction of the situational judgment tests for teachers",
+   "year": 2019,
+   "cited_by": 27,
+   "authors": [
+    "Tzu-Yang Chao",
+    "Yao‐Ting Sung",
+    "Jia-Li Huang"
+   ],
+   "venue": "Asia-Pacific Journal of Teacher Education",
+   "type": "article",
+   "abstract": "Situational Judgment Tests for Teachers (SJTTs) were developed as an alternative to the existing evaluation programs for selecting student teachers. A Situational Judgment Test for Middle-school Teachers (SJTMT), a Situational Judgment Test for Primary-school Teachers (SJTPT), and a Situational Judgment Test for Early-childhood Teachers (SJTET) have been developed by 30, 20, and 10 senior teachers, respectively. We recruited a total of 5,039 Taiwanese university students as participants, to evaluate the reliability and validity of these SJTTs. The reliability coefficients of the booklets in the SJTMT, SJTPT and SJTET fell between .19 and .74. In regards to validity, a Rasch analysis revealed that most of the SJTTs’ items fit the uni-dimensional Rasch model. Additionally, students who enrolled in teacher education programs have significantly higher scores on the SJTTs than those who did not attend these programs, providing known-group validity. An online SJTTs system was also set up to serve all the universities in Taiwan. This study discusses the construction and the practical application of SJTTs for the selection of student teachers.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7676bf0fd15942ca9b783a94f44e6f210d8110c9",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3020122851",
+   "doi": "https://doi.org/10.1080/1034912x.2020.1755425",
+   "title": "An Assessment of General and Special Education Teachers’ and Students’ Interpersonal Competences and Its Relationship to Burnout",
+   "year": 2020,
+   "cited_by": 24,
+   "authors": [
+    "Kyriaki Pavlidou",
+    "Anastasia Alevriadou"
+   ],
+   "venue": "International Journal of Disability, Development and Education",
+   "type": "article",
+   "abstract": "The purpose of this research was to measure teachers and students interpersonal competences in situations that a teacher may face at school and which require interpersonal interaction with students, parents or other teachers. In addition, the mediating role of interpersonal competences was examined in the relationship between teachers’ interpersonal style and burnout. In order to measure interpersonal competences, a test (Teachers’ Interpersonal Competency Test) was constructed according to the standards of Situational Judgement Tests (SJTs). The sample consisted of 269 Greek General and Special Education teachers and 117 students from General and Special Education Departments. Participants completed the Teachers’ Interpersonal Competency Test, the Questionnaire on Teacher Interaction and the Maslach Burnout Inventory. According to the results of the statistical analysis, interpersonal competences were mainly differentiated between teachers who worked at different levels of education. Differences in interpersonal competences also occurred between teachers and students, as well as between first- and third-year students. Interpersonal competences have been shown to play a protective mediating role between interpersonal style and burnout. The present research contributes to the study of teachers’ interpersonal competences and their importance to the wellbeing of teachers and students as well, through the development of supportive interpersonal styles.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b3ff3ece8841e43b6f2469c8a7a7173e7c875e81",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3213423733",
+   "doi": "https://doi.org/10.5688/ajpe8761",
+   "title": "Use of Situational Judgment Tests to Teach Empathy, Assertiveness, Communication, and Ethics",
+   "year": 2021,
+   "cited_by": 19,
+   "authors": [
+    "Kathryn J. Smith",
+    "Stephen B Neely",
+    "Vincent C. Dennis",
+    "Misty M. Miller",
+    "Melissa S. Medina"
+   ],
+   "venue": "American Journal of Pharmaceutical Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8b2087382c7c358ed3ad00fe2400d0a356a0fbc4",
+   "tldr": "Situational judgment tests were useful for teaching empathy, assertiveness, interprofessional communication, and ethics in pharmacy students and future research should focus on predictive validity of SJTs for these content areas.",
+   "influential": 0,
+   "oa_pdf": "https://www.ajpe.org/content/ajpe/early/2021/11/09/ajpe8761.full.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3128909312",
+   "doi": "https://doi.org/10.1109/eitt50754.2020.00019",
+   "title": "Development and Application of Information Literacy Assessment Tool for Primary and Secondary School Teachers",
+   "year": 2020,
+   "cited_by": 19,
+   "authors": [
+    "Chi Zhou",
+    "Huan Wang",
+    "Xingfang Liang",
+    "Min Chen"
+   ],
+   "venue": "International Conference of Educational Innovation through Technology (EITT)",
+   "type": "conference-paper",
+   "abstract": "The level of teachers' information literacy is not only an important force to promote teacher professional development, but also an important factor to affect the integration and innovation of information and communication technology (ICT) in education. Using scientific and reasonable assessment tools to carry out evaluation is an important part of promoting teachers' information literacy. Therefore, this study used the situational judgment test and the Delphi method to design the initial test paper, and then developed the assessment tool after several rounds of iterative revision, so as to provide support for the information literacy evaluation of primary and secondary school teachers. The assessment tool included five dimensions (i.e. information awareness, information knowledge, information application, information ethics and security, and professional development) with a total of 38 questions. This study introduced the development process, assessment items and scoring rules of the assessment tool, and verified the effectiveness of the tool in terms of difficulty, discrimination, reliability and validity. In addition, the assessment tool was used to evaluate the information literacy of primary and secondary school teachers in X city in China, and the results could clearly reveal the development status quo of teachers' information literacy in this city.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6dbee3f8444a294eee140c53a79df502bcb63af9",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2967136074",
+   "doi": "https://doi.org/10.1080/13664530.2019.1640281",
+   "title": "Understanding the reasoning of pre-service teachers: a think-aloud study using contextualised teaching scenarios",
+   "year": 2019,
+   "cited_by": 15,
+   "authors": [
+    "Lynn Sheridan",
+    "Tracy L. Durksen",
+    "Sharon Tindall‐Ford"
+   ],
+   "venue": "Teacher Development",
+   "type": "article",
+   "abstract": "This qualitative study sought to understand the reasoning of pre-service teachers through think-aloud interviews with teacher education students at the beginning of their postgraduate degree (six elementary and six secondary). Interviews focused on contextualised and challenging teaching scenarios with a range of response options previously confirmed through the use of situational judgement test (SJT) methodology. The authors’ three-step analysis revealed seven concepts that highlighted the motivations and beliefs underlying the reasoning of pre-service teachers. Practical implications include professional development around decision-making during teacher education programs. Future research will explore the use of SJTs in developing key non-academic attributes for effective teaching.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/cee9ec49cb414b03c4061ea598b3cfd2dbac92b5",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3198145674",
+   "doi": "https://doi.org/10.1080/03055698.2021.1973377",
+   "title": "Pre-service Science and Mathematics teachers’ reasoning: a think-aloud study",
+   "year": 2021,
+   "cited_by": 6,
+   "authors": [
+    "Tracy L. Durksen",
+    "Lynn Sheridan",
+    "Sharon Tindall‐Ford"
+   ],
+   "venue": "Educational Studies",
+   "type": "article",
+   "abstract": "Teacher education programmes struggle to attract, develop, and retain potential teachers in Science and Mathematics. The development of both academic and non-academic attributes (e.g. adaptability, empathy) during a programme can influence not only retention but the profession-readiness of graduates. This is especially important in underserved schools where high attrition rates are more likely with Science and Mathematics teachers in their first few years of teaching. Yet most programmes lack intentional opportunities for non-academic development. Using a qualitative case study approach with an established think-aloud protocol, nine pre-service teachers (Science or Mathematics) were presented with situational judgment test items. A three-step analytical strategy revealed participants’ reasoning with a range of motivational beliefs and values. Results point to four broad reasoning profiles (solution, consequence, student, and value-focused). By exploring the implicit and explicit beliefs and values that contribute to prospective teachers’ reasoning processes, we offer implications for professional development and future research.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2d896feff23d3f9a5145426ab432b7b35bafbcee",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W7217021711",
+   "doi": null,
+   "title": "The Potential of Situational Judgment Test for Pre-service Teacher Selection",
+   "year": 2022,
+   "cited_by": 4,
+   "authors": [
+    "Azad Iqram Nadmilail",
+    "Mohd Effendi Ewan Mohd Matore",
+    "Siti Mistima Maat"
+   ],
+   "venue": "Mathematical Statistician and Engineering Applications",
+   "type": "article",
+   "abstract": "Situational Judgment Tests (SJTs) are a psychological measurement instrument that promotes ideas and knowledge to enable decision making among stakeholders and measure decisions based on test candidates’ responses, specifically in pre-service fields. The SJTs have become progressively popular instruments utilized in various areas, particularly for personnel selection, promotion, and recruitment. Nonetheless, limited practice and discussions are found in teacher selection using the SJT instrument. The concept study examined selection methods using the SJTs instrument to assess the quality of pre-service teacher candidates or future trainee teachers in teacher education institutions mainly based on the Teacher Standard Framework. The ideas and discussions in the study could enhance theoretical and practical values in measuring the quality of teacher candidates and promote further research in the area.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4225384983",
+   "doi": "https://doi.org/10.1080/21683603.2022.2069619",
+   "title": "Validating a situational judgment test of intercultural competence for use with education professionals",
+   "year": 2022,
+   "cited_by": 4,
+   "authors": [
+    "Jelena S. Starčević",
+    "Ana Altaras Dimitrijević",
+    "Zorana Jolić Marjanović"
+   ],
+   "venue": "International Journal of School & Educational Psychology",
+   "type": "article",
+   "abstract": "Given the growing importance of intercultural competence (IC) as part of the know-how of (future) education professionals, the present study sought to develop a tool that would validly assess this competence in the target population. The proposed 9-item instrument, labeled the Brief Test of Intercultural judgment (BTIJ), adopts the format of a situational judgment test (SJT) and targets the ability to accurately interpret others’ behavior in the face of cultural differences, as an arguably essential aspect of IC. The test was developed based on Cushner and Brislin’s culture-universal assimilator and psychometrically scrutinized with a sample of 245 preservice teachers and education specialists. Item homogeneity surfaced as an issue, yet the test’s convergent-discriminant validity was largely confirmed by findings of small-to-moderate positive associations with verbal intelligence, knowledge of different cultures, and experience with foreign languages. Moreover, in a subsample of n=34 participants, the test was positively related (r=.43) to performance on a real-life task requiring intercultural communication in the educational context. The BTIJ is thus regarded as a promising tool for assessing IC in education professionals, bearing the common advantages and limitations of an SJT-type measure. Recommendations for further investigations and improvements of the instrument are provided.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2b6754ad0922c6ee0a418024409ba9818bfe829b",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3163349358",
+   "doi": "https://doi.org/10.31234/osf.io/64hry",
+   "title": "Development of an Online Construct-Informed Situational Judgment Test for Screening Applicants for Initial Teacher Education",
+   "year": 2018,
+   "cited_by": 4,
+   "authors": [
+    "Robert M. Klassen",
+    "Lisa E. Kim"
+   ],
+   "venue": "PsyArXiv (OSF Preprints)",
+   "type": "preprint",
+   "abstract": "The purpose of this article is to report three phases of development and administration of an online situational judgment test (SJT) designed to screen candidates for selection into an initial teacher education (ITE) program. In Phase 1 the development of the content of the test is described. Phase 2 reports the online administration of a prototype SJT to 3341 applicants as part of the process designed to select candidates for an intensive day-long assessment center. Phase 3 reports the administration of a revised version of the SJT to 587 participants. Results showe that the revised SJT was internally reliable and significantly related to other screening methods and to assessment center outcomes. High scorers on the SJT scored significantly higher at the assessment center. There were no significant SES differences on the SJT, but females scored significantly higher than males. The factor structure of the test was unidimensional and did not cleanly reflect the six target attributes which underpinned the development of test content. We suggest that the teacher selection SJT could be a reliable, valid, and efficient screening tool for entrance into ITE.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c709b273ee98c3d990c0291946867d8046b884aa",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2556833241",
+   "doi": "https://doi.org/10.6209/jories.2016.61(2).04",
+   "title": "Construction of the teacher situational judgment test",
+   "year": 2016,
+   "cited_by": 4,
+   "authors": [
+    "Tzu-Yang Chao",
+    "黃嘉莉",
+    "Yao‐Ting Sung",
+    "郭蕙寧 Hui-Ning Kuo",
+    "許明輝 Ming-Huei Shiu"
+   ],
+   "venue": "Jiaoyu kexue yanjiu qikan",
+   "type": "article",
+   "abstract": "為提供師資培育單位在甄選師資培育學生時，更多元的參考依據，本研究建置教師情境判斷測驗，並進行信度及效度之檢驗。研究一自2010 年起，進行教師情境判斷測驗的建置，並蒐集3,133位實習教師及正式教師之施測資料，以試題反應理論（item response theory, IRT）進行分析，檢驗測驗之信度及效度。研究一共建置75 題試題，且試題之中有90.67%與Rasch模式適配。研究二自2014 年起，進行試題的擴充，並蒐集了3,039 位大學生之施測資料。經由試題分析，研究二共建置105 題試題，總題數為180 題。除試題分析外，研究二亦分析修習不同教育學程的學生，檢驗其在測驗分數之差異，提供已知團體差異之效度證據。此外，研究二利用資深教師團隊座談會之質性資料，進行內容分析，探討資深教師在面對教師工作上問題時，其作法判斷背後之意涵，提供更多的建構效度證據。本研究將就教師情境判斷測驗的概念、試題特性，以及編製實務等議題進行討論。 According to the ideal of having multiple measures of teacher education, this study developed the teacher situational judgment test (TSJT) for selecting student teachers. The TSJS was based on the hypothesis that the more similar a student’s thinking is to senior and high-performing teachers, the more likely that student is to become an effective teacher. In Study 1, we collected data from 3,133 intern-teachers and teachers to determine the reliability and validity of the TSJT. On the basis of the analysis of the pilot test and formal test, we retained 75 items. Furthermore, the internal consistency reliability of three of the TSJT booklets was exceeded .7. Additionally, the Rasch model analysis showed that 90.67% of the TSJT items fit the Rasch model. In Study 2, we developed 150 new items to expand the TSJT item bank, and recruited 3,039 college students for an item analysis. Subsequently, we further retained 105 items for the TSJT item bank, totaling 180. The reliability of each booklet was between .47 and .74. For the test validity, the analysis of variances indicated that the TSJT scores of student teachers were significantly higher than those of nonstudent teachers. This provided known-group differences validity for the TSJT. Furthermore, in Study 2, we also conducted a qualitative content analysis to provide additional evidence of the construct validity. This present study discusses the development and practical applications of the TSJT.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e44923aee3aa68716659b54696e5f6558e0a9456",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W7172440070",
+   "doi": "https://doi.org/10.1016/j.ssaho.2026.103366",
+   "title": "Development and validation of a Digital Literacy instrument for pre-service teachers: A systematic literature review and proposed MADEL framework",
+   "year": 2026,
+   "cited_by": 3,
+   "authors": [
+    "Ruslina Irianty",
+    "Dinny Devi Triana",
+    "Ari Saptono"
+   ],
+   "venue": "Social Sciences & Humanities Open",
+   "type": "review",
+   "abstract": "This study addresses the fragmented nature of digital literacy measurement in teacher education by establishing an integrative developmental blueprint, the MADEL framework, and presenting a systematic synthesis of existing validation practices. Structuring a systematic literature review (SLR) of 30 high-impact empirical articles published between 2015 and 2026, we examine global methodological trends and identify a pervasive reliance on Classical Test Theory, with an absence of hybrid validation cycles that link content relevance to item calibration and structural verification. To resolve these gaps, we propose the MADEL framework, which synthesises Mardapi's Research and Development (R&D) rigour, DeVellis's scale development guidelines, and Lee & Owens's instructional design principles. The empirical evidence reported in the present study is limited to the content-validation stage of a newly developed 20-item Situational Judgement Test (SJT) designed for pre-service primary school teachers. Expert evaluations by a panel of four senior psychometricians and digital education specialists yield a high content validity index, with an average Aiken's V of 0.88 (SD = 0.068), confirming both the pedagogical and technical relevance of the scenarios. Rasch analysis and CFA are planned for future large-scale validation studies. Accordingly, the current study should be interpreted as a systematic review with a proposed framework and a preliminary pilot, not as a completed hybrid Aiken–Rasch–CFA validation study. The findings offer Indonesian and global Teacher Education Institutions a robust tool for formative diagnostic scaffolding, aiding future educators in navigating digital environments and GenAI tools critically and ethically.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d01628ce2b410672eec6e295c88742b449404e8d",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S2590291126009320/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3203580564",
+   "doi": "https://doi.org/10.1007/978-3-030-76188-2_7",
+   "title": "Situational Judgment Tests and Their Use for Teacher Selection",
+   "year": 2021,
+   "cited_by": 3,
+   "authors": [
+    "Robert M. Klassen",
+    "Lisa E. Kim"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/23182594ad38c477b0b09bd3391aafbe1b90b853",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W7212376976",
+   "doi": "https://doi.org/10.1007/s10639-026-14128-4",
+   "title": "Digital literacy profiles and associated factors among in-service teachers in China: A latent profile analysis",
+   "year": 2026,
+   "cited_by": 2,
+   "authors": [
+    "Wenkang Du",
+    "Zheng Wu",
+    "Fang Li"
+   ],
+   "venue": "Education and Information Technologies",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ce211131d814f008f6bc6d8bdb8c93f1e59fd6bc",
+   "tldr": "By revealing the internal heterogeneity of teachers’ digital literacy, this study extends variable-centered research and provides empirical evidence that may inform differentiated training, organizational support, and related policy development.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4388294269",
+   "doi": "https://doi.org/10.19044/ejes.v10no2a169",
+   "title": "Development of the Jefferson Scale of Empathy for Teachers (JSE-T) to Measure Empathy in Educationally Relevant Situations",
+   "year": 2023,
+   "cited_by": 2,
+   "authors": [
+    "Christoph M. Paulus",
+    "Eric Klopp"
+   ],
+   "venue": "European Journal of Educational Sciences",
+   "type": "article",
+   "abstract": "The Jefferson Scale of Empathy is one of the most commonly used scales in medical education to measure empathy. It is specific to the field of medical education and geared toward orienting medical students to physician empathy in patient care situations. The scale was transferred to the educational context in teacher education. In doing so, the questionnaire was reduced from the original 20 items to 9 because of content and methodological issues. A CFA showed good model-fit parameters for a three-factor model, and correlations with the German version of the Interpersonal reactivity Index were in line with the magnitudes reported in previous literature. In total, the JST-E scales show evidence for their factorial and convergent validity and their reliability. The JSE-T proves to be a good instrument for measuring empathy in educational contexts and thus closes the gap between trait measurement procedures such as the IRI and concrete-situational judgment tests, so that an economical, multidimensional testing of empathy becomes possible.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0c7e1321521d7901fe85315605d2107595dea88e",
+   "tldr": "The JSE-T proves to be a good instrument for measuring empathy in educational contexts and thus closes the gap between trait measurement procedures such as the IRI and concrete-situational judgment tests, so that an economical, multidimensional testing of empathy becomes possible.",
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.19044/ejes.v10no2a169"
+  },
+  {
+   "openalex": "https://openalex.org/W4377136952",
+   "doi": "https://doi.org/10.1007/s10671-023-09340-9",
+   "title": "From face-to-face to remote evaluation of teacher-education candidates during the COVID-19 pandemic",
+   "year": 2023,
+   "cited_by": 2,
+   "authors": [
+    "Judy Goldenberg",
+    "Doron Niv"
+   ],
+   "venue": "Educational Research for Policy and Practice",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/300709b68ea68014f8640dbb1d6c719519c63aac",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10671-023-09340-9.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W7242269505",
+   "doi": "https://doi.org/10.5281/zenodo.24738051",
+   "title": "ASSESSING PRE-SERVICE TEACHERS' NATIONAL-CULTURAL COMPETENCE: THE LIMITS OF SELF-REPORT AND A MULTI-METHOD TRIANGULATION FRAMEWORK",
+   "year": 2026,
+   "cited_by": 1,
+   "authors": [
+    "Mutalipova Mavlyuda Junaydullayevna"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "type": "article",
+   "abstract": "National policy in Uzbekistan increasingly expects teachers to transmit national values, yet there is little agreement on how a pre-service teacher's readiness to do so can be measured. This article argues that the value component of national-cultural competence is particularly vulnerable to socially desirable responding, because the \"correct\" answer on heritage-related questionnaires is obvious to students. Drawing on research on value measurement, intercultural competence assessment and situational judgement tests, the article compares six assessment methods by what they capture and how they are biased, and proposes a triangulation framework that combines self-report, performance and external observation. The framework distinguishes four competence profiles, including a \"declarative\" profile in which stated values are not matched by professional performance.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4415380601",
+   "doi": "https://doi.org/10.1016/j.actpsy.2026.107479",
+   "title": "The limits of noncognitive assessments: Faking, motivation, and validity in higher education admissions",
+   "year": 2026,
+   "cited_by": 1,
+   "authors": [
+    "Tzu-Yang Chao",
+    "Yao‐Ting Sung"
+   ],
+   "venue": "Acta Psychologica",
+   "type": "article",
+   "abstract": "This study examines whether students could fake good on the noncognitive teacher aptitude assessment battery (TAAB) through an experiment and screening data analysis. In Study 1, 318 students randomly assigned to four groups (Faking Good, Faking Bad, Screening, and Control) completed three tests in the TAAB: situational judgment test for teachers (SJTT), work value scale for teachers (WVST), and computerized personality scale for teachers (CPST). While participants could fake good in SJTT and CPST, there was no significant difference between the Control and Screening groups. In Study 2, we analyzed data from 1287 applicants for the teacher education program and evaluated their teaching interest, teacher self-efficacy, and motivation for becoming a teacher. When teaching interest and teacher self-efficacy were controlled, none of the test scores improved with increased motivation. TAAB can be a potential tool in student teacher selection with further research required to include more appropriate indicators.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b476339a5accd0bbea1e1cc4697e4a479f70f6d4",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S0001691826012801/pdf"
+  }
+ ]
+}

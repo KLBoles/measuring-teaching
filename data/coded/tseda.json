@@ -1,0 +1,113 @@
+{
+  "id": "tseda",
+  "name": "Dialogue analysis schemes (SEDA, T-SEDA, Cambridge Dialogue Analysis Scheme)",
+  "short": "SEDA / T-SEDA",
+  "kind": "measure",
+  "category": "Observation protocol",
+  "subject": "Content-general",
+  "grades": "Early years to tertiary (most studies primary)",
+  "developer": "Sara Hennessy and colleagues, University of Cambridge, with partners at UNAM in Mexico (SEDA, T-SEDA); Maria Vrikki and colleagues (Cambridge Dialogue Analysis Scheme)",
+  "summary": "These related coding schemes describe the quality of classroom talk: whether students and teachers invite and give reasons, build on one another's ideas and reflect on the dialogue. SEDA is the full research scheme, developed across subjects, age phases and group formats in the UK and Mexico. T-SEDA is a simplified teacher version packaged as an open resource for practitioner inquiry, in which teachers audit and improve dialogue in their own classrooms. The Cambridge Dialogue Analysis Scheme (CDAS) is a research version used to relate dialogue features to student attainment. Together they give teacher educators a way to make productive talk visible and to analyse it, in any subject.",
+  "dimensions": [
+    "Invite elaboration or reasoning",
+    "Make reasoning explicit",
+    "Build on ideas",
+    "Express or invite ideas",
+    "Positioning and coordination",
+    "Reflect on dialogue or activity",
+    "Connect",
+    "Guide direction of dialogue or activity"
+  ],
+  "format": "SEDA codes individual communicative acts (33 codes clustered by function) from video, audio or transcripts (W2300065122). T-SEDA offers two teacher-friendly ways to code: a 'simulated live' approach using time sampling during a lesson, and a follow-up analysis of recordings and transcripts (W4239805945). The T-SEDA resource pack provides customisable coding tools and templates for cycles of inquiry with peers (W3196044239).",
+  "practice_domains": [
+    "Orchestrating discussion & discourse",
+    "Equity & participation",
+    "Student sense-making & agency",
+    "Eliciting & interpreting student thinking"
+  ],
+  "tq_layer": [
+    "Classroom interactions & climate",
+    "Enacted instructional practice",
+    "Situated perception & decision-making"
+  ],
+  "pbte_uses": [
+    "Representation (making practice visible)",
+    "Decomposition (naming components of practice)",
+    "Field observation (practicum/student teaching)",
+    "Feedback & coaching",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Used or adapted with PSTs",
+  "preservice_notes": "T-SEDA's observation methods were designed for both pre-service and in-service teachers to notice students' participation in classroom dialogue, trialled on primary science groupwork (W4239805945). T-SEDA has been used to analyse coaching sessions with pre-service science teachers (W3191071076) and, combined with a cognitive taxonomy, to analyse pre-service mathematics teachers' own collaborative problem-solving talk (W7225730920). A postgraduate diploma course used T-SEDA dialogic prompts to structure pre-service teachers' online inquiry discussions (W7129046603). These are small studies; the large T-SEDA inquiry studies involved practicing teachers (W3196044239, W4323662158).",
+  "evidence_notes": "SEDA was developed and refined on video from UK and Mexican classrooms across age phases, subjects and whole-class, group and paired work, with the communicative act as the unit of analysis (W2300065122). In T-SEDA trials, live coding was the more practical option, while follow-up analysis of transcripts was more informative for ambiguous cases (W4239805945). A CDAS study of 72 primary lessons found that dialogue features differed by subject, and only elaboration in English lessons was associated with attainment (W4386820185). Evidence from the T-SEDA inquiry projects with 67 to 74 practitioners rests mainly on surveys and inquiry reports, so reported gains are largely self-reported (W3196044239, W4323662158). The harvested abstracts do not report interrater reliability figures.",
+  "access": "Open",
+  "access_note": "The T-SEDA resource pack is described as an open resource with customisable coding tools and templates.",
+  "considerations": [
+    "Use T-SEDA rather than full SEDA with candidates: it was designed for teachers and offers a live coding option that fits a practicum observation (W4239805945).",
+    "Coding from transcripts takes longer but resolves ambiguous moments better; consider it for a short recorded clip in a methods course.",
+    "It describes talk, not content accuracy. Pair it with a subject-specific lens when disciplinary quality matters; dialogue patterns and their links to attainment differ by subject (W4386820185).",
+    "Its inquiry-cycle design suits a candidate inquiry project or coaching conversation, but evidence of impact so far is largely self-reported (W4323662158).",
+    "No reliability statistics appeared in the harvested abstracts; check agreement locally before using codes as scores."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W2300065122",
+      "why": "Development of SEDA, the full coding scheme for educational dialogue"
+    },
+    {
+      "openalex": "https://openalex.org/W4239805945",
+      "why": "Development of T-SEDA for pre-service and in-service teachers; live vs follow-up coding"
+    },
+    {
+      "openalex": "https://openalex.org/W3196044239",
+      "why": "Design-based study of the T-SEDA resource pack for practitioner-led inquiry (74 practitioners, seven countries)"
+    },
+    {
+      "openalex": "https://openalex.org/W4323662158",
+      "why": "Teachers' experiences using T-SEDA inquiry in six countries"
+    },
+    {
+      "openalex": "https://openalex.org/W4386820185",
+      "why": "Cambridge Dialogue Analysis Scheme used to compare dialogue and attainment across subjects"
+    },
+    {
+      "openalex": "https://openalex.org/W4321767627",
+      "why": "Systematic review of coding schemes for dialogic teaching (no abstract harvested)"
+    },
+    {
+      "openalex": "https://openalex.org/W4280637451",
+      "why": "SEDA used to analyse critical-thinking instruction in English classes"
+    }
+  ],
+  "pst_papers": [
+    {
+      "openalex": "https://openalex.org/W4239805945",
+      "why": "Observation methods intended for pre-service and in-service teachers"
+    },
+    {
+      "openalex": "https://openalex.org/W3191071076",
+      "why": "T-SEDA used to analyse coaching sessions with pre-service science teachers"
+    },
+    {
+      "openalex": "https://openalex.org/W7225730920",
+      "why": "T-SEDA combined with a cognitive taxonomy to analyse pre-service mathematics teachers' group problem solving"
+    },
+    {
+      "openalex": "https://openalex.org/W7129046603",
+      "why": "T-SEDA dialogic prompts used in a postgraduate pre-service course's online inquiry discussions"
+    }
+  ],
+  "related": [
+    "talkmoves",
+    "practical",
+    "corepractices",
+    "hlp",
+    "class"
+  ],
+  "verify": [
+    "Names of the eight SEDA code clusters listed under dimensions (stated from knowledge of the scheme, not from the harvested abstracts).",
+    "Whether the CDAS is a direct subset of SEDA or a separately developed scheme.",
+    "Current URL and licence of the T-SEDA resource pack.",
+    "Interrater reliability reported in the SEDA and CDAS development papers."
+  ]
+}

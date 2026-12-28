@@ -1,0 +1,1248 @@
+{
+ "id": "clinsim",
+ "name": "Clinical simulations with standardized individuals",
+ "query": "(\"clinical simulation\" OR \"clinical simulations\" OR \"standardized parent\" OR \"standardized individuals\" OR \"simulated parent\") AND (teacher OR teachers OR \"teacher education\")",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 363,
+  "preservice": 81,
+  "preservice_math": 8
+ },
+ "by_year": {
+  "2026": 57,
+  "2024": 31,
+  "2021": 26,
+  "2025": 26,
+  "2018": 23,
+  "2020": 22,
+  "2022": 22,
+  "2019": 20,
+  "2023": 20,
+  "2013": 12,
+  "2017": 12,
+  "2014": 10,
+  "2010": 9,
+  "2011": 9,
+  "2015": 9,
+  "2016": 8,
+  "2006": 7,
+  "2008": 6,
+  "2009": 6,
+  "2012": 6,
+  "1996": 3,
+  "2001": 3,
+  "1984": 2,
+  "1991": 2,
+  "1999": 2,
+  "1969": 1,
+  "1976": 1,
+  "1979": 1,
+  "1985": 1,
+  "1988": 1,
+  "1990": 1,
+  "1997": 1,
+  "1998": 1,
+  "2005": 1,
+  "2007": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W1524568486",
+   "doi": "https://doi.org/10.1001/jama.285.12.1613",
+   "title": "Growth, Development, and Behavior in Early Childhood Following Prenatal Cocaine Exposure: A Systematic Review",
+   "year": 2001,
+   "cited_by": 585,
+   "authors": [
+    "Deborah A. Frank",
+    "Marilyn Christine Augustyn",
+    "Wanda Grant-Knight",
+    "Tripler Pell",
+    "Barry S. Zuckerman"
+   ],
+   "venue": "JAMA",
+   "type": "review",
+   "abstract": "CONTEXT: Despite recent studies that failed to show catastrophic effects of prenatal cocaine exposure, popular attitudes and public policies still reflect the belief that cocaine is a uniquely dangerous teratogen. OBJECTIVE: To critically review outcomes in early childhood after prenatal cocaine exposure in 5 domains: physical growth; cognition; language skills; motor skills; and behavior, attention, affect, and neurophysiology. DATA SOURCES: Search of MEDLINE and Psychological Abstracts from 1984 to October 2000. STUDY SELECTION: Studies selected for detailed review (1) were published in a peer-reviewed English-language journal; (2) included a comparison group; (3) recruited samples prospectively in the perinatal period; (4) used masked assessment; and (5) did not include a substantial proportion of subjects exposed in utero to opiates, amphetamines, phencyclidine, or maternal human immunodeficiency virus infection. DATA EXTRACTION: Thirty-six of 74 articles met criteria and were reviewed by 3 authors. Disagreements were resolved by consensus. DATA SYNTHESIS: After controlling for confounders, there was no consistent negative association between prenatal cocaine exposure and physical growth, developmental test scores, or receptive or expressive language. Less optimal motor scores have been found up to age 7 months but not thereafter, and may reflect heavy tobacco exposure. No independent cocaine effects have been shown on standardized parent and teacher reports of child behavior scored by accepted criteria. Experimental paradigms and novel statistical manipulations of standard instruments suggest an association between prenatal cocaine exposure and decreased attentiveness and emotional expressivity, as well as differences on neurophysiologic and attentional/affective findings. CONCLUSIONS: Among children aged 6 years or younger, there is no convincing evidence that prenatal cocaine exposure is associated with developmental toxic effects that are different in severity, scope, or kind from the sequelae of multiple other risk factors. Many findings once thought to be specific effects of in utero cocaine exposure are correlated with other factors, including prenatal exposure to tobacco, marijuana, or alcohol, and the quality of the child's environment. Further replication is required of preliminary neurologic findings.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/72ff27c289bfe82aefcdc9cbd91ee2aebb0ec957",
+   "tldr": "There is no convincing evidence that prenatal cocaine exposure is associated with developmental toxic effects that are different in severity, scope, or kind from the sequelae of multiple other risk factors.",
+   "influential": 8,
+   "oa_pdf": "https://jamanetwork.com/journals/jama/articlepdf/193692/jrv00091.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W1991549050",
+   "doi": "https://doi.org/10.1097/00004583-200102000-00010",
+   "title": "Multimodal Treatment of ADHD in the MTA: An Alternative Outcome Analysis",
+   "year": 2001,
+   "cited_by": 335,
+   "authors": [
+    "C. Keith Conners",
+    "Jeffrey N. Epstein",
+    "John S. March",
+    "Adrian C. Angold",
+    "Karen C. Wells",
+    "John Klaric",
+    "James M. Swanson",
+    "Lawrence Eugene Arnold",
+    "Howard B. Abikoff",
+    "Glen R. Elliott",
+    "Laurence Lee Greenhill",
+    "Lily Trokenberg Hechtman",
+    "Stephen P. Hinshaw",
+    "Betsy Hoza",
+    "Peter S. Jensen",
+    "Helena Chmura Kraemer",
+    "Jeffrey H. Newcorn",
+    "William E. Pelham",
+    "Joanne B. Severe",
+    "Benedetto Vitiello",
+    "Timothy L. Wigal"
+   ],
+   "venue": "Journal of the American Academy of Child & Adolescent Psychiatry",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/880d85629828022ef916cae56ea26d1f2eff987d",
+   "tldr": "A composite of ADHD variables may be an important tool in future treatment trials with ADHD and may avoid some of the statistical limitations of multiple measures.",
+   "influential": 17,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1920904919",
+   "doi": "https://doi.org/10.1016/j.ecns.2015.03.005",
+   "title": "Standards of Best Practice: Simulation Standard IX: Simulation Design",
+   "year": 2015,
+   "cited_by": 251,
+   "authors": [
+    "Lori Lioce",
+    "Colleen H. Meakim",
+    "Mary K. Fey",
+    "Joyce Victor Chmil",
+    "Bette A. Mariani",
+    "Guillaume Alinier"
+   ],
+   "venue": "Clinical Simulation in Nursing",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/fe33ed5af73353b5e4c8fb48060024a6949c5072",
+   "tldr": "Standards of best practice: Simulation standard IX:simulation design: simulation design is published for clinical simulation design in Nursing.",
+   "influential": 14,
+   "oa_pdf": "https://www.nursingsimulation.org/article/S1876139915000250/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2073493568",
+   "doi": "https://doi.org/10.1111/j.1600-0447.1985.tb10513.x",
+   "title": "Mental health in Dutch children: (II) the prevalence of psychiatric disorder and relationship between measures",
+   "year": 1985,
+   "cited_by": 201,
+   "authors": [
+    "Frank C. Verhulst",
+    "Guy F.M.G. Berden",
+    "J. A. R. Sanders‐Woudstra"
+   ],
+   "venue": "Acta Psychiatrica Scandinavica",
+   "type": "article",
+   "abstract": "This study concerns the second, more clinically oriented, part of our epidemiological project. The prevalence of child psychiatric disorders in random samples of 8- and 11-year-old children is assessed by using standardized parent- and child-interviews. The relationships between different measures of child psychopathology are determined. Furthermore, additional validity measures of the Child Behavior Checklist (CBCL) and Teacher Report Form (TRF) developed by Achenbach, are provided. Of the 153 8- and 11-year-old children selected through a two-stage sampling procedure, 116 (76%) children and their parents were intensively clinically assessed. The correlation between CBCL and direct child assessment is .42, whereas the correlation between the TRF and direct child assessment is .28. The correlation between TRF and CBCL is .26. The implications of the low correlation between raters who saw children is different situations are emphasized. The weight given to reports from different sources varies with the kind of problem the child exhibits. It is concluded that more research is needed to investigate the relative value of different types of data for different conditions. Seven percent of the 8- and 11-year-olds were judged severely disordered, whereas for 26% the clinicians judged the child to be moderately or severely disordered. The high prevalence rates found in our study compared with others is partly attributed to the arbitrary nature of clinical judgement. ANOVAs and discriminant function analysis were performed to obtain those CBCL items that showed the best discrimination between children who were clinically judged disordered and children from the normative comparison group. Many items found to be good discriminators of clinical status in this study were among the best discriminators of referral status in the earlier reported part of the study. A number of family and social factors were found to be associated with psychiatric disorder. These findings support those in other studies.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0d414278bf669675b78ae72ec09b1d9e18618f32",
+   "tldr": "It is concluded that more research is needed to investigate the relative value of different types of data for different conditions and many items found to be good discriminators of clinical status in this study were among the best discriminator of referral status in the earlier reported part of the study.",
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1998084484",
+   "doi": "https://doi.org/10.2105/ajph.88.6.880",
+   "title": "Children in special education programs: attention deficit hyperactivity disorder, use of services, and unmet needs.",
+   "year": 1998,
+   "cited_by": 167,
+   "authors": [
+    "Regina Bussing",
+    "Bonnie T. Zima",
+    "Amy R. Perwien",
+    "Thomas R. Belin",
+    "Mel H. Widawski"
+   ],
+   "venue": "American Journal of Public Health",
+   "type": "article",
+   "abstract": "OBJECTIVES: Attention deficit hyperactivity disorder (ADHD), a common psychiatric condition, may impair a child's ability to learn and to form social relationships, tasks critical to healthy development. This study describes the prevalence of the disorder among children in special education programs and identifies the extent and predictors of unmet service needs. METHODS: A 2-stage screening protocol of a countywide population of second- through fourth-grade students in special education was conducted to (1) screen for ADHD, employing standardized parent and teacher questionnaires, and determine health services use (n = 499) and (2) perform diagnostic assessments of ADHD (n = 318). RESULTS: Almost half of the children qualified for a diagnosis of ADHD, yet only half of those were reportedly receiving care for the condition, mainly in the general health care sector. Girls were more than 3 times as likely as boys to have unmet service needs; minority status, low income, and health maintenance organization coverage also emerged as possible risk factors for unmet service needs. CONCLUSIONS: ADHD is a common yet often untreated condition among children in special education. Mental health services for children with this disorder should be integrated with general health care and special education programs.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9a43968481181ed0a1e3964b91a637aba644616b",
+   "tldr": "Girls were more than 3 times as likely as boys to have unmet service needs; minority status, low income, and health maintenance organization coverage also emerged as possible risk factors for un met service needs.",
+   "influential": 9,
+   "oa_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1508239/pdf/amjph00018-0022.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2155556338",
+   "doi": "https://doi.org/10.1177/0022487111419300",
+   "title": "Because Wisdom Can’t Be Told: Using Comparison of Simulated Parent–Teacher Conferences to Assess Teacher Candidates’ Readiness for Family-School Partnership",
+   "year": 2011,
+   "cited_by": 147,
+   "authors": [
+    "Joan M. T. Walker",
+    "Benjamin H. Dotger"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "This study used text-related, video-based case materials to assess teacher candidates’ readiness to communicate with families. Participants ( N = 141) rated their efficacy for home–school communication and then responded to a description of a classroom-based challenge regarding one student’s behavioral and academic performance. Next, they evaluated two videos, each capturing how a teacher addressed the challenge in a parent–teacher conference. Cases offered contrasting models of communication effectiveness along two dimensions: structuring and responsiveness. Finally, candidates chose which model did the better job and justified their choice. Findings revealed that candidates had high self-efficacy for communicating with families but generated a small number and range of strategies for dealing with the situation; could discriminate between the models’ effectiveness; and their reasons for choosing one model as best centered on their valuing of structuring or responsiveness and their conceptions of partnership. Content validity and reliability assessments of the research materials are described.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/44fee6dcf46768611c557711770b73fc22bf8ac3",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2109082669",
+   "doi": "https://doi.org/10.1177/0022487115570093",
+   "title": "Core Pedagogy: Individual Uncertainty, Shared Practice, Formative Ethos",
+   "year": 2015,
+   "cited_by": 98,
+   "authors": [
+    "Benjamin H. Dotger"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "Attention to the core practices of teaching necessitates core pedagogies in teacher preparation. This article outlines the diffusion of one such pedagogy from medical to teacher education. The concept of clinical simulations is outlined through the lens of “signature pedagogies” and their uncertain, engaging, formative qualities. Implemented in five different teacher preparation programs, simulation data highlight design principles and resulting outcomes for general scholastic and subject-specific problems of practice.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0db34949d0f93c9f1f24d9263368fa3c77f06de1",
+   "tldr": "This article outlines the diffusion of one such pedagogy from medical to teacher education through the lens of “signature pedagogies” and their uncertain, engaging, formative qualities.",
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1515769330",
+   "doi": "https://doi.org/10.1891/9780826140036",
+   "title": "Clinical Teaching Strategies in Nursing",
+   "year": 2017,
+   "cited_by": 86,
+   "authors": [
+    "Marilyn H. Oermann",
+    "Teresa Shellenbarger",
+    "Kathleen B. Gaberson"
+   ],
+   "venue": "Springer Publishing Company eBooks",
+   "type": "book",
+   "abstract": "Teaching in clinical settings presents nurse educators with challenges that are different from those encountered in the classroom and in online environments. In nursing education, the classroom and clinical environments are linked because students must apply in clinical practice what they have learned in the classroom, online, and through other experiences. This book examines concepts of clinical teaching and provides a comprehensive framework for planning, guiding, and evaluating learning activities for prelicensure and graduate nursing students. It is a comprehensive source of information for full- and part-time faculty members. The content is applicable to teaching students in other health care fields also. The book describes clinical teaching strategies that are effective and practical in a rapidly changing health care environment. It presents a range of teaching strategies useful for courses in which the teacher is on site with students, in courses using preceptors and similar models, in simulation, and in distance education environments. The book also examines innovative uses of technologies for clinical teaching. The book is organized into three sections. The first section, Foundations of Clinical Teaching, comprises six chapters that provide a background for clinical teaching and guide the teacher’s planning for clinical learning activities. The second section of the book, Strategies for Effective Clinical Teaching, comprises seven chapters that focus on effective clinical teaching strategies such as clinical learning assignments, clinical simulation, technologies for clinical teaching, cases for clinical learning, discussion and clinical conference, preceptors, and interprofessional and collaborative practice in clinical settings. The final section, Evaluation Strategies In Clinical Teaching, contains two chapters that focus on clinical evaluation and grading. It discusses written assignments for clinical learning, and describes the process of clinical evaluation in nursing, rating scales and other methods for evaluating clinical performance, and how to grade students in clinical courses.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3967a8d86bf247d744d3c99c271084334a9ef5c9",
+   "tldr": "The revision features expanded content on teaching graduate students, regulatory issues affecting distance education, and the use of social media on establishing and using dedicated education units (DEUs).",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2063652352",
+   "doi": "https://doi.org/10.1016/j.nedt.2010.10.028",
+   "title": "Implementing high-fidelity simulation in Canada: Reflections on 3years of practice",
+   "year": 2010,
+   "cited_by": 83,
+   "authors": [
+    "Bernie Garrett",
+    "Maura MacPhee",
+    "Cathryn Jackson"
+   ],
+   "venue": "Nurse Education Today",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/10c19c76aa230460ab205249b6a2f37e44046af9",
+   "tldr": "The experiences in implementing and using high-fidelity simulation over the last three years are explored, in the context of the results of the Canadian Association of Schools of Nursing (CASN) health 2006 simulation survey, which explored the use of simulation across Canada in professional health education.",
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1976117931",
+   "doi": "https://doi.org/10.1016/j.tate.2009.10.017",
+   "title": "“I had no idea”: Developing dispositional awareness and sensitivity through a cross-professional pedagogy",
+   "year": 2009,
+   "cited_by": 83,
+   "authors": [
+    "Benjamin H. Dotger"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b51ca913ad5962c779862094a898ce20cd9b0945",
+   "tldr": "Preservice teachers taking part in a six case, fifteen-week intervention showed advances in multicultural awareness and ethical sensitivity as they engaged in multiple simulated parent–teacher conferences.",
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2103502925",
+   "doi": "https://doi.org/10.1080/10476210802438324",
+   "title": "Emerging authenticity: the crafting of simulated parent–teacher candidate conferences",
+   "year": 2008,
+   "cited_by": 83,
+   "authors": [
+    "Benjamin H. Dotger",
+    "Steven Harris",
+    "Amber Hansel"
+   ],
+   "venue": "Teaching Education",
+   "type": "article",
+   "abstract": "Schools of education struggle to provide future teachers with opportunities to engage in and practice parent–teacher conferences. This manuscript addresses the diffusion of a signature pedagogy from medical education to teacher education, specifically highlighting the design and implementation considerations surrounding simulated parent–teacher conferences. Focus group data center on the training of individuals to portray parents authentically during these simulated parent–teacher conferences. Pre‐service teachers’ interview data reflect on the authenticity of this new approach to novice teacher preparation. Implications center on the connections between medical and teacher education contexts and the further diffusion of this pedagogy to prepare future school leaders for complex social interactions with parents.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ee9631b44e73f76378a70a047ff50fa4b8d717a2",
+   "tldr": "This manuscript addresses the diffusion of a signature pedagogy from medical education to teacher education, specifically highlighting the design and implementation considerations surrounding simulated parent–teacher conferences.",
+   "influential": 7,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1978577349",
+   "doi": "https://doi.org/10.1007/bf02227906",
+   "title": "Cognitive-behavioral family therapy for anxiety-disordered children: A multiple-baseline evaluation",
+   "year": 1996,
+   "cited_by": 83,
+   "authors": [
+    "Bonnie L. Howard",
+    "Philip C. Kendall"
+   ],
+   "venue": "Cognitive Therapy and Research",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d0992b1464e82da124a19d7c79e4fb87881a2946",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2409180639",
+   "doi": "https://doi.org/10.1111/add.13398",
+   "title": "The indirect effects of childhood attention deficit hyperactivity disorder on alcohol problems in adulthood through unique facets of impulsivity",
+   "year": 2016,
+   "cited_by": 82,
+   "authors": [
+    "Sarah L. Pedersen",
+    "Christine A. P. Walther",
+    "Seth C. Harty",
+    "Elizabeth M. Gnagy",
+    "William E. Pelham",
+    "Brooke S. G. Molina"
+   ],
+   "venue": "Addiction",
+   "type": "article",
+   "abstract": "BACKGROUND AND AIMS: Research has not studied unique impulsivity dimensions as prospective links between childhood attention deficit hyperactivity disorder (ADHD) and alcohol problems. We examined the association between childhood ADHD, five facets of impulsivity and alcohol problems in adulthood and the indirect effects of childhood ADHD-to-impulsivity-to-alcohol problems. DESIGN, SETTING AND PARTICIPANTS: Participants were from a longitudinal study (n = 289, meanage = 28.67) of individuals with (n = 170) and without (n = 119) childhood ADHD. The ADHD sample, as part of an ADHD summer treatment program, was diagnosed initially in childhood (1987-96, Pittsburgh, PA, USA) via structured parent interview and standardized parent/teacher ratings. The ADHD sample and demographically similar individuals without ADHD (living in the greater Pittsburgh area) were recruited to participate in the Pittsburgh ADHD Longitudinal Study (PALS) between 1999 and 2003. MEASUREMENTS: Self-reported impulsivity (UPPS-P) and alcohol-related problems were assessed in adulthood (2011-14). FINDINGS: Adults with, compared with those without, childhood ADHD had more alcohol problems (β = 0.34, P < 0.05) and higher levels of negative urgency, positive urgency, lack of perseverance and lack of planning (βs = 0.24-0.31, Ps < 0.001). Impulsivity facets (except sensation-seeking) were related to number of alcohol problems (βs = 0.34-0.61, Ps < 0.05). Negative (β = 0.26, P < 0.01) and positive (β = 0.27, P < 0.01) urgency mediated the association between childhood ADHD and number of adult alcohol problems. CONCLUSIONS: Elevated levels of emotional impulsivity (negative/positive urgency) may place children with attention deficit hyperactivity disorder at increased risk for alcohol problems in adulthood.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/053637fca944c0b37575812acc536d51be191acc",
+   "tldr": "Elevated levels of emotional impulsivity (negative/positive urgency) may place children with attention deficit hyperactivity disorder at increased risk for alcohol problems in adulthood.",
+   "influential": 3,
+   "oa_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4983236/pdf/nihms770862.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2127744860",
+   "doi": "https://doi.org/10.1542/peds.2005-1841",
+   "title": "Maternal Depression and Violence Exposure: Double Jeopardy for Child School Functioning",
+   "year": 2006,
+   "cited_by": 82,
+   "authors": [
+    "Michael Silverstein",
+    "Marilyn Christine Augustyn",
+    "Howard J. Cabral",
+    "Barry S. Zuckerman"
+   ],
+   "venue": "PEDIATRICS",
+   "type": "article",
+   "abstract": "OBJECTIVE: The goal was to determine how violence exposure affects the relationship between maternal depression, cognitive ability, and child behavior. METHODS: A multivariate regression analysis of data for a nationally representative sample of kindergarten students was performed. Maternal depression and violence exposure were measured with standardized parent interviews. Standardized T scores were derived from direct testing of children in reading, mathematics, and general knowledge; child behavior was reported by teachers. RESULTS: A total of 9360 children had neither maternal depression nor violence exposure, 779 violence only, 1564 depression only, and 380 both. Maternal depression alone was associated with poorer mean T scores for reading, mathematics, and general knowledge. However, this effect was attenuated by nearly 25% for reading and general knowledge with adjustment for violence. Children with concurrent exposure to depression and violence had lower mean T scores for reading, mathematics, and general knowledge, as well as more-concerning behaviors, than did those exposed to either factor alone. Across all outcome measures, boys seemed more affected than girls. CONCLUSIONS: Violence compounds the effect of maternal depression on school functioning and behavior. Research and intervention planning for children affected by maternal depression should consider violence exposure.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2203e90a5c0ba1598de1aa2f2ce57e5ad6c1cbfa",
+   "tldr": "Children with concurrent exposure to depression and violence had lower mean T scores for reading, mathematics, and general knowledge, as well as more-concerning behaviors, than did those exposed to either factor alone.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2079565186",
+   "doi": "https://doi.org/10.1017/s1352465809990440",
+   "title": "Detecting Effects of the Indicated Prevention Programme for Externalizing Problem Behaviour (PEP) on Child Symptoms, Parenting, and Parental Quality of Life in a Randomized Controlled Trial",
+   "year": 2009,
+   "cited_by": 81,
+   "authors": [
+    "Charlotte Hanisch",
+    "Inez Freund-Braier",
+    "Christopher Hautmann",
+    "Nicola Jänen",
+    "Julia Plück",
+    "Gabriele Brix",
+    "Ilka Eichelberger",
+    "Manfred Döpfner"
+   ],
+   "venue": "Behavioural and Cognitive Psychotherapy",
+   "type": "article",
+   "abstract": "BACKGROUND: Behavioural parent training is effective in improving child disruptive behavioural problems in preschool children by increasing parenting competence. The indicated Prevention Programme for Externalizing Problem behaviour (PEP) is a group training programme for parents and kindergarten teachers of children aged 3-6 years with externalizing behavioural problems. AIMS: To evaluate the effects of PEP on child problem behaviour, parenting practices, parent-child interactions, and parental quality of life. METHOD: Parents and kindergarten teachers of 155 children were randomly assigned to an intervention group (n = 91) and a nontreated control group (n = 64). They rated children's problem behaviour before and after PEP training; parents also reported on their parenting practices and quality of life. Standardized play situations were video-taped and rated for parent-child interactions, e.g. parental warmth. RESULTS: In the intention to treat analysis, mothers of the intervention group described less disruptive child behaviour and better parenting strategies, and showed more parental warmth during a standardized parent-child interaction. Dosage analyses confirmed these results for parents who attended at least five training sessions. Children were also rated to show less behaviour problems by their kindergarten teachers. CONCLUSIONS: Training effects were especially positive for parents who attended at least half of the training sessions. ABBREVIATIONS: CBCL: Child Behaviour Checklist; CII: Coder Impressions Inventory; DASS: Depression anxiety Stress Scale; HSQ: Home-situation Questionnaire; LSS: Life Satisfaction Scale; OBDT: observed behaviour during the test; PCL: Problem Checklist; PEP: prevention programme for externalizing problem behaviour; PPC: Parent Problem Checklist; PPS: Parent Practices Scale; PS: Parenting Scale; PSBC: Problem Setting and Behaviour checklist; QJPS: Questionnaire on Judging Parental Strains; SEFS: Self-Efficacy Scale; SSC: Social Support Scale; TRF: Caregiver-Teacher Report Form.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6cffc1769d5b2b083607ecfed5f25e041f9af9ba",
+   "tldr": "Training effects were especially positive for parents who attended at least half of the training sessions, and mothers of the intervention group described less disruptive child behaviour and better parenting strategies, and showed more parental warmth during a standardized parent-child interaction.",
+   "influential": 5,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3165433253",
+   "doi": "https://doi.org/10.1016/j.nedt.2021.104981",
+   "title": "Students and teachers' satisfaction and perspectives on high-fidelity simulation for learning fundamental nursing procedures: A mixed-method study",
+   "year": 2021,
+   "cited_by": 78,
+   "authors": [
+    "Alba Carrero‐Planells",
+    "Sandra Pol-Castañeda",
+    "María Cándida Alamillos-Guardiola",
+    "Araceli Prieto-Alomar",
+    "Marc Tomás-Sánchez",
+    "Cristina Moreno"
+   ],
+   "venue": "Nurse Education Today",
+   "type": "article",
+   "abstract": "BACKGROUND: High-fidelity clinical simulation enables skills to be acquired safely and securely by bridging the gap between theory and clinical practice. This method has traditionally been used to address complex clinical scenarios. Students often report high levels of satisfaction and self-confidence, as this method allows them to put techniques and procedures into practice in a safe environment. Most studies assess simulation solely from the students' perspective, disregarding the opinions of teaching staff. OBJECTIVES: To assess the implementation of high-fidelity simulation as a teaching tool for fundamental nursing procedures from the perspectives of students and teachers. DESIGN: A two-phase mixed-methods study. SETTING: A simulation centre environment at the University of the Balearic Islands (Spain) during the 2018 academic year. PARTICIPANTS: Second-year nursing students and staff teaching practical classes on basic patient assessment and monitoring of vital signs. METHODS: Satisfaction with clinical experience simulation scale, including an open-ended question for students, was used. A focus group session was also held with teachers. RESULTS: A total of 91 students completed the scale, yielding an overall satisfaction score of 9.3 out of 10. The practical dimension attained the highest scores. Motivation to attend class was the lowest-rated aspect of this dimension, although students' expectations and satisfaction increased during the class. In the open-ended question and the debriefing session, students described the simulation as a playful learning method allowing them to put their theoretical knowledge into practice and helping them to manage their fears before coming into contact with real care settings. In the focus group session, teachers analysed their own experiences and described how they perceived students' satisfaction and practical skills. CONCLUSIONS: High-fidelity simulation produces good academic outcomes and is highly satisfying for students and teachers.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e860979f53c5aaec2bdd7cf88829f1ab0984d660",
+   "tldr": "High-fidelity simulation produces good academic outcomes and is highly satisfying for students and teachers.",
+   "influential": 2,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S0260691721002380/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4402514324",
+   "doi": "https://doi.org/10.1186/s12909-024-05977-z",
+   "title": "Application of AI-empowered scenario-based simulation teaching mode in cardiovascular disease education",
+   "year": 2024,
+   "cited_by": 74,
+   "authors": [
+    "Koulong Zheng",
+    "Zhiyu Shen",
+    "Z. Chen",
+    "Chang Che",
+    "Huixia Zhu"
+   ],
+   "venue": "BMC Medical Education",
+   "type": "article",
+   "abstract": "BACKGROUND: Cardiovascular diseases present a significant challenge in clinical practice due to their sudden onset and rapid progression. The management of these conditions necessitates cardiologists to possess strong clinical reasoning and individual competencies. The internship phase is crucial for medical students to transition from theory to practical application, with an emphasis on developing clinical thinking and skills. Despite the critical need for education on cardiovascular diseases, there is a noticeable gap in research regarding the utilization of artificial intelligence in clinical simulation teaching. OBJECTIVE: This study aims to evaluate the effect and influence of AI-empowered scenario-based simulation teaching mode in the teaching of cardiovascular diseases. METHODS: The study utilized a quasi-experimental research design and mixed-methods. The control group comprised 32 students using traditional teaching mode, while the experimental group included 34 students who were instructed on cardiovascular diseases using the AI-empowered scenario-based simulation teaching mode. Data collection included post-class tests, \"Mini-CEX\" assessments, Clinical critical thinking scale from both groups, and satisfaction surveys from experimental group. Qualitative data were gathered through semi-structured interviews. RESULTS: Research shows that compared with traditional teaching models, AI-empowered scenario-based simulation teaching mode significantly improve students' performance in many aspects. The theoretical knowledge scores(P < 0.001), clinical operation skills(P = 0.0416) and clinical critical thinking abilities of students(P < 0.001) in the experimental group were significantly improved. The satisfaction survey showed that students in the experimental group were more satisfied with the teaching scene(P = 0.008), Individual participation(P = 0.006) and teaching content(P = 0.009). There is no significant difference in course discussion, group cooperation and teaching style of teachers(P > 0.05). Additionally, the qualitative data from the interviews highlighted three themes: (1) Positive new learning experience, (2) Improved clinical critical thinking skills, and (3) Valuable suggestions and concerns for further improvement. CONCLUSION: The AI-empowered scenario simulation teaching Mode plays an important role in the improvement of clinical thinking and skills of medical undergraduates. This study believes that the AI-empowered scenario simulati",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c8892c6533489fdff92b5a6503cba809a43bda86",
+   "tldr": "Research shows that compared with traditional teaching models, AI-empowered scenario-based simulation teaching mode significantly improve students’ performance in many aspects, and is worthy of promotion in other courses.",
+   "influential": 4,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1186/s12909-024-05977-z.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2081441137",
+   "doi": "https://doi.org/10.33588/fem.152.633",
+   "title": "Simulación clínica de alto realismo: una experiencia en el pregrado",
+   "year": 2012,
+   "cited_by": 73,
+   "authors": [
+    "Javier Riancho",
+    "José M. Maestre",
+    "Ignacio del Moral",
+    "José A. Riancho"
+   ],
+   "venue": "Educación Médica",
+   "type": "article",
+   "abstract": "Introduction. Realistic clinical simulation is commonly used with physicians and other health professionals. However it has been rarely used with undergraduate students. The aim of this study was to explore its feasibility and acceptance with medical students. Materials and methods. Eight clinical scenarios representing common acute problems in medical practice were designed and implemented using a realistic manikin. In two consecutive years, groups of 6-8 students attended two cases during 30 min, followed by a 25-40 period for assessment and feedback. Students opinion was obtained by anonymous questionnaires. Results. Students considered the activity both \"useful\" (4.8 and 4.9 points in a 5-point scale) and \"interesting\" (4.9 and 4.9 points). Designing each scenario required about 3 hours. During a work day of a teacher, a nurse and a technician, 40 students were exposed to two scenarios. Conclusions. This pilot study suggest that realistic clinical simulations is both feasible and well-accepted by medical students, with reasonable resource requirements. Nevertheless, other studies are needed to confirm their usefulness to improve student learning and clinical performance.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W1974753535",
+   "doi": "https://doi.org/10.1016/j.euroneuro.2009.07.008",
+   "title": "Atomoxetine hydrochloride in the treatment of children and adolescents with attention-deficit/hyperactivity disorder and comorbid oppositional defiant disorder: A placebo-controlled Italian study",
+   "year": 2009,
+   "cited_by": 67,
+   "authors": [
+    "Grazia Dell’Agnello",
+    "Dino Maschietto",
+    "Carmela Bravaccio",
+    "Filippo Calamoneri",
+    "Gabriele Masi",
+    "Paolo Curatolo",
+    "Dante Besana",
+    "Francesca Romana Mancini",
+    "Andrea Rossi",
+    "Lynne Poole",
+    "Rodrigo Escobar",
+    "Alessandro Zuddas"
+   ],
+   "venue": "European Neuropsychopharmacology",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/49d7ee047aa17a086b845a713e789ab4f9fbfd20",
+   "tldr": "Treatment with atomoxetine of children and adolescents with ADHD and ODD, who did not initially respond to parental support, was associated with improvements in symptoms of ADHD andODD, and general health status.",
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1988292906",
+   "doi": "https://doi.org/10.1007/s10755-009-9128-x",
+   "title": "From Medicine to Teaching: The Evolution of the Simulated Interaction Model",
+   "year": 2009,
+   "cited_by": 65,
+   "authors": [
+    "Benjamin H. Dotger",
+    "Sharon Dotger",
+    "Michael J. Maher"
+   ],
+   "venue": "Innovative Higher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c42564bb8676f6af5d3021301b7194600798db92",
+   "tldr": "A partnership between a teacher preparation institution and a nearby medical institution is described, outlining specific procedures associated with the use of standardized parents, students, and paraprofessionals in helping future teachers and school leaders navigate common problems of practice.",
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2067483223",
+   "doi": "https://doi.org/10.1007/bf01670102",
+   "title": "Predictors of cross-informant syndromes among children and youths referred for mental health services",
+   "year": 1996,
+   "cited_by": 65,
+   "authors": [
+    "Catherine Stanger",
+    "Virginia V. MacDonald",
+    "Stephanie H. McConaughy",
+    "Thomas M. Achenbach"
+   ],
+   "venue": "Research on Child and Adolescent Psychopathology",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2ef73a74eb209e0243dc9c558736db066da1d5ea",
+   "tldr": "Throughout childhood and into young adulthood, parent ratings of most syndromes at the time of referral predicted the counterpart cross-informant syndrome construct at follow-up, controlling for other types of problems at referral.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2012243054",
+   "doi": "https://doi.org/10.1016/0022-4405(90)90036-7",
+   "title": "Diagnosis and assessment of attention deficit-hyperactivity disorder in children",
+   "year": 1990,
+   "cited_by": 63,
+   "authors": [
+    "David C. Guevremont",
+    "George J. DuPaul",
+    "Russell A. Barkley"
+   ],
+   "venue": "Journal of School Psychology",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b4f9ed1fe0ea64a2fdb3290b84f651038e377080",
+   "tldr": "An overview of Attention Deficit-Hyperactivity Disorder (AD-HD) in children and its behavioral correlates is provided, emphasizing clinical issues in assessment.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1996371474",
+   "doi": "https://doi.org/10.1007/s10857-014-9290-7",
+   "title": "Exploring iconic interpretation and mathematics teacher development through clinical simulations",
+   "year": 2014,
+   "cited_by": 55,
+   "authors": [
+    "Benjamin H. Dotger",
+    "Joanna O. Masingila",
+    "Mary Bearkland",
+    "Sharon Dotger"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7a3e528bca28821e15cf9788ffeeab7fb60cf494",
+   "tldr": "A single mathematics simulation is described and data from prospective mathematics teachers’ interactions with a standardized student on the issue of iconic interpretation is reported, as they guide a standardizedStudent through two different graphing problems.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2799813680",
+   "doi": "https://doi.org/10.1080/02607476.2018.1465661",
+   "title": "Parent-teacher conference communication: a guide to integrating family engagement through simulated conversations about student academic progress",
+   "year": 2018,
+   "cited_by": 54,
+   "authors": [
+    "Joan M. T. Walker",
+    "Angela M. Legg"
+   ],
+   "venue": "Journal of Education for Teaching International Research and Pedagogy",
+   "type": "article",
+   "abstract": "Teachers regularly communicate with families, yet few candidates are well-prepared for this professional activity. This gap can hinder family–school partnership and pupils’ success. Given that candidates’ opportunities to learn about family engagement (FE) depends on the decisions and values of individual teacher educators, we illustrate how FE can be integrated into an existing educator preparation programme. Specifically, we describe how to design and use simulated parent–teacher conferences (PTCs) to: foster candidates’ conference communication skills; assess their understanding of content knowledge and their ability to plan instruction. Specifically, we designed two simulation tasks that required candidates’ to analyse and respond to a given student assessment profile and then share their interpretation of the information in ways that developed parent–teacher partnership. Modelled after simulation-based medical education, we describe three steps teacher educators can take to integrate simulated PTCs into their existing curriculum. To illustrate how and why simulations impact professional readiness, we also describe the advantages, sequence and psychological processes of simulation training. A sample of candidate profiles across the two tasks are shared to illustrate what candidates take away from their experiences and the kinds of findings faculty may encounter when integrating simulation pedagogy.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/01ed3beabfa2a490816f549a85d7ef3ee813c703",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4319789337",
+   "doi": "https://doi.org/10.1080/02619768.2023.2175664",
+   "title": "Creating authenticity in simulation-based learning scenarios in teacher education",
+   "year": 2023,
+   "cited_by": 53,
+   "authors": [
+    "Orna Levin",
+    "Rivi Frei-Landau",
+    "Heidi Flavian",
+    "Erez C. Miller"
+   ],
+   "venue": "European Journal of Teacher Education",
+   "type": "article",
+   "abstract": "Clinical simulation is recognised as an authentic approach that relies on practice through simulations of real situations. The development of scenarios for evidence-based simulations is an important stage in planning simulations. Yet, in teacher education there is a paucity of research on the subject of simulation scenarios. The goal of the current study is to expand the range of existing knowledge, by examining teachers’ perceptions of authenticity in simulation-based learning (SBL) scenarios. Using a qualitative methodology and a case-study approach, the current study involved 59 teachers who participated in SBL workshops. Data analysis revealed three main themes related to the simulation scenario, which were identified as contributing to the authentic learning experience: (a) physical elements of the scenario environment, (b) contextual elements of the scenario event, (c) experiential elements of the scenario enactment. Theoretical, methodological, and practical aspects for developing scenarios are discussed.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/64b392725102a8a49eef93ed4905d452c4b1c354",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4417037445",
+   "doi": "https://doi.org/10.1108/978-1-62396-197-8",
+   "title": "“I Had No Idea!”: Clinical Simulations for Teacher Development",
+   "year": 2013,
+   "cited_by": 50,
+   "authors": [
+    "Benjamin H. Dotger"
+   ],
+   "venue": "Emerald Group Publishing Limited eBooks",
+   "type": "book",
+   "abstract": "Clinical simulations provide teachers with opportunities to enact professional knowledge, skills, and dispositions. Building on medical education’s long-standing use of standardized patients, this book infuses standardized individuals and clinical simulations into teacher education. As participating teachers engage with standardized parents, students, paraprofessionals, and community members, they encounter a variety of situations common to K-12 teaching. This book provides teacher educators and professional development facilitators with the background knowledge, training procedures for standardized individuals, logistical steps, and all documents necessary for successful implementation of twelve different clinical simulations. This book is constructed for teacher educators and school district personnel who intend to facilitate clinical simulations for teachers. Teachers serving as participants in the clinical simulations should consult the separate text: Clinical Simulations for Teacher Development: A Companion Manual for Teachers.’",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/541b1256586dfcf7aefa6e09cf7276cff04f05e5",
+   "tldr": "This book provides teacher educators and professional development facilitators with the background knowledge, training procedures for standardized individuals, logistical steps, and all documents necessary for successful implementation of twelve different clinical simulations.",
+   "influential": 7,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2024716652",
+   "doi": "https://doi.org/10.1016/j.ecns.2014.04.002",
+   "title": "NLN/Jeffries Simulation Framework State of the Science Project: Participant Construct",
+   "year": 2014,
+   "cited_by": 49,
+   "authors": [
+    "Carol Fowler Durham",
+    "Mary Cato",
+    "Kathie Lasater"
+   ],
+   "venue": "Clinical Simulation in Nursing",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bcb46d8349eeb0175cacff98c1976b75878d35b4",
+   "tldr": "Current literature and expertise were used to expand the original participant descriptors to four elements: demographics, roles/responsibilities, attributes, and values and found findings suggest that the construct be changed from student to participant.",
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2896102301",
+   "doi": "https://doi.org/10.1007/978-3-658-23940-4_17",
+   "title": "Bridging the theory-practice gap in teacher education: The design and construction of simulation-based learning environments",
+   "year": 2018,
+   "cited_by": 47,
+   "authors": [
+    "Karen De Coninck",
+    "Martín Valcke",
+    "Ine Ophalvens",
+    "Ruben Vanderlinde"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e0863e2c4d6f122ea604f7e0f75db41ac5ee0eaa",
+   "tldr": "This chapter aims to enhance insight into the core ideas underlying the design and construction of simulation-based learning environments in the context of parent-teacher communication by presenting a general design framework.",
+   "influential": 2,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/978-3-658-23940-4_17.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2093264965",
+   "doi": "https://doi.org/10.1002/sce.20375",
+   "title": "Examining how preservice science teachers navigate simulated parent–teacher conversations on evolution and intelligent design",
+   "year": 2009,
+   "cited_by": 45,
+   "authors": [
+    "Sharon Dotger",
+    "Benjamin H. Dotger",
+    "John W. Tillotson"
+   ],
+   "venue": "Science Education",
+   "type": "article",
+   "abstract": "Discussing the teaching of evolution with concerned parents is a challenge to any science teacher. Using the medical education pedagogy of standardized individuals within the field of teacher education, this article addresses how preservice science teachers elected to verbally interact with standardized parents who questioned the teaching of evolution and proposed alternative curricula. Analysis of video recordings of the simulated interactions yielded three primary themes connected to teachers' understandings of what “counts” as science, teachers' justifications for teaching evolution, and teachers' explanations of the impact of teaching evolution. © 2009 Wiley Periodicals, Inc. Sci Ed 94:552–570, 2010",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/03255bf537c82c8f7b11028cebe064f30f17ab4f",
+   "tldr": "Analysis of video recordings of the simulated interactions yielded three primary themes connected to teachers' understandings of what “counts” as science, teachers' justifications for teaching evolution, and teachers' explanations of the impact of teaching evolution.",
+   "influential": 2,
+   "oa_pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/sce.20375"
+  },
+  {
+   "openalex": "https://openalex.org/W2730184785",
+   "doi": "https://doi.org/10.1016/j.tate.2017.05.018",
+   "title": "The emergence of moral, professional, and political geographies in a clinically simulated parent-teacher interaction",
+   "year": 2017,
+   "cited_by": 43,
+   "authors": [
+    "Osman ÇİL",
+    "Benjamin H. Dotger"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ec498e57d174e5c7efe4fc7989cdb1ca4c6b1802",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4282977974",
+   "doi": "https://doi.org/10.1016/j.tate.2022.103798",
+   "title": "The virtual Sim(HU)lation model: Conceptualization and implementation in the context of distant learning in teacher education",
+   "year": 2022,
+   "cited_by": 40,
+   "authors": [
+    "Rivi Frei-Landau",
+    "Orna Levin"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c5018d8601523f233c04cf0eb11d1a6357b58edf",
+   "tldr": "This paper presents a novel simulation model, developed amidst COVID-19, given the need to adapt the (ordinarily used) human-based clinical simulations to an online platform, and conceptualizes the model, its features and utilization, addressing the distance-learning-related challenges.",
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2040077308",
+   "doi": "https://doi.org/10.1080/08878730.2011.581882",
+   "title": "EXPLORING THE EMOTIONAL GEOGRAPHIES OF PARENT–TEACHER CANDIDATE INTERACTIONS: AN EMERGING SIGNATURE PEDAGOGY",
+   "year": 2011,
+   "cited_by": 40,
+   "authors": [
+    "Benjamin H. Dotger",
+    "Steven Harris",
+    "Michael J. Maher",
+    "Amber Hansel"
+   ],
+   "venue": "The Teacher Educator",
+   "type": "article",
+   "abstract": "This article explores preservice teachers' emotional responses to simulated parent–teacher conferences. The authors examine the transfer of a medical education pedagogy as it is diffused to teacher education, scrutinizing the types of emotional responses teachers exhibited as they engaged with standardized parents in six clinical parent conferencing situations. Resulting data indicate the importance of this pedagogy in exposing preservice teachers to parent/caregiver contexts, professional communications, and the emotional terrain of school-family partnerships.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b86c5a76da9e4a34c703b537ace1a8b01df426f4",
+   "tldr": "The authors examine the transfer of a medical education pedagogy as it is diffused to teacher education, scrutinizing the types of emotional responses teachers exhibited as they engaged with standardized parents in six clinical parent conferencing situations.",
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2315658584",
+   "doi": "https://doi.org/10.5539/jel.v5n2p285",
+   "title": "Using Simulated Parent-Teacher Talks to Assess and Improve Prospective Teachers’ Counseling Competence",
+   "year": 2016,
+   "cited_by": 39,
+   "authors": [
+    "Mara Gerich",
+    "Bernhard Schmitz"
+   ],
+   "venue": "Journal of Education and Learning",
+   "type": "article",
+   "abstract": "In research on parental involvement and teacher professionalization, counseling parents on the support of their children’s learning processes is considered to be an increasingly important competence area of teachers. However, to date little research has been conducted on the development of appropriate approaches to the assessment of teachers’ counseling competence. The current study describes the validation of a behavior-based instrument for the assessment of teachers’ counseling competence including counseling talk simulations with standardized parents as well as the examination of its suitability as an intervention for the improvement of participants’ counseling competence. The validation was carried out within the framework of a longitudinal quasi-experimental study with 51 prospective teachers. Multivariate repeated measures MANOVAs revealed the suitability of the counseling talk simulations both as an assessment instrument and an intervention. Results provide numerous implications for teacher preparation and continuing education, for example, the use of the counseling talk simulations as a didactical tool within the framework of teacher training programs.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a151761695b3b0679362dd95705df3b9e73e3b8e",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://ccsenet.org/journal/index.php/jel/article/download/57550/31453"
+  },
+  {
+   "openalex": "https://openalex.org/W2797114236",
+   "doi": "https://doi.org/10.1080/01626620.2018.1424658",
+   "title": "The Practice of Partnering: Simulated Parent–Teacher Conferences as a Tool for Teacher Education",
+   "year": 2018,
+   "cited_by": 36,
+   "authors": [
+    "Debi Khasnabis",
+    "Simona Goldin",
+    "Matthew Ronfeldt"
+   ],
+   "venue": "Action in Teacher Education",
+   "type": "article",
+   "abstract": "Partnering with families in ways that support children’s learning is a skill that is central to high-quality teaching. Parent–teacher conferences are a key site for teachers to learn how to leverage family resources in service of instruction. To know how to support the development of well-started beginners, teacher education (TE) programs must design substantive opportunities for interns to learn to bridge students’ work in schools on academic content with their home and community-based experiences; they must also be able to assess teacher candidates’ capacities to enact this learning. The authors report on their efforts to design a simulated parent–teacher conference, used here as a pre-assessment, as a means for assessing interns’ capacities to interact with and learn from diverse families to better support the needs of students. They refer to these skills as “partnering practices.”",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a359768e10d33ba7242cf5d8aeaa8fc758e8b401",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "http://deepblue.lib.umich.edu/bitstream/2027.42/147158/1/tesj385.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4304163431",
+   "doi": "https://doi.org/10.1080/02619768.2022.2134006",
+   "title": "Promoting socio-emotional learning competencies in teacher education through online clinical simulations",
+   "year": 2022,
+   "cited_by": 33,
+   "authors": [
+    "Ronen Kasperski",
+    "Merav Esther Hemi"
+   ],
+   "venue": "European Journal of Teacher Education",
+   "type": "article",
+   "abstract": "Increasing research indicates the effectiveness of simulation-based learning as a means of socio-emotional learning (SEL). Traditionally, simulations are conducted face-to-face (FTF) with a live actor in the role of the ‘other’. The outbreak of COVID-19 led to the shifting of simulations to online settings. To explore the differences between FTF and online conditions, questionnaires were administered to 49 FTF participants, 87 online participants, and 50 control participants; 11 participants who experienced both experimental conditions were interviewed. Results revealed that online simulations contributed to similar SEL growth as FTF. Interviews highlighted differences in the subjective experience of FTF and online participants.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/eb4fc2e5d38ba439219b3442b1d3c8755add80f4",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2561582825",
+   "doi": "https://doi.org/10.1097/01.nep.0000000000000069",
+   "title": "Critical Conversations: The NLN Guide for Teaching Thinking",
+   "year": 2016,
+   "cited_by": 32,
+   "authors": [
+    "Susan Gross Forneris",
+    "Mary K. Fey"
+   ],
+   "venue": "Nursing Education Perspectives",
+   "type": "editorial",
+   "abstract": "NLN Guide to Teaching ThinkingThe National League for Nursing will publish a monograph titled The NLN Guide to Teaching Thinking in 2017. The guide is a response to the call to action for nurse educators outlined in the NLN vision statement “Debriefing Across the Curriculum” (written in collaboration with INASCL, International Association for Clinical Simulation and Learning). This vision statement encourages nurse educators to let go of their long-held assumptions and reframe how they see the teaching/learning process and the student-teacher relationship. The challenge is to shift the emphasis from depositing content into passive learners to using content in realistic settings. Here we briefly describe three concepts outlined in the NLN Guide for Teaching Thinking: context, content, and course. Figure 1 outlines these concepts in terms of questions for the learner and directions for the educator or guide. Recent advances in theory-based debriefing methods used in simulation (Dreifuerst, 2012; Eppich & Cheng, 2015; O’Donnell et al., 2009; Rudolph, Simon, Dufresne, & Raemer, 2006) illustrate the value critical conversations have on the teaching/learning process. The theoretical underpinnings of these debriefing methods have at their core an emphasis on being critical, that is, the ability to examine and share perspectives (Freire, 1970). It is a process of assessing what is relevant and determining the reasons for our actions.FIGURE 1: Critical conversations: The NLN guide for teaching thinking. The NLN Guide for Teaching Thinking captures this critical core. The guide provides a structure that educators can use in conversations to guide students to discern what is meaningful and relevant and use their knowledge to work through the problems of nursing practice. Context Being critical incorporates the complexities of context (Brookfield, 2000; Mezirow, 2000). Context is defined as the nature of the world in a given moment. Culture, facts, ideals, concepts, rules, principles, and underlying assumptions all shape how we construct knowledge. Argyris and Schön (Argyris, 1992; Argyris & Schön, 1974; Schön, 1983, 1987) suggest that context impacts the knowledge we use and how we interpret our actions and the actions of others. In order to understand the context of a situation, the dialogue must first focus on what is known, seen, and/or heard. Focusing the conversation on objective, observable data gives educators and learners a way to examine any underlying assum",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4629b46079302079e875e8c0f03a7110a352528d",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2770949576",
+   "doi": "https://doi.org/10.1016/j.nedt.2017.11.007",
+   "title": "Influence of undergraduate nursing student teaching methods on learning standard precautions and transmission-based precautions: Experimental research",
+   "year": 2017,
+   "cited_by": 30,
+   "authors": [
+    "Maria Soledad Kappes"
+   ],
+   "venue": "Nurse Education Today",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9f0fe532c2d10c82baae22f2f4d03c7e2d23911b",
+   "tldr": "This study demonstrates that it is possible to transfer some teaching subjects on the prevention of Healthcare Associated Infections to self-learning by means of virtual teaching strategies with good results.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3194901636",
+   "doi": "https://doi.org/10.1080/02671522.2021.1961291",
+   "title": "Exploring the effectiveness of clinical simulations to develop student teachers’ parent-teacher communication competence",
+   "year": 2021,
+   "cited_by": 25,
+   "authors": [
+    "Karen De Coninck",
+    "Karolien Keppens",
+    "Martín Valcke",
+    "Heidelinde Dehaene",
+    "Jan De Neve",
+    "Ruben Vanderlinde"
+   ],
+   "venue": "Research Papers in Education",
+   "type": "article",
+   "abstract": "This study investigated the effectiveness of clinical simulations (CS) as an instructional strategy to prepare student teachers to conduct parent-teacher conferences. A pre-test/post-test study was set up in order to study the impact of online (n = 181) and face-to-face CS (n = 95) on student teachers’ parent-teacher communication competence (PTCC). Assessment of PTCC development was based on a video-based instrument and a self-efficacy scale. Results suggested that both types of CS are effective instructional strategies to improve student teachers’ PTCC. Both student teachers’ self-efficacy beliefs and situation-specific skills regarding parent-teacher communication improved. Implications and directions for future research are discussed.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/74a5cf4fe5c62a1be323b99686f17ba5b193c8a3",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://biblio.ugent.be/publication/8739381"
+  },
+  {
+   "openalex": "https://openalex.org/W297352995",
+   "doi": null,
+   "title": "From Know How to Do Now: Instructional Applications of Simulated Interactions within Teacher Education",
+   "year": 2011,
+   "cited_by": 23,
+   "authors": [
+    "Benjamin H. Dotger"
+   ],
+   "venue": "Teacher education & practice",
+   "type": "article",
+   "abstract": "The induction years of teaching challenge novice educators to quickly transition from what they learned as teacher candidates into what they can do as emerging professionals. This article outlines a simulated interaction methodology to help bridge teacher preparation and practice. Building from examples of simulated interactions between teacher candidates and standardized individuals, it focuses on four distinct research and instructional applications of the simulated interaction methodology within broader teacher education contexts. (Contains 4 notes.)",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4287377269",
+   "doi": "https://doi.org/10.1080/14623943.2022.2103106",
+   "title": "Reflective processes in clinical simulations from the perspective of the simulation actors",
+   "year": 2022,
+   "cited_by": 21,
+   "authors": [
+    "Orna Levin"
+   ],
+   "venue": "Reflective Practice",
+   "type": "article",
+   "abstract": "Simulation-based learning (SBL) relies on reflective practices presented from the perspectives of the participants, instructors, and actors. To date, most research in SBL has examined the reflectivity of the simulation participants and simulation instructors; only a few have considered the professional actors’ perspectives, and these did not explore their reflective activity in depth. This study is the first attempt to focus specifically on the reflective practices of the professional simulation actors in the SBL process. Fifteen professional simulation actors participated in this case study. Triangulation was achieved by using three data collection tools: reflections, interviews, and focus groups. An inductive analysis of the data revealed the professional actors’ efforts to establish a reflexive relationship with the simulation participants and its significance in the SBL process. The adoption of the clinical model, originating from the medical field, in the field of teacher education, as well as the study’s focus on the practice of reflectivity rather than on specific content, suggests that the findings regarding the simulation actors’ reflective processes may be applied to other fields.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8ead7a1562f1773a4efa85d9309ce6bd1bf06427",
+   "tldr": "The adoption of the clinical model, originating from the medical field, in the field of teacher education, as well as the study’s focus on the practice of reflectivity rather than on specific content, suggests that the findings regarding the simulation actors’ reflective processes may be applied to other fields.",
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2588629281",
+   "doi": "https://doi.org/10.1177/1321103x18773102",
+   "title": "In the limelight: Utilizing clinical simulations to enhance music teacher education",
+   "year": 2018,
+   "cited_by": 18,
+   "authors": [
+    "Benjamin H. Dotger",
+    "Elisa Macedo Dekaney",
+    "John C. Coggiola"
+   ],
+   "venue": "Research Studies in Music Education",
+   "type": "article",
+   "abstract": "In field placements, preservice music teachers (PMTs) rarely have the opportunity to communicate one-to-one with parents/caregivers. Situated within a clinical environment, this study examines how PMTs engage with a concerned mother whose daughter did not have a successful audition for a school musical. We approach this inquiry from a unique perspective, drawing on a pedagogy comprehensively used to prepare physicians, and using it with our own PMTs. We begin by outlining medical education’s use of simulations with standardized patients to prepare future medical professionals to effectively engage with patients. Then, we turn attention to the music simulation designed for our PMTs, the challenges they all faced from the same concerned mother, and the data resulting from their face-to-face conversations. Implications center on the use of clinical simulations as a pedagogy to enhance music teacher preparation.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f9e3855e429223ab31db3e2343aeaa3047a050eb",
+   "tldr": "This study examines how PMTs engage with a concerned mother whose daughter did not have a successful audition for a school musical, drawing on a pedagogy comprehensively used to prepare physicians, and using it with their own PMTs.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4405647412",
+   "doi": "https://doi.org/10.3390/educsci14121398",
+   "title": "Sámi Body-Based Measuring in the Mathematics Classroom—The Development of a Model for Teaching",
+   "year": 2024,
+   "cited_by": 15,
+   "authors": [
+    "Anne Birgitte Fyhn",
+    "Dina Nilsdatter Somby",
+    "Aile Hætta Karlsen"
+   ],
+   "venue": "Education Sciences",
+   "type": "article",
+   "abstract": "According to Norway’s Core Curriculum all students are to learn about Sámi issues, and the subject of mathematics is not exempt from it. Central to the Sámi tradition is non-standardized individual body-based measuring. Two Sámi pre-service teachers taught Sámi traditional measuring in an urban school where most students are non-Sámi. Their idea was for students to experience the usefulness of using their own bodies as measuring tools. Afterwards, a teacher educator interviewed the pre-service teachers about their experiences. The teaching unit was planned as if it were to be taught in a Sámi school, except that the language of instruction was Norwegian. Analysis shows how the teaching unit aligns with the suggestions and recommendations of Norway’s Truth and Reconciliation Commission. Analysis with respect to the Theory of Didactical Situations framework, TDS, which has not been developed for Indigenous education, show that TDS contributes to improving the teaching unit’s plan. We recommend that Sámi traditional measuring should be taught by Sámi teachers to more non-Sámi students, and we present a revised teaching plan. However, because there is a significant lack of Sámi teachers, we recommend that non-Sámi teachers use our plan as a model for teaching Sámi traditional measuring.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ded9d05894888795dbc6425e0e491024cfe1ffd3",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.mdpi.com/2227-7102/14/12/1398/pdf?version=1734682707"
+  },
+  {
+   "openalex": "https://openalex.org/W2563630920",
+   "doi": null,
+   "title": "\"How Can I Help?\": Practicing Familial Support through Simulation",
+   "year": 2016,
+   "cited_by": 15,
+   "authors": [
+    "April B. Coughlin",
+    "Benjamin H. Dotger"
+   ],
+   "venue": "Teacher education quarterly (Claremont, Calif.)",
+   "type": "article",
+   "abstract": "Teachers face numerous challenges in daily practice, including situations that involve the health, safety, and well-being of students and families. When harassment and physical abuse impact K-12 students, these situations pose unexpected challenges to novice teachers working to support their students. In this article, the authors report on a study of preservice secondary teachers' (PSTs) simulated interactions with a mother who presents evidence of physical and verbal abuse, illuminating how PSTs navigate the uncertainties and challenges of domestic violence. To begin, the authors describe the concept of a clinical simulation, its origin in medical education, and its influence on teacher education. They outline their design and implementation procedures for the Summers simulation, where each PST interacted with an actor carefully trained to portray a timid Mrs. Summers, who is worried about her son's emerging abusive tendencies. Drawing from the resulting simulation video data, the authors focus their discussion and implications on the introduction of, and rehearsal within, professional uncertainty and how approximating uncertainty can foster teacher learning.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3005002046",
+   "doi": "https://doi.org/10.1080/07370008.2020.1722128",
+   "title": "“That’s Obviously Really Insensitive:” Attuning to Marginalization in a Parent-Teacher Encounter",
+   "year": 2020,
+   "cited_by": 14,
+   "authors": [
+    "Grace A. Chen"
+   ],
+   "venue": "Cognition and Instruction",
+   "type": "article",
+   "abstract": "This paper draws on Ahmed’s construct of affective economies to explore the role of affect in explaining how marginalization becomes (re)produced in pre-service teachers’ encounters with an actor playing a Kurdish refugee mother in a simulated parent-teacher conference. Through an interpretive case study of four matched-pair pre-service teachers, this paper argues that affective explanations can complement an ideological perspective on marginalization. It does so by attending to the systemic production of marginalization and to the historicized selves and attunements of both pre-service teachers and the actor, and by illustrating the opportunities afforded for reproduction or resistance in particular encounters. The affective approach offers alternate entry points for teacher educators interested in the development of justice-oriented pre-service teachers.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3b95f78ac71f38321eaed6468a5db795386d104b",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2863836822",
+   "doi": "https://doi.org/10.1007/978-3-319-93836-3_8",
+   "title": "Engaging Teacher Identities in Teacher Education: Shifting Notions of the “Good Teacher” to Broaden Teachers’ Learning",
+   "year": 2018,
+   "cited_by": 13,
+   "authors": [
+    "Grace A. Chen",
+    "Ilana Seidel Horn",
+    "Susan Bobbitt Nolen"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8e2a7b96bbecea650c89fc0428ea92057b8b41cd",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4407134766",
+   "doi": "https://doi.org/10.3390/educsci15020182",
+   "title": "Exploring Simulated Practice in Teacher Education: Opportunities to Professionalize the Teacher Role",
+   "year": 2025,
+   "cited_by": 12,
+   "authors": [
+    "Toril Aagaard",
+    "Agnete Andersen Bueie",
+    "Jo Inge Johansen Frøytlog"
+   ],
+   "venue": "Education Sciences",
+   "type": "article",
+   "abstract": "In Norway, as in many other countries worldwide, student teachers often report a lack of coherence between their practice experiences and the teacher training provided on campus. For example, student teachers request more practice-relevant campus training on themes like parent–teacher conferences. Employers worldwide expect universities to prepare graduates to innovate practices. This empirical article addresses these challenges by engaging student teachers in simulation-based practice designs (SPDs), which include a class brief, group sessions with simulated parent–teacher conferences, and a debrief. The students are encouraged to act with agency and approach the simulated situations critically. Overall, this study shows that students are highly engaged and task-oriented across SPDs. The survey data (n = 39) show that students perceive the simulation experiences as relevant preparation for their future practice. Audio recordings (215 min) and field notes indicate that they are triggered to critically reflect on and generate ideas for addressing challenges in the simulated situations. There are instances of linking theory with practice, and even some “thinking outside the box”. SPDs provide valuable opportunities to professionalize the teacher role but could benefit from more support and time to bridge the gap between theory and practice and encourage more innovative thinking.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c15eda5ba0536ac0f210660ce9cc53700caed21b",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.mdpi.com/2227-7102/15/2/182/pdf?version=1738677788"
+  },
+  {
+   "openalex": "https://openalex.org/W4411365259",
+   "doi": "https://doi.org/10.1080/02619768.2025.2519774",
+   "title": "‘Reflecting on every move’: the role of video in simulation-based learning for teacher Education",
+   "year": 2025,
+   "cited_by": 11,
+   "authors": [
+    "Orna Levin"
+   ],
+   "venue": "European Journal of Teacher Education",
+   "type": "article",
+   "abstract": "Simulation-based learning (SBL) is a promising tool for enhancing reflective practice in teacher education. This study addresses a gap in the literature concerning the role of video in SBL for improving preservice teachers’ (PSTs) reflective abilities. It examines PSTs’ perceptions of video use in SBL and key technological features that contribute to their learning. A qualitative case study was conducted with 35 PSTs in clinical simulations. Data from reflections and portfolios were thematically analysed, revealing three main themes: (1) using video for learning and development, (2) emotional aspects of video use, and (3) technological features supporting learning. The findings align with deliberate practice theory, highlighting structured, goal-oriented practice with feedback. The study underscores video’s potential to deepen reflective practices, foster professional growth, and create a holistic learning experience. Challenges related to SBL, including stress and group dynamics, are discussed, providing insights for designing effective video-enhanced simulations.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/28450b1ee5170832491e6c8c38cded5f45e086e0",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W7140119207",
+   "doi": "https://doi.org/10.1080/14623943.2026.2647747",
+   "title": "From simulations to practice: the implementation of SEL competencies in teacher Education",
+   "year": 2026,
+   "cited_by": 5,
+   "authors": [
+    "Ronen Kasperski",
+    "Merav Esther Hemi"
+   ],
+   "venue": "Reflective Practice",
+   "type": "article",
+   "abstract": "This study investigates the dynamics of implementing Social-Emotional Learning (SEL) competencies in K-12 educators’ practices following clinical simulations designed for teacher training. Utilising a mixed methods approach, the research explores factors that facilitate or hinder the application of SEL. The qualitative part included 14 in-depth interviews; the quantitative part involved 146 pre-service and 70 in-service educators engaged in simulation workshops. The findings highlight six key facets that influence SEL competency enactment: pre-simulation attitudes, immersive experiences, sense of security, collaborative reflections, self-awareness development, and repeated practice. Quantitative analysis reveals that sense of security and immersion significantly correlate with overall SEL competencies, while self-awareness primarily impacts cognitive SEL aspects. The study highlights the need to adhere to strict standards in integrating these factors into simulation design to enhance the enactment of SEL competencies.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/84a2e79dda71cb2af167e140f959afcf1cf42738",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4238825887",
+   "doi": "https://doi.org/10.35542/osf.io/jf348",
+   "title": "Teacher Moments: A digital clinical simulation platform with extensible AI architecture",
+   "year": 2021,
+   "cited_by": 5,
+   "authors": [
+    "Garron Hillaire",
+    "Rick Waldron",
+    "Chas Murray",
+    "Ritam Dutt",
+    "G. R. Marvez",
+    "Laura R. Larke",
+    "Carolyn Penstein Rosé",
+    "Justin Reich"
+   ],
+   "venue": "EdArXiv (OSF Preprints)",
+   "type": "preprint",
+   "abstract": "Teacher Moments is an open source platform that allows the authoring of simulations used for education which we recently revised to integrate intelligent coaching agents. The initial simulation development for Teacher Moments focused on teacher education, but the platform is actively used for professional development with nurses, psychologists, police officers, judges, and attorneys. Simulations can range in complexity from single-user simulations to multi-user role-play simulations. Single-user simulations provide opportunities for participants to respond using text or audio inputs while multiuser simulations extend those response types to include chat functionality. To support participant learning, Teacher Moments simulations can now be configured to include intelligent coaching agents that review participant inputs, identify salient patterns in text or speech, and respond with feedback and coaching supports. Teacher Moments can be configured to incorporate text or audio binary classifiers or include conversational agents into the chat feature. Once a classifier is configured there is functionality to dynamically display content based on audio or text classification when authoring the simulation. In addition, conversational agents can interject comments into the chat directed at either a particular participant or to all participants in a chat. Finally, there is a new integrated labeling component that supports collecting binary labels from participants for text or audio data, which can be used either to validate the accuracy of a classifier or to establish training data for a classifier. In this demo, we will: 1) highlight GitHub repositories designed to support the deployment of classifiers that can be integrated into Teacher Moments; 2) demonstrate a conversational agent integrated into the chat feature to provide intelligent supports; 3) illustrate how binary classification can trigger the dynamic display of content providing options for dynamic learning supports; and 4) demonstrate how the labeling component can be used for either validation of a classifier or collection of training data.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f1da22d7016d7894f2dd42870191fb4a4daaeae0",
+   "tldr": "There is a new integrated labeling component that supports collecting binary labels from participants for text or audio data, which can be used either to validate the accuracy of a classifiers or to establish training data for a classifier.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4377194504",
+   "doi": "https://doi.org/10.21248/l1esll.2023.23.1.381",
+   "title": "Learning-Teaching Processes in Online Clinical Simulation within Disciplinary Training of Literature",
+   "year": 2023,
+   "cited_by": 4,
+   "authors": [
+    "Orna Levin",
+    "Yael Segev"
+   ],
+   "venue": "L1 Educational Studies in Language and Literature",
+   "type": "article",
+   "abstract": "Clinical simulations have been developed as a tool for coping with complex professional situations. In recent decades, clinical simulation has been integrated into teacher education for pedagogical training. Amidst the COVID-19 pandemic, an online clinical simulation model was developed, given the need to adapt the human-based clinical simulations to an online platform. This study examined the learning and teaching processes experienced during online clinical simulations applied in the context of discipline-specific training. Specifically, these processes were investigated by collecting data representing the perceptions of 98 preservice literature teachers. The analyzed data yielded three themes, describing the participants’ perceived gains from the online teaching-learning processes: (1) The strengthening of preservice teachers’ discipline-specific involvement (2) The formulation of a professional understanding of discipline-specific teaching processes (3) Ways to promote meaningful discussions in literature lessons. The study expands the field of clinical simulation use in teacher training to include discipline-specific gains, in this case by demonstrating the interplay between the world of simulation and the world of literature.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/80684aed67f748299d0ddb756196bdf848423a8b",
+   "tldr": "The study expands the field of clinical simulation use in teacher training to include discipline-specific gains, in this case by demonstrating the interplay between the world of simulation and theworld of literature.",
+   "influential": 0,
+   "oa_pdf": "https://l1research.org/article/download/381/422"
+  },
+  {
+   "openalex": "https://openalex.org/W4411185381",
+   "doi": "https://doi.org/10.1002/tesq.3406",
+   "title": "Teacher Candidates' Negotiation of Deficit Discourse about Multilingual Learners in a Clinical Simulation",
+   "year": 2025,
+   "cited_by": 3,
+   "authors": [
+    "Jessica Fundalinski",
+    "Benjamin H. Dotger"
+   ],
+   "venue": "TESOL Quarterly",
+   "type": "article",
+   "abstract": "Teachers and teacher candidates have been documented using deficit discourse about multilingual learners (MLs), but little is known about how dialogic interactions take place or how such language is challenged in real time. This study examines how undergraduate teacher candidates (TCs) engage in a simulated conversation with a teacher colleague who uses deficit discourse toward MLs. The resulting data highlight how TCs use both resistance strategies to navigate deficit discourse, while also tacitly endorsing and approving deficit discourse at other conversation markers. Implications center on how schools of education can use simulations as practice‐based spaces to challenge deficit discourse.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/50e60d6cc6408f3fdb782f3deaad883fb20ff1de",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/tesq.3406"
+  },
+  {
+   "openalex": "https://openalex.org/W7126296648",
+   "doi": null,
+   "title": "Simulating more equitable discussions: using teacher moments and practice based teacher education in mathematical professional learning",
+   "year": 2021,
+   "cited_by": 3,
+   "authors": [
+    "Gregory Benoit",
+    "Rachel B. Slama",
+    "Roya Madoff Moussapour",
+    "Justin Reich",
+    "Nancy Anderson"
+   ],
+   "venue": "OpenBU (Boston University)",
+   "type": "conference-paper",
+   "abstract": "Digital simulations have become an increasingly popular approach to practice-based teacher education. In this paper we report on a professional learning intervention where we used digital clinical simulations to help mathematics teachers’ fluency in facilitating both small group and whole group discussion. Further we discuss implications of digital clinical simulation as a tool that can help mathematics educators develop, practice, and further support their teaching.",
+   "groups": [
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W7136739200",
+   "doi": "https://doi.org/10.56200/mentor.v5i1.12411",
+   "title": "Clinical simulation with artificial intelligence in university training",
+   "year": 2026,
+   "cited_by": 2,
+   "authors": [
+    "Isidro Lapuente Álvarez",
+    "Carmen Jeanneth Posso Pacheco",
+    "Erika Elvia Posso Pacheco"
+   ],
+   "venue": "MENTOR revista de investigación educativa y deportiva",
+   "type": "article",
+   "abstract": "Educational simulation with artificial intelligence offers potential to strengthen university teacher education; however, its implementation remains limited and there is scarce evidence regarding teachers’ perceptions of its formative use. The objective of this study was to analyze the perceptions of university professors in education programs regarding the use of clinical simulation with artificial intelligence as a training strategy in higher education. A qualitative phenomenological–interpretative study was conducted based on interviews with 43 professors from nine Ecuadorian universities offering education programs. The information was analyzed through thematic analysis with coding and categorization supported by Atlas.ti software version 23. The professors recognized that clinical simulation with artificial intelligence strengthens pedagogical decision-making, classroom management, and teacher reflection. They also pointed out institutional requirements such as technological infrastructure, specialized teacher training, and curricular integration for its implementation. It is concluded that clinical simulation with artificial intelligence strengthens teacher education by integrating theory and practice through simulated pedagogical scenarios, although its effective implementation requires teacher training, technological infrastructure, and curricular integration.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/df20eb14885eed3e2c12abb9dc3ad445b61f0210",
+   "tldr": "It is concluded that clinical simulation with artificial intelligence strengthens teacher education by integrating theory and practice through simulated pedagogical scenarios, although its effective implementation requires teacher training, technological infrastructure, and curricular integration.",
+   "influential": 0,
+   "oa_pdf": "https://revistamentor.ec/index.php/mentor/article/download/12411/10377"
+  }
+ ]
+}

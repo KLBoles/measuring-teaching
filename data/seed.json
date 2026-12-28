@@ -187,6 +187,61 @@
    "id": "team",
    "name": "TEAM General Educator Rubric (Tennessee)",
    "q": "\"Tennessee Educator Acceleration Model\" OR (TEAM AND Tennessee AND (\"teacher evaluation\" OR observation OR rubric)) OR (Tennessee AND \"teacher evaluation\" AND (observation OR \"observation scores\")) OR (\"TAP\" AND \"Teacher Advancement Program\" AND (rubric OR observation OR evaluation))"
+  },
+  {
+   "id": "istof",
+   "name": "International System for Teacher Observation and Feedback (ISTOF)",
+   "q": "\"International System for Teacher Observation and Feedback\" OR ISTOF"
+  },
+  {
+   "id": "qti",
+   "name": "Questionnaire on Teacher Interaction (QTI)",
+   "q": "\"Questionnaire on Teacher Interaction\""
+  },
+  {
+   "id": "profvision",
+   "name": "Professional vision / Observer video assessment",
+   "q": "\"professional vision\" AND (teachers OR teacher OR classroom)"
+  },
+  {
+   "id": "sjt",
+   "name": "Situational judgment tests for teaching",
+   "q": "(\"situational judgment test\" OR \"situational judgement test\" OR \"situational judgment tests\" OR \"situational judgement tests\") AND (teacher OR teachers OR teaching)"
+  },
+  {
+   "id": "csas",
+   "name": "Classroom Strategies Assessment System (CSAS)",
+   "q": "\"Classroom Strategies Assessment System\""
+  },
+  {
+   "id": "criop",
+   "name": "Culturally Responsive Instruction Observation Protocol (CRIOP)",
+   "q": "\"Culturally Responsive Instruction Observation Protocol\" OR CRIOP"
+  },
+  {
+   "id": "tseda",
+   "name": "Dialogue analysis schemes (T-SEDA, SEDA, CDAS)",
+   "q": "\"Teacher Scheme for Educational Dialogue Analysis\" OR \"Scheme for Educational Dialogue Analysis\" OR \"Cambridge Dialogue Analysis Scheme\" OR T-SEDA"
+  },
+  {
+   "id": "farrop",
+   "name": "Formative assessment observation rubrics (FARROP)",
+   "q": "\"Formative Assessment Rubrics\" OR FARROP OR (\"formative assessment\" AND \"observation protocol\")"
+  },
+  {
+   "id": "clinsim",
+   "name": "Clinical simulations with standardized individuals",
+   "q": "(\"clinical simulation\" OR \"clinical simulations\" OR \"standardized parent\" OR \"standardized individuals\" OR \"simulated parent\") AND (teacher OR teachers OR \"teacher education\")"
+  },
+  {
+   "id": "marzano",
+   "name": "Marzano Teacher Evaluation Model",
+   "q": "\"Marzano Teacher Evaluation Model\" OR \"Marzano Focused Teacher Evaluation\" OR (Marzano AND \"teacher evaluation\")"
+  },
+  {
+   "id": "mtp",
+   "name": "MyTeachingPartner (CLASS-based video coaching)",
+   "q": "\"MyTeachingPartner\" OR \"My Teaching Partner\""
   }
  ],
  "excluded": [
