@@ -1,0 +1,32 @@
+{
+  "title": "Measuring Teaching for Pre-Service Teacher Education",
+  "short": "Measuring Teaching",
+  "lede": "This catalog covers observation protocols, rubrics, assessments, approximations of practice and practical measures that can inform mathematics teacher education. It reads each one through two lenses: teacher quality and practice-based teacher education.",
+  "intro": [
+    "Each entry describes what the measure captures, how it has been used with pre-service teachers (PSTs), what the reliability and validity evidence suggests, and practical considerations for teacher educators. The literature behind each entry was harvested from OpenAlex and Semantic Scholar, and every paper cited on the site links back to its record.",
+    "The scope is deliberately formative and practice-facing. Large summative, licensure and accountability instruments are left out, such as edTPA and other portfolio assessments, Praxis, and value-added models (see Methods). The Measures of Effective Teaching (MET) study is included as an evidence base, because its findings bear on almost every observation protocol here."
+  ],
+  "tq_intro": "The teacher-quality literature distinguishes between what teachers know, how they perceive and reason about classroom situations, what they do, and what students experience. Measures differ in which of these layers they target. That matters for PSTs, whose knowledge and situated judgement can be assessed long before they have a classroom of their own.",
+  "tq_layers": {
+    "Knowledge for teaching": "Content and pedagogical content knowledge measured outside of instruction, usually with items or tasks (MKT, CKT).",
+    "Situated perception & decision-making": "Noticing, interpreting and deciding how to respond to classroom situations, usually measured with video or vignettes. This is the bridge between knowledge and action in the 'competence as a continuum' model (Blömeke and colleagues).",
+    "Enacted instructional practice": "What the teacher does while teaching: tasks, questioning, explanation, orchestrating discussion. This can be observed in rehearsals, simulations or real classrooms.",
+    "Classroom interactions & climate": "The quality of teacher–student and student–student interaction, emotional support and organization, usually captured by content-general protocols.",
+    "Student experience": "Students' own reports of instruction (for example, surveys of discussion quality or teaching)."
+  },
+  "pbte_intro": "Practice-based teacher education organizes PST learning around the practices of teaching. Grossman and colleagues (2009) describe three pedagogies: representations of practice (seeing it), decompositions of practice (naming its parts) and approximations of practice (trying it in settings of reduced complexity). Frameworks of core or high-leverage practices name what to decompose. Cycles of enactment and investigation (McDonald, Kazemi and Kavanagh, 2013) link rehearsal, enactment with students and analysis. Measures play a different role at each point.",
+  "pbte_uses": {
+    "Representation (making practice visible)": "A protocol's rubric and anchor videos show PSTs what a practice looks like at different levels of quality.",
+    "Decomposition (naming components of practice)": "Dimensions and indicators give teacher educators and PSTs a shared vocabulary for the parts of a practice.",
+    "Approximation (scoring rehearsals/simulations)": "A rubric or task can be scored when PSTs enact a practice in a rehearsal, a simulation or with a standardized student.",
+    "Field observation (practicum/student teaching)": "The instrument can be used by supervisors or mentors to observe PSTs teaching in schools.",
+    "Feedback & coaching": "Results can be turned into specific, actionable feedback between observations.",
+    "Program improvement & research": "Aggregated scores can inform course and program design, or serve as research outcomes."
+  },
+  "caveats": [
+    "Entries summarize published work as harvested on the date shown. They are a starting point, not a substitute for reading the instrument's manual and validation studies.",
+    "Most observation protocols were developed and validated with in-service teachers. Evidence for using them with PSTs is thinner, and each entry says what was found.",
+    "Literature counts come from title-and-abstract searches in OpenAlex. They show how much a measure is discussed, not how good it is, and broad search terms inflate some counts.",
+    "Items marked 'To verify' were flagged during coding as claims a person should check against primary sources."
+  ]
+}

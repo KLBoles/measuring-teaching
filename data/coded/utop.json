@@ -1,0 +1,63 @@
+{
+  "id": "utop",
+  "name": "UTeach Observation Protocol",
+  "short": "UTOP",
+  "kind": "measure",
+  "category": "Observation protocol (math-specific)",
+  "subject": "STEM",
+  "grades": "K–12 (developed for secondary)",
+  "developer": "UTeach program, University of Texas at Austin (Candace Walkington, Michael Marder and colleagues)",
+  "summary": "The UTOP was developed in the UTeach secondary mathematics and science teacher preparation program at UT Austin to capture what happens in a classroom lesson. It rates indicators of the classroom environment, lesson structure, implementation and the quality of the mathematics or science content. It was one of the instruments used to score lessons in the Measures of Effective Teaching (MET) project and has since been used in research on mathematics instruction.",
+  "dimensions": [
+    "Classroom Environment",
+    "Lesson Structure",
+    "Implementation",
+    "Mathematics/Science Content"
+  ],
+  "format": "Observers rate indicators on a 1–5 scale for a live or video-recorded lesson. Intended for teacher self-assessment, peer observation and use by administrators or supervisors; training is provided.",
+  "practice_domains": [
+    "Task selection & cognitive demand",
+    "Mathematical precision & richness",
+    "Orchestrating discussion & discourse",
+    "Classroom environment & management",
+    "Planning",
+    "Student sense-making & agency"
+  ],
+  "tq_layer": [
+    "Enacted instructional practice",
+    "Classroom interactions & climate"
+  ],
+  "pbte_uses": [
+    "Field observation (practicum/student teaching)",
+    "Feedback & coaching",
+    "Decomposition (naming components of practice)",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Designed for PSTs",
+  "preservice_notes": "The UTOP was created inside a teacher preparation program, and its developers describe it as a lens for reflection that teachers can use to assess their own teaching and observe others. The harvested abstracts, however, report little direct research on PSTs; most published studies use it with in-service lessons, including the MET video library and a Swedish national professional development program. Teacher educators would be using it close to its original purpose, but should expect to generate their own evidence for PST use.",
+  "evidence_notes": "Using MET lessons, Walkington and Marder found that UTOP scores and value-added measures each supplied separate, complementary information, and that averaging them lost information. A REL analysis of MET data compared the UTOP's dimensions with four other widely used instruments and found broad conceptual overlap, with classroom management most consistently related to value-added. Recent work tests whether large language models can score lessons with the UTOP.",
+  "access": "Varies/unclear",
+  "access_note": "Distributed through the UTeach program; check current availability and training requirements.",
+  "considerations": [
+    "Built for a secondary STEM preparation program, so it fits secondary mathematics field supervision well.",
+    "Covers both general classroom environment and content quality in one tool.",
+    "The 1–5 indicator scale with written examples supports feedback conversations after an observation.",
+    "Little published evidence specifically on scoring PSTs; plan local reliability checks among supervisors.",
+    "Has been adapted for science and engineering, which helps in combined STEM programs."
+  ],
+  "key_papers": [
+    {"openalex": "https://openalex.org/W2789314476", "why": "Using the UTOP to understand the quality of mathematics instruction"},
+    {"openalex": "https://openalex.org/W2179350419", "why": "UTOP scores versus value-added in MET lessons"},
+    {"openalex": "https://openalex.org/W2567017912", "why": "MET-based comparison of five observation instruments including UTOP"},
+    {"openalex": "https://openalex.org/W4411320374", "why": "UTOP used to profile 174 lessons in a national PD program"},
+    {"openalex": "https://openalex.org/W1918248153", "why": "Describes UTOP's purpose and 1–5 indicator scale; engineering adaptation"},
+    {"openalex": "https://openalex.org/W7166310977", "why": "Automated scoring of lessons with the UTOP using LLMs"}
+  ],
+  "pst_papers": [],
+  "related": ["rtop", "mqi", "met", "mcop2", "class", "fft"],
+  "verify": [
+    "Names of the four UTOP sections as listed here",
+    "Current access terms and training requirements",
+    "Whether the UTeach program still uses UTOP to evaluate its PSTs, and any published PST studies not in the harvest"
+  ]
+}

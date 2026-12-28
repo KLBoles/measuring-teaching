@@ -1,0 +1,1159 @@
+{
+ "id": "taskanalysis",
+ "name": "Task Analysis Guide / cognitive demand of tasks",
+ "query": "\"cognitive demand\" AND (task OR tasks) AND mathematics AND (teachers OR teaching)",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 409,
+  "preservice": 99,
+  "preservice_math": 99
+ },
+ "by_year": {
+  "2026": 69,
+  "2025": 35,
+  "2023": 29,
+  "2019": 23,
+  "2021": 21,
+  "2022": 21,
+  "2024": 21,
+  "2015": 20,
+  "2017": 20,
+  "2013": 18,
+  "2018": 17,
+  "2020": 17,
+  "2011": 15,
+  "2012": 14,
+  "2016": 14,
+  "2009": 12,
+  "2014": 8,
+  "2010": 7,
+  "2007": 5,
+  "2006": 4,
+  "2008": 4,
+  "2003": 3,
+  "2005": 3,
+  "2002": 2,
+  "2004": 2,
+  "1982": 1,
+  "1992": 1,
+  "1996": 1,
+  "2000": 1,
+  "2001": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W2122909371",
+   "doi": "https://doi.org/10.3102/00028312033002455",
+   "title": "Building Student Capacity for Mathematical Thinking and Reasoning: An Analysis of Mathematical Tasks Used in Reform Classrooms",
+   "year": 1996,
+   "cited_by": 1921,
+   "authors": [
+    "Mary Kay Stein",
+    "Barbara W. Grover",
+    "Marjorie A. Henningsen"
+   ],
+   "venue": "American Educational Research Journal",
+   "type": "article",
+   "abstract": "This article focuses on mathematical tasks as important vehicles for building student capacity for mathematical thinking and reasoning. A stratified random sample of 144 mathematical tasks used during reform-oriented instruction was analyzed in terms of (a) task features (number of solution strategies, number and kind of representations, and communication requirements) and (b) cognitive demands (e.g., memorization, the use of procedures with [and without] connections to concepts, the “doing of mathematics”). The findings suggest that teachers were selecting and setting up the kinds of tasks that reformers argue should lead to the development of students’ thinking capacities. During task implementation, the task features tended to remain consistent with how they were set up, but the cognitive demands of high-level tasks had a tendency to decline. The ways in which high-level tasks declined as well as factors associated with task changes from the set-up to implementation phase were explored.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/572f12cd1c310a1761008399128d0de9d0c85251",
+   "tldr": "The findings suggest that teachers were selecting and setting up the kinds of tasks that reformers argue should lead to the development of students’ thinking capacities.",
+   "influential": 146,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1570125662",
+   "doi": null,
+   "title": "Mathematical Modelling: Can It Be Taught And Learnt?",
+   "year": 2009,
+   "cited_by": 1343,
+   "authors": [
+    "Werner Friedrich Blum",
+    "Rita Borromeo Ferri"
+   ],
+   "venue": null,
+   "type": "article",
+   "abstract": "Mathematical modelling ( the process of translating between the real world and mathematics in both directions ) is one of the topics in mathematics education that has been discussed and propagated most intensely during the last few decades. In classroom practice all over the world, however, modelling still has a far less prominent role than is desirable. The main reason for this gap between the goals of the educational debate and everyday school practice is that modelling is difficult both for students' and for teachers. In our paper, we will show examples of how students and teachers deal with demanding modelling tasks. We will refer both to results from our own projects DISUM and COM² as well as to empirical findings from various other research studies. First, we will present some examples of students' difficulties with modelling tasks and of students' specific modelling routes when solving such tasks (also dependent on their mathematical thinking styles), and try to explain these difficulties by the cognitive demands of these tasks. We will emphasise that mathematical modelling has to be learnt specifically by students, and that modelling can indeed be learned if teaching obeys certain quality criteria, in particular maintaining a permanent balance between teacher's guidance and students' independence. We will then show some examples of how teachers have successfully realised this subtle balance, and we will present interesting differences between individual teachers ' handling of modelling tasks. In the final part of our paper, we will draw some consequences from the reported empirical findings and formulate corresponding implications for teaching mathematical modelling. Eventually, we will present some encouraging results from a recent intervention study in the context of the DISUM project where it is demonstrated that appropriate learning environments may indeed lead to a higher and more enduring progress concerning students' modelling competency.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2049550299",
+   "doi": "https://doi.org/10.1007/s10857-014-9286-3",
+   "title": "Productive struggle in middle school mathematics classrooms",
+   "year": 2014,
+   "cited_by": 393,
+   "authors": [
+    "Hiroko Kawaguchi Warshauer"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/64baf45a9bddf9f7c874a43432b41c7707b583e6",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W187384348",
+   "doi": null,
+   "title": "Transforming secondary mathematics teaching: increasing the cognitive demands of instructional tasks used in teachers' classrooms",
+   "year": 2009,
+   "cited_by": 360,
+   "authors": [
+    "Melissa D. Boston",
+    "Margaret Schwan Smith"
+   ],
+   "venue": "Journal for Research in Mathematics Education",
+   "type": "article",
+   "abstract": "Mathematics teachers' selection and implementation of instructional tasks were analyzed before, during, and after their participation in a professional development initiative that focused on selecting and enacting cognitively challenging mathematical tasks. Data collected from 1 8 secondary mathematics teacher participants included tasks and student work from teachers' classrooms, lesson observations, and interviews. Ten secondary mathematics teachers who did not participate in the professional development initiative served as the contrast group and participated in 1 lesson observation each. Analysis of the data indicated that, following their participation in the professional development initiative, project teachers more frequently selected highlevel tasks as the main instructional tasks in their classrooms and had improved the maintenance of high-level cognitive demands. Significant differences existed between project teachers and the contrast group in task selection and implementation. These differences were not influenced by the use of Standards-based or conventional curricula in project teachers' classrooms.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4244203368",
+   "doi": "https://doi.org/10.1177/109821400302400106",
+   "title": "A Comparison of Three Retrospective Self-reporting Methods of Measuring Change in Instructional Practice",
+   "year": 2003,
+   "cited_by": 358,
+   "authors": [
+    "Tony C. M. Lam",
+    "Priscilla Bengo"
+   ],
+   "venue": "American Journal of Evaluation",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c5ec4730625abd359dc26696e5c7d511c39f69b6",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2409015857",
+   "doi": "https://doi.org/10.5951/jresematheduc.44.4.0646",
+   "title": "Exploring Relationships Between Setting Up Complex Tasks and Opportunities to Learn in Concluding Whole-Class Discussions in Middle-Grades Mathematics Instruction",
+   "year": 2013,
+   "cited_by": 263,
+   "authors": [
+    "Kara J. Jackson",
+    "Anne Garrison",
+    "Jonee Wilson",
+    "Lynsey Gibbons",
+    "Emily Shahan"
+   ],
+   "venue": "Journal for Research in Mathematics Education",
+   "type": "article",
+   "abstract": "This article specifies how the setup, or introduction, of cognitively demanding tasks is a crucial phase of middle-grades mathematics instruction. We report on an empirical study of 165 middle-grades mathematics teachers' instruction that focused on how they introduced tasks and the relationship between how they introduced tasks and the nature of students' opportunities to learn mathematics in the concluding whole-class discussion. Findings suggest that in lessons in which (a) the setup supported students to develop common language to describe contextual features and mathematical relationships specific to the task and (b) the cognitive demand of the task was maintained in the setup, concluding whole-class discussions were characterized by higher quality opportunities to learn.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b33b77979afe9edf70f821693f1b247bff9cb604",
+   "tldr": null,
+   "influential": 16,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2131855198",
+   "doi": "https://doi.org/10.1086/666387",
+   "title": "Assessing Instructional Quality in Mathematics",
+   "year": 2012,
+   "cited_by": 244,
+   "authors": [
+    "Melissa D. Boston"
+   ],
+   "venue": "The Elementary School Journal",
+   "type": "article",
+   "abstract": "Assessments of instructional quality based on classroom observations and artifacts have the potential to measure and improve mathematics instruction and learning. This article describes the Instructional Quality Assessment (IQA) Mathematics Toolkit and examines its ability to identify the nature and quality of classroom instruction. The IQA assesses elements of ambitious instruction in mathematics; specifically, the level of instructional tasks and task implementation, opportunities for mathematical discourse, and teachers' expectations. Results are reported from a study of 13 middle school teachers in a mid-sized urban district, following a professional development initiative and the adoption of standards-based mathematics curricula. The IQA identified high-quality assignments and student work, and that teachers who utilized cognitively challenging tasks could maintain the cognitive demands in lesson observations. The IQA also identified that observed instruction lacked high-quality whole-group discussions. The article closes by discussing how IQA can provide feedback for instructional improvement at the district level.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/14866295695eab78d917b50a2d63786433ecff53",
+   "tldr": null,
+   "influential": 33,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2761636686",
+   "doi": "https://doi.org/10.1016/j.stueduc.2017.10.002",
+   "title": "Opportunities to learn: Mathematics textbooks and students’ achievements",
+   "year": 2017,
+   "cited_by": 218,
+   "authors": [
+    "Linor Lea Hadar"
+   ],
+   "venue": "Studies In Educational Evaluation",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c3a3cf050a922d0a9bc5301f28847d08b7512b69",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2013783442",
+   "doi": "https://doi.org/10.1007/s10857-006-6585-3",
+   "title": "Analyzing Mathematical Tasks: A Catalyst for Change?",
+   "year": 2005,
+   "cited_by": 155,
+   "authors": [
+    "Fran Arbaugh",
+    "Catherine A. Brown"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/522b9e319b9a29f56a36e52d1eaf3640e1b13323",
+   "tldr": null,
+   "influential": 11,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1677895518",
+   "doi": "https://doi.org/10.1007/s10763-015-9675-9",
+   "title": "Development of a Framework to Characterise the Openness of Mathematical Tasks",
+   "year": 2015,
+   "cited_by": 153,
+   "authors": [
+    "Joseph B. W. Yeo"
+   ],
+   "venue": "International Journal of Science and Mathematics Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f1cacb501e313a10a5419b35c946b746b321696f",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2061723266",
+   "doi": "https://doi.org/10.1007/s11858-011-0353-2",
+   "title": "A ‘task-centric approach’ to professional development: enhancing and sustaining mathematics teachers’ ability to implement cognitively challenging mathematical tasks",
+   "year": 2011,
+   "cited_by": 140,
+   "authors": [
+    "Melissa D. Boston",
+    "Margaret Schwan Smith"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8ac88851f350bed41926886d841c291419ea9827",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2064156933",
+   "doi": "https://doi.org/10.1007/s10857-012-9229-9",
+   "title": "Tasks that may occasion mathematical creativity: teachers’ choices",
+   "year": 2012,
+   "cited_by": 111,
+   "authors": [
+    "Esther S. Levenson"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3768b9a24679d1a1361848495ba2365abbfe6f69",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2179597692",
+   "doi": "https://doi.org/10.1007/s13394-015-0148-9",
+   "title": "Teachers’ selection and enactment of mathematical problems from textbooks",
+   "year": 2015,
+   "cited_by": 101,
+   "authors": [
+    "Ji‐Won Son",
+    "Ok-Kyeong Kim"
+   ],
+   "venue": "Mathematics Education Research Journal",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/10936e6d1b700f92fd926f628c61084c161dd1c3",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2065473837",
+   "doi": "https://doi.org/10.1007/s11858-009-0171-y",
+   "title": "How a Chinese teacher improved classroom teaching in Teaching Research Group: a case study on Pythagoras theorem teaching in Shanghai",
+   "year": 2009,
+   "cited_by": 95,
+   "authors": [
+    "Yu-Dong Yang"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/627efbb46984380ac04436aff5d0dd17a3bf2763",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2790429057",
+   "doi": "https://doi.org/10.1108/jpcc-11-2017-0025",
+   "title": "What do teachers share within Socialized Knowledge Communities: a case of Pinterest",
+   "year": 2018,
+   "cited_by": 93,
+   "authors": [
+    "Sihua Hu",
+    "Kaitlin T. Torphy",
+    "Amanda Opperman",
+    "Kimberly Jansen",
+    "Yun‐Jia Lo"
+   ],
+   "venue": "Journal of Professional Capital and Community",
+   "type": "article",
+   "abstract": "Purpose The purpose of this paper is to examine early career teachers’ Socialized Knowledge Communities (SKCs) as they relate to the pursuit of mathematics knowledge and teaching. The authors investigate Pinterest, a living data archive, as an opportunity to view teachers’ sense-making and construction of instructional resources. Through this lens, the authors examine how teachers form and share mathematical meaning individually and collectively through professional collaboration. Design/methodology/approach This work characterizes teachers’ curation of mathematical resources both in the kinds of mathematics teachers are choosing and the quality therein. Finally, the authors examine through epistemic network analysis how teachers are sense-making through a statistical approach to identifying their organization of mathematics curation by typology and cognitive process demand. Findings Results show that sampled teachers predominantly curate instructional resources that require students to perform standard algorithm and represent mathematics relationships in visualization within Pinterest. Additionally, the authors find the resources curated by teachers have lower cognitive demand. Finally, epistemic networks show teachers make connections among instructional resources with particular types as well as with different levels of cognitive demand as they sense-make their curated curriculum. In particular, difference in teachers’ internal consideration of the quality of tasks is associated with their years of experience. Originality/value Twenty-first century classrooms and teachers engage frequently in curation of instructional resources online. The work contributes to an emergent understanding of teachers’ professional engagement in virtual spaces by characterizing the instructional resources being accessed, shared, and diffused. Understanding the nature of the content permeating teachers’ SKCs is essential to increase teachers’ professional capital in the digital age.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b0e618f9ea59d57359e375132e6630fd0ee00100",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1997516544",
+   "doi": "https://doi.org/10.1007/s10857-012-9211-6",
+   "title": "Connecting changes in secondary mathematics teachers’ knowledge to their experiences in a professional development workshop",
+   "year": 2012,
+   "cited_by": 92,
+   "authors": [
+    "Melissa D. Boston"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/88b9dba73582476c80bded68fbe110f5e2453ee7",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1507412187",
+   "doi": "https://doi.org/10.1007/978-1-4419-0561-1_33",
+   "title": "Identifying Challenges within Transition Phases of Mathematical Modeling Activities at Year 9",
+   "year": 2009,
+   "cited_by": 87,
+   "authors": [
+    "Gloria Ann Stillman",
+    "Jill Patricia Brown",
+    "Peter L. Galbraith"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/94ec4938343f0ddb01137d9ace364490222924a1",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2909553482",
+   "doi": "https://doi.org/10.1007/s10857-018-09423-y",
+   "title": "How teachers learn to maintain the cognitive demand of tasks through Lesson Study",
+   "year": 2019,
+   "cited_by": 82,
+   "authors": [
+    "Soledad Estrella",
+    "Diana Zakaryan",
+    "Raimundo Olfos",
+    "Gonzalo Espinoza-Vásquez"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1ea999d1895fd085bd6fb713169cbee3188a2a0f",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2779016613",
+   "doi": "https://doi.org/10.1080/00220671.2017.1402748",
+   "title": "Improving cognitive and affective learning outcomes of students through mathematics instructional tasks of high cognitive demand",
+   "year": 2017,
+   "cited_by": 77,
+   "authors": [
+    "Yujing Ni",
+    "De-Hui Ruth Zhou",
+    "Jinfa Cai",
+    "Xiaoqing Li",
+    "Qiong Li",
+    "Iris X. Sun"
+   ],
+   "venue": "The Journal of Educational Research",
+   "type": "article",
+   "abstract": "This study investigated the relationship between three cognitive features of mathematical instruction tasks (high cognitive demand, multiple representations, and multiple solution methods) and student learning outcomes among 1,779 students from 30 Chinese fifth-grade classrooms using a new mathematics curriculum. Measures of mathematics learning outcomes at two data points over 16 months were analyzed. These included cognitive (calculation, routine problem solving, and complex problem solving) as well as affective outcomes (expressed interest in learning mathematics, classroom participation, views of mathematics, and views of learning mathematics). The student post-assessment was administered 13 months after the assessment of teaching quality on the three task variables. The results indicated that the frequency of mathematical tasks involving multiple representations positively predicted students' improvement in solving complex questions. The frequency of mathematical tasks of high cognitive demand did not predict any of the three cognitive learning outcomes. However, it did positively predict students' indicated interest in learning mathematics, indicated classroom participation, and a dynamic view of learning mathematics. The results highlight the significance of the cognitive demand of instructional tasks—connecting procedural and conceptual aspects of mathematics—in facilitating students' positive relationships with mathematics and mathematics classrooms. The findings provide much-needed normative data of a systematic description that links the three cognitive features of instructional tasks to the specific student learning outcomes in a cultural setting, which is a unique addition to the literature of pedagogy on mathematics instructional tasks.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8d6b49062ab77e51e4075242874771616efe4050",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2066921419",
+   "doi": "https://doi.org/10.1007/s10763-012-9358-8",
+   "title": "QUALITY OF THE TASKS IN THE NEW TURKISH ELEMENTARY MATHEMATICS TEXTBOOKS: THE CASE OF PROPORTIONAL REASONING",
+   "year": 2012,
+   "cited_by": 77,
+   "authors": [
+    "İbrahim Bayazıt"
+   ],
+   "venue": "International Journal of Science and Mathematics Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d70627fd52df80411e02db0db1fa0f82ded820ff",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2028266556",
+   "doi": "https://doi.org/10.1007/s11858-010-0258-5",
+   "title": "Exploring the quality of the mathematical tasks in the new Turkish elementary school mathematics curriculum guidebook: the case of algebra",
+   "year": 2010,
+   "cited_by": 69,
+   "authors": [
+    "Behiye Ubuz",
+    "Ayhan Kürşat Erbaş",
+    "Bülent Çetinkaya",
+    "Meriç Özgeldi"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4b7772ce17deb78eb4e9a2f3f814fbd56dc56067",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://hdl.handle.net/11511/39150"
+  },
+  {
+   "openalex": "https://openalex.org/W2065421750",
+   "doi": "https://doi.org/10.1007/s10649-006-7922-2",
+   "title": "Opportunities to Learn and Achievement in Mathematics in a Sample of Sixth Grade Students in Lima, Peru",
+   "year": 2006,
+   "cited_by": 62,
+   "authors": [
+    "Santiago Javier Cueto",
+    "Cecilia Ramírez",
+    "Juan León"
+   ],
+   "venue": "Educational Studies in Mathematics",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ca54d91b6f815a8feef29e23a5b1212edb4dc8ca",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1837065977",
+   "doi": "https://doi.org/10.1007/s10857-015-9330-y",
+   "title": "Prospective elementary teachers’ responses to unanticipated incorrect solutions to problem-solving tasks",
+   "year": 2015,
+   "cited_by": 59,
+   "authors": [
+    "Allyson Hallman-Thrasher"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2f4adaa8d0d0a79d536ebc6b8dd1ec29991ef4be",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3139426811",
+   "doi": "https://doi.org/10.3390/su13063115",
+   "title": "Education for Sustainable Development in Primary Education Textbooks—An Educational Approach from Statistical and Probabilistic Literacy",
+   "year": 2021,
+   "cited_by": 58,
+   "authors": [
+    "Claudia Vásquez",
+    "Israel García-Alonso",
+    "María José Seckel",
+    "́Àngel Alsina"
+   ],
+   "venue": "Sustainability",
+   "type": "article",
+   "abstract": "Based on the Stochastic Education Approach to Sustainability Education, the statistical and probability tasks for sustainability education in a collection of primary school mathematics textbooks in Chile (6–14 years old) were analyzed. A content analysis was carried out based on four categories: contexts for sustainability, levels of articulation, cognitive demand, and authenticity. The results show that: (1) there is a low presence of contexts for sustainability; (2) the tasks are not articulated to develop any of the Sustainable Development Goals; (3) there is a clear predominance of memorization tasks; (4) the teaching of statistics and probability in textbooks is not aligned with Education for Sustainable Development (ESD). These results are the roadmap for a new educational approach that allows the design of statistical and probability tasks to educate for sustainability in Primary Education. This new approach should promote that, through the progressive development of statistical and probabilistic literacy, students understand the different problems (social, economic and environmental) that we are faced with, as well as the measures that must be adopted to transform and act for a more sustainable world.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e798e7a280ab26a31ccc6eebdf2fc91798e1e3d0",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.mdpi.com/2071-1050/13/6/3115/pdf?version=1616055633"
+  },
+  {
+   "openalex": "https://openalex.org/W4416744625",
+   "doi": "https://doi.org/10.1108/mgrj-02-2012-0005",
+   "title": "DEVELOPING PRODUCTIVE DISPOSITIONS DURING SMALL-GROUP WORK IN TWO SIXTH-GRADE MATHEMATICS CLASSROOMS",
+   "year": 2012,
+   "cited_by": 58,
+   "authors": [
+    "Amanda Jansen"
+   ],
+   "venue": "Middle Grades Research Journal",
+   "type": "article",
+   "abstract": "Through this exploratory study, I developed conjectures about classroom conditions that had the potential to support (or not) the development of productive dispositions toward mathematics. To do so, I listened to sixthgrade students’ voices about their experiences with small-group work in 2 mathematics classrooms and contrasted their teachers’ efforts to facilitate small-group work. I interviewed 12 students from each classroom (N = 24) to examine the benefits and drawbacks of small-group work that students noticed. Interview data were interpreted to assess the degree to which students’ self-reports reflected productive dispositions toward mathematics, and they were reported in the form of 2 composite cases from each classroom. Video recordings of mathematics lessons were analyzed to characterize how each teacher facilitated small-group work. Results indicated that students were more likely to hold productive dispositions (autonomy, belief that mathematical competence is malleable rather than fixed, focus on understanding over task completion) in a classroom in which the teacher transferred responsibility to students, solicited multiple solution strategies, provided process scaffolding, and pressed for conceptual understanding. In contrast, students were less likely to hold productive dispositions (relying on external authorities, belief that mathematical competence is fixed rather than malleable, focus on task completion over understanding) in a classroom in which the teacher provided content help that lowered the cognitive demand for students, focused on obtaining an answer rather than understanding strategies, and placed 1 “genius” in each small group (explicitly grouped students heterogeneously). Students’ self-report data provided insights for recommendations of dispositional outcomes to be assessed in future research on students’ experiences with small-group work.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d8584c99043488b0c9716fe0fd6c0eabe694a1a3",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4281639597",
+   "doi": "https://doi.org/10.1007/s10649-022-10155-3",
+   "title": "The Framework for Posing Elementary Mathematics Problems (F-PosE): Supporting Teachers to Evaluate and Select Problems for Use in Elementary Mathematics",
+   "year": 2022,
+   "cited_by": 51,
+   "authors": [
+    "Aisling Leavy",
+    "Máiréad Hourigan"
+   ],
+   "venue": "Educational Studies in Mathematics",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9033f2a0b6325e5c4bd78f2a1e9b739fa5a27705",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3198449604",
+   "doi": "https://doi.org/10.1007/s10649-021-10093-6",
+   "title": "From speck to story: relating history of mathematics to the cognitive demand level of tasks",
+   "year": 2021,
+   "cited_by": 49,
+   "authors": [
+    "Desiree Agterberg",
+    "Ron Oostdam",
+    "Fred J. J. M. Janssen"
+   ],
+   "venue": "Educational Studies in Mathematics",
+   "type": "article",
+   "abstract": "It is a challenge for mathematics teachers to provide activities for their students at a high level of cognitive demand. In this article, we explore the possibilities that history of mathematics has to offer to meet this challenge. History of mathematics can be applied in mathematics education in different ways. We offer a framework for describing the appearances of history of mathematics in curriculum materials. This framework consists of four formats that are entitled speck, stamp, snippet, and story. Characteristic properties are named for each format, in terms of size, content, location, and function. The formats are related to four ascending levels of cognitive demand. We describe how these formats, together with design principles that are also derived from the history of mathematics, can be used to raise the cognitive level of existing tasks and design new tasks. The combination of formats, cognitive demand levels, and design principles is called the 4S-model. Finally, we advocate that this 4S-model can play a role in mathematics teacher training to enable prospective teachers to reach higher cognitive levels in their mathematics classrooms.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/effbb6fc632dfffcec104d739cb87399b1c0126e",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10649-021-10093-6.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2141065730",
+   "doi": null,
+   "title": "The Role of Technology in Supporting Students’ Mathematical Thinking: Extending the Metaphors of Amplifier and Reorganizer",
+   "year": 2014,
+   "cited_by": 45,
+   "authors": [
+    "Milan F. Sherman"
+   ],
+   "venue": "Contemporary issues in technology and teacher education",
+   "type": "article",
+   "abstract": "The use of instructional technology in secondary mathematics education has proliferated in the last decade, and students’ mathematical thinking and reasoning has received more attention during this time as well. However, few studies have investigated the role of instructional technology in supporting students’ mathematical thinking. In this study, the implementation of 63 mathematical tasks was documented in three secondary and one middle school mathematics classroom, and the Mathematical Tasks Framework (Stein & Smith, 1998) was used to correlate the cognitive demand of mathematical tasks with the use of technology as an amplifier or reorganizer of students’ mental activity (Pea, 1985, 1987). Results indicate that the use of technology generally aligned with teachers’ current practice in terms of the distribution of low- and high-level tasks enacted in their classrooms. However, the use of technology as a reorganizer of students’ thinking was strongly correlated with these teachers’ attempts to engage their students with high-level tasks. The distinction between using technology as an amplifier or a reorganizer is refined and extended through its application at the grain size of mathematical tasks, and implications for mathematics teacher education are discussed.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4311181958",
+   "doi": "https://doi.org/10.1007/s10857-022-09562-3",
+   "title": "Computational thinking practices as tools for creating high cognitive demand mathematics instruction",
+   "year": 2022,
+   "cited_by": 40,
+   "authors": [
+    "Kathryn M. Rich",
+    "Aman Kumar Yadav",
+    "Charles J. Fessler"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/db4d8d96e8603a1f71a261de3dc14db38e90ba93",
+   "tldr": "Relationships between two elementary teachers’ efforts to integrate computational thinking practices—abstraction, debugging, and decomposition—into their mathematics instruction and their development of high-level tasks are explored.",
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2751339424",
+   "doi": "https://doi.org/10.1007/s11858-017-0889-x",
+   "title": "Convergent and divergent thinking in task modification: a case of Korean prospective mathematics teachers’ exploration",
+   "year": 2017,
+   "cited_by": 38,
+   "authors": [
+    "Kyeong-Hwa Lee"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "This study investigated how 38 secondary mathematics prospective teachers modified textbook tasks for convergent and divergent thinking while learning to teach mathematics during university coursework. The coursework focused prospective teachers’ attention on their analyses of textbook tasks in terms of potential affordances and constraints for creativity education and implementation of textbook task modification and micro-teaching. Prospective teachers were asked to consider studies from general perspectives on creativity education, studies on enhancing creativity by increasing or maintaining levels of cognitive demands in tasks, and studies about encouraging creativity thinking by facing and dealing with ambiguity or pathologies and misconceptions when modifying textbook tasks and micro-teaching. Findings indicated that prospective teachers had different types of textbook task modification for creativity education that fell into four categories: no meaningful change, blind variability, orthodoxy, and creativity. In addition, prospective teachers actively linked theory and practice centered on textbook tasks and textbook task modification for creativity education and the citations to which they referred varied according to the task quadrant into which their textbook task modification was categorized.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/efc9ee0a0c36c9573047f0991c3f8b9056cf2c52",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s11858-017-0889-x.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3082462836",
+   "doi": "https://doi.org/10.1080/1046560x.2020.1805200",
+   "title": "Preservice Secondary Science Teachers’ Implementation of an NGSS Practice: Using Mathematics and Computational Thinking",
+   "year": 2020,
+   "cited_by": 35,
+   "authors": [
+    "Walter Aminger",
+    "Sarah Hough",
+    "Sarah A. Roberts",
+    "Valerie Meier",
+    "Alexis D. Spina",
+    "Hani Pajela",
+    "Mandy McLean",
+    "Julie A. Bianchini"
+   ],
+   "venue": "Journal of Science Teacher Education",
+   "type": "article",
+   "abstract": "We investigated six preservice secondary science teachers’ implementation of reform-based science, in particular, their teaching of the Next Generation Science Standards’ (NGSS) science and engineering practice of using mathematics and computational thinking. A modified version of the Task Analysis Guide in Science served as our conceptual framework: It assesses both the integration of practices and content (i.e., the kind of thinking required), and the cognitive demand of tasks (i.e., the level of thinking required) in teachers’ lessons. We used this framework to qualitatively analyze our preservice teacher participants’ edTPA (teacher performance assessment) lessons—including their written commentaries, video-recorded lesson excerpts, and student work samples—for their implementation of the NGSS using mathematics and computational thinking practice. We examined (1) the integration of the mathematical content and practices outlined in the Common Core State Standards for Mathematics within the target NGSS practice, and (2) the cognitive demand of the mathematics in relation to science and mathematical practices. We found that four of our six preservice teachers implemented lessons that were integrated and cognitively demanding: These participants used the mathematics to move students’ understanding of the science phenomena forward. However, the other two participants implemented lessons that integrated mathematical content and practices but were low in cognitive demand. We conclude with implications for how teacher education programs can better support preservice teachers’ implementation of lessons that are both integrated and cognitively demanding so as to promote students’ mathematical reasoning and scientific sensemaking.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7ad0771497804ef5519de255d9c6900ff214a5cb",
+   "tldr": "Investigating six preservice secondary science teachers’ implementation of reform-based science, in particular, their teaching of the Next Generation Science Standards’ (NGSS) science and engineering practice of using mathematics and computational thinking found that four of the participants implemented lessons that were integrated and cognitively demanding.",
+   "influential": 2,
+   "oa_pdf": "https://escholarship.org/content/qt29h5j8wx/qt29h5j8wx.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2946751094",
+   "doi": "https://doi.org/10.1088/1742-6596/1200/1/012014",
+   "title": "Profiling context-based mathematics tasks developed by novice PISA-like task designers",
+   "year": 2019,
+   "cited_by": 32,
+   "authors": [
+    "Ahmad Wachidul Kohar",
+    "Ambarsari Kusuma Wardani",
+    "Achmad Dhany Fachrudin"
+   ],
+   "venue": "Journal of Physics: Conference Series",
+   "type": "conference-paper",
+   "abstract": "Designing context-based mathematics task has been becoming one of current research topics of final research projects of many student teachers in Indonesia. This study aims to characterize context-based problem developed by student teachers in their final research project within their studies. Data were collected from 124 items of mathematics tasks designed by fourteen student teachers from seven universities in Indonesia submitted to the authors within a developmental research. The characteristics of tasks were measured in terms of three dimensions of problem generation (plausibility, sufficiency of information, and complexity), task profile (content, context, and process), level of context use, task format and language issue. Results point out that 88.2% of the items were plausible, 70.5% has sufficient information, in which most of them have lower-level cognitive demands (procedures without connections). Analysis of task profile shows that the items were distributed into the context of personal (26.37%), occupational (25.27%), societal (36.26%), and scientific (12.09%); the content of quantity (35.56%), change and relationship (27.78%), space and shape (20.00%), and uncertainty and data (16.67%); the process category of formulate (18.89%), employ (48.89%), and interpret (32.22%). The items were identified to have problem with camouflage context and have less number of open-constructed items. Regarding language issue, the tasks designed mostly meet the problem of having too much information, language ambiguity, the use of unfamiliar terms, and the use of unspecific unit of contexts.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6de7420f464aac25573697e76f360fd6033676dc",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://iopscience.iop.org/article/10.1088/1742-6596/1200/1/012014/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2577683122",
+   "doi": "https://doi.org/10.1007/s13394-016-0185-z",
+   "title": "Characterization of mathematics instructional practises for prospective elementary teachers with varying levels of self-efficacy in classroom management and mathematics teaching",
+   "year": 2017,
+   "cited_by": 29,
+   "authors": [
+    "Carrie W. Lee",
+    "Temple A. Walkowiak",
+    "John L. Nietfeld"
+   ],
+   "venue": "Mathematics Education Research Journal",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7c4b82b5df3fe89c59232ded9e0ad867553cc56e",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W316140316",
+   "doi": "https://doi.org/10.1177/016146811211400402",
+   "title": "Crossing the Borders Again: Challenges in Comparing Quality Instruction in Mathematics and Reading",
+   "year": 2012,
+   "cited_by": 27,
+   "authors": [
+    "Anna O. Graeber",
+    "Kristie Jones Newton",
+    "Marilyn J. Chambliss"
+   ],
+   "venue": "Teachers College Record: The Voice of Scholarship in Education",
+   "type": "article",
+   "abstract": "Context Although many studies have looked at the teaching of mathematics or at the teaching of reading, few have looked at teaching in both subjects and attempted to discuss characteristics of quality instruction across these two domains. In this article, we reflect on our attempts to do so. We focus on one aspect of instruction, the extent of cognitive demand that characterizes reading and mathematics instruction in fourth- and fifth-grade classrooms. Purpose We pursued this work to share the difficulties faced in working across the two subject areas and how the differences and similarities in the two subject areas influenced data collection and the interpretation of results. We also wanted to explore whether the instructional styles of teachers who teach in both subject areas exhibited similar amounts of cognitive demand. Research Design After discussing the struggles faced in data collection, terminology used, and the comparability of research bases in the two domains, we report on an exploratory analysis of classroom observation data from the High-Quality Teaching study. Three aspects of cognitive demand were assessed through the classroom observations of approximately 550 lessons in reading and 600 lessons in mathematics: demand of tasks posed by the teacher, demand of students’ responses, and demand of the lesson content. Using data related to these aspects of cognitive demand, we also compared the level of cognitive demand in the reading and mathematics classes of the 69 teachers who taught both subjects. Conclusions Our findings suggest that the level of cognitive demand exhibited in the tasks teachers pose and the responses and work of students are similar in mathematics and reading. However, we found that the cognitive demand associated with content was higher in reading than in mathematics. For teachers who teach both reading and mathematics, only a small percent demonstrated the same demanding instruction for tasks, responses, or content regardless of subject area. Are the differences real, or an artifact of the definitions and protocols used to compare the subject areas? In either case, we raise issues related to teacher education, professional development, and evaluation. Should teacher policies incorporate information about potential differences in quality instruction across disciplines, and, if so, how? If quality instruction across subjects differs, what are implications for policies that shape expectations for teachers who teach both read",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/233389a1a499eeda6f0f439fea92dec22daff68b",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2149733892",
+   "doi": null,
+   "title": "LESSON PLANNING AS A VEHICLE FOR DEVELOPING PRE-SERVICE SECONDARY TEACHERS' CAPACITY TO FOCUS ON STUDENTS' MATHEMATICAL THINKING",
+   "year": 2007,
+   "cited_by": 26,
+   "authors": [
+    "Elizabeth Koopman Hughes"
+   ],
+   "venue": "D-Scholarship@Pitt (University of Pittsburgh)",
+   "type": "article",
+   "abstract": "This study investigated the extent to and ways in which attention to students' mathematical thinking was evident in the written lesson plans or lesson planning process of ten pre-service secondary mathematics teachers at various points during their teacher education program: prior to and immediately after participation in a course (the Teaching Lab) that emphasized students' mathematical thinking as a key element of planning, during teachers' first semester of their field experience as they planned lessons in their actual practice of teaching, and near the end of the first semester of their field experience as they planned lessons on demand and for university assignments. With respect to learning from the Teaching Lab, the study shows that the teachers demonstrated significant growth on pre to post course measures in their ability to attend to students' thinking when planning a lesson on demand and for a university assignment. Furthermore, teachers continued to be able to apply these ideas when planning on demand and for university assignments several months later. When investigating whether or not teachers would apply the ideas they had learned when planning in their own practice, the study suggests three findings. First, teachers' attention to students' thinking when planning lessons that used tasks with a high level of cognitive demand was not significantly different from their planning for a lesson on demand or the lesson plan they produced for the Teaching Lab assignment. Furthermore, teachers were more likely to attend to students' thinking when planning a lesson that used a high-level task compared to a lesson that used a low-level task. Second, for some teachers, written lesson plans significantly under-represented their attention to students' thinking in their planning process. Finally, the study suggests that support from the mentor teacher and/or university supervisor may be an important factor in determining whether or not the teacher applies their knowledge of attention to student's thinking to their planning in practice.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4399325371",
+   "doi": "https://doi.org/10.62365/2576-0955.1106",
+   "title": "Artificial Intelligence Chatbot as a Mathematics Curriculum Developer: Discovering Preservice Teachers’ Overconfidence in ChatGPT",
+   "year": 2024,
+   "cited_by": 25,
+   "authors": [
+    "Amanda Gantt Sawyer"
+   ],
+   "venue": "International Journal on Responsibility",
+   "type": "article",
+   "abstract": "Instructors in many colleges and universities are responsible for supporting their preservice teachers’ understanding of mathematics curriculum to best serve elementary students’ needs. As such, preservice teachers are taught how to critically analyze curriculum materials. However, with the advent of technologies like ChatGPT, preservice teachers are utilizing artificial intelligence (AI) tools in new ways to collate and construct mathematical curricula. As of now, little is known about how to adapt these new resources for the classroom. ChatGPT, an AI chatbot, can create a mathematics curriculum based on user questions, which teachers can then adapt to their classrooms. Although this AI chatbot can produce a quick response, researchers have identified that ChatGPT can produce biased responses and inaccurate mathematical data. This study evaluates the quality of the mathematics curriculum created by ChatGPT’s responses, how preservice teachers adapted those resources, and their perceptions of using ChatGPT. Overall, ChatGPT’s responses tended to construct high levels of cognitive demand with age-inappropriate text for elementary students. Despite formally teaching how to be critical of resources, the majority of preservice teachers’ adaptations merely changed visual appeal alone, demonstrating how some preservice teachers have overconfidence in the abilities of AI tools. This implies that preservice teachers should be cautious of ChatGPT and be taught specific mathematical prompt engineering techniques to create innovative tasks.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b96512449087ea02caf82ef990d53b4e218ae160",
+   "tldr": "Overall, ChatGPT’s responses tended to construct high levels of cognitive demand with age-inappropriate text for elementary students, which implies that preservice teachers should be cautious of ChatGPT and be taught specific mathematical prompt engineering techniques to create innovative tasks.",
+   "influential": 0,
+   "oa_pdf": "https://commons.lib.jmu.edu/cgi/viewcontent.cgi?article=1106&context=ijr"
+  },
+  {
+   "openalex": "https://openalex.org/W4292566597",
+   "doi": "https://doi.org/10.3390/math10162995",
+   "title": "The City as a Tool for STEAM Education: Problem-Posing in the Context of Math Trails",
+   "year": 2022,
+   "cited_by": 25,
+   "authors": [
+    "Enrique Martínez-Jiménez",
+    "Álvaro Nolla de Celis",
+    "Elvira Fernández-Ahumada"
+   ],
+   "venue": "Mathematics",
+   "type": "article",
+   "abstract": "This study presents an experience that combines problem-posing and Math Trails in the context of future teachers’ instruction. Pre-service teachers in the third year of their studies were faced with the design of tasks to be included in Math Trails for primary school students. The study analyzes, from a quantitative approach, 117 tasks contained in 11 Math Trails. The analysis was performed on the basis of classification variables (grade, mathematical content and object or real element involved in every task) and research variables which provide information about the nature of the tasks (procedural vs. problem-solving, level of cognitive demand, degree of contextualization, openness and creativity). Additionally, relationships between the different categories of analysis have been studied. The results reveal certain biases in the tasks in relation to the contents addressed (an abundance of tasks with a geometric component and a scarcity of tasks involving algebra or probability concepts). Most of the tasks are presented in a real context. However, a higher percentage of procedural tasks than problem-solving tasks is observed, with a predominance of low openness, creativity and cognitive demand. These results provide useful lines of work to address difficulties faced by future teachers in the STEAM field.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d7336f6a14bd2eabf457423071eeaf7c0b8b2589",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.mdpi.com/2227-7390/10/16/2995/pdf?version=1660903233"
+  },
+  {
+   "openalex": "https://openalex.org/W1843987137",
+   "doi": null,
+   "title": "The role of productive struggle in teaching and learning middle school mathematics",
+   "year": 2011,
+   "cited_by": 25,
+   "authors": [
+    "Hiroko Kawaguchi Warshauer"
+   ],
+   "venue": "Texas ScholarWorks (Texas Digital Library)",
+   "type": "dissertation",
+   "abstract": "Students’ struggle with learning mathematics is often cast in a negative light. Mathematics educators and researchers, however, suggest that struggling to make sense of mathematics is a necessary component of learning mathematics with understanding. In order to investigate the possible connection between struggle and learning, this study examined students’ productive struggle as students worked on tasks of higher cognitive demand in middle school mathematics classrooms. Students’ productive struggle refers to students’ “effort to make sense of mathematics, to figure something out that is not immediately apparent” (Hiebert & Grouws, 2007, p. 287) as opposed to students’ effort made in despair or frustration. As an exploratory case study using embedded multiple cases, the study examined 186 episodes of student‐teacher interactions in order to identify the kinds and nature of student struggles that occurred in a naturalistic classroom setting as students engaged in mathematical tasks focused on proportional reasoning. The study identified the kinds of teacher responses used in the interaction with the students and the types of resolutions that occurred. The participants were 327 6th and 7th grade students and their six mathematics teachers from three middle schools located in mid‐size Texas cities. Findings from the study identified four basic types of student struggles: get started, carry out a process, give a mathematical explanation, and express misconception and errors. Four kinds of teacher responses to these struggles were identified as situated along a continuum: telling, directed guidance, probing guidance, and affordance. The outcomes of the student‐teacher interactions that resolved the students’ struggles were categorized as: productive, productive at a lower level, or unproductive. These categories were based on how the interactions maintained the cognitive level of the implemented task, addressed the externalized student struggle, and built on student thinking. Findings provide evidence that there are aspects of student‐teacher interactions that appear to be productive for student learning of mathematics. The struggle‐response framework developed in the study can be used to further examine the phenomenon of student struggle from initiation, interaction, to its resolution, and measure learning outcomes of students who experience struggle to make sense of mathematics.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2998359999",
+   "doi": "https://doi.org/10.1002/curj.18",
+   "title": "The role of task classification and design in curriculum making for preservice teachers of mathematics",
+   "year": 2019,
+   "cited_by": 22,
+   "authors": [
+    "Majella Dempsey",
+    "Ann O’Shea"
+   ],
+   "venue": "The Curriculum Journal",
+   "type": "article",
+   "abstract": "This paper reports on a research project undertaken with a group (n = 19) of Irish preservice student teachers (PSTs) during the third year of a five‐year undergraduate education course. A series of workshops were carried out on the classification and design of mathematics tasks. The research is presented as a case study using mixed methods to gather data at three points, before the workshops, after the workshops, and two years later, when PSTs were in their final year. We argue that task classification and design are curriculum‐making activities for mathematics teachers. Through critically classifying and designing mathematics tasks, PSTs developed skills of evaluating the cognitive demand of tasks and showed evidence of using these skills in curriculum making. Through using frameworks to classify tasks, the PSTs demonstrated a capacity to take a more critical role in curriculum making. Our data show that the development of skills in these areas has lasting effects on PSTs’ practices and willingness to engage meaningfully with the curriculum in mathematics. The research highlights the need for PSTs to work on evaluating and designing tasks. How frameworks can support and enhance PSTs’ capacity to make curricular decisions is evidenced.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3f0e2d173994dfff394240e05ac85ad6044d0717",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://mural.maynoothuniversity.ie/15579/1/AO-Role-2019.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2916517729",
+   "doi": "https://doi.org/10.1080/10986065.2019.1576002",
+   "title": "Mathematics teachers’ enactment of cognitively demanding tasks and students’ perception of racial differences in opportunity",
+   "year": 2019,
+   "cited_by": 22,
+   "authors": [
+    "Charles Munter",
+    "Cara Haines"
+   ],
+   "venue": "Mathematical Thinking and Learning",
+   "type": "article",
+   "abstract": "This study examined whether secondary students in an urban school district perceived racial differences in opportunity to be successful in mathematics, whether those perceptions differed between students of color and white students, and the relation of those perceptions to teachers’ choice and implementation of mathematical tasks. The results of multi-level regression models based on student survey and teacher observation data revealed two primary findings: (a) students of color were more likely to perceive opportunity differences than were white students; and (b) this difference was greater in classrooms in which teachers attempted to use cognitively demanding tasks but allowed the cognitive demand to decline during the lesson. Implications for both future research and mathematics teacher education are discussed.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5b1379def6767adeca48019ce1e1ffb4027dbd19",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3018895096",
+   "doi": "https://doi.org/10.46219/rechiem.v12i1.20",
+   "title": "Representaciones de datos en estadística: de listas a tablas",
+   "year": 2020,
+   "cited_by": 19,
+   "authors": [
+    "Soledad Estrella",
+    "Patricia Estrella"
+   ],
+   "venue": "Revista Chilena de Educación Matemática",
+   "type": "article",
+   "abstract": "Con el propósito de estudiar la organización de datos e identificar la diversidad de representaciones construidas en situación de exploración de datos auténticos, en un grupo de 56 estudiantes chilenos de tercer grado de primaria, se diseñó e implementó un plan de clases de estadística, en el que se solicitó a los estudiantes ordenar y organizar los datos para responder a un problema. Este artículo se centra en el estudio cualitativo de las representaciones de datos producidas por los estudiantes durante la implementación del plan de clases. La exploración de los datos realizada por los estudiantes sobre los alimentos que consumían en la escuela (“colaciones”), los llevó a elaborar representaciones de datos (listas, estado intermedio de esquema tabular y tabla de frecuencias). Se concluye que el contexto auténtico y la construcción de representaciones propias promovieron que los estudiantes construyeran preponderantemente listas (77%), aplicando con sentido la partición, la clase y el cardinal. Se sugiere incorporar explícitamente en la enseñanza el formato lista, como herramienta representacional y unidad básica de la tabla. Referencias Brizuela, B., y Alvarado, M. (2010). First graders' work on additive problems with the use of different notational tools. Revista IRICE, 21, 37-43. Recuperado a partir desde https://ojs.rosario-conicet.gov.ar/index.php/revistairice/article/view/v21n21a04 Brizuela, B., y Lara-Roth, S. (2002). Additive relations and function tables. Journal of Mathematical Behavior, 20(3), 309-319. https://doi.org/10.1016/S0732-3123(02)00076-7 Coutanson, B. (2010). La question de l’éducation statistique et de la formation de l’esprit statistique à l’école primaire en France. Étude exploratoire de quelques caractéristiques de situations inductrices d’un enseignement de la statistique au cycle III (Tesis doctoral). Université de Lyon, Francia. Recuperado desde https://tel.archives-ouvertes.fr/tel-00494338/ Dibble, E. (1997). The Interpretation of Tables and Graphs. Seattle, WA: University of Washington. Duval, R. (2003). Comment Analyser le Fonctionnement Representationnel des Tableaux et leur Diversite? Spirale -Revue de Recherches en Éducation-, 32, 7-31. Recuperado desde http://spirale-edu-revue.fr/IMG/pdf/1_Duval_Spi32F.pdf Estrella, S. (2014). El formato tabular: una revisión de literatura. Revista Actualidades Investigativas en Educación, 14(2), 1-23. Estrella, S., e Isoda, M. (2020). Suma Primero: manual del docente, 1° básico. Valparaí",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3a878007604154b9310039c3b8bb87d603cc78af",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://www.sochiem.cl/revista-rechiem/index.php/rechiem/article/download/estrella-estrella/8"
+  },
+  {
+   "openalex": "https://openalex.org/W2915951765",
+   "doi": "https://doi.org/10.1111/ssm.12325",
+   "title": "Preservice teachers’ mathematics task modification for emergent bilinguals",
+   "year": 2019,
+   "cited_by": 19,
+   "authors": [
+    "Ji–Yeong I"
+   ],
+   "venue": "School Science and Mathematics",
+   "type": "article",
+   "abstract": "Implementing mathematically challenging tasks is difficult for teachers when working with emergent bilinguals because cognitively demanding tasks in mathematics commonly have high language demand. Currently, inadequate teacher preparation for teaching emergent bilinguals is becoming a significant concern in the United States as this population of students is rapidly growing. This study investigated how two mathematics preservice teachers (PSTs) support middle school emergent bilinguals to understand cognitively demanding mathematical problems through task modification. Fieldwork with a concurrent intervention was designed for the PSTs to work with emergent bilinguals in a one‐on‐one setting. The PSTs modified cognitively demanding mathematics tasks and designed a lesson for the emergent bilinguals based on the modified tasks. The results revealed that the task modification made by the PSTs tended to shift from reducing cognitive demands in mathematics and language to maintaining the demands through learning strategies of contextual support.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1d4e6cfd1f308b24e1639eec30f4bd9824126f35",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://dr.lib.iastate.edu/server/api/core/bitstreams/d4e0caaf-974c-4299-8e11-8999c362652c/content"
+  },
+  {
+   "openalex": "https://openalex.org/W4378904036",
+   "doi": "https://doi.org/10.1016/j.rasd.2023.102186",
+   "title": "Factors associated with classroom participation in preschool through third grade learners on the autism spectrum",
+   "year": 2023,
+   "cited_by": 16,
+   "authors": [
+    "Nicole Sparapani",
+    "Nancy Tseng",
+    "Laurel Towers",
+    "Sandy Birkeneder",
+    "Sana S. Karimi",
+    "Cameron J. Alexander",
+    "Johanna Vega Garcia",
+    "Taffeta Wood",
+    "Amanda Dimachkie Nunnally"
+   ],
+   "venue": "Research in Autism",
+   "type": "article",
+   "abstract": "Access to mathematics instruction that involves opportunities for critical thinking and procedural fluency promotes mathematics learning. Studies have outlined effective strategies for teaching mathematics to children on the autism spectrum, however, the focus of these interventions often represent a narrow set of mathematical skills and concepts centered on procedural learning without linking ideas to underlying concepts. This study utilized classroom video observations to evaluate the variability in and nature of mathematical learning opportunities presented to 76 autistic students within 49 preschool–3rd grade general and special education learning contexts. We examined teacher instructional practices and student participation across 109 mathematical tasks within larger mathematics lessons. Students were most often presented with mathematical tasks that required low-level cognitive demand, such as tasks focusing on rote memorization and practicing predetermined steps to solve basic algorithms. Furthermore, the nature of the mathematical task was linked with the language that teachers used, and this in turn, was associated with students’ participation within the learning opportunity. Our findings indicate that features of talk within specific types of mathematical tasks, including math-related talk and responsive language, were associated with increased student active engagement and spontaneous communication. The knowledge gained from this study contributes to the development of optimized instructional practices for school-aged children on the autism spectrum—information that could be used to prepare both preservice and in-service teachers.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c91acb213fd610a0c48883590b1269227bc5f521",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S1750946723000867/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2958367937",
+   "doi": "https://doi.org/10.1080/14794802.2019.1615980",
+   "title": "An examination of monolingual preservice teachers’ set-up of cognitively demanding mathematics tasks with emergent multilingual students",
+   "year": 2019,
+   "cited_by": 15,
+   "authors": [
+    "Ji Yeong",
+    "Zandra de Araujo"
+   ],
+   "venue": "Research in Mathematics Education",
+   "type": "article",
+   "abstract": "Implementing challenging mathematics tasks with multilingual students who are not yet fluent in the instructional language is difficult for monolingual teachers because of the linguistic and cultural differences between the teacher and students. In this study, we examined how monolingual preservice teachers set up cognitively demanding mathematics tasks with emergent bilingual/multilingual students (a.k.a. English language learners). Drawing on a situated and socio-cultural perspective, we analysed the strategies enacted by two preservice teachers, who consistently maintained the cognitive demand of tasks with emergent bilinguals in a one-on-one setting, during the set-up phase of problem-solving activities. We found common aspects of their set-up including assessing student’s holistic understanding, building a common experience, and empowering students. Our findings help articulate strategies that aid monolingual teachers in effectively enacting cognitively demanding tasks and improving emergent bilinguals’ access to and engagement with high-quality mathematics.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8a1302764a1057d2dd216dab7a554f0183b0bc65",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://dr.lib.iastate.edu/server/api/core/bitstreams/aeb9f3e7-a6ae-4ae5-bf99-2916772e66bd/content"
+  },
+  {
+   "openalex": "https://openalex.org/W4386113041",
+   "doi": "https://doi.org/10.1007/s10763-023-10410-w",
+   "title": "Preservice Teachers’ Task Identification and Modification Related to Cognitive Demand",
+   "year": 2023,
+   "cited_by": 14,
+   "authors": [
+    "Ji-Eun Lee",
+    "Sunghwan Hwang",
+    "Sheunghyun Yeo"
+   ],
+   "venue": "International Journal of Science and Mathematics Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c79507ba0a9ff246c0947202662ee8b15d8974ab",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4221058518",
+   "doi": "https://doi.org/10.1007/s10857-022-09534-7",
+   "title": "Investigating how secondary prospective teachers plan to launch cognitively demanding tasks",
+   "year": 2022,
+   "cited_by": 13,
+   "authors": [
+    "Christopher W. Parrish",
+    "Rachel B. Snider",
+    "Mark A. Creager"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0ee93c311acdf8ff6edc79890382cc7adf2bd45f",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2032456518",
+   "doi": "https://doi.org/10.1007/s11125-012-9250-x",
+   "title": "Analyzing teaching quality in Botswana and South Africa",
+   "year": 2012,
+   "cited_by": 13,
+   "authors": [
+    "Ingrid Sapire",
+    "M. Alejandra Sorto"
+   ],
+   "venue": "Prospects",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e68ee36db96fbe7ed3a434b58a9b667d55674fda",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4389032322",
+   "doi": "https://doi.org/10.17648/acta.scientiae.7597",
+   "title": "Mobile Math Trails: An Experience in Teacher Training with Mathcitymap",
+   "year": 2023,
+   "cited_by": 12,
+   "authors": [
+    "Ana Barbosa",
+    "Isabel Piteira Vale"
+   ],
+   "venue": "Acta Scientiae",
+   "type": "article",
+   "abstract": "Background : Studies show that the outdoors can be a privileged context to promote positive attitudes towards mathematics. Objectives : We aim to address the following questions: 1) Which pros and cons are pointed out by pre-service teachers of elementary education to the use of MathCityMap (MCM)? 2) How can we characterise the participants’ engagement in a math trail performed with MCM? Design : We followed a qualitative, interpretative methodology. The paradigm choice was because the main goal was to understand the perspective and reactions of the participants to a particular situation. Setting and Participants : The participants were 48 pre-service teachers of elementary education attending the first semester of the 3rd year of an undergraduate course at a public higher education institution in Portugal. Data collection and analysis : Data were collected during the classes of a unit course on Didactics of Mathematics. The pre-service teachers answered a questionnaire, followed by the implementation of a mobile math trail. At the end of this experience, the participants filled out another questionnaire. Participant observation and audio-visual records were also applied. Thus, the analysis involved a qualitative and inductive approach, resorting to content analysis. Results : The pre-service teachers were actively engaged during the math trail, showing interest in solving the tasks, using MCM, and focused on finishing the activity, evidencing persistence and will to be involved in the discussions. We also identified anxiety and frustration related to the outcome of a particular task. Strategies of different nature were used, mainly associated to the level of cognitive demand of the tasks. As pros, they considered the app intuitive, promoting autonomy, spatial orientation and collaborative work and highlighted as cons the inaccessibility to Wi-Fi, younger students’ not having smartphones/tablets, and the limitation of answer formats in task design. Conclusions : Results encourage the use of MCM as a valuable tool in outdoor mathematics education.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a369c931efd7ff710ed8859dc9e139c60de58eda",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "http://www.periodicos.ulbra.br/index.php/acta/article/download/7597/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4383314194",
+   "doi": "https://doi.org/10.5951/jresematheduc-2021-0031",
+   "title": "Unit Transformation Graphs: Modeling Students’ Mathematics in Meeting the Cognitive Demands of Fractions Multiplication Tasks",
+   "year": 2023,
+   "cited_by": 12,
+   "authors": [
+    "Anderson Norton",
+    "Catherine Ulrich",
+    "Sarah Kerrigan"
+   ],
+   "venue": "Journal for Research in Mathematics Education",
+   "type": "article",
+   "abstract": "This article introduces unit transformation graphs (UTGs) as a tool for diagramming the ways students use sequences of mental actions to solve mathematical tasks. We report findings from a study in which we identified patterns in the ways preservice elementary school teachers relied on working memory to coordinate mental actions when operating in fraction multiplication settings. UTGs account for the constraint of working memory in sequencing mental actions to solve mathematical tasks. They also explain the power of units coordinating structures in offloading demands on working memory. At the end of the article, we consider some of the research implications for these findings—specifically, ways that UTGs can lend explanatory and illustrative power to analyses of students’ mathematics.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bd700b1062ea40d82e6898f085e50b2e79afc94d",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4385656380",
+   "doi": "https://doi.org/10.46312/pem.v16i42.18315",
+   "title": "Tarefas Matemáticas Investigativas de Alta Demanda Cognitiva",
+   "year": 2023,
+   "cited_by": 9,
+   "authors": [
+    "Agostinho Iaqchan Ryokiti Homa",
+    "Cláudia Lisete Oliveira Groenwald",
+    "Salvador Llinares"
+   ],
+   "venue": "Perspectivas da Educação Matemática",
+   "type": "article",
+   "abstract": "This article presents some results of a research on teacher education for teaching situations, which involve professional practices such as interpreting, anticipating and deciding. Examples of investigative tasks in Mathematics are presented with the goal of interpreting with teachers how to observe mathematical tasks, plan teaching, look at the teaching itself and interpret the mathematical thinking of students to justify new lines of action. These examples are core practices developed by the Curricular Studies Group (GECEM) and are based on the recognition and interpretation of the cognitive demand of tasks, anticipation of students' responses and decision of new courses of action based on the interpretation of students' responses and classroom events. The results indicate that teachers in initial and continuing education need to solve the tasks, reflecting on their didactic possibilities as a means of developing professional competencies that improve teaching practice.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2f86cfa4a2260d18afc63faad6ff78bf6410caf3",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://periodicos.ufms.br/index.php/pedmat/article/download/18315/12755"
+  },
+  {
+   "openalex": "https://openalex.org/W3208253395",
+   "doi": "https://doi.org/10.3390/su132111813",
+   "title": "Teaching Multiplication to Students with Mathematical Learning Disabilities (MLD): Analysis of Preservice Teachers’ Lesson Design",
+   "year": 2021,
+   "cited_by": 9,
+   "authors": [
+    "Hea-Jin Lee",
+    "Chaereen Han",
+    "Hee-jeong Kim",
+    "Leah Herner-Patnode"
+   ],
+   "venue": "Sustainability",
+   "type": "article",
+   "abstract": "This qualitative study investigated 17 preservice teachers’ lesson design for teaching multiplication to an average performing student and a student with mathematical learning disabilities (MLD). Findings reveal how preservice teachers differentiate mathematics instruction to meet the needs of students. They modified mathematical strategies by providing diverse multiplicative concepts and fitting the form of representations. They accommodated lesson design by setting their expectations based on individual needs, managing instructional structure and progress, and adjusting the cognitive demand of tasks. Some formative assessment skills demonstrated how they understood students’ mathematical thinking and responded to it. The needs for further attention and support in lesson differentiation, including content-oriented alternation for equitable responsive teaching and moving away from short-term solutions to sustainable support, were discussed.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6e187e39718bfbb528ea79399387800f0d5e1007",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.mdpi.com/2071-1050/13/21/11813/pdf?version=1635243368"
+  },
+  {
+   "openalex": "https://openalex.org/W3128539925",
+   "doi": "https://doi.org/10.5951/mte.2019.0002",
+   "title": "Learning to Launch Cognitively Demanding Tasks: A Practice-Based Unit for Secondary Methods",
+   "year": 2021,
+   "cited_by": 8,
+   "authors": [
+    "Mark A. Creager",
+    "Rachel B. Snider",
+    "Christopher W. Parrish"
+   ],
+   "venue": "Mathematics Teacher Educator",
+   "type": "article",
+   "abstract": "Cognitively demanding tasks provide important opportunities for students to develop an understanding of mathematics; however, they are challenging to launch and implement. The authors designed a secondary methods unit on launching tasks. Participants in the study were enrolled in five different methods courses. Using a noticing framework, findings suggest that by engaging in the unit, preservice teachers developed a greater understanding of the four aspects of an effective task launch. When viewing video examples, preservice teachers were able to talk about the four aspects of a task launch with increased specificity. Additionally, they began to identify ways of developing common language without reducing cognitive demand. We discuss implications of this work and offer suggestions for future teacher education research.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bf876f79153cee5d5be00a268b5c6f5d102fa083",
+   "tldr": "Using a noticing framework, findings suggest that by engaging in the secondary methods unit on launching tasks, preservice teachers developed a greater understanding of the four aspects of an effective task launch.",
+   "influential": 0,
+   "oa_pdf": null
+  }
+ ]
+}

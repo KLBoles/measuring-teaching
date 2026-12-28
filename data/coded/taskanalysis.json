@@ -1,0 +1,123 @@
+{
+  "id": "taskanalysis",
+  "name": "Task Analysis Guide / cognitive demand of tasks",
+  "short": "Task Analysis Guide",
+  "kind": "measure",
+  "category": "Planning & task tool",
+  "subject": "Mathematics",
+  "grades": "K–12",
+  "developer": "Mary Kay Stein, Margaret Smith, Marjorie Henningsen, Edward Silver and colleagues (QUASAR project)",
+  "summary": "The Task Analysis Guide sorts mathematical tasks into lower-level demands (memorization, procedures without connections) and higher-level demands (procedures with connections, doing mathematics). It comes from research showing that teachers often select high-level tasks but that the cognitive demand tends to decline during implementation. Teacher educators use it to help candidates select, adapt, set up and maintain the demand of tasks, and to assess task choices in lesson plans and observed lessons.",
+  "dimensions": [
+    "Memorization",
+    "Procedures without connections",
+    "Procedures with connections",
+    "Doing mathematics"
+  ],
+  "format": "A four-level classification applied to written tasks; it is often paired with tracking whether demand is maintained or declines from set-up to implementation. Task-potential and implementation rubrics based on these levels are part of the Instructional Quality Assessment (IQA). Used in workshops as a task-sorting activity.",
+  "practice_domains": [
+    "Task selection & cognitive demand",
+    "Planning",
+    "Student sense-making & agency"
+  ],
+  "tq_layer": [
+    "Knowledge for teaching",
+    "Situated perception & decision-making",
+    "Enacted instructional practice"
+  ],
+  "pbte_uses": [
+    "Decomposition (naming components of practice)",
+    "Approximation (scoring rehearsals/simulations)",
+    "Field observation (practicum/student teaching)",
+    "Feedback & coaching",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Used or adapted with PSTs",
+  "preservice_notes": "Many studies use the levels with PSTs: classifying and modifying tasks, planning how to launch cognitively demanding tasks, and setting up tasks with emergent multilingual students while keeping the demand high. Dempsey and O'Shea found that PSTs who classified and designed tasks showed lasting effects on their curriculum making two years later. Sawyer found that PSTs adapting ChatGPT-generated curricula mostly changed visual appeal rather than demand, a sign that classification skills do not automatically transfer to new resources.",
+  "evidence_notes": "The founding study analyzed 144 tasks and found high-level demands tended to decline during implementation. Boston and Smith showed that teachers in a task-focused PD more often selected high-level tasks and better maintained their demand than a contrast group, and Boston describes how IQA rubrics built on these ideas assess task quality and implementation. Jackson and colleagues linked maintaining demand during set-up to better concluding discussions, and Munter and Haines found that students of color perceived more racial differences in opportunity in classrooms where demand declined. The harvest has little on inter-rater agreement for the guide used alone.",
+  "access": "Open",
+  "access_note": "The guide is widely reproduced in articles and teacher education materials; check the original source for permissions.",
+  "considerations": [
+    "Quick to teach and easy to apply to lesson plans and curriculum materials, making it a good early-program tool.",
+    "Classifying a task on paper is different from maintaining its demand in the lesson; also observe or video the implementation.",
+    "Calibrate candidates on borderline cases (for example, procedures with vs. without connections) before using scores.",
+    "Pair with the 5 Practices or launch protocols so candidates plan how to keep demand high.",
+    "Attend to language demands for multilingual learners when assessing set-up."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W101765224",
+      "why": "Research basis: the Mathematical Tasks Framework (Stein & Smith)"
+    },
+    {
+      "openalex": "https://openalex.org/W13784001",
+      "why": "Practitioner article presenting the Task Analysis Guide (Smith & Stein)"
+    },
+    {
+      "openalex": "https://openalex.org/W2122909371",
+      "why": "Founding study: task features and cognitive demand, and decline of demand during implementation."
+    },
+    {
+      "openalex": "https://openalex.org/W187384348",
+      "why": "PD study: teachers increased selection and maintenance of high-level tasks."
+    },
+    {
+      "openalex": "https://openalex.org/W2131855198",
+      "why": "IQA Mathematics Toolkit, which scores task potential and implementation."
+    },
+    {
+      "openalex": "https://openalex.org/W2013783442",
+      "why": "Analyzing mathematical tasks with teachers as a catalyst for change."
+    },
+    {
+      "openalex": "https://openalex.org/W2409015857",
+      "why": "Links set-up of cognitively demanding tasks to quality of concluding discussions (165 teachers)."
+    },
+    {
+      "openalex": "https://openalex.org/W2916517729",
+      "why": "Decline of demand linked to students of color perceiving unequal opportunity."
+    }
+  ],
+  "pst_papers": [
+    {
+      "openalex": "https://openalex.org/W4386113041",
+      "why": "PSTs identified and modified tasks by cognitive demand."
+    },
+    {
+      "openalex": "https://openalex.org/W4221058518",
+      "why": "Secondary prospective teachers planned launches of cognitively demanding tasks."
+    },
+    {
+      "openalex": "https://openalex.org/W3128539925",
+      "why": "Practice-based secondary methods unit on launching cognitively demanding tasks."
+    },
+    {
+      "openalex": "https://openalex.org/W2958367937",
+      "why": "Monolingual PSTs set up demanding tasks with emergent multilingual students."
+    },
+    {
+      "openalex": "https://openalex.org/W2998359999",
+      "why": "Irish PSTs classified and designed tasks; effects lasted two years."
+    },
+    {
+      "openalex": "https://openalex.org/W4399325371",
+      "why": "PSTs adapted ChatGPT-generated curricula, rarely addressing demand."
+    },
+    {
+      "openalex": "https://openalex.org/W2149733892",
+      "why": "Pre-service secondary teachers' attention to student thinking in lesson plans with high- vs. low-level tasks."
+    }
+  ],
+  "related": [
+    "iqa",
+    "fivepractices",
+    "lessonplan",
+    "nctm",
+    "tru"
+  ],
+  "verify": [
+    "The Task Analysis Guide itself (Smith & Stein, 1998, Mathematics Teaching in the Middle School) was not in the harvest and is not cited.",
+    "Abstracts were missing for Lee et al. (2023), Parrish et al. (2022) and Arbaugh & Brown (2005); 'why' lines rely on titles.",
+    "Access and permission terms for reproducing the guide."
+  ]
+}

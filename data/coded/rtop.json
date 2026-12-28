@@ -1,0 +1,70 @@
+{
+  "id": "rtop",
+  "name": "Reformed Teaching Observation Protocol",
+  "short": "RTOP",
+  "kind": "measure",
+  "category": "Observation protocol (content-general)",
+  "subject": "STEM",
+  "grades": "Middle school through university (also used in elementary)",
+  "developer": "Evaluation Facilitation Group of the Arizona Collaborative for Excellence in the Preparation of Teachers (ACEPT); Daiyo Sawada and Michael Piburn",
+  "summary": "The RTOP is a 25-item observation protocol for mathematics and science classrooms that measures 'reformed' teaching, defined as standards-based, inquiry-oriented and student-centered. It was built to evaluate an NSF-funded teacher preparation collaborative in Arizona and has since been used widely in K–12 and especially in undergraduate STEM courses. It applies to mathematics but is not specific to it; its items address lesson design, the content and classroom culture.",
+  "dimensions": [
+    "Lesson Design and Implementation",
+    "Content: Propositional Knowledge",
+    "Content: Procedural Knowledge",
+    "Classroom Culture: Communicative Interactions",
+    "Classroom Culture: Student/Teacher Relationships"
+  ],
+  "format": "25 items rated by a trained observer for a whole lesson, live or from video, each on a 0–4 scale (total 0–100). A reference manual describes the items and training.",
+  "practice_domains": [
+    "Student sense-making & agency",
+    "Orchestrating discussion & discourse",
+    "Planning",
+    "Relational & emotional support",
+    "Explanation & representation of content"
+  ],
+  "tq_layer": [
+    "Enacted instructional practice",
+    "Classroom interactions & climate"
+  ],
+  "pbte_uses": [
+    "Field observation (practicum/student teaching)",
+    "Feedback & coaching",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Used or adapted with PSTs",
+  "preservice_notes": "The RTOP was created to evaluate a teacher preparation reform, and an early study used it to show that beginning grade 5–12 teachers who had taken reformed college mathematics and science courses taught in a more reformed way. In Turkey it was adapted and validated with 114 preservice science and mathematics teachers and used to relate 108 preservice elementary mathematics teachers' van Hiele levels to their teaching. Science teacher educators have also used it to score student teachers' practicum lessons in self-reflection studies and as a guide for simulated teaching.",
+  "evidence_notes": "The original studies reported very high interrater reliability with trained observers, high internal consistency and strong correlations with student gains in ACEPT classrooms; the reference manual reports a largely single underlying factor of inquiry-oriented teaching. The Turkish adaptation supported the proposed subscale structure with 25 items. Studies in undergraduate STEM courses report high agreement when supplemented with a scoring rubric, and RTOP is often used to validate other protocols such as COPUS.",
+  "access": "Open",
+  "access_note": "The protocol and reference manual are published as ERIC technical reports.",
+  "considerations": [
+    "Not mathematics-specific: it says little about the quality of the mathematics itself, so pair it with MQI, IQA or MCOP² if that matters.",
+    "Measures one broad construct (reformed, student-centered teaching) well; subscale distinctions are weaker.",
+    "Freely available and widely known, which helps when programs need comparison data.",
+    "Its 0–100 total is easy to report but can hide what specifically a PST should work on next.",
+    "Train observers together; reported reliability depends on training."
+  ],
+  "key_papers": [
+    {"openalex": "https://openalex.org/W1990731512", "why": "Introduces RTOP with reliability and links to student gains"},
+    {"openalex": "https://openalex.org/W1575656879", "why": "Reference manual: theory, reliability, factor analysis and the instrument"},
+    {"openalex": "https://openalex.org/W1485129874", "why": "Reference manual (2002 version)"},
+    {"openalex": "https://openalex.org/W1663224857", "why": "Scoring rubric for consistent use; categories of instruction by RTOP score"},
+    {"openalex": "https://openalex.org/W2208011556", "why": "RTOP used to validate COPUS-based profiles"},
+    {"openalex": "https://openalex.org/W3094630033", "why": "Systematic review comparing postsecondary STEM observation protocols"}
+  ],
+  "pst_papers": [
+    {"openalex": "https://openalex.org/W2188925702", "why": "Turkish adaptation and validation with 114 preservice science and mathematics teachers"},
+    {"openalex": "https://openalex.org/W3152523678", "why": "RTOP scores of 108 preservice elementary mathematics teachers related to van Hiele levels"},
+    {"openalex": "https://openalex.org/W3010113884", "why": "Beginning teachers' RTOP scores by number of reformed preservice courses taken"},
+    {"openalex": "https://openalex.org/W3013091779", "why": "RTOP used to evaluate preservice science teachers' practicum lessons"},
+    {"openalex": "https://openalex.org/W2337134093", "why": "RTOP used to guide preservice teachers' simulated instruction"},
+    {"openalex": "https://openalex.org/W2020163417", "why": "Preservice teachers' efficacy beliefs and constructivist-based practice"}
+  ],
+  "related": ["mcop2", "mqi", "iqa", "utop", "stemop"],
+  "verify": [
+    "Exact names of the five RTOP subscales",
+    "That items are scored 0–4 for a 0–100 total",
+    "Whether W2020163417 used RTOP (its abstract is missing)",
+    "Grade range: the developers describe middle school to university; elementary use should be confirmed"
+  ]
+}

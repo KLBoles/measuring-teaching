@@ -1,0 +1,564 @@
+{
+ "id": "equip",
+ "name": "EQUIP (Equity QUantified In Participation)",
+ "query": "\"Equity QUantified In Participation\" OR (EQUIP AND participation AND mathematics AND equity)",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 29,
+  "preservice": 3,
+  "preservice_math": 3
+ },
+ "by_year": {
+  "2026": 6,
+  "2023": 5,
+  "2019": 4,
+  "2025": 4,
+  "2024": 2,
+  "1999": 1,
+  "2009": 1,
+  "2010": 1,
+  "2016": 1,
+  "2018": 1,
+  "2020": 1,
+  "2021": 1,
+  "2022": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W4230906942",
+   "doi": "https://doi.org/10.1787/5f07c754-en",
+   "title": "PISA 2018 Results (Volume I): What Students Know and Can Do",
+   "year": 2019,
+   "cited_by": 4608,
+   "authors": [
+    "OECD"
+   ],
+   "venue": "Programme for international student assessment/Internationale Schulleistungsstudie",
+   "type": "book",
+   "abstract": "Among its many findings, our PISA 2018 assessment shows that 15-year-old students in the four provinces/municipalities of China that participated in the study -Beijing, Shanghai, Jiangsu and Zhejiang -outperformed by a large margin their peers from all of the other 78 participating education systems, in mathematics and science. Moreover, the 10% most disadvantaged students in these four jurisdictions also showed better reading skills than those of the average student in OECD countries, as well as skills similar to the 10% most advantaged students in some of these countries. True, these four provinces/municipalities in eastern China are far from representing China as a whole, but the size of each of them compares to that of a typical OECD country, and their combined populations amount to over 180 million. What makes their achievement even more remarkable is that the level of income of these four Chinese regions is well below the OECD average. The quality of their schools today will feed into the strength of their economies tomorrow. In this context, and given the fact that expenditure per primary and secondary student rose by more than 15% across OECD countries over the past decade, it is disappointing that most OECD countries saw virtually no improvement in the performance of their students since PISA was first conducted in 2000. In fact, only seven of the 79 education systems analysed saw significant improvements in the reading, mathematics and science performance of their students throughout their participation in PISA, and only one of these, Portugal, is a member of the OECD.During the same period, the demands placed on the reading skills of 15-year-olds have fundamentally changed. The smartphone has transformed the ways in which people read and exchange information; and digitalisation has resulted in the emergence of new forms of text, ranging from the concise, to the lengthy and unwieldy. In the past, students could find clear and singular answers to their questions in carefully curated and government-approved textbooks, and they could trust those answers to be true. Today, they will find hundreds of thousands of answers to their questions on line, and it is up to them to figure out what is true and what is false, what is right and what is wrong. Reading is no longer mainly about extracting information; it is about constructing knowledge, thinking critically and making well-founded judgements. Against this backdrop, the findings from this latest PISA ",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/36f864c9774803d99f54cbbe4951d86e42f913e7",
+   "tldr": null,
+   "influential": 21,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4394884001",
+   "doi": "https://doi.org/10.51594/ijarss.v6i4.1034",
+   "title": "GENDER EQUITY IN EDUCATION: ADDRESSING CHALLENGES AND PROMOTING OPPORTUNITIES FOR SOCIAL EMPOWERMENT",
+   "year": 2024,
+   "cited_by": 196,
+   "authors": [
+    "Kevin Namiiro Kuteesa",
+    "Chidiogo Uzoamaka Akpuokwe",
+    "Chioma Ann Udeh"
+   ],
+   "venue": "International Journal of Applied Research in Social Sciences",
+   "type": "article",
+   "abstract": "Gender equity in education stands as a cornerstone for fostering social empowerment and advancing towards a more inclusive society. This review delves into the challenges hindering gender equity in education and the pathways to promote opportunities for social empowerment. Despite considerable progress, disparities persist in access to education based on gender. Girls, particularly in marginalized communities, face barriers such as cultural norms, economic constraints, and inadequate infrastructure, limiting their educational opportunities. Furthermore, gender stereotypes perpetuate disparities in subject choices and career aspirations, restricting girls' access to fields such as science, technology, engineering, and mathematics (STEM). Addressing these challenges requires a multi-faceted approach. Firstly, policy interventions must prioritize equitable access to education, ensuring the removal of financial, cultural, and institutional barriers. Investing in infrastructure, scholarships, and targeted initiatives can mitigate disparities and enable girls to pursue education freely. Secondly, addressing socio-cultural norms and stereotypes is crucial. Educational curricula should be designed to challenge gender biases and promote inclusivity. Additionally, engaging communities and stakeholders in dialogue and awareness campaigns can foster a supportive environment for gender equity in education. Promoting opportunities for social empowerment through education necessitates holistic strategies. Beyond access, quality education must equip students with critical thinking skills, confidence, and agency to challenge systemic inequalities. Encouraging girls' participation in STEM fields and non-traditional careers can expand their economic opportunities and challenge gender norms. In conclusion, achieving gender equity in education is indispensable for social empowerment. By addressing challenges and promoting inclusive opportunities, we can foster a society where every individual, regardless of gender, can realize their full potential. Keywords: Education, Social Empowerment, Gender, Equity, Review.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ff5c42849bf3cbfbf49d499af69fb76986e0b633",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://fepbl.com/index.php/ijarss/article/download/1034/1257"
+  },
+  {
+   "openalex": "https://openalex.org/W2002339233",
+   "doi": "https://doi.org/10.1111/j.1365-4632.2009.03918.x",
+   "title": "Management of chronic diseases: an overview of the Brazilian governmental leprosy program",
+   "year": 2009,
+   "cited_by": 17,
+   "authors": [
+    "Aieska De Souza",
+    "Rokea A. el‐Azhary",
+    "Norma Tiraboschi Foss"
+   ],
+   "venue": "International Journal of Dermatology",
+   "type": "review",
+   "abstract": "The management of chronic diseases has received recent attention1,2 in many US medical facilities because of their large economic impact on the healthcare dollar.3,4 At the heart of the management plans are built-in incentives that encourage patient compliance with regular physician visits and necessary blood tests.5 Incentives for compliant patients include medications with low (or no) copayments and other financial benefits.6 The aim of these programs is to decrease costly hospitalizations and the incidence of comorbid conditions.7 This approach to chronic disease management has been practiced for many years in Brazil and other countries. Strong commitment statements have been issued by the current Brazilian government to eradicate leprosy. In this article, we review the Brazilian system of outpatient care for patients with leprosy. We describe the programs and strategies that have been implemented, and detail their impact on the disease indices. This model system for the management of patients with chronic and debilitating disease has an impact not only on the global healthcare dollar, but also on the improvement of medical care provided for patients. Leprosy is an infectious disease caused by Mycobacterium leprae, manifested clinically by skin lesions and peripheral nerve damage. Three million people worldwide are estimated to be disabled by the consequences of this chronic, debilitating disease, with many comorbidities and psychosocial implications.8 The World Health Organization (WHO) defines eradication as a prevalence of less than one case per 10,000 people. Approximately 410,000 new cases of leprosy were identified in 2004, which was almost half the peak rate of 804,000 cases in 1998. Nine countries in Africa, Asia, and Latin America still consider leprosy to be a public health challenge, and these countries account for about 75% of the global disease burden.9 An alarming number of new multibacillary cases and the high incidence rates among children indicate that disease transmission is far from being controlled. Despite the current measures, intensive efforts are still needed to reach the leprosy elimination target in Brazil, India, Madagascar, Mozambique, and Nepal.10 Effective strategies for disease management demand the implementation of strong policies and funds for medication, health assistance, research, and human resources. Leprosy is a complex disease, and the treatment challenges go beyond the prescription of adequate medication. Complet",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/68554f1e872d39b0afd624bd905ed268222caf82",
+   "tldr": "The Brazilian system of outpatient care for patients with leprosy is reviewed to describe the programs and strategies that have been implemented, and detail their impact on the disease indices.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4413129257",
+   "doi": "https://doi.org/10.21203/rs.3.rs-7330474/v1",
+   "title": "Educational Technology, Teaching Practices, and Learning Outcomes in Sub-Saharan Africa: Empirical Insights from Ghana’s Basic Education Classrooms",
+   "year": 2025,
+   "cited_by": 16,
+   "authors": [
+    "John Edem Avedzi"
+   ],
+   "venue": "Research Square",
+   "type": "preprint",
+   "abstract": "This study examines the impact of educational technology on teaching practices, learner engagement, and academic performance in Ghanaian basic schools. A quantitative descriptive survey was conducted with 300 teachers from six public schools across three regions, selected for varying ICT infrastructure levels. Data were analyzed using one-way ANOVA, Pearson correlation, and linear regression. Results revealed no significant difference in teaching practices between teachers with and without technology training (p = .928), suggesting that training alone does not ensure instructional change. However, technology use showed a strong positive correlation with learner engagement (r = .881, p < .01), and access to educational technology significantly predicted academic performance (β = .881, p < .001). The findings highlight the need for continuous teacher professional development, equitable ICT infrastructure provision, and culturally relevant digital content to fully realize technology’s transformative potential in Ghana’s basic education. Background Over the past two decades, the global education landscape has undergone a profound transformation driven by the integration of digital technologies. Across high-, middle-, and low-income contexts, educational institutions have increasingly embraced information and communication technologies (ICTs) to enrich pedagogical practices, expand access to learning resources, and support personalized learning experiences. In developed countries, digital tools such as virtual classrooms, learning management systems, artificial intelligence, and mobile applications are now integral components of the 21st-century classroom (UNESCO, 2022). These innovations are not merely enhancements to traditional education systems; they are catalysts for systemic change. The (World Economic Forum, 2023) asserts that emerging technologies are reshaping the core architecture of education by influencing curriculum design, redefining teacher roles, and setting new benchmarks for digital competence. Case studies from Finland and Singapore illustrate the impact of sustained investments in educational technology, where purposeful ICT integration has led to improved literacy, numeracy, student engagement, and more equitable access to quality learning opportunities (Sahlberg, 2021; OECD, 2021). In Sub-Saharan Africa, the drive toward educational digitalization has gained traction through support from national governments, multilateral organizations, an",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/fe0ec88e3e67b5441c9d9ebcc97b03da13a4bf6e",
+   "tldr": "The findings highlight the need for continuous teacher professional development, equitable ICT infrastructure provision, and culturally relevant digital content to fully realize technology’s transformative potential in Ghana’s basic education.",
+   "influential": 0,
+   "oa_pdf": "https://www.researchsquare.com/article/rs-7330474/latest.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4379653170",
+   "doi": "https://doi.org/10.5951/mte.2022-0018",
+   "title": "When Only White Students Talk: EQUIP-ing Prospective Teachers to Notice Inequitable Participation",
+   "year": 2023,
+   "cited_by": 14,
+   "authors": [
+    "Sunghwan Byun",
+    "Niral Shah",
+    "Daniel Lee Reinholz"
+   ],
+   "venue": "Mathematics Teacher Educator",
+   "type": "article",
+   "abstract": "We introduce a teacher learning practice called EQUIP-ing, which aims to foster sociopolitical noticing by leveraging EQUIP, an equity-oriented classroom observation tool. We detail our iterations of EQUIP-ing to a field-based Number Talk experience in a secondary mathematics methods course with 25 White prospective teachers (PTs). We offer empirical accounts of how EQUIP-ing empowered PTs to connect their teaching practices with racialized and gendered patterns of student participation; as a result, PTs began to reconsider taken-for-granted practices. However, we also found that PTs demonstrated potentially detrimental ways of attributing marginalizing patterns to minoritized students without actionable plans to redress the inequity. We conclude by inviting mathematics teacher educators to apply EQUIP-ing while emphasizing purposeful support for asset-based noticing.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a1aaa93c68e2e26fc66fda8d034e28f50ad6e232",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4283777960",
+   "doi": "https://doi.org/10.1080/00091383.2022.2078149",
+   "title": "Not Another Bias Workshop: Using Equity Analytics to Promote Antiracist Teaching",
+   "year": 2022,
+   "cited_by": 13,
+   "authors": [
+    "Daniel Lee Reinholz",
+    "Aileen Marea Reid",
+    "Niral Shah"
+   ],
+   "venue": "Change: The Magazine of Higher Learning",
+   "type": "article",
+   "abstract": "In ShortMeaningful change towards antiracist practices take time. There are no quick fixes. Quick workshops on implicit bias and microaggressions rarely lead to lasting changes in teaching practices. Equity QUantified In Participation (EQUIP) learning communities organize faculty members to work together to promote antiracist teaching. Participation in EQUIP learning communities results in lasting, meaningful changes to both faculty beliefs and practices.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9c0441f0558bc9a364f0f3d4ce4206f15ae06c25",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2886245094",
+   "doi": null,
+   "title": "Equitable Participation in a Mathematics Classroom from a Quantitative Perspective",
+   "year": 2016,
+   "cited_by": 9,
+   "authors": [
+    "Niral Shah",
+    "Daniel Lee Reinholz",
+    "Lynette DeAun Guzmán",
+    "Kenneth Bradfield",
+    "Gregory Beaudine",
+    "Shannon Low"
+   ],
+   "venue": "Proceedings of the ... PME Conference",
+   "type": "conference-paper",
+   "abstract": "Inequity is a pressing concern in the mathematics education community. Recent research shows how inequity in everyday classroom interaction can shape student participation in subtle ways. This paper focuses on a tool, EQUIP, which uses a quantitative approach to illuminate aspects of such inequities. EQUIP cross-tabulates relatively low-inference indicators of classroom interaction with demographics (e.g., gender, race), in order to highlight inequities in participation across different groups of students in a given classroom. We present analyses of whole-class discussions in an elementary mathematics classroom taught by an experienced teacher with strong commitments to equity. Findings show that even though in most ways participation was distributed equally by gender and race, an intersectional analysis revealed statistically significant inequities for Latin@ male student participation. [For the complete proceedings, see ED583608.]",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4388804351",
+   "doi": "https://doi.org/10.1787/f649d3c2-en",
+   "title": "What can students do in mathematics?",
+   "year": 2019,
+   "cited_by": 7,
+   "authors": [
+    "OECD"
+   ],
+   "venue": "Programme for international student assessment/Internationale Schulleistungsstudie",
+   "type": "book-chapter",
+   "abstract": "Among its many findings, our PISA 2018 assessment shows that 15-year-old students in the four provinces/municipalities of China that participated in the study -Beijing, Shanghai, Jiangsu and Zhejiang -outperformed by a large margin their peers from all of the other 78 participating education systems, in mathematics and science. Moreover, the 10% most disadvantaged students in these four jurisdictions also showed better reading skills than those of the average student in OECD countries, as well as skills similar to the 10% most advantaged students in some of these countries. True, these four provinces/municipalities in eastern China are far from representing China as a whole, but the size of each of them compares to that of a typical OECD country, and their combined populations amount to over 180 million. What makes their achievement even more remarkable is that the level of income of these four Chinese regions is well below the OECD average. The quality of their schools today will feed into the strength of their economies tomorrow. In this context, and given the fact that expenditure per primary and secondary student rose by more than 15% across OECD countries over the past decade, it is disappointing that most OECD countries saw virtually no improvement in the performance of their students since PISA was first conducted in 2000. In fact, only seven of the 79 education systems analysed saw significant improvements in the reading, mathematics and science performance of their students throughout their participation in PISA, and only one of these, Portugal, is a member of the OECD.During the same period, the demands placed on the reading skills of 15-year-olds have fundamentally changed. The smartphone has transformed the ways in which people read and exchange information; and digitalisation has resulted in the emergence of new forms of text, ranging from the concise, to the lengthy and unwieldy. In the past, students could find clear and singular answers to their questions in carefully curated and government-approved textbooks, and they could trust those answers to be true. Today, they will find hundreds of thousands of answers to their questions on line, and it is up to them to figure out what is true and what is false, what is right and what is wrong. Reading is no longer mainly about extracting information; it is about constructing knowledge, thinking critically and making well-founded judgements. Against this backdrop, the findings from this latest PISA ",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/da5f6b5251f37bd46641024aee435399db923c44",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.oecd-ilibrary.org/deliver/5f07c754-en.pdf?itemId=%2Fcontent%2Fpublication%2F5f07c754-en&mimeType=pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3163695553",
+   "doi": "https://doi.org/10.1093/plcell/koab125",
+   "title": "Creating supportive environments in academia for Black scientists to thrive",
+   "year": 2021,
+   "cited_by": 5,
+   "authors": [
+    "Kevin L. Cox",
+    "Kiona Elliott",
+    "Taylor M. Harris"
+   ],
+   "venue": "The Plant Cell",
+   "type": "editorial",
+   "abstract": "Dear Editor Plants are resilient organisms that manage to grow despite thedangers of diseases and stresses. One reason they are able to do so is their complex signaling pathways (Lamers et al., 2020). However, even their genetic compositions will not be enough if plants are not grown in an optimal environment. Additionally, there is no “universal environment,” as each plant species has its own optimal environment that allows them to grow and thrive. This is something well-known in plant biology. But something that is not as well-known is how this principle also applies to people. For people to thrive and realize their full potential, they also need to be in a fostering environment/culture that supports them and allows them to grow (Montgomery, 2020b, 2021). Unfortunately, this very often is not the case with Black students/scientists studying in the plant sciences. Black students/scientists are not only underrepresented in this area of study, but also the lack of an appropriate support system in universities/institutions discourages them from remaining in the sciences since they may feel that “they do not belong” (Hinton et al., 2020). Thus, this “leaky Science, Technology, Engineering and Mathematics (STEM) pipeline” appears to be a result of the lack of diversity inclusion (Asai, 2020). While events such as #BlackBotantistsWeek and #ShutDownSTEM have amplified the voices of Black plant scientists and helped people of noncolor to educate themselves on the awareness of racial discrimination in STEM (Mallenbaum, 2020), more actions need to be implemented by universities/institutions to create supportive environments to keep Black scientists in STEM fields. Here we discuss some of the problematic areas with current environments at academic institutions and provide actions that can be implemented to improve academic cultures across different levels of early career stages; undergraduate, graduate school, and postdoctoral tenure. We share some of our personal experiences as early career Black scientists and highlight some of the positive experiences that have benefited us in our academic journeys. Through this letter, we will highlight the importance of creating communities to prevent social isolation, promote active mentoring, and develop nurturing environments for Black scientists to thrive in academia and to develop successful independent careers. Undergraduate years are an important time for student exposure to opportunities in science. The experience stude",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6d889d4cd58670443fc2e5f4248662db2e8dfc69",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8364228/pdf/koab125.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2912340063",
+   "doi": "https://doi.org/10.33238/rebecem.2018.v.2.n.3.20834",
+   "title": "Proposição de ações metodológicas para inserção das dimensões de equidade nas aulas de Matemática",
+   "year": 2018,
+   "cited_by": 2,
+   "authors": [
+    "José Airton Fernandes de Farias",
+    "Rodiney Marcelo Braga dos Santos"
+   ],
+   "venue": "Revista Brasileira de Educação em Ciências e Educação Matemática",
+   "type": "article",
+   "abstract": "Resumo: Esta pesquisa destaca aspectos da equidade que surgem diante das dificuldades encontradas nas aulas de Matemática. As vivências e oportunidades adquiridas pelo aluno de intercâmbio são ilimitadas. Assim, optamos por apresentar o estudo preliminar de uma pesquisa de verão, realizada na Michigan StateUniversity (MSU), no estado de Michigan, EUA, que consiste no desenvolvimento de uma ferramenta, Equity Quantified In Participation (EQUIP), capaz de quantificar a participação dos alunos nas aulas de Matemática.O tratamento metodológico adotado compreende uma tipologia de abordagem qualitativa e exploratória que contribuiu para o esclarecimento de questões ligadas a equidade nas aulas de Matemática, tendo por base a observação participante a partir de um intercâmbio internacional. Contudo, contribuiu para a elaboração de uma proposição de ações metodológicas através das dimensões de equidade nas aulas de Matemática, que tem o intuito de auxiliar nas pesquisas e práticas matemáticas. Palavras-chave: Acesso; Realização; Identidade; Poder. Proposition of methodological actions for inserting equity dimensions in MathematicsAbstract: This research highlights aspects of equity that arise in the face of difficulties encountered in Mathematics classes. The experiences and opportunities acquired by the exchange student are unlimited. Thus, we chose to present the preliminary study of a summer survey, conducted at Michigan State University (MSU), Michigan, USA, which consists of the development of a tool, Equity Quantified In Participation (EQUIP), able to quantify the participation in mathematics classes. The methodological approach adopted includes a typology of a qualitative and exploratory approach that contributed to the clarification of issues related to equity in Mathematics classes, based on participant observation from an international exchange. However, he contributed to the elaboration of a proposition of methodological actions through the dimensions of equity in Mathematics classes, which aims to assist in mathematical research and practice. Keywords: Access; Achievement; Identity; Power.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4dd37fc416aee06e69c78dee74d3ad9fc2d37184",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://e-revista.unioeste.br/index.php/rebecem/article/download/20834/13733"
+  },
+  {
+   "openalex": "https://openalex.org/W7163397694",
+   "doi": "https://doi.org/10.5951/mte.2025-0001",
+   "title": "Broadening Participation in Mathematics With Equity Analytics (EQUIP-Informed): A Teacher Professional Development Model for Centering Equity",
+   "year": 2026,
+   "cited_by": 1,
+   "authors": [
+    "Eva Thanheiser",
+    "Kathryn Elizabeth Roman",
+    "Ruth M. Heaton"
+   ],
+   "venue": "Mathematics Teacher Educator",
+   "type": "article",
+   "abstract": "We report a professional development model co-developed with K–12 teacher leaders and coaches in a Latine dual-language district. Equity Quantified in Participation (EQUIP) is an observation platform for visualizing classroom discourse. In a qualitative case study, we analyzed professional development transcripts and interviews and identified four themes across two cycles: identity-based reflection, structural adjustments, broadened participation, and perceived data usefulness. EQUIP helped teacher leaders question assumptions about engagement, enact low-cost moves (e.g., seating, solicitation routines, sentence stems), recognize multimodal and home-language contributions, and use data-driven discomfort productively. Findings suggest EQUIP can serve as a reflective, not evaluative, tool for supporting teachers in broadening participation. We discuss implications for mathematics teacher educators, including iterative inquiry, multilingual code adaptation, and reflective practice.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1ecdfc27781d9eaa7dc6598af6a6f6f4e237f994",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4312778151",
+   "doi": "https://doi.org/10.1787/bad603f0-en",
+   "title": "Results for regions within countries",
+   "year": 2019,
+   "cited_by": 1,
+   "authors": [
+    "OECD"
+   ],
+   "venue": "Programme for international student assessment/Internationale Schulleistungsstudie",
+   "type": "book-chapter",
+   "abstract": "Among its many findings, our PISA 2018 assessment shows that 15-year-old students in the four provinces/municipalities of China that participated in the study -Beijing, Shanghai, Jiangsu and Zhejiang -outperformed by a large margin their peers from all of the other 78 participating education systems, in mathematics and science. Moreover, the 10% most disadvantaged students in these four jurisdictions also showed better reading skills than those of the average student in OECD countries, as well as skills similar to the 10% most advantaged students in some of these countries. True, these four provinces/municipalities in eastern China are far from representing China as a whole, but the size of each of them compares to that of a typical OECD country, and their combined populations amount to over 180 million. What makes their achievement even more remarkable is that the level of income of these four Chinese regions is well below the OECD average. The quality of their schools today will feed into the strength of their economies tomorrow. In this context, and given the fact that expenditure per primary and secondary student rose by more than 15% across OECD countries over the past decade, it is disappointing that most OECD countries saw virtually no improvement in the performance of their students since PISA was first conducted in 2000. In fact, only seven of the 79 education systems analysed saw significant improvements in the reading, mathematics and science performance of their students throughout their participation in PISA, and only one of these, Portugal, is a member of the OECD.During the same period, the demands placed on the reading skills of 15-year-olds have fundamentally changed. The smartphone has transformed the ways in which people read and exchange information; and digitalisation has resulted in the emergence of new forms of text, ranging from the concise, to the lengthy and unwieldy. In the past, students could find clear and singular answers to their questions in carefully curated and government-approved textbooks, and they could trust those answers to be true. Today, they will find hundreds of thousands of answers to their questions on line, and it is up to them to figure out what is true and what is false, what is right and what is wrong. Reading is no longer mainly about extracting information; it is about constructing knowledge, thinking critically and making well-founded judgements. Against this backdrop, the findings from this latest PISA ",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W7135053524",
+   "doi": "https://doi.org/10.1037/dhe0000716",
+   "title": "Utilizing an inclusive framework to advance equity in science, technology, engineering, and mathematics within an anti–diversity, equity, and inclusion landscape.",
+   "year": 2026,
+   "cited_by": 0,
+   "authors": [
+    "Selyna Pérez Beverly"
+   ],
+   "venue": "Journal of Diversity in Higher Education",
+   "type": "article",
+   "abstract": "Diversity, equity, and inclusion (DEI) programs centered on creating equitable conditions in science, technology, engineering, and mathematics (STEM) contribute to increased participation , retention , and success in STEM education and the STEM workforce, yet they are currently under attack due to anti- DEI legislation and sentiment. This study focuses on 11 participants who engaged in the National Science Foundation Eddie Bernice Johnson INCLUDES Aspire Alliance Summer Institute, which involved a week of professional development focused on the Inclusive Professional Framework, a framework that centers identity exploration, intercultural awareness, and relationship building. This study explored how STEM faculty , faculty developers, and administrators, who gained self-reflexivity and recognized the impact of identity, power, and privilege in their relationships, advanced fair, equitable, and inclusive practices in their professional roles despite anti-DEI political pressures. Findings indicated that participants had heightened awareness of institutional hierarchies of power and performative actions connected to DEI, lacked time and motivation that added another layer of challenges , but were better equipped to have nuanced conversations with others about DEI, and were able to be intentional about their actions despite DEI bans. This study reveals that STEM faculty and staff who adopt self-reflexivity can lead to inclusive practices that benefit all STEM students despite the current challenging environment.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4b508488c2690a8fcd1db6baec5c31399064a75b",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.1037/dhe0000716"
+  },
+  {
+   "openalex": "https://openalex.org/W7247602957",
+   "doi": "https://doi.org/10.21125/iceri.2026.2561",
+   "title": "ONE FIELD, TWO LENSES: A COMPARATIVE BIBLIOMETRIC ANALYSIS OF STEM EDUCATION RESEARCH ACROSS SCOPUS AND WEB OF SCIENCE (2010–2025)",
+   "year": 2026,
+   "cited_by": 0,
+   "authors": [
+    "Muhammad Farooq",
+    "María Grazia Pirina",
+    "Roberto Solinas"
+   ],
+   "venue": "ICERI proceedings",
+   "type": "conference-paper",
+   "abstract": "Science, Technology, Engineering, and Mathematics (STEM) education has attracted sustained global research attention as a strategic response to workforce demands and the need to cultivate 21st-century competencies. This study conducts a comparative bibliometric analysis of STEM education research using data drawn simultaneously from both the Scopus and Web of Science databases, spanning 2010 to 2025, enabling cross-database validation of publication trends, citation patterns, and thematic coverage. VOSviewer was used to construct keyword co-occurrence networks, bibliographic coupling maps, and international collaboration networks for each database independently, followed by a comparative synthesis of results. Findings reveal broadly consistent thematic clusters across both platforms, including integrated STEM curricula design, STEM teacher professional development, gender equity and participation in STEM fields, and the growing role of robotics, coding, and maker-space pedagogy in STEM instruction. However, the comparative analysis also highlights notable discrepancies in database coverage, particularly regarding regional journals, conference proceedings, and non-English-language publications, with Scopus demonstrating broader coverage of engineering education conference literature and Web of Science showing stronger representation of high-impact educational psychology journals. Publication growth accelerates sharply after 2015 in both databases, closely tracking national STEM education policy initiatives launched across multiple countries during this period. The study makes a distinct methodological contribution by demonstrating the practical value and limitations of multi-database bibliometric triangulation for education research, cautioning against reliance on a single data source for comprehensive field mapping. Ultimately, the paper equips researchers and policymakers with a comprehensive, cross-validated map of global STEM education scholarship, informing curriculum design, funding prioritization, and future comparative bibliometric methodology.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/14777ea0a984b482071e8abca2aa6ccccde54bfe",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W7202345943",
+   "doi": "https://doi.org/10.51867/ajernet.7.3.49",
+   "title": "Education and gender equity: Role of secondary schools in promoting gender equity",
+   "year": 2026,
+   "cited_by": 0,
+   "authors": [
+    "Monicah Achieng’ Odero"
+   ],
+   "venue": "African Journal of Empirical Research",
+   "type": "article",
+   "abstract": "Gender equity in education continues to be a major issue as schools have a major influence on the values, identities, opportunities and future participation in society of the learners. While significant strides have been made in increasing access to education, gender gap remains evident in curriculum practices, classroom interactions, choice of subjects, leadership opportunities, and institutional cultures. The study focused on the role of the secondary schools in supporting gender equality, particularly in relation to curriculum practices, teachers' involvement, extra-curricular activities and school policies. The study was conducted using Bandura's Social Learning Theory, and Judith Butler's Post-Structural Feminist Theory, which both describe how gender attitudes and behaviours are acquired, reinforced, and challenged in social and institutional environments. Qualitative design of desktop review was used. The sources of data were secondary such as peer-reviewed journal articles, books, policy documents, institutional reports and publications from international organisations like United Nations Educational, Scientific and Cultural Organization (UNESCO), United Nations Children's Fund (UNICEF) and World Bank. Relevant literature was identified by employing the systematic document review approach to search publications from 2000 to 2024. The documents selected for analysis were thematised in order to detect any recurring themes that emerged in the field of gender responsive curriculum/teacher practice/ school culture/ extra-curricular activities/ and barriers to gender equality. It was observed that secondary schools are potential in achieving gender equity if they will work on the development of inclusive curriculum, gender responsive pedagogy, mentorship programmes, student leadership and safe learning environment. Despite the progress, however, the most concerning challenges that impede progress are cultural stereotypes, gender-based violence, inadequate teacher preparation, low participation in Science, Technology, Engineering and Mathematics (STEM) subjects, and weak institutional support systems. It is concluded that secondary schools can be a transformative environment if there are deliberate institutional and pedagogical changes. It suggests that teachers be strengthened in the field of gender responsive teaching, curriculum review to remove gender bias, equipping school children with the awareness of equity in school participation and activities, ",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/38fc71e27bba24e6cbade62f9e8e9703eec88553",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://ajernet.net/ojs/index.php/ajernet/article/download/2092/1297"
+  },
+  {
+   "openalex": "https://openalex.org/W7169531237",
+   "doi": "https://doi.org/10.5281/zenodo.21419715",
+   "title": "Math as a Tool for Black Empowerment: An Interview with Akil Parker",
+   "year": 2026,
+   "cited_by": 0,
+   "authors": [
+    "Lana Reid"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "type": "report",
+   "abstract": "This interview documents a conversation with Akil Parker, educator, mathematician, author, founder of All This Math, and university mathematics instructor. Parker discusses his mission to transform the Black community's relationship with mathematics by reframing math as a tool for critical thinking, problem solving, community empowerment, and lifelong success rather than simply a required school subject. Drawing upon nearly two decades of teaching experience, he explains how mathematics equips individuals with analytical reasoning skills that extend far beyond the classroom into financial literacy, media literacy, decision-making, and civic participation. The conversation explores mathematics education, Black educational achievement, family engagement, parent education, mathematical literacy, critical thinking, problem solving, STEM education, teacher preparation, educational equity, learning anxiety, intergenerational learning, educational entrepreneurship, community empowerment, tutoring, curriculum, media literacy, financial literacy, and creating positive educational cultures within Black communities. Parker also discusses his book How to Use All This Math, his extensive educational YouTube channel, and his vision for equipping entire families to support children's mathematical development. As part of The Male Perspective: Black Men Matter oral history series, this interview preserves the perspective of an innovative educator whose work challenges traditional narratives surrounding mathematics education while advocating for family-centered learning, educational self-determination, and the development of analytical thinking as an essential component of Black community advancement.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W7133690110",
+   "doi": "https://doi.org/10.1080/07370008.2026.2630727",
+   "title": "Supporting Teachers to Integrate Computational Practices and Design Opportunities for Equitable Participation in Science Classrooms",
+   "year": 2026,
+   "cited_by": 0,
+   "authors": [
+    "David Stroupe",
+    "Sunghwan Byun",
+    "Julie Christensen",
+    "Nickolaus Alexander Ortiz",
+    "Julia Willison",
+    "Daniel Lee Reinholz",
+    "Marcos D. Caballero"
+   ],
+   "venue": "Cognition and Instruction",
+   "type": "article",
+   "abstract": "We designed a professional learning series for science teachers to support their integration of computational practices into instruction, and to design equitable learning opportunities for students to engage in computation. During the professional learning series, we provided the teachers with two main resources to support their enactment of equitable computational pedagogies: computationally integrated (CI) tasks, and the Equity Quantified in Participation (EQUIP) tool. We also broadcasted a contextual discourse about the importance of equitable computational instruction, and infused this narrative into all professional learning sessions. Our goal for the contextual discourse was that it might shape teachers’ personal vision of instruction (their critical pedagogical discourses). We describe two major assertions from the data analysis. First, the primary resources (CI tasks and EQUIP) focused teachers’ attention on different kinds of instructional interactions with distinct topical themes for each resource. Second, each teacher’s critical pedagogical discourses shaped how they recognized and used the primary resources, and we illustrate differences between teachers using contrasting cases.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5fac85d481ab77015306fb505c5af0b03d2ab287",
+   "tldr": "A professional learning series for science teachers to support their integration of computational practices into instruction, and to design equitable learning opportunities for students to engage in computation, describes two major assertions from the data analysis.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W7110539045",
+   "doi": null,
+   "title": "Innovative STEAM Pathways: Centering Mathematics, Supporting Equity, and Leveraging Other Disciplines Primarily as Tools—Through an Electronic Platform",
+   "year": 2025,
+   "cited_by": 0,
+   "authors": [
+    "Carole Dording",
+    "Gilbert Busana",
+    "Christian Meyers",
+    "Robert A. P. Reuter",
+    "Christina A. Siry",
+    "Yves Kreis"
+   ],
+   "venue": "Open Repository and Bibliography (University of Luxembourg)",
+   "type": "conference-paper",
+   "abstract": "Through the STEAM Connect Project (ERASMUS+), we aimed to inspire secondary school teachers to emphasize key concepts in mathematics, physics, music, biology, visual arts, and electronics through innovative hands-on learning activities. At the center of these activities was the Circuit Playground Express board, developed by Adafruit Industries—an open-source hardware company. Equipped with various sensors, it enables the creation of sound effects using its MEMS microphone, light-based interactions through its phototransistor, motion detection via its built-in accelerometer, and temperature measurements via its thermistor. As an all-in-one tool, it empowers teachers at all levels—not just in secondary education—to design dynamic, interactive lessons that engage diverse learners and promote inclusive understanding across multiple disciplines. Building on this foundation, the present study adopts a multidisciplinary approach to teaching mathematics—primarily in primary education—through a STEAM pedagogical strategy. The focus is on developing logical and mathematical reasoning while simultaneously encouraging creative expression through the arts and music. It explores the use of the Circuit Playground as a pedagogical tool, with particular attention to strategies that foster active participation, scaffold conceptual understanding, and respond to the diverse needs of young learners. This presentation includes a Skateboard Challenge—a learning activity in which children balance on a wooden board placed over a PVC pipe to generate and reproduce pre-programmed songs. By adjusting the board’s angles and positions, they engage with core mathematical concepts while developing coordination, rhythm, tempo, and timing—skills essential for musical interpretation. This integration of mathematics into a physical task strengthens their spatial reasoning, problem-solving abilities, and physical awareness. By showcasing this activity, we aim to demonstrate how mathematics can serve as an important element in a multidisciplinary learning experience—interacting meaningfully with creative expression in art and music, as well as with scientific thinking across the natural and human sciences.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W7162726964",
+   "doi": null,
+   "title": "Examining Equitable Participation With K-12 Teacher Leaders",
+   "year": 2025,
+   "cited_by": 0,
+   "authors": [
+    "Eva Thanheiser",
+    "Kathryn Elizabeth Roman",
+    "Ruth Heaton"
+   ],
+   "venue": "PDXScholar  (Portland State University)",
+   "type": "article",
+   "abstract": "Many organizations and researchers in mathematics education call for antibias practices, but addressing hidden biases remains challenging. Equity QUantified In Participation (EQUIP), a quantitative tool designed to analyze classroom participation patterns by social markers, helps teachers identify these subtle inequities. This paper describes a professional development (PD) intervention introducing EQUIP to five teacher leaders (TLs) and three coaches in a predominantly Latine district, focusing on setting up EQUIP to identify and address participation inequities in their classrooms. The TLs implemented EQUIP in their classroom and gathered participation data twice. Findings revealed that TLs took up EQUIP in different ways and became more aware of hidden participation patterns. TLs used what they learned to adjust their practice. These changes resulted in more balanced participation and improved student engagement, particularly for students traditionally marginalized in mathematics classrooms",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W7127898739",
+   "doi": "https://doi.org/10.71779/763",
+   "title": "Mathematics in engineering education as a catalyst for diversity, sustainability, and global impact",
+   "year": 2025,
+   "cited_by": 0,
+   "authors": [
+    "S.M.C. Peers"
+   ],
+   "venue": "Camtree: the Cambridge Teacher Research Education",
+   "type": "conference-paper",
+   "abstract": "Mathematics is considered a vital part of engineering education; however, it often presents challenges in creating a more inclusive profession by placing barriers to entry. Yet practicing engineers in industry often report that the maths they learnt (or suffered) as students is rarely of practical use beyond university. In addition, there is evidence that the most common approaches to teaching and learning maths is not effective in creating mathematical thinkers. These three dimensions represent both an opportunity and a necessity to rethink and reshape our approaches to mathematics teaching and learning. Addressing the barriers to mathematics at entry, such as unequal prior preparation and perceptions of accessibility, is essential for broadening participation and fostering gender and wider diversity in engineering. In this paper we discuss the practical issues of reducing the usual requirements for mathematics at entry, and how this single step has impacted the teaching and learning in our engineering programmes. The links to global issues of women in STEM and the local questions for underrepresented socioeconomic groups in higher education engineering are also considered. Innovative approaches to teaching mathematical problem-solving - emphasizing real-world relevance and contextualized learning - can better engage engineering students. By embedding mathematics into engineering problem-based learning and integrating sustainability and social dimensions, students develop a deeper understanding of mathematics and how engineering solutions intersect with global challenges, such as climate change and social inequities. We also present how by identifying clearly what is meant by mathematical thinking and fluency, we might be better able to equip our students with a mathematical education more suited to becoming effective engineers. The focus on fluency in mathematics reading and interpretation, and mathematical thinking characterized by critical reasoning, creativity, and adaptability, equips future engineers to navigate complex, interdisciplinary problems. These cognitive skills are essential for achieving the United Nations Sustainable Development Goals (SDGs), which demand equitable as well as innovative solutions. A mathematics curriculum that prioritizes inclusivity and relevance can not only mitigate attrition among diverse cohorts and so address the SDGs for meaningful work and gender equality, but it can also enhance the societal impact of engineerin",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4400821665",
+   "doi": "https://doi.org/10.3102/ip.24.2098090",
+   "title": "Supporting Teachers to Integrate Computational Practices and Design Opportunities for Equitable Participation in Science Classrooms (Poster 24)",
+   "year": 2024,
+   "cited_by": 0,
+   "authors": [
+    "David Stroupe",
+    "Sunghwan Byun",
+    "Julie Christensen",
+    "Julia Willson",
+    "M. Danny Caballero",
+    "Nickolaus Alexander Ortiz",
+    "Daniel Reinholz"
+   ],
+   "venue": "American Educational Research Association Annual Meeting (AERA)",
+   "type": "conference-paper",
+   "abstract": "We designed a professional learning (PL) series for science teachers to integrate computational practices into classrooms by designing equitable computational learning opportunities for students. We provided the teachers with two main resources: computationally integrated (CI) tasks, and the Equity Quantified in Participation (EQUIP) tool. We also broadcasted a contextual discourse about equitable computational instruction, and infused this narrative into all PL sessions. We hoped to shape teachers’ personal vision of instruction (their critical pedagogical discourses: CPDs). We describe two major assertions: 1) The primary resources focused teachers’ attention on different kinds of instructional interactions with distinct themes for each resource; 2) Each teacher’s CPDs shaped how they recognized and used the primary resources, and we illustrate differences using contrasting cases.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6e4f099cdeeda949c8ebdb9e3b55388eb796248e",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4387452079",
+   "doi": "https://doi.org/10.5038/2379-9951.8.2.1242",
+   "title": "Catalyzing Change for Equitable Participation",
+   "year": 2023,
+   "cited_by": 0,
+   "authors": [
+    "Liza Bondurant",
+    "Seema Rivera"
+   ],
+   "venue": "Journal of Practitioner Research",
+   "type": "article",
+   "abstract": "This manuscript discusses the Plan, Do, Study, Act (PDSA) cycles designed to help math teacher-researchers (TRs) create more equitable discourse patterns in their classrooms. Before the first cycle, TRs were asked to complete gender and race implicit assessment tests (IATs). Then, TRs planned and recorded a video of themselves facilitating a math discussion. Next, math teacher educators (MTEs) used the Equity QUantified In Participation (EQUIP) classroom observation instrument to code and analyze the discussion. Subsequently, TRs had an opportunity to reflect on the EQUIP and IAT results and set goals for making their teaching practices more equitable. MTEs provided guidance and resources to help the TRs develop a plan to achieve their equitable teaching goals. The implications for PK-12 practicing teachers from two PDSA cycles with three TRs are shared here. We hope this work will inspire and guide other TRs to implement similar PDSA cycles.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d426352416fa8091929779f7e9a65d060d378b06",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1242&context=jpr"
+  },
+  {
+   "openalex": "https://openalex.org/W4391563167",
+   "doi": "https://doi.org/10.18260/1-2--44807",
+   "title": "stEm Peer Academy: Building a Community of Practice",
+   "year": 2023,
+   "cited_by": 0,
+   "authors": [
+    "Jennifer Love",
+    "Claire Duggan",
+    "John Isaacs",
+    "Johné M. Parker",
+    "Keisha Norris"
+   ],
+   "venue": "Collaborative Network for Engineering and Computing Diversity Conference (CoNECD)",
+   "type": "conference-paper",
+   "abstract": "stEm XXXX Academy {redacted title} Keywords: engineering, undergraduate, race/ethnicity, gender As part of the National Science Foundation’s (NSF) INCLUDES (Inclusion across the Nation of Communities of Learners of Underrepresented Discoverers in Engineering and Science) program, the new Engineering PLUS (Partnerships Launching Underrepresented Students) Alliance seeks to strengthen and expand the future United States engineering workforce by encouraging and supporting the identification, recruitment, and persistence of Black, Indigenous and People of Color (BIPOC) and female students in engineering. To accomplish this, we seek to support evidenced-based interventions through the engagement and support of a professional learning community of “stEm PEERs” (i.e., science, technology, Engineering and mathematics Practitioners Enhancing Engineering Regionally), who will be equipped to facilitate the design, implementation, and assessment of evidence-based practices at their own institutions and beyond, and to build increased capacity through inclusivity and equity within the engineering academic experience. Our overall mission is to lead transformative, systemic and sustainable change that increases the growth rate in the number of BIPOC and women pursuing engineering to achieve a national target of 100,000/30,000 (BS/MS-PhD) degrees by 2026. The Alliance will leverage the wealth of best practices for broadening participation in engineering that has emerged from research over the last several decades to provide the collaborative infrastructure needed to support sustainability and scale-up of successful strategies. One key component of the Engineering PLUS Alliance program is the development and scale of a professional learning community through engagement in the stEm PEER Academy. Our inaugural stEm PEER Academy engaged seventeen (17) practitioners from 15 United States higher education institutions, including community colleges, public and private universities and colleges, for a virtual kick-off week in June 2022. Practitioners applied to the program in Fall 2021 with an implementation project idea they wanted to subsequently develop at their own institutions that addresses the Engineering PLUS Alliance’s core mission. Applicants were reviewed and accepted based on their current experience, project focus and institutional commitment to implementation. The stEm PEER Academy participants explored the following topics over five virtual meeting days: 1) Understa",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/56fc47724098be94229b431a509975064f518c94",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://peer.asee.org/44807.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4386366706",
+   "doi": "https://doi.org/10.3102/ip.23.2012999",
+   "title": "EQUIP-ing Prospective Mathematics Teachers to Notice Racialized and Gendered Participation Patterns",
+   "year": 2023,
+   "cited_by": 0,
+   "authors": [
+    "Sunghwan Byun"
+   ],
+   "venue": "American Educational Research Association Annual Meeting (AERA)",
+   "type": "conference-paper",
+   "abstract": "Purpose Situating teacher learning in sociopolitical contexts is increasingly becoming a focus of teacher preparation programs (Carter Andrews et al., 2017; Turner et al., 2012). In this session, we present the potential of the visual representations generated with EQUIP as a vehicle for such learning, particularly with White teachers. EQUIP (https://www.equip.ninja) is an equity-oriented classroom observation tool, and it offers quantitative visual representations of participation patterns disaggregated by social marker groups (Authors, 2018). Here, we introduce EQUIP-ing as a teacher learning practice, where teachers 1) use EQUIP-generated representations to identify classroom-level inequities in terms of social marker groups, 2) interpret those inequities in sociopolitical contexts, and then 3) redress inequities in ways that prioritize the needs of minoritized groups. We present promises and challenges of EQUIP-ing mathematics teachers based on our iterations of integrating EQUIP-ing into a field-based teacher learning experience. Theoretical Perspectives Since the goal of EQUIP-ing is fostering teachers’ sociopolitical noticing, we drew from frameworks of equity-oriented noticing (Hand, 2012; Author and colleague, 2020; Wager, 2014), which informed the design of EQUIP-ing as a practice and how we examined teacher learning. The noticing framework includes three interrelated components: attending, interpreting, and responding (Jacobs et al., 2010; van Es & Sherin, 2002). We specifically attended to prospective teachers’ (PTs) noticing racialized and gendered participation patterns. Data & Methods We worked with 25 participating PTs (19 White women and 6 White men) in a secondary mathematics methods course. PTs recorded their teaching, and they coded their video recording with EQUIP. PTs then developed individual written reflections and participated in small group discussions. Analysis began by identifying evidence of three components of noticing (i.e., attending, interpreting, and responding). We then developed separate thematic codes for each component of noticing to understand the nature of PTs’ noticing. Results Overall, we found that EQUIP-ing can empower PTs to connect their teaching practices with racialized and gendered patterns of student participation. One promising finding is PTs’ explicit attention to racialized participation patterns. Given the race-evasive norms among White PTs (e.g., Haviland, 2008), it is possible that the explicit displa",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ce55ea69899f540565031298579ab11bcfa8cd89",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W7133426233",
+   "doi": null,
+   "title": "Saudi early childhood female teachers’ perceptions of children’s gender stereotypes for STEM education",
+   "year": 2023,
+   "cited_by": 0,
+   "authors": [
+    "Somayeh Ba Akhlagh",
+    "Sabha Hakim Allehyani"
+   ],
+   "venue": "RUNE (Research UNE)",
+   "type": "conference-paper",
+   "abstract": "Gender disparities in education persist as a global challenge, resulting in the exclusion and marginalization of girls and women. In response to this issue, the United Nations Development Program has identified gender equality as a fundamental pillar among the Sustainable Development Goals (SDGs). Acknowledging the significance of this objective, the Ministry of Education in Saudi Arabia has introduced various initiatives aimed at promoting gender equality in Early Childhood Education (ECE). In line with these efforts, this study delves into the perceptions of female teachers regarding Science, Technology, Engineering, and Mathematics (STEM) education for both girls and boys, with the aim of further advancing gender equality in Saudi ECE. To gather insights, a survey was conducted, involving the participation of 396 Saudi female teachers who taught first and second-grade students in primary schools. The survey aimed to explore their perspectives on STEM education in relation to gender. The findings revealed that novice teachers, particularly those with limited teaching experience in STEM subjects, held certain gender-based misconceptions regarding the educational requirements of boys and girls. It was evident that teachers' inadequate exposure to STEM training significantly influenced their level of professional competence in delivering gender-equitable education. These findings carry significant implications, not only for researchers and policymakers in Saudi Arabia but also on an international scale. Firstly, they emphasize the need to prioritize professional development programs for current ECE teachers. By offering targeted training opportunities, educators can enhance their understanding of gender equality in STEM education, thereby equipping them with the necessary knowledge and skills to create inclusive learning environments. Additionally, the study underscores the importance of incorporating gender equality principles into ECE curricula, particularly within STEM courses. By integrating a focus on gender equity, future teachers can be adequately prepared to promote inclusive and unbiased education.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W7245593704",
+   "doi": null,
+   "title": "The MTE-Partnership: Transformation. Equity. Leadership — Proceedings of the Ninth Annual Mathematics Teacher Education Partnership Conference, June 28-30, 2020, Online (United States)",
+   "year": 2020,
+   "cited_by": 0,
+   "authors": [],
+   "venue": "Lincoln (University of Nebraska)",
+   "type": "article",
+   "abstract": "Contents INTRODUCTION MTEP 2.0: Launching a New Focus on Program Transformation, Dana Pomykal Franz, Brian R. Lawler, Alyson E. Lischka, W. Gary Martin, Margaret Mohr-Schroeder, Wendy M. Smith, Marilyn E. Strutchens, John Sutton, and Frederick Uy RESEARCH ACTION CLUSTER REPORTS Clinical Experiences (CERAC), Marilyn E. Strutchens, Ruthmae Sears, Jeremy Zelkowski, Belinda P. Edwards, Basil Conway IV, and Charmaine Mangram Active Learning Mathematics (ALM), Wendy M. Smith The Mathematics of Doing, Understanding, Learning, and Educating for Secondary Schools (MODULE(S2)), Alyson E. Lischka and Lindsay Czap Program Recruitment & Retention (PR2), Julie McNamara, Dana Pomykal Franz, and Maria L. Fernandez Secondary Teacher Retention & Induction in Diverse Educational Settings (STRIDES), Lisa Amick, James Martinez, and Paula Jakopovic RESEARCH PRESENTATIONS Examining Equitable Participation in a Professional Learning Community using the EQUiP Tool, Scott Block and Lorraine M. Males Mathematical Modeling Modules: Curriculum Material for Secondary Teacher Education, Ricardo Cortez, Cynthia Anhalt, and Brynja Kohler Considering Mathematics Education Program Recruitment and Retention through a Student-Centric Logic Model, Maria L. Fernandez, Julie McNamara, and Diane Barrett Development of a University-School Partnership for Secondary Mathematics Education, Belinda P. Edwards and Brian R. Lawler What’s the Value? Measuring Value in Complex Social Learning Environments with Pre-service Mathematics Teachers, Kelly Gomez Johnson and Paula Jakopovic Publishing MTE-Partnership Work in the Mathematics Teacher Educator Journal, Jan Yow & Karen Hollebrands High School to College Mathematics Pathways: Secondary Mathematics Teacher Preparation is Key, W.Gary Martin and Marilyn E. Strutchens PRESENTATION ABSTRACTS Effects of a Co-Teaching Residency for Secondary Preservice Mathematics Teachers, Jennifer Oloff-Lewis Fostering Competent, Collaborative, Reflective, and Caring Beginning Mathematics Teachers via Paired Placements, Marilyn E. Strutchens, Charmaine Mangram, and Brea Ratliff Instructors’ Attention to Instructional Interactions during Professional Development for MODULE(S2) Materials, Lindsay Czap and Sally Ahrens Utilizing Student Work Artifacts to Develop both Subject Matter and Pedagogical Content Knowledge, Stephanie Casey and Andrew Ross Active Learning in Online Environments, Angie Hodge and Cindy S. York Navigating the Tides of Technology in a Mathematics Classroo",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ]
+  }
+ ]
+}

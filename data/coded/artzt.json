@@ -1,0 +1,94 @@
+{
+  "id": "artzt",
+  "name": "Artzt & Armour-Thomas observation and self-assessment framework",
+  "short": "Artzt & Armour-Thomas framework",
+  "kind": "measure",
+  "category": "Practical measure / formative tool",
+  "subject": "Mathematics",
+  "grades": "K–12 (written mainly for secondary)",
+  "developer": "Alice F. Artzt and Eleanor Armour-Thomas (later editions with Frances R. Curcio, Theresa J. Gurl and Mara P. Markinson)",
+  "summary": "This framework, set out in the book Becoming a Reflective Mathematics Teacher, links what a teacher does in a lesson to the teacher's underlying cognitions. It gives preservice teachers structured instruments for observing other teachers, reflective activities for analyzing their own teaching, and guidelines and instruments for supervisors. It is grounded in a cognitive, learner-centered view of mathematics teaching.",
+  "dimensions": [
+    "Instructional practice: tasks",
+    "Instructional practice: learning environment",
+    "Instructional practice: discourse",
+    "Teacher cognitions: knowledge, beliefs and goals"
+  ],
+  "format": "A book-based set of observation forms, reflective activities and portfolio guidance meant to be worked through over about a year, plus supervisor guidelines and (in the 4th edition) rubrics for observing, conferencing with and assessing student teachers. Observers record instructional practice and make conjectures about the teacher's cognitions.",
+  "practice_domains": [
+    "Task selection & cognitive demand",
+    "Orchestrating discussion & discourse",
+    "Classroom environment & management",
+    "Planning",
+    "Student sense-making & agency"
+  ],
+  "tq_layer": [
+    "Knowledge for teaching",
+    "Situated perception & decision-making",
+    "Enacted instructional practice"
+  ],
+  "pbte_uses": [
+    "Representation (making practice visible)",
+    "Field observation (practicum/student teaching)",
+    "Feedback & coaching"
+  ],
+  "preservice_status": "Designed for PSTs",
+  "preservice_notes": "The book is written for PSTs in methods courses and student teaching. Candidates use the observation instruments when watching other teachers, then apply the same framework to their own lessons and document reflection in a portfolio. Supervisors use the companion instruments for observation and post-lesson conferences.",
+  "evidence_notes": "The 2002 edition states that its first part documents the framework's validity, and the book includes case studies, but no independent validation studies appear in the harvest. Most other harvested papers cite Artzt and Armour-Thomas's separate 1992 framework for coding students' cognitive and metacognitive problem-solving episodes, which is a different tool. Reliability evidence for the observation instruments was not found.",
+  "access": "Varies/unclear",
+  "access_note": "Instruments are in a commercially published book (Erlbaum, then Routledge; 4th edition 2025).",
+  "considerations": [
+    "Well suited to structured observation assignments early in a program, before candidates teach.",
+    "Its strength is linking observed practice to teacher thinking, which makes for productive supervisor conferences.",
+    "It is formative and reflective; do not treat its forms as a scored, validated observation protocol.",
+    "Do not confuse it with the authors' 1992 student problem-solving framework when searching the literature."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W37809871",
+      "why": "First edition (2002): framework, observation instruments, supervisor guides and case studies."
+    },
+    {
+      "openalex": "https://openalex.org/W1487409558",
+      "why": "Book description of the 2002 edition: instruments focus on tasks, learning environment, discourse and teacher cognitions."
+    },
+    {
+      "openalex": "https://openalex.org/W3148920600",
+      "why": "Third edition (2015), aligned with Common Core."
+    },
+    {
+      "openalex": "https://openalex.org/W4411845004",
+      "why": "Fourth edition (2025) with added supervisor rubrics."
+    },
+    {
+      "openalex": "https://openalex.org/W2321998642",
+      "why": "Review of the book (Posamentier, ZDM)."
+    },
+    {
+      "openalex": "https://openalex.org/W3118273234",
+      "why": "Example of the separate 1992 Artzt & Armour-Thomas student problem-solving framework, for disambiguation."
+    }
+  ],
+  "pst_papers": [
+    {
+      "openalex": "https://openalex.org/W37809871",
+      "why": "Designed for preservice teachers in methods courses and student teaching."
+    },
+    {
+      "openalex": "https://openalex.org/W4411845004",
+      "why": "Current edition for preservice and beginning teachers and their supervisors."
+    }
+  ],
+  "related": [
+    "lessonplan",
+    "taskanalysis",
+    "nctm",
+    "cpast",
+    "noticing"
+  ],
+  "verify": [
+    "The dimensions come from the book description's examples ('e.g., tasks, learning environment, discourse'); confirm the full list of dimensions in the current edition.",
+    "The book's model is often described with pre-active, interactive and post-active phases of teaching; this is not in the harvested abstracts.",
+    "Grade band: the book is mainly used in secondary mathematics methods."
+  ]
+}

@@ -1,0 +1,1331 @@
+{
+ "id": "class",
+ "name": "Classroom Assessment Scoring System (CLASS)",
+ "query": "\"Classroom Assessment Scoring System\"",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 688,
+  "preservice": 65,
+  "preservice_math": 13
+ },
+ "by_year": {
+  "2020": 55,
+  "2016": 54,
+  "2018": 54,
+  "2019": 53,
+  "2026": 52,
+  "2025": 47,
+  "2017": 46,
+  "2021": 42,
+  "2015": 41,
+  "2022": 41,
+  "2014": 36,
+  "2023": 35,
+  "2012": 30,
+  "2013": 28,
+  "2024": 26,
+  "2010": 18,
+  "2011": 10,
+  "2008": 7,
+  "2009": 6,
+  "2007": 3,
+  "2005": 2,
+  "2003": 1,
+  "2004": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W2588419425",
+   "doi": "https://doi.org/10.1037/edu0000187",
+   "title": "Impacts of the CARE for Teachers program on teachers’ social and emotional competence and classroom interactions.",
+   "year": 2017,
+   "cited_by": 1028,
+   "authors": [
+    "Patricia A. Jennings",
+    "Joshua L. Brown",
+    "Jennifer L. Frank",
+    "Sebrina L. Doyle Fosco",
+    "Yoonkyung Oh",
+    "Regin Davis",
+    "Damira S. Rasheed",
+    "Anna DeWeese",
+    "Anthony A. DeMauro",
+    "Heining Cham",
+    "Mark T. Greenberg"
+   ],
+   "venue": "Journal of Educational Psychology",
+   "type": "article",
+   "abstract": "Understanding teachers’ stress is of critical importance to address the challenges in today’s educational climate. Growing numbers of teachers are reporting high levels of occupational stress, and high levels of teacher turnover are having a negative impact on education quality. Cultivating Awareness and Resilience in Education (CARE for Teachers) is a mindfulness-based professional development program designed to promote teachers’ social and emotional competence and improve the quality of classroom interactions. The efficacy of the program was assessed using a cluster randomized trial design involving 36 urban elementary schools and 224 teachers. The CARE for Teachers program involved 30 hr of in-person training in addition to intersession phone coaching. At both pre- and postintervention, teachers completed self-report measures and assessments of their participating students. Teachers’ classrooms were observed and coded using the Classroom Assessment Scoring System (CLASS). Analyses showed that CARE for Teachers had statistically significant direct positive effects on adaptive emotion regulation, mindfulness, psychological distress, and time urgency. CARE for Teachers also had a statistically significant positive effect on the emotional support domain of the CLASS. The present findings indicate that CARE for Teachers is an effective professional development both for promoting teachers’ social and emotional competence and increasing the quality of their classroom interactions. (PsycINFO Database Record (c) 2017 APA, all rights reserved)",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/baa7569720a199298f0f0d4582e35d1e87a7c656",
+   "tldr": null,
+   "influential": 48,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2153562051",
+   "doi": "https://doi.org/10.1086/499760",
+   "title": "The Classroom Assessment Scoring System: Findings from the Prekindergarten Year",
+   "year": 2004,
+   "cited_by": 912,
+   "authors": [
+    "Karen M. La Paro",
+    "Robert C. Pianta",
+    "Megan W. Stuhlman"
+   ],
+   "venue": "The Elementary School Journal",
+   "type": "article",
+   "abstract": "Research on teacher-child relationships, classroom environments, and teaching practices provided the rationale for constructing a system for observing and assessing emotional and instructional elements of quality in early childhood educational environments: the Classroom Assessment Scoring System (CLASS). The CLASS provides a framework for observing key dimensions of classroom processes, such as emotional and instructional support, that contribute to quality of the classroom setting from preschool through third grade. This article provides information about the development, field testing, and use of this instrument in prekindergarten. Data from a national sample of 224 prekindergarten classrooms in 6 states are presented to provide reliability and validity information. The full range of the scale was used for the majority of ratings. Ratings reflected generally positive impressions of the classroom environment and teacher-child interactions. Factor scores from the CLASS were related to the Early Childhood Environmental Rating Scale (ECERS) total score and most strongly related to the ECERS interactions and language-reasoning subscales. Implications for policy and professional development from prekindergarten to third grade are discussed.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/99de0243e7c659be4517a8c8243c1f9cc0f17213",
+   "tldr": null,
+   "influential": 27,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2161513722",
+   "doi": "https://doi.org/10.1080/02796015.2013.12087492",
+   "title": "Observations of Effective Teacher–Student Interactions in Secondary School Classrooms: Predicting Student Achievement With the Classroom Assessment Scoring System—Secondary",
+   "year": 2013,
+   "cited_by": 728,
+   "authors": [
+    "Joseph P. Allen",
+    "Anne Gregory",
+    "Amori Yee Mikami",
+    "Janetta Lun",
+    "Bridget K. Hamre",
+    "Robert C. Pianta"
+   ],
+   "venue": "School Psychology Review",
+   "type": "article",
+   "abstract": "Multilevel modeling techniques were used with a sample of 643 students enrolled in 37 secondary school classrooms to predict future student achievement (controlling for baseline achievement) from observed teacher interactions with students in the classroom, coded using the Classroom Assessment Scoring System-Secondary. After accounting for prior year test performance, qualities of teacher interactions with students predicted student performance on end-of-year standardized achievement tests. Classrooms characterized by a positive emotional climate, with sensitivity to adolescent needs and perspectives, use of diverse and engaging instructional learning formats, and a focus on analysis and problem solving were associated with higher levels of student achievement. Effects of higher quality teacher-student interactions were greatest in classrooms with fewer students. Implications for teacher performance assessment and teacher effects on achievement are discussed.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7330d1ad04ef9d36ca28a9bb514d94d2f1141a7e",
+   "tldr": "Classrooms characterized by a positive emotional climate, with sensitivity to adolescent needs and perspectives, use of diverse and engaging instructional learning formats, and a focus on analysis and problem solving were associated with higher levels of student achievement.",
+   "influential": 49,
+   "oa_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5602545/pdf/nihms847428.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2128581962",
+   "doi": "https://doi.org/10.3102/0002831211434596",
+   "title": "A Course on Effective Teacher-Child Interactions: Effects on Teacher Beliefs, Knowledge, and Observed Practice",
+   "year": 2012,
+   "cited_by": 721,
+   "authors": [
+    "Bridget K. Hamre",
+    "Robert C. Pianta",
+    "Margaret R. Burchinal",
+    "Samuel H. Field",
+    "Jennifer LoCasale‐Crouch",
+    "Jason Troy Downer",
+    "Carollee H. Howes",
+    "Karen M. LaParo",
+    "Catherine Scott-Little"
+   ],
+   "venue": "American Educational Research Journal",
+   "type": "article",
+   "abstract": "Among 440 early childhood teachers, half were randomly assigned to take a 14-week course on effective teacher-child interactions. This course used the Classroom Assessment Scoring System (CLASS) as the basis to organize, describe, and demonstrate effective teacher-child interactions. Compared to teachers in a control condition, those exposed to the course reported more intentional teaching beliefs and demonstrated greater knowledge of and skills in detecting effective interactions. Furthermore, teachers who took the course were observed to demonstrate more effective emotional and instructional interactions. The course was equally effective across teachers with less than an associate’s degree as well as those with advanced degrees. Results have implications for efforts to improve the quality of early childhood programs through the higher education system.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/31d3c0d90233b124ac7a9f1f59f3bd476f60dd88",
+   "tldr": null,
+   "influential": 50,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1599068293",
+   "doi": null,
+   "title": "Classroom Assessment Scoring System (CLASS). Manual K-3.",
+   "year": 2008,
+   "cited_by": 507,
+   "authors": [
+    "Robert C. Pianta",
+    "Karen M. La Paro",
+    "Bridget K. Hamre"
+   ],
+   "venue": null,
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2403937710",
+   "doi": "https://doi.org/10.1093/qje/qjw016",
+   "title": "Teacher Quality and Learning Outcomes in Kindergarten",
+   "year": 2016,
+   "cited_by": 500,
+   "authors": [
+    "María Caridad Araujo",
+    "Pedro Carneiro",
+    "Yyannú Cruz-Aguayo",
+    "Norbert Schady"
+   ],
+   "venue": "The Quarterly Journal of Economics",
+   "type": "article",
+   "abstract": "We assigned two cohorts of kindergarten students, totaling more than 24,000 children, to teachers within schools with a rule that is as good as random. We collected data on children at the beginning of the school year and applied 12 tests of math, language, and executive function (EF) at the end of the year. All teachers were filmed teaching for a full day, and the videos were coded using the Classroom Assessment Scoring System (or CLASS). We find substantial classroom effects: A 1 standard deviation increase in classroom quality results in 0.11, 0.11, and 0.07 standard deviation higher test scores in language, math, and EF, respectively. Teacher behaviors, as measured by the CLASS, are associated with higher test scores. Parents recognize better teachers, but do not change their behaviors appreciably to take account of differences in teacher quality.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/27c9940e69a1714700eda4156149478751ac5a1e",
+   "tldr": null,
+   "influential": 32,
+   "oa_pdf": "https://econpapers.repec.org/RePEc:iza:izadps:dp9796"
+  },
+  {
+   "openalex": "https://openalex.org/W1862185716",
+   "doi": null,
+   "title": "Gathering Feedback for Teaching: Combining High-Quality Observations with Student Surveys and Achievement Gains. Research Paper. MET Project",
+   "year": 2012,
+   "cited_by": 454,
+   "authors": [
+    "Thomas J. Kane",
+    "Douglas O. Staiger"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "report",
+   "abstract": "There is a growing consensus that teacher evaluation in the United States is fundamentally broken. Few would argue that a system that tells 98 percent of teachers they are \"satisfactory\" benefits anyone--including teachers. The nation's collective failure to invest in high-quality professional feedback to teachers is inconsistent with decades of research reporting large disparities in student learning gains in different teachers' classrooms (even within the same schools). Many states and school districts are looking to reinvent the way they do teacher evaluation and feedback, and they want better tools. With the help of nearly 3,000 teacher-volunteers, the Measures of Effective Teaching (MET) project is evaluating alternative ways to provide valid and reliable feedback to teachers for professional development and improvement. In this report, the authors focus on the value of classroom observations. They test five different approaches to classroom observations. Each observation instrument is designed to do two things: (1) focus an observer's attention on specific aspects of teaching practice and (2) establish common evidentiary standards for each level of practice. In this report, the authors investigate the properties of the following five instruments: (1) Framework for Teaching (or FFT, developed by Charlotte Danielson of the Danielson Group); (2) Classroom Assessment Scoring System (or CLASS, developed by Robert Pianta, Karen La Paro, and Bridget Hamre at the University of Virginia); (3) Protocol for Language Arts Teaching Observations (or PLATO, developed by Pam Grossman at Stanford University); (4) Mathematical Quality of Instruction (or MQI, developed by Heather Hill of Harvard University); and (5) UTeach Teacher Observation Protocol (or UTOP, developed by Michael Marder and Candace Walkington at the University of Texas-Austin). Appended are: (1) Sample Restrictions Leading to Video Sample; and (2) Regression Coefficients Used for Criterion-Based Weighting. (This report was written with the assistance of Steve Cantrell, Jeff Archer, Sarah Buhayar, Kerri Kerr, Todd Kawakita, and David Parker. Contains 10 figures, 20 tables, and 45 footnotes.) [For related reports, see \"Gathering Feedback for Teaching: Combining High-Quality Observations with Student Surveys and Achievement Gains. Policy and Practice Summary. MET Project\" (ED540961) and \"Gathering Feedback for Teaching: Combining High-Quality Observations with Student Surveys and Achievement Gains. Poli",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2000556910",
+   "doi": "https://doi.org/10.1016/j.ecresq.2009.08.004",
+   "title": "The Individualized Classroom Assessment Scoring System (inCLASS): Preliminary reliability and validity of a system for observing preschoolers’ competence in classroom interactions",
+   "year": 2009,
+   "cited_by": 413,
+   "authors": [
+    "Jason Troy Downer",
+    "Leslie M. Booren",
+    "Olivia K. Lima",
+    "Amy E. Luckner",
+    "Robert C. Pianta"
+   ],
+   "venue": "Early Childhood Research Quarterly",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d7dadc55bdf78d6cf17a08699b04903a8468a16d",
+   "tldr": "Initial findings suggest that the inCLASS has the potential to provide an authentic, contextualized assessment of young children's classroom behaviors.",
+   "influential": 42,
+   "oa_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3501735/pdf/nihms140651.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2073463011",
+   "doi": "https://doi.org/10.1037/a0023067",
+   "title": "Improving vocabulary and pre-literacy skills of at-risk preschoolers through teacher professional development.",
+   "year": 2011,
+   "cited_by": 394,
+   "authors": [
+    "Barbara A. Wasik",
+    "Annemarie H. Hindman"
+   ],
+   "venue": "Journal of Educational Psychology",
+   "type": "article",
+   "abstract": "In a randomized control study, Head Start teachers were assigned to either an intervention group that received intensive, ongoing professional development (PD) or to a comparison group that received the business as usual PD provided by Head Start. The PD intervention provided teachers with conceptual knowledge and instructional strategies that support young children's development of vocabulary, alphabet knowledge, and phonological sensitivity. Results indicated that, after 1 academic year, teachers in the intervention group created higher quality classroom environments, as measured by the Early Language and Literacy Classroom Observation (M. W. Smith, D. K. Dickinson, A. Sangeorge, & L. Anastasopoulos, 2002) and Classroom Assessment Scoring System (R. C. Pianta, K. M. La Paro, & B. K. Hamre, 2007), and by videotapes of their classroom book readings. Further, children in the intervention group performed significantly better than comparison-group peers on measures of receptive vocabulary and phonological sensitivity but showed equivalent alphabet learning. Moreover, variation in classroom quality and fidelity to the intervention were linked to child outcomes, illuminating which particular aspects of teachers' improved practices were linked to children's gains. Findings provide new details about the mechanisms through which intensive and intentional PD can enhance Head Start teachers' classroom practices and, by extension, improve Head Start children's language and preliteracy outcomes",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e28d6626121d4b005250a737a95eaec402383ac0",
+   "tldr": null,
+   "influential": 18,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2901816533",
+   "doi": null,
+   "title": "Classroom Assessment Scoring System™ Manual, K-3",
+   "year": 2007,
+   "cited_by": 353,
+   "authors": [
+    "Robert C. Pianta",
+    "Karen M. La Paro",
+    "Bridget K. Hamre"
+   ],
+   "venue": null,
+   "type": "book",
+   "abstract": "",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2081919045",
+   "doi": "https://doi.org/10.1080/10409280902858764",
+   "title": "A Validation of the Classroom Assessment Scoring System in Finnish Kindergartens",
+   "year": 2010,
+   "cited_by": 351,
+   "authors": [
+    "Eija Pakarinen",
+    "Marja‐Kristiina Lerkkanen",
+    "Anna‐Maija Poikkeus",
+    "Noona H. Kiuru",
+    "Martti Siekkinen",
+    "Helena Rasku‐Puttonen",
+    "Jari‐Erik Nurmi"
+   ],
+   "venue": "Early Education and Development",
+   "type": "article",
+   "abstract": "Research Findings: This study examined the validity and reliability of the Classroom Assessment Scoring System (CLASS; R. C. Pianta, K. M. La Paro, & B. K. Hamre, 2008) in Finnish kindergartens. A pair of trained observers used the CLASS to observe 49 kindergarten teachers (47 female, 2 male) on two different days. Questionnaires measuring teachers' efficacy beliefs, exhaustion at work, and classroom interactional style (i.e., affection, behavioral control, and psychological control) were completed by the teachers. Confirmatory factor analysis indicated that when the item measuring Negative Climate was excluded, the 3-factor solution assuming three positively correlated latent factors (i.e., Emotional Support, Classroom Organization, and Instructional Support) described classroom quality well. The CLASS also showed high item and scale reliabilities. Evidence for concurrent validity was indicated by the positive association between observed classroom emotional support and teacher-rated affection and self-efficacy. Teacher-rated affection was also associated with observed classroom organization. Practice or Policy: The findings provide support for the CLASS as a valid and reliable measure of classroom quality in kindergartens and in cultural contexts outside the United States.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/155a16d508a4ffd86190b8460f70f8dd3efc666c",
+   "tldr": null,
+   "influential": 33,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2079562995",
+   "doi": "https://doi.org/10.1111/cdev.12342",
+   "title": "Teacher–Child Interactions in Chile and Their Associations With Prekindergarten Outcomes",
+   "year": 2015,
+   "cited_by": 329,
+   "authors": [
+    "Diana Leyva",
+    "Christina Weiland",
+    "Maria Clara Barata",
+    "Hirokazu Yoshikawa",
+    "Catherine Elizabeth Snow",
+    "Ernesto Treviño",
+    "Andrea Rolla"
+   ],
+   "venue": "Child Development",
+   "type": "article",
+   "abstract": "Quality of teacher-child interactions is central to prekindergarten children's learning. In the United States, the quality of teacher-child interactions is commonly assessed using the teaching through interactions conceptual framework and an associ/ated observational tool, the Classroom Assessment Scoring System (CLASS). This study examined: (a) whether there was evidence supporting three distinctive domains of teacher-child interactions in Chile (construct validity) and (b) whether these domains predicted end-of-prekindergarten language, academic, and executive function skills in Chile (predictive validity). The sample consisted of 91 Chilean prekindergarten classrooms (1,868 four-year-old children). The findings support both construct and predictive validity of the teaching through interactions conceptual framework as assessed by the CLASS in Chile. Implications for cross-country comparison of quality of teacher-child interactions in prekindergarten classrooms are discussed.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f23aec3e937625e1c26ea18fcdb7872d745916ad",
+   "tldr": "The findings support both construct and predictive validity of the teaching through interactions conceptual framework as assessed by the Classroom Assessment Scoring System in Chile.",
+   "influential": 29,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2085259499",
+   "doi": "https://doi.org/10.1080/10627197.2012.715014",
+   "title": "An Argument Approach to Observation Protocol Validity",
+   "year": 2012,
+   "cited_by": 303,
+   "authors": [
+    "Courtney A. Bell",
+    "Drew H. Gitomer",
+    "Daniel F. McCaffrey",
+    "Bridget K. Hamre",
+    "Robert C. Pianta",
+    "Yi Qi"
+   ],
+   "venue": "Educational Assessment",
+   "type": "article",
+   "abstract": "This article develops a validity argument approach for use on observation protocols currently used to assess teacher quality for high-stakes personnel and professional development decisions. After defining the teaching quality domain, we articulate an interpretive argument for observation protocols. To illustrate the types of evidence that might compose a validity argument, we draw on data from a validity study of the Classroom Assessment Scoring System for secondary classrooms. Based on data from 82 Algebra classrooms, we illustrate how data from observation scores, value-added models, generalizability studies, and measures of teacher knowledge, student achievement, and teacher and student beliefs could be used to build a validity argument for observation protocols. Strengths and limitations of the validity argument approach as well as the issues the approach raises for observation protocol validity research are considered.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/369a19feb0a0b970b2276eafe163b8f245fa8f45",
+   "tldr": null,
+   "influential": 47,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2570997107",
+   "doi": "https://doi.org/10.1371/journal.pone.0167660",
+   "title": "A Systematic Review and Meta-Analysis of a Measure of Staff/Child Interaction Quality (the Classroom Assessment Scoring System) in Early Childhood Education and Care Settings and Child Outcomes",
+   "year": 2016,
+   "cited_by": 297,
+   "authors": [
+    "Michal Perlman",
+    "Olesya Falenchuk",
+    "Brooke A. Fletcher",
+    "Evelyn J. McMullen",
+    "Joseph Beyene",
+    "Prakesh S. Shah"
+   ],
+   "venue": "PLoS ONE",
+   "type": "review",
+   "abstract": "The quality of staff/child interactions as measured by the Classroom Assessment Scoring System (CLASS) in Early Childhood Education and Care (ECEC) programs is thought to be important for children's outcomes. The CLASS is made of three domains that assess Emotional Support, Classroom Organization and Instructional Support. It is a relatively new measure that is being used increasingly for research, quality monitoring/accountability and other applied purposes. Our objective was to evaluate the association between the CLASS and child outcomes. Searches of Medline, PsycINFO, ERIC, websites of large datasets and reference sections of all retrieved articles were conducted up to July 3, 2015. Studies that measured association between the CLASS and child outcomes for preschool-aged children who attended ECEC programs were included after screening by two independent reviewers. Searches and data extraction were conducted by two independent reviewers. Thirty-five studies were systematically reviewed of which 19 provided data for meta-analyses. Most studies had moderate to high risk of bias. Of the 14 meta-analyses we conducted, associations between Classroom Organization and Pencil Tapping and between Instructional Support and SSRS Social Skills were significant with pooled correlations of .06 and .09 respectively. All associations were in the expected direction. In the systematic review, significant correlations were reported mainly from one large dataset. Substantial heterogeneity in use of the CLASS, its dimensions, child outcomes and statistical measures was identified. Greater consistency in study methodology is urgently needed. Given the multitude of factors that impact child development it is encouraging that our analyses revealed some, although small, associations between the CLASS and children's outcomes.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f9bd42664dd18d4643924b48e7dad82d1b5b7b44",
+   "tldr": "Evaluating the association between the Classroom Assessment Scoring System (CLASS) and child outcomes revealed some, although small, associations between the CLASS and children’s outcomes.",
+   "influential": 20,
+   "oa_pdf": "https://doi.org/10.1371/journal.pone.0167660"
+  },
+  {
+   "openalex": "https://openalex.org/W1993344677",
+   "doi": "https://doi.org/10.1080/10409280902773351",
+   "title": "Measuring the Quality of Teacher–Child Interactions in Toddler Child Care",
+   "year": 2009,
+   "cited_by": 273,
+   "authors": [
+    "Amy C. Thomason",
+    "Karen M. La Paro"
+   ],
+   "venue": "Early Education and Development",
+   "type": "article",
+   "abstract": "Research Findings: The toddler stage is a unique developmental period of early childhood. During this stage, children are developing autonomy, self-regulation, and language capabilities through interactions with significant adults in their lives. Increasing numbers of toddlers are being enrolled in child care. This article focuses on the need to assess quality in child care classrooms serving children ages 15 to 36 months based on the developmental needs of toddlers. It suggests and provides preliminary validation information for a measure of teaching behaviors centered on teacher–child interactions adapted from the Classroom Assessment Scoring System and discusses results from observations in 30 toddler classrooms. Practice or Policy: Findings are discussed in terms of policy implications for toddler child care and future directions for research.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/afd3d43e77e27da6591c2d3a0fafcea0a5605eea",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2530454014",
+   "doi": "https://doi.org/10.1016/j.ecresq.2016.08.005",
+   "title": "Improving teacher-child interactions: A randomized controlled trial of Making the Most of Classroom Interactions and My Teaching Partner professional development models",
+   "year": 2016,
+   "cited_by": 271,
+   "authors": [
+    "Diane M. Early",
+    "Kelly L. Maxwell",
+    "Bentley D. Ponder",
+    "Yi Pan"
+   ],
+   "venue": "Early Childhood Research Quarterly",
+   "type": "article",
+   "abstract": "The effectiveness of two professional development interventions, each designed to strengthen teacher-child interactions in preschool classrooms, was tested using a teacher-level randomized controlled trial. Georgia’s Pre-K teachers (n = 486 in 336 schools/centers) were randomly selected from specified regions and randomly assigned to one of three conditions: 1) Making the Most of Classroom Interactions (MMCI), a cohort-model where small groups of teachers met for five days of instruction and support; 2) My Teaching Partner (MTP), in which teachers worked one-on-one with a coach using cycles of videotaped observations of teaching, review, and feedback; or 3) control. Each participating teacher received a Classroom Assessment Scoring System (CLASS; Pianta, La Paro, & Hamre, 2008) visit before and after the intervention from a trained, independent, blinded observer. Posttest scores were estimated as a linear function of condition and pretest score, using 2-level hierarchical linear models (HLMs). Findings indicated MMCI resulted in significantly higher posttest scores on Emotional Support and Instructional Support, and marginally higher posttest scores on Classroom Organization, as compared to controls. MTP resulted in significantly higher scores on Emotional Support. Findings are discussed in terms of implications for large-scale interventions to improve teacher-child interactions in early childhood programs.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9a65be6d79acf555728f124788b301aebf68e273",
+   "tldr": "The effectiveness of two professional development interventions, each designed to strengthen teacher-child interactions in preschool classrooms, was tested using a teacher-level randomized controlled trial, and indicated MMCI resulted in significantly higher post test scores on Emotional Support and Instructional Support, and marginally higher posttest scores on Classroom Organization, as compared to controls.",
+   "influential": 11,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S0885200616300758/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2171721565",
+   "doi": "https://doi.org/10.1177/0272431614537117",
+   "title": "Teaching Through Interactions in Secondary School Classrooms: Revisiting the Factor Structure and Practical Application of the Classroom Assessment Scoring System–Secondary",
+   "year": 2014,
+   "cited_by": 260,
+   "authors": [
+    "Christopher A. Hafen",
+    "Bridget K. Hamre",
+    "Joseph P. Allen",
+    "Courtney A. Bell",
+    "Drew H. Gitomer",
+    "Robert C. Pianta"
+   ],
+   "venue": "The Journal of Early Adolescence",
+   "type": "article",
+   "abstract": "Valid measurement of how students' experiences in secondary school classrooms lead to gains in learning requires a developmental approach to conceptualizing classroom processes. This article presents a potentially useful theoretical model, the Teaching Through Interactions framework, which posits teacher-student interactions as a central driver for student learning and that teacher-student interactions can be organized into three major domains. Results from 1,482 classrooms provide evidence for distinct emotional, organizational, and instructional domains of teacher-student interaction. It also appears that a three-factor structure is a better fit to observational data than alternative one- and two-domain models of teacher-student classroom interactions, and that the three-domain structure is generalizable from 6th through 12th grade. Implications for practitioners, stakeholders, and researchers are discussed.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b580089b3e4a66c0e746911a62da769f8714b849",
+   "tldr": "A potentially useful theoretical model is presented, the Teaching Through Interactions framework, which posits teacher- student interactions as a central driver for student learning and that teacher-student interactions can be organized into three major domains.",
+   "influential": 10,
+   "oa_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5319784/pdf/nihms847416.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2995290694",
+   "doi": "https://doi.org/10.1016/j.edurev.2019.100309",
+   "title": "The impact of in-service professional development on the quality of teacher-child interactions in early education and care: A meta-analysis",
+   "year": 2019,
+   "cited_by": 258,
+   "authors": [
+    "Franziska Egert",
+    "Verena Dederer",
+    "Ruben Georges Fukkink"
+   ],
+   "venue": "Educational Research Review",
+   "type": "review",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5b57d64f8527605e271af3548610527248b460ab",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S1747938X19301435"
+  },
+  {
+   "openalex": "https://openalex.org/W2022959688",
+   "doi": "https://doi.org/10.1016/j.ecresq.2014.05.010",
+   "title": "A typical morning in preschool: Observations of teacher–child interactions in German preschools",
+   "year": 2014,
+   "cited_by": 245,
+   "authors": [
+    "Antje von Suchodoletz",
+    "Anika Fäsche",
+    "Catherine Gunzenhauser",
+    "Bridget K. Hamre"
+   ],
+   "venue": "Early Childhood Research Quarterly",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/889be3a4233c0cb02e89ab71315d219517a07576",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2150085822",
+   "doi": "https://doi.org/10.1007/s10212-010-0025-6",
+   "title": "Classroom organization and teacher stress predict learning motivation in kindergarten children",
+   "year": 2010,
+   "cited_by": 244,
+   "authors": [
+    "Eija Pakarinen",
+    "Noona H. Kiuru",
+    "Marja‐Kristiina Lerkkanen",
+    "Anna‐Maija Poikkeus",
+    "Martti Siekkinen",
+    "Jari‐Erik Nurmi"
+   ],
+   "venue": "European Journal of Psychology of Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/80ea22dfd5520b0f21d104e679c2c3747b0a6cd4",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2217239590",
+   "doi": "https://doi.org/10.1016/j.ecresq.2015.09.005",
+   "title": "Thresholds in the association between quality of teacher–child interactions and preschool children’s school readiness skills",
+   "year": 2015,
+   "cited_by": 242,
+   "authors": [
+    "Bridget E. Hatfield",
+    "Margaret R. Burchinal",
+    "Robert C. Pianta",
+    "John H. Sideris"
+   ],
+   "venue": "Early Childhood Research Quarterly",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/94f988aea5e14ddc955874c85c3f88fb9eedf6bb",
+   "tldr": null,
+   "influential": 12,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1987910564",
+   "doi": "https://doi.org/10.1016/j.ecresq.2011.07.005",
+   "title": "Observations of teacher–child interactions in classrooms serving Latinos and dual language learners: Applicability of the Classroom Assessment Scoring System in diverse settings",
+   "year": 2011,
+   "cited_by": 231,
+   "authors": [
+    "Jason Troy Downer",
+    "Michael L. Lopez",
+    "Kevin J. Grimm",
+    "Aki Hamagami",
+    "Robert C. Pianta",
+    "Carollee H. Howes"
+   ],
+   "venue": "Early Childhood Research Quarterly",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d5c1a65d724630b46baf1c01bbbd58f7865fe3a1",
+   "tldr": null,
+   "influential": 20,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2132343837",
+   "doi": "https://doi.org/10.1002/icd.1843",
+   "title": "A Mixed-Method Examination of Preschool Teacher Beliefs About Social-Emotional Learning and Relations to Observed Emotional Support",
+   "year": 2014,
+   "cited_by": 203,
+   "authors": [
+    "Katherine M. Zinsser",
+    "Elizabeth A. Shewark",
+    "Susanne Ayers Denham",
+    "Timothy W. Curby"
+   ],
+   "venue": "Infant and Child Development",
+   "type": "article",
+   "abstract": "The connections between parents' socialization practices and beliefs about emotions, and children's emotional development have been well studied; however, teachers' impacts on children's social–emotional learning (SEL) remain widely understudied. In the present study, private preschool and Head Start teachers (N = 32) were observed using the Classroom Assessment Scoring System. Comparison groups were created based on their observed emotional support and then compared on their qualitative responses in focus group discussions on beliefs about emotions and SEL strategies. Teachers acknowledged the importance of preparing children emotionally (as well as academically) for kindergarten, but substantial differences emerged between the highly emotionally supportive and moderately emotionally supportive teachers in three areas: (1) teachers' beliefs about emotions and the value of SEL; (2) teachers' socialization behaviours and SEL strategies; and (3) teachers' perceptions of their roles as emotion socializers. Understanding such differences can facilitate the development of intervention programs and in-service training to help teachers better meet students' SEL needs. Copyright © 2014 John Wiley & Sons, Ltd.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2500528196",
+   "doi": "https://doi.org/10.1093/acprof:oso/9780195327892.003.0002",
+   "title": "Building Capacity for Positive Youth Development in Secondary School Classrooms: Changing Teachers’ Interactions With Students",
+   "year": 2008,
+   "cited_by": 195,
+   "authors": [
+    "Robert C. Pianta",
+    "Joseph P. Allen"
+   ],
+   "venue": "Oxford University Press eBooks",
+   "type": "book-chapter",
+   "abstract": "This chapter describes how teachers' social and instructional interactions with students affect their learning and social development, and how a professional development intervention can improve the quality of these interactions. Three particularly important classroom processes are described: supportive relationships between teachers and students; supports for autonomy; and relevance to youth's everyday lives. A teacher professional-development (My Teaching Partner) that targets these classroom processes for improvement is described, as well as a well-validated measure of them (the Classroom Assessment Scoring System, or CLASS).",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b2c08ddb7f62c384c91034a755db92f00f581bd3",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1981869448",
+   "doi": "https://doi.org/10.1007/s10763-014-9610-5",
+   "title": "Where Low and High Inference Data Converge: Validation of CLASS Assessment of Mathematics Instruction Using Mobile Eye Tracking with Expert and Novice Teachers",
+   "year": 2015,
+   "cited_by": 191,
+   "authors": [
+    "Kai S. Cortina",
+    "Kevin F. Miller",
+    "Ryan McKenzie",
+    "Alanna Epstein"
+   ],
+   "venue": "International Journal of Science and Mathematics Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a6d5191ace9c03df9dbaa9f07d7fb6b9feae4aa1",
+   "tldr": "Mobile eye-tracking technology is used to create a low inference quality indicator for the comparison of experienced and student teachers and confirms that student teachers have a higher Gini coefficient than experienced teachers indicating weaker classroom monitoring.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3044293058",
+   "doi": "https://doi.org/10.1080/10409289.2020.1785265",
+   "title": "Relations between Kindergarten Teachers’ Occupational Well-being and the Quality of Teacher-child Interactions",
+   "year": 2020,
+   "cited_by": 160,
+   "authors": [
+    "Viola Penttinen",
+    "Eija Pakarinen",
+    "Antje von Suchodoletz",
+    "Marja‐Kristiina Lerkkanen"
+   ],
+   "venue": "Early Education and Development",
+   "type": "article",
+   "abstract": "Research Findings: The aim of this study was to examine associations between two aspects of teachers’ occupational well-being, i.e., teaching-related stress and work engagement, and the quality of teacher–child interactions in Finnish kindergarten classrooms. Participants were 47 kindergarten teachers with their classrooms of 6-year-old children. Teacher–child interactions (i.e., emotional support, classroom organization, and instructional support) were observed twice during the kindergarten year (fall and spring), using the Classroom Assessment Scoring System (CLASS). In addition, teachers completed questionnaires on stress and work engagement. The results indicated that teaching-related stress negatively predicted the quality of emotional support and classroom organization while teacher’s work engagement was positively associated with the quality of instructional support. Practice or Policy: The findings can be used to inform teacher education and professional development in order to promote in- and pre-service teachers’ occupational well-being and support them in their work with children in the classroom.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a8365016b595ddeca7e5f3d43b77179d42c90c55",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://jyx.jyu.fi/bitstreams/505a79ed-4b63-4584-9c1e-bbe936a40711/download"
+  },
+  {
+   "openalex": "https://openalex.org/W2045944309",
+   "doi": "https://doi.org/10.1037/a0020920",
+   "title": "Observed classroom quality during teacher education and two years of professional practice.",
+   "year": 2010,
+   "cited_by": 125,
+   "authors": [
+    "Lars‐Erik Malmberg",
+    "Hazel Hagger",
+    "Katharine Burn",
+    "Trevor Mutton",
+    "Helen Colls"
+   ],
+   "venue": "Journal of Educational Psychology",
+   "type": "article",
+   "abstract": "The aims of the present study are to investigate whether and how teachers change in their observed classroom quality (emotional and instructional support, classroom organization, and students' engagement; measured with the Classroom Assessment Scoring System observation measure for secondary school [CLASS-S]; Pianta, La Paro, & Hamre, 2006) during their teacher education year and the first 2 years of professional practice, as well as the effects of personal characteristics and contextual factors on observed classroom quality. Confirmatory factor analyses (CFAs) with a reduced number of indicators per a priori construct fitted the data well. Using factor scores in 3-level multilevel models for change (376 lesson segments 20 min in duration nested within 10 time points, within 17 teachers), we found more variability over time than within lessons and the least variability between teachers. Emotional support showed an inverted U-shaped change over time, whereas classroom organization increased linearly over time. Emotional support was lower for older students, and students were more engaged in larger classes. A higher level of classroom organization during lessons was related to less variability in student engagement, but variability of instructional support was unrelated to variability of student engagement within each lesson. The findings are discussed within the context of teachers' supported transitions into professional practice.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2f1b7280de1acbd24ed51b5646fe759a8fb45140",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2998027625",
+   "doi": "https://doi.org/10.1016/j.learninstruc.2019.101298",
+   "title": "Integrating mindfulness and connection practices into preservice teacher education improves classroom practices",
+   "year": 2019,
+   "cited_by": 121,
+   "authors": [
+    "Matthew James Hirshberg",
+    "Lisa Flook",
+    "Robert D. Enright",
+    "Richard J. Davidson"
+   ],
+   "venue": "Learning and Instruction",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6ebc76c6244fdd994b398252430530a57d9b1ef4",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2294192468",
+   "doi": "https://doi.org/10.1080/10409289.2016.1102017",
+   "title": "Teacher–Child Interactions in Early Head Start Classrooms: Associations With Teacher Characteristics",
+   "year": 2015,
+   "cited_by": 98,
+   "authors": [
+    "Sherri L. Castle",
+    "Amy C. Williamson",
+    "Emisha Young",
+    "Jessica Stubblefield",
+    "Deborah E. Laurin",
+    "Nicole Pearce"
+   ],
+   "venue": "Early Education and Development",
+   "type": "article",
+   "abstract": "Research Findings: The current study examined characteristics of 71 Early Head Start lead teachers in relation to classroom interactions with infants and toddlers. Measured teacher characteristics included education, years of experience, beliefs about child rearing, depressive symptoms, and the temperamental characteristics of positivity and frustration. Teacher–child interactions were measured using the Classroom Assessment Scoring System, Toddler Version (La Paro, Hamre, & Pianta, 2012). Results indicated that field of degree was directly associated with the majority of dimensions of teacher–child interactions. Examination of teachers’ years of experience and intrapersonal characteristics revealed a number of significant interactions, indicating that teacher experience and appropriate beliefs may serve as protective factors in the presence of psychosocial risk factors. Practice or Policy: Overall, our findings suggest that both early childhood education degrees and years of experience are directly or indirectly associated with multiple dimensions of teacher–child interactions, confirming that these patterns established for preschool teachers hold for teachers of infants and toddlers. These results also suggest that years of experience and progressive beliefs about children may be especially important for teachers who are depressed or who have low levels of positivity and high levels of frustration. Implications for future research, as well as preservice and in-service professional development, are discussed.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1d325393f7f52ea4742c3829d34ae6c1b51f07fa",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2338373618",
+   "doi": "https://doi.org/10.1007/s10643-016-0790-1",
+   "title": "Promoting Student–Teacher Interactions: Exploring a Peer Coaching Model for Teachers in a Preschool Setting",
+   "year": 2016,
+   "cited_by": 95,
+   "authors": [
+    "Stacy R. Johnson",
+    "Kristy J. Finlon",
+    "Roger Kobak",
+    "Carroll E. Izard"
+   ],
+   "venue": "Early Childhood Education Journal",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9e43f2a97259050ce6923f31d7ad8abd1bf502cd",
+   "tldr": "Preliminary support is provided that the peer coaching program is perceived as acceptable and feasible by the participating preschool teachers and that it may strengthen student–teacher interactions.",
+   "influential": 4,
+   "oa_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5603318/pdf/nihms778047.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3000122556",
+   "doi": "https://doi.org/10.1080/0305764x.2019.1707512",
+   "title": "Teacher–student interactions and feedback in English as a foreign language classrooms",
+   "year": 2020,
+   "cited_by": 87,
+   "authors": [
+    "Kim-Daniel Vattøy",
+    "Siv Måseidvåg Gamlem"
+   ],
+   "venue": "Cambridge Journal of Education",
+   "type": "article",
+   "abstract": "This study focuses on the quality of teacher–student interactions and feedback in teaching English as a foreign language (EFL). Data consisted of 65 video-recorded lessons from 13 classrooms in two lower-secondary schools, and were coded with Classroom Assessment Scoring System–Secondary. Four cases were selected and analysed for feedback practice based on teachers’ use of first language (L1: here, Norwegian) and target language (L2: here, English) in EFL lessons. Teacher–student interactions were characterised by mid quality of emotional support and high quality of classroom organisation, but relatively low quality of instructional support. The results revealed an interdependence between quality of feedback and instructional dialogue, yet there appeared to be difficulties in supporting students’ internal feedback and self-regulation. Engaging in extended feedback dialogues in the L2 seemed to be a central challenge facing the EFL teachers. The results provide knowledge for teacher education and teachers’ facilitation of student learning.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/48546379f2881d8fd485b83cf63889b96d73878d",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/0305764X.2019.1707512?needAccess=true"
+  },
+  {
+   "openalex": "https://openalex.org/W2363753307",
+   "doi": "https://doi.org/10.1007/s10566-016-9359-9",
+   "title": "Examining Quality in Two Preschool Settings: Publicly Funded Early Childhood Education and Inclusive Early Childhood Education Classrooms",
+   "year": 2016,
+   "cited_by": 83,
+   "authors": [
+    "Christina Yeager Pelatti",
+    "Jaclyn M. Dynia",
+    "Jessica A. R. Logan",
+    "Laura Marie Justice",
+    "Joan N. Kaderavek"
+   ],
+   "venue": "Child & Youth Care Forum",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8da2002d6912415f6c3d705adfe032a29d29d2e3",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2309938295",
+   "doi": "https://doi.org/10.1016/j.tate.2016.03.001",
+   "title": "The quality of classroom experiences in Chinese kindergarten classrooms across settings and learning activities: Implications for teacher preparation",
+   "year": 2016,
+   "cited_by": 76,
+   "authors": [
+    "Bi Ying Hu",
+    "Lisa Dieker",
+    "Yi Ting Yang",
+    "Ning Yang"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2a2c06710588447b8c1e59e7e02d9f2db7c35709",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2946111805",
+   "doi": "https://doi.org/10.1080/10409289.2019.1611331",
+   "title": "Validity for the Assessing Classroom Sociocultural Equity Scale (ACSES) in Early Childhood Classrooms",
+   "year": 2019,
+   "cited_by": 72,
+   "authors": [
+    "Stephanie M. Curenton",
+    "Iheoma U. Iruka",
+    "Marisha L. Humphries",
+    "Bryant Jensen",
+    "Tonia Renee Durden",
+    "Shana E. Rochester",
+    "Jacqueline Sims",
+    "Jessica Vick Whittaker",
+    "Mable B. Kinzie"
+   ],
+   "venue": "Early Education and Development",
+   "type": "article",
+   "abstract": "Research Findings: The purpose of this study was to refine and validate the Assessing Classroom Sociocultural Equity Scale (ACSES), an observation tool for measuring equitable sociocultural interactions in early childhood classrooms (pre-K to Grade 3) with racially minoritized learners (RMLs). Preliminary psychometric information from 142 observations across 52 teachers (average of 2 videos per teacher) provided internal consistency and validity information. Our analyses resulted in a significant and highly reliable 5-factor solution comprising 33 items. These five factors are: Challenging Status Quo Knowledge, Equitable Learning Opportunities for RMLs, Equitable Discipline, Connections to Home Life, and Personalized Learning Opportunities. Concurrent and divergent validity between ACSES and the Classroom Assessment Scoring System (CLASS) indicated these factors are associated with distinct aspects of classroom interactions. Lastly, correlations between teacher socio-demographic (age and race/ethnicity) and professional (years teaching, education, and major) characteristics and ACSES factor scores were considered. Practice or Policy: Results are discussed in relation to research contributions of the measure as well as pre-service education and in-service professional development for teachers.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/fa53f5308d94df955b729b438ef0714e238c68d3",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://mdsoar.org/bitstreams/bfece09a-a2ae-4e5c-a6a3-22cf55d3e935/download"
+  },
+  {
+   "openalex": "https://openalex.org/W2512016759",
+   "doi": "https://doi.org/10.1007/978-3-319-45153-4_6",
+   "title": "“Keep Your Eyes on ’em all!”: A Mobile Eye-Tracking Analysis of Teachers’ Sensitivity to Students",
+   "year": 2016,
+   "cited_by": 72,
+   "authors": [
+    "Philippe Dessus",
+    "Olivier Cosnefroy",
+    "Vanda Luengo"
+   ],
+   "venue": "Lecture Notes in Computer Science",
+   "type": "conference-paper",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/38501aee380b863999453ed2ca740c59e48f43b9",
+   "tldr": "Results show that participants’ gaze patterns are mainly related to their experience, and which relationships exist between teachers’ attentional frequency distribution and lability, and the overall classroom climate they promote, measured by the Classroom Assessment Scoring System.",
+   "influential": 3,
+   "oa_pdf": "https://hal.archives-ouvertes.fr/hal-01362185/document"
+  },
+  {
+   "openalex": "https://openalex.org/W2028520709",
+   "doi": "https://doi.org/10.1080/10409289.2011.588041",
+   "title": "A Multi-Instrument Examination of Preschool Classroom Quality and the Relationship Between Program, Classroom, and Teacher Characteristics",
+   "year": 2012,
+   "cited_by": 61,
+   "authors": [
+    "Joanna Hope Denny",
+    "Rena A. Hallam",
+    "Karen Homer"
+   ],
+   "venue": "Early Education and Development",
+   "type": "article",
+   "abstract": "Research Findings: A statewide study of preschool classroom quality was conducted using 3 distinct classroom observation measures in order to inform a statewide quality rating system. Findings suggested that Tennessee preschool classrooms were approaching “good” quality on the Early Childhood Environment Rating Scale–Revised (ECERS-R) and provided a mid-to-high emotional and engaging climate as indicated by the Classroom Assessment Scoring System (CLASS) domains of Emotional Support and Student Engagement. However, classrooms were only minimal on the Early Childhood Environment Rating Scale–Extension and the CLASS Instructional Support domain. Past performance on a state quality rating assessment consistently predicted the current quality of preschool classrooms as assessed by all 3 measures. Lead teachers' education in early childhood and experience were also predictors across quality measures. Practice or Policy: Tennessee preschool classrooms scored higher on the ECERS-R, which is the measure utilized in the statewide Quality Rating and Improvement System. However, classrooms generally performed poorly on measures of instructional support and curriculum. This finding illuminates the importance of the tool selected to measure quality in state quality rating and improvement systems and has implications for policy as states work to build systems that enhance quality in early care and education.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4b18b9b4fd17b08a7259ae418b18029c74bcade9",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1463505874",
+   "doi": "https://doi.org/10.1007/s10643-015-0733-2",
+   "title": "Making it Real: A Practice-Based Early Childhood Teacher Education Program",
+   "year": 2015,
+   "cited_by": 60,
+   "authors": [
+    "Sue Vartuli",
+    "Karrie A. Snider",
+    "Maggie Holley"
+   ],
+   "venue": "Early Childhood Education Journal",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/60ee2256f539f3d97171dc6d58c0af13780adc54",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2951325201",
+   "doi": "https://doi.org/10.1016/j.ecresq.2019.05.007",
+   "title": "Children’s internalizing problems and teacher–child relationship quality across preschool",
+   "year": 2019,
+   "cited_by": 54,
+   "authors": [
+    "Brenna R.L. Zatto",
+    "Wendy L. G. Hoglund"
+   ],
+   "venue": "Early Childhood Research Quarterly",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d0a066204364cc94d6c87f71a391c98d68efd3d0",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W822765927",
+   "doi": "https://doi.org/10.1007/s10643-015-0725-2",
+   "title": "Preparing Undergraduate Pre-service Teachers Through Direct and Video-Based Performance Feedback and Tiered Supports in Early Head Start",
+   "year": 2015,
+   "cited_by": 51,
+   "authors": [
+    "Adam S. Kennedy",
+    "Anna Lees"
+   ],
+   "venue": "Early Childhood Education Journal",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bf6a8658fad70bbdf85b2a1577feb3f4d363a685",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2061599962",
+   "doi": "https://doi.org/10.1007/s10643-013-0576-7",
+   "title": "Framing Quality: Annotated Video-Based Portfolios of Classroom Practice by Pre-service Teachers",
+   "year": 2013,
+   "cited_by": 47,
+   "authors": [
+    "Gail E. Joseph",
+    "Carolyn Brennan"
+   ],
+   "venue": "Early Childhood Education Journal",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7a77e9165321a2e7c74529b402e0b80cb83017f3",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2883847912",
+   "doi": "https://doi.org/10.1016/j.ecresq.2018.06.007",
+   "title": "Process quality in Portuguese preschool classrooms serving children at-risk of poverty and social exclusion and children with disabilities",
+   "year": 2018,
+   "cited_by": 44,
+   "authors": [
+    "Joana Cadima",
+    "Cecília Aguiar",
+    "Maria Clara Barata"
+   ],
+   "venue": "Early Childhood Research Quarterly",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3010984600",
+   "doi": "https://doi.org/10.1007/s12662-020-00651-0",
+   "title": "Development of pre-service teachers’ teaching performance in physical education during a long-term internship: Analysis of classroom videos using the Classroom Assessment Scoring System K‑3",
+   "year": 2020,
+   "cited_by": 43,
+   "authors": [
+    "Steffen Greve",
+    "Kira Elena Weber",
+    "Björn Brandes",
+    "Jessica Maier"
+   ],
+   "venue": "German Journal of Exercise and Sport Research",
+   "type": "article",
+   "abstract": "Most teacher education programs in Germany have implemented long-term internships to foster pre-service teachers’ teaching skills. However, there is a lack of research to date regarding the effects of these internships on pre-service teachers’ actual teaching performance. This study attempts to offer insights into the performance development of physical education (PE) pre-service teachers during a 5-months internship. In total, 11 pre-service teachers were videotaped in the same class: three times at the beginning and three times at the end of the internship during PE lessons. All lessons were rated with the Classroom Assessment Scoring System (CLASS) by licensed CLASS observers. CLASS is a highly inferential rating system for the analysis of classroom observations and classroom videos. The CLASS for primary schools (CLASS K-3) assesses 10 dimensions of teacher–student interactions, which are summarized in three core domains. These core domains comprise emotional support, classroom organization, and instructional support. Interrater reliability was assessed using the percent-within-one analysis. The development of teaching performance of pre-service teachers in PE showed no significant rise in the 10 dimensions/three core domains measured over the course of the internship. Interpretations of these findings and practical implications for teacher education are discussed.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/83f0052c31c1a113a138f93f9f18e9893740def9",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s12662-020-00651-0.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2519354277",
+   "doi": "https://doi.org/10.14417/ap.1079",
+   "title": "Risco e regulação emocional em idade pré-escolar: a qualidade das interações dos educadores de infância como potencial moderador",
+   "year": 2016,
+   "cited_by": 37,
+   "authors": [
+    "Joana Cadima",
+    "Tiago Ferreira",
+    "Carolina Guedes",
+    "Joana Vieira",
+    "Teresa Leal",
+    "Paula Mena Matos"
+   ],
+   "venue": "Análise Psicológica",
+   "type": "article",
+   "abstract": "A investigação tem demonstrado que as crianças em desvantagem social enfrentam muitos desafios e estão mais vulneráveis a desenvolver dificuldades a nível da regulação emocional, sendo extremamente relevante identificar fatores protetores que moderem esta vulnerabilidade. No presente estudo, foi analisado o papel moderador das interações do educador de infância no desenvolvimento da regulação emocional. Os participantes foram 338 crianças em idade pré-escolar de dois ambiente sociais distintos: em desvantagem social (n = e em situação de não risco. A regulação emocional foi avaliada através de um questionário ao educador, o Emotion Regulation Checklist (ERC, Shields & Cichetti, 1997). A qualidade das interações do educador de infância com as crianças foi observada através de uma escala de observação, o Classroom Assessment Scoring System (CLASS, Pianta, La Paro & Hamre, 2008). Os educadores avaliaram ainda a sua relação com cada criança participante através da Student-Teacher Rating Scale (STRS, Pianta, 2001). Análises multi-grupo multi-nível indicaram que no grupo de crianças de risco nas salas com mais qualidade a nível emocional e na sua organização, as crianças demonstraram competências de regulação emocional mais elevadas, sugerindo o importante papel dos educadores de infância no desenvolvimento da regulação emocional.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3199b01451b1421fe5d210f7489acf6a650636ad",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://publicacoes.ispa.pt/index.php/ap/article/download/1079/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3002949910",
+   "doi": "https://doi.org/10.1016/j.appdev.2019.101105",
+   "title": "Structural and process quality features in Peruvian early childhood education settings",
+   "year": 2020,
+   "cited_by": 27,
+   "authors": [
+    "Emily C. Hanno",
+    "Kathryn E Gonzalez",
+    "Rebecca Blazar Lebowitz",
+    "Dana Charles McCoy",
+    "Armida Lizárraga",
+    "Camilla Korder Fort"
+   ],
+   "venue": "Journal of Applied Developmental Psychology",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d8df8ccc703227806de07636a4e353f7ebe275f0",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4362476514",
+   "doi": null,
+   "title": "Ohjausvuorovaikutuksen laatu ja esiopettajien työhyvinvointi : kontekstitekijöiden ja työstä palautumisen merkitys",
+   "year": 2022,
+   "cited_by": 26,
+   "authors": [
+    "Viola Penttinen",
+    "Eija Pakarinen",
+    "Marja‐Kristiina Lerkkanen"
+   ],
+   "venue": "Journal of Early Childhood Education Research",
+   "type": "article",
+   "abstract": "The aim of this study was to examine if the quality of teacher-child interactions and preschool teachers’ occupational well-being (stress and recovery from work) differ depending on contextual factors, i.e., location of the preschool group (daycare center or school), group size and teacher’s work experience. Moreover, it was investigated if teachers’ recovery from work moderates the associations between the stress teachers experience and the quality of teacher-child interactions during the preschool year. Preschool teachers (N = 47) participated in the study in autumn and in spring. The quality of teacher-child interactions in the classrooms was assessed with the Classroom Assessment Scoring System (CLASS Pre-K) on three dimensions: emotional support, classroom organization and instructional support. Moreover, teachers reported their occupational well-being on questionnaires. The results showed that teachers’ occupational well-being and the overall quality of teacher-child interactions did not differ depending on the contextual factors although some differences were found in the quality of teacher-child interactions. Furthermore, recovery from work moderated the associations between teachers’ stress and quality of teacher-child interactions in the classroom indicating that recovery from work is central to teachers’ well-being and interaction quality. Findings are useful for teachers’ preservice and in-service training to enhance the quality of teacher-child interactions and to support teachers’ occupational well-being.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4392898257",
+   "doi": "https://doi.org/10.12973/ijem.10.1.1041",
+   "title": "Profiles of Teacher-Student Relationships and Classroom Management Practices: How They Relate to Self-Efficacy, Work Stress, and Classroom Climate",
+   "year": 2024,
+   "cited_by": 24,
+   "authors": [
+    "Shan Jiang",
+    "Lu Guo",
+    "Sara E. Tomek"
+   ],
+   "venue": "International Journal of Educational Methodology",
+   "type": "article",
+   "abstract": "Teachers' classroom practice encompasses diverse facets of teacher behavior. Understanding teachers’ classroom practice is important as the literature has been well documented its association with student, teacher, and classroom outcomes. Positive teacher-student relationships and proper classroom management, both are important aspects of teachers’ classroom practices, have been empirically linked to increasing student academic performance and reducing problem behaviors. This study explored patterns of teacher classroom practices across teacher-student relationships and classroom management and validated them using a person-oriented approach, k-means clustering, on three sets of data with over 600 participants. Using indicators of classroom assessment scoring system (CLASS), three distinct teacher profiles were identified: supportive, intermediate, and detached. Supportive teachers demonstrated high levels of teacher-student relationships and classroom management, while detached teachers showed low levels of both. Intermediate teachers fell between these two groups. The study also compared these profiles based on teacher self-efficacy, work stress, and classroom climate. Supportive teachers had the highest classroom climate scores, followed by intermediate and detached. Work stress was comparable for intermediate and supportive teachers, but both were lower than detached. No group differences were found for self-efficacy. This study contributes to the understanding of teacher behaviors with students in the lower grades.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1a448399209c9ebe00963ee098098ddf68b6264f",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://pdf.ijem.com/IJEM_10_2_1041.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3130668594",
+   "doi": "https://doi.org/10.37291/2717638x.20212187",
+   "title": "Enhancing the quality of teacher-child interactions in Singapore pre-school classrooms",
+   "year": 2021,
+   "cited_by": 22,
+   "authors": [
+    "Nirmala Karuppiah"
+   ],
+   "venue": "Journal of Childhood, Education & Society",
+   "type": "article",
+   "abstract": "This exploratory study was aimed primarily at developing baseline data on the quality of teacher-child interactions in Singapore pre-school classrooms. Data were collected through observations of teacher-child interactions in 80 pre-schools, using the Classroom Assessment Scoring System (CLASS) in the three key domains which are 1) Emotional Support, 2) Classroom Organisation, and 3) Instructional Support (Pianta, La Paro, & Hamre, 2008). It was found that the overall quality of teacher-child interactions in the Singapore pre-school classrooms was low to moderate, with Instruction Support being the lowest. This finding is similar to that found in studies conducted in many other countries including China and the U.S. (Slot, 2017). Possible reasons and explanations will be presented, and suggestions to improve or enhance the quality of teacher-child interactions will be proposed. This study has implications on pre-school teacher education and professional development as well as government policies and regulations for the Singapore pre-school sector.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/eede3144c84a09f9a6f24fed98e8491c2bbd500f",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.j-ces.com/index.php/jces/article/download/87/48"
+  },
+  {
+   "openalex": "https://openalex.org/W2745365870",
+   "doi": "https://doi.org/10.1007/s11121-017-0832-y",
+   "title": "Factors Associated with Teacher Delivery of a Classroom-Based Tier 2 Prevention Program",
+   "year": 2017,
+   "cited_by": 21,
+   "authors": [
+    "Kevin S. Sutherland",
+    "Maureen A. Conroy",
+    "Bryce D. McLeod",
+    "James J. Algina",
+    "Rachel L. Kunemund"
+   ],
+   "venue": "Prevention Science",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b5ed0393c71fbf1762eeb5910700471710a0cba0",
+   "tldr": "Investigation of factors associated with teacher treatment integrity of BEST in CLASS, a tier-2 prevention program designed for young children at risk for developing emotional/behavioral disorders, suggests teacher education and initial levels of classroom quality may be important factors to consider when teachers deliver tier-1 prevention programs in early childhood settings.",
+   "influential": 0,
+   "oa_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7010228/pdf/nihms-1068478.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3201741225",
+   "doi": "https://doi.org/10.1123/jtpe.2021-0103",
+   "title": "What Do They Reflect on?—A Mixed-Methods Analysis of Physical Education Preservice Teachers’ Written Reflections After a Long-Term Internship",
+   "year": 2021,
+   "cited_by": 20,
+   "authors": [
+    "Steffen Greve",
+    "Kira Elena Weber",
+    "Björn Brandes",
+    "Jessica Schmeling"
+   ],
+   "venue": "Journal of Teaching in Physical Education",
+   "type": "article",
+   "abstract": "Purpose: A previous study about a long-term internship implemented in the Master’s program of eleven physical education preservice teachers showed that the preservice teachers had low performance scores in the area of Instructional Support. These results left many questions unanswered, so the written self-reflections of the preservice teachers were investigated. Method and Results: A quantitative content analysis of their written reflections, based on the dimensions of the Classroom Assessment Scoring System K–3, showed that the participants pay little attention to the domain of Instructional Support. A qualitative content analysis showed that the preservice teachers relied on self-made experiences and the advice given by their mentors from school who pay little attention to Instructional Support. Discussion and Conclusion: Instructional Support should be given a higher priority in the context of long-term internships and in accompanying reflective assignments, especially with regard to differentiation and inclusion of all students.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e6e7e90de78436363cef1dd0a76765c3183ffbe4",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3200061399",
+   "doi": "https://doi.org/10.1007/s10643-021-01265-3",
+   "title": "Feedback Matters: Examining the Use of Feedback Strategies by Chinese Preschool Teachers in Science Lessons",
+   "year": 2021,
+   "cited_by": 17,
+   "authors": [
+    "Bi Ying Hu",
+    "Lin Guan",
+    "Yuanhua Li",
+    "Sherron Killingsworth Roberts",
+    "Zhang Xiao-mei"
+   ],
+   "venue": "Early Childhood Education Journal",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e20f381ad301b287e243603200149df8565fb389",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4408177347",
+   "doi": "https://doi.org/10.58955/jecer.145766",
+   "title": "Teachers’ occupational well-being in relation to teacher–student interactions in primary school",
+   "year": 2025,
+   "cited_by": 15,
+   "authors": [
+    "Sze Wah Chan",
+    "Sanni Pöysä",
+    "Marja‐Kristiina Lerkkanen",
+    "Eija Pakarinen"
+   ],
+   "venue": "Journal of Early Childhood Education Research",
+   "type": "article",
+   "abstract": "Teachers experience various demands in their job, and teachers’ well-being has become a concern. However, less is known about how teachers’ positive and negative aspects of teachers’ occupational well-being are related to their quality of interactions with students, at the lower primary school classrooms. This study explored the relation between teachers’ occupational well-being and teacher–student interactions in primary school classrooms in Finland. 49 Grade 2 teachers rated their work engagement and burnout, and quality of teacher–student interactions was rated by trained coders using the Classroom Assessment Scoring System (CLASS K-3) based on video-recorded lessons. Results of structural equation modelling showed that teachers with higher levels of work engagement showed higher-quality emotional support and instructional support, while teachers with higher levels of burnout potentially evidenced lower-quality instructional support. It is suggested that more attention should be paid to teachers’ positive aspects of occupational well-being in teacher education programs and schools.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/301ad171925be0fd081f7c3e38d87677c408ff90",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://journal.fi/jecer/article/download/145766/103030"
+  },
+  {
+   "openalex": "https://openalex.org/W3047666490",
+   "doi": "https://doi.org/10.2196/17726",
+   "title": "A Model of Intervention and Implementation of Quality Building and Quality Control in Childcare Centers to Strengthen the Mental Health and Development of 1-3–Year Olds: Protocol for a Randomized Controlled Trial of Thrive by Three",
+   "year": 2020,
+   "cited_by": 15,
+   "authors": [
+    "Ratib Lekhal",
+    "May Britt Drugli",
+    "Turid Suzanne Berg‐Nielsen",
+    "Elisabet Solheim Buøen"
+   ],
+   "venue": "JMIR Research Protocols",
+   "type": "article",
+   "abstract": "BACKGROUND: Universal, high-quality childcare offers a unique opportunity to prevent developmental trajectories leading to mental health problems. Yet, growing evidence has shown that the process quality of Norwegian childcare centers varies considerably, and that research-based models for quality building are significantly lacking. OBJECTIVE: To examine whether a model for quality building in childcare centers, Thrive by Three, increases the quality of child-caregiver interactions, and promotes child development, well-being, and mental health. METHODS: The Thrive by Three study is a clustered randomized controlled trial involving 187 toddler groups in childcare centers across 7 municipalities within southern and central Norway. Each center is randomly allocated to the intervention or wait-list control group. Data are collected at 4 points: preintervention (T1), midway (T2), postintervention (T3), and 1-year postintervention (T4). Primary outcomes are changes in childcare quality measured by the Classroom Assessment Scoring System toddler version (CLASS), Student-Teacher Relationship Scale, Short Form (STRS-SF), and Life in Early Childhood Programs (LECP), as well as child development and mental health measured by The Brief Infant Toddler Social and Emotional Assessment (BITSEA, parent and teacher report), the Caregiver-Teacher Report Form (C-TRF), and Child Behavior Checklist (parent report) from the Achenbach System of Empirically Based Assessment (ASEBA) from 1.5 to 5 years, and child well-being measured by the Leiden Inventory for Child's Well-Being in Day Care (LICW-D). Secondary outcomes are child cortisol levels, assessed in a subsample of 372 children. RESULTS: As of August 2020, a total of 1531 children and 769 staff from 187 toddler groups were recruited. Because of turnover, the recruitment of staff will be ongoing until August 2020. As of January 2020, the intervention group has been working with Thrive by Three for 1.5 years. Data at T1, T2, and T3 from both the intervention and control groups have been completed and T4 will be completed in August 2020. CONCLUSIONS: This study makes an important contribution to the field of quality building in childcare centers. The results will provide greater insight into how high quality can be obtained and the effects of high-quality early childcare on child mental health. This in turn will be significant for policymakers and to the Norwegian society at large. TRIAL REGISTRATION: ClinicalTrials.gov NCT0387",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/00e400e03e366c2ee6ad24ebd92ce49437076371",
+   "tldr": "This study examines whether a model for quality building in childcare centers, Thrive by Three, increases the quality of child–caregiver interactions, and promotes child development, well-being, and mental health in toddlers in Norway.",
+   "influential": 0,
+   "oa_pdf": "https://jmir.org/api/download?alt_name=resprot_v9i10e17726_app1.pdf&filename=5b86e1ca8e53b0ce5e34fb34b26c43d3.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4384519517",
+   "doi": "https://doi.org/10.1016/j.ecresq.2023.07.002",
+   "title": "Effects of using video-based coaching to promote preservice teachers’ interactional skills in Chinese preschool classrooms",
+   "year": 2023,
+   "cited_by": 14,
+   "authors": [
+    "Bi Ying Hu",
+    "Lin Guan",
+    "Jennifer LoCasale‐Crouch",
+    "Zhanmei Song",
+    "Lili Dou",
+    "Shujing Li",
+    "Sihui Chen",
+    "Peishan Huang",
+    "Qiong Wu",
+    "Ping Meng",
+    "Xiaofei Wang",
+    "Xiaomei Zhang",
+    "Xiaomei Zhang"
+   ],
+   "venue": "Early Childhood Research Quarterly",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/53a2ee84dace1caa5584aab00fc1c9ea75187482",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4413890737",
+   "doi": "https://doi.org/10.1080/00313831.2025.2550273",
+   "title": "Teacher nonverbal immediacy: a validation study of the TeNOI observation scale",
+   "year": 2025,
+   "cited_by": 13,
+   "authors": [
+    "Tapio Toivanen",
+    "Sirke Seppänen",
+    "Sanni Pöysä",
+    "Eija Pakarinen",
+    "Marja‐Kristiina Lerkkanen"
+   ],
+   "venue": "Scandinavian Journal of Educational Research",
+   "type": "article",
+   "abstract": "Nonverbal immediacy has proved to be an effective communication tool in fostering student-teacher relationships. The present study aims to validate the Teacher Nonverbal Immediacy (TeNOI) observation scale in a sample of 58 teachers and their students (n = 1,124) in lower secondary schools. Teacher emotional support and student engagement were rated from video recordings, using the Classroom Assessment Scoring System-Secondary (CLASS-S). In addition, students’ experiences of situational engagement were measured at the end of each lesson. Confirmatory factor analysis confirmed TeNOI’s 5-factor measurement model as satisfactory. The five factors are physical proximity, body orientation, positive head postures and smiling, eye contact and gaze, and vocal variety. Teacher nonverbal immediacy was positively associated with teacher emotional support and student engagement. Physical proximity and body orientation were positively associated with students’ situational emotional engagement. The results suggest that TeNOI is a reliable and valid instrument for investigating teachers’ nonverbal behavior in the classroom.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/03ca9de1156872f742f84420cd8d2a0242553697",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.1080/00313831.2025.2550273"
+  },
+  {
+   "openalex": "https://openalex.org/W4412978419",
+   "doi": "https://doi.org/10.1016/j.stueduc.2025.101490",
+   "title": "Teaching through interactions as framework and tool to promote dialogue and coherence in multidisciplinary teacher education and development",
+   "year": 2025,
+   "cited_by": 7,
+   "authors": [
+    "Erik Cyrus Fooladi",
+    "Kari Aslaug Hasle",
+    "Elisabeth Innselset",
+    "Bjørnar Sæterås",
+    "Stine Margrethe Ekornes"
+   ],
+   "venue": "Studies In Educational Evaluation",
+   "type": "article",
+   "abstract": "The present work is an investigation into how the framework for teaching quality, Teaching through Interactions (TTI), can function as a tool for the supervision of pre-service teacher students and promote coherence in multidisciplinary contexts. Ten pre-service teacher students’ lessons were analysed using the TTI-based observation manual Classroom Assessment Scoring System, CLASS, giving rise to three strategies for utilising the framework: (a) comparing individual teacher students’ CLASS scores with data from published studies; (b) identifying and exploring CLASS dimensions with high internal variability among teacher students or school subjects; and (c) starting from a subject-specific theoretical perspective, exploring quantitative and qualitative aspects of a selected CLASS dimension. These approaches provide common language to promote coherence across subjects and between theory and practice, expanding CLASS as a tool in multidisciplinary contexts. This remedies some of the challenges with generic observation systems whilst maintaining a language that is useful across subject boundaries.",
+   "groups": [
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4376507529",
+   "doi": null,
+   "title": "The quality of an expert teacher’s and a student teacher’s pedagogical interactions in early childhood education and care examined through the CLASS lens",
+   "year": 2022,
+   "cited_by": 7,
+   "authors": [
+    "Merja Koivula",
+    "Jenni Salminen",
+    "Erja Rautamies",
+    "Niina Rutanen"
+   ],
+   "venue": "Journal of Early Childhood Education Research",
+   "type": "article",
+   "abstract": "High-quality interactions between teachers and children in early childhood education and care (ECEC) are at the heart of supporting children’s development, well-being, and learning. The aim of the study was to examine the quality of an experienced ECEC teacher’s and an ECEC student teacher’s teacher–child interactions using the Classroom Assessment Scoring System (CLASS). Furthermore, the study explored the participants’ reflections on their pedagogical interactions and the extent to which they aligned with the CLASS framework. The data consisted of video recordings, written observation notes, and stimulated recall interview (SRI) transcripts. The videos were rated according to the CLASS manual, and the data were analysed using qualitative thematic analysis. The results suggested that participants’ teacher–child interactions were of relatively high quality, although instructional support was an area for development. However, the interactions of the student teacher varied across observation cycles. In the SRIs, both participants emphasised the importance of emotional support and supporting children’s language skills. Differences arose in the participants’ positioning toward teacher identity: the ECEC teacher as expert and the student teacher as developing a professional identity. The results provide novel qualitative insights into teacher–child interactions and using CLASS tool in combination to teachers’ self-reflections regarding their interactions with the children.",
+   "groups": [
+    "recent_preservice"
+   ]
+  }
+ ]
+}

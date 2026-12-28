@@ -1,0 +1,68 @@
+{
+  "id": "iqa",
+  "name": "Instructional Quality Assessment (Mathematics)",
+  "short": "IQA",
+  "kind": "measure",
+  "category": "Observation protocol (math-specific)",
+  "subject": "Mathematics",
+  "grades": "Elementary and middle school (most research in middle school)",
+  "developer": "Learning Research and Development Center, University of Pittsburgh, with CRESST (Melissa Boston, Lindsay Clare Matsumura, Brian Junker, Lauren Resnick and colleagues)",
+  "summary": "The IQA is a toolkit of rubrics for rating ambitious mathematics instruction from classroom observations and from teachers' assignments with samples of student work. It focuses on the cognitive demand of instructional tasks and whether that demand is maintained during implementation, on the quality of classroom discussion (Accountable Talk), and on teachers' expectations. A parallel version exists for reading comprehension, and the toolkit has been promoted as a tool for professional development and reflection as well as for research.",
+  "dimensions": [
+    "Academic Rigor",
+    "Accountable Talk"
+  ],
+  "format": "Rubric ratings of observed lessons (task potential, task implementation, discussion) plus ratings of collected assignments and student work. Raters are trained; reliability studies suggest a small number of observations (about two to three) per teacher can give stable estimates under some conditions.",
+  "practice_domains": [
+    "Task selection & cognitive demand",
+    "Orchestrating discussion & discourse",
+    "Eliciting & interpreting student thinking",
+    "Student sense-making & agency",
+    "Formative assessment & feedback"
+  ],
+  "tq_layer": [
+    "Enacted instructional practice",
+    "Classroom interactions & climate"
+  ],
+  "pbte_uses": [
+    "Decomposition (naming components of practice)",
+    "Field observation (practicum/student teaching)",
+    "Feedback & coaching",
+    "Approximation (scoring rehearsals/simulations)",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Used or adapted with PSTs",
+  "preservice_notes": "A single-case study used IQA ratings and descriptors to structure three cycles of feedback to a preservice elementary teacher, whose Academic Rigor and Accountable Talk ratings rose over the cycles. A conversational-agent simulation used modified IQA metrics to give PSTs feedback on their questioning in a scale-factor scenario, an approximation-of-practice use. Boston and colleagues have also used cognitive demand ideas from the IQA to examine PSTs' technology-based tasks, and longitudinal work used the IQA with beginning middle school teachers.",
+  "evidence_notes": "Pilot work in urban middle schools reported moderate to high reliability, with few observations and about four assignments giving stable estimates, and found that observed mathematics instruction predicted some achievement subscores. Wilhelm and Kim found that as few as three observations can sometimes suffice, but that this depends on several factors. Studies across districts show the IQA detects drops in cognitive demand from task set-up to implementation and generally weak whole-class discussion.",
+  "access": "Varies/unclear",
+  "access_note": "Rubrics have been published in technical reports and articles; check with the developers for current training materials.",
+  "considerations": [
+    "Its focus on task cognitive demand and Accountable Talk lines up closely with common methods-course content.",
+    "The assignment-and-student-work component lets you assess PSTs' task choices without a live observation.",
+    "Rubric descriptors are concrete enough to anchor feedback conversations after a field observation.",
+    "Discussion rubrics need whole-class talk to rate, so short or teacher-directed PST lessons may score low regardless of skill.",
+    "Train raters together; reliability depends on rater training and on how many lessons are observed."
+  ],
+  "key_papers": [
+    {"openalex": "https://openalex.org/W2131855198", "why": "Describes the IQA Mathematics Toolkit and what it detects"},
+    {"openalex": "https://openalex.org/W64789736", "why": "Development of the Academic Rigor in Mathematics rubrics"},
+    {"openalex": "https://openalex.org/W2185409225", "why": "Pilot study of reliability and validity in urban middle schools"},
+    {"openalex": "https://openalex.org/W2346644144", "why": "How many observations are needed for reliable IQA scores"},
+    {"openalex": "https://openalex.org/W2786453333", "why": "IQA as a tool for reflecting on instructional practice"},
+    {"openalex": "https://openalex.org/W2731913186", "why": "IQA as a professional development tool"},
+    {"openalex": "https://openalex.org/W2003810645", "why": "IQA results across 114 middle school classrooms"},
+    {"openalex": "https://openalex.org/W2755553157", "why": "Comparison of RTOP, IQA and MQI for mathematics teacher educators"}
+  ],
+  "pst_papers": [
+    {"openalex": "https://openalex.org/W2995749244", "why": "IQA used to structure feedback cycles for a preservice elementary teacher"},
+    {"openalex": "https://openalex.org/W3152694464", "why": "Conversational-agent simulation for PSTs built on modified IQA metrics"},
+    {"openalex": "https://openalex.org/W2806940554", "why": "Cognitive demand of PSTs' technology-based activities (Boston co-author)"}
+  ],
+  "related": ["mqi", "rtop", "taskanalysis", "talkmoves", "mscan", "fivepractices"],
+  "verify": [
+    "Exact rubric names and score ranges in the current mathematics toolkit",
+    "Whether a separate 'Expectations' rubric is part of the current version",
+    "Whether W2806940554 actually uses the IQA (its abstract is missing)",
+    "Current availability of the toolkit and training"
+  ]
+}

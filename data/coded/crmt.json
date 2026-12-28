@@ -1,0 +1,93 @@
+{
+  "id": "crmt",
+  "name": "Culturally Responsive Mathematics Teaching (CRMT) Lesson Analysis Tool",
+  "short": "CRMT tool",
+  "kind": "measure",
+  "category": "Practical measure / formative tool",
+  "subject": "Mathematics",
+  "grades": "K–8 (also adapted for secondary)",
+  "developer": "Julia M. Aguirre and María del Rosario Zavala",
+  "summary": "The CRMT Lesson Analysis Tool is a rubric for analyzing and improving a mathematics lesson along mathematical, linguistic, cultural and social justice dimensions. Teachers use it to critique an existing lesson or their own and to plan revisions that make the lesson more culturally responsive. In teacher education it serves as a self-assessment and planning tool that makes equity-focused practice explicit.",
+  "dimensions": [
+    "Mathematical thinking",
+    "Language (academic language supports)",
+    "Culture (cultural funds of knowledge)",
+    "Social justice (critical mathematics)"
+  ],
+  "format": "A rubric applied to a lesson plan or a taught lesson, used individually or in group discussion; teachers rate the lesson on each dimension and write reflections. Adapted versions exist, such as CRMT-M (Register et al.) and CRMT-TM used to analyze lesson plans for modeling tasks.",
+  "practice_domains": [
+    "Equity & participation",
+    "Task selection & cognitive demand",
+    "Eliciting & interpreting student thinking",
+    "Orchestrating discussion & discourse",
+    "Planning"
+  ],
+  "tq_layer": [
+    "Knowledge for teaching",
+    "Situated perception & decision-making"
+  ],
+  "pbte_uses": [
+    "Decomposition (naming components of practice)",
+    "Feedback & coaching",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Used or adapted with PSTs",
+  "preservice_notes": "In a K-8 methods course, 40 PSTs analyzed their own lessons with the tool; self-ratings were highest for children's mathematical thinking and most variable for language, culture and social justice. Register and colleagues had 10 middle and high school PSTs design social justice lessons with the tool, finding they needed more support with mathematization and controversial discussions, and they modified it (CRMT-M). Kelce used an adapted version to analyze prospective teachers' lesson plans for socially focused modeling tasks.",
+  "evidence_notes": "Evidence in the harvest is qualitative and design-based. The 2013 PD study found the tool helped teachers systematically critique lessons on multiple dimensions and fostered purposeful discussion about improving them. In the PST study, apparent resistance to social justice dimensions reflected challenges with pedagogy more than ideology. No inter-rater reliability studies were found; ratings are often self-ratings.",
+  "access": "Varies/unclear",
+  "access_note": "The tool is published in journal articles; the 2013 article may be behind a paywall.",
+  "considerations": [
+    "Works well as a lesson-plan revision assignment: analyze, rate, revise and justify.",
+    "Expect self-ratings to be inflated on mathematical thinking; pair with peer or instructor ratings.",
+    "Candidates may need extra support on the social justice dimensions, especially mathematizing a context.",
+    "Treat it as a formative tool; there is little reliability evidence for scoring.",
+    "Combine with the Task Analysis Guide or the 5 Practices to keep cognitive demand and discourse in view."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W2066391064",
+      "why": "Introduces the CRMT lesson analysis tool and studies its use in a three-year PD initiative."
+    },
+    {
+      "openalex": "https://openalex.org/W1547613820",
+      "why": "PSTs used the rubric to analyze their own lessons in a methods course."
+    },
+    {
+      "openalex": "https://openalex.org/W4220660262",
+      "why": "Secondary PSTs designed social justice lessons with the tool; modified version CRMT-M."
+    },
+    {
+      "openalex": "https://openalex.org/W7221288313",
+      "why": "Adapted CRMT-TM used to analyze prospective teachers' lesson plans for modeling tasks."
+    },
+    {
+      "openalex": "https://openalex.org/W4406363571",
+      "why": "Related culturally responsive mathematical modeling work with primary teachers."
+    }
+  ],
+  "pst_papers": [
+    {
+      "openalex": "https://openalex.org/W1547613820",
+      "why": "40 K-8 PSTs self-rated and reflected on their own lessons with the tool."
+    },
+    {
+      "openalex": "https://openalex.org/W4220660262",
+      "why": "10 middle and high school PSTs designed social justice lessons using the tool."
+    },
+    {
+      "openalex": "https://openalex.org/W7221288313",
+      "why": "19 prospective mathematics teachers' lesson plans analyzed with an adapted version."
+    }
+  ],
+  "related": [
+    "lessonplan",
+    "equip",
+    "taskanalysis",
+    "nctm"
+  ],
+  "verify": [
+    "The tool has more specific rubric dimensions than the four broad areas listed (for example, cognitive demand, discourse, power and participation); confirm the names and the rating scale from the 2013 article.",
+    "Turner et al. (2026) on culturally responsive modeling practices was harvested without an abstract and is not cited; check whether it uses the tool with PSTs.",
+    "Category: 'Planning & task tool' may fit as well as 'Practical measure / formative tool'."
+  ]
+}

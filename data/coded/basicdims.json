@@ -1,0 +1,66 @@
+{
+  "id": "basicdims",
+  "name": "Three basic dimensions of teaching quality",
+  "short": "Three Basic Dimensions",
+  "kind": "framework",
+  "category": "Practice framework",
+  "subject": "Content-general",
+  "grades": "K–12",
+  "developer": "German-language teaching-quality research tradition (Klieme and colleagues), reviewed by Praetorius, Klieme and colleagues",
+  "summary": "The Three Basic Dimensions framework describes teaching quality through three generic dimensions: classroom management, student support and cognitive activation. It comes from German-language research on teaching effectiveness. It underlies many observation instruments and student surveys, including national extensions of TIMSS. Mathematics educators have argued that it needs subject-specific additions to capture the quality of mathematics teaching.",
+  "dimensions": [
+    "Classroom management",
+    "Student support (supportive climate)",
+    "Cognitive activation"
+  ],
+  "format": "This is a framework rather than a single instrument. Researchers measure it through high-inference ratings of video-recorded lessons, student ratings (for example, the TIMSS 2015 and 2019 national extensions) and teacher self-reports. Item sets and scales differ from study to study.",
+  "practice_domains": [
+    "Classroom environment & management",
+    "Relational & emotional support",
+    "Task selection & cognitive demand",
+    "Student sense-making & agency"
+  ],
+  "tq_layer": [
+    "Enacted instructional practice",
+    "Classroom interactions & climate",
+    "Student experience"
+  ],
+  "pbte_uses": [
+    "Decomposition (naming components of practice)",
+    "Field observation (practicum/student teaching)",
+    "Feedback & coaching",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Used or adapted with PSTs",
+  "preservice_notes": "In one study, 130 student teachers' lesson plans were coded for how planned technology use aligned with the three dimensions. Higher-level technology integration went with student support more than the other dimensions (W7125821364). Prospective PE teachers' beliefs were examined through the three dimensions, and cognitive activation was the one they most neglected in favor of transmissive teaching (W4392719401). A German state program for classroom observation and feedback was designed around teaching quality (W4312535175), but its abstract is not available.",
+  "evidence_notes": "Praetorius and colleagues reviewed the framework's theory and evidence (W2788963943). A systematic review of mathematics studies found broad agreement on the three dimensions but inconsistent operationalization. It also found that many measures did not distinguish teacher-orchestrated opportunities from students' uptake of them (W4307374503). In student ratings, classroom management is the most comparable dimension across grades and subjects and the most consistently linked to achievement, while cognitive activation is the least stable (W4377861844, W3205072674). TIMSS-based analyses raised questions about how well the dimensions can be told apart across countries (W2921538828).",
+  "access": "Open",
+  "access_note": "The framework is described in open research literature; specific rating scales vary by study.",
+  "considerations": [
+    "It offers a compact vocabulary that candidates can learn quickly and that maps onto many observation tools (CLASS, ICALT, TEDS-Instruct).",
+    "Cognitive activation is the hardest dimension to observe and to rate consistently, and it is the one candidates tend to neglect (W4392719401, W4377861844). Give it extra attention in methods courses.",
+    "The generic dimensions say little about mathematical quality. Mathematics-education researchers add subject-specific dimensions for that reason (W2786172882).",
+    "Ratings vary between lessons as well as between teachers, so base judgments on several lessons (W2984168686)."
+  ],
+  "key_papers": [
+    {"openalex": "https://openalex.org/W2788963943", "why": "Review of the German Three Basic Dimensions framework"},
+    {"openalex": "https://openalex.org/W4307374503", "why": "Systematic review of how the dimensions are conceptualized and measured in mathematics"},
+    {"openalex": "https://openalex.org/W1973109793", "why": "Student ratings of the dimensions in primary school and prediction of outcomes"},
+    {"openalex": "https://openalex.org/W2093040787", "why": "Quality of geometry instruction and student understanding (Pythagorean Theorem)"},
+    {"openalex": "https://openalex.org/W2786172882", "why": "Subject-specific characteristics of instructional quality in mathematics"},
+    {"openalex": "https://openalex.org/W2984168686", "why": "Variability and generalizability of mathematics lesson ratings within and between lessons"},
+    {"openalex": "https://openalex.org/W4377861844", "why": "Validity of student ratings: factor structure, comparability and achievement"},
+    {"openalex": "https://openalex.org/W2921538828", "why": "TIMSS 2015 analyses of instructional quality, achievement and equity across countries"}
+  ],
+  "pst_papers": [
+    {"openalex": "https://openalex.org/W7125821364", "why": "Student teachers' lesson plans coded for the three dimensions"},
+    {"openalex": "https://openalex.org/W4392719401", "why": "Prospective PE teachers' beliefs examined through the three dimensions"},
+    {"openalex": "https://openalex.org/W4312535175", "why": "Observation-and-feedback program on teaching quality (abstract not available)"}
+  ],
+  "related": ["tedsinstruct", "icalt", "class", "tripod"],
+  "verify": [
+    "Origin of the framework (commonly traced to the TIMSS video study analyses by Klieme and colleagues).",
+    "Whether W4312535175 involves pre-service teachers; its abstract is missing.",
+    "Several key papers (W2788963943, W1973109793, W2093040787, W2786172882, W2984168686) have no abstract in the harvest; their 'why' notes rely on titles."
+  ]
+}

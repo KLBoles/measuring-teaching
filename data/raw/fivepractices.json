@@ -1,0 +1,581 @@
+{
+ "id": "fivepractices",
+ "name": "5 Practices for Orchestrating Productive Mathematics Discussions",
+ "query": "\"five practices\" AND (discussion OR orchestrating) AND mathematics OR \"5 practices\" AND orchestrating",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 47,
+  "preservice": 7,
+  "preservice_math": 7
+ },
+ "by_year": {
+  "2019": 8,
+  "2015": 5,
+  "2020": 5,
+  "2022": 5,
+  "2023": 5,
+  "2026": 3,
+  "2013": 2,
+  "2016": 2,
+  "2018": 2,
+  "2021": 2,
+  "2024": 2,
+  "2025": 2,
+  "2008": 1,
+  "2010": 1,
+  "2011": 1,
+  "2017": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W1983811012",
+   "doi": "https://doi.org/10.1080/10986060802229675",
+   "title": "Orchestrating Productive Mathematical Discussions: Five Practices for Helping Teachers Move Beyond Show and Tell",
+   "year": 2008,
+   "cited_by": 2169,
+   "authors": [
+    "Mary Kay Stein",
+    "Randi A. Engle",
+    "Margaret Schwan Smith",
+    "Elizabeth K. Hughes"
+   ],
+   "venue": "Mathematical Thinking and Learning",
+   "type": "article",
+   "abstract": "Teachers who attempt to use inquiry-based, student-centered instructional tasks face challenges that go beyond identifying well-designed tasks and setting them up appropriately in the classroom. Because solution paths are usually not specified for these kinds of tasks, students tend to approach them in unique and sometimes unanticipated ways. Teachers must not only strive to understand how students are making sense of the task but also begin to align students' disparate ideas and approaches with canonical understandings about the nature of mathematics. Research suggests that this is difficult for most teachers (Ball, 1993 Ball, D. L. 1993. With an eye on the mathematical horizon: Dilemmas of teaching elementary school mathematics. Elementary School Journal, 94(4): 373–397. [Google Scholar], 2001 Ball, D. L. 2001. “Teaching, with respect to mathematics and students”. In Beyond classical pedagogy: Teaching elementary school mathematics, Edited by: Wood, T., Nelson, B. S. and Warfield, J. 11–22. Mahwah, NJ: Erlbaum. [Google Scholar]; Leinhardt & Steele, 2005 Leinhardt, G. and Steele, M. D. 2005. Seeing the complexity of standing to the side: Instructional dialogues. Cognition and Instruction, 23(1): 87–163. [Taylor & Francis Online], [Web of Science ®] , [Google Scholar]; Schoenfeld, 1998 Schoenfeld, A. S. 1998. Toward a theory of teaching-in-context. Issues in Education, 4(1): 1–95. [Crossref] , [Google Scholar]; Sherin, 2002 Sherin, M. G. 2002. When teaching becomes learning. Cognition and Instruction, 20(2): 119–150. [Taylor & Francis Online], [Web of Science ®] , [Google Scholar]). In this article, we present a pedagogical model that specifies five key practices teachers can learn to use student responses to such tasks more effectively in discussions: anticipating, monitoring, selecting, sequencing, and making connections between student responses. We first define each practice, showing how a typical discussion based on a cognitively challenging task could be improved through their use. We then explain how the five practices embody current theory about how to support students' productive disciplinary engagement. Finally, we close by discussing how these practices can make discussion-based pedagogy manageable for more teachers.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6a5fe981bdfbe330c0a11ba5b5bb268d446536ee",
+   "tldr": null,
+   "influential": 124,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W593054344",
+   "doi": null,
+   "title": "5 Practices for Orchestrating Productive Mathematics Discussions",
+   "year": 2011,
+   "cited_by": 938,
+   "authors": [
+    "Margaret Schwan Smith",
+    "Mary Kay Stein"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "book",
+   "abstract": "Learn the 5 practices for facilitating effective inquiry-oriented classrooms: (1) Anticipating what students will do--what strategies they will use--in solving a problem; (2) Monitoring their work as they approach the problem in class; (3) Selecting students whose strategies are worth discussing in class; (4) Sequencing those students' presentations to maximize their potential to increase students' learning; and (5) Connecting the strategies and ideas in a way that helps students understand the mathematics learned. This book presents and discusses an framework for orchestrating mathematically productive discussions that are rooted in student thinking. The 5 Practices framework identifies a set of instructional practices that will help teachers achieve high-demand learning objectives by using student work as the launching point for discussions in which important mathematical ideas are brought to the surface, contradictions are exposed, and understandings are developed or consolidated. By giving teachers a road map of things that they can do in advance and during whole-class discussions, these practices have the potential for helping teachers to more effectively orchestrate discussions that are responsive to both students and the discipline. Includes a Professional Development Guide.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2205743489",
+   "doi": null,
+   "title": "Orchestrating mathematical whole-class discussions in the problem-solving classroom : Theorizing challenges and support for teachers",
+   "year": 2015,
+   "cited_by": 86,
+   "authors": [
+    "Maria Larsson"
+   ],
+   "venue": "DiVA (Mälardalen University College)",
+   "type": "dissertation",
+   "abstract": "Promising teaching approaches for developing students’ mathematical competencies include the approach of teaching mathematics through problem solving. Orchestrating a whole-class discussion of students’ ideas is an important aspect of teaching through problem solving. There is a wide consensus within the field that it is very challenging for the teacher to conduct class discussions that both build on student ideas and highlight key mathematical ideas and relationships. Further, fostering argumentation in the class, which is important for students’ participation, is also a grand challenge. Teachers need support in these challenges. The aim of the thesis is to characterize challenges and support for mathematics teachers in orchestrating productive problem-solving whole-class discussions that focus on both mathematical connection-making and argumentation. In particular, it is investigated how Stein et al.’s (2008) model with five practices – anticipating, monitoring, selecting, sequencing and connecting student solutions – can support teachers to handle the challenges and what constitutes the limitations of the research-based and widely-used model. This thesis builds on six papers. The papers are based on three intervention studies and on one study of a mathematics teacher proficient in conducting problem-solving class discussions. Video recordings of observed whole-class discussions as well as audio-recorded teacher interviews and teacher meetings constitute the data that are analyzed. It is concluded in the thesis that the five practices model supports teachers’ preparation before the lesson by the practice of anticipating. However, making detailed anticipations, which is shown to be both challenging and important to foster argumentation in the class, is not explicitly supported by the model. Further, the practice of monitoring supports teachers in using the variety of student solutions to highlight key mathematical ideas and connections. Challenging aspects not supported by the monitoring practice are, however, how to interact with students during their exploration to actually get a variety of different solutions as a basis for argumentation. The challenge of selecting and sequencing student solutions is supported for the purpose of connection-making, but not for the purpose of argumentation. Making mathematical connections can be facilitated by the last practice of connecting, with the help of the previous practices. However, support for distinguishing be",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2025182842",
+   "doi": "https://doi.org/10.1007/s10857-013-9261-4",
+   "title": "Using representations, decomposition, and approximations of practices to support prospective elementary mathematics teachers’ practice of organizing discussions",
+   "year": 2013,
+   "cited_by": 82,
+   "authors": [
+    "Andrew M. Tyminski",
+    "Vecihi Serbay Zambak",
+    "Corey Drake",
+    "Tonia J. Land"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2039b9518cae9c1c25cbd04fd7cb32cb5312d95c",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2289695072",
+   "doi": "https://doi.org/10.1007/s11858-016-0768-x",
+   "title": "Improving mathematics instruction and supporting teacher learning in Korea through lesson study using five practices",
+   "year": 2016,
+   "cited_by": 71,
+   "authors": [
+    "Pang Jeongsuk"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7d3bb17ee76939d926b0830e395e8700249bf5ed",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2891559378",
+   "doi": "https://doi.org/10.1007/s10649-018-9849-9",
+   "title": "From ritual to explorative participation in discourse-rich instructional practices: a case study of teacher learning through professional development",
+   "year": 2018,
+   "cited_by": 65,
+   "authors": [
+    "Einat Heyd‐Metzuyanim",
+    "Margaret Schwan Smith",
+    "Victoria Bill",
+    "Lauren Β. Resnick"
+   ],
+   "venue": "Educational Studies in Mathematics",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bdf40526018d67adeffea54b701de0938a59ae0b",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4239178139",
+   "doi": "https://doi.org/10.2505/9780873537452",
+   "title": "5 Practices for Orchestrating Task-Based Discussions in Science",
+   "year": 2013,
+   "cited_by": 46,
+   "authors": [
+    "Jennifer L. Cartier",
+    "Margaret Schwan Smith",
+    "Mary Kay Stein",
+    "Danielle K. Ross"
+   ],
+   "venue": "National Science Teachers Association eBooks",
+   "type": "book",
+   "abstract": "",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2973430696",
+   "doi": null,
+   "title": "The 5 Practices in Practice: Successfully Orchestrating Mathematical Discussion in Your Middle School Classroom",
+   "year": 2019,
+   "cited_by": 34,
+   "authors": [
+    "Margaret Schwan Smith",
+    "Miriam Gamoran Sherin"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "book",
+   "abstract": "Take a deeper dive into understanding the five practices-anticipating, monitoring, selecting, sequencing, and connecting-for facilitating productive mathematical conversations in your middle school classrooms and learn to apply them with confidence. This follow-up to the modern classic, \"The 5 Practices in Practice: Successfully Orchestrating Mathematics Discussions in Your Middle School Classroom,\" shows the five practices \"in action\" in middle school classrooms and empowers teachers to be prepared for and overcome the challenges common to orchestrating math discussions. Authored by Margaret (Peg) Smith and Miriam Gamoran Sherin, with a foreword by Dan Meyer, the chapters unpack the five practices and guide teachers to a deeper understanding of how to use each practice effectively in an inquiry-oriented classroom. This book will help you launch meaningful mathematical discussion through: (1) Key questions to set learning goals, identify high-level tasks, anticipate student responses, and develop targeted assessing and advancing questions that jumpstart productive discussion--\"before\" class begins; (2) Video excerpts from real middle school classrooms that vividly illustrate the five practices in action and include built-in opportunities for you to consider effective ways to monitor students' ideas, and successful approaches for selecting, sequencing, and connecting students' ideas \"during\" instruction; (3) \"Pause and Consider\" prompts that help you reflect on an issue--and, in some cases, draw on your own classroom experience--prior to reading more about it; and (4) \"Linking to Your Own Instruction\" sections help you implement the five practices with confidence in your own instruction. The book, co-published with Corwin, and companion website provide an array of resources including planning templates, sample lesson plans and completed monitoring tools, and mathematical tasks. Enhance your fluency in the five practices to bring powerful discussions of mathematical concepts to life in your classroom.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4226016796",
+   "doi": "https://doi.org/10.1007/s10857-022-09536-5",
+   "title": "A framework for selecting strategies for whole-class discussions",
+   "year": 2022,
+   "cited_by": 21,
+   "authors": [
+    "Amy Dunning"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2b1f355b5e5653e9db96014a8b725f3dac2384d9",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3071290030",
+   "doi": "https://doi.org/10.1007/s10649-020-09967-y",
+   "title": "Adapting a professional development program for cognitively demanding instruction across shifting contexts",
+   "year": 2020,
+   "cited_by": 18,
+   "authors": [
+    "Einat Heyd‐Metzuyanim",
+    "Talli Nachlieli",
+    "Merav Weingarden",
+    "Rinat Baor"
+   ],
+   "venue": "Educational Studies in Mathematics",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/249afce1f0ae06d901148203ab066167aef5a3f1",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W174977510",
+   "doi": "https://doi.org/10.1007/978-90-481-3990-3_12",
+   "title": "Interactions Between Teaching and Research: Developing Pedagogical Content Knowledge for Real Analysis",
+   "year": 2010,
+   "cited_by": 11,
+   "authors": [
+    "Lara Alcock"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2dc03c2e8a89e676d1b51d4a2eebf4220f06c506",
+   "tldr": "This chapter describes five practices that I use in teaching undergraduate mathematics: regular testing on definitions, tasks that involve extending example spaces, task that involve constructing and understanding diagrams, use of resources for improving proof comprehension and tasks that involved mapping the structure of a whole course.",
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3011737708",
+   "doi": "https://doi.org/10.7916/jmetc.v10i2.4191",
+   "title": "After Presenting Multiple Solution Strategies, What’s Next? Examining the Mathematical Connections Made by Preservice Teachers",
+   "year": 2019,
+   "cited_by": 9,
+   "authors": [
+    "Indira Gil",
+    "Laura Zamudio-Orozco",
+    "Barbara King"
+   ],
+   "venue": "Journal of Mathematics Education at Teachers College",
+   "type": "article",
+   "abstract": "When teaching through problem solving, effective mathematics teachers need to lead discussions that assist students in making connections between different solution strategies. However, while teaching a methods course for preservice teachers (PSTs), we noticed that after solving a problem and presenting various solution strategies, many PSTs seemed lost on how to proceed with the mathematics lesson. To address this issue, we designed an action research study where we implemented Smith and Stein’s (2011) five practices for orchestrating productive classroom discussions, and focused our attention on the fifth practice, making connections. Specifically, we designed an instructional intervention to examine the type of connections made by PSTs and how these connections changed as the course progressed to aid PSTs’ connection making skills. We identified three types of connections made by PSTs: superficial knowledge connections, procedural knowledge connections, and conceptual knowledge connections. Additionally, we observed a decrease in the amount of superficial knowledge connections and an increase in the amounts of procedural knowledge connections and conceptual knowledge connections made by PSTs throughout the course.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d5cd03f6c90c2dc9146f2daff01e79154e5574df",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2887248743",
+   "doi": "https://doi.org/10.1080/10511970.2018.1500955",
+   "title": "Five Practices for Supporting Inquiry in Analysis",
+   "year": 2019,
+   "cited_by": 8,
+   "authors": [
+    "Daniel Lee Reinholz"
+   ],
+   "venue": "PRIMUS",
+   "type": "article",
+   "abstract": "This article describes an inquiry-oriented real analysis classroom in which students were guided to discover mathematics for themselves. To support student inquiry, the framework of “five practices” from K-12 education was used. To illustrate this framework, two case examples are given from actual discussions that took place in this classroom. These examples focus on student construction of sequences of functions, both the space-filling Z-order curve and the Cantor staircase function. The article closes with practical guidance for other instructors who would use the five practices in their higher-level mathematics courses.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0cdbb2027d6fe016e9f64ce69483b9e85e1e9a47",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4405171166",
+   "doi": "https://doi.org/10.1007/s10857-024-09669-9",
+   "title": "Prospective and in-service teachers’ use of pedagogical mathematical practices in approximations of teaching practice",
+   "year": 2024,
+   "cited_by": 6,
+   "authors": [
+    "Ashly Jackson",
+    "Kaitlyn Stephens Serbin",
+    "Younggon Bae"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0e8ef3fb2c0d268e4578cabd088e6c128eeaecab",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4323644658",
+   "doi": "https://doi.org/10.4256/ijmtl.v22i2.390",
+   "title": "An Investigation of Pre-service Middle School Mathematics Teachers’ Discussion Skills in the Context of Lesson Study",
+   "year": 2021,
+   "cited_by": 6,
+   "authors": [
+    "Nadide Yılmaz",
+    "I. Elif Yetkin-Ozdemir"
+   ],
+   "venue": "International Journal for Mathematics Teaching and Learning",
+   "type": "article",
+   "abstract": "The purpose of the current study is to investigate how pre-service teachers have used five practices for conducting productive mathematical discussions (anticipating, monitoring, selecting, sequencing, and connecting) in teaching statistics throughout their participation in lesson study. Researchers employed a qualitative research method. The participants of the study were three pre-service teachers as they carried out three lesson studies. In the data analysis, the framework developed by Stein et al. (2008) was used. The results revealed that the pre-service teachers did not include all practices in their lesson plans and implementations at the beginning. As the lesson study progressed, the pre-service teachers attempted to include anticipating, monitoring, selecting, and connecting practices. However, the difficulties in terms of the sequencing practice were seen to be continuing. In light of the obtained findings, it was suggested that lesson study should be integrated into teacher training programs in Turkey.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ab837c480a46e13af3f65951f344d3dbfd7b5520",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://cimt.org.uk/ijmtl/index.php/IJMTL/article/download/390/111"
+  },
+  {
+   "openalex": "https://openalex.org/W2464826719",
+   "doi": null,
+   "title": "Increasing Number Sense through Mathematical Discourse in the Primary Classroom",
+   "year": 2016,
+   "cited_by": 6,
+   "authors": [
+    "Julie Danielowski"
+   ],
+   "venue": "SOPHIA (St. Catherine University)",
+   "type": "article",
+   "abstract": "The purpose of this action research is to explore the ways mathematical discourse effects number sense in the primary classroom. A study was done in a first grade classroom with 18 students to determine if increasing mathematical discourse in the classroom through the use of “Number Talks” by Parrish and “5 Practices for Orchestrating Mathematical Discussions” by Smith and Stein, student number sense will increase. The findings suggest that through effective questioning in whole-group and small-group instruction, open- strategy sharing, and quantitative imagery, students’ number sense will increase. Students in classrooms with rich mathematical discourse will potentially become more comfortable sharing math strategies and will be more confident in their own mathematical abilities. Sources of data collection include a district written and mandated test to measure number-sense in primary students, a student self-assessment, math unit tests, and teacher field notes. The study was conducted over a six-week time period, it may be more successful if done from the beginning of the school year.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W1247540925",
+   "doi": null,
+   "title": "Orchestrating Mathematical Discussions: A Novice Teacher's Implementation of Five Practices to Develop Discourse Orchestration in a Sixth-Grade Classroom",
+   "year": 2015,
+   "cited_by": 6,
+   "authors": [
+    "Jeffrey S. Young"
+   ],
+   "venue": "ScholarsArchive  (Brigham Young University)",
+   "type": "article",
+   "abstract": "This action research study examined my attempts during a six-lesson unit of instruction to implement five practices developed by Stein, Engle, Smith, and Hughes (2008) to assist novice teachers in orchestrating meaningful mathematical discussions, a component of inquiry-based teaching and learning. These practices are anticipating student responses to a mathematical task, monitoring student responses while they engage with the task, planning which of those responses will be shared, planning the sequence of that sharing, and helping students make connections among student responses. Although my initial anticipations of student responses were broad and resulted in unclear expectations during lesson planning, I observed an improvement in my ability to anticipate student responses during the unit. Additionally, I observed a high-level of interaction between my students and me while monitoring their responses but these interactions were generally characterized by low-levels of mathematical thinking. The actual sharing of student responses that I orchestrated during discussions, and the sequencing of that sharing, generally matched my plans although unanticipated responses were also shared. There was a significant amount of student interaction during the discussions characterized by high-levels of thinking, including making connections among student responses. I hypothesize that task quality was a key factor in my ability to implement the five practices and therefore recommend implementing the five practices be accompanied by training in task selection and creation.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2194218220",
+   "doi": null,
+   "title": "Incorporating the practice of arguing in Stein et al.'s model for helping teachers plan and conduct productive whole-class discussions",
+   "year": 2015,
+   "cited_by": 6,
+   "authors": [
+    "Maria Larsson"
+   ],
+   "venue": "DiVA (Mälardalen University College)",
+   "type": "conference-paper",
+   "abstract": "How can pedagogical models support in-service and pre-service teachers in the complexity of orchestrating productive mathematical whole-class discussions? The overarching aim of this paper is to elaborate on a newly developed model to make it an even more useful tool for teachers to manage the challenging task of conducting productive whole-class discussions. Analyses of audio-recorded interviews and video-recorded whole-class discussions with a proficient mathematics teacher result in principles for how student solutions can be sequenced in order to take into account argumentation as well as connection-making in whole-class discussions. The findings suggest broadening the last practice in the five practices model to also incorporate the practice of arguing.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4387365859",
+   "doi": "https://doi.org/10.4324/9781032681962",
+   "title": "Open Middle Math: Problems That Unlock Student Thinking, 6-12",
+   "year": 2019,
+   "cited_by": 5,
+   "authors": [
+    "Robert Kaplinsky"
+   ],
+   "venue": "Routledge eBooks",
+   "type": "book",
+   "abstract": "This book is an amazing resource for teachers who are struggling to help students develop both procedural fluency and conceptual understanding. –Dr. Margaret (Peg) Smith, co-author of 5 Practices for Orchestrating Productive Mathematical Discussions Imagine that you assign a math problem and your students, instead of getting discouraged after not solving it on the first attempt, start working harder--as if on a quest to figure out the answer. What could possibly make this scenario come true? The answer is: Open Middle math problems and the strategies in this book. Inside you'll learn how to: Implement Open Middle math problems that are simultaneously accesible for both students who are struggling and those looking for more challenge. Select and create Open Middle math problems that will help you detect students' misconceptions and strengthen their conceptual understanding. Prepare for and facilitate powerful classroom conversations using Open Middle math problems. Access resources that will help you continue learning beyond this book. With these practical strategies, extensive resources, and Robert's own stories, you will be able to support, challenge, and motiviate your students.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b3a37f710e57ddcede1258cda52ced43d3f90e38",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3146996688",
+   "doi": "https://doi.org/10.5951/mtlt.2020.0184",
+   "title": "Promoting Discourse: Fractions on Number Lines",
+   "year": 2021,
+   "cited_by": 4,
+   "authors": [
+    "Susan Ahrendt",
+    "Debra S. Monson",
+    "Kathleen A. Cramer"
+   ],
+   "venue": "Mathematics Teacher Learning and Teaching PK-12",
+   "type": "article",
+   "abstract": "Examine fourth graders’ thinking about the unit, partitioning, order, and equivalence on the number line and consider ways to orchestrate mathematical discussions through the Five Practices.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2a6e6f4a2e93aeaacb7f4c18abfaa8cbdf6b7e96",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://doi.org/10.5951/mtlt.2020.0184"
+  },
+  {
+   "openalex": "https://openalex.org/W4412662750",
+   "doi": "https://doi.org/10.1080/07370008.2025.2527688",
+   "title": "How Can Ideas Be Connected Afterwards? Decomposing Teachers’ Facilitation Practices for Conceptual Learning in a Case of Formal Volume Calculation",
+   "year": 2025,
+   "cited_by": 3,
+   "authors": [
+    "Claudia Ademmer",
+    "Susanne Prediger"
+   ],
+   "venue": "Cognition and Instruction",
+   "type": "article",
+   "abstract": "Facilitating whole-class discussions based on tasks that support inquiry and provide conceptual learning opportunities has been identified as a central, challenging task of teaching. We drew upon practice-based and interactionist research traditions to decompose how eight experienced Grades 5–7 mathematics teachers facilitated whole-class discussions after their students had determined volumes for rectangular prisms. The discussions highlighted ways that students worked with wooden cubes, imposed multiplicative structures, and developed formal calculations. Qualitative analysis of the video-recorded lessons revealed five practices that the teachers used to facilitate whole-class discussions. Three of the practices supported extensive, explicit connections between higher-order and lower-order knowledge elements related to volumes of rectangular prisms. We characterized such instruction as providing deep conceptual learning opportunities. The remaining two practices jumped quickly to calculations and did not make as many explicit connections to the organization of cubes in rows, columns, and layers. We characterized such instruction as providing shallow learning opportunities. Identifying the five facilitation practices contributes to theorizing about relations between teaching and learning that support conceptual understanding and underscores the importance of examining such relations at a micro-level and in the context of specific mathematical topics. Moreover, the results can inform professional development programs that seek to help teachers to enact productive conceptual learning opportunities during whole-class discussions.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3fdd1436d4649871cd66c56f5c03e3466bded0f4",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/07370008.2025.2527688?needAccess=true"
+  },
+  {
+   "openalex": "https://openalex.org/W4387821081",
+   "doi": "https://doi.org/10.33902/jpsp.202323636",
+   "title": "Improving Turkish beginning mathematics teachers instruction: Using five practices to maintain cognitively demanding tasks",
+   "year": 2023,
+   "cited_by": 3,
+   "authors": [
+    "Osman Bağdat",
+    "Hüseyin Bahadır Yanık"
+   ],
+   "venue": "Journal of Pedagogical Sociology and Psychology",
+   "type": "article",
+   "abstract": "This qualitative case study investigated the improvement of two beginning middle school mathematics teachers' instruction to implement cognitively demanding tasks and to orchestrate productive discussions by using five practices framework. For this purpose, the study was carried out in two phases: pre and during the professional development (PD). Data were collected through classroom observations, student artifacts, interviews, and teachers' planning and monitoring documents. The results displayed that, before the professional development, teachers did not make plans based on student thinking, not provide adequate time for students to explore the tasks, not build an environment based on classroom discussions, and they usually implemented cognitively low-demanding tasks. Along with the professional development, teachers deeply considered on the purpose of cognitively demanding tasks, but didn't reach an expected level on detailed anticipating. They constructed a classroom setting based on students' exploration of tasks and consideration of multiple solutions. They purposefully selected and sequenced different solutions, initiate discussions to connect students' approaches and underlying concepts. However, they didn't reach the expected level of making connections among different solutions. Eventually, they mostly maintained the cognitive demand of high-level tasks in the professional development period.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/579aba2fc34e4ffc6a0134f371f089e89c54941c",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.j-psp.com/download/improving-turkish-beginning-mathematics-teachers-instruction-using-five-practices-to-maintain-13794.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3007374354",
+   "doi": "https://doi.org/10.58088/59be-8x56",
+   "title": "Fostering mathematical modeling through lesson study",
+   "year": 2019,
+   "cited_by": 3,
+   "authors": [
+    "Jenifer Hummer"
+   ],
+   "venue": "Library, Museums and Press - UDSpace (University of Delaware)",
+   "type": "dissertation",
+   "abstract": "The Common Core State Standards for Mathematics (CCSSM) suggested that mathematical modeling, an important mathematical process, be incorporated into school mathematics. However, due to sparse resources for teaching mathematical modeling in the United States (Gould, 2013), it is expected that teachers need support to teach mathematical modeling. Turner et al. (2014) suggested that lesson study can support the implementation of mathematical modeling. Moreover, lesson study has been found to influence improvements in teachers’ content knowledge, pedagogical knowledge, beliefs, and attention to student thinking (Lewis, Perry, & Hurd, 2009). ☐ To address this issue, qualitative methods were employed to investigate how lesson study on mathematical modeling that made use of the “Five Practices” for orchestrating mathematical discussions (Stein, Engle, Smith, & Hughes, 2008) supported three secondary teachers’ efforts to teach mathematical modeling. Additionally, the teacher participants were interviewed before and after the lesson study about their conceptions of teaching mathematical modeling. ☐ The findings reveal how the teachers: anticipated valid and emerging student responses for a modeling task, used the five practices to ask questions and provide guidance to advance student thinking, and focused on student thinking to refine lesson plans. Also, the interview data provided evidence of ways in which the teachers’ conceptions of teaching mathematical modeling evolved with respect to their views on mathematical modeling tasks and the benefits and challenges of teaching mathematical modeling. These findings indicate that lesson study can support the teaching of mathematical modeling.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4391334453",
+   "doi": null,
+   "title": "Role and actions of a facilitator leading collective discussions in mathematics teacher education",
+   "year": 2023,
+   "cited_by": 2,
+   "authors": [
+    "Miriam Criez Nobrega Ferreira",
+    "Alessandro Jacques Ribeiro",
+    "João Pedro da Ponte"
+   ],
+   "venue": "HAL",
+   "type": "conference-paper",
+   "abstract": "This study seeks to investigate how the practices and actions of a facilitator, leading collective discussions in a teacher education process, contribute for the creation of professional learning opportunities regarding the mathematical knowledge of elementary school teachers concerning the work with algebraic thinking. The methodology is qualitative and interpretative and the data were collected from videos of the collective discussions. Data analysis allowed to verify that the leading collective discussions, through the coordination of the five practices taken on by the facilitator, may contribute to create professional learning opportunities for teachers participating in the teacher education process, besides highlighting the practice of challenging teachers through questions.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3197619286",
+   "doi": null,
+   "title": "Exploring the practices of selecting and sequencing strategies for whole-class discussions",
+   "year": 2020,
+   "cited_by": 2,
+   "authors": [
+    "Amy Hewitt"
+   ],
+   "venue": "NC Digital Online Collection of Knowledge and Scholarship (The University of North Carolina at Greensboro)",
+   "type": "article",
+   "abstract": "This study focused on the practices of selecting and sequencing student strategies for whole-class discussions with teachers working toward a vision of teaching that is responsive to students’ mathematical thinking. In responsive teaching, students’ thinking about mathematical ideas is central, and instruction is shifted from how teachers think about mathematics to students’ thinking about mathematics. Whole-class discussions are the time in many lessons when teachers are explicitly focused on eliciting and building on students’ thinking. In these discussions, teachers typically showcase one or more student strategies and then facilitate a conversation that explores the mathematics in individual strategies or across strategies. Thus, purposefully selecting and sequencing the strategies to be used in whole-class discussions is important because the strategies provide the foundation for the discussions and what students have the opportunity to learn. Selecting and sequencing strategies are two of the five practices identified in Smith and Stein’s (2018) seminal work on orchestrating productive whole-class discussions, but I argue that these two practices have been underappreciated and under-researched, and implementation remains challenging for many teachers. Existing research identifies lists of general criteria for selecting and sequencing, but these criteria often lack specificity and a coherent structure thereby restricting their usefulness for teachers. My dissertation builds on this limited research by investigating the decision making of two groups of teachers engaged in the practices of selecting and sequencing. Specifically, I explored the decision making of three teachers who had demonstrated expertise in responsive teaching as they selected and sequenced strategies in their classrooms. I also explored the decision making of 30 teachers with varying levels of expertise in responsive teaching as they selected and sequenced strategies during professional development activities. Findings led to the creation of a three-level framework which showcases teachers’ criteria for selecting strategies for whole-class discussions. The levels progressively include more specificity, starting with the main criteria that apply to all mathematical content and ending with detailed criteria linked to specific mathematical content, which in this case is fractions. The framework for selecting strategies for whole-class discussions provides benefits to both researchers a",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W7138135578",
+   "doi": "https://doi.org/10.69670/mje.3.1.10",
+   "title": "Incorporating a Three-Stage Teaching Rehearsal Arc in an Elementary Math Methods Course",
+   "year": 2026,
+   "cited_by": 1,
+   "authors": [
+    "Paula M. Jakopovic"
+   ],
+   "venue": "Midwest Journal of Education",
+   "type": "article",
+   "abstract": "Many teacher preparation programs lack content-specific practica, leaving elementary preservice teachers (PSTs) with limited opportunities to rehearse mathematics instruction before student teaching. This article explores how number talks and microteaches can function as intentionally sequenced approximations of practice within an elementary mathematics methods course to address this gap. Using a practice-based teacher education (PBTE) framework, the course engaged PSTs in a three-stage rehearsal arc that leveraged cycles of representation, decomposition, and approximation, beginning with low-risk number talks and progressing to collaboratively planned and individually enacted microteaches. These structures provided scaffolded, repeatable opportunities for PSTs to gradually learn to enact high-leverage practices such as eliciting student thinking, orchestrating discussion with the five practices, and integrating talk moves. The discussion highlights the design contribution of the three-stage arc and offers practical guidance for implementation. Implications suggest that embedding intentionally sequenced teaching rehearsals can strengthen PSTs’ capacity to engage in ambitious, equity-focused teaching practice before entering the classroom.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c2522c6fe6458332934b5c9e86766e407053fca9",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://mje.williamwoods.edu/wp-content/uploads/2026/03/doc-mje-3-1-10.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4226217836",
+   "doi": "https://doi.org/10.4018/978-1-7998-9422-3.ch007",
+   "title": "Supporting Preservice Elementary Teachers in Planning for Mathematical Discussions",
+   "year": 2022,
+   "cited_by": 1,
+   "authors": [
+    "Kathryn Mary Rupe",
+    "Rebecca S. Borowski"
+   ],
+   "venue": "Advances in educational technologies and instructional design book series",
+   "type": "book-chapter",
+   "abstract": "One goal for teacher preparation programs is to develop preservice teachers' ability to plan student-centered lessons that include meaningful mathematical discourse. The five practices for orchestrating productive mathematical discussions provides one framework for planning this critical component of mathematics instruction. This chapter discusses several strategies the authors implemented in undergraduate mathematics education courses. Mathematics teacher educators can use these strategies to support preservice teachers as they develop their understanding of mathematical discussions and their mathematical knowledge for teaching. The culminating activity, a three-part lesson planning sequence, prompts preservice teachers to apply knowledge of the five practices to plan responsive lessons in which student thinking is centered.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2942813433",
+   "doi": null,
+   "title": "Learning student-teachers to orchestrate a classroom discussion for reasoning",
+   "year": 2018,
+   "cited_by": 0,
+   "authors": [
+    "Sónia Palha",
+    "Daan van Smaalen"
+   ],
+   "venue": null,
+   "type": "article",
+   "abstract": "Conducting a classroom dialogue for reasoning can be very challenging for teachers and, in particular for students-teachers. Research on classroom discussions provides examples of models that can be used to help teachers organize, analyse and conduct classroom discussions. One of these models is the five-practices framework (Stein, Engle, Smith, & Hughes, 2008). In this study we investigate how this framework has been applied in one course of mathematics' pedagogies for in-service student-teachers at the applied university of Amsterdam to support mathematics student-teachers in conducting classroom dialogue based on students reasoning. The study was conducted in the academic year 2017-18 and involved 15 in-service student-teachers and their teachers. The data concerns students written rapports to an individual assignment in which they were requested to use the five-practices in an hypothetical classroom discussion. The preliminary results confirm that the model can be useful for students-teachers to prepare themselves beforehand and to think about creating opportunities for dialogue to occur in the classroom. But, the practice of making connections during the classroom discussion remains misunderstood or superficially performed by the students teachers. These results suggest the need of a more fine grained description of the practice of connecting as ways to involve students-teachers in it.",
+   "groups": [
+    "top_preservice"
+   ]
+  }
+ ]
+}

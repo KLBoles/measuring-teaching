@@ -1,0 +1,1065 @@
+{
+ "id": "hlp",
+ "name": "High-Leverage Practices (TeachingWorks)",
+ "query": "\"high-leverage practices\" OR \"high leverage practices\"",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 439,
+  "preservice": 150,
+  "preservice_math": 24
+ },
+ "by_year": {
+  "2026": 76,
+  "2022": 48,
+  "2025": 44,
+  "2021": 43,
+  "2023": 37,
+  "2020": 35,
+  "2024": 35,
+  "2017": 25,
+  "2018": 25,
+  "2019": 22,
+  "2016": 16,
+  "2015": 8,
+  "2012": 6,
+  "2014": 6,
+  "2013": 4,
+  "2010": 3,
+  "2009": 2,
+  "2011": 2,
+  "2004": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W2047239696",
+   "doi": "https://doi.org/10.1002/sce.21027",
+   "title": "Proposing a core set of instructional practices and tools for teachers of science",
+   "year": 2012,
+   "cited_by": 754,
+   "authors": [
+    "Mark Windschitl",
+    "Jessica J. Thompson",
+    "Melissa Braaten",
+    "David Stroupe"
+   ],
+   "venue": "Science Education",
+   "type": "article",
+   "abstract": "Recent calls for teacher preparation to become more grounded in practice prompt the questions: Which practices? and perhaps more fundamentally, what counts as a model of instruction worth learning for a new professional—i.e., the beginner's repertoire? In this report, we argue the following: If a defined set of subject‐specific high‐leverage practices could be articulated and taught during teacher preparation and induction, the broader teacher education community could collectively refine these practices as well as the tools and other resources that support their appropriation by novices across various learning‐to‐teach contexts. To anchor our conversation about these issues, we describe the evolution, in design, and enactment, of a “candidate core” and a suite of tools that supported the approximation of equitable and rigorous pedagogy for several groups of beginning science teachers. Their struggles and successes in taking up ambitious practice informed not only our designs for a beginner's repertoire but also a system of tools and socioprofessional routines that could foster such teaching over time. © 2012 Wiley Periodicals, Inc. Sci Ed 96: 878–903, 2012",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/29dd7dd6243cfbdc68a32d94f1abad0e01a26cf9",
+   "tldr": null,
+   "influential": 49,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2081824497",
+   "doi": "https://doi.org/10.1177/0022487114533800",
+   "title": "Understanding “Core Practices” and “Practice-Based” Teacher Education: Learning From the Past",
+   "year": 2014,
+   "cited_by": 730,
+   "authors": [
+    "Francesca M. Forzani"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "In recent years, a small but growing strand of research has investigated ways of focusing teachers’ professional education on “core” or “high leverage” practices of teaching. These efforts are easily conflated with other initiatives to develop “practice-focused” teacher education, raising questions about what these terms even mean. This article investigates what can be learned by comparing and contrasting teacher education focused on core practices with other approaches that might also be called “practice-based,” including those dating back to the 19th century. It focuses on three important periods in the history of teacher education: the heyday of the normal schools in the late 1800s, the period of scientific efficiency in the 1920s and 1930s, and the era of competency-based teacher education in the 1960s and 1970s.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/69935233a4d9668e22d4cecb4ab9e60c2a505a53",
+   "tldr": null,
+   "influential": 48,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3173859882",
+   "doi": null,
+   "title": "High-Leverage Practices in Special Education",
+   "year": 2017,
+   "cited_by": 576,
+   "authors": [
+    "James McLeskey",
+    "Mary‐Dean Barringer",
+    "Bonnie S. Billingsley",
+    "Mary T. Brownell",
+    "Dia Jackson",
+    "Michael Kennedy",
+    "Tim Lewis",
+    "Larry Maheady",
+    "Jackie Rodriguez",
+    "Mary Catherine Scheeler",
+    "Judy Winn",
+    "Deborah Ziegler"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "report",
+   "abstract": "The primary purpose of this publication is to provide those involved in special education teacher preparation and professional development with a set of high-leverage practices (HLPs) that were identified through consensus among special educators. These HLPs may be used to design a cohesive set of practice based opportunities to support teacher candidates and practicing teachers in learning to put this know-how to use on behalf of the complex learners they teach. The document begins by providing the Council for Exceptional Children's (CEC's) HLPs across four intertwined components of special education teacher practice--collaboration, assessment, social/emotional/behavioral practices, and instruction. The 22 HLPs are intended to address the most critical practices that every K-12 special education teacher should master. The research syntheses that follow the HLPs delve more deeply into the rationale and evidence base for each. The appendices provide references for teacher educators, administrators, and teachers alike, with a glossary of terms and additional resources for each of the HLP components.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2780948593",
+   "doi": "https://doi.org/10.1002/sce.21325",
+   "title": "Characterizing elementary teachers’ enactment of high‐leverage practices through engineering design‐based science instruction",
+   "year": 2017,
+   "cited_by": 132,
+   "authors": [
+    "Brenda Capobianco",
+    "Jacqueline DeLisi",
+    "Jeffrey Radloff"
+   ],
+   "venue": "Science Education",
+   "type": "article",
+   "abstract": "In an effort to document teachers’ enactments of new reform in science teaching, valid and scalable measures of science teaching using engineering design are needed. This study describes the development and testing of an approach for documenting and characterizing elementary science teachers’ multiday enactments of engineering design‐based science teaching. Using the tenets of ambitious teaching, we explore how Grade 4 teachers utilized elements of high‐leverage practices in an effort to teach science using engineering design. Data included 33 hours of classroom observations, semistructured interviews, and teacher reflections. Using lesson event, classroom organization, and instructional codes analogous to the literature on the engineering design process, we generated and analyzed classroom event maps, noting trends across multiple and individual teacher classrooms. Results indicated percentages of time spent on different phases within the design process among multiple classrooms as well as consistency across individual cases that demonstrate teachers’ capacity to enact ambitious teaching practices through engineering design‐based science instruction. Implications suggest that our approach provides a useful method to not only document and characterize engineering design‐based science teaching practices but also reveals complexities of leveraging student thinking through ambitious engineering teaching practices.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a0ffbe5665ad4fab4f8bda4c19170c0525b9ce94",
+   "tldr": null,
+   "influential": 11,
+   "oa_pdf": "https://docs.lib.purdue.edu/context/celpubs/article/1022/viewcontent/capobianco05Acc.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2025021257",
+   "doi": "https://doi.org/10.1007/s11165-015-9461-2",
+   "title": "Eliciting, Identifying, Interpreting, and Responding to Students’ Ideas: Teacher Candidates’ Growth in Formative Assessment Practices",
+   "year": 2015,
+   "cited_by": 129,
+   "authors": [
+    "Amelia Wenk Gotwals",
+    "Daniel J. Birmingham"
+   ],
+   "venue": "Research in Science Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7bf4e40520cf042b195544ef58bc369ed81e293f",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2982134762",
+   "doi": "https://doi.org/10.1177/0741932518824990",
+   "title": "A Continuum of Pedagogies for Preparing Teachers to Use High-Leverage Practices",
+   "year": 2019,
+   "cited_by": 126,
+   "authors": [
+    "Mary T. Brownell",
+    "Amber Elizabeth Benedict",
+    "Melinda Marie Leko",
+    "David J. Peyton",
+    "Daisy J. Pua",
+    "Catherine Richards‐Tutor"
+   ],
+   "venue": "Remedial and Special Education",
+   "type": "article",
+   "abstract": "This article provides a framework and description of pedagogies that may be used in teacher preparation across a range of settings from college classrooms to P-12 settings to support teacher candidates as they learn to use high-leverage practices (HLPs). These “pedagogies of enactment” must include a continuum of opportunities to use teaching practices in increasingly authentic settings, ranging from video analysis, case studies, rehearsal, and virtual simulations to use of practices with coaching support in a classroom (e.g., lesson study, structured tutoring, and aligned field experiences). In this article, we use research on the development of professional expertise and from cognitive science to identify pedagogies from the teacher education research base that have promise for promoting candidates’ learning and describe how these pedagogies might be scaffolded over the duration of a teacher education program to promote learning.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/535f8fd01836e092058ac82fdd0f0e9a2ae98897",
+   "tldr": null,
+   "influential": 13,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2008590304",
+   "doi": "https://doi.org/10.1037/a0015288",
+   "title": "Leading the healthy workforce: The integral role of employee involvement.",
+   "year": 2009,
+   "cited_by": 113,
+   "authors": [
+    "Matthew J. Grawitch",
+    "Gerald E. Ledford",
+    "David W. Ballard",
+    "Larissa K. Barber"
+   ],
+   "venue": "Consulting psychology journal",
+   "type": "article",
+   "abstract": "Managers and organizational leaders are continuously looking for ways to position their organizations for success. A recent trend among practitioners has focused on creating a healthy workplace, resulting in numerous contrasting prescriptive approaches toward achieving organizational health. Rather than advocating a particular approach to a healthy workplace, this article focuses on the need for practitioners to design healthy workplace programs, policies, and practices that fit the specific context of an organization. To do this, the authors propose that employee involvement, though seldom emphasized in discussions of a healthy workplace, is critical to the success of new initiatives. Employee involvement relies on the human capital of an organization to improve organi-zational functioning. Providing examples from organizations that have recently been recognized for their comprehensive efforts to create a healthy workplace, this article describes ways of fostering employee involvement, recognizing that all organizations, for-profit and not-for-profit, large and small, can use employee involvement to identify high-leverage practices that will have a mutual benefit for employees and organizations. Four major barriers to implementing employee involvement practices are discussed, along with implications for consulting psychology.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a8a17798f1532c0cb3b28f7df3f97b943d4df4d3",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2061439378",
+   "doi": "https://doi.org/10.1016/j.tate.2011.08.007",
+   "title": "Intensive mentoring that contributes to change in beginning elementary teachers’ learning to lead classroom discussions",
+   "year": 2011,
+   "cited_by": 112,
+   "authors": [
+    "Randi Nevins Stanulis",
+    "Sarah Little",
+    "Erin Wibbens"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/46b8ef3629160c531442694bf32c305fcbf3298f",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2343474578",
+   "doi": "https://doi.org/10.1177/0013161x16644957",
+   "title": "Cultures of Learning in Effective High Schools",
+   "year": 2016,
+   "cited_by": 110,
+   "authors": [
+    "Ariel Tichnor‐Wagner",
+    "Christopher Harrison",
+    "Lora Cohen‐Vogel"
+   ],
+   "venue": "Educational Administration Quarterly",
+   "type": "article",
+   "abstract": "Purpose: Research indicates that a culture of learning is a key factor in building high schools that foster academic achievement in all students. Yet less is known about which elements of a culture of learning differentiate schools with higher levels of academic performance. To fill this gap, this comparative case study examined the cultures of learning among adults and students in two highly effective high schools and two less effective high schools with similar demographics in a single large, urban school district. Research Method: Using 135 interviews and focus groups with administrators, teachers, and students across four case study schools, the authors analyzed the extent to which various elements of a culture of learning was present within and across schools. Findings: Effective high schools had stronger cultures of learning with distinct structures and practices that distinguished them from the less effective schools. These included frequent opportunities for formal collaboration, shared goals centered on universal high expectations, structured opportunities for participatory leadership, and deliberate supports to help students engage and achieve in academics. Findings further revealed that certain structures were necessary though not sufficient in fostering effective cultures of learning, the active role of school leaders in reinforcing a culture of learning, and high leverage practices that addressed multiple elements of a culture of learning. Implications: This study provides implications for how school leaders can begin to create and improve on school-wide cultures of learning by drawing on the high leverage practices that distinguished the highly effective case study schools.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/188928a080714fb5557c5fcccd183f15f84468d8",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2981165780",
+   "doi": "https://doi.org/10.1177/0741932518816826",
+   "title": "Supporting Special Education Teacher Induction Through High-Leverage Practices",
+   "year": 2019,
+   "cited_by": 102,
+   "authors": [
+    "Bonnie S. Billingsley",
+    "Elizabeth A. Bettini",
+    "Nathan D. Jones"
+   ],
+   "venue": "Remedial and Special Education",
+   "type": "article",
+   "abstract": "Induction is designed to support teachers’ effectiveness, improve their students’ learning, and foster their retention. We consider how high-leverage practices (HLPs) might provide an instructional framework for special education teacher (SET) induction. With sensemaking theory as a conceptual foundation, we posit that, by structuring induction experiences and instructional conditions around HLPs, schools and districts can send more coherent messages about effective instruction, thereby easing new SETs’ efforts to make sense of their roles. We first provide a brief review of research on new SETs’ experiences. Next, we consider how specific induction components (i.e., professional development and mentoring, teacher evaluation, and collaboration) and instructional conditions (i.e., collaboration, instructional curricula and resources, and schedules) might be structured to support SETs’ learning of and use of these HLPs. We conclude with considerations for researchers and practitioners.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d6c02b13c8b7e4d479cac8d1021083bfa51cf6cb",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2981777059",
+   "doi": "https://doi.org/10.1177/0741932518773477",
+   "title": "What Are High-Leverage Practices for Special Education Teachers and Why Are They Important?",
+   "year": 2019,
+   "cited_by": 102,
+   "authors": [
+    "James McLeskey",
+    "Bonnie S. Billingsley",
+    "Mary T. Brownell",
+    "Lawrence J. Maheady",
+    "Timothy J. Lewis"
+   ],
+   "venue": "Remedial and Special Education",
+   "type": "article",
+   "abstract": "Improving educational outcomes for students with disabilities and others who struggle in school largely depends on teachers who can deliver effective instruction. Although many effective practices have been identified to address the academic and behavioral needs of students who struggle in school, including those with disabilities, these practices are not used extensively in classrooms. This article provides a rationale for and description of major changes that are occurring in teacher preparation programs that are designed to improve the practice of beginning teachers. This is followed by a description of a set of high-leverage practices that was recently approved by the Council for Exceptional Children. These practices represent an initial attempt to delineate a core curriculum for special education teacher preparation to support the changes that are occurring in teacher education.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/878a9e4a749db73c0247b1e4103bc2a3467d0164",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2754046400",
+   "doi": "https://doi.org/10.1177/0040059917724412",
+   "title": "Big Ideas in Special Education: Specially Designed Instruction, High-Leverage Practices, Explicit Instruction, and Intensive Instruction",
+   "year": 2017,
+   "cited_by": 99,
+   "authors": [
+    "Paul J. Riccomini",
+    "Stephanie Morano",
+    "Charles A. Hughes"
+   ],
+   "venue": "Teaching Exceptional Children",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/24f614d7b9c4b2938188beba26157e3ac20da9cf",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2998858581",
+   "doi": "https://doi.org/10.1177/0022487119900209",
+   "title": "Rethinking High-Leverage Practices in Justice-Oriented Ways",
+   "year": 2020,
+   "cited_by": 89,
+   "authors": [
+    "Angela Calabrese Barton",
+    "Edna Tan",
+    "Daniel J. Birmingham"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "Justice-oriented teaching must address how classroom-based disciplinary learning is shaped by interactions among local practice and systems of privilege and oppression. Our work advances current scholarship on high-leverage practices [HLPs] by emphasizing the need for teaching practices that restructure power relations in classrooms and their intersections with historicized injustice in local practice as a part of disciplinary learning. Drawing upon a critical justice stance, and long-term collaborative work with middle school teachers and youth, we report on empirically driven insights into patterns-in-practice in teaching which yield insight into both what justice-oriented high-leverage practices may be, and the cross-cutting ideals which undergird them. We discuss the patterns-in-practice and their implications for teaching and learning across subject areas: HLPs that work toward equitable and consequential ends need to be understood in terms of the practice itself and its individual and collective impact on classroom life.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c8fe1437203caf8a7181d4f23d53097c3be86a6c",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "http://libres.uncg.edu/ir/uncg/f/E_Tan_Rethinking_2020.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2917754754",
+   "doi": "https://doi.org/10.5951/mathteaceduc.7.2.0007",
+   "title": "Engaging Teachers in the Powerful Combination of Mathematical Modeling and Social Justice: The Flint Water Task",
+   "year": 2019,
+   "cited_by": 85,
+   "authors": [
+    "Julia Orlenda Robinson Aguirre",
+    "Cynthia Oropesa Anhalt",
+    "Ricardo Cortez",
+    "Erin E. Turner",
+    "Ksenija Simić-Muller"
+   ],
+   "venue": "Mathematics Teacher Educator",
+   "type": "article",
+   "abstract": "Two major challenges in mathematics teacher education are developing teacher understanding of (a) culturally responsive, social justice–oriented mathematics pedagogies and (b) mathematical modeling as a content and practice standard of mathematics. Although these challenges may seem disparate, the innovation described in this article is designed to address both challenges in synergistic ways. The innovation focuses on a mathematical modeling task related to the ongoing water crisis in Flint, Michigan. Through qualitative analysis of instructor field notes, teachergenerated mathematical models, and teacher survey responses, we found that teachers who participated in the Flint Water Task (FWT) engaged in mathematical modeling and critical discussions about social and environmental justice. The evidence suggests that integrating these 2 foci–by using mathematical modeling to investigate and analyze important social justice issues–can be a high-leverage practice for mathematics teacher educators committed to equity-based mathematics education. Implications for integrating social justice and mathematical modeling in preservice and in-service mathematics teacher education are discussed.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0188a0071ab81bea8a7776b2d6f18cbd02954c9b",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3042584073",
+   "doi": "https://doi.org/10.3390/educsci10070184",
+   "title": "Learning to Teach: How a Simulated Learning Environment Can Connect Theory to Practice in General and Special Education Educator Preparation Programs",
+   "year": 2020,
+   "cited_by": 78,
+   "authors": [
+    "Melanie Landon‐Hays",
+    "Maria B. Peterson-Ahmad",
+    "Andrea Dawn Frazier"
+   ],
+   "venue": "Education Sciences",
+   "type": "article",
+   "abstract": "Educator preparation programs have moved away from offering interest-based courses that prepare a teacher candidate on a more surface level and have opted to integrate more authentic experiences with technology that are infused into coursework. This research study focused on redesigning key courses in both the general and special education graduate-level educator preparation programs (EPPs) to infuse learning experiences through a simulated learning environment (Mursion) to help bridge teacher candidates’ coursework and field experiences, offering them robust experience with high leverage practices and technology that increases their own competency. Data from this study demonstrated that preservice teacher candidate work within the Mursion simulated learning environment increased use of high leverage practices related to strategic teaching, collaboration, differentiation, and providing feedback. Implications for instructional coaching, microteaching, repeated practice, and closing the research to practice gap are discussed.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f321e5e31e4fb73ae1b63cf36ad148b0674cd97d",
+   "tldr": "Data from this study demonstrated that preservice teacher candidate work within the Mursion simulated learning environment increased use of high leverage practices related to strategic teaching, collaboration, differentiation, and providing feedback.",
+   "influential": 2,
+   "oa_pdf": "https://www.mdpi.com/2227-7102/10/7/184/pdf?version=1595063350"
+  },
+  {
+   "openalex": "https://openalex.org/W4214907676",
+   "doi": "https://doi.org/10.4324/9781003148609",
+   "title": "High Leverage Practices for Inclusive Classrooms",
+   "year": 2022,
+   "cited_by": 64,
+   "authors": [
+    "James McLeskey",
+    "Lawrence J. Maheady",
+    "Bonnie S. Billingsley",
+    "Mary T. Brownell",
+    "Timothy J. Lewis"
+   ],
+   "venue": "Routledge eBooks",
+   "type": "book",
+   "abstract": "High Leverage Practices for Inclusive Classrooms, Second Edition offers a set of practices that are integral to the support of student learning, and that can be systematically taught, learned, and implemented by those entering the teaching profession. In this second edition, chapters have been fully updated to reflect changes in the field since its original publication, and feature all new examples illustrating the use of HLPs and incorporating culturally responsive practices. Focused primarily on Tiers 1 and 2—or work that mostly occurs with students with mild to moderate disabilities in general education classrooms—this powerful, research-based resource provides rich, practical information highly suitable for teachers, and additionally useful for teacher educators and teacher preparation programs.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/25e9205397d713aa10235f5ed564512f16e213ff",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2568189340",
+   "doi": "https://doi.org/10.14507/epaa.25.2205",
+   "title": "Equitable leadership on the ground: Converging on high-leverage practices",
+   "year": 2017,
+   "cited_by": 62,
+   "authors": [
+    "Mollie K. Galloway",
+    "Ann M. Ishimaru"
+   ],
+   "venue": "Education Policy Analysis Archives",
+   "type": "article",
+   "abstract": "What would leadership standards look like if developed through a lens and language of equity? We engaged with a group of 40 researchers, practitioners, and community leaders recognized as having expertise on equity in education to address this question. Using a Delphi technique, an approach designed to elicit expert feedback and measure convergence around a question of interest, these leaders participated in three rounds of data gathering. In Rounds One and Two, the 40 participants described and then rated leadership practices they believed to be most likely to mitigate race, class, and other group-based disparities between dominant and nondominant students. In Round Three, 14 of these experts participated in focus group sessions, using the findings from the first two rounds to ultimately converge around 10 high-leverage leadership practices for equity. Findings highlight the importance of leadership centered on countering systemic and structural barriers that maintain disparities, with implications for leadership preparation, policy, and tools to support organizational leadership for equity.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ee44bbc46c69fa6941094f22ea81383bf3cdebec",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://epaa.asu.edu/index.php/epaa/article/download/2205/1860"
+  },
+  {
+   "openalex": "https://openalex.org/W1463505874",
+   "doi": "https://doi.org/10.1007/s10643-015-0733-2",
+   "title": "Making it Real: A Practice-Based Early Childhood Teacher Education Program",
+   "year": 2015,
+   "cited_by": 60,
+   "authors": [
+    "Sue Vartuli",
+    "Karrie A. Snider",
+    "Maggie Holley"
+   ],
+   "venue": "Early Childhood Education Journal",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/60ee2256f539f3d97171dc6d58c0af13780adc54",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2259055104",
+   "doi": "https://doi.org/10.1080/07370008.2015.1129337",
+   "title": "Beginning Teachers' Use of Resources to Enact and Learn from Ambitious Instruction",
+   "year": 2016,
+   "cited_by": 59,
+   "authors": [
+    "David Stroupe"
+   ],
+   "venue": "Cognition and Instruction",
+   "type": "article",
+   "abstract": "I investigated how five first-year teachers—all peers from the same science methods class framed around ambitious instruction—used resources to plan and learn in schools that promoted pedagogy anchored around information delivery. The participants engaged in different cycles of resource-driven learning based on the instructional framework they readily enacted. Three participants who enacted ambitious instruction created generative cycles, and two participants who engaged in delivery pedagogy limited their learning in narrowing cycles. Regardless of the learning cycles, students' science ideas became the core resource for each participant. However, the participants who readily enacted ambitious instruction used students' ideas in conjunction with other prioritized resources including “face-to-face” tools, planning tools, and high-leverage practices. The participants who engaged in delivery pedagogy used students' ideas along with resources valued in their school contexts, such as knowledge-embedded tools (textbooks and curricula) and department norms for teaching.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6f93f94b7ef92e3643937d5dca4dee88590a2c5e",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1837065977",
+   "doi": "https://doi.org/10.1007/s10857-015-9330-y",
+   "title": "Prospective elementary teachers’ responses to unanticipated incorrect solutions to problem-solving tasks",
+   "year": 2015,
+   "cited_by": 59,
+   "authors": [
+    "Allyson Hallman-Thrasher"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2f4adaa8d0d0a79d536ebc6b8dd1ec29991ef4be",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2605070340",
+   "doi": "https://doi.org/10.1177/0888406417703752",
+   "title": "Generalization Training in Special Education Teacher Preparation: Does It Exist?",
+   "year": 2017,
+   "cited_by": 57,
+   "authors": [
+    "Andrew M. Markelz",
+    "Benjamin S. Riden",
+    "Mary Catherine Scheeler"
+   ],
+   "venue": "Teacher Education and Special Education: The Journal of the Teacher Education Division of the Council for Exceptional Children",
+   "type": "article",
+   "abstract": "Enormous resources are committed by universities to prepare special educators to impact student outcomes of our most vulnerable and neediest learners. Generalizing teaching skills from university to K-12 classrooms must be a component of teacher preparation curriculum; otherwise, we continue to merely train our teacher candidates and hope they sustain and generalize their newly acquired skills. Through self-reported surveys and extant data analysis, we identify the extent to which our sample of special education teacher preparation programs are teaching their teacher candidates to generalize newly acquired teaching skills to in-service settings in K-12 classrooms. Results indicate ambiguity with familiarity of generalization techniques and fidelity of implementation. Programming for generalization is absent in reviewed course syllabi, and student teaching supervisors report a disconnect between university and classroom realities. We recommend a systematic approach to programming for generalization by increasing awareness of generalization techniques through professional development, including accountability measures in course syllabi, focusing on high-leverage practices to create more cohesive preparation programs, and improving communication between instructors and student teaching supervisors. Limitations and future research recommendations are discussed.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f3c731578868a7da2a4b7d47f923200c8c5c5165",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4220996898",
+   "doi": "https://doi.org/10.1145/3513138",
+   "title": "Equity and Inclusion through UDL in K-6 Computer Science Education: Perspectives of Teachers and Instructional Coaches",
+   "year": 2022,
+   "cited_by": 56,
+   "authors": [
+    "Maya Israel",
+    "Brittany Kester",
+    "Jessica Williams",
+    "Meg J. Ray"
+   ],
+   "venue": "ACM Transactions on Computing Education",
+   "type": "article",
+   "abstract": "Through a mixed-methods approach that utilized teacher surveys and a focus group with computer science (CS) instructional coaches, this study examined elementary teachers’ confidence in meeting the needs of students with disabilities, the extent to which the teachers could use the Universal Design for Learning (UDL) framework in CS education, and the strategies that their CS instructional coaches used with them to help meet the needs of all learners, including those with disabilities. Findings from a Wilcoxon signed-rank test and a general linear regression of the teacher surveys revealed that teachers’ confidence in teaching CS and in meeting the needs of students with disabilities increased over the 5 month coaching study, but their understanding of UDL remained low throughout the study. A qualitative thematic analysis of open-response survey questions revealed that the teachers could identify instructional strategies that support the inclusion of students with disabilities in CS instruction. These strategies aligned with high leverage practices (HLPs) and included modeling, the use of explicit instruction, and opportunities for repeated instruction. When asked to identify UDL approaches, however, they had more difficulty. The focus group with coaches revealed that the coaches’ primary aim related broadly to equity and specifically to access to and the quality of CS instruction. However, although they introduced UDL-based strategies, they struggled to systematically incorporate UDL into coaching activities and did not explicitly label these strategies as part of the UDL framework on a consistent basis. This finding explains, to a large extent, the teachers’ limited understanding of UDL in the context of CS education.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bbc522d7398793a506b4cbf482081d2c27484293",
+   "tldr": "This study examined elementary teachers’ confidence in meeting the needs of students with disabilities, the extent to which the teachers could use the Universal Design for Learning (UDL) framework in CS education, and the strategies that their CS instructional coaches used with them to help meet the needs.",
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2889075141",
+   "doi": "https://doi.org/10.4324/9781315176093",
+   "title": "High Leverage Practices for Inclusive Classrooms",
+   "year": 2018,
+   "cited_by": 54,
+   "authors": [
+    "James McLeskey",
+    "Lawrence Maheady",
+    "Bonnie Billingsley",
+    "Mary T. Brownell",
+    "Timothy J. Lewis"
+   ],
+   "venue": "Routledge eBooks",
+   "type": "book",
+   "abstract": "High Leverage Practices for Inclusive Classrooms offers a set of practices that are integral to the support of student learning, and that can be systematically taught, learned, and implemented by those entering the teaching profession. The book focuses primarily on Tiers 1 and 2, or work that mostly occurs with students with mild disabilities in general education classrooms; and provides rich, practical information highly suitable for teachers, but that can also be useful for teacher educators and teacher preparation programs. This powerful, research-based resource offers twenty-two brief, focused chapters that will be fundamental to effective teaching in inclusive classrooms.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/70cc6d2f29b607a8488a09666c2b3da31485bae7",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2794280942",
+   "doi": "https://doi.org/10.1080/02607476.2018.1450826",
+   "title": "Core competencies and high leverage practices of the beginning teacher: a synthesis of the literature",
+   "year": 2018,
+   "cited_by": 52,
+   "authors": [
+    "Joanne O’Flaherty",
+    "Erin M. Beal"
+   ],
+   "venue": "Journal of Education for Teaching International Research and Pedagogy",
+   "type": "article",
+   "abstract": "Teacher competency frameworks comprise a number of competencies that enable a teacher to develop effective teaching practices. However, their conception, value, use and recognition vary widely. Equally, assessment and measurement of such competencies differ across contexts. More recently, a body of research has emerged which focuses the lens of teacher preparation on the inclusion of high leverage practices. The focus of this study is to report a synthesis of the literature pertaining to the ‘core competencies’ and ‘high leverage practices’ selected for inclusion in teacher preparation. A systematic review of the literature was conducted in order to synthesis available evidence. Results are presented in two sections; competency-based approaches; and high leverage practice approaches in teacher preparation. Findings are discussed from the perspective of epistemological and methodological questions emerging from the research and the implications for teacher preparation.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8d4981120a387802e4b4203fb54257f21365707e",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3107283966",
+   "doi": "https://doi.org/10.1177/016146811511700702",
+   "title": "Challenges in Identifying High-Leverage Practices",
+   "year": 2015,
+   "cited_by": 52,
+   "authors": [
+    "Julie Cohen"
+   ],
+   "venue": "Teachers College Record: The Voice of Scholarship in Education",
+   "type": "article",
+   "abstract": "Background The current accountability climate prioritizes identifying features of “effective teaching.” One approach has to been to outline a set of “high-leverage practices,” defined as teaching moves that are research-based, have the potential to improve student achievement, and support students in learning central academic concepts. But which practices qualify as “high leverage,” and based on what criteria? This article raises several issues involved in identifying “high-leverage” teaching practices based on their relationships with different types of student outcome measures. Purpose The study addresses the following research questions: What practices are associated with student achievement gains on high- and low-stakes assessments? How do teachers use these teaching practices in their classrooms? Population Participants in this study were 103 fourth grade teachers from a single district who volunteered to have their classroom instruction recorded as part of the Bill and Melinda Gates Foundation's Measures of Effective Teaching (MET) project. Research Design The research involved analysis of multiple data sources: video records of practice, qualitative observation notes, quantitative measures of math teaching, and student outcomes on two math assessments, one high stakes comprised entirely of multiple-choice questions and the other low stakes and focused on open-ended problem solving. Data Analysis A standardized observation tool designed to code language arts instruction, PLATO, was modified for reliable scoring of math teaching. More than 300 math lessons were scored using four PLATO scales. Logistic regressions were used to look at relationships between PLATO scores and teacher value-added measures computed from high- and low-stakes student assessments. A stratified, purposive sample of lessons was analyzed qualitatively. Findings/Results Scores on two practices, modeling and procedural strategy instruction, predicted value-added based on the high-stakes state test, but had no relationship with value-added on the low-stakes test. Qualitative analyses demonstrate instruction was explicitly oriented toward success on the state test. Teachers taught test-taking strategies and modeled how to eliminate “silly” answers listed in multiple-choice format. Two other practices, orchestrating classroom discourse and conceptual strategy instruction, had no relationship with value-added on either test. Scores on these two scales were positively skewed, with very ",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/001f904443237eba03fbbbd9c046ed958c3d418b",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2982908739",
+   "doi": "https://doi.org/10.1080/08878730.2019.1682091",
+   "title": "A Framework for Naming the Scope and Nature of Teacher Candidate Supervision in Clinically-Based Teacher Preparation: Tasks, High-Leverage Practices, and Pedagogical Routines of Practice",
+   "year": 2019,
+   "cited_by": 49,
+   "authors": [
+    "Rebecca West Burns",
+    "Jennifer Jacobs",
+    "Diane Yendol‐Hoppey"
+   ],
+   "venue": "The Teacher Educator",
+   "type": "article",
+   "abstract": "This study introduces the scope and nature of teacher candidate (TC) supervision in an era of clinically-based teacher preparation. The findings emerged from a qualitative meta-analysis of 82 articles related to TC supervision published between 2001 and 2017. The study recognizes core supervision concepts drawn from decades of empirical literature yet moves the field substantially forward by identifying a framework that includes: (1) tasks, (2) high-leverage practices, and (3) pedagogical routines of supervisory practice. This framework defines a new understanding of how supervisors support TC learning throughout their clinical experiences. By naming the scope and nature of TC supervision, the framework of tasks, high-leverage practices, and pedagogical routines of supervisory practice can help supervisors become more conscious and more skilled about their practice to develop their professional vision of supervision. The framework can also guide the evaluation and re-design of TC supervision within clinically based teacher preparation.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ec9ce4360afd45ed55642d9cd0b1a57950942f96",
+   "tldr": "A framework of tasks, high-leverage practices, and pedagogical routines of supervisory practice can help supervisors become more conscious and more skilled about their practice to develop their professional vision of supervision.",
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2800081321",
+   "doi": "https://doi.org/10.1017/jsi.2018.3",
+   "title": "Using High-Leverage Practices in Teacher Preparation to Reduce the Research-to-Practice Gap in Inclusive Settings",
+   "year": 2018,
+   "cited_by": 47,
+   "authors": [
+    "James McLeskey",
+    "Bonnie S. Billingsley",
+    "Deborah Ziegler"
+   ],
+   "venue": "Australasian Journal of Special and Inclusive Education",
+   "type": "article",
+   "abstract": "Although researchers have developed evidence-based practices and identified other effective practices that show promise for improving outcomes for students with disabilities, these practices are all too frequently not used in inclusive classrooms. Some have posited that this research-to-practice gap may result because teachers lack confidence in these practices and do not find them feasible for use in their classrooms. More recently, researchers have begun to examine whether teacher education may contribute to this research-to-practice gap. We contend that teacher preparation is an important contributor to the research-to-practice gap, and discuss how teacher preparation might be changed to better prepare teachers to use effective practices in inclusive classrooms. Primary changes that are needed include identifying a set of high-leverage practices that serve as the core curriculum of teacher education and using a practice-based approach to systematically prepare future teachers to use these practices.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3113ca4e253f7f1ba845096cf6902d2bba145e36",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4200610567",
+   "doi": "https://doi.org/10.1177/07419325211063491",
+   "title": "A Systematic Review of Meta-Analyses in Special Education: Exploring the Evidence Base for High-Leverage Practices",
+   "year": 2021,
+   "cited_by": 46,
+   "authors": [
+    "Gena Nelson",
+    "Sara Cothren Cook",
+    "Kary Zarate",
+    "Sarah R. Powell",
+    "Daniel M. Maggin",
+    "Kevallyn R. Drake",
+    "Allyson J. Kiss",
+    "Jeremy W. Ford",
+    "Lin Sun",
+    "Daniel R. Espinas"
+   ],
+   "venue": "Remedial and Special Education",
+   "type": "review",
+   "abstract": "It is crucial that special education teachers are equipped with the knowledge and skills necessary to improve outcomes for students with disabilities. Despite federal legislation and efforts of the field to identify and disseminate evidence-based practices for students with disabilities, it is uncertain whether all special education teachers provide instruction based on the best available research. To better prepare special education teachers, McLeskey et al. proposed 22 high-leverage practices (HLPs). We conducted this systematic review of meta-analyses to provide an initial investigation of the experimental evidence reporting on the effectiveness of the HLPs for students with, or at risk for, a disability. Results indicated the largest amount of evidence from meta-analyses related to intensive instruction, explicit instruction, and social skills, with few meta-analyses reporting on collaboration and assessment. The results highlighted disproportional evidence according to disability categories. Implications for future research, practice, and teacher education are discussed.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a028b39402ca64e851f81bbd824877ca94c6fa02",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2218543328",
+   "doi": null,
+   "title": "Experiencing a mathematical problem-solving teaching approach: Opportunities to identify ambitious teaching practices",
+   "year": 2015,
+   "cited_by": 41,
+   "authors": [
+    "Judy Bailey",
+    "Merilyn Taylor"
+   ],
+   "venue": "Research Commons (University of Waikato)",
+   "type": "article",
+   "abstract": "Learning to teach is a complex matter, and many different models of pre-service teacher education have been used to support novice teachers in preparation for the classroom. More recently there have been calls for embedding practice at the centre of teachers’ professional preparation. Preparing novice teachers for ambitious teaching is demanding. A focus on core high-leverage practices such as teaching through problem-solving are suggested. In this study novice teachers engaged in practice-based teacher education to explore the learning and teaching of mathematics using a problem-solving approach. Findings suggest experiencing this approach is an important first step towards novice teachers learning about practices congruent with current reform expectations such as justifying mathematical reasoning, emphasising conceptual understanding, and catering for all learners. Novice teachers also began to envisage how ambitious mathematics pedagogies could be enacted in their future practice.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4313529028",
+   "doi": "https://doi.org/10.1016/j.tate.2022.103994",
+   "title": "A qualitative metasynthesis of teacher educator self-studies on social justice: Articulating a social justice pedagogy",
+   "year": 2023,
+   "cited_by": 38,
+   "authors": [
+    "Jennifer Jacobs",
+    "Jennifer I. Perez"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/af847483ea31c60677edccc17f6c75ce139645b9",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3150020007",
+   "doi": "https://doi.org/10.70725/033849xcjhvs",
+   "title": "Digital Simulations as Approximations of Practice: Preparing Preservice Teachers to Facilitate Whole-Class Discussions of Controversial Issues",
+   "year": 2021,
+   "cited_by": 37,
+   "authors": [
+    "Sarah Jane Kaka",
+    "Joshua Littenberg‐Tobias",
+    "Taylor M. Kessner",
+    "Anthony Tuf Francis",
+    "Katrina Kennett",
+    "G. R. Marvez",
+    "Justin Reich"
+   ],
+   "venue": "The Journal of Technology and Teacher Education",
+   "type": "article",
+   "abstract": "The public schoolhouse is one of the few remaining public spaces in which citizens may routinely gather to discuss controversial issues. Furthermore, it is social studies classrooms and teachers, in particular, that bear the moral imperative to ensure such civic discourse takes place. Nevertheless, many social studies teachers refrain from centering such discussions in their classrooms, often for fear of reprisal should these discussions go awry. It thus falls to social studies teacher educators to rethink how we prepare future teachers. This paper reports on a study that incorporated digital simulations of controversial issues into three preservice social studies teacher preparation methods courses to help develop high-leverage practices associated with leading whole-group discussions. Case study analysis suggests participants developed greater fluency with the teacher moves they practiced in the simulation. Accordingly, participants’ developed greater confidence with and perceived importance of facilitating discussions of controversial issues in their future classrooms. Implications and directions for future research are discussed.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2969343594",
+   "doi": "https://doi.org/10.1080/13603116.2019.1655596",
+   "title": "Exploring the implementation of lesson-level UDL principles through an observation protocol",
+   "year": 2019,
+   "cited_by": 31,
+   "authors": [
+    "Joanne M. Van Boxtel",
+    "Trisha Sugita"
+   ],
+   "venue": "International Journal of Inclusive Education",
+   "type": "article",
+   "abstract": "The researchers piloted an observational protocol to examine the Universal Design for Learning (UDL) principles and checkpoint strategies used during daily instruction with a small sample of general and special education teachers. Observational research on UDL has been recommended within the literature. Researchers used the high-leverage practice of explicit instruction as the anchor for the design of the observation protocol. Findings indicate there is alignment between observed UDL principles and strategies employed at the lesson level and teachers’ self-reports of the UDL principles and strategies employed. Findings also suggest that teachers are using several UDL principles within their daily instruction and that there is overlap among UDL checkpoint strategies and aligned UDL principles. Essential UDL principles that pre-service and in-service teachers are expected to deliver at the lesson level can be prioritised to ensure a developmental approach to the implementation of UDL. Implications and recommendations for future research are discussed.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a6430961a15e427ca3181e0c79e06ade6b4dc517",
+   "tldr": "The researchers piloted an observational protocol to examine the Universal Design for Learning principles and checkpoint strategies used during daily instruction with a small sample of genera to examine their application in classroom instruction.",
+   "influential": 1,
+   "oa_pdf": "https://digitalcommons.chapman.edu/context/education_articles/article/1243/viewcontent/IJIE_Manuscript_UDL_protocol_revision__2__8_19.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3176749288",
+   "doi": null,
+   "title": "High-Leverage Practices and Teacher Preparation in Special Education. Practice Review. CEEDAR Document No. PR-1.",
+   "year": 2015,
+   "cited_by": 30,
+   "authors": [
+    "James McLeskey",
+    "Mary T. Brownell"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "report",
+   "abstract": "Poor outcomes for students with disabilities and others who academically lag behind their peers (e.g., those from high-poverty backgrounds) place pressure on educators to produce learner-ready teachers with the necessary skills to demonstrably improve achievement outcomes for all students (Council for Accreditation of Educator Preparation [CAEP], 2013b; Council of Chief State School Officers [CCSSO], 2012). Prominent teacher educators in general education (Ball & Forzani, 2011; Grossman, Hammerness, & McDonald, 2009; Lampert, 2010; McDonald, Kazemi, & Kavanaugh, 2013; Windschitl, Thompson, Braaten, & Stroupe, 2012) have called their colleagues to action by arguing the need for teacher education to more deliberately focus on instructional practice and develop teacher education programs that directly address this goal. These professionals center teacher education on what teachers do by identifying a set of high-leverage classroom practices that all teachers must learn (i.e., those that are frequently used in classrooms and have been shown to improve student outcomes) and developing practice-based teacher education programs that systematically train pre-service teachers to use these practices in classroom settings (Grossman et al., 2009). It is important to note that some special education teacher education researchers have focused on the need to improve instructional practice for quite some time (e.g., Alexander, Lignugaris/Kraft, & Forbush, 2007; Goe & Coggshall, 2007; Maheady, Jabot, Rey, & Michielli-Pendl, 2007; Scheeler, McAfee, Ruhl, & Lee, 2006; Spear-Swerling, 2009); however, the teacher education community in special education has not actively engaged in the movement to identify high-leverage practices (HLPs) and develop practice-based programs to ensure that pre-service teachers learn to use these practices. The intention for this paper is to provide a general overview of recent changes in teacher education programs to produce classroom-ready teachers by using HLPs as the core curriculum for these practice-based programs (e.g., Grossman et al., 2009; McDonald et al., 2013; Windschitl et al., 2012). In this paper, the authors first address recent developments in program accreditation and teacher education that provide a rationale for these changes. The authors then describe an emerging approach to teacher education centered in classroom practice and built around a curriculum of HLPs that all teachers should learn to use before entering the classroom.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2981815471",
+   "doi": "https://doi.org/10.1177/0741932518810796",
+   "title": "Sharing a Vision, Sharing Practices: How Communities of Educators Improve Teaching",
+   "year": 2019,
+   "cited_by": 29,
+   "authors": [
+    "Mark Windschitl",
+    "Jessica J. Thompson",
+    "Melissa Braaten",
+    "David Stroupe"
+   ],
+   "venue": "Remedial and Special Education",
+   "type": "article",
+   "abstract": "In this article, we summarize more than a decade of work on high-leverage practices being used in the context of science teacher preparation. We describe the challenges and insights that ultimately resulted in more robust practices, a diversified suite of tools to support these practices, expanded knowledge of our own teacher education pedagogies, and stronger bonds between our preparation program and its local network of K-12 schools. The special education community has now formulated an ambitious practice-based vision for professional preparation, and advocates will find our narratives to be a mix of cautionary tales and cause for optimism.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4d58f4c3ed604497ee116ac44f68cfa2ff807be2",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4291197330",
+   "doi": "https://doi.org/10.1080/13664530.2022.2105939",
+   "title": "Mentor teachers modeling: affordance or constraint for special education pre-service teachers in the practicum setting?",
+   "year": 2022,
+   "cited_by": 26,
+   "authors": [
+    "Elizabeth A. Cutrer‐Párraga",
+    "Kendra M. Hall‐Kenyon",
+    "Erica Ellsworth Miller",
+    "Morgan K Christensen",
+    "Jessi Collins",
+    "Emily Reed",
+    "Tyler Beer"
+   ],
+   "venue": "Teacher Development",
+   "type": "article",
+   "abstract": "Special education (SPED) teacher preparation programs are intended to help preservice teachers (PSTs) learn and adopt effective teaching practices to serve students with special needs. To help SPED-PSTs learn needed skills, SPED mentor teachers (MTs) must employ high-leverage practices (HLPs) such as performance feedback, conferencing, and modeling. Although most teacher preparation programs utilize modeling in preparing PSTs, little is known about how SPED-MTs use this mentoring tool. An interpretative phenomenological analysis was conducted to explore how SPED-MTs engaged PSTs in modeling practices during a practicum experience. Data from semi-structured interviews were analyzed to describe SPED-PST and SPED-MT attitudes, experiences, and use of modeling over the course of a special education practicum, focusing on MTs’ modeling strategies and PSTs’ subsequent behaviors. The relative impacts of simple and cognitive modeling on the PST-MT relationship were compared. SPED-MTs’ modeling foci were compared to recommended HLPs. This preliminary study provides recommendations for SPED-MTs’ use of modeling with SPED-PSTs.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/fc91c834808afbc9583d6d11e1314a69c4d42e5a",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2744837175",
+   "doi": "https://doi.org/10.1080/1046560x.2017.1352410",
+   "title": "Planning for the Elicitation of Students’ Ideas: A Lesson Study Approach With Preservice Science Teachers",
+   "year": 2017,
+   "cited_by": 26,
+   "authors": [
+    "Douglas B. Larkin"
+   ],
+   "venue": "Journal of Science Teacher Education",
+   "type": "article",
+   "abstract": "In an effort to better prepare science teachers to engage in high-leverage practices, this study investigates the choices and rationales of preservice science teachers in planning elicitation strategies and describes how their understandings about the elicitation of students’ ideas changed over time. Four cohorts of preservice science teachers engaged in a cycle of modified lesson study focused on the elicitation of student ideas. Findings suggest that the participants focused on revising the elicitation task to achieve greater task clarity and student participation and to provide more opportunities for individual thinking. One notable outcome of the study is the need for a greater conceptual distinction in science teacher education between elicitation practices in which resources for student thinking are identified and assessment practices that seek students’ progress toward learning goals.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/12bb838f7164dbdabb6a9b47bf57cc043a816949",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4224014190",
+   "doi": "https://doi.org/10.29333/ejmste/12006",
+   "title": "Analyzing the effectiveness of using mixed-reality simulations to develop elementary pre-service teacher’s high-leverage practices in a mathematics methods course",
+   "year": 2022,
+   "cited_by": 25,
+   "authors": [
+    "Jair J. Aguilar",
+    "Yajaira Flores"
+   ],
+   "venue": "Eurasia Journal of Mathematics, Science and Technology Education",
+   "type": "article",
+   "abstract": "First-year elementary pre-service teachers usually conduct field observations but are barely offered opportunities to engage in well-structured teaching situations. In the current study, we implemented mixed-reality simulations (MRS) in a mathematics methods course to improve elementary pre-service teacher’s abilities to elicit, question, and assess elementary students in an interview setting while the elementary students solve problem-solving activities. We answered the following questions: (i) To what extent do elementary pre-service teachers’ exposure to MRSs enhance their use of productive mathematical talk moves (PMTMs) compared to other elementary pre-service teachers not exposed to the simulation; (ii) Do the numbers of MRS exposure improve elementary pre-service teacher’s use of PMTM to elicit elementary students’ thoughts? We found evidence that the use of MRS can effectively develop the teaching practices of first-year elementary pre-service teachers and that the number of simulations sessions play a relevant role in improving their teaching skills.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8f3d48f8ee362e01ac813676ce3f80cbb04c3757",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://www.ejmste.com/download/analyzing-the-effectiveness-of-using-mixed-reality-simulations-to-develop-elementary-pre-service-12006.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4388185488",
+   "doi": "https://doi.org/10.3390/socsci12110596",
+   "title": "Using Mixed Reality to Support Inclusive Teaching Strategies in General and Special Education Preparation Programs",
+   "year": 2023,
+   "cited_by": 23,
+   "authors": [
+    "Maria B. Peterson-Ahmad",
+    "Randa G. Keeley",
+    "Andrea Dawn Frazier"
+   ],
+   "venue": "Social Sciences",
+   "type": "article",
+   "abstract": "Preparing teacher candidates to provide learning strategies that support the differentiated needs of students should be at the forefront of all educator preparation programs (EPPs). Teacher candidates must become fluid in providing strategies that promote students’ individualized academic and social–emotional growth as well as strategies that support effective collaboration to enhance student productivity across the school environment. This pilot study explored the use of mixed reality (e.g., Mursion) as a tool to support pre-service general and special education teacher preparation and improvement of self-efficacy related to student engagement and instructional strategies. This study collected data on teacher candidates’ pre-/post-self-efficacy and participant self-reflections from an EPP in the United States. The results of this study yielded ideas as to how EPPs can better support teacher candidate preparation using a mixed-reality platform, as data revealed participant increase in self-efficacy and gains in the use of student engagement and instructional strategies that supported the use of evidence-based and high-leverage practices.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4232b86d6afb5c2206213e64b0d52ca4b70e0295",
+   "tldr": "The results of this study yielded ideas as to how EPPs can better support teacher candidate preparation using a mixed-reality platform, as data revealed participant increase in self-efficacy and gains in the use of student engagement and instructional strategies that supported theUse of evidence-based and high-leverage practices.",
+   "influential": 0,
+   "oa_pdf": "https://www.mdpi.com/2076-0760/12/11/596/pdf?version=1698652476"
+  },
+  {
+   "openalex": "https://openalex.org/W4408902572",
+   "doi": "https://doi.org/10.70725/164279zjkiny",
+   "title": "Using Mixed Reality Simulation and Roleplay to Develop Preservice Teachers’ Metacognitive Awareness",
+   "year": 2021,
+   "cited_by": 23,
+   "authors": [
+    "Sara E. Luke",
+    "Deana J. Ford",
+    "Michelle Vaughn",
+    "Angelica Fulchini Scruggs"
+   ],
+   "venue": "The Journal of Technology and Teacher Education",
+   "type": "article",
+   "abstract": "Scholars have advocated for practice-based experiences, including high-leverage practices and metacognition, to be incorporated within preservice teacher programs, as they have the most pervasive impact on students’ learning. One way in which teacher preparation programs have incorporated practice-based experiences is through the use of simulations, including mixed reality simulations and roleplay. The purpose of this mixed methods study was to investigate the influence that mixed reality simulations and roleplay had on 14 preservice teachers’ metacognitive awareness. Two groups of preservice teachers engaged in both mixed reality simulations and roleplay within the context of parent-teacher conferences. Quantitative data were obtained across three administrations of the Metacognitive Awareness Inventory for Teachers. The participants provided qualitative data by completing written reflections on four occasions. Separate analyses of quantitative and qualitative data were merged and compared. The results revealed that the mixed reality simulations and roleplay experiences significantly improved preservice teachers’ metacognitive awareness. Furthermore, there were interesting differences between the perceptions of the preservice teachers regarding the difficulty and complexity of the mixed reality simulations and roleplay experiences.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0269607095c8a52dc6ec25453622892568d2e5cb",
+   "tldr": "The results revealed that the mixed reality simulations and roleplay experiences significantly improved preservice teachers’ metacognitive awareness.",
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4394962825",
+   "doi": "https://doi.org/10.3390/educsci14040428",
+   "title": "Preparing General Education Teachers for Inclusive Settings: Integrating High-Leverage Practices and Mixed-Reality Simulation in Pre-Service Coursework",
+   "year": 2024,
+   "cited_by": 20,
+   "authors": [
+    "Melissa K. Driver",
+    "Kate E. Zimmer",
+    "Osman A. Khan",
+    "Jasmine V. Sadler",
+    "Emily Draper"
+   ],
+   "venue": "Education Sciences",
+   "type": "article",
+   "abstract": "Students with disabilities are increasingly being educated in general education classrooms. This exploratory study investigates the efficacy of using mixed-reality simulation (MRS) to provide deliberate practice on high-leverage practices (HLPs) for pre-service general education teachers. Results indicate significant shifts in pre-service teacher understanding of and perceived readiness to implement HLPs in favor of the mixed-reality treatment group. Examining the influence of this innovative technology on pre-service teacher lesson planning yielded mixed results. Findings hold implications for the preparation of special and general education teachers across all content areas.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/44f5db0f4af4532d6b46617c226d7673e6f1d728",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://www.mdpi.com/2227-7102/14/4/428/pdf?version=1713520150"
+  },
+  {
+   "openalex": "https://openalex.org/W3213215235",
+   "doi": "https://doi.org/10.1080/21532974.2021.1995796",
+   "title": "Preservice special education teachers’ perceptions of mixed-reality simulation experiences",
+   "year": 2021,
+   "cited_by": 18,
+   "authors": [
+    "Georgia L. McKown",
+    "Shanna Eisner Hirsch",
+    "Alex Carlson",
+    "Abigail A. Allen",
+    "Sharon M. Walters"
+   ],
+   "venue": "Journal of Digital Learning in Teacher Education",
+   "type": "article",
+   "abstract": "Special educators are expected to implement High-Leverage Practices to support diverse learners. This article describes the findings from a mixed-reality simulation project structured around the framework of connected learning. The project sought to evaluate how 30 preservice teacher candidates in special education feel about mixed-reality simulation compared to traditional classroom practice (i.e., role playing) in learning the High-Leverage Practice of system of least prompts. Results of this study indicate that those who participated in the mixed-reality simulator had significantly different social validity survey responses from the live practice group on items related to perceived performance, perceived tool value, and treatment experience; these findings can help inform teacher educators on how to incorporate mixed-reality simulation. Limitations and future research are discussed.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/55d7e6534457ac20e9fc54964266082238391b31",
+   "tldr": "Results of this study indicate that those who participated in the mixed-reality simulator had significantly different social validity survey responses from the live practice group on items related to perceived performance, perceived tool value, and treatment experience; these findings can help inform teacher educators on how to incorporate mixed- reality simulation.",
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3155318815",
+   "doi": null,
+   "title": "Where Do We Start?: Initiating a Practice-Based Teacher Education Program Around High-Leverage Practices",
+   "year": 2020,
+   "cited_by": 18,
+   "authors": [
+    "Amanda R. Hurlbut",
+    "Daniel G. Krutka"
+   ],
+   "venue": "Journal of teacher education and educators",
+   "type": "article",
+   "abstract": "In recent years, there has been renewed interest in practice-based teacher education around the enactment of high leverage practices, but there is scant scholarship detailing the perceptions of faculty members who must implement such programmatic shifts. Our study utilized survey and interview data to better understand faculty members’ beliefs and prior work related to this line of inquiry. Initial results suggest that despite practical concerns, our participants are optimistic about high leverage practices, and in contrast to deficiency narratives about teacher education, participants articulated sophisticated teacher preparation methods along these lines. Participants also desired programmatic coherence.",
+   "groups": [
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3035728959",
+   "doi": "https://doi.org/10.5951/mte.2020.0010",
+   "title": "Learning to Launch Complex Tasks: How Instructional Visions Influence the Exploration of the Practice",
+   "year": 2020,
+   "cited_by": 17,
+   "authors": [
+    "Dawn Marie Woods",
+    "Anne Garrison Wilhelm"
+   ],
+   "venue": "Mathematics Teacher Educator",
+   "type": "article",
+   "abstract": "This study investigates how the exploration phase of the teacher learning cycle provides 11 novice mathematics teachers with the opportunity to learn about the high-leverage practice of launching a complex task. Findings suggest that the exploration phase of the teacher learning cycle provides novice teachers with opportunities to reflect on how to launch a complex task within the context of their own instructional practice. Because of this opportunity to deeply consider the pedagogical resource and reflect on it, novice teachers’ instructional visions were a filter through which they interpreted key instructional strategies offered up during the exploration phase of the teacher learning cycle. Further, the authors discuss three key takeaways for teacher educators who are attempting to implement the teacher learning cycle into their teacher education coursework.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d79f904808bceae85b903f837e19256da47292c9",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4400592591",
+   "doi": "https://doi.org/10.1002/tea.21970",
+   "title": "Promoting teachers' advocacy and agency for equity in STEM education through research and reflection",
+   "year": 2024,
+   "cited_by": 16,
+   "authors": [
+    "Nancy M. Holincheck",
+    "Terrie McLaughlin Galanti",
+    "Tiffany N. Butler"
+   ],
+   "venue": "Journal of Research in Science Teaching",
+   "type": "article",
+   "abstract": "Systemic equity challenges in K‐12 STEM education place students from minoritized groups on an uneven footing, restricting access and opportunity for the diverse students who make up the majority population in US public schools. Teachers play a key role in advocating for equity and justice in STEM education. In positioning themselves as agents of change, they have the power to impact their classrooms, schools, and communities. Using a collaborative coding process informed by dominant and critical framings of equity in STEM education, we analyzed equity research presentations and final written reflections from a graduate course for practicing teachers (n = 23) focused on STEM integration. Teacher participants demonstrated one of four advocacy orientations: (a) equity in classroom teaching, (b) STEM education, (c) equity in STEM education, or (d) neither equity nor STEM. Our analysis of teachers' final course reflections led us to develop a rubric using principles of grammar to evaluate the levels of agency evident in teachers' statements. Most teachers were at least minimally agentic for STEM, but fewer teachers were agentic for equity. Only four of 23 teachers were highly agentic for equity in STEM education. We identify a need for more purposeful scaffolding in professional learning to build teacher advocacy and agency for equity in STEM education. Future research should explore the high‐leverage practices in STEM teacher education that foster advocacy and agency.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1f1f8ad715470b8a0b7bc6f4ffc1920349ed7fa5",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.1002/tea.21970"
+  },
+  {
+   "openalex": "https://openalex.org/W4389441471",
+   "doi": "https://doi.org/10.4324/9781003297093-8",
+   "title": "Capitalizing on the Potential of Practice Based Preparation in Special Education Teacher Preparation",
+   "year": 2023,
+   "cited_by": 14,
+   "authors": [
+    "Melinda Marie Leko",
+    "Mary T. Brownell",
+    "Kristen Merrill O’Brien",
+    "Sarah A. Nagro"
+   ],
+   "venue": "Routledge eBooks",
+   "type": "book-chapter",
+   "abstract": "In this chapter, the authors present a conceptual framework based on Janssen et al.'s study that posits adaptive expertise in teachers which is fostered through the decomposition and recomposition of high-leverage practices through carefully sequenced practice-based learning opportunities (PLOs). Using the framework, the authors present research on five PLOs: simulations, video analysis, tutoring, coaching, and lesson study and then discuss how teacher educators can craft preparation programs that capitalize on the strengths of the PLOs along a continuum of controlled practice to authentic practice. The authors conclude with a discussion of the research that is needed in the field of special education teacher education and implications for future practice and policy.",
+   "groups": [
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4295886518",
+   "doi": "https://doi.org/10.33043/josep.2.2.6-17",
+   "title": "Role Play Activities in Small Programs: What, Why, Where, and How?",
+   "year": 2022,
+   "cited_by": 14,
+   "authors": [
+    "Colleen Wilkinson",
+    "Elizabeth Potts"
+   ],
+   "venue": "Journal of Special Education Preparation",
+   "type": "article",
+   "abstract": "Preservice teachers need many opportunities to practice teaching skills prior to using the skills in high-stakes settings like real, live classrooms. Role play is an accessible and flexible option for embedding skill practice into individual courses. They may focus on specific high-leverage practices (HLPs) and enable preservice teachers to engage in activities to use skills learned across courses. This article provides an analysis of why to use role play, suggestions on when to use role play, and steps and resources for creating and using your own role play activities. We conclude with lessons learned by our Small Special Education Program.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8baeadae73240ea0020fa89e700571c2c14b6e6f",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://openjournals.bsu.edu/JOSEP/article/download/3963/2125"
+  }
+ ]
+}

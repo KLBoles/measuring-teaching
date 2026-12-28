@@ -1,0 +1,120 @@
+{
+  "id": "pid",
+  "name": "Situation-specific skills (perception–interpretation–decision) video assessments",
+  "short": "PID video assessments",
+  "kind": "measure",
+  "category": "Noticing / video-based assessment",
+  "subject": "Mathematics",
+  "grades": "Primary and secondary",
+  "developer": "Sigrid Blömeke, Gabriele Kaiser, Johannes König and colleagues (TEDS-M research program)",
+  "summary": "These assessments measure teachers' situation-specific skills of perceiving important classroom events, interpreting them and deciding how to respond. They come from the 'competence as a continuum' model, which places these skills between teachers' knowledge and their classroom performance. Teachers watch short classroom videos and answer items, and the scores are scaled so groups can be compared over time.",
+  "dimensions": [
+    "Perception",
+    "Interpretation",
+    "Decision-making"
+  ],
+  "format": "Short classroom video vignettes followed by rated and open-response items scored by trained coders and scaled psychometrically. Versions exist for mathematics-specific and general-pedagogical content, including classroom management (for example CME-Decide with 12 short clips).",
+  "practice_domains": [
+    "Eliciting & interpreting student thinking",
+    "Classroom environment & management",
+    "Formative assessment & feedback"
+  ],
+  "tq_layer": [
+    "Situated perception & decision-making"
+  ],
+  "pbte_uses": [
+    "Representation (making practice visible)",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Used or adapted with PSTs",
+  "preservice_notes": "A video-based pre/post test with 175 German PSTs found small but significant gains in all three facets over a teaching internship, with interpretation driving development (W4394890319). Related instruments target PSTs' noticing in mathematical modeling (W3206188761) and decision-making in classroom management (W4389264473), and quasi-experiments compare video- and transcript-based seminars on PSTs' skills (W2585104819, W3037287457).",
+  "evidence_notes": "With 154 classrooms, teacher knowledge affected student progress only through teachers' situation-specific skills and instructional quality, not directly (W4214808482). Expert–novice comparisons separate the three facets and show growth from pre-service to practicing teachers, with little difference between early-career and experienced teachers (W4367548849, W3124297506). The modeling instrument showed content, elemental and construct validity evidence (W3206188761). Cross-national work flags cultural differences in what counts as good noticing (W3124297506).",
+  "access": "Varies/unclear",
+  "access_note": "Research instruments held by the developers; some papers and items are in German.",
+  "considerations": [
+    "Best suited to program-level research and evaluation; administration and scoring take training.",
+    "Videos and expected responses reflect the culture in which they were developed; check fit with your context.",
+    "The three facets give useful language for course design even without the formal test.",
+    "Pair with a knowledge measure (such as MKT) if you want to study the knowledge-to-practice chain.",
+    "Expect small gains over short interventions such as a single internship."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W2328446221",
+      "why": "Competence-as-a-continuum model underlying perception–interpretation–decision measures (Blömeke et al.)"
+    },
+    {
+      "openalex": "https://openalex.org/W4214808482",
+      "why": "Knowledge → situation-specific skills → instructional quality → student learning"
+    },
+    {
+      "openalex": "https://openalex.org/W2298609213",
+      "why": "Systematic review of perception, interpretation and decision-making research (no abstract harvested)"
+    },
+    {
+      "openalex": "https://openalex.org/W2422110985",
+      "why": "Cognitive versus situated approaches to teacher competence (no abstract harvested)"
+    },
+    {
+      "openalex": "https://openalex.org/W3006522857",
+      "why": "Analyses and validation of TEDS-M program instruments (no abstract harvested)"
+    },
+    {
+      "openalex": "https://openalex.org/W4367548849",
+      "why": "Expert–novice comparison of noticing facets and cognitive demands"
+    },
+    {
+      "openalex": "https://openalex.org/W3124297506",
+      "why": "Cross-sectional growth of noticing among Chinese teachers, with DIF analysis"
+    },
+    {
+      "openalex": "https://openalex.org/W2002050768",
+      "why": "Beginning primary teachers' development during induction (no abstract harvested)"
+    }
+  ],
+  "pst_papers": [
+    {
+      "openalex": "https://openalex.org/W4394890319",
+      "why": "175 PSTs assessed before and after teaching internships"
+    },
+    {
+      "openalex": "https://openalex.org/W3206188761",
+      "why": "Instrument validation with PSTs in a modeling context"
+    },
+    {
+      "openalex": "https://openalex.org/W4389264473",
+      "why": "CME-Decide administered to 284 PSTs"
+    },
+    {
+      "openalex": "https://openalex.org/W4367548849",
+      "why": "Master's-level PSTs compared with early-career and experienced teachers"
+    },
+    {
+      "openalex": "https://openalex.org/W3124297506",
+      "why": "152 PSTs at the end of initial teacher education included"
+    },
+    {
+      "openalex": "https://openalex.org/W2585104819",
+      "why": "Video- and transcript-based seminars on PSTs' classroom management skills (German; no abstract harvested)"
+    },
+    {
+      "openalex": "https://openalex.org/W3037287457",
+      "why": "Quasi-experiment on media-based learning and PSTs' classroom management skills (no abstract harvested)"
+    },
+    {
+      "openalex": "https://openalex.org/W3003429602",
+      "why": "Video-based interviews on science PSTs' situation-specific skills (no abstract harvested)"
+    }
+  ],
+  "related": [
+    "noticing",
+    "cva",
+    "tedsinstruct",
+    "mkt"
+  ],
+  "verify": [
+    "Names of specific instrument versions (e.g., TEDS-FU, TEDS-Validate) and their item formats",
+    "Whether English-language versions of the videos and items are available",
+    "Clip lengths and scoring procedures for the mathematics-specific instruments"
+  ]
+}

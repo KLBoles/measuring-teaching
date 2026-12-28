@@ -1,0 +1,61 @@
+{
+  "id": "class",
+  "name": "Classroom Assessment Scoring System",
+  "short": "CLASS",
+  "kind": "measure",
+  "category": "Observation protocol (content-general)",
+  "subject": "Content-general",
+  "grades": "Pre-K–12 (separate age-level versions, including K–3 and Secondary)",
+  "developer": "Robert Pianta, Karen La Paro and Bridget Hamre, University of Virginia",
+  "summary": "CLASS is an observation system for rating the quality of teacher–student interactions. It rests on the Teaching Through Interactions framework, which groups interactions into emotional, organizational and instructional domains. It began in early childhood and now has versions for older grades, including a secondary version (CLASS-S). It is used widely in research, program quality monitoring and professional development.",
+  "dimensions": ["Emotional Support", "Classroom Organization", "Instructional Support"],
+  "format": "Trained, certified observers rate live or video-recorded classroom segments on a set of dimensions grouped into three domains. The K–3 version has 10 dimensions. Studies in the harvested literature typically use segments of about 20 minutes and several cycles per lesson. Observers need formal training and certification before scoring.",
+  "practice_domains": [
+    "Classroom environment & management",
+    "Relational & emotional support",
+    "Formative assessment & feedback",
+    "Student sense-making & agency"
+  ],
+  "tq_layer": ["Classroom interactions & climate", "Enacted instructional practice"],
+  "pbte_uses": [
+    "Representation (making practice visible)",
+    "Decomposition (naming components of practice)",
+    "Field observation (practicum/student teaching)",
+    "Feedback & coaching",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Used or adapted with PSTs",
+  "preservice_notes": "CLASS has been used to track student teachers' observed classroom quality through the teacher education year and into early practice (W2045944309), and to rate pre-service teachers' lessons before and after a long internship, where scores did not rise and Instructional Support stayed low (W3010984600, W3201741225). A Norwegian study used CLASS as a shared language for supervising pre-service teachers across subjects (W4412978419), and a Finnish study paired CLASS ratings with a student teacher's stimulated-recall reflections (W4376507529). A randomized trial of a course built around CLASS videos and descriptions showed that teachers can learn to detect and enact effective interactions (W2128581962), which suggests a model for methods coursework.",
+  "evidence_notes": "Factor analyses support three distinct domains in pre-K, kindergarten and secondary samples (W2153562051, W2081919045, W2171721565). CLASS-S scores predicted secondary students' end-of-year achievement after controlling for prior scores (W2161513722). A meta-analysis of early childhood studies found associations with child outcomes that were in the expected direction but small (W2570997107). In MET, CLASS was one of five instruments compared against student achievement gains (W1862185716).",
+  "access": "Licensed or certification required",
+  "access_note": "Manuals and observer training and certification are sold commercially; scoring for research or evaluation normally requires certified observers.",
+  "considerations": [
+    "CLASS is content-general. It captures climate, organization and the quality of feedback and discussion, but not the mathematical quality of what is taught, so pair it with a math-specific tool such as MQI if mathematics is the focus.",
+    "Pre-service teachers' Instructional Support scores tend to be low and slow to change during field placements, so expect growth in this domain to need targeted support (W3010984600, W3201741225).",
+    "Certification is costly. Many programs use the CLASS dimensions as a vocabulary for supervision and video analysis without producing certified scores (W4412978419).",
+    "Ratings vary more across occasions than between teachers, so do not judge a candidate from a single observation (W2045944309)."
+  ],
+  "key_papers": [
+    {"openalex": "https://openalex.org/W2153562051", "why": "Development and pre-K field test: reliability and validity"},
+    {"openalex": "https://openalex.org/W2171721565", "why": "Secondary version: Teaching Through Interactions framework and three-domain factor structure"},
+    {"openalex": "https://openalex.org/W2161513722", "why": "CLASS-S predicts secondary student achievement"},
+    {"openalex": "https://openalex.org/W2085259499", "why": "Validity argument for observation protocols, illustrated with CLASS-S in algebra classrooms"},
+    {"openalex": "https://openalex.org/W2570997107", "why": "Systematic review and meta-analysis of links with child outcomes (early childhood)"},
+    {"openalex": "https://openalex.org/W2128581962", "why": "Randomized trial of a CLASS-based course on teacher–child interactions"},
+    {"openalex": "https://openalex.org/W1862185716", "why": "MET project comparison of CLASS with four other observation instruments"}
+  ],
+  "pst_papers": [
+    {"openalex": "https://openalex.org/W2045944309", "why": "CLASS-S used to track classroom quality during the teacher education year and two years of practice"},
+    {"openalex": "https://openalex.org/W3010984600", "why": "Pre-service PE teachers' videotaped lessons rated before and after a five-month internship"},
+    {"openalex": "https://openalex.org/W3201741225", "why": "Pre-service teachers' written reflections coded against CLASS dimensions"},
+    {"openalex": "https://openalex.org/W4412978419", "why": "CLASS used as a framework for supervising pre-service teachers across subjects"},
+    {"openalex": "https://openalex.org/W4376507529", "why": "Student teacher's and expert's interactions compared with CLASS and stimulated recall"},
+    {"openalex": "https://openalex.org/W1981869448", "why": "CLASS in mathematics lessons validated against eye-tracking of student and experienced teachers"}
+  ],
+  "related": ["fft", "met", "tripod", "basicdims", "icalt"],
+  "verify": [
+    "Current licensing and certification arrangements (Teachstone) and costs.",
+    "Exact list of dimensions in each age-level version, including whether the secondary version scores Student Engagement separately.",
+    "Scale points (commonly described as a 7-point scale) and the standard cycle length for K–12 versions."
+  ]
+}

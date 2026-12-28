@@ -1,0 +1,118 @@
+{
+  "id": "hlp",
+  "name": "High-Leverage Practices (TeachingWorks)",
+  "short": "HLPs",
+  "kind": "framework",
+  "category": "Practice framework",
+  "subject": "Content-general",
+  "grades": "K–12",
+  "developer": "TeachingWorks at the University of Michigan (Deborah Loewenberg Ball and colleagues)",
+  "summary": "The TeachingWorks high-leverage practices are a set of named teaching practices that beginning teachers should be able to do on day one, such as leading a group discussion or eliciting and interpreting student thinking. The list is not a scored instrument. It is a shared vocabulary that programs use to organize coursework, field experiences and assessments of candidates' practice. A separate set of high-leverage practices for special education was developed through the Council for Exceptional Children (CEC) and the CEEDAR Center.",
+  "dimensions": [
+    "Leading a group discussion",
+    "Explaining and modeling content, practices, and strategies",
+    "Eliciting and interpreting individual students' thinking",
+    "Setting up and managing small group work",
+    "Checking student understanding during and at the conclusion of lessons",
+    "Providing oral and written feedback to students"
+  ],
+  "format": "A list of 19 practices with short descriptions (the dimensions above are selected examples, not the full list). There is no scale, scoring rule or rater training attached to the list itself. Teacher educators turn a chosen practice into a rubric, a performance task or a rehearsal protocol, so the measurement quality depends on that local tool.",
+  "practice_domains": [
+    "Eliciting & interpreting student thinking",
+    "Orchestrating discussion & discourse",
+    "Explanation & representation of content",
+    "Classroom environment & management",
+    "Relational & emotional support",
+    "Formative assessment & feedback",
+    "Planning"
+  ],
+  "tq_layer": [
+    "Enacted instructional practice"
+  ],
+  "pbte_uses": [
+    "Decomposition (naming components of practice)",
+    "Approximation (scoring rehearsals/simulations)",
+    "Field observation (practicum/student teaching)",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Designed for PSTs",
+  "preservice_notes": "HLPs were written for initial preparation, and the harvested studies mostly use them to frame practice opportunities for candidates. In mathematics methods courses they have framed mixed-reality simulations in which candidates elicit and question students (scored by counting productive mathematical talk moves) and teacher learning cycles on launching a complex task. Much of the PST literature, especially on simulations, comes from the special-education HLP strand. Brownell and colleagues lay out a continuum of practice opportunities, from video analysis and rehearsal to coached classroom use, that maps well onto approximations of practice.",
+  "evidence_notes": "Because HLPs are a framework, there is no reliability or validity evidence for the list itself; evidence belongs to the rubrics built from it. Using MET project video, Cohen found that which practices look 'high-leverage' depends on the outcome: modeling and procedural strategy instruction predicted value-added on a high-stakes test but not on a low-stakes problem-solving test, and scores for orchestrating discourse were low and skewed. Others argue the practices need rethinking in justice-oriented ways. For the special-education set, Nelson and colleagues reviewed meta-analyses to map the research base behind each practice.",
+  "access": "Open",
+  "access_note": "The TeachingWorks list and descriptions are posted free online; the CEC special-education HLPs are also freely available.",
+  "considerations": [
+    "Pick one or two HLPs and build a tightly specified rubric for each; the list alone will not give reliable scores.",
+    "Pair a content-general HLP with a mathematics-specific tool (for example, the 5 Practices or a talk-move tally) so feedback addresses the mathematics.",
+    "Be clear with candidates whether you mean the TeachingWorks set or the special-education (CEC) set, since the two lists differ.",
+    "Cohen's MET-based analysis suggests that links between a practice and student outcomes depend on the outcome measure, so be cautious about claims that a practice 'works'.",
+    "Consider critiques that the practices can sideline equity unless justice-oriented aims are built into how they are taught and scored."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W2157762133",
+      "why": "Foundational argument for organizing teacher education around high-leverage practices (Ball & Forzani)"
+    },
+    {
+      "openalex": "https://openalex.org/W2081824497",
+      "why": "Review: places core and high-leverage practice teacher education in historical context."
+    },
+    {
+      "openalex": "https://openalex.org/W3107283966",
+      "why": "Evidence: uses MET video to show how 'high-leverage' status depends on the student outcome measure."
+    },
+    {
+      "openalex": "https://openalex.org/W2047239696",
+      "why": "Conceptual: argues for subject-specific high-leverage practices and tools (science), a model for math-specific sets."
+    },
+    {
+      "openalex": "https://openalex.org/W2998858581",
+      "why": "Critique: rethinking HLPs in justice-oriented ways."
+    },
+    {
+      "openalex": "https://openalex.org/W3173859882",
+      "why": "Development of the separate special-education HLP set (CEC/CEEDAR)."
+    },
+    {
+      "openalex": "https://openalex.org/W2982134762",
+      "why": "Framework: continuum of pedagogies (video, rehearsal, simulation, coached practice) for teaching HLPs."
+    }
+  ],
+  "pst_papers": [
+    {
+      "openalex": "https://openalex.org/W4224014190",
+      "why": "Elementary PSTs in a math methods course practiced eliciting and questioning in mixed-reality simulations; talk moves were counted."
+    },
+    {
+      "openalex": "https://openalex.org/W3035728959",
+      "why": "Novice math teachers explored the HLP of launching a complex task in a teacher learning cycle."
+    },
+    {
+      "openalex": "https://openalex.org/W1837065977",
+      "why": "Prospective elementary teachers' responses to unanticipated incorrect solutions (eliciting and responding to student thinking)."
+    },
+    {
+      "openalex": "https://openalex.org/W3042584073",
+      "why": "General and special education candidates used HLPs in a simulated (Mursion) environment."
+    },
+    {
+      "openalex": "https://openalex.org/W4394962825",
+      "why": "Pre-service general educators practiced HLPs through mixed-reality simulation."
+    },
+    {
+      "openalex": "https://openalex.org/W3155318815",
+      "why": "Faculty perceptions when starting a program built around HLPs."
+    }
+  ],
+  "related": [
+    "corepractices",
+    "nctm",
+    "rehearsal",
+    "mixedreality",
+    "spt"
+  ],
+  "verify": [
+    "The count of 19 TeachingWorks practices and the exact wording of the example practices; check whether TeachingWorks has since revised the list.",
+    "The CEC special-education set is usually described as 22 HLPs in four domains; confirm before stating it on the site.",
+    "Ball & Forzani's foundational papers on HLPs were not in the harvest and are not cited."
+  ]
+}

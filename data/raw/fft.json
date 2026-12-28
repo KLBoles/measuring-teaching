@@ -1,0 +1,1064 @@
+{
+ "id": "fft",
+ "name": "Framework for Teaching (Danielson)",
+ "query": "\"Framework for Teaching\" AND Danielson",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 192,
+  "preservice": 35,
+  "preservice_math": 10
+ },
+ "by_year": {
+  "2018": 21,
+  "2016": 20,
+  "2019": 18,
+  "2026": 18,
+  "2012": 14,
+  "2015": 13,
+  "2017": 12,
+  "2014": 11,
+  "2013": 10,
+  "2020": 9,
+  "2025": 9,
+  "2024": 7,
+  "2021": 5,
+  "2022": 5,
+  "2011": 4,
+  "1999": 3,
+  "2001": 3,
+  "2004": 2,
+  "2009": 2,
+  "1997": 1,
+  "2002": 1,
+  "2003": 1,
+  "2005": 1,
+  "2010": 1,
+  "2023": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W1862185716",
+   "doi": null,
+   "title": "Gathering Feedback for Teaching: Combining High-Quality Observations with Student Surveys and Achievement Gains. Research Paper. MET Project",
+   "year": 2012,
+   "cited_by": 454,
+   "authors": [
+    "Thomas J. Kane",
+    "Douglas O. Staiger"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "report",
+   "abstract": "There is a growing consensus that teacher evaluation in the United States is fundamentally broken. Few would argue that a system that tells 98 percent of teachers they are \"satisfactory\" benefits anyone--including teachers. The nation's collective failure to invest in high-quality professional feedback to teachers is inconsistent with decades of research reporting large disparities in student learning gains in different teachers' classrooms (even within the same schools). Many states and school districts are looking to reinvent the way they do teacher evaluation and feedback, and they want better tools. With the help of nearly 3,000 teacher-volunteers, the Measures of Effective Teaching (MET) project is evaluating alternative ways to provide valid and reliable feedback to teachers for professional development and improvement. In this report, the authors focus on the value of classroom observations. They test five different approaches to classroom observations. Each observation instrument is designed to do two things: (1) focus an observer's attention on specific aspects of teaching practice and (2) establish common evidentiary standards for each level of practice. In this report, the authors investigate the properties of the following five instruments: (1) Framework for Teaching (or FFT, developed by Charlotte Danielson of the Danielson Group); (2) Classroom Assessment Scoring System (or CLASS, developed by Robert Pianta, Karen La Paro, and Bridget Hamre at the University of Virginia); (3) Protocol for Language Arts Teaching Observations (or PLATO, developed by Pam Grossman at Stanford University); (4) Mathematical Quality of Instruction (or MQI, developed by Heather Hill of Harvard University); and (5) UTeach Teacher Observation Protocol (or UTOP, developed by Michael Marder and Candace Walkington at the University of Texas-Austin). Appended are: (1) Sample Restrictions Leading to Video Sample; and (2) Regression Coefficients Used for Criterion-Based Weighting. (This report was written with the assistance of Steve Cantrell, Jeff Archer, Sarah Buhayar, Kerri Kerr, Todd Kawakita, and David Parker. Contains 10 figures, 20 tables, and 45 footnotes.) [For related reports, see \"Gathering Feedback for Teaching: Combining High-Quality Observations with Student Surveys and Achievement Gains. Policy and Practice Summary. MET Project\" (ED540961) and \"Gathering Feedback for Teaching: Combining High-Quality Observations with Student Surveys and Achievement Gains. Poli",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W1797652430",
+   "doi": null,
+   "title": "Evaluations that Help Teachers Learn",
+   "year": 2011,
+   "cited_by": 301,
+   "authors": [
+    "Charlotte Danielson"
+   ],
+   "venue": "Educational leadership",
+   "type": "article",
+   "abstract": "Traditional systems of teacher evaluation are often ineffective because they rely on outmoded evaluative criteria, usually in the form of checklists; simplistic assessments, such as \"needs improvement\"; procedures that fail to differentiate between new and veteran teachers' experience and expertise; lack of consistency among evaluators; and one-way, top-down communication. Noted educator Charlotte Danielson suggests that we can remedy these characteristics by ensuring that teacher evaluation satisfies two important goals--that it assures teacher quality and promotes professional development. A two-year pilot program in Chicago Public Schools, which used Danielson's Framework for Teaching to measure teachers' classroom performance, has documented the benefits of this approach. Administrators and teachers noted that the framework provided a consistent definition of good teaching, opportunities to engage in meaningful conversations about practice, and a focus on what really matters in good teaching. This article addresses the topics of staff assessment, teacher supervision, and professional development. (Contains 1 figure and 1 endnote.)",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2065255936",
+   "doi": "https://doi.org/10.1177/001440290507100301",
+   "title": "Does Teacher Education Produce Better Special Education Teachers?",
+   "year": 2005,
+   "cited_by": 228,
+   "authors": [
+    "André A. Nougaret",
+    "Thomas E. Scruggs",
+    "Margo A. Mastropieri"
+   ],
+   "venue": "Exceptional Children",
+   "type": "article",
+   "abstract": "Twenty traditionally licensed first-year teachers and 20 first-year teachers with emergency provisional licensure were observed and evaluated by an experienced supervisor, unaware of licensure status, using a teacher rating scale with three subscales, based on a framework for teaching developed by Danielson (1996). The subscales included planning and preparation, classroom environment, and instruction. Teachers also completed self-ratings on a similar scale. Across all measures, traditionally licensed teachers were rated statistically significantly higher than were teachers holding emergency provisional licensure. Differences between the two groups were substantial, with effect sizes exceeding 1.5 standard deviation units. In sharp contrast, the two teacher groups did not rate themselves significantly different in teaching competence.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/77e5f913b1288e436b191e6db92446397a541e38",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2028694161",
+   "doi": "https://doi.org/10.1207/s15327930pje7904_4",
+   "title": "Examining the Relationship Between Teacher Evaluation and Student Assessment Results in Washoe County",
+   "year": 2004,
+   "cited_by": 210,
+   "authors": [
+    "Steven M. Kimball",
+    "Brad J. White",
+    "Anthony Milanowski",
+    "Geoffrey D. Borman"
+   ],
+   "venue": "Peabody Journal of Education",
+   "type": "article",
+   "abstract": "In this article, we describe findings from an analysis of the relationship between scores on a standards-based teacher evaluation system modeled on the Framework for Teaching (Danielson, 1996) and student achievement measures in a large Western school district. We apply multilevel statistical modeling to study the relationship between the evaluation scores and state and district tests of reading, mathematics, and a composite measure of reading and mathematics. Using a value-added framework, the teacher evaluation scores were included at the 2nd level, or teacher level, of the model when other student and teacher-level characteristics were controlled. This study provided some initial evidence of a positive association between teacher performance, as measured by the evaluation system, and student achievement. The coefficients representing the effects of teacher performance on student achievement were positive and were statistically significant in 4 of 9 grade-test combinations studied.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7ace900f1712d245488148dfe27f846385862b39",
+   "tldr": null,
+   "influential": 7,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2921332105",
+   "doi": null,
+   "title": "Teaching the Whole Child: Instructional Practices That Support Social-Emotional Learning in Three Teacher Evaluation Frameworks. Research-to-Practice Brief. Revised Edition",
+   "year": 2014,
+   "cited_by": 163,
+   "authors": [
+    "Nicholas P. Yoder"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "report",
+   "abstract": "Teachers help promote the social and emotional learning skills students need to be college and career ready, such as collaborating with others, monitoring their own behavior, and making responsible decisions. Social-emotional learning (SEL) is critical to the introduction of college and career readiness standards. To bridge the connection between social-emotional learning and the work that educators are already doing, educators need access to tools, supports, and resources on social-emotional learning that are integrated into existing teacher evaluation and professional development systems. Not only does this reinforce the importance of social-emotional learning, it avoids overburdening educators by layering on yet another separate initiative. Ensuring that the teacher evaluation systems privilege and reinforce the successful teaching of these competencies is, therefore, of critical importance. To aid this critical work, this Research-to-Practice Brief aims to do the following: (1) Identify the teaching practices that promote student social-emotional learning, which in turn are critical for student academic learning; and (2) Showcase how three popular professional teaching frameworks (the Danielson \"Framework for Teaching,\" the Classroom Assessment Scoring System observation instrument, and the Marzano observation protocol) embed practices that influence not only student academic learning but also student social and emotional competencies. Although this Research-to-Practice Brief discusses one approach to connect social-emotional learning to other initiatives (connecting general teaching practices that promote SEL to current professional teaching frameworks), there are multiple ways to integrate SEL. Action steps to help states better support educators as they teach the whole child are provided.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W24316693",
+   "doi": null,
+   "title": "Rethinking Teacher Evaluation in Chicago: Lessons Learned from Classroom Observations, Principal-Teacher Conferences, and District Implementation. Research Report",
+   "year": 2011,
+   "cited_by": 149,
+   "authors": [
+    "Lauren Sartain",
+    "Sara Ray Stoelinga",
+    "Eric R. Brown"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "report",
+   "abstract": "This report summarizes findings from a two-year study of Chicago's Excellence in Teaching Pilot, which was designed to drive instructional improvement by providing teachers with evidence-based feedback on their strengths and weaknesses. The pilot consisted of training and support for principals and teachers, principal observations of teaching practice conducted twice a year using the Charlotte Danielson Framework for Teaching, and conferences between the principal and the teacher to discuss evaluation results and teaching practice. Although the findings from this report focus on a specific pilot in a specific city, they have broad implications for districts and states nationwide that are working to design and develop evaluation systems that rely on classroom observations to differentiate among teachers and drive instructional improvement. Overall, the authors found that the Excellence in Teaching Pilot was an improvement on the old evaluation system and worked as it was designed and intended, introducing an evidence-based observation approach to evaluating teachers and creating a shared definition of effective teaching. At the same time, the new system faced a number of challenges, including weak instructional coaching skills and lack of buy-in among some principals. Specific findings include: (1) The classroom observation ratings were valid measures of teaching practice; (2) The classroom observation ratings were reliable measures of teaching practice; (3) Principals and teachers said that conferences were more reflective and objective than in the past and were focused on instructional practice and improvement; and (4) Over half of principals were highly engaged in the new evaluation system. Appended are: (1) Charlotte Danielson Framework for Teaching Modified for Use in Chicago Public Schools; (2) Chicago Public Schools Evaluation Checklist; (3) Danielson Framework Training for Pilot Principals and Teachers; (4) Quantitative Data and Statistical Models; and (5) Qualitative Data and Analytic Methods. (Contains 13 tables, 17 figures and 23 endnotes.) [This paper was written with Stuart Luppescu, Kavita Kapadia Matsko, Frances K. Miller, Claire E. Durwood, Jennie Y. Jiang, and Danielle Glazer. For the first year report, \"Rethinking Teacher Evaluation: Findings from the First Year of the Excellence in Teaching Project in Chicago Public Schools. Policy Brief,\" see ED512286.]",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W1510953796",
+   "doi": "https://doi.org/10.1023/a:1012752725765",
+   "title": "Assessment of Teacher Reactions to a Standards-Based Teacher Evaluation System: A Pilot Study",
+   "year": 2001,
+   "cited_by": 146,
+   "authors": [
+    "Anthony Milanowski",
+    "Herbert G. Heneman"
+   ],
+   "venue": "Journal of Personnel Evaluation in Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/23e652eeabfc8b9e9bbbc4c61ed9b71f77b72e8a",
+   "tldr": null,
+   "influential": 12,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2161253653",
+   "doi": "https://doi.org/10.1177/1534508413514103",
+   "title": "Examining the Use of Classroom Observations in the Evaluation of Special Education Teachers",
+   "year": 2013,
+   "cited_by": 117,
+   "authors": [
+    "Nathan D. Jones",
+    "Mary T. Brownell"
+   ],
+   "venue": "Assessment for Effective Intervention",
+   "type": "article",
+   "abstract": "A primary focus of recent educational policymaking has been on improving measures of teaching effectiveness, attributable in part to recent federal policies such as the Race to the Top initiative and Investing in Innovation. To date, neither researchers nor practitioners have arrived at a consensus on the best methods for evaluating special educators. While value-added scores are likely not suitable for the majority of special education teachers, observation systems appear to be more promising because they can be used across a variety of instructional settings and formats. To illustrate the steps that would be necessary to validate observation systems for use with special educators, we examine the observation system being most commonly used in school districts—Charlotte Danielson’s Framework for Teaching (FFT). Drawing on empirical research, we propose a definition of effective special education teaching, and we then use this definition to frame our investigation into FFT. We conclude with a series of recommendations for research that would establish the validity of using FFT to evaluate special educators. We also describe how the challenges specific to FFT would generalize to other observation systems.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f0d5c5e8378ad190599982331e1a7da319a7064b",
+   "tldr": null,
+   "influential": 19,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2914418202",
+   "doi": "https://doi.org/10.1007/s11092-018-09291-3",
+   "title": "Classroom observation systems in context: A case for the validation of observation systems",
+   "year": 2019,
+   "cited_by": 66,
+   "authors": [
+    "Shuangshuang Liu",
+    "Courtney A. Bell",
+    "Nathan D. Jones",
+    "Daniel F. McCaffrey"
+   ],
+   "venue": "Educational Assessment, Evaluation and Accountability",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7ffab788106c5be32bfe216894b2b0d14f55fa5a",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W12648568",
+   "doi": null,
+   "title": "Keeping Improvement in Mind",
+   "year": 2012,
+   "cited_by": 63,
+   "authors": [
+    "Paul Mielke",
+    "Tony Frontier"
+   ],
+   "venue": "Educational leadership",
+   "type": "article",
+   "abstract": "Like high-stakes student assessment, high-stakes teacher evaluation threatens to be an occasional event that is disconnected from day-to-day teaching and learning, producing results that do not help teachers improve their performance and placing teachers in a passive role as recipients of external judgment. For several years, the authors have worked with teams of teachers, helping them develop their capacity for self-assessment using two prominent, comprehensive frameworks for effective practice: Robert Marzano's Art and Science of Teaching model (2007) and Charlotte Danielson's Framework for Teaching (2007). Both of these models systematically describe various components of research-based effective classroom practices. Through this work, the authors have come to understand that as valuable as such comprehensive frameworks can be, it's not enough to simply put them in place as rubrics that supervisors use to rate teachers' effectiveness. Just as students need to be actively involved and empowered as partners in classroom assessment (Stiggins, 2004), teachers need to be actively involved and empowered as leaders in the formative use of the tools that will be the basis for their own summative evaluation. The most effective supervision and evaluation systems empower teachers to accurately assess their own practice and self-diagnose areas for growth. In such systems, teachers use comprehensive frameworks throughout the school year to collect data related to their teaching, reflect on their practice, and identify specific instructional strategies they can work on to improve their repertoire of skills. The school culture in such systems supports teachers by recognizing the need for improvement as an asset rather than a liability. Some of the beliefs that are central to such supervision and evaluation systems are highlighted.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2503886425",
+   "doi": "https://doi.org/10.1016/j.tate.2016.07.026",
+   "title": "Behaviorally anchored rating scales: An application for evaluating teaching practice",
+   "year": 2016,
+   "cited_by": 60,
+   "authors": [
+    "Michelle P. Martín‐Raugh",
+    "Richard J. Tannenbaum",
+    "Cynthia M. Tocci",
+    "Clyde M. Reese"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/996b69b1699358774ca7d352de46cd0ddfbc13e9",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1675381551",
+   "doi": null,
+   "title": "Gathering Feedback for Teaching: Combining High-Quality Observations with Student Surveys and Achievement Gains. Policy and Practice Brief. MET Project",
+   "year": 2012,
+   "cited_by": 57,
+   "authors": [
+    "Thomas J. Kane",
+    "Douglas O. Staiger"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "report",
+   "abstract": "Research has long been clear that teachers matter more to student learning than any other in-school factor. Improving the quality of teaching is critical to student success. Yet only recently have many states and districts begun to take seriously the importance of evaluating teacher performance and providing teachers with the feedback they need to improve their practice. The MET project is working with nearly 3,000 teacher-volunteers in public schools across the country to improve teacher evaluation and feedback. MET project researchers are investigating a number of alternative approaches to identifying effective teaching: systematic classroom observations; surveys collecting confidential student feedback; a new assessment of teachers' pedagogical content knowledge; and different measures of student achievement. In this report, the authors investigate the properties of the following five instruments for classroom observation: (1) Framework for Teaching (or FFT, developed by Charlotte Danielson of the Danielson Group); (2) Classroom Assessment Scoring System (or CLASS, developed by Robert Pianta, Karen La Paro, and Bridget Hamre at the University of Virginia); (3) Protocol for Language Arts Teaching Observations (or PLATO, developed by Pam Grossman at Stanford University); (4) Mathematical Quality of Instruction (or MQI, developed by Heather Hill of Harvard University); and (5) UTeach Teacher Observation Protocol (or UTOP, developed by Michael Marder and Candace Walkington at the University of Texas-Austin). (Contains 11 figures and 16 endnotes.) [For related reports, see \"Gathering Feedback for Teaching: Combining High-Quality Observations with Student Surveys and Achievement Gains. Research Paper. MET Project\" (ED540960) and \"Gathering Feedback for Teaching: Combining High-Quality Observations with Student Surveys and Achievement Gains. Policy and Practice Summary. MET Project\" (ED540961).]",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2343138794",
+   "doi": "https://doi.org/10.1108/ijmce-09-2015-0025",
+   "title": "Coaching for professional growth in one Australian school: “oil in water”",
+   "year": 2016,
+   "cited_by": 49,
+   "authors": [
+    "Deborah M. Netolicky"
+   ],
+   "venue": "International Journal of Mentoring and Coaching in Education",
+   "type": "article",
+   "abstract": "Purpose – The purpose of this paper is to build knowledge around the use of coaching to develop teachers’ professional practice in schools. It surfaces insider perspectives of teachers and school leaders in one Australian school, during the development of a model for teacher growth, which used a combination of cognitive coaching and the Danielson Framework for Teaching. Design/methodology/approach – A narrative approach to interview data were used to examine the perspectives of 14 educators – teachers and school leaders – involved in the implementation of a school-based cognitive coaching model. Findings – This study found that being a coach is an empowering and identity-shaping experience, that coaching for empowerment and capacity building benefits from a non-hierarchical relationship, and that coaching can be enhanced by the use of additional tools and approaches. Implementing a school-based cognitive coaching model, in conjunction with the Danielson Framework for Teaching, can have unexpected impacts on individuals, relationships, and organizations. As described by a participant, these butterfly effects can be non-linear, like “oil in water.” Originality/value – In examining teacher and school leader perceptions of a coaching model that trusts teachers’ capacity to grow, this paper shows what coaching and being coached can look like in context and in action. It reveals that cognitive coaching and the Danielson Framework for Teaching can be congruent tools for positive teacher and organizational growth, requiring a slow bottom-up approach to change, an organizational culture of trust, and coaching relationships free from judgment or power inequity. It additionally shows that the combination of being a coach, and also being coached, can facilitate empowerment, professional growth, and changes in belief and practice.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a65f7b6c312d69bc3984cbeaf4ded641432f8178",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3043208851",
+   "doi": "https://doi.org/10.1177/0022219420941804",
+   "title": "Danielson’s Framework for Teaching: Convergence and Divergence With Conceptions of Effectiveness in Special Education",
+   "year": 2020,
+   "cited_by": 47,
+   "authors": [
+    "Hannah Morris Mathews",
+    "Kristabel Stark",
+    "Nathan D. Jones",
+    "Mary T. Brownell",
+    "Courtney A. Bell"
+   ],
+   "venue": "Journal of Learning Disabilities",
+   "type": "article",
+   "abstract": "Danielson's Framework for Teaching (FFT) is currently used in more than 20 states to inform teacher evaluation and professional learning. To investigate whether FFT promotes instruction that appropriately responds to the needs of students with learning disabilities, we conduct a systematic content analysis of the instructional approach emphasized in the FFT's Instructional Domain (Domain 3) of Danielson's FFT. We frame our study using cognitive load theory and research regarding effective instruction for students with disabilities. We end by discussing implications regarding the evaluation and development of effective teaching for students with learning disabilities.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e9a2c138ccdac5f14d2a73b0f949096006033a33",
+   "tldr": "A systematic content analysis of the instructional approach emphasized in the FFT’s Instructional Domain (Domain 3) of Danielson's FFT is conducted to investigate whether FFT promotes instruction that appropriately responds to the needs of students with learning disabilities.",
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2326423912",
+   "doi": "https://doi.org/10.1093/cs/33.1.61",
+   "title": "Danielson's Framework for Teaching",
+   "year": 2011,
+   "cited_by": 47,
+   "authors": [
+    "M. E. Alvarez",
+    "Corrine Anderson-Ketchmark"
+   ],
+   "venue": "Children & Schools",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/73c34ba8b24b19d8ca5bab6eadbe1e9ae4ae162b",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2945719774",
+   "doi": "https://doi.org/10.1016/j.jsp.2019.05.004",
+   "title": "Converging on quality: Examining multiple measures of teaching effectiveness",
+   "year": 2019,
+   "cited_by": 43,
+   "authors": [
+    "Lia E. Sandilos",
+    "Wesley A. Sims",
+    "Kate E. Norwalk",
+    "Linda A. Reddy"
+   ],
+   "venue": "Journal of School Psychology",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ed5c39cf3477180ee172237a5c498fd4aa8a79cc",
+   "tldr": "Across content areas in middle school grades, the CLASS, FFT, and Tripod exhibited moderate to high-moderate convergent validity, and average student and observer scores were positively related to VAM scores, whereas variability in scores demonstrated negative relations to Vam scores.",
+   "influential": 3,
+   "oa_pdf": "https://escholarship.org/content/qt26r211d4/qt26r211d4.pdf?t=ptng8i"
+  },
+  {
+   "openalex": "https://openalex.org/W2324405986",
+   "doi": "https://doi.org/10.1016/j.tate.2016.03.012",
+   "title": "The examination of a teacher candidate assessment rubric: A confirmatory factor analysis",
+   "year": 2016,
+   "cited_by": 40,
+   "authors": [
+    "Camille Lawrence Bryant",
+    "Saoussan Maarouf",
+    "Jan Gunnels Burcham",
+    "Deirdre Greer"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3697a691b075d330e2adae75e42b839187e83ee6",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2937759268",
+   "doi": "https://doi.org/10.1177/1048371319840653",
+   "title": "Reimagining Music Teacher Collaboration: The Culture of Professional Learning Communities as Professional Development Within Schools and Districts",
+   "year": 2019,
+   "cited_by": 34,
+   "authors": [
+    "Sharyn L. Battersby"
+   ],
+   "venue": "Journal of General Music Education",
+   "type": "article",
+   "abstract": "Music educators are continually seeking new ways to better their practice and improve student learning. Professional learning communities are a type of collaborative community that when administered successfully provide a forum for music educators to become active participants in both their own learning and that of their students. While the notion of professional learning communities has been around since the 1990s, they have received renewed attention more recently due to the adaptation and implementation of Danielson’s popular Framework for Teaching, which has been implemented in many school districts across the country. Teachers facing the challenge of reshaping the culture of their music programs and seeing their initiative sustained will devise elements that will become embedded in that (school) culture. Supportive and shared leadership, shared values and vision, and collective learning are just some of the attributes that can contribute to student learning and the professional development of music teachers.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5a7dcdfff7ef0d6f7e6856cbb7ad08ecd83ebfdd",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2265973716",
+   "doi": null,
+   "title": "Framing Discussions about Teaching",
+   "year": 2015,
+   "cited_by": 34,
+   "authors": [
+    "Charlotte Danielson"
+   ],
+   "venue": "Educational leadership",
+   "type": "article",
+   "abstract": "Danielson's Framework for Teaching has provided a common language for discussions of teaching practice for almost 20 years. Many educators love the Framework's comprehensiveness; they find the specific language to be useful as they strive to improve their practice. For other educators, however, the Framework's 22 components and 76 smaller elements are just too much. They find that the Framework encompasses too much detail to permit focus on the important ideas about teaching. To respond to this need, Danielson introduces a revised organization of the Framework, which she believes will help structure professional conversations even better than the original. The streamlined Framework rearranges the components of teaching into six clusters: (1) clarity of instructional purpose and accuracy of content; (2) safe, respectful, supportive, and challenging learning environment; (3) classroom management; (4) student intellectual engagement; (5) successful learning by all students; and (6) professionalism.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W341738636",
+   "doi": null,
+   "title": "Rethinking Teacher Evaluation: Findings from the First Year of the Excellence in Teaching Project in Chicago Public Schools. Policy Brief",
+   "year": 2010,
+   "cited_by": 32,
+   "authors": [
+    "Lauren Sartain",
+    "Sara Ray Stoelinga",
+    "Emily Krone"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "report",
+   "abstract": "Researchers have raised a number of questions about whether student achievement data can be used fairly or accurately for purposes of teacher evaluation. Others have noted that achievement data alone cannot provide teachers with the information they need to improve their practice. Recognizing these limitations, the federal government and many states have specified that student test score data should be just one of a variety of measures used to evaluate teachers. Other measures would likely include some form of classroom observation, which in turn has generated new demand for tools that principals and others can use to judge whether effective teaching is taking place. The Charlotte Danielson Framework for Teaching, which attempts to delineate the observable components of effective teaching, is perhaps the most well-known example of such a tool. Districts including Chicago, Cincinnati, and Las Vegas have adopted the Framework to structure teacher evaluation. A team of researchers from the Consortium on Chicago School Research (CCSR) at the University of Chicago is studying the implementation of the Danielson Framework in Chicago Public Schools (CPS) and providing real-time, objective feedback to the district on its new pilot teacher evaluation program, the Excellence in Teaching Project. This policy brief describes the first year of implementation in CPS and highlights key early findings and policy implications from the study. The findings presented are relevant for policymakers contemplating how best to support the design and development of effective teacher evaluation systems. They are particularly important for districts seeking valid, reliable ways to measure and evaluate the complex activity of teaching. (Contains 12 footnotes.)",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2276498490",
+   "doi": null,
+   "title": "Does Better Observation Make Better Teachers?",
+   "year": 2015,
+   "cited_by": 31,
+   "authors": [
+    "Matthew P. Steinberg",
+    "Lauren Sartain"
+   ],
+   "venue": "Education next",
+   "type": "article",
+   "abstract": "This article examines a unique intervention in Chicago Public Schools (CPS) to uncover the causal impact on school performance of an evaluation system based on highly structured classroom observations of teacher practice. An iterative process of observation and conferencing focused on improving lesson planning and preparation, the classroom environment, and instructional techniques should drive positive changes in teacher practice. As teachers refine their skills and learn how best to respond to their students' learning needs, student performance should improve. Recent evidence from Cincinnati Public Schools confirms that providing midcareer teachers with evaluative feedback based on the Danielson Framework for Teaching observation system can promote student-achievement growth in math, both during the school year in which the teacher is evaluated and in the years after evaluation (see \"Can Teacher Evaluation Improve Teaching?\" research, Fall 2012).",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2954235616",
+   "doi": "https://doi.org/10.1016/j.stueduc.2019.05.001",
+   "title": "Use of observational measures to predict student achievement",
+   "year": 2019,
+   "cited_by": 25,
+   "authors": [
+    "Linda A. Reddy",
+    "Anh N. Hua",
+    "Christopher M. Dudek",
+    "Ryan J. Kettler",
+    "Adam J. Lekwa",
+    "Ilona Arnold-Berkovits",
+    "Kevin Crouse"
+   ],
+   "venue": "Studies In Educational Evaluation",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1745a68eb90bb069da8732dd75725cd622dfc413",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2778776793",
+   "doi": "https://doi.org/10.1177/1534508417745628",
+   "title": "Using Observational Assessment to Inform Professional Development Decisions: Alternative Scoring for the Danielson Framework for Teaching",
+   "year": 2017,
+   "cited_by": 25,
+   "authors": [
+    "Ryan J. Kettler",
+    "Linda A. Reddy"
+   ],
+   "venue": "Assessment for Effective Intervention",
+   "type": "article",
+   "abstract": "The Framework for Teaching (FFT) is one of the most widely used observational systems for evaluating teacher effectiveness and driving professional development conversations in schools. This study contrasts reliability and validity evidence relevant to the FFT as traditionally scored with evidence relevant to a composite scoring approach that connects to specific practice feedback. The FFT is typically interpreted at the domain level and at an overall total level using four categories of teacher effectiveness—unsatisfactory, basic, proficient, and distinguished—scored without computational rules governing relationships between the 22 components and four domains. For this study, the composite scoring approach was computed by averaging the components nested within each domain. A sample of 156 teachers and 34 trained school administrators from 12 high-poverty charter schools used the FFT as part of regular evaluation practices, yielding an extant set of de-identified data. Results indicate the composite scores were internally consistent at the domain and total levels. In comparison with traditional scores, the composite scores were more stable across time, as well as more predictive of student growth in reading and mathematics achievement. Implications for professional development and educator evaluation are discussed.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/fb212a69b1fc44e3abbdc095189ccf2113f56a20",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2981672280",
+   "doi": "https://doi.org/10.1002/tesq.544",
+   "title": "Can English Learner Teacher Effectiveness Be Observed? Validation of an EL‐Modified Framework for Teaching",
+   "year": 2019,
+   "cited_by": 22,
+   "authors": [
+    "Maria R. Coady",
+    "M. David Miller",
+    "Zeyuan Jing",
+    "Deon Victoria Heffington",
+    "Mark Preston S. Lopez",
+    "Aleksandra Ita Olszewska",
+    "Ester J. de Jong",
+    "Tuba Yılmaz",
+    "Raisa Ankeny"
+   ],
+   "venue": "TESOL Quarterly",
+   "type": "article",
+   "abstract": "Across the United States, school districts have adopted various methods to capture what effective teachers do to facilitate student learning. Some of these methods include peer lesson studies where teachers co‐plan and co‐evaluate their work, examining student standardized tests scores to align teachers with student learning outcomes, and using a teacher observation protocol to examine in‐class instructional practices and evaluate teachers. These methods have been used across the teaching profession with generalized student populations. The Danielson Group Framework for Teaching (FFT) is one observation protocol that has been used throughout the United States as a tool to examine teacher effectiveness in the context of teacher evaluations (Campbell & Ronfeldt, 2018, American Educational Research Journal, 55, 1233). In its traditional form, the FFT protocol does not capture the specialized work of teachers of English learner (EL) students in mainstream inclusive classrooms. This article examines the modification and validation of an EL‐modified FFT observation protocol across two of the four domains of the FFT. Findings demonstrate that the EL‐modified FFT instrument is both valid and reliable as an observation tool for teachers of EL students in mainstream inclusive classrooms.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b610d80699eb9552fece33ba085e3c052f247cf1",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2889788217",
+   "doi": "https://doi.org/10.1080/10627197.2018.1513788",
+   "title": "Strategies for Assessing Classroom Teaching: Examining Administrator Thinking as Validity Evidence",
+   "year": 2018,
+   "cited_by": 22,
+   "authors": [
+    "Courtney A. Bell",
+    "Nathan D. Jones",
+    "Yi Qi",
+    "Jennifer M. Lewis"
+   ],
+   "venue": "Educational Assessment",
+   "type": "article",
+   "abstract": "All 50 states use observations to evaluate practicing teachers, but we know little about how administrators actually reason when they use those observation protocols. Drawing on think-aloud and stimulated recall data, this study describes the types of strategies and warrants practicing administrators used when rating with their district’s observation protocol. Administrators in a large urban district used an observation protocol aligned to Danielson’s Framework for Teaching to rate a brief lesson clip. Administrators’ thinking was recorded, clarified, and inductively coded. Findings suggest administrator thinking and justification is complex even for short lengths of instruction. Administrators used a range of reasoning strategies, many of which were not sanctioned by their training. Exploratory analyses suggest strategy use was not related to the accuracy of ratings. Implications for the validity of teacher observation scores in high-stakes settings are considered.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/66ba3413d9d4162f53151c6f82d122e5f1a80901",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2287647120",
+   "doi": null,
+   "title": "From Local to Global: Making the Leap In Teacher Education",
+   "year": 2015,
+   "cited_by": 21,
+   "authors": [
+    "Hillary Parkhouse",
+    "Jocelyn Anne Glazier",
+    "Ariel Tichnor‐Wagner",
+    "Jessie Montana Cain"
+   ],
+   "venue": "International Journal of Global Education (IJGE)",
+   "type": "article",
+   "abstract": "As the world becomes increasingly globalized, teachers must prepare a diverse group of students with new skills and mindsets necessary to engage in this global environment. This requires changes in teacher education, including expansion of instructional lenses from the local to the global. This case study examined how one teacher educator attempted to incorporate global competency into her course on culturally responsive teaching. Using surveys, document analysis, observations, and interviews with both the instructor and her students, the researchers found that some global competencies were developed. Ultimately, however, many areas of global competence were not addressed, due to the course’s focus on personal dispositions over practices and on local issues over global ones. We recommend that teacher education programs include a separate course on global competency, as well as more training for teacher educators on how best to develop globally competent pedagogy in pre- and in-service teachers. Keywords: Local, Global, Teacher Education References Apple, M.W. (2011). Global crises, social justice, and teacher education. Journal of Teacher Education, 66(2), 222 – 234. Banks, J. A. (2001). Citizenship education and diversity implications for teacher education. Journal of Teacher Education, 52(1), 5-16. Banks, J. A. (2007). Multicultural education: Characteristics and goals. In J.A. Banks & C.A.M. Banks (Eds.), Multicultural Education: Issues and Perspectives (6th ed., rev., pp. 3-30). New York: Wiley. Ben-Peretz, M., Kleeman, S., Richenberg, R., & Shimoni, S., Eds. (2012). Teacher educators as members of an evolving profession. Langham, MD: Rowman & Littlefield. Blevins, D. M. (2011). New Directions in Citizenship Education: Globalization, State Standards and an Ethical/Critical Social Studies Curriculum. Doctoral dissertation. The Ohio State University. Christenson, Linda. (1998). Where I'm from. Rethinking Schools, 12(2), 22-23. Coffey, A. J. & Atkinson, P. A. (1996). Making sense of qualitative data. Thousand Oaks, CA: Sage. Cushner, K., & Mahon, J. (2002). Overseas student teaching: Affecting personal, professional and global competencies in an age of globalization. Journal of Studies in International Education, 6, 44-58. Cushner. K. (2012). Intercultural Competence for Teaching and Learning. In B. Shaklee and S. Baily (Eds.) A Framework for Internationalizing Teacher Education, 41-59. Lanham, MD: Rowman Littlefield. Darling-Hammond, L. (2010). The flat ",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4255103603",
+   "doi": "https://doi.org/10.3886/icpsr34771.v2",
+   "title": "Measures of Effective Teaching: 1 - Study Information",
+   "year": 2013,
+   "cited_by": 15,
+   "authors": [
+    "Bill And Melinda Gates Foundation"
+   ],
+   "venue": "ICPSR Data Holdings",
+   "type": "dataset",
+   "abstract": "The Measures of Effective Teaching Project (MET) The MET project is based on two premises: First, a teacher's evaluation should depend to a significant extent on his/her students' achievement gains; second, any additional components of the evaluation (e.g., classroom observations) should be valid predictors of student achievement gain. Student achievement was measured in two ways -- through existing state assessments, designed to assess student progress on the state curriculum for accountability purposes, and supplemental assessments, designed to assess higher-order conceptual understanding. The supplemental assessments used were Stanford 9 Open-Ended Reading Assessment in grades 4 through 8, Balanced Assessment in Mathematics (BAM) in grades 4 through 8, and the ACT QualityCore series for Algebra I, English 9, and Biology. Panoramic digital video of classroom sessions were taken of participating teachers and students, teachers submitted commentary on their lessons (e.g., specifying the learning objective) and then trained raters scored the lesson based on classroom observation protocols using the following five observation protocols: Classroom Assessment Scoring System (CLASS), developed by Robert Pianta, University of Virginia Framework for Teaching, developed by Charlotte Danielson Mathematical Quality of Instruction (MQI), developed by Heather Hill, Harvard University, and Deborah Loewenberg Ball, University of Michigan Protocol for Language Arts Teaching Observations (PLATO), developed by Pam Grossman, Stanford University Quality Science Teaching (QST) Instrument, developed by Raymond Pecheone, Stanford University A subset of the videos also are being scored using an observational protocol developed by the National Board for Professional Teaching Standards (NBPTS) and using the UTeach Observational Protocol (UTOP), developed by the UTeach Preparation Program. Close to 3,000 teacher volunteers from across the following six, predominantly urban, school districts participated in the MET project: Charlotte-Mecklenburg Schools, Dallas Independent School District, Denver Public Schools, Hillsborough County Public Schools, Memphis City Schools, and the New York City Department of Education. Participants teach math and English language arts (ELA) in grades 4-8, Algebra I, grade 9 English, and high school biology. The Study Information Release Contained in this release are a comprehensive user guide, an observation measures report, a randomization file, a vide",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W146882415",
+   "doi": null,
+   "title": "Development and Validation of Student Teaching Performance Assessment Based on Danielson's Framework for Teaching.",
+   "year": 2002,
+   "cited_by": 14,
+   "authors": [
+    "Woan-Jue J. Benjamin"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "conference-paper",
+   "abstract": "This study examined the validity and reliability of a newly developed instrument for performance assessment of teachers. The instrument was based on the \"framework for teaching\" proposed by C. Danielson, a framework that identifies the aspects of a teacher's responsibilities that have been documented through empirical studies and theoretical research as promoting student learning. The University Supervisors Evaluation Report (USER) was developed based on 22 components in the 4 domains of Danielson's framework. Two slightly modified instruments, the Students Self-Report and the Cooperating Teacher's Evaluation Report (CTER), were developed for the purpose of validation. A panel of 23 members, including students, cooperating teachers, and university supervisors, was asked to evaluate the contents of each instrument in relation to the four domains of Danielson's framework. Thirty-three complete data sets were collected from student teachers and their cooperating teachers and university supervisors. In general, the internal consistency reliability within each domain was reasonably high except for domain 4 of the CTER. The interrater reliability was also high, as scores among students, cooperating teachers, and university supervisors were consistent. Some items, however, were deemed not suitable after careful examination, and these may be eliminated from the instrument. Overall, the new instrument was found to have high content validity and construct validity, but the concurrent validity comparing the existing assessment tool with the newly developed instrument was low. The existing instrument had never been validated, and may not have been appropriate for evaluating student teacher competence. Appendix A contains Danielsons framework, and Appendix B contains the instrument.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W846072692",
+   "doi": null,
+   "title": "Does better observation make better teachers: New evidence from a teacher evaluation pilot in Chicago",
+   "year": 2015,
+   "cited_by": 11,
+   "authors": [
+    "Matthew P. Steinberg",
+    "Lauren Sartain"
+   ],
+   "venue": "Education next",
+   "type": "article",
+   "abstract": "OF ALL SCHOOL-LEVEL FACTORS related to student learning and achievement, the quality of the student's teacher is the most important. Yet the teacher evaluation systems in use in American school districts historically have been unable to differentiate teachers who improve student learning from lower-performing educators. Many have failed to differentiate teachers at all. A 2009 study by The New Teacher Project found that satisfactory or unsatisfactory were the only ratings available to school administrators in many districts, and that more than 99 percent of teachers in those districts were deemed satisfactory. Improving methods for evaluating teacher performance and using the resulting information to change teaching practice has been a focus of recent reform efforts. According to the National Council on Teacher Quality, 32 states and the District of Columbia altered their teacher-evaluation policies in recent years to incorporate multiple methods of assessing and evaluating teachers, spurred in part by the federal Race to the Top competition. And each of the 43 states to which the Obama administration has granted a waiver from No Child Left Behind is now in the process of implementing evaluation systems that employ multiple measures of classroom performance, including student achievement data. These systems differentiate among three or more performance levels and are used to inform personnel decisions. While much of the debate over these new evaluation systems centers on their use of student test-score data to measure a teacher's value added to student learning, classroom observations remain critically important. Most teachers work in grades or subjects in which standardized tests are not administered and therefore will not have a value-added score. Even when students' test scores are available, classroom observations may capture dimensions of teachers' performance that are important but not reflected in those scores. Finally, value-added scores on their own do not tell teachers how they might improve their practice and thereby raise student achievement. We examine a unique intervention in Chicago Public Schools (CPS) to uncover the causal impact on school performance of an evaluation system based on highly structured classroom observations of teacher practice. An iterative process of observation and conferencing focused on improving lesson planning and preparation, the classroom environment, and instructional techniques should drive positive changes in te",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W127889978",
+   "doi": null,
+   "title": "Passing the Torch: Performance Assessment Benchmarks for Preservice Teachers and Mentor Teacher Training",
+   "year": 1999,
+   "cited_by": 11,
+   "authors": [
+    "Bobbette M. Morgan"
+   ],
+   "venue": null,
+   "type": "article",
+   "abstract": "The health of our nation and the strength of our medical profession depend on knowledge and competency developed through training in the classroom, internship and residency. Likewise, our intellectual vigor and national strength depend on competent and successful teachers developed through training in the classroom, internship and residency. A strong teaching profession requires highly qualified teachers who are prepared for the rigors of the classroom and who continue their professional development through the support of mentors. This article describes a project that utilizes Charlotte Danielson's book Enhancing Professional Practice: A Framework for Teaching to create performance assessment instruments for interns and residents within a field-based model that is a joint effort of public school teachers and university professors. Using a trainer of trainer's model 22 teachers and 6 professors prepared 200 mentors to use the new performance assessment instruments. The partnership of a university and a public school district is one approach to strengthen the teaching profession by ensuring that preservice teachers are qualified for entry into the profession and supported in the classroom by mentors. After developing and piloting a field-based program for three years the Center for Professional Teacher Education (CPTE) at the University of Texas at Arlington implemented a one-hunderd percent field-based teacher preparation program in the fall of 1996. Program Structure With the completion of three years work toward a bachelor's degree including prerequisite education courses, students enter into a two semester commitment--one semester internship and one semester residency. Their assignments are made through an interview process that involves public school teachers and site coordinators (a teacher that oversees mentors, interns, and residents within a school and serves as liaison to the university). A professor is assigned to each school to work with site coordinators, mentor teachers, and university students. Course work continues throughout the internship and residency and includes research-based methods and strategies, classroom management, school culture, reading, technology, and diversity. The university courses are taught by the professors in the public schools, with the exception of the technology course. Guidelines Traditional student teaching ranges from 10-18 weeks. Our students are committed to 36 weeks -- 18 in internship and 18 in residency. Anot",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4256359889",
+   "doi": "https://doi.org/10.3886/icpsr34414.v3",
+   "title": "Measures of Effective Teaching: 2 - Core Files, 2009-2011",
+   "year": 2012,
+   "cited_by": 7,
+   "authors": [
+    "Bill And Melinda Gates Foundation"
+   ],
+   "venue": "ICPSR Data Holdings",
+   "type": "dataset",
+   "abstract": "The Measures of Effective Teaching (MET) ProjectThe MET project is based on two premises: First, a teacher's evaluation should depend to a significant extent on his/her students' achievement gains; second, any additional components of the evaluation (e.g., classroom observations) should be valid predictors of student achievement gain. Student achievement was measured in two ways -- through existing state assessments, designed to assess student progress on the state curriculum for accountability purposes, and supplemental assessments, designed to assess higher-order conceptual understanding. The supplemental assessments used were: Stanford 9 (SAT-9) Open-Ended Reading Assessment in grades 4 through 8Balanced Assessment in Mathematics (BAM) in grades 4 through 8ACT QualityCore series for Algebra I, English 9, and Biology Panoramic digital video of classroom sessions were taken of participating teachers and students, teachers submitted commentary on their lessons (e.g., specifying the learning objective) and then trained raters scored the lesson based on classroom observation protocols using the following five observation protocols: Classroom Assessment Scoring System (CLASS), developed by Robert Pianta, University of Virginia Framework for Teaching (FFT), developed by Charlotte Danielson Mathematical Quality of Instruction (MQI), developed by Heather Hill, Harvard University, and Deborah Loewenberg Ball, University of Michigan Protocol for Language Arts Teaching Observations (PLATO), developed by Pam Grossman, Stanford University Quality Science Teaching (QST) Instrument, developed by Raymond Pecheone, Stanford University A subset of the videos are also being scored using an observational protocol developed by the National Board for Professional Teaching Standards (NBPTS). Close to 3,000 teacher volunteers from across the following 6, predominantly urban, school districts participated in the MET project: Charlotte-Mecklenburg Schools, Dallas Independent School District, Denver Public Schools, Hillsborough County Public Schools, Memphis City Schools, and the New York City Department of Education. Participants teach math and English language arts (ELA) in grades 4-8, Algebra I, grade 9 English, and high school biology. Data File Description District/School File - This data file contains an ID for the district where MET teachers taught and data on the schools where they taught. All data are from year one of the study. The data included for schools include limit",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/01005ca3036f1f51d10c5934a3422247eaa11fba",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.3886/icpsr34414"
+  },
+  {
+   "openalex": "https://openalex.org/W2893890433",
+   "doi": "https://doi.org/10.1080/1046560x.2018.1512362",
+   "title": "Focused Video Reflections in Concert With Practice-Based Structures to Support Elementary Teacher Candidates in Learning to Teach Science",
+   "year": 2018,
+   "cited_by": 5,
+   "authors": [
+    "Julianne A. Wenner",
+    "Julie M. Kittleson"
+   ],
+   "venue": "Journal of Science Teacher Education",
+   "type": "article",
+   "abstract": "Recommendations for science education, including elementary education, highlight instructional practices such as using discussion to promote deep understandings of science. A task facing science teacher educators is to craft instruction to support teacher candidates (TCs) to develop skills that will encourage such practices in classrooms. In 2011, we developed and implemented a class activity --the Supported, Collaborative Teaching Model (SCTM) --to focus TCs' attention on key aspects of science teaching. The SCTM, which is designed around the idea that practical experience is critically important to teacher education, involves having TCs teach science to elementary students in three different grade levels three different times throughout the semester. In this study, we examine the outcomes related to two newly added components of the SCTM: focused video reflections and the use of the Charlotte Danielson Framework for Teaching. In this study we asked: In what ways do the SCTM and focused video reflections support TCs in crafting opportunities for students to develop deep understandings of science? Interviews and reflections from eight TCs were analyzed to examine the impact of the SCTM. Our analysis indicated that the focused video reflections based on the FfT coupled with the SCTM provided tools for growth and for documenting this growth. We describe areas in which TCs indicated they had developed as teachers, as well as the structures that contributed to shifts in practice in these different areas.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/481971b2b5224b1d5882f87390abf6b9466ea850",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://scholarworks.boisestate.edu/context/cifs_facpubs/article/1208/viewcontent/Wenner__Julianne___Focused_Video_Reflections___ADA_typeset_MS.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4229821587",
+   "doi": "https://doi.org/10.3886/icpsr34345.v2",
+   "title": "Measures of Effective Teaching: 3d - Base Data: Item-Level Surveys and Assessment Teacher Files, 2009-2011",
+   "year": 2012,
+   "cited_by": 4,
+   "authors": [
+    "Bill And Melinda Gates Foundation"
+   ],
+   "venue": "ICPSR Data Holdings",
+   "type": "dataset",
+   "abstract": "The MET project is based on two premises: First, a teacher's evaluation should depend to a significant extent on his/her students' achievement gains; second, any additional components of the evaluation (e.g., classroom observations) should be valid predictors of student achievement gain. Student achievement was measured in two ways -- through existing state assessments, designed to assess student progress on the state curriculum for accountability purposes, and supplemental assessments, designed to assess higher-order conceptual understanding. The supplemental assessments used were Stanford 9 Open-Ended Reading Assessment in grades 4 through 8, Balanced Assessment in Mathematics (BAM) in grades 4 through 8, and the ACT QualityCore series for Algebra I, English 9, and Biology. Panoramic digital video of classroom sessions were taken of participating teachers and students, teachers submitted commentary on their lessons (e.g., specifying the learning objective) and then trained raters scored the lesson based on classroom observation protocols using the following five observation protocols: Classroom Assessment Scoring System (CLASS), developed by Robert Pianta, University of Virginia; Framework for Teaching (FFT), developed by Charlotte Danielson; Mathematical Quality of Instruction (MQI), developed by Heather Hill, Harvard University, and Deborah Loewenberg Ball, University of Michigan; Protocol for Language Arts Teaching Observations (PLATO), developed by Pam Grossman, Stanford University; Quality Science Teaching (QST) Instrument, developed by Raymond Pecheone, Stanford University; A subset of the videos also are being scored using an observational protocol developed by the National Board for Professional Teaching Standards (NBPTS) and using the UTeach Observational Protocol (UTOP), developed by the UTeach Preparation Program. Close to 3,000 teacher volunteers from across the following six, predominantly urban, school districts participated in the MET project: Charlotte-Mecklenburg Schools, Dallas Independent School District, Denver Public Schools, Hillsborough County Public Schools, Memphis City Schools, and the New York City Department of Education. Participants teach math and English language arts (ELA) in grades 4-8, Algebra I, grade 9 English, and high school biology. The Item-Level Survey Instruments and Assessment Files release consists of data files created from the six collection instruments described below: The Principal Survey focuses on whether",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/099a9dae48e2557d28688d5a970e595fc586942b",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.3886/icpsr34345"
+  },
+  {
+   "openalex": "https://openalex.org/W7144847799",
+   "doi": null,
+   "title": "Study on competencies of both novice and experienced teachers",
+   "year": 2009,
+   "cited_by": 4,
+   "authors": [
+    "Terutsugu Ando"
+   ],
+   "venue": "奈良教育大学紀要 人文・社会科学",
+   "type": "article",
+   "abstract": "The first purpose of this study is to clarify abilities to attach to the novice teachers in the first academic year as a reference that sets the level when straight masters of the School of Professional in Education(SPDE) are completed. As the result of that, it is found that novice teachers of the first year wanted to acquire teaching skills and that the teachers are still eager to study the abilities to teach classes such as asking questions, adapting the individual needs, and so forth. The second purpose is to extract the competencies at which experienced teachers as graduate students of SPDE have to aim by investigating excellent teachers' selection criteria in prefectures. Actually, there are two kinds of excellent teachers, that is, either having the broad outlook like the school management and human ethic or having high quality of teaching abilities at classrooms. It is true that when we think about a teacher's life cycle, the former would be better, however, the latter is also important if we remember the proverb that the indispensable work of teachers is to teach the classes. It seems that we have to integrate both views of excellent teachers. Fortunately, we might find the solution of this dilemma by paying an attention of C.Danielson's Framework for Teaching whose rubrics are made along the four domains such as Planning and Preparation, Classroom Environment, Instruction, and Professional Responsibilities. This framework suggests how to educate student teachers, novice teachers, and experienced teachers. Moreover, the self-directed professional inquiry for the experienced teachers is recommended, which is similar to the student teaching of the experienced teachers of SPDE. The author believes that we are able to learn a lot from Danielson's methodology.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2791702424",
+   "doi": null,
+   "title": "Using Teaching Videos to Integrate the Danielson Framework for Teaching into Secondary Certification Programs",
+   "year": 2018,
+   "cited_by": 3,
+   "authors": [
+    "Renee W. Campoy",
+    "Yuejin Xu"
+   ],
+   "venue": "SRATE journal",
+   "type": "article",
+   "abstract": "The purpose of this study was to examine if the use of teaching videos would heighten teacher candidates' ability to \"notice\" Danielson's instructional techniques as they implemented their own classroom instruction in a clinical setting. The investigation measured teacher candidates' performance over the course of two practicum experiences and compared the performance ratings of teacher candidates among different certification programs. The significance of this research was the use of video lessons to shed light on the intricacies of implementing the \"Danielson Framework for Teaching\" by helping teacher candidates to unpack the complexities of the model for interpretation during their practice teaching.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W362517224",
+   "doi": null,
+   "title": "ASSESSING PRE-SERVICE TEACHER BELIEFS: DEVELOPMENT OF THE EFFECTIVE TEACHER EFFICACY SURVEY",
+   "year": 2014,
+   "cited_by": 3,
+   "authors": [
+    "Kimberly Kate. Audet"
+   ],
+   "venue": "Montana State University ScholarWorks (Montana State University)",
+   "type": "dissertation",
+   "abstract": "Education is a dynamic process that requires effective teachers who design instruction that personalizes learning for each student. The complexities of effective teaching are described in Danielson's Framework for Teaching (FFT) (2007). The description of the responsibilities of teachers to impact student achievement can often be found in performance expectations of P-12 teachers (Danielson, 2007). Teacher education programs must develop teachers who are ready and able to take on the responsibilities expected in twenty-first-century classrooms to make an impact on student success. The focus of this research is on the validity and reliability of an instrument created to measure effective teacher efficacy of pre-service teachers. The research first examines the alignment of the FFT and InTASC (Interstate Teacher Assessment and Consortium) standards to better understand effective teaching in P-12 schools and pre-service teacher development. An instrument aligned to the FFT was created to measure the effective teacher efficacy of pre-service teachers. The focus of the research was to test the validity and reliability of the survey. The understandability and expert review analysis was conducted in the research. The survey was administered to 216 pre-service teachers. Principal component analysis was conducted on the data, and the factor model's internal consistency and reliability was strong. Seven components emerged in the factor structure. The coefficient alpha for all seven factors was high (Classroom Environment, Professional Responsibilities, Student-Centered Assessments, Critical Thinking, Unanticipated Changes in Plans, Student-Centered Planning, and Connections in Planning). The factors of Classroom Environment and Professional Responsibilities aligned to the FFT. The other five factors that emerged focused on various elements of planning, preparation, and instruction. This research recommends using the instrument that was developed to inform pre-service teacher development as a reflective tool for pre-service teachers and as a way to improve teaching and learning in teacher education programs.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W7128585846",
+   "doi": "https://doi.org/10.36550/2415-7988-2025-1-221-485-493",
+   "title": "FOREIGN MODELS OF TEACHER COMPETENCE AS A METHODOLOGICAL BASIS FOR PROFESSIONAL STANDARDS",
+   "year": 2025,
+   "cited_by": 2,
+   "authors": [
+    "Vasyl Haluziak"
+   ],
+   "venue": "Academic Notes Series Pedagogical Science",
+   "type": "article",
+   "abstract": "The article presents a systematic analysis of contemporary international concepts of teacher competence, in particular the models of Pedagogical Content Knowledge (PCK) by L. Shulman and Technological Pedagogical and Content Knowledge (TPACK) by P. Mishra and M. Koehler, as well as the framework approaches of the Danielson Framework for Teaching by C. Danielson and the Marzano Teacher Evaluation Model by R. Marzano. It is established that teacher competence is considered by international researchers as a multidimensional, integrative phenomenon that combines subject-specific, pedagogical, technological, socio-emotional, and reflective components, and is realized in teaching practice through lesson planning, organization of the learning environment, application of effective didactic strategies, formative assessment, and professional reflection. The study analyzes the role of international models in shaping national standards of teacher professional preparation, including InTASC (USA), APST (Australia), Teachers’ Standards (UK), as well as European competency frameworks and international initiatives by OECD and UNESCO. The generalization of international experience made it possible to identify a shared conceptual core of teacher competence, which includes the ability to design and organize the learning process, create a safe and inclusive educational environment, apply didactic and technological strategies, conduct formative assessment, and engage in continuous professional development. It is noted that international models of teacher competence perform a dual function: they serve both as tools for assessing teacher effectiveness and as conceptual guidelines for modernizing the content of teacher education. This provides a methodological basis for the development of national professional standards, integrating international experience with local educational traditions and the needs of modern schools. The research findings can be applied for further comparative analyses, development of curricula, and the creation of effective mechanisms for professional growth of teachers.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a83c5860ba366caa1a6546b0efb97e7bf66bc708",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.36550/2415-7988-2025-1-221-485-493"
+  },
+  {
+   "openalex": "https://openalex.org/W7118170689",
+   "doi": "https://doi.org/10.1108/pdsp-06-2025-0012",
+   "title": "Bridging theory and practice: creation of a reflection and engagement guide to support school-based teacher educators",
+   "year": 2026,
+   "cited_by": 1,
+   "authors": [
+    "S. Harms"
+   ],
+   "venue": "PDS Partners: Bridging Research to Practice",
+   "type": "article",
+   "abstract": "Purpose The Reflection and Engagement Guide (REG) was developed to facilitate weekly conferences between school-based teacher educators (SBTEs) and teacher candidates. Influenced by cognitive apprenticeship theory, conversational frames (Long et al., 2013), Danielson's Framework for Teaching and the Educative Teacher Performance Assessment (edTPA), the REG is grounded in the concept of a third space (Zeichner, 2010). It bridges the gap between university coursework and clinical practice by offering structured, reflective prompts that connect theoretical concepts to practical teaching experiences. By positioning weekly conferences as hybrid spaces where academic and practitioner knowledge intersect, the REG fosters professional relationships, promotes open communication and supports meaningful reflection. Design/methodology/approach The development of the REG was influenced by various sources, including cognitive apprenticeship theory, conversational frames by Long et al. (2013), Danielson's Framework for Teaching and the edTPA. Findings This article does not include research findings; rather, it describes the research that underpins the creation of the REG. Practical implications By sharing the process of the REG's creation and implementation, this work offers valuable insights for teacher educators and educator preparation programs interested in developing or adopting similar tools. Ultimately, the REG aims to enhance the quality of clinical mentorship and strengthen the connection between theory and practice in teacher preparation. Originality/value The REG is unique in its integration of multiple frameworks into a single, coherent structure that has not been previously implemented in this format. It addresses topics central to teacher education while aligning with national performance expectations, providing both consistency and depth across diverse preparation contexts.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/28e75420092ac9e309fc2e1a09e85426d3eb08c4",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.emerald.com/pdsp/article-pdf/21/1/69/11169559/pdsp-06-2025-0012en.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4385178343",
+   "doi": "https://doi.org/10.46951/2022230",
+   "title": "Realistic vs. Effective: An Analysis of Educators' Perceptions of Traditional and Co-teaching Models of Student Teaching",
+   "year": 2022,
+   "cited_by": 1,
+   "authors": [
+    "Patricia Jorgensen",
+    "Jennifer L. Fisler"
+   ],
+   "venue": "Pennsylvania Teacher Educator",
+   "type": "article",
+   "abstract": "Using the Danielson Framework for Teaching, we compare educators’ perceptions of the effectiveness of traditional and co-teaching student teaching models. This study frames student teaching as a community of practice with Vygotsky’s Zone of Proximal Development as a key feature of the experience. This study uses a mixed methods sequential design. Our data indicate the co-teaching model outperforms the traditional student teaching model on all Danielson components and was preferred by the majority of our participants. Recommendations for teacher preparation and further study of student teaching are discussed.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e8de80552dc9b5a069758d76b6387c352da3a548",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3040664767",
+   "doi": null,
+   "title": "Understanding One’s Own Teaching Experiences: New Family and Consumer Sciences Teachers Reflect on Their First-Year of Teaching Through Video-Recorded Classroom Observations and Interviews",
+   "year": 2020,
+   "cited_by": 1,
+   "authors": [
+    "Sheila Cook"
+   ],
+   "venue": "Journal of the Arkansas Academy of Science",
+   "type": "dissertation",
+   "abstract": "The purpose of this study was to examine the experiences of new Family and Consumer Sciences (FCS) teachers and to describe their perceptions of classroom teaching readiness. The researcher completed a series of three classroom observations and three interviews of five first-year FCS teachers. The Danielson’s Framework for Teaching instrument was used for all observations and two sections of interviews used Interview Questions for Family and Consumer Sciences Educators instrument, which was taken in part, with permission, by Horizon Research, incorporated. All observations and interviews were completed over a time span of two to three weeks and examined essential teaching skills and Family and Consumer Sciences pedagogical content knowledge. In addition, this study examined their content knowledge and perceived quality of their student teaching experience during their teacher preparation semester. This study was completed during the spring of 2020 with five participants who had graduated from Pittsburg State University in Pittsburg, Kansas. This case study was qualitative in design with the purpose to learn more about a unique phenomenon: first-year FCS teachers’ readiness. While the majority of participants indicated they felt prepared to teach in the examined content areas and felt comfortable with the progression of their essential teaching skills, they recognized that some aspects of their teaching needed improvement, particularly: (a) resolving lesson planning to reflect higher-order thinking, (b) implementation of routines and procedures, (c) engaging students in learning, and (d) applying more accurate ways of reflecting on teaching. Although the majority of participants described their student teaching as positive, they mentioned there were improvements to be made in teacher education curriculum at the post-secondary level. Although there was much literature regarding teacher effectiveness, there was a lack of literature concerning Family and Consumer Sciences teachers. This study was created to add to existing research, to give voice to those individuals in their first-year of teaching, and to assess content and pedagogical areas of strengths and weaknesses. The results of this study will provide educators, mentors, administrators, and researchers with a better understanding of how new Family and Consumer Sciences teachers were prepared to teach their content areas and where they need to improve in essential teaching skills.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4242305372",
+   "doi": "https://doi.org/10.3886/icpsr34346.v4",
+   "title": "Measures of Effective Teaching: 3c - Base Data: Item-Level Observational Scores, 2009-2011",
+   "year": 2012,
+   "cited_by": 1,
+   "authors": [
+    "Bill And Melinda Gates Foundation"
+   ],
+   "venue": "ICPSR Data Holdings",
+   "type": "dataset",
+   "abstract": "The MET project is based on two premises: First, a teacher's evaluation should depend to a significant extent on his/her students' achievement gains; second, any additional components of the evaluation (e.g., classroom observations) should be valid predictors of student achievement gain. Student achievement was measured in two ways -- through existing state assessments, designed to assess student progress on the state curriculum for accountability purposes, and supplemental assessments, designed to assess higher-order conceptual understanding. Panoramic digital video of classroom sessions were taken of participating teachers and students, teachers submitted commentary on their lessons (e.g., specifying the learning objective) and then trained raters scored the lesson based on classroom observation protocols using the following five observation protocols: Classroom Assessment Scoring System (CLASS), developed by Robert Pianta, University of Virginia; Framework for Teaching (FFT), developed by Charlotte Danielson; Mathematical Quality of Instruction (MQI), developed by Heather Hill, Harvard University, and Deborah Loewenberg Ball, University of Michigan; Protocol for Language Arts Teaching Observations (PLATO), developed by Pam Grossman, Stanford University; Quality Science Teaching (QST) Instrument, developed by Raymond Pecheone, Stanford University; A subset of the videos also are being scored using an observational protocol developed by the National Board for Professional Teaching Standards (NBPTS) and using the UTeach Observational Protocol (UTOP), developed by the UTeach Preparation Program. Close to 3,000 teacher volunteers from across the following 6, predominantly urban, school districts participated in the MET project: Charlotte-Mecklenburg Schools, Dallas Independent School District, Denver Public Schools, Hillsborough County Public Schools, Memphis City Schools, and the New York City Department of Education. Participants teach math and English language arts (ELA) in grades 4-8, Algebra I, grade 9 English, and high school biology. The Item-Level Observational Scores Release This release consists of data files for the five observational protocols listed (CLASS, FFT, MQI, PLATO, and QST) and the UTOP subset. Also included are rater comment files explaining rater scores on the CLASS instrument and master coded scores for the CLASS, FFT, PLATO, MQI and QST observational measures.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W348765731",
+   "doi": null,
+   "title": "Preservice Teacher Performance Assessment during Student Teaching: Consequences and Pitfalls.",
+   "year": 1999,
+   "cited_by": 1,
+   "authors": [
+    "Michael Vavrus"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "conference-paper",
+   "abstract": "This paper describes student teacher evaluation at Evergreen State College, Washington, examining its 2-year, graduate-level initial certification program. The school began by reviewing its full-time student teaching program, testing a modified version of Danielson's (1996) \"Enhancing Professional Practice: A Framework for Teaching.\" All cooperating teachers, supervising college faculty, and teacher candidates involved in the graduate program were surveyed to determine the effectiveness of the school's new performance-based assessment of teacher candidates involved in full-time student teaching. Results demonstrating a positive impact on student learning around state learning goals were the focus of extensive deliberations among program faculty and an external advisory board. The school revised its internal assessment procedure and was granted continuing accreditation by the State Board of Education under its new performance-based criteria. This paper describes lessons learned, focusing on consequences and pitfalls. Overall, having primarily full-time faculty supervise student teachers was critical in implementing performance-based assessment during student teaching. Continuous mentoring was critical in helping teacher candidates meet performance requirements. Cooperating teachers and college faculty needed collaborative professional development to increase their mentoring skills under the performance-based system. Teacher candidates needed early exposure to the performance requirements for student teaching.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W745234574",
+   "doi": "https://doi.org/10.31274/rtd-180813-13842",
+   "title": "A factor analysis of K-12 student feedback items and the association of these items to criterion-referenced tests in reading, language arts, and mathematics",
+   "year": 1999,
+   "cited_by": 1,
+   "authors": [
+    "Frances Ann Kayona"
+   ],
+   "venue": "Iowa State University Digital Repository (Iowa State University)",
+   "type": "dissertation",
+   "abstract": "The following study was designed to examine student feedback items from four (K--2, 3--5, 6--8, and 9--12) teacher feedback instruments in anticipation of uncovering specific dimensions or domains of teaching. These items were measured against student achievement scores from criterion-referenced tests in reading, language arts, and mathematics to determine which instructional behaviors are associated with high student achievement. And finally, this study developed and tested additional items that best reflect exemplary teaching practices in reading, language arts, and mathematics instruction. The new items were written with the expectation that these teaching practices promote higher-order thinking and learning among students in the three core subject areas. The results of this study can be added to two decades of research by the School Improvement Model Center at Iowa State University. This center has focused on validating and improving these instruments as part of a total systems approach to teacher performance evaluation;Danielson (1996), in her framework for teaching, identified four domains of teaching responsibilities. These are (a) planning and preparation; (b) classroom environment; (c) instruction, and (d) professional responsibilities. The last domain, professional responsibilities was not used for the purposes of this study. In a study by Dietz (1996), three dimensions of teaching were identified as a result of a factor analysis conducted on the 9--12 student feedback instrument. The domains identified from Dietz's study are (a) student/teacher interaction, (b) teacher organization, and (c) the use of supplementary provisions. The multidimensionality of teaching described by both Danielson and Dietz were used to analyze the results from the current study;The results of this study indicated that most items from the K--12 student feedback instruments clustered under each of the domains as described by Danielson. A few items came under the labels presented by Dietz. Three items from the K--2 instrument correlated to mathematics achievement scores; seven items from the 3--5 instrument correlated to reading, language arts, and mathematics; 14 correlations were found among measures from the 6--8 instrument; and four correlations were attained from the 9--12 instrument in both language arts and Mathematics;",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/617a513039bb3ce55c03e4a68da767a6754fbe48",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://dr.lib.iastate.edu/server/api/core/bitstreams/c4ce99d9-de7d-4aad-8756-a52b55df610d/content"
+  },
+  {
+   "openalex": "https://openalex.org/W7221677753",
+   "doi": "https://doi.org/10.1007/s13158-026-00552-7",
+   "title": "Technology Integration and Professional Practice: Lessons from Early Childhood Student Teachers’ Reflections of Internship Experience",
+   "year": 2026,
+   "cited_by": 0,
+   "authors": [
+    "Jogymol Kalariparampil Alex",
+    "Rachel Allison Takriti",
+    "Shahinaz Bashir",
+    "Latifa Alketbi",
+    "Amnea Tareq"
+   ],
+   "venue": "International Journal of Early Childhood",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e0e56464d91072477080e5ef7ed400691338b75b",
+   "tldr": "The study contributes empirical insight into technology-related learning needs during internship and develops the Tech-Enabled Reflective Practitioner (TERP) model as a theoretically informed framework for aligning TPACK, Danielson's domains, mentorship, and reflective practice in early childhood teacher preparation.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W7168696794",
+   "doi": "https://doi.org/10.1007/978-981-95-9470-2_12",
+   "title": "Digital Simulation Adoption in Higher Education: Linking Behavioral Intentions to Teaching Competence in Pre-Service Science Teachers",
+   "year": 2026,
+   "cited_by": 0,
+   "authors": [
+    "Klin A. Boholst",
+    "Evelyn B. Ballenas"
+   ],
+   "venue": "Lecture Notes in Educational Technology",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W7203883366",
+   "doi": "https://doi.org/10.34293/education.v14i2.10076",
+   "title": "Global Standards, National Adaptations: Teacher Evaluation in Turkey’s 2025 Curriculum Reform",
+   "year": 2026,
+   "cited_by": 0,
+   "authors": [
+    "Akın Metlí"
+   ],
+   "venue": "Shanlax International Journal of Education",
+   "type": "article",
+   "abstract": "In this study, Turkey’s newly introduced Teacher Monitoring, Evaluation, and Development Model (2025) was examined through comparative document analysis in relation to two international frameworks/standards: the Danielson Framework for Teaching and the OECD TALIS teacher standards. The analysis revealed significant commonalities in planning, instruction, assessment, collaboration, and professional learning. Meanwhile, the Turkish model diverges by emphasising curriculum compliance alongside centralised accountability and student development on moral-ethical aspects. Thus, it may be considered a hybrid model with features of the global references that have become integrated into the curriculum reform process in the Turkey Century Education Model (TYMM) context. The research locates teacher evaluation as a curriculum policy tool that mediates between global discourses related to professionalism and national educational agendas. Despite extensive global research on teacher education, Turkey’s 2025 Teacher Monitoring, Evaluation, and Development Model has not yet been comparatively analysed in relation to established international frameworks or standards. Thus, this study presents comparative implications relevant to balancing accountability goals and teacher agency with greater progressive instructional change. Future research may focus on exploring how the new model is experienced in practice in different school contexts through teacher perspectives and classroom implementation.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5a83dd966eb395a01de4933376e60832d8d354e7",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.shanlaxjournals.in/journals/index.php/education/article/download/10076/8841"
+  },
+  {
+   "openalex": "https://openalex.org/W7146975572",
+   "doi": "https://doi.org/10.21154/insecta.v6i2.12091",
+   "title": "FROM READINESS TO DESIGN: MAPPING PRE-SERVICE CHEMISTRY TEACHER’S INCLUSIVE COMPETENCIES WITH CHARLOTTE DANIELSON’S FRAMEWORK",
+   "year": 2025,
+   "cited_by": 0,
+   "authors": [
+    "Madah Ikrimatul ‘Azmi",
+    "Jamil Suprihatiningrum",
+    "Khafifah Aulia Wulayalin"
+   ],
+   "venue": "INSECTA: Integrative Science Education and Teaching Activity Journal",
+   "type": "article",
+   "abstract": "This study examines the inclusive teaching readiness of pre-service chemistry teachers using Charlotte Danielson’s Framework for Teaching (FfT) as an analytic lens and as an entry point to Educational Design Research (EDR). Fifty participants from six Indonesian state universities were surveyed with a 22-indicator Likert instrument adapted from the FfT. The instrument showed good internal consistency (α = .87). Descriptive statistics and non-parametric tests were used to compare domains and explore variance. Results indicate high competencies in Planning & Preparation, Classroom Environment, and Instruction, while Professional Responsibility shows comparatively lower means and greater dispersion. Weakest indicators include adaptive assessment, inclusive/multimodal communication, and professionalism, suggesting both curricular gaps and unequal access to clinical experiences. Potential ceiling effects in planning signal the need for more sensitive, authentic indicators (e.g., project-based assessment across representations). We translate these findings into EDR design principles prioritizing (1) adaptive assessment, (2) multimodal communication, (3) mentoring and professional learning communities, and (4) accessibility audits for laboratory spaces. The study formulates EDR design principles emphasizing adaptive assessment, multimodal strategies, mentoring networks, and accessibility audits. Overall, this research operationalizes the Charlotte Danielson’s FfT in inclusive chemistry education, linking empirical measurement to practical design solutions and offering implications for curriculum reform and iterative EDR-based model development.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/20ea10723cc3546b323eee382947562339668899",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://jurnal.iainponorogo.ac.id/index.php/insecta/article/download/12091/4215"
+  },
+  {
+   "openalex": "https://openalex.org/W7112499919",
+   "doi": null,
+   "title": "The Crystal Ball is Cloudy: Teacher Preparation Programs' Challenges in Predicting Effective Teaching From Teacher Characteristics",
+   "year": 2025,
+   "cited_by": 0,
+   "authors": [
+    "Pacini, Benjamin"
+   ],
+   "venue": "ScholarsArchive  (Brigham Young University)",
+   "type": "article",
+   "abstract": "Teacher preparation programs (TPPs) stand to benefit if they can reliably link pre-service teacher characteristics with later teaching quality--for example, by better supporting underperformers and spotting high-potential candidates early. In this study, I use data from a university in the Mountain West to analyze the relationships between pre-college student characteristics and teaching evaluation scores during student teaching, as scored on Danielson's Framework for Teaching (FFT) rubric. My findings suggest that no significant relationship exists between FFT scores and demographic characteristics such as age, sex, marital status, or poverty. Pre-college academic variables (i.e., GPA and standardized test scores) show small but positive relationships with FFT scores. Additionally, pre-service teachers in secondary education majors (e.g., secondary math, music education) receive evaluation scores between 3% and 7% of a standard deviation lower on average than elementary, special education, and early childhood majors across FFT sub-domains. These results caution against overreliance on academic variables as indicators of future teaching success. They also suggest that a small portion of TPPs' contribution to teacher quality is attributable to student characteristics rather than program value-added.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4400785089",
+   "doi": "https://doi.org/10.21125/edulearn.2024.1855",
+   "title": "PRESERVICE TEACHERS ATTITUDES THAT EVOLVE THROUGH A SEMESTER OF FIELDWORK: STUDENT ENGAGEMENT IS MORE THAN “JUST FUN ACTIVITIES”",
+   "year": 2024,
+   "cited_by": 0,
+   "authors": [
+    "Laura E. Mitchell",
+    "John Kelly",
+    "Abdelnasser Hussein"
+   ],
+   "venue": "EDULEARN proceedings",
+   "type": "conference-abstract",
+   "abstract": "A group of researchers reviewed the literature for student engagement to understand what teachers did to meet their students' social, emotional, and academic needs. In a teacher preparation program, preservice teachers (PST) observed their mentor teachers in early childhood through 6th grades (EC-6), bilingual/ESL classroom settings. The researchers began this study because they saw that the PSTs did not clearly understand what teaching and learning meant in a classroom or, more specifically, what student engagement looked like through the observations of their mentor teachers. The mentor teachers in this study welcomed the extra hands in the classroom from the preservice teachers. The PSTs quickly learned to work with students in small groups or with reluctant readers. The mentor teachers described how they were overwhelmed by the many challenges experienced in the urban classroom. Often, the mentor teachers felt they were caretakers for their students rather than instructors because of the varied problems that they encountered. At the same time, the PSTs had a naive view that teaching was a fun activity to keep the students busy. The PSTs' understanding of teaching did not match the challenges that mentor teachers encountered in the classrooms. The researchers developed this study to ask the preservice teachers what their concepts of student engagement were in the classroom in a survey and interviews. The researchers could not obtain permission through the school districts’ Internal Review Boards (IRB) for research and practice to talk directly with the mentor teachers. They decided to proceed with the study from the PSTs' perspectives to get the PSTs' understanding of student engagement and how it evolved throughout the semester. In this mixed-methods study, 15 participants completed a survey and an open-ended interview at the end of the semester. The data was collected and put into the data analysis software, NVIVO for coding (inductively & deductively) and comparative data analysis. The setting was in an urban university in the south-central part of the United States in two urban school districts. The research questions for this study were: 1. What do preservice teachers know about student engagement in the classroom? 2. What student/teacher behaviors did the preservice teachers observe in the classroom related to student engagement? An interesting element of the study developed because the PSTs were placed in 2 different districts. The researchers le",
+   "groups": [
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W7166600966",
+   "doi": null,
+   "title": "Teaching in cross-cultural context: unveiling the Indonesian pre-service English teachers' experiences at primary schools in Thailand",
+   "year": 2024,
+   "cited_by": 0,
+   "authors": [
+    "Nanda Lintang Utari Kuncahyo"
+   ],
+   "venue": "Digilib UIN Sunan Ampel Surabaya (UIN Sunan Ampel)",
+   "type": "dissertation",
+   "abstract": "As global collaboration in education expands, understanding teaching experiences in cross-cultural contexts becomes increasingly important. Therefore, this research focuses on exploring the teaching experiences of three Indonesian pre-service English teachers at primary schools in Thailand. Through a qualitative research approach involving in-depth interviews and document analysis, various aspects of teaching experiences in cross-cultural contexts were identified. The teaching experience was organized using Danielson’s (2007) Framework for Teaching Theory, with the result as follows: 1) In the planning and preparation domain, the Indonesian pre-service English teachers designed lesson plans by combining lesson plan elements from Thailand and Indonesia, self-adopting the lesson plan based on the Indonesian K-13 (Curriculum 13), creating teaching materials by adapting content from Thai textbooks, utilizing digital skills to find additional resources, and expressing the challenges and unique opportunities in designing lesson plans; 2) In classroom environment domain, Indonesian pre-service English teachers benefited from the meal and snack schedule, which allowed for better preparation and reduced teaching pressure. They also feel that Thai students underestimate them during their teaching practicum; 3) In the instruction domain, the Indonesian pre-service English teachers demonstrated linguistic adaptability by integrating Thai and Malay alongside English and Indonesian, using non-verbal communication, seeking help from Thai English teachers, and using Google Translate. They also expressed positive feelings about their teaching practicum in Thailand. These findings suggest the need for further research on in-service teachers and exploring various regions in Thailand to gain a broader understanding of cross-cultural education dynamics and challenges.",
+   "groups": [
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4205908791",
+   "doi": "https://doi.org/10.4324/9781003119845-101",
+   "title": "Introduction",
+   "year": 2021,
+   "cited_by": 0,
+   "authors": [
+    "Charles Howard Gonzalez",
+    "Paul J. Vermette",
+    "Mary Ellen Bardsley",
+    "Kimberly Alexander"
+   ],
+   "venue": "Routledge eBooks",
+   "type": "book-chapter",
+   "abstract": "Each section of this book is divided into various narrative descriptions of “live” teaching observations which, we believe will be useful in helping you, whether you are a pre-service teacher, a veteran teacher, a teacher educator, or find yourself somewhere in between. Reading and engaging with these vignettes and teaching practices allows you to connect the teaching practices described to well-established and research-supported frameworks (The ABCs of How We Learn, the Danielson framework for teaching (FFT), the dual objective, and culturally relevant teaching (CRT)).",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b96381c8e9bec4fe4c7ba1c49cee49573469cb2b",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3097975254",
+   "doi": "https://doi.org/10.22158/selt.v8n4p39",
+   "title": "Assessment of EFL Pre-service Teachers’ Teaching Performance: Analysis of Classroom Videos Using the Danielson Framework for Teaching Evaluation Instrument",
+   "year": 2020,
+   "cited_by": 0,
+   "authors": [
+    "Thooptong Kwangsawad"
+   ],
+   "venue": "Studies in English Language Teaching",
+   "type": "article",
+   "abstract": "This study reports the results of the assessment of 84 EFL pre-service teachers’ teaching performance who completed a year-long practicum. The participants were videotaped during teaching for a total of ten times. All teaching videos were rated with the Danielson framework for teaching evaluation instrument, 2013 edition which consists of four domains and 22 components with four levels of performance for each component which includes unsatisfactory, basic, proficient, and distinguished. Three domains (planning and preparation, classroom environment, and instruction) including 16 components were used in this study. Analyzing data through a quantitative method found that the highest percentage of all teachers were rated basic, the lowest percentage of all teachers were rated distinguished. Interpretations of findings focus on unsatisfactory level are discussed in order to enhance the quality of teacher preparation programs.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1a8be8ce39e2b49988f929f64349ddf19096cd18",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.scholink.org/ojs/index.php/selt/article/download/3413/3437"
+  }
+ ]
+}

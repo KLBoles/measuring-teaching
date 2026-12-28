@@ -1,0 +1,106 @@
+{
+  "id": "nctm",
+  "name": "NCTM Mathematics Teaching Practices",
+  "short": "NCTM MTPs",
+  "kind": "framework",
+  "category": "Practice framework",
+  "subject": "Mathematics",
+  "grades": "K–12",
+  "developer": "National Council of Teachers of Mathematics (Principles to Actions, 2014)",
+  "summary": "Principles to Actions names eight Mathematics Teaching Practices that NCTM argues should be central to mathematics instruction. The practices give mathematics teacher educators a shared, mathematics-specific vocabulary for methods courses and field supervision. They are not a scored instrument, but programs often align observation rubrics, lesson-plan criteria and reflection prompts to them.",
+  "dimensions": [
+    "Establish mathematics goals to focus learning",
+    "Implement tasks that promote reasoning and problem solving",
+    "Use and connect mathematical representations",
+    "Facilitate meaningful mathematical discourse",
+    "Pose purposeful questions",
+    "Build procedural fluency from conceptual understanding",
+    "Support productive struggle in learning mathematics",
+    "Elicit and use evidence of student thinking"
+  ],
+  "format": "A list of eight practices with descriptions and research summaries in a book. No scale or rater training. Teacher educators build rubrics around the practices or use an aligned observation protocol; for example, one study used MCOP² to track candidates' use of effective mathematics teaching practices.",
+  "practice_domains": [
+    "Task selection & cognitive demand",
+    "Eliciting & interpreting student thinking",
+    "Orchestrating discussion & discourse",
+    "Explanation & representation of content",
+    "Formative assessment & feedback",
+    "Planning",
+    "Student sense-making & agency"
+  ],
+  "tq_layer": [
+    "Enacted instructional practice"
+  ],
+  "pbte_uses": [
+    "Decomposition (naming components of practice)",
+    "Field observation (practicum/student teaching)",
+    "Feedback & coaching",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Used or adapted with PSTs",
+  "preservice_notes": "Methods courses use the practices to frame activities, such as a vignette sequence that links a task, authentic student work and a reflection to the eight practices. Studies with PSTs have zoomed in on single practices, such as how elementary PSTs' purposeful questions supported students' work on word problems, or PSTs' noticing of equity-based practices that support productive struggle. Rakes and colleagues tracked secondary candidates' use of effective teaching practices with MCOP² during improvement cycles.",
+  "evidence_notes": "As a framework, the practices have no reliability or validity evidence of their own; studies borrow existing instruments (such as MCOP²) or build local rubrics. In Rakes et al., candidates' MCOP² scores rose while TPACK growth was not significant. Martin offered a race-conscious critique of Principles to Actions, which teacher educators may want to weigh alongside the equity language in the framework.",
+  "access": "Open",
+  "access_note": "The list of eight practices is widely available free; the full Principles to Actions book is sold by NCTM.",
+  "considerations": [
+    "Useful as a common language across methods, content courses and supervision because it is mathematics-specific and familiar to schools.",
+    "Eight practices is a lot to score at once; focus a rubric on two or three for a given assignment or observation.",
+    "Pair with an existing instrument (for example, MCOP² or the Task Analysis Guide) if you need scores with known properties.",
+    "Ask candidates to connect each practice to evidence of student thinking, not just to teacher moves."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W219005298",
+      "why": "Review of Principles to Actions."
+    },
+    {
+      "openalex": "https://openalex.org/W1226739835",
+      "why": "Critique of Principles to Actions from a race-conscious perspective (Martin)."
+    },
+    {
+      "openalex": "https://openalex.org/W4213360643",
+      "why": "Uses MCOP² to measure candidates' effective mathematics teaching practices within networked improvement cycles."
+    },
+    {
+      "openalex": "https://openalex.org/W2891237147",
+      "why": "Methods-course vignette sequence built on the Mathematics Teaching Practices."
+    },
+    {
+      "openalex": "https://openalex.org/W4391288441",
+      "why": "Examines one practice (posing purposeful questions) with elementary PSTs."
+    }
+  ],
+  "pst_papers": [
+    {
+      "openalex": "https://openalex.org/W2891237147",
+      "why": "Secondary PSTs linked tasks and student work to the teaching practices through vignettes and reflection."
+    },
+    {
+      "openalex": "https://openalex.org/W4213360643",
+      "why": "Secondary candidates' use of effective teaching practices measured with MCOP²."
+    },
+    {
+      "openalex": "https://openalex.org/W4391288441",
+      "why": "Six elementary PSTs' questioning moves and their effect on students' contextualization of word problems."
+    },
+    {
+      "openalex": "https://openalex.org/W4323051802",
+      "why": "PSTs' noticing of equity-based practices that support productive struggle."
+    },
+    {
+      "openalex": "https://openalex.org/W3180583592",
+      "why": "Elementary candidates' reported opportunities with representations, decompositions and approximations of math teaching practices, linked to MKT and beliefs."
+    }
+  ],
+  "related": [
+    "mcop2",
+    "hlp",
+    "fivepractices",
+    "taskanalysis",
+    "tru"
+  ],
+  "verify": [
+    "Exact wording of the eight practices.",
+    "Abstracts for Martin (2015) and Warshauer et al. (2023) were missing or minimal; 'why' lines rely on titles."
+  ]
+}

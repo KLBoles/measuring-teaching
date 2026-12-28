@@ -1,0 +1,946 @@
+{
+ "id": "mixedreality",
+ "name": "Mixed-reality simulations (e.g., Mursion, TeachLivE)",
+ "query": "Mursion OR TeachLivE OR (\"mixed reality\" AND simulation AND teacher)",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 392,
+  "preservice": 238,
+  "preservice_math": 32
+ },
+ "by_year": {
+  "2026": 51,
+  "2025": 46,
+  "2023": 45,
+  "2024": 45,
+  "2021": 40,
+  "2022": 29,
+  "2019": 28,
+  "2020": 23,
+  "2016": 18,
+  "2018": 18,
+  "2015": 14,
+  "2013": 10,
+  "2014": 9,
+  "2017": 9,
+  "2012": 3,
+  "2008": 1,
+  "2009": 1,
+  "2011": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W2156943463",
+   "doi": "https://doi.org/10.1177/0888406413512683",
+   "title": "The Potential of Simulated Environments in Teacher Education: Current and Future Possibilities",
+   "year": 2013,
+   "cited_by": 507,
+   "authors": [
+    "Lisa Dieker",
+    "Jacqueline A. Rodriguez",
+    "Benjamin Lignugaris Kraft",
+    "Michael C. Hynes",
+    "Charles E. Hughes"
+   ],
+   "venue": "Teacher Education and Special Education: The Journal of the Teacher Education Division of the Council for Exceptional Children",
+   "type": "article",
+   "abstract": "The future of virtual environments is evident in many fields but is just emerging in the field of teacher education. In this article, the authors provide a summary of the evolution of simulation in the field of teacher education and three factors that need to be considered as these environments further develop. The authors provide a specific example of the work at two universities that use a specific virtual environment, TLE TeachLivE™, in teacher education. This environment is already being used in teacher preparation at 32 universities to collaboratively find ways to enhance teacher practice while using a standardized tool often found in medicine, business and military training, and virtual simulation.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2f890193d6a24d288f8f5849784683a565bc2f4a",
+   "tldr": "A summary of the evolution of simulation in the field of teacher education and three factors that need to be considered as these environments further develop are provided.",
+   "influential": 26,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2973591215",
+   "doi": "https://doi.org/10.1016/j.compedu.2019.103696",
+   "title": "A mixed reality simulation offers strategic practice for pre-service teachers",
+   "year": 2019,
+   "cited_by": 262,
+   "authors": [
+    "Tara Dalinger",
+    "Katherine Bedwell Thomas",
+    "Susan L. Stansberry",
+    "Ying Xiu"
+   ],
+   "venue": "Computers & Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/afae2664d3f32591aaace7b8a4fcddda6c699718",
+   "tldr": "This instrumental case study examines the experiences of 13 pre-service teachers who participated in a session with the mixed reality simulation Mursion®, which emerged from TLE TeachLivE™, while enrolled in at least one teacher education course with a field experience.",
+   "influential": 18,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2086885607",
+   "doi": "https://doi.org/10.1007/s10972-014-9418-8",
+   "title": "Exploring the Impact of TeachME™ Lab Virtual Classroom Teaching Simulation on Early Childhood Education Majors’ Self-Efficacy Beliefs",
+   "year": 2015,
+   "cited_by": 235,
+   "authors": [
+    "Nazan Uludag Bautista",
+    "William John Boone"
+   ],
+   "venue": "Journal of Science Teacher Education",
+   "type": "article",
+   "abstract": "The purpose of this study was to investigate the impact of a mixed-reality teaching environment, called TeachME™ Lab (TML), on early childhood education majors’ science teaching self-efficacy beliefs. Sixty-two preservice early childhood teachers participated in the study. Analysis of the quantitative (STEBI-b) and qualitative (journal entries) data revealed that personal science teaching efficacy and science teaching outcome expectancy beliefs increased significantly after one semester of participation in TML. Three key factors impacted preservice teachers’ (PST) self-efficacy beliefs in the context of participation in TML: PSTs’ perceptions of their science content knowledge, their familiarity with TML technology and avatars, and being observed by peers. Cognitive pedagogical mastery (TML practices), effective/actual modeling, cognitive self-modeling, and emotional arousal were the primary sources that increased the PSTs’ perceived self-efficacy beliefs. Overall, the results of this study suggest that the TML is a worthwhile technology for learning to teach in teacher education. It provides a way for PSTs to have a highly personalized learning experience that enables them to improve their understanding and confidence related to teaching science, so that ideally someday they may translate such an experience into their classroom practices.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c620f3520e0a481138ad656c1c874f9cc1019dbb",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3008309614",
+   "doi": "https://doi.org/10.3102/0162373720906217",
+   "title": "Teacher Coaching in a Simulated Environment",
+   "year": 2020,
+   "cited_by": 229,
+   "authors": [
+    "Julie Cohen",
+    "Vivian C. Wong",
+    "Anandita Krishnamachari",
+    "Rebekah Berlin"
+   ],
+   "venue": "Educational Evaluation and Policy Analysis",
+   "type": "article",
+   "abstract": "This article evaluates whether providing coaching between practice sessions in teacher education courses leads to more rapid development of skills and changes in teachers’ beliefs about student behavior, using mixed-reality simulations as a practice space and standardized assessment platform. We randomly assigned 105 prospective teachers to different coaching conditions between simulation sessions integrated into a teacher preparation program. Coached candidates had significant and large improvements on skills relative to those who only reflected on their teaching. We also observe significant coaching effects on candidates’ perceptions of student behavior and ideas about next steps for addressing perceived behavioral issues. Findings suggest that skills with which novices struggle can improve with coaching and do not have to be learned “on the job.”",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4b73769f288f7b6b993848fe76a60cc2b7a88236",
+   "tldr": "It is suggested that skills with which novices struggle can improve with coaching and do not have to be learned “on the job.”",
+   "influential": 14,
+   "oa_pdf": "https://journals.sagepub.com/doi/pdf/10.3102/0162373720906217"
+  },
+  {
+   "openalex": "https://openalex.org/W1550319936",
+   "doi": "https://doi.org/10.17161/foec.v40i6.6877",
+   "title": "Implications of Mixed Reality and Simulation Technologies on Special Education and Teacher Preparation",
+   "year": 2008,
+   "cited_by": 188,
+   "authors": [
+    "Lisa Dieker",
+    "Michael C. Hynes",
+    "Charles E. Hughes",
+    "Eileen Smith"
+   ],
+   "venue": "Focus on Exceptional Children",
+   "type": "article",
+   "abstract": "As technology evolves, so does its impact on our lives. These changes clearly affect our daily activities, but how might they also impact education, teachers, atid the lives of students with disabilities? This article focuses on technological innovations and their potential implications for students and teachers in our schools. How changes in technology are impacting today's learners is highlighted by a study of yotith ages 8-18 completed by the Kaiser Family Foundation (2004). The Foundation labeled and defined this age group as Generation M, youth who use multimedia daily. This new generation was found not to disregard older media but simply to be skilled at multitasking-using various types of media simultaneously (e.g.. watching TV.text messaging.and playing an online game at the same time). In its research of more than 700 kids who journaled for 7 days about their use of media, the Kaiser Family Foundation found that:The typical 8-to 18-year-oid lives in a home with an average of 3.6 CD or tape players.3.5 TVs.3,3 radios, 2.9 VCRs/DVD players.2.1 video game consoles, and 1.5 computers. Indeed, one in four (24%) live in homes with five iir more TVs.hall\" (53%) live in homes wiih three or more VCRs/DVD players.h:ilf (fi6'í>) have two or more video game players, and one-third (34'Ji I live in homes with a digital video recorder. Cable or satellite TV service is widely available (more than eight in ieii young people have one or ttie other), and a majority of youth (55%) get premium channels such as HBO al home.(p.5). GenerationMisexposed to and expects that technology will bepart of daily life.Yet.these expectations create a gap between those who are students in today's schools and those who teach this generation of learners. We conjecture that there may be an even wider gap between higher-educalion professionals who are preparing these future teachers to serve Generation M students. This article does not emphasize the problems that these gaps may create but.rather, the potential implications of these emerging technologies^which have tremendous potential for teacher educators, classroom teachers, and students with disabilities. The authors of this article come from diverse disciplines, representing a different type of team than one normally sees in the discipline of special education. This diversity is both necessary and natural when technology is applied to the educational needs of today's",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/32f3da275bfdc3175781eb4996274f21a85355a9",
+   "tldr": null,
+   "influential": 10,
+   "oa_pdf": "https://journals.ku.edu/focusXchild/article/download/6877/6227"
+  },
+  {
+   "openalex": "https://openalex.org/W2517199833",
+   "doi": "https://doi.org/10.1177/0888406416664184",
+   "title": "Meaningful Practice: Generalizing Foundation Teaching Skills From TLE TeachLivE™ to the Classroom",
+   "year": 2016,
+   "cited_by": 171,
+   "authors": [
+    "Melanie Rees Dawson",
+    "Benjamin Lignugaris Kraft"
+   ],
+   "venue": "Teacher Education and Special Education: The Journal of the Teacher Education Division of the Council for Exceptional Children",
+   "type": "article",
+   "abstract": "Novice teachers need to develop foundation teaching skills to effectively address student behavior and academics in the classroom. The TLE TeachLivE™ simulation laboratory (TLE) is a virtual classroom used to supplement traditional didactic instruction and field experiences in teacher preparation programs. In this study, repeated practice and structured feedback were provided to preservice special educators in TLE to improve their delivery of specific praise, praise around, and error correction. Their weekly performance was observed in TLE during simplified teaching scenarios in intervention and during more complex teaching scenarios following intervention. In addition, their generalization of target skills to their own classrooms was measured weekly. Overall, teachers improved delivery of the target skills in the virtual classroom. They generalized performance to real classroom settings with varying levels of proficiency. Implications for teacher preparation are discussed, including the impact of aligning simulated practice opportunities and authentic teaching environments.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a258a43431e56c49d8cd56446ab6f7c73352bfa8",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3106701705",
+   "doi": "https://doi.org/10.3897/jucs.2020.049",
+   "title": "Exploring Virtual Reality in the Higher Education Classroom: Using VR to Build Knowledge and Understanding",
+   "year": 2020,
+   "cited_by": 137,
+   "authors": [
+    "Gareth William Young",
+    "Samuel Stehle",
+    "Burcin Yazgi Walsh",
+    "Egess Tiri"
+   ],
+   "venue": "JUCS - Journal of Universal Computer Science",
+   "type": "article",
+   "abstract": "irtual reality (VR), as an informative medium, possesses the potential to engage students with immersive, interactive, and informative experiences. When presented in VR, immersive virtual environments (IVEs) can provide three-dimensional visual simulations that can be used to inform students about concepts in specific contexts that would be near impossible to achieve with more traditional teaching methodologies. It is proposed that existing learning frameworks can benefit from exploring the modalities of interaction that are presently afforded via VR from the experiential perspectives of the students. An evaluation is presented that focused on the appraisal of student experiences of immersive technologies as applied in a higher education context, specifically in the use of VR for the exploration of geomorphology theory by physical geography students. This research supports further development of the immersive learning discipline from three different perspectives. First, an empathy mapping method was applied to visualize student experiences and externalize our observed knowledge of student users for creating a shared understanding of their needs and to aid in lesson planning decision making when using VR in the classroom. Second, student experiences were captured using a technology-focused user experience questionnaire to obtain student attitudes immediately post-task. Finally, to assist teachers with the creation of a student-centered lesson plans that incorporate VR in the classroom, eight heuristic guidelines (focus, provocation, stimulation, collaboration, control, digital life, learner skills, multimodal experience) were developed. It is proposed that these findings can be used to provide support for the use of mixed reality and immersive virtual environments in learning that encompass the challenges faced by students and the interdisciplinary education community at large.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f55a279dc2c1703dfca434bf6cfa0a797af73543",
+   "tldr": "This research supports further development of the immersive learning discipline from three different perspectives and proposes that existing learning frameworks can benefit from exploring the modalities of interaction that are presently afforded via VR from the experiential perspectives of the students.",
+   "influential": 5,
+   "oa_pdf": "https://lib.jucs.org/article/24095/download/pdf/"
+  },
+  {
+   "openalex": "https://openalex.org/W4214837604",
+   "doi": "https://doi.org/10.1111/jcal.12653",
+   "title": "A systematic scoping review and textual narrative synthesis of physical and mixed‐reality simulation in pre‐service teacher training",
+   "year": 2022,
+   "cited_by": 125,
+   "authors": [
+    "Gordon O. Ade-Ojo",
+    "Marianne Markowski",
+    "Ryan Essex",
+    "Marlon Stiell",
+    "Jill Jameson"
+   ],
+   "venue": "Journal of Computer Assisted Learning",
+   "type": "article",
+   "abstract": "Background Due to recent lockdown conditions, which restricted opportunities for face‐to‐face contact and the ability to be physically in schools, the need for novel, safe ways to train pre‐service teachers emerged even more pressingly. Whilst virtual simulation has received some attention in pedagogy and its benefits have been demonstrated in many disciplines, there appears to be less synthesized evidence on the use of physical and/or mixed‐reality simulation utilized in teacher training. Objectives The goal of this systematic scoping review was to summarize and synthesize the literature on the use of physical and/or mixed‐reality simulation in pre‐service teacher training. Methods A systematic scoping literature review combined with a textual narrative synthesis was undertaken. Ten reference databases were searched in May 2020: Academic search premier, CINAHL, Education Research Complete, Humanities International Complete, Psychology and Behavioural Sciences Collection, PsycInfo, Teacher Reference Center, Science Direct, Web of Science and Scopus. Results and Conclusions Following inclusion/exclusion criteria assessment and screening, 13 articles were included for appraisal and synthesis. Seven papers examined physical simulations, while the remainder examined mixed‐reality simulations. The evidence from this review suggests that simulation, including physical and mixed‐reality types, could be used as a tool to increase confidence, self‐efficacy, classroom management skills and communication. Implications In comparison to other fields (e.g., nursing, medicine and aviation) simulation in education appears to be in its infancy—more large‐scale research is needed. At the same time, this review indicates that mixed‐reality simulation in particular has the potential for contributing to teacher education, because it offers the potential for learning in various contexts when compared to traditional didactic teaching practices.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b3d47e0dfd4ce13f8f4f51f94f76e63e33819c6a",
+   "tldr": "The evidence from this review suggests that simulation, including physical and mixed-reality types, could be used as a tool to increase confidence, self-efficacy, classroom management skills and communication.",
+   "influential": 0,
+   "oa_pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jcal.12653"
+  },
+  {
+   "openalex": "https://openalex.org/W4396807840",
+   "doi": "https://doi.org/10.1016/j.techsoc.2024.102579",
+   "title": "Artificial intelligence in dance education: Using immersive technologies for teaching dance skills",
+   "year": 2024,
+   "cited_by": 120,
+   "authors": [
+    "Zheng Wang"
+   ],
+   "venue": "Technology in Society",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3600afcecc1531735c426fe8b8010f34ccefb225",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2954706380",
+   "doi": "https://doi.org/10.1177/0735633119855613",
+   "title": "Comparing the Efficacy of Virtual Simulation to Traditional Classroom Role-Play",
+   "year": 2019,
+   "cited_by": 101,
+   "authors": [
+    "Sally A. Spencer",
+    "Talya Drescher",
+    "Jennifer Sears",
+    "Angelica Fulchini Scruggs",
+    "Jillian Schreffler"
+   ],
+   "venue": "Journal of Educational Computing Research",
+   "type": "article",
+   "abstract": "Emulating realistic school environments and practicing difficult conversations between collaborating teachers are necessary for teacher candidates to prepare for potentially challenging workplace realities. In an effort to determine best practices for doing so in university classroom settings, a study was conducted comparing role-play with mixed-reality simulation in preservice courses. Half of the participants interacted in role-play; the other half interacted with an avatar in a mixed-reality simulation in a case study with a reluctant coteacher. Participants completed pre- and postsurveys aimed at measuring their opinion of the value of having a coteacher and indicate their perception of usefulness and realism of role-play and mixed-reality. Findings indicate that participants found mixed-reality sessions significantly more realistic and a more useful practice tool when compared with role-play participants. These findings demonstrate promise for continued use of mixed-reality simulation and invites conversation about simulation targeting practice of concepts difficult to replicate in university classrooms. Additional significant findings indicate that participants realized greater value of coteaching partners in the simulated environment. Findings are encouraging because coteaching is commonly used to assist with including students with special needs in general education classrooms; preservice programs must effectively teach communication methods to students in preparation for their future careers.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9361882fbd2e897f6898941ef0db49bf0f2c013b",
+   "tldr": "Findings demonstrate promise for continued use of mixed-reality simulation in preservice courses and invites conversation about simulation targeting practice of concepts difficult to replicate in university classrooms.",
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2201612104",
+   "doi": "https://doi.org/10.1177/875687051503400303",
+   "title": "TLE TeachLivE™: Using Technology to Provide Quality Professional Development in Rural Schools",
+   "year": 2015,
+   "cited_by": 101,
+   "authors": [
+    "Lisa Dieker",
+    "Michael C. Hynes",
+    "Charles E. Hughes",
+    "Stacey E. Hardin",
+    "Kathleen Becht"
+   ],
+   "venue": "Rural Special Education Quarterly",
+   "type": "article",
+   "abstract": "Rural schools face challenges in training and retaining qualified teachers, especially special education personnel. This article describes how an interdisciplinary team at the University of Central Florida developed TLE TeachLivE™, a virtual reality application designed to serve as a classroom simulation to support teachers and administrators to practice skills for instruction and management.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9a0b1cb513485eac67bf345bc8ffe86a0a0b186e",
+   "tldr": "How an interdisciplinary team at the University of Central Florida developed TLE TeachLivE™, a virtual reality application designed to serve as a classroom simulation to support teachers and administrators to practice skills for instruction and management is described.",
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W855218124",
+   "doi": "https://doi.org/10.1007/s10956-015-9574-4",
+   "title": "Sensor-Augmented Virtual Labs: Using Physical Interactions with Science Simulations to Promote Understanding of Gas Behavior",
+   "year": 2015,
+   "cited_by": 101,
+   "authors": [
+    "Jie Chao",
+    "Jennifer L. Chiu",
+    "Crystal J. DeJaegher",
+    "Edward A. Pan"
+   ],
+   "venue": "Journal of Science Education and Technology",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0e9903f473f4bcc251a6387be36f06ac6020ddf4",
+   "tldr": "The effect of augmenting a virtual lab with physical controls on high school chemistry students’ understanding of gas laws is explored and insight into incorporating mixed-reality technologies into authentic classroom settings is provided.",
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2123831701",
+   "doi": "https://doi.org/10.1007/s10956-009-9166-2",
+   "title": "Teaching and Learning in the Mixed-Reality Science Classroom",
+   "year": 2009,
+   "cited_by": 101,
+   "authors": [
+    "Lisa Tolentino",
+    "David A. Birchfield",
+    "Colleen Megowan-Romanowicz",
+    "Mina C. Johnson‐Glenberg",
+    "Aisling Kelliher",
+    "Christopher J. Martinez"
+   ],
+   "venue": "Journal of Science Education and Technology",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2f89981361b86605277bedf57fcd0d989c770ca5",
+   "tldr": "It is concluded that mixed-reality learning is viable in mainstream high school classrooms and that students can achieve significant learning gains when this technology is co-designed with educators.",
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2175257801",
+   "doi": "https://doi.org/10.1145/2818346.2830604",
+   "title": "Providing Real-time Feedback for Student Teachers in a Virtual Rehearsal Environment",
+   "year": 2015,
+   "cited_by": 97,
+   "authors": [
+    "Roghayeh Leila Barmaki",
+    "Charles E. Hughes"
+   ],
+   "venue": "INTERNATIONAL CONFERENCE ON MULTIMODAL INTERACTION",
+   "type": "conference-paper",
+   "abstract": "Research in learning analytics and educational data mining has recently become prominent in the fields of computer science and education. Most scholars in the field emphasize student learning and student data analytics; however, it is also important to focus on teaching analytics and teacher preparation because of their key roles in student learning, especially in K-12 learning environments. Nonverbal communication strategies play an important role in successful interpersonal communication of teachers with their students. In order to assist novice or practicing teachers with exhibiting open and affirmative nonverbal cues in their classrooms, we have designed a multimodal teaching platform with provisions for online feedback. We used an interactive teaching rehearsal software, TeachLivE, as our basic research environment. TeachLivE employs a digital puppetry paradigm as its core technology. Individuals walk into this virtual environment and interact with virtual students displayed on a large screen. They can practice classroom management, pedagogy and content delivery skills with a teaching plan in the TeachLivE environment. We have designed an experiment to evaluate the impact of an online nonverbal feedback application. In this experiment, different types of multimodal data have been collected during two experimental settings. These data include talk-time and nonverbal behaviors of the virtual students, captured in log files; talk time and full body tracking data of the participant; and video recording of the virtual classroom with the participant. 34 student teachers participated in this 30-minute experiment. In each of the settings, the participants were provided with teaching plans from which they taught. All the participants took part in both of the experimental settings. In order to have a balanced experiment design, half of the participants received nonverbal online feedback in their first session and the other half received this feedback in the second session. A visual indication was used for feedback each time the participant exhibited a closed, defensive posture. Based on recorded full-body tracking data, we observed that only those who received feedback in their first session demonstrated a significant number of open postures in the session containing no feedback. However, the post-questionnaire information indicated that all participants were more mindful of their body postures while teaching after they had participated in the study.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f6cfbcf931ce760e246ae7a04278883bbc8d8754",
+   "tldr": "A multimodal teaching platform with provisions for online feedback is designed to assist novice or practicing teachers with exhibiting open and affirmative nonverbal cues in their classrooms, and it is observed that all participants were more mindful of their body postures while teaching after they had participated in the study.",
+   "influential": 5,
+   "oa_pdf": "https://dl.acm.org/ft_gateway.cfm?id=2830604&type=pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2936584957",
+   "doi": "https://doi.org/10.1177/8756870519841421",
+   "title": "Preservice Teacher Experiences Implementing Classroom Management Practices Through Mixed-Reality Simulations",
+   "year": 2019,
+   "cited_by": 95,
+   "authors": [
+    "Melissa E. Hudson",
+    "Karen S. Voytecki",
+    "Tosha L. Owens",
+    "Guili Zhang"
+   ],
+   "venue": "Rural Special Education Quarterly",
+   "type": "article",
+   "abstract": "The effects of mixed-reality teaching experiences on participants’ perceptions of their classroom management ability are evaluated using a mixed-methods design. Mursion, a technology that enables virtual simulations, is used. Participants include 29 undergraduates pursuing a degree in special education for learners with mild or moderate/severe disabilities enrolled in a university-level course focused on developing skills in managing the learning environment. Participants teach three different scenarios in the Mursion lab over the semester and complete a 21-statement survey using a 5-point Likert-type scale (i.e., strongly agree–strongly disagree) and reflect about their experience into a video camera. Results indicate that some participant perceptions changed over time because of the Mursion experiences and that the academic program being pursued made no difference in the participants’ Mursion experience. Implications for practice with a focus on rural education and limitations of the study are also discussed.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bdffac815ea727846a94a0701905bc4388b9bc2b",
+   "tldr": "Results indicate that some participant perceptions changed over time because of the Mursion experiences and that the academic program being pursued made no difference in the participants’ Mursion experience.",
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2952982076",
+   "doi": "https://doi.org/10.1080/08878730.2019.1591560",
+   "title": "Self-Efficacy in Mixed Reality Simulations: Implications for Preservice Teacher Education",
+   "year": 2019,
+   "cited_by": 89,
+   "authors": [
+    "Erik Gundel",
+    "Jody S. Piro",
+    "Carrie L. Straub",
+    "Kevin Smith"
+   ],
+   "venue": "The Teacher Educator",
+   "type": "article",
+   "abstract": "The purpose of this study was to examine the effects of mixed reality simulations on preservice teachers’ sense of self-efficacy. A quasi-experimental, one group with three levels, pretest–posttest 3 × 2 mixed design was used. Results showed a significant main effect for the between-subjects factor of total exposure (30, 60, or 90 minutes), as well as a significant interaction for the between-subjects and within-subjects factor of time (before, after). Implications for theory were that this study provided needed empirical data on the use of mixed reality simulations in teacher education with regard to self-efficacy and validated previous research. Implications on a programmatic level included that continued exposure within mixed reality simulations may develop teaching self-efficacy but that an initial drop in teaching self-efficacy occurring after 30 minutes of exposure to the simulations may warrant focused support.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/84756d02e9f9a8ba659dbe856f6242d1ea2dd407",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2911946673",
+   "doi": "https://doi.org/10.1177/21582440211032155",
+   "title": "Mixed-Reality Learning Environments in Teacher Education: An Analysis of TeachLivE™ Research",
+   "year": 2021,
+   "cited_by": 88,
+   "authors": [
+    "Zara Ersozlu",
+    "Susan Ledger",
+    "Alpay Ersözlü",
+    "Fiona Mayne",
+    "Helen Wildy"
+   ],
+   "venue": "SAGE Open",
+   "type": "article",
+   "abstract": "TeachLivE™, a mixed-reality simulated classroom technology, has been used in initial teacher education programs to provide repeatable experiential learning opportunities for students now for more than a decade and in more than 80 universities worldwide. However, no broad scale investigation has been conducted into how the platform has been used or what research has been generated as a result. The aim of this study is to provide insight into the types of TeachLivE™ research carried out since its inception and to identify trends and potential gaps in this research. Peer-reviewed academic primary research publications—journal articles (23), conference proceedings (12), and thesis dissertations (20)—were reviewed for participants, research methods, analysis, research design, data collection tools, and design approaches. Of the 102 articles identified as relevant, “instructional skills development” and “integration of TeachLivE™ in teacher education” were the most commonly researched topics. Findings indicate that preservice teachers were the most commonly studied group of participants, research methods were predominately qualitative, single-subject experimental research design was employed most often, and the most used data collection tools were surveys and observation. These findings highlight that the range of topics is increasing, with studies on in-service teachers in school-based contexts beginning to emerge as a new area of interest. This systematic review has implications for researchers and the developers of TeachLivE™. It provides valuable insight and recommendations for future studies in this emerging teacher education field, where technology is not simply used “in the classroom” but rather “as the classroom.”",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/584096ec8e05074d9077cc4b23a9cf08daba233f",
+   "tldr": "A systematic review of the types of TeachLivE™ research carried out since its inception provides valuable insight and recommendations for future studies in this emerging teacher education field, where technology is not simply used “in the classroom” but rather “as the classroom.”",
+   "influential": 4,
+   "oa_pdf": "https://journals.sagepub.com/doi/pdf/10.1177/21582440211032155"
+  },
+  {
+   "openalex": "https://openalex.org/W2153985601",
+   "doi": "https://doi.org/10.1177/215416471204700411",
+   "title": "Efficacy of Individualized Clinical Coaching in a Virtual Reality Classroom for Increasing Teachers’ Fidelity of Implementation of Discrete Trial Teaching",
+   "year": 2012,
+   "cited_by": 84,
+   "authors": [
+    "Krista Vince Garland",
+    "Eleazar Vasquez",
+    "Cynthia E. Pearl"
+   ],
+   "venue": "Education and Training in Autism and Developmental Disabilities",
+   "type": "article",
+   "abstract": "Discrete-trials teaching (DTT) is an evidence-based practice used in educational programs for children with autism spectrum disorders (ASD). Although there is strong demand for preparing teachers to effectively implement DTT, there is a scarcity of published research on such studies. A multiple baseline across participants design was utilized to determine if there was a functional relationship between individualized clinical coaching within the TLE TeachLivE TM virtual classroom laboratory and teachers’ fidelity of implementation of discrete trial teaching when working with a student with ASD. Following intervention, participants’ DTT accuracy improved on average from 37% to 87%, a 50% increase over a maximum of six, 15 minute sessions. These results indicate that such training has considerable potential for teaching DTT to educators. Implications and suggestions for future research for teacher preparation that utilizes individualized clinical coaching within a virtual classroom are discussed.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e4d25852935599afaa0f30fc573abe3af7510e02",
+   "tldr": "Following intervention, participants’ DTT accuracy improved on average from 37% to 87%, a 50% increase over a maximum of six, 15 minute sessions, which indicates that such training has considerable potential for teaching DTT to educators.",
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2233884111",
+   "doi": "https://doi.org/10.1177/0888406415600769",
+   "title": "Individualized Clinical Coaching in the TLE TeachLivE Lab: Enhancing Fidelity of Implementation of System of Least Prompts Among Novice Teachers of Students With Autism",
+   "year": 2015,
+   "cited_by": 82,
+   "authors": [
+    "Krista Vince Garland",
+    "Kara B. Holden",
+    "Dennis Garland"
+   ],
+   "venue": "Teacher Education and Special Education: The Journal of the Teacher Education Division of the Council for Exceptional Children",
+   "type": "article",
+   "abstract": "One of the challenges facing educators who teach students with autism spectrum disorders is implementing evidence-based practices (EBPs) with fidelity. One EBP used to help such learners in acquiring targeted behavioral or academic skills is prompting. In this study, the authors examine the efficacy of individualized clinical coaching (ICC) of least-to-most prompting (also referred to as system-of-least prompts [SLP]) in the TLE TeachLivE™ simulationreality teaching and learning environment (TLE). Participants included six novice educators enrolled in a graduate special education course that focused on EBPs for teaching learners with autism. Results suggest that ICC in TLE was effective in increasing the fidelity of implementation of the participants’ use of SLP.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/80d094f3c9fc8190e635b9bcf744ee3647599317",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3201465414",
+   "doi": "https://doi.org/10.1080/08878730.2021.1973167",
+   "title": "-Practice before Practicum: Simulation in Initial Teacher Education",
+   "year": 2021,
+   "cited_by": 78,
+   "authors": [
+    "John C. Fischetti",
+    "Susan Ledger",
+    "Debra Lynch",
+    "Debra Donnelly"
+   ],
+   "venue": "The Teacher Educator",
+   "type": "article",
+   "abstract": "The benefits of micro-teaching (pre-service teachers practicing their teaching skills with small groups of peers or students) are well documented. However, the overcrowding of the teacher education curriculum, in part due to regulatory mandates, led many initial teacher education (ITE) programs to abandon using micro-teaching. The focus of this study was to understand the experiences of pre-service teachers who are engaging in real-time simulation technology as a new form of micro-teaching. The analysis of our findings indicated that the use of the mixed-reality learning environments (MRLEs) showed promise in helping build candidate self-confidence and preparing novices for their first “real” teaching practicum. MRLEs appear to be particularly useful for assisting with developing confidence, planning for diverse learners, understanding personalizing pedagogy and engaging with classroom management. We argue the importance of micro-teaching “2.0” as a strategy to “practice before prac” and call for increased inclusion of simulation within ITE programs.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/16695b27efb42791fea9e68235767e17a7a216ce",
+   "tldr": "It is argued the importance of micro-teaching “2.0” as a strategy to “practice before prac” and call for increased inclusion of simulation within ITE programs.",
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3042584073",
+   "doi": "https://doi.org/10.3390/educsci10070184",
+   "title": "Learning to Teach: How a Simulated Learning Environment Can Connect Theory to Practice in General and Special Education Educator Preparation Programs",
+   "year": 2020,
+   "cited_by": 78,
+   "authors": [
+    "Melanie Landon‐Hays",
+    "Maria B. Peterson-Ahmad",
+    "Andrea Dawn Frazier"
+   ],
+   "venue": "Education Sciences",
+   "type": "article",
+   "abstract": "Educator preparation programs have moved away from offering interest-based courses that prepare a teacher candidate on a more surface level and have opted to integrate more authentic experiences with technology that are infused into coursework. This research study focused on redesigning key courses in both the general and special education graduate-level educator preparation programs (EPPs) to infuse learning experiences through a simulated learning environment (Mursion) to help bridge teacher candidates’ coursework and field experiences, offering them robust experience with high leverage practices and technology that increases their own competency. Data from this study demonstrated that preservice teacher candidate work within the Mursion simulated learning environment increased use of high leverage practices related to strategic teaching, collaboration, differentiation, and providing feedback. Implications for instructional coaching, microteaching, repeated practice, and closing the research to practice gap are discussed.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f321e5e31e4fb73ae1b63cf36ad148b0674cd97d",
+   "tldr": "Data from this study demonstrated that preservice teacher candidate work within the Mursion simulated learning environment increased use of high leverage practices related to strategic teaching, collaboration, differentiation, and providing feedback.",
+   "influential": 2,
+   "oa_pdf": "https://www.mdpi.com/2227-7102/10/7/184/pdf?version=1595063350"
+  },
+  {
+   "openalex": "https://openalex.org/W2907729060",
+   "doi": "https://doi.org/10.29333/ejmste/102621",
+   "title": "Preservice Teachers’ Confidence and Preferred Teaching Strategies using TeachLivE ™ Virtual Learning Environment: A Two-Step Cluster Analysis",
+   "year": 2019,
+   "cited_by": 77,
+   "authors": [
+    "Zara Ersozlu",
+    "Susan Ledger",
+    "John C. Fischetti"
+   ],
+   "venue": "Eurasia Journal of Mathematics, Science and Technology Education",
+   "type": "article",
+   "abstract": "TeachLivETM, a mixed reality learning environment originating from University of Central Florida (2011), has recently been introduced to the Australian preservice teaching context by Murdoch University (2016) and the University of Newcastle (2017). This paper, the first of a program of research mapping the implementation of TeachLivETM within the Australian context, captures preservice teachers’ (PSTs) reflections on their initial interactions with the mixed reality learning environment. The study highlights preferred teaching strategies and teaching confidences during initial interactions in the simulation laboratory and introduces a quality measure within the reflective practice process. A Two-Step Cluster analysis of 322 PSTs was conducted. Results showed a positive impact of reflective practice and revealed that most preservice teachers preferred ‘Questioning’ and ‘Direct Instruction’ methods of delivering micro-teaching lessons. The authors offer a typology of teaching strategies, confidences and a quality measure for teacher educators.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/befd88714d0a90b7ad309c50c54b9f6f331e419a",
+   "tldr": "This paper captures preservice teachers’ (PSTs) reflections on their initial interactions with the mixed reality learning environment and offers a typology of teaching strategies, confidences and a quality measure for teacher educators.",
+   "influential": 2,
+   "oa_pdf": "https://www.ejmste.com/download/preservice-teachers-confidence-and-preferred-teaching-strategies-using-teachlive-t-virtual-learning-5635.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2934620737",
+   "doi": "https://doi.org/10.1177/0162643419836415",
+   "title": "Preparing Preservice Teachers to Manage Behavior Problems in the Classroom: The Feasibility and Acceptability of Using a Mixed-Reality Simulator",
+   "year": 2019,
+   "cited_by": 75,
+   "authors": [
+    "Kristine E. Larson",
+    "Shanna Eisner Hirsch",
+    "Jillian P. McGraw",
+    "Catherine P. Bradshaw"
+   ],
+   "venue": "Journal of Special Education Technology",
+   "type": "article",
+   "abstract": "Given the high percentage of new teachers who struggle with classroom management, preservice educators need more opportunities to develop their skills in managing challenging student behaviors prior to entering the classroom. There is growing interest in using mixed-reality simulators to provide educators opportunities to receive guided practice in implementing a variety of techniques, including classroom management strategies. Yet these technologies may be difficult for preservice programs to integrate into the curriculum and may be perceived as stressful for some student teachers. The current article presents findings from a feasibility and acceptability study of the TeachLive™ mixed-reality teaching simulator, which was used as a supplemental guided practice opportunity for preservice student teachers enrolled in classroom management and special education methods classes. Data from 62 preservice teachers suggest there is potential for acceptability among teachers in training, particularly if adjustments are made to reduce their stress and performance anxiety. Recommendations for using mixed-reality simulators in preservice training are provided.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c30c0acfb669e9429c01d06c279486ccdc24ef3e",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2167044060",
+   "doi": "https://doi.org/10.4018/jgcms.2013040102",
+   "title": "Ludic Learning: Exploration of TLE TeachLivE™ and Effective Teacher Training",
+   "year": 2013,
+   "cited_by": 72,
+   "authors": [
+    "Aleshia Taylor Hayes",
+    "Carrie L. Straub",
+    "Lisa Dieker",
+    "Charles E. Hughes",
+    "Michael C. Hynes"
+   ],
+   "venue": "International Journal of Gaming and Computer-Mediated Simulations",
+   "type": "article",
+   "abstract": "New and emerging technology in the field of virtual environments has permitted a certain malleability of learning milieus. These emerging environments allow learning and transfer through interactions that have been intentionally designed to be pleasurable experiences. TLE TeachLivE™ is just such an emerging environment that engages teachers in practice on pedagogical and content aspects of teaching in a simulator. The sense of presence, engagement, and ludus of TLE TeachLivE™ are derived from the compelling Mixed Reality that includes components of off-the shelf and emerging technologies. Some of the noted features that have been identified relevant to the ludic nature of TeachLivE include the flow, fidelity, unpredicability, suspension of disbelief, social presence, and gamelike elements. This article explores TLE TeachLivE™ in terms of the ludology, paideic user experience, the source of the ludus, and outcomes of the ludic nature of the experience.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1aa08ed1157234d792deadbb205c63d79eb2a51a",
+   "tldr": "This article explores TLE TeachLivETM in terms of the ludology, paideic user experience, the source of theLudus, and outcomes of theludic nature of the experience.",
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2119725656",
+   "doi": "https://doi.org/10.11114/jets.v1i1.41",
+   "title": "The Use of Visual-based Simulated Environments in Teacher Preparation",
+   "year": 2013,
+   "cited_by": 70,
+   "authors": [
+    "Sharon Lesar Judge",
+    "Jonna L. Bobzien",
+    "Ann S. Maydosz",
+    "Sabra B. Gear",
+    "Petros J. Katsioloudis"
+   ],
+   "venue": "Journal of Education and Training Studies",
+   "type": "article",
+   "abstract": "While virtual technology for training in the simulation field has a long history in medicine, aviation, and the military, the application of similar emerging and innovative technologies in teacher preparation and education has been limited. TLE TeachLive™ (Teaching Learning Environment, Teaching in a Virtual Environment) [TLE] is an inventive mixed-reality environment (the blending of real and synthetic content) where prospective teachers can interact with a group of virtual students. The purpose of the virtual teaching environment of TLE is to strengthen teacher recruitment, preparation, and retention in education by allowing teachers to improve their skills with virtual students, providing a more constructive and ethical approach to learning the art of teaching. The protected environment allows pre-service teachers to utilize their emergent knowledge of behavior, diversity, and effective instruction in a flexible and safe practice environment. In this simulated environment, permission does not have to be gained to work with actual children and they are not exposed to missteps on the part of novice teachers as the teachers learn to refine their instructional techniques. This study investigated pre-service teachers’ use of differential reinforcement of incompatible behavior, a set of behavior management strategies, in a simulated classroom. Results indicated that the majority of participants evidenced an increase in the use of these strategies to enhance student engagement in the classroom.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/65337610b39ec86a1a91bd810aaed4ae8198b07b",
+   "tldr": "This study investigated pre-service teachers’ use of differential reinforcement of incompatible behavior, a set of behavior management strategies, in a simulated classroom and indicated that the majority of participants evidenced an increase in the use of these strategies to enhance student engagement in the classroom.",
+   "influential": 8,
+   "oa_pdf": "https://redfame.com/journal/index.php/jets/article/download/41/45"
+  },
+  {
+   "openalex": "https://openalex.org/W2887013696",
+   "doi": "https://doi.org/10.4101/jvwr.v11i2.7308",
+   "title": "Mixed-Reality Teaching Experiences Improve Preservice Special Education Students’ Perceptions of their Ability to Manage a Classroom",
+   "year": 2018,
+   "cited_by": 61,
+   "authors": [
+    "Melissa E. Hudson",
+    "Karen S. Voytecki",
+    "Guili Zhang"
+   ],
+   "venue": "Journal of Virtual Worlds Research",
+   "type": "article",
+   "abstract": "Classroom management is an important skill for classroom teachers that they typically learn while completing their teacher preparation program. Traditional ways of teaching classroom management skills, such as practicum and internship experiences, may not provide the intensity of instruction needed for preservice teachers to develop the classroom management skills needed to be successful in the classroom. An alternative to these traditional methods of teacher preparation is Mursion. Mursion is a mixed-reality environment that allows preservice candidates to practice teaching specially designed scenarios (simulations) with student avatars. In this mixed methods study, we evaluated the effects of Mursion teaching experiences on undergraduate special education juniors’ perceptions of readiness to manage a classroom. Twenty-five undergraduate students aged 18-29 participated in the study during the first semester of their junior year. Results indicated that following the Mursion experiences, most participants perceived that: they were better prepared to teach, Mursion was an effective way to practice new skills, the avatars seemed like real students, they had more confidence to manage undesired behaviors, and they felt like they were in a real classroom. Implications for practice indicate that Mursion provides a safe environment for preservice teachers to learn complex skills such as classroom management. Additional research is needed to evaluate how much time is optimal for learning in mixed-reality environments and the efficacy of using Mursion with distance education learners.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/edf664e299d15ca3707aada8311cbc902374d7e5",
+   "tldr": "Implications for practice indicate that Mursion provides a safe environment for preservice teachers to learn complex skills such as classroom management, and additional research is needed to evaluate how much time is optimal for learning in mixed-reality environments and the efficacy of using Mursion with distance education learners.",
+   "influential": 4,
+   "oa_pdf": "https://jvwr-ojs-utexas-stage.tdl.org/jvwr/index.php/jvwr/article/download/7308/6426"
+  },
+  {
+   "openalex": "https://openalex.org/W3154807745",
+   "doi": "https://doi.org/10.1177/08884064211001453",
+   "title": "Mixed-Reality Simulation With Preservice Teacher Candidates: A Conceptual Replication",
+   "year": 2021,
+   "cited_by": 57,
+   "authors": [
+    "Sharon M. Walters",
+    "Shanna Eisner Hirsch",
+    "Georgia L. McKown",
+    "Alex Carlson",
+    "Abigail A. Allen"
+   ],
+   "venue": "Teacher Education and Special Education: The Journal of the Teacher Education Division of the Council for Exceptional Children",
+   "type": "article",
+   "abstract": "Given the critical importance of discrete instructional practices in special education, teacher candidates must be prepared to implement them upon entering the classroom. In preservice teacher education programs, field placements and clinical experiences rarely provide enough opportunities for preservice teachers to gain the proficiency needed to provide effective instruction. In this study, a randomized control research design was used to investigate the effects of a mixed-reality simulation experience compared with traditional classroom practice in the implementation of a system of least prompts. Results suggest that mixed-reality simulation with additional coaching supports significantly improved preservice teachers’ implementation of the prompting sequence. Social validity data collected offer insights into the use of mixed-reality simulation in practice with preservice teachers. Limitations and suggestions for future work are discussed.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/02eb2593837317e395722922c34c91405741af5c",
+   "tldr": "Investigating the effects of a mixed-reality simulation experience compared with traditional classroom practice in the implementation of a system of least prompts suggests that mixed- reality simulation with additional coaching supports significantly improved preservice teachers’ implementation of the prompting sequence.",
+   "influential": 5,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2896391901",
+   "doi": "https://doi.org/10.1080/01626620.2018.1534221",
+   "title": "Journeying Towards the Profession: Exploring Liminal Learning within Mixed Reality Simulations",
+   "year": 2018,
+   "cited_by": 50,
+   "authors": [
+    "Jody S. Piro",
+    "Catherine M. O'Callaghan"
+   ],
+   "venue": "Action in Teacher Education",
+   "type": "article",
+   "abstract": "Unlike the situated learning within traditional clinical placements, mixed-reality simulations support a laboratory learning environment where preservice teachers practice their instruction with low risk to the preservice teachers and human students. Simulation experiences can be used in teacher education programs to prepare candidates for the field within a carefully designed curriculum that measures threshold learning. This study explored liminal learning in a teacher education program that used mixed-reality simulations prior to and within clinical placements. A qualitative case study was used to understand the experiences of the participants who were bound by three levels of exposure to simulations. Findings indicated that learning within the mixed-reality simulations could be characterized by three spaces: preprofessional, liminal, and trending toward professional. The integration of mixed-reality simulations within initial teacher preparation core courses facilitated the journey of preservice teachers toward professional identities as they faced instructional and behavioral challenges over the course of three semesters.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d518cf6b6d30e9bbf4189056cbb649f0b980004e",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4387904293",
+   "doi": "https://doi.org/10.3390/educsci13111070",
+   "title": "The Past, the Present, and the Future of the Evolution of Mixed Reality in Teacher Education",
+   "year": 2023,
+   "cited_by": 49,
+   "authors": [
+    "Lisa Dieker",
+    "Charles E. Hughes",
+    "Michael C. Hynes"
+   ],
+   "venue": "Education Sciences",
+   "type": "article",
+   "abstract": "The authors in this article provide a historical view (past) on the development of mixed reality (MR) simulation in teacher education as well as a brief history of simulation from other fields along with foundational knowledge on the evolution of simulation. The authors provide a systematic review of the current state (present) of the research in MR for teacher education within the past 5 years aligned with the research question “What are the uses, practices, and outcomes of MR simulation in teacher preparation?”. Three themes were identified, i.e., simulation to this point is designed by teacher educators, feedback matters in impacting outcomes, and practice is safe and reflective for those who prepare teachers in these environments. A summary is provided of these key articles and the findings. The authors conclude the article by sharing the potential evolution (future) of aspects of the model of MR, focusing on the use of AI agents and multi-modal data collection, including biometric signals, providing insights into simulation in teacher education.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8d7743b2179ab21fbe8cf8e503a537efc6ac7266",
+   "tldr": "The authors conclude the article by sharing the potential evolution (future) of aspects of the model of MR, focusing on the use of AI agents and multi-modal data collection, including biometric signals, providing insights into simulation in teacher education.",
+   "influential": 5,
+   "oa_pdf": "https://www.mdpi.com/2227-7102/13/11/1070/pdf?version=1698121550"
+  },
+  {
+   "openalex": "https://openalex.org/W3129394771",
+   "doi": "https://doi.org/10.1080/2331186x.2021.1882114",
+   "title": "A Nonverbal Immediacy Treatment with Pre-Service Teachers Using Mixed Reality Simulations",
+   "year": 2021,
+   "cited_by": 49,
+   "authors": [
+    "Gloria Rosati Peterson",
+    "Jody S. Piro",
+    "Carrie L. Straub",
+    "Catherine M. O'Callaghan"
+   ],
+   "venue": "Cogent Education",
+   "type": "article",
+   "abstract": "The purpose of this mixed method embedded design study was to examine the effect of a treatment package consisting of video and reflection, video feedback, and coaching on pre-service teachers’ use of nonverbal immediacy behaviors as they delivered lessons to student avatars in mixed reality simulations. Pre-service teachers delivered lessons at three points of time over the course of a semester within a teacher preparation course. Following each simulation, participants received three components of a treatment package targeted at improving nonverbal immediacy behaviors of teachers. The quantitative data were collected via nonverbal immediacy scores. Qualitative data were collected via observations of simulations and participant exit interviews. Statistical analysis resulted in a significant difference in pre-service teachers’ nonverbal immediacy when Time 2 and Time 3 were compared. An analysis of qualitative data resulted in two findings. Finding one was: Video and reflection, video feedback, and coaching fostered pre-service teachers’ reflections on the simulated environment as they delivered lessons within the simulations. Finding two was: Video and reflection, video feedback and coaching within a mixed reality simulation environment improved pre-service teachers’ use of nonverbal immediacy behaviors in student interactions. Connections to literature and implications are provided.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5d7f0a53cd0c2c0acfc8a9bd22fd9a6fb90b714a",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/2331186X.2021.1882114?needAccess=true"
+  },
+  {
+   "openalex": "https://openalex.org/W2795445496",
+   "doi": null,
+   "title": "Using Mixed Reality Simulations to Prepare Preservice Special Educators for Collaboration in Inclusive Settings",
+   "year": 2018,
+   "cited_by": 49,
+   "authors": [
+    "Melissa K. Driver",
+    "Kate E. Zimmer",
+    "Kristin M. Murphy"
+   ],
+   "venue": "The Journal of Technology and Teacher Education",
+   "type": "article",
+   "abstract": "Preservice special education teachers need to understand how to navigate multiple collaborative relationships in inclusive settings. In order to effectively prepare teachers, preparation programs must provide meaningful, scaffolded, and realistic opportunities for practice. Increasingly, teacher preparation programs are incorporating mixed reality simulations to prepare preservice teachers for collaborative classroom environments. Findings are presented from research on the utility of a mixed reality simulation in a teacher preparation course on collaboration. There were significant shifts in preservice teacher perceptions of their readiness to work in collaborative settings from the beginning to the end of the study, as well as improvement in communication skills. Findings hold implications for the preparation of special and general education teachers.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3203016949",
+   "doi": "https://doi.org/10.3102/0013189x231198827",
+   "title": "Experimental Evidence on the Robustness of Coaching Supports in Teacher Education",
+   "year": 2023,
+   "cited_by": 48,
+   "authors": [
+    "Julie Cohen",
+    "Vivian C. Wong",
+    "Anandita Krishnamachari",
+    "Steffen Erickson"
+   ],
+   "venue": "Educational Researcher",
+   "type": "article",
+   "abstract": "Many novice teachers learn to teach “on the job,” leading to burnout and attrition among teachers and negative outcomes for students in the long term. Preservice teacher education is tasked with optimizing teacher readiness, but there is a lack of causal evidence regarding effective ways to prepare new teachers. In this paper, we use a mixed-reality simulation platform to evaluate the causal effects and robustness of an individualized, brief, and highly directive coaching model for candidates enrolled in a university-based teacher education program as well as for undergraduates considering teaching as a profession. Across five conceptual replication studies, we find that short, targeted, and directive coaching significantly improves candidates’ instructional performance during simulated classroom sessions and that coaching effects are robust across different teaching tasks, study timing, and modes of delivery. However, coaching effects are smaller for a subpopulation of participants not formally enrolled in a teacher preparation program. These participants differed in terms of prior experiences learning about instructional methods, suggesting that coaching in isolation is not as effective without corresponding coursework on targeted practices. Taken together, our five studies provide encouraging evidence that teacher preparation can be an important time for rapid skill development when candidates are given targeted practice opportunities and corresponding support. Although we often think that practice has to happen in real classrooms with real students, we provide robust evidence that “the work of teaching” can be incorporated into teacher education coursework. We highlight implications for research and practice.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/663b7b1f7ba1404b778d28d8362c3838c73fd713",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://doi.org/10.26300/dgf9-ca95"
+  },
+  {
+   "openalex": "https://openalex.org/W3013030117",
+   "doi": "https://doi.org/10.4018/ijgcms.2019100101",
+   "title": "Using Virtual Rehearsal in a Simulator to Impact the Performance of Science Teachers",
+   "year": 2019,
+   "cited_by": 43,
+   "authors": [
+    "Lisa Dieker",
+    "Carrie L. Straub",
+    "Michael C. Hynes",
+    "Charles E. Hughes",
+    "Caitlyn Bukathy",
+    "Taylor Bousfield",
+    "Samantha L. Mrstik"
+   ],
+   "venue": "International Journal of Gaming and Computer-Mediated Simulations",
+   "type": "article",
+   "abstract": "This study investigated the use of a virtual learning environment, TeachLivE, using pre-post group design to examine the effects of repeated virtual rehearsal sessions. Based upon past findings on the effectiveness of four 10-minutes sessions, the research team used refined methods to examine the effects of these sessions on 102 secondary science teachers. Teachers who took part in the simulated activities significantly increased their targeted behaviors compared to colleagues who had not taken part in the simulation activities. These results of behavior changes that occurred in the simulation were found to transfer back to the real classroom settings for the experimental group (simulation use). Results from this study further validates the impact of simulation in teacher education, showing professional learning in virtual-reality simulated classrooms can positively impact targeted teaching practices in a concentrated amount of time.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e45b472e41397e660fcb2cc40058db24b147a8a6",
+   "tldr": "Results from this study further validates the impact of simulation in teacher education, showing professional learning in virtual-reality simulated classrooms can positively impact targeted teaching practices in a concentrated amount of time.",
+   "influential": 3,
+   "oa_pdf": "https://doi.org/10.4018/ijgcms.2019100101"
+  },
+  {
+   "openalex": "https://openalex.org/W4377293287",
+   "doi": "https://doi.org/10.3390/electronics12102328",
+   "title": "Designing a Technological Pathway to Empower Vocational Education and Training in the Circular Wood and Furniture Sector through Extended Reality",
+   "year": 2023,
+   "cited_by": 42,
+   "authors": [
+    "Juan José Ortega Gras",
+    "María Victoria Gómez-Gómez",
+    "M. V. Bueno-Delgado",
+    "Josefina Garrido-Lova",
+    "Gregorio Cañavate-Cruzado"
+   ],
+   "venue": "Electronics",
+   "type": "article",
+   "abstract": "Extended Reality (XR) is a term that refers to virtual, augmented, and, more recently, mixed reality (VR/AR//MR), which are key enabling technologies of the Industry 4.0 (I4.0) and the simulated digital environment of the metaverse. XR enables the simulation of workplace scenarios, providing workers with training in a risk-free environment, resulting in cost savings, improved occupational risk prevention, and enhanced decision-making processes. XR is ideal for supporting digital transformation for organisations in fields such as production, occupational risk prevention, maintenance, and marketing. XR is also a key driver for training initiatives aimed at promoting good practices in the circular economy in specific sectors such as woodworking and furniture (W&F). The European Commission has recognised the potential of XR for the W&F sector, funding initiatives such as the European project, Allview, which seeks to identify the most appropriate and beneficial technologies of I4.0 with a green and digital transition focus from the perspective of vocational education and training (VET). This paper presents the work carried out within the framework of Allview, including the research and comparison of current software and hardware of XR tools suitable for VET in the W&F field, a review of successful examples of XR applied to W&F training actions, and an analysis of the opinions gathered from European students, teachers, and training organisations regarding the use of XR in education. As a result, the authors present a training pathway aimed at the development and implementation of a XR training scenario/lab/environment focused on VR, 360° videos, and MR, as a guideline for developing immersive XR training contents, contributing to the digital and green transformation of VET in the W&F sector.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/67c1b3d6e980139f0876e69252c5af76c69071fe",
+   "tldr": "A training pathway aimed at the development and implementation of a XR training scenario/lab/environment focused on VR, 360° videos, and MR is presented, as a guideline for developing immersive XRTraining contents, contributing to the digital and green transformation of VET in the W&F sector.",
+   "influential": 1,
+   "oa_pdf": "https://www.mdpi.com/2079-9292/12/10/2328/pdf?version=1684737984"
+  },
+  {
+   "openalex": "https://openalex.org/W4399862843",
+   "doi": "https://doi.org/10.3390/buildings14061865",
+   "title": "Integrating Extended Reality in Architectural Design Studio Teaching and Reviews: Implementing a Participatory Action Research Framework",
+   "year": 2024,
+   "cited_by": 39,
+   "authors": [
+    "Kristof Crolla",
+    "Jingwen Song",
+    "Andreea Bunica",
+    "Abdullah Tahir Sheikh"
+   ],
+   "venue": "Buildings",
+   "type": "article",
+   "abstract": "In architectural education, the integration of Extended Reality (XR) technologies—including Virtual Reality (VR), Augmented Reality (AR), and Mixed Reality (MR)—promises to revolutionise design studio teaching by offering immersive and interactive learning experiences. However, the broad adoption of XR in architectural education faces significant obstacles. These problems include a skills gap between students and educators, the challenge of establishing suitable simulation and experimental environments for specific educational needs, and the complexities of integrating these technologies into traditional curricula. This research aims to advance the pedagogical understanding of the value XR tools and techniques offer within an architectural design education context that engages students, teachers, and faculty members in a collective exploration of XR technologies. The study specifically focuses on integrating XR into the design studio’s final review stage to enhance reviewer engagement and ensuing student learning outcomes, thereby transforming architectural design studio education. Utilising a Participatory Action Research (PAR) methodology, the study established an XR learning environment and created a collaborative review framework within a Master of Architecture programme. A mixed-methods strategy was employed for data collection to assess the impact of XR applications on design processes, review experiences, and learning outcomes. This strategy included creating digital prototypes of XR applications, followed by user testing to gather both qualitative feedback and quantitative performance data. In the practical implementation section, this article provides information on the applications that were developed for specific educational needs to create simulated and experimental environments. The focus is not only on the design of these applications but also on their ability to allow students to communicate with reviewers and audiences about their design projects. The findings indicate that XR technologies have the potential to enhance students’ engagement by improving visualisation capabilities and bridging the gap between theoretical and practical aspects of architectural design. This study underscores the potential of XR technologies to transform architectural education, suggesting a framework for their integration into design studios. It contributes to the pedagogical discourse by providing insights into effective XR-based teaching methodologies and set",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/fc946ad2bcb576d2624500f210bd09e00a9f8f68",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://www.mdpi.com/2075-5309/14/6/1865/pdf?version=1718865906"
+  },
+  {
+   "openalex": "https://openalex.org/W4411015105",
+   "doi": "https://doi.org/10.1007/s40593-025-00484-8",
+   "title": "AI Versus Human Feedback in Mixed Reality Simulations: Comparing LLM and Expert Mentoring in Preservice Teacher Education on Controversial Issues",
+   "year": 2025,
+   "cited_by": 36,
+   "authors": [
+    "Thomas Nygren",
+    "Marcus Samuelsson",
+    "Per-Olof Hansson",
+    "Evgenia Efimova",
+    "Steven Bachelder"
+   ],
+   "venue": "International Journal of Artificial Intelligence in Education",
+   "type": "article",
+   "abstract": "This study explores the potential role of AI-generated mentoring within simulated environments designed for teacher education, specifically focused on the challenges of teaching controversial issues. Using a mixed-methods approach, we empirically investigate the potential and challenges of AI-generated feedback compared to that provided by human experts when mentoring preservice teachers in the context of mixed reality simulations. Findings reveal that human experts offered more mixed and nuanced feedback than ChatGPT-4o and Perplexity, especially when identifying missed teaching opportunities and balancing classroom discussions. The AI models evaluated were publicly available pro versions of LLMs and were tested using detailed prompts and coding schemes aligned with educational theories. AI systems were not very good at identifying aspects of general, pedagogical or content knowledge based on Shulman’s theories but were still quite effective in generating feedback in line with human experts. The study highlights the promise of AI to enhance teacher training but underscores the importance of combining AI feedback with expert insights to address the complexities of real-world teaching. This research contributes to a growing understanding of AI’s potential role and limitations in education. It suggests that, while AI can be valuable to scale mixed reality simulations, it should be carefully evaluated and balanced by human expertise in teacher education.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/772f63d299052dad4e473d34357952683a4fd7f2",
+   "tldr": "Findings reveal that human experts offered more mixed and nuanced feedback than ChatGPT-4o and Perplexity, especially when identifying missed teaching opportunities and balancing classroom discussions, when mentoring preservice teachers in the context of mixed reality simulations.",
+   "influential": 2,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s40593-025-00484-8.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4324051775",
+   "doi": "https://doi.org/10.1177/08884064231154028",
+   "title": "Increasing Preservice Teachers’ Knowledge and Skills Using a Mixed-Reality Simulator: The Tale of Two Studies",
+   "year": 2023,
+   "cited_by": 34,
+   "authors": [
+    "Shanna Eisner Hirsch",
+    "Catherine A. Griffith",
+    "Mya H. Kelley",
+    "Alex Carlson",
+    "Georgia L. McKown"
+   ],
+   "venue": "Teacher Education and Special Education: The Journal of the Teacher Education Division of the Council for Exceptional Children",
+   "type": "article",
+   "abstract": "To date, research on mixed-reality simulation (MRS) has focused on various skills including applied behavior analysis, but studies have not evaluated the role of preservice teachers’ perceived knowledge, confidence, usefulness, or actual practice related to data collection. To address this gap, we conducted two separate MRS studies, one for behavioral data collection, and one for sharing academic progress in an Individualized Education Program (IEP) meeting. Results of both studies indicate participants’ perceptions of their knowledge and confidence significantly increased as well as their actual knowledge or performance. Qualitative findings provide insight into how participants perceived the authenticity of the simulation experiences as well as suggestions regarding dosage and implementation. Limitations, implications for teacher education, and future research are discussed.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f028802ac0110456372dd013184b1dd519adc602",
+   "tldr": "Results of both studies indicate participants’ perceptions of their knowledge and confidence significantly increased as well as their actual knowledge or performance in mixed-reality simulation.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4286697052",
+   "doi": "https://doi.org/10.14742/ajet.7327",
+   "title": "Mixed-reality simulations as a tool to enhance parent-teacher conferencing in initial teacher education",
+   "year": 2022,
+   "cited_by": 33,
+   "authors": [
+    "Gemma E. Scarparolo",
+    "Fiona Mayne"
+   ],
+   "venue": "Australasian Journal of Educational Technology",
+   "type": "article",
+   "abstract": "Communicating effectively with parents and carers is an important skill for pre-service teachers to develop. However, they often graduate underprepared due to limited opportunities for parent interaction during their course. When engaging with parents, pre-service teachers must be able to confidently articulate their pedagogical choices, provide examples of what students will do and justify why these choices have been made. One solution lies in providing opportunities for pre-service teachers to practise parent-teacher conferencing using mixed-reality simulation technology. In this study, differentiated instruction served as the context, and reflective practice, teacher self-efficacy theory and experiential learning theory were employed as the theoretical frameworks to build on an existing parent-teacher conferencing model developed by Dotger et al. (2008) to develop a new model for use with pre-service teachers. The model uses mixed-reality simulation technology and incorporates standardised parents and students, peer observation and opportunities for feedback and reflection. The model was developed and trialled with pre-service teachers in a core unit in an initial teacher education course at an Australian university. Results indicated that the pre-service teachers felt more prepared for parent-teacher conferencing after the technology-enhanced role-play experience. Implications for practice or policy: Mixed-reality simulation technology can be a valuable tool for authentic role-play experiences for pre-service teachers when preparing for parent-teacher conferencing. Simulation technologies can provide opportunities for pre-service teachers to practise aspects of teaching, such as parent-teacher conferencing, in a safe and low-stakes environment. Simulation technologies can provide powerful opportunities for pre-service teachers to reflect and learn from peers through peer observation and reflection.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/70c062d801195ab61d56c1e018f2be9ea84ba8ce",
+   "tldr": "In this study, differentiated instruction served as the context, and reflective practice, teacher self-efficacy theory and experiential learning theory were employed as the theoretical frameworks to build on an existing parent-teacher conferencing model developed by Dotger et al. (2008).",
+   "influential": 1,
+   "oa_pdf": "https://doi.org/10.14742/ajet.7327"
+  },
+  {
+   "openalex": "https://openalex.org/W4200292445",
+   "doi": "https://doi.org/10.1177/00472395211067731",
+   "title": "Analyzing the Impact on Teacher Preparedness as a Result of Using Mursion as a Risk-free Microteaching Experience for Pre-service Teachers",
+   "year": 2021,
+   "cited_by": 33,
+   "authors": [
+    "Sarah Ferguson",
+    "Latanya Sutphin"
+   ],
+   "venue": "Journal of Educational Technology Systems",
+   "type": "article",
+   "abstract": "Risk-free micro-teaching affords an opportunity for pre-service teachers (PTs) to practice teaching and student engagement techniques outside of a traditional classroom setting. More time to practice teaching is often an expressed desire of PTs. Orchestrating time to practice teaching techniques learned in pedagogy courses is a difficult undertaking for teacher educators, especially while trying to ensure low-risk or risk-free experiences. As explained through this study, the implementation of a Mursion simulation to offer risk-free micro-teaching experiences for PTs served as a valuable addition to an introductory teaching course. The Mursion experience enhanced PTs’ personal preparation for teaching as well as enhancing their professionalism and lesson quality.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b40bfb4979ed9b737a12598db7a69ffaf8a45c9c",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  }
+ ]
+}

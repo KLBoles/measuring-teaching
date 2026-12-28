@@ -1,0 +1,226 @@
+{
+ "preservice_clause": "(preservice OR \"pre-service\" OR \"prospective teachers\" OR \"teacher candidates\" OR \"student teachers\" OR \"student teaching\" OR \"teacher education\")",
+ "math_clause": "(mathematics OR math OR mathematical)",
+ "measures": [
+  {
+   "id": "mqi",
+   "name": "Mathematical Quality of Instruction (MQI)",
+   "q": "\"Mathematical Quality of Instruction\""
+  },
+  {
+   "id": "mcop2",
+   "name": "Mathematics Classroom Observation Protocol for Practices (MCOP²)",
+   "q": "\"Mathematics Classroom Observation Protocol for Practices\" OR MCOP2"
+  },
+  {
+   "id": "iqa",
+   "name": "Instructional Quality Assessment (IQA)",
+   "q": "\"Instructional Quality Assessment\""
+  },
+  {
+   "id": "tru",
+   "name": "Teaching for Robust Understanding (TRU) Framework",
+   "q": "\"Teaching for Robust Understanding\""
+  },
+  {
+   "id": "mscan",
+   "name": "M-Scan (Mathematics Scan)",
+   "q": "(\"M-Scan\" OR \"Mathematics Scan\") AND (mathematics AND (classroom OR instruction OR observation))"
+  },
+  {
+   "id": "rtop",
+   "name": "Reformed Teaching Observation Protocol (RTOP)",
+   "q": "\"Reformed Teaching Observation Protocol\""
+  },
+  {
+   "id": "utop",
+   "name": "UTeach Observation Protocol (UTOP)",
+   "q": "\"UTeach Observation Protocol\""
+  },
+  {
+   "id": "equip",
+   "name": "EQUIP (Equity QUantified In Participation)",
+   "q": "\"Equity QUantified In Participation\" OR (EQUIP AND participation AND mathematics AND equity)"
+  },
+  {
+   "id": "class",
+   "name": "Classroom Assessment Scoring System (CLASS)",
+   "q": "\"Classroom Assessment Scoring System\""
+  },
+  {
+   "id": "fft",
+   "name": "Framework for Teaching (Danielson)",
+   "q": "\"Framework for Teaching\" AND Danielson"
+  },
+  {
+   "id": "icalt",
+   "name": "ICALT Observation Instrument",
+   "q": "ICALT AND (observation OR teaching)"
+  },
+  {
+   "id": "cpast",
+   "name": "Candidate Preservice Assessment of Student Teaching (CPAST)",
+   "q": "\"Candidate Preservice Assessment of Student Teaching\" OR CPAST"
+  },
+  {
+   "id": "spt",
+   "name": "Standardized performance tasks / simulations of teaching",
+   "q": "(\"simulated teaching\" OR \"teaching simulation\" OR \"standardized student\" OR \"simulated student\" OR \"performance task\") AND (eliciting OR discussion OR mathematics)"
+  },
+  {
+   "id": "mixedreality",
+   "name": "Mixed-reality simulations (e.g., Mursion, TeachLivE)",
+   "q": "Mursion OR TeachLivE OR (\"mixed reality\" AND simulation AND teacher)"
+  },
+  {
+   "id": "rehearsal",
+   "name": "Rehearsals and approximations of practice",
+   "q": "\"approximations of practice\" OR (rehearsal AND \"ambitious teaching\") OR \"teacher rehearsals\" OR \"instructional activities\" AND rehearsal"
+  },
+  {
+   "id": "mkt",
+   "name": "Mathematical Knowledge for Teaching (MKT/LMT) measures",
+   "q": "\"mathematical knowledge for teaching\" OR \"Learning Mathematics for Teaching\""
+  },
+  {
+   "id": "ckt",
+   "name": "Content Knowledge for Teaching – Mathematics (CKT-M, ETS)",
+   "q": "\"content knowledge for teaching\" AND (ETS OR assessment OR measure)"
+  },
+  {
+   "id": "cva",
+   "name": "Classroom Video Analysis (CVA)",
+   "q": "\"Classroom Video Analysis\" AND (knowledge OR teachers)"
+  },
+  {
+   "id": "noticing",
+   "name": "Professional noticing of children's mathematical thinking",
+   "q": "\"professional noticing\" OR (noticing AND \"children's mathematical thinking\")"
+  },
+  {
+   "id": "tripod",
+   "name": "Student perception surveys (e.g., Tripod 7Cs)",
+   "q": "Tripod AND (student AND survey AND teacher)"
+  },
+  {
+   "id": "hlp",
+   "name": "High-Leverage Practices (TeachingWorks)",
+   "q": "\"high-leverage practices\" OR \"high leverage practices\""
+  },
+  {
+   "id": "corepractices",
+   "name": "Core practices (Core Practice Consortium)",
+   "q": "\"core practices\" AND (teacher OR teaching)"
+  },
+  {
+   "id": "nctm",
+   "name": "NCTM Mathematics Teaching Practices",
+   "q": "\"Mathematics Teaching Practices\" OR \"Principles to Actions\""
+  },
+  {
+   "id": "fivepractices",
+   "name": "5 Practices for Orchestrating Productive Mathematics Discussions",
+   "q": "\"five practices\" AND (discussion OR orchestrating) AND mathematics OR \"5 practices\" AND orchestrating"
+  },
+  {
+   "id": "talkmoves",
+   "name": "Automated classroom discourse measures (talk moves, AI feedback)",
+   "q": "(\"talk moves\" OR \"classroom discourse\") AND (automated OR \"natural language processing\" OR \"machine learning\" OR \"automated feedback\")"
+  },
+  {
+   "id": "lessonplan",
+   "name": "Lesson-plan / planning analysis measures",
+   "q": "(\"lesson plan\" OR \"lesson planning\") AND (rubric OR assessment OR quality) AND mathematics"
+  },
+  {
+   "id": "practical",
+   "name": "Practical measures for improvement (e.g., PMR2 discourse measures)",
+   "q": "\"practical measures\" AND (\"improvement science\" OR \"continuous improvement\" OR \"improvement research\" OR \"networked improvement\" OR \"research-practice partnership\" OR discourse)"
+  },
+  {
+   "id": "taskanalysis",
+   "name": "Task Analysis Guide / cognitive demand of tasks",
+   "q": "\"cognitive demand\" AND (task OR tasks) AND mathematics AND (teachers OR teaching)"
+  },
+  {
+   "id": "gai",
+   "name": "Growing Awareness Inventory (GAI)",
+   "q": "\"Growing Awareness Inventory\""
+  },
+  {
+   "id": "tedsinstruct",
+   "name": "TEDS-Instruct observation instrument",
+   "q": "\"TEDS-Instruct\" OR (TEDS AND observation AND \"teaching quality\")"
+  },
+  {
+   "id": "stemop",
+   "name": "STEM Observation Protocol (STEM-OP)",
+   "q": "\"STEM-OP\" OR \"STEM observation protocol\""
+  },
+  {
+   "id": "artzt",
+   "name": "Artzt & Armour-Thomas observation and self-assessment framework",
+   "q": "\"Becoming a Reflective Mathematics Teacher\" OR (Artzt AND \"Armour-Thomas\")"
+  },
+  {
+   "id": "pid",
+   "name": "Situation-specific skills (perception–interpretation–decision) video assessments",
+   "q": "(\"situation-specific skills\" OR \"competence as a continuum\" OR (perception AND interpretation AND \"decision-making\" AND video)) AND teachers"
+  },
+  {
+   "id": "crmt",
+   "name": "Culturally Responsive Mathematics Teaching (CRMT) Lesson Analysis Tool",
+   "q": "\"culturally responsive mathematics teaching\" AND (tool OR \"lesson analysis\")"
+  },
+  {
+   "id": "basicdims",
+   "name": "Three basic dimensions of teaching quality",
+   "q": "(\"cognitive activation\" AND \"classroom management\" AND (\"student support\" OR \"supportive climate\")) AND (\"teaching quality\" OR \"instructional quality\")"
+  },
+  {
+   "id": "met",
+   "name": "Measures of Effective Teaching (MET) Project",
+   "q": "\"Measures of Effective Teaching\"",
+   "kind": "evidence"
+  }
+ ],
+ "excluded": [
+  {
+   "id": "edtpa",
+   "name": "edTPA"
+  },
+  {
+   "id": "pact",
+   "name": "Performance Assessment for California Teachers (PACT)"
+  },
+  {
+   "id": "ppat",
+   "name": "Praxis Performance Assessment for Teachers (PPAT)"
+  },
+  {
+   "id": "tws",
+   "name": "Teacher Work Sample"
+  },
+  {
+   "id": "tedsm",
+   "name": "TEDS-M (Teacher Education and Development Study in Mathematics)"
+  },
+  {
+   "id": "licensure",
+   "name": "Licensure / certification tests (e.g., Praxis)"
+  },
+  {
+   "id": "mtebi",
+   "name": "Mathematics Teaching Efficacy Beliefs Instrument (MTEBI)"
+  },
+  {
+   "id": "tses",
+   "name": "Teachers' Sense of Efficacy Scale (TSES)"
+  },
+  {
+   "id": "vam",
+   "name": "Value-added measures for teacher preparation programs"
+  }
+ ],
+ "excluded_reason": "Out of scope by design: large summative, licensure, accountability or program-evaluation instruments, and self-report belief surveys. The site focuses on observation protocols, rubrics, assessments and practical measures that teacher educators can use formatively with pre-service teachers."
+}

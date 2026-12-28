@@ -1,0 +1,861 @@
+{
+ "id": "pid",
+ "name": "Situation-specific skills (perception–interpretation–decision) video assessments",
+ "query": "(\"situation-specific skills\" OR \"competence as a continuum\" OR (perception AND interpretation AND \"decision-making\" AND video)) AND teachers",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 141,
+  "preservice": 83,
+  "preservice_math": 35
+ },
+ "by_year": {
+  "2026": 32,
+  "2024": 21,
+  "2020": 18,
+  "2025": 17,
+  "2021": 12,
+  "2023": 10,
+  "2022": 8,
+  "2019": 5,
+  "2016": 4,
+  "2018": 4,
+  "2017": 3,
+  "2015": 2,
+  "1998": 1,
+  "2000": 1,
+  "2002": 1,
+  "2007": 1,
+  "2014": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W4214808482",
+   "doi": "https://doi.org/10.1016/j.learninstruc.2022.101600",
+   "title": "Opening up the black box: Teacher competence, instructional quality, and students’ learning progress",
+   "year": 2022,
+   "cited_by": 539,
+   "authors": [
+    "Sigrid Blömeke",
+    "Armin Jentsch",
+    "Natalie Ross",
+    "Gabriele Kaiser",
+    "Johannes König"
+   ],
+   "venue": "Learning and Instruction",
+   "type": "article",
+   "abstract": "Existing research indicates inconsistent or at best weak predictive effects of teacher knowledge on student achievement. Data from Germany were used to examine the relation between teachers' content and pedagogical content knowledge, their perception, interpretation, and decision-making skills, the instructional quality implemented in class, and students' learning progression in mathematics. Rather than direct effects of teacher knowledge on students, we hypothesized an effect chain with multiple mediation processes while controlling for school type and student background. Multi-level modeling with 3496 students from 154 classrooms revealed a mediating role of teachers' skills and their instructional quality for the relation between teacher knowledge and students' learning progress. Effect sizes were medium to strong, and the model explained a large amount of variance. No direct effects of teachers’ knowledge on student progress were found. We discuss our findings with respect to the teacher-competence-as-a-continuum model and with respect to future research.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8a6e4f70cb785b5273dec1d908446aa9591c70a3",
+   "tldr": null,
+   "influential": 20,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S0959475222000214/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2298609213",
+   "doi": "https://doi.org/10.1007/s11858-016-0775-y",
+   "title": "Teachers’ perception, interpretation, and decision-making: a systematic review of empirical mathematics education research",
+   "year": 2016,
+   "cited_by": 411,
+   "authors": [
+    "Rebekka Stahnke",
+    "Sven Schueler",
+    "Bettina Rösken-Winter"
+   ],
+   "venue": "ZDM",
+   "type": "review",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2fc887e98bfd7567fe597cac26e570165bfc6b03",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1645618161",
+   "doi": "https://doi.org/10.1007/s11858-015-0737-9",
+   "title": "The role of perception, interpretation, and decision making in the development of beginning teachers’ competence",
+   "year": 2015,
+   "cited_by": 361,
+   "authors": [
+    "Rossella Santagata",
+    "Cathery Yeh"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0869888ce9bdb423ac63d0d11163d868353c55f6",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://digitalcommons.chapman.edu/cgi/viewcontent.cgi?article=1100&context=education_articles"
+  },
+  {
+   "openalex": "https://openalex.org/W2422110985",
+   "doi": "https://doi.org/10.1007/s10649-016-9713-8",
+   "title": "Professional competencies of (prospective) mathematics teachers—cognitive versus situated approaches",
+   "year": 2016,
+   "cited_by": 338,
+   "authors": [
+    "Gabriele Kaiser",
+    "Sigrid Blömeke",
+    "Johannes König",
+    "Andreas Busse",
+    "Martina Döhrmann",
+    "Jessica Hoth"
+   ],
+   "venue": "Educational Studies in Mathematics",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/de5747ffdad0e608a9eaeb106bb51e715e7821ea",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3189244980",
+   "doi": "https://doi.org/10.1007/s11092-021-09373-9",
+   "title": "A multidimensional adapted process model of teaching",
+   "year": 2021,
+   "cited_by": 204,
+   "authors": [
+    "Riitta‐Leena Metsäpelto",
+    "Anna‐Maija Poikkeus",
+    "Mirva Heikkilä",
+    "Jukka Husu",
+    "Anu Laine",
+    "Kristiina Lappalainen",
+    "Marko Lähteenmäki",
+    "Mirjamaija Mikkilä‐Erdmann",
+    "Anu Warinowski",
+    "Tuike Iiskala",
+    "Sanna Hangelin",
+    "Sari Harmoinen",
+    "Anni Holmström",
+    "Outi Kyrö-Ämmälä",
+    "Sami Lehesvuori",
+    "Ville Mankki",
+    "Pirjo Suvilehto"
+   ],
+   "venue": "Educational Assessment, Evaluation and Accountability",
+   "type": "article",
+   "abstract": "In the present study, we aimed to specify the key competence domains perceived to be critical for the teaching profession and depict them as a comprehensive teacher competence model. An expert panel that included representatives from seven units providing university-based initial teacher education in Finland carried out this process. To produce an active construction of a shared understanding and an interpretation of the discourse in the field, the experts reviewed literature on teaching. The resulting teacher competence model, the multidimensional adapted process model of teaching (MAP), represents a collective conception of the relevant empirical literature and prevailing discourses on teaching. The MAP is based on Blömeke et al.’s, Zeitschrift für Psychologie, 223, 3–13, (2015) model which distinguishes among teacher competences (referring to effective performance of teachers’ work), competencies (knowledge, skills, and other individual competencies underlying and enabling effective teaching), and situation-specific skills of perceiving, interpreting, and making decisions in situations involving teaching and learning. The implications of the MAP for teacher education and student selection for initial teacher education are discussed.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/35f701be2b5683f089420043613f3bc6defe2ad7",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": "https://doi.org/10.1007/s11092-021-09373-9"
+  },
+  {
+   "openalex": "https://openalex.org/W3017508431",
+   "doi": "https://doi.org/10.1080/00220272.2020.1752804",
+   "title": "General pedagogical knowledge, pedagogical adaptivity in written lesson plans, and instructional practice among preservice teachers",
+   "year": 2020,
+   "cited_by": 200,
+   "authors": [
+    "Johannes König",
+    "Albert Bremerich-Vos",
+    "Christiane Buchholtz",
+    "Nina Glutsch"
+   ],
+   "venue": "Journal of Curriculum Studies",
+   "type": "article",
+   "abstract": "Lesson planning of teachers as a research field has received little attention in terms of modelling and measuring relevant competences. As an innovative measurement approach, we developed a standardised method for analysing written plans of demonstration lessons. Our focus is on the demand of pedagogical adaptivity, i.e., the ways in which lesson assignments fit with the cognitive level of learners so that they are guided into their zone of proximal development. This conceptualisation is operationalised by using several indicators (content analysis criteria) to reconstruct and quantify situation-specific planning perception, interpretation, and decision-making. We use the data from 172 preservice teachers in Germany with their first demonstration lesson during induction. Findings show their declarative general pedagogical knowledge of adaptivity (assessed via a standardised test) is a significant predictor for the situation-specific skill of pedagogical adaptivity in written lesson plans, and the latter effects preservice teachers’ self-reported instructional practice of teaching that lesson. Findings are discussed towards their implication for the design of teacher education.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/180b487a330a948a33312d55018dbbcea6a6385c",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/00220272.2020.1752804"
+  },
+  {
+   "openalex": "https://openalex.org/W2002050768",
+   "doi": "https://doi.org/10.1007/s10763-015-9619-4",
+   "title": "Teacher Change During Induction: Development of Beginning Primary Teachers’ Knowledge, Beliefs and Performance",
+   "year": 2015,
+   "cited_by": 162,
+   "authors": [
+    "Sigrid Blömeke",
+    "Jessica Hoth",
+    "Martina Döhrmann",
+    "Andreas Busse",
+    "Gabriele Kaiser",
+    "Johannes König"
+   ],
+   "venue": "International Journal of Science and Mathematics Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6bf462ef7ea0c0e2e36b2a5e3b835cc03ca893c7",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://hdl.handle.net/10852/50499"
+  },
+  {
+   "openalex": "https://openalex.org/W3016152979",
+   "doi": "https://doi.org/10.1007/s11858-020-01151-z",
+   "title": "Competence as a continuum in the COACTIV study: the “cascade model”",
+   "year": 2020,
+   "cited_by": 159,
+   "authors": [
+    "Stefan Krauß",
+    "Georg Bruckmaier",
+    "Alfred Lindl",
+    "Sven Hilbert",
+    "Karin Binder",
+    "Nicole Steib",
+    "Werner Friedrich Blum"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/563c117953641b09774831f26bde78c163118190",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.5283/epub.50106"
+  },
+  {
+   "openalex": "https://openalex.org/W3109816575",
+   "doi": "https://doi.org/10.1016/j.tate.2020.103243",
+   "title": "Novice and expert teachers’ situation-specific skills regarding classroom management: What do they perceive, interpret and suggest?",
+   "year": 2020,
+   "cited_by": 156,
+   "authors": [
+    "Rebekka Stahnke",
+    "Sigrid Blömeke"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/710faaef83f24841846906e334f305e6687aecf9",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1898269094",
+   "doi": "https://doi.org/10.1007/s11618-014-0564-8",
+   "title": "Von der Lehrerausbildung in den Beruf – Fachbezogenes Wissen als Voraussetzung für Wahrnehmung, Interpretation und Handeln im Unterricht",
+   "year": 2014,
+   "cited_by": 150,
+   "authors": [
+    "Sigrid Blömeke",
+    "Johannes König",
+    "Andreas Busse",
+    "Ute Suhl",
+    "Jessica Benthien",
+    "Martina Döhrmann",
+    "Gabriele Kaiser"
+   ],
+   "venue": "Zeitschrift für Erziehungswissenschaft",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f6a150485e3d0277df9b34c09d942b0dd11463e7",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4308145581",
+   "doi": "https://doi.org/10.1080/02619768.2022.2138323",
+   "title": "ICT integration in teachers’ lesson plans: A scoping review of empirical studies",
+   "year": 2022,
+   "cited_by": 134,
+   "authors": [
+    "Johannes König",
+    "Sandra Heine",
+    "Daniela J. Jäger-Biela",
+    "Martin Rothland"
+   ],
+   "venue": "European Journal of Teacher Education",
+   "type": "article",
+   "abstract": "The paper applies a scoping review of k = 16 empirical studies from nine countries and three continents that aim at an empirical investigation of teachers‘ ICT integration in lesson plans as part of their professional competence. We summarise the results into four sections: conceptualisations, study design, measurement instruments, and key findings of studies. Although most studies predominantly relate their conceptualisations on the TPACK model, they go beyond in addressing ICT integration in lesson plans as a skill, using various measurement instruments. We therefore link key findings of studies to the teacher competence discourse, highlighting ICT integration in lesson plans as a situation-specific skill of teachers, being predicted by teacher knowledge and beliefs and predicting observable teacher performance in class. Moreover, intervention studies inform about the change of ICT integration in lesson plans effected by learning opportunities both in initial teacher education and in teacher professional development.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/36f7cd48c7a9a7a697fccae3b624ccd4f874da82",
+   "tldr": "A scoping review of empirical studies of teachers’ ICT integration in lesson plans as part of their professional competence highlights ICT integration in lesson plans as a situation-specific skill of teachers, being predicted by teacher knowledge and beliefs and predicting observable teacher performance in class.",
+   "influential": 4,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/02619768.2022.2138323"
+  },
+  {
+   "openalex": "https://openalex.org/W2585104819",
+   "doi": "https://doi.org/10.1007/s11618-017-0732-8",
+   "title": "Der Einsatz von Unterrichtsvideos in der universitären Ausbildung: Zur Wirksamkeit video- und transkriptgestützter Seminare zur Klassenführung auf pädagogisches Wissen und situationsspezifische Fähigkeiten angehender Lehrkräfte",
+   "year": 2017,
+   "cited_by": 111,
+   "authors": [
+    "Charlotte Krämer",
+    "Johannes König",
+    "Gabriele Kaiser",
+    "Rudy Ligtvoet",
+    "Sigrid Blömeke"
+   ],
+   "venue": "Zeitschrift für Erziehungswissenschaft",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3af0dd2acfa167b236880e069892b9c5f168127c",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://hdl.handle.net/10852/59439"
+  },
+  {
+   "openalex": "https://openalex.org/W3027593802",
+   "doi": "https://doi.org/10.31234/osf.io/52tcv",
+   "title": "Conceptual Framework of Teaching Quality: A Multidimensional Adapted Process Model of Teaching",
+   "year": 2020,
+   "cited_by": 104,
+   "authors": [
+    "Riitta‐Leena Metsäpelto",
+    "Anna‐Maija Poikkeus",
+    "Mirva Heikkilä",
+    "Kirsi Heikkinen-Jokilahti",
+    "Jukka Husu",
+    "Anu Laine",
+    "Kristiina Lappalainen",
+    "Marko Lähteenmäki",
+    "Mirjamaija Mikkilä‐Erdmann",
+    "Anu Warinowski"
+   ],
+   "venue": "PsyArXiv (OSF Preprints)",
+   "type": "preprint",
+   "abstract": "A universal challenge in the field of teacher education is generating a shared vision of the key knowledge and skills needed for the teaching profession. Prior research has pinpointed a range of critical qualities necessary for teaching and other facets of a teacher’s work. However, a research-based conceptual model relevant to understanding the key competencies of the teaching profession has not yet been presented. To address this need, this paper presents a multidimensional process model of key knowledge and skills for teaching. It is adapted from the competence model of Blömeke et al. (2015), and it specifies the core professional practices, situation-specific skills, and cognitive and non-cognitive competencies that constitute high-quality teaching. The adapted model has been developed in the context of Finnish university-based teacher education and in comprehensive national cooperation among all teacher education units.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3a0d050d6c3819bc8bdb872f75bf4e97b256c2f1",
+   "tldr": "A multidimensional process model of key knowledge and skills for teaching is presented, adapted from the competence model of Blömeke et al. (2015), and it specifies the core professional practices, situation-specific skills, and cognitive and non-cognitive competencies that constitute high-quality teaching.",
+   "influential": 3,
+   "oa_pdf": "https://doi.org/10.31234/osf.io/52tcv"
+  },
+  {
+   "openalex": "https://openalex.org/W2808958781",
+   "doi": "https://doi.org/10.1007/s10763-018-9907-x",
+   "title": "Professional Noticing of Mathematics Teachers: a Comparative Study Between Germany and China",
+   "year": 2018,
+   "cited_by": 101,
+   "authors": [
+    "Xinrong Yang",
+    "Gabriele Kaiser",
+    "Johannes König",
+    "Sigrid Blömeke"
+   ],
+   "venue": "International Journal of Science and Mathematics Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3b311abd6858bbe6d8f0fa06dba8334cae51efd1",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://hdl.handle.net/10852/71127"
+  },
+  {
+   "openalex": "https://openalex.org/W3008719984",
+   "doi": "https://doi.org/10.1007/s11858-020-01148-8",
+   "title": "Expertise in developing students’ expertise in mathematics: Bridging teachers’ professional knowledge and instructional quality",
+   "year": 2020,
+   "cited_by": 98,
+   "authors": [
+    "Fien Depaepe",
+    "Lieven Verschaffel",
+    "Jon R. Star"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2a881ef1ba688e11284ec8da33a21d9767edbf98",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://lirias.kuleuven.be/retrieve/2d5f22ba-0612-42ba-a2b1-883573bc8eb8"
+  },
+  {
+   "openalex": "https://openalex.org/W3124297506",
+   "doi": "https://doi.org/10.1007/s11858-020-01217-y",
+   "title": "Growth of professional noticing of mathematics teachers: a comparative study of Chinese teachers noticing with different teaching experiences",
+   "year": 2021,
+   "cited_by": 97,
+   "authors": [
+    "Xinrong Yang",
+    "Johannes König",
+    "Gabriele Kaiser"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "The last decade has witnessed increasing interest in the study of teacher noticing in mathematics education research; however, little is known about the growth of teacher noticing and how it is influenced by teaching practice. Departing from the expert-novice-paradigm, in this paper we address this research gap by a cross-sectional study that investigates how Chinese mathematics teachers’ noticing is affected by their developmental stage, measured by the length of their teaching experience. The study included 152 pre-service teachers at the end of their initial teacher education, 162 early career teachers with one to five years’ teaching experience, and 123 experienced mathematics teachers with more than 15 years’ teaching experience, who participated in a video-based assessment of their noticing competency conceptualized by the sub-facets of perception, interpretation, and decision-making. Our findings indicate a nearly linear growth in teacher noticing among Chinese mathematics teachers, with significant differences identified between pre-service and experienced teachers and only small differences between pre-service and early career teachers. Analyses using the method of Differential Item Functioning (DIF) further suggest that pre-service and early career teachers demonstrated strengths in aspects more related to reform-oriented or Westernized approaches to mathematics teaching, such as working with open-ended tasks, identifying characteristics of cooperative learning, and mathematical modeling tasks. By contrast, experienced teachers demonstrated strengths in perceiving students’ thinking, evaluating teachers’ behavior, and analyzing students’ mathematical thinking. Our findings further highlight that the three sub-facets of teacher noticing develop differently within the three participating groups of teachers. These findings suggest that teaching experience acts as one influential factor in the development of teacher noticing in the Chinese context.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/21d309222c68495d222611f78212df46aa4f0009",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s11858-020-01217-y.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3133120351",
+   "doi": "https://doi.org/10.3390/educsci11030089",
+   "title": "Investigating Pre-Service Biology Teachers’ Diagnostic Competences: Relationships between Professional Knowledge, Diagnostic Activities, and Diagnostic Accuracy",
+   "year": 2021,
+   "cited_by": 85,
+   "authors": [
+    "Maria Kramer",
+    "Christian Förtsch",
+    "William John Boone",
+    "Tina Seidel",
+    "Birgit Jana Neuhaus"
+   ],
+   "venue": "Education Sciences",
+   "type": "article",
+   "abstract": "Teachers’ diagnostic competences are essential with respect to student achievement, classroom assessment, and instructional quality. Important components of diagnostic competences are teachers’ professional knowledge including content knowledge (CK), pedagogical knowledge (PK), and pedagogical content knowledge (PCK), their diagnostic activities as a specification of situation-specific skills, and diagnostic accuracy. Accuracy is determined by comparing a teacher’s observation of classroom incidents with subject-specific challenges to be identified from scripted instructional situations. To approximate diagnostic situations close to real-life, the assessment of science teachers’ diagnostic competences requires a situated context that was provided through videotaped classroom situations in this study. We investigated the relationship between professional knowledge (PCK, CK, PK) of 186 pre-service biology teachers, their diagnostic activities, and diagnostic accuracy measured with the video-based assessment tool DiKoBi Assess. Results of path analyses utilizing Rasch measures showed that both PCK and PK were statistically significantly related to pre-service teachers’ diagnostic activities. Additionally, biology teachers’ PCK was positively related to diagnostic accuracy. Considering higher effect sizes of PCK compared to PK, the findings support previous findings indicating the importance of PCK, thus demonstrating its importance in the context of subject-specific diagnosis as well.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6988852de65ab88015fd051c733c24a08a4dfa69",
+   "tldr": "The findings support previous findings indicating the importance of PCK and demonstrate its importance in the context of subject-specific diagnosis as well, as well as supporting the relationship between professional knowledge and diagnostic accuracy investigated.",
+   "influential": 4,
+   "oa_pdf": "https://www.mdpi.com/2227-7102/11/3/89/pdf?version=1615972573"
+  },
+  {
+   "openalex": "https://openalex.org/W3037287457",
+   "doi": "https://doi.org/10.1016/j.ijer.2020.101624",
+   "title": "Classroom videos or transcripts? A quasi-experimental study to assess the effects of media-based learning on pre-service teachers’ situation-specific skills of classroom management",
+   "year": 2020,
+   "cited_by": 75,
+   "authors": [
+    "Charlotte Krämer",
+    "Johannes König",
+    "Sarah Strauß",
+    "Kai Kaspar"
+   ],
+   "venue": "International Journal of Educational Research",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/44a50de362109c967d019bfce1d7727583a93a12",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2522884851",
+   "doi": "https://doi.org/10.1007/s11858-016-0817-5",
+   "title": "Professional competences of teachers for fostering creativity and supporting high-achieving students",
+   "year": 2016,
+   "cited_by": 74,
+   "authors": [
+    "Jessica Hoth",
+    "Gabriele Kaiser",
+    "Andreas Busse",
+    "Martina Döhrmann",
+    "Johannes König",
+    "Sigrid Blömeke"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f43f0b5b3dcab3364add3a200f4b2f3ac39ea3fb",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://hdl.handle.net/10852/59438"
+  },
+  {
+   "openalex": "https://openalex.org/W2767481727",
+   "doi": "https://doi.org/10.1007/978-3-319-66327-2_1",
+   "title": "Diagnostic Competence of Mathematics Teachers: Unpacking a Complex Construct",
+   "year": 2017,
+   "cited_by": 67,
+   "authors": [
+    "Timo Leuders",
+    "Tobias Dörfler",
+    "Juliane Leuders",
+    "Kathleen Philipp"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/12407d941aa82902b30d292cb7c804fbc22a2f9b",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3206188761",
+   "doi": "https://doi.org/10.1007/s10649-021-10102-8",
+   "title": "Measuring pre-service teachers’ noticing competencies within a mathematical modeling context – an analysis of an instrument",
+   "year": 2021,
+   "cited_by": 64,
+   "authors": [
+    "Alina Alwast",
+    "Katrin Vorhölter"
+   ],
+   "venue": "Educational Studies in Mathematics",
+   "type": "article",
+   "abstract": "Teaching mathematical modeling is a demanding task. Thus, fostering teachers’ competencies in this regard is an essential component of teacher education. Recent conceptualizations of teachers’ competencies include situation-specific skills based on the concept of noticing, which is of particular interest for the spontaneous reactions needed when teaching mathematical modeling. The study described in this paper aims to analyze the development of a video-based instrument for measuring teachers’ noticing competencies within a mathematical modeling context and obtain evidence for the validity of the instrument. Three kinds of validity are examined in three different studies: content validity, elemental validity and construct validity. Indicators for content validity could be found through different expert ratings and implementation with the target group, where participants were able to perceive all relevant aspects. The qualitative analysis of participants’ reasoning, which is consistent with the coded level, indicates elemental validity. Moreover, the results of the confirmatory factor analysis suggest construct validity with one overall factor of noticing competence within a mathematical modeling context. Taken together, these studies imply a satisfactory validity of the video-based instrument.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0888edc575bdde0a39a00ec49046cd23bc0b20d6",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10649-021-10102-8.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2282478859",
+   "doi": "https://doi.org/10.4037/ccn2007.27.6.37",
+   "title": "Designing a Comprehensive Model for Critical Care Orientation",
+   "year": 2007,
+   "cited_by": 44,
+   "authors": [
+    "Linda L. Morris",
+    "Pamela B. Pfeifer",
+    "Rene Catalano",
+    "Robert Fortney",
+    "Edith L. Hilton",
+    "Julia M McLaughlin",
+    "Greta Nelson",
+    "Janet Palamone",
+    "Robb Rabito",
+    "Rebecca Wetzel",
+    "Lindsay Goldstein"
+   ],
+   "venue": "Critical Care Nurse",
+   "type": "article",
+   "abstract": "One of the greatest challenges in clinical nursing education is providing an orientation program that meets the needs of critical care nurses with various backgrounds and levels of experience within a relevant and stimulating format. Since the 1990s, a major shift has occurred within the culture of intensive care units (ICUs) to employ, orient, and mentor new graduate nurses. Formerly, after graduation, the standard progression for all critical care nurses was at least 1 year of medical-surgical experience in a general care area. The gradual transition from medical-surgical nursing into the critical care environment that once existed has changed in response to the dwindling supply of nurses in the workforce. Concurrently, the population of patients in ICUs has increased, the severity of illness has increased, and the length of stay has decreased. Critical care educators are challenged to accommodate graduate nurses into ICUs while maintaining competence and ensuring the highest quality of care. In this article, we describe how we faced that challenge and exceeded all expectations. The previous program of orientation for critical care nurses at Northwestern Memorial Hospital, Chicago, Illinois, consisted of 2 primary methods: classroom education and clinical instruction with a preceptor. Nurses were hired into any of our 5 ICUs: medical, surgical, cardiothoracic, neurosciences, and coronary care. The length of orientation ranged from 8 to 12 weeks, depending on the nurse's number of years in nursing and level of experience. Each new nurse was enrolled in the Critical Care Course, a 3½ day course that included lectures covering a basic review of cardiac dysrhythmias, pulmonary disorders, renal failure, interpretation of blood gas analyses, and monitoring hemodynamic parameters. Before implementation of our new critical care orientation program, most ICUs did not accept new graduates. All new nurses, regardless of experience, were required to either attend the classes offered every 2 months or test out of the classes via written examination. Task competency was validated at the bedside by a preceptor, who used a standardized checklist. Select units also provided classes that focused on the units' specific population of patients. Written materials were made available to the orientees, but no designated time outside of the orientees' assigned orientation hours for patients' care was given to review and discuss these materials. Because of numerous concerns about",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e0be38c03bfdde6a63f8d448045df247681cbd91",
+   "tldr": "This article describes how a major shift has occurred within the culture of intensive care units (ICUs) to employ, orient, and mentor new graduate nurses and how that challenge was faced and exceeded all expectations.",
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4367548849",
+   "doi": "https://doi.org/10.1007/s10763-023-10374-x",
+   "title": "The Link Between Expertise, the Cognitive Demands of Teacher Noticing and, Experience in Teaching Mathematics in Secondary Schools",
+   "year": 2023,
+   "cited_by": 42,
+   "authors": [
+    "Anton Bastian",
+    "Gabriele Kaiser",
+    "Dennis K. Meyer",
+    "Johannes König"
+   ],
+   "venue": "International Journal of Science and Mathematics Education",
+   "type": "article",
+   "abstract": "Teacher noticing, a situation-specific part of teachers’ professional competence, has gained much importance in the past two decades. The construct is believed to play a crucial role in the transfer of knowledge and skills into professional teaching performance. However, there is little empirical evidence on how the length of teachers’ teaching experience affects the development of expertise in teacher noticing. In particular, little research has been conducted on the development of facets of teacher noticing—namely perception, interpretation, and decision-making—as well as the handling of cognitive demands while applying teacher noticing. To fill this research gap, the present study investigates the teacher noticing of master’s students, early-career teachers, and experienced teachers in the context of secondary mathematics via cross-sectional comparison. Teacher noticing skills and differences between the three groups are analyzed based on participants’ ability to deal with the cognitive demands of an established video-based teacher noticing instrument. The results suggest significant increases in teacher noticing from students to in-service teachers, especially in mathematic-specific areas. Hardly any significant differences were found between early-career and experienced teachers, which suggests a stagnation in teacher noticing skills. However, the early-career teachers showed better performance in decision-making and mathematics-related items as well as knowledge-based items related to recent topics from mathematics pedagogy and general pedagogy. This result emphasizes the importance of knowledge prerequisites for the development of expertise in teacher noticing. It also highlights that expertise development is not directly connected to the length of teaching experience.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/661a296a6e3e407ef2ea3cb8144f4dcfae2a5858",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10763-023-10374-x.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4394890319",
+   "doi": "https://doi.org/10.3389/feduc.2024.1360315",
+   "title": "Effects of teaching internships on preservice teachers’ noticing in secondary mathematics education",
+   "year": 2024,
+   "cited_by": 40,
+   "authors": [
+    "Anton Bastian",
+    "Johannes König",
+    "Jonas Weyers",
+    "Hans-Stefan Siller",
+    "Gabriele Kaiser"
+   ],
+   "venue": "Frontiers in Education",
+   "type": "article",
+   "abstract": "In this study, we examined the effects of teaching internships and related opportunities to learn, such as conducting lessons or reflecting on teaching practice, on the three facets of teacher noticing, perception, interpretation, and decision-making. Cross-lagged effects of these facets were examined to include reciprocal influences of the facets on each other and to facilitate insights into the development of teacher noticing and how its three facets can predict this development. In detail, this study addressed the research questions of whether and to what extent teacher noticing changes over the course of a teaching internship and how teaching internship process variables influence changes in teacher noticing skills. Based on a sample of 175 preservice teachers from six German universities, we studied professional noticing using a video-based pre- and posttest approach. The results indicated a significant improvement in all three facets of teacher noticing over the course of the internship with small effect sizes, and interpretation was a key facet in this development, having an autoregressive impact as well as influencing the development of perception and decision-making. Only some opportunities to learn within the teacher internship showed a significant impact on teacher noticing skills. For instance, connecting theory and practice and reflecting on practice seemed to foster teacher noticing skills, while the sole process of teaching had no effects on interpretation or decision-making, and even had a negative effect on perception. Overall, the study demonstrated the potential of teaching internships for the development of preservice teachers’ noticing skills and highlighted areas for improvement.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f8e8e782b911e1db27374517ce7100dd39845130",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://www.frontiersin.org/articles/10.3389/feduc.2024.1360315/pdf?isPublishedV2=False"
+  },
+  {
+   "openalex": "https://openalex.org/W4389264473",
+   "doi": "https://doi.org/10.1016/j.tate.2023.104426",
+   "title": "Measuring pre-service teachers’ decision-making in classroom management: A video-based assessment approach",
+   "year": 2023,
+   "cited_by": 40,
+   "authors": [
+    "Jonas Weyers",
+    "Charlotte Krämer",
+    "Kai Kaspar",
+    "Johannes König"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "This study presents a video-based test instrument entitled CME-Decide that focuses on pre-service teachers' decision-making skills as part of their Classroom Management Expertise. A sample of 284 pre-service teachers viewed 12 short video clips of instructional practice and indicated after each how they would behave in this situation. Correlation and regression analyses revealed that the CME-Decide test was associated with perception/interpretation skills in classroom management, general pedagogical knowledge, teaching enthusiasm, and school-based learning opportunities but not with university-based learning opportunities in general pedagogy. These findings suggest that the CME-Decide test is appropriate for assessing pre-service teachers’ competence development.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/64e0810072d017c16a6d125b361e5d3c9898ea8b",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.1016/j.tate.2023.104426"
+  },
+  {
+   "openalex": "https://openalex.org/W2800301602",
+   "doi": "https://doi.org/10.1080/02607476.2018.1465656",
+   "title": "A measurement of student teachers’ parent–teacher communication competences: the design of a video-based instrument",
+   "year": 2018,
+   "cited_by": 40,
+   "authors": [
+    "Karen De Coninck",
+    "Martín Valcke",
+    "Ruben Vanderlinde"
+   ],
+   "venue": "Journal of Education for Teaching International Research and Pedagogy",
+   "type": "article",
+   "abstract": "This study reports on the design of a video-based instrument to assess student teachers’ parent–teacher communication competences (PTCC) in a reliable and valid way. PTCC refer to the competences needed to communicate successfully with parents during conversations such as parent–teacher conferences. Taking into account both conceptual and methodological challenges regarding the measurement of competences, several methodological steps were followed to design a video-based instrument focusing on the assessment of student teachers’ perception, interpretation and decision-making skills (PID skills) regarding parent–teacher communication: designing video vignettes presenting realistic job situations regarding parent–teacher communication; developing instructions to elicit student teachers’ PID skills; designing a coding scheme to analyse student teachers’ responses; and implementing the instrument (n = 269) to test and refine it. This ultimately resulted in an instrument consisting of (1) three video vignettes, (2) a series of open-ended questions eliciting student teachers’ PID skills, and (3) three coding schemes to develop a perception score, an interpretation score and a decision-making score for PTCC. The (4) implementation of the instrument confirmed that this innovative video-based tool might be a promising approach to assess student teachers’ PTCC. To conclude, the quality and contribution of the measurement instrument and the implications for further research are discussed.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/71e85fc62a0c33ec5fc479c0a377e379914ad0a5",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3003429602",
+   "doi": "https://doi.org/10.1007/s10763-020-10056-y",
+   "title": "Using Video-Based Interviews to Investigate Pre-service Secondary Science Teachers’ Situation-Specific Skills for Informal Formative Assessment",
+   "year": 2020,
+   "cited_by": 28,
+   "authors": [
+    "Kennedy Kam Ho Chan",
+    "King Woon Yau"
+   ],
+   "venue": "International Journal of Science and Mathematics Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/dcf0196ef68d8e4e66ece914c7d81447c7f8bfc1",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3006522857",
+   "doi": "https://doi.org/10.1007/978-3-658-27886-1_3",
+   "title": "Analyses and Validation of Central Assessment Instruments of the Research Program TEDS-M",
+   "year": 2020,
+   "cited_by": 26,
+   "authors": [
+    "Gabriele Kaiser",
+    "Johannes König"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c1bb0a377ad1b6bfcd36a1f921c36fb1e91e84d0",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3194901636",
+   "doi": "https://doi.org/10.1080/02671522.2021.1961291",
+   "title": "Exploring the effectiveness of clinical simulations to develop student teachers’ parent-teacher communication competence",
+   "year": 2021,
+   "cited_by": 25,
+   "authors": [
+    "Karen De Coninck",
+    "Karolien Keppens",
+    "Martín Valcke",
+    "Heidelinde Dehaene",
+    "Jan De Neve",
+    "Ruben Vanderlinde"
+   ],
+   "venue": "Research Papers in Education",
+   "type": "article",
+   "abstract": "This study investigated the effectiveness of clinical simulations (CS) as an instructional strategy to prepare student teachers to conduct parent-teacher conferences. A pre-test/post-test study was set up in order to study the impact of online (n = 181) and face-to-face CS (n = 95) on student teachers’ parent-teacher communication competence (PTCC). Assessment of PTCC development was based on a video-based instrument and a self-efficacy scale. Results suggested that both types of CS are effective instructional strategies to improve student teachers’ PTCC. Both student teachers’ self-efficacy beliefs and situation-specific skills regarding parent-teacher communication improved. Implications and directions for future research are discussed.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/74a5cf4fe5c62a1be323b99686f17ba5b193c8a3",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://biblio.ugent.be/publication/8739381"
+  },
+  {
+   "openalex": "https://openalex.org/W3130349617",
+   "doi": "https://doi.org/10.1080/2331186x.2021.1887432",
+   "title": "Learning diagnostic skills for adaptive teaching – a theoretical foundation",
+   "year": 2021,
+   "cited_by": 23,
+   "authors": [
+    "Sabine Reuker",
+    "Stefan Künzell"
+   ],
+   "venue": "Cogent Education",
+   "type": "article",
+   "abstract": "Diagnostic abilities required during the on-going process of teaching include perception, interpretation and decision-making skills. They are regarded as important prerequisites for adaptive teaching. To teach these skills, several teacher education programs have been developed. However, a theoretical foundation is still missing. Here, we introduce a model for learning these diagnostic skills. With this model, we derive guiding principles for designing a framework using video analysis in teacher education programs. We show that some implications of this model have already been integrated in current programs. However, we also present new aspects. In particular, reflection on unexpected events might be a good way to enhance teacher education programs.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9d1057548bd2d6f9ff242b90f28ff5ce393decdb",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/2331186X.2021.1887432?needAccess=true"
+  },
+  {
+   "openalex": "https://openalex.org/W4404616048",
+   "doi": "https://doi.org/10.4324/9781003370901-6",
+   "title": "A cognitive perspective on teachers' professional vision",
+   "year": 2024,
+   "cited_by": 21,
+   "authors": [
+    "Tina Seidel",
+    "Christian Kosel",
+    "Ricardo Böheim",
+    "Andreas Gegenfurtner",
+    "Kathleen Stürmer"
+   ],
+   "venue": "Routledge eBooks",
+   "type": "book-chapter",
+   "abstract": "Professional vision is a highly situation-specific skill in teachers that emphasizes their ability to selectively notice critical learning-relevant events and interpret them based on their professional knowledge. Recent professional vision research has highlighted the decisive role that selective attention processes play. Most researchers agree that experienced teachers notice—or see —critical events relevant to learning and teaching that remain hidden for laypeople. In this chapter, we first outline a cognitive perspective on teachers’ professional vision by highlighting how professional knowledge shapes selective noticing attention processes. We then focus on three central phases of knowledge acquisition and determine how they can be supported by learning with video excerpts during teacher education. The central phases that we outline are (a) the initial acquisition of conceptual professional knowledge, (b) the differentiation of knowledge schemata and pattern recognition, and (c) deliberate practice and case-based knowledge encapsulation.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4312882034",
+   "doi": "https://doi.org/10.1007/978-3-031-16193-3_9",
+   "title": "Developing a “Research Literacy Way of Thinking” in Initial Teacher Education: Students as Co-researchers",
+   "year": 2022,
+   "cited_by": 21,
+   "authors": [
+    "Tone Malmstedt Eriksen",
+    "Lisbeth M. Brevik"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4399046011",
+   "doi": "https://doi.org/10.1080/2331186x.2024.2352267",
+   "title": "Performance-oriented measurement of teachers’ competence in linguistically responsive teaching, relevant learning opportunities and beliefs",
+   "year": 2024,
+   "cited_by": 18,
+   "authors": [
+    "Svenja Lemmrich",
+    "Timo Ehmke"
+   ],
+   "venue": "Cogent Education",
+   "type": "article",
+   "abstract": "This study conducted a quantitative study analysis of teacher competence in linguistically responsive teaching (LRT). To assess performance-oriented competence, we used a test instrument with video vignettes and corresponding items based on situation-specific skills perception (What do you perceive?) and decision-making (How would you act if you were teacher in this situation?). Participants were required to respond orally. The research questions focused on LRT competence and the connection between (pre-service and in-service) teachers’ LRT competence and individual characteristics (subjects of study and LRT-relevant teaching experience), LRT-relevant learning opportunities, and beliefs about multilingualism in school and teaching. We found that experienced teachers and those who studied English as a foreign language had higher test scores, and participants with positive beliefs were more likely to perform better on the test. Positive beliefs appear to play a fundamental role in teachers’ identities as linguistically responsive professionals. Also, findings indicate a valid innovative performance-oriented LRT measurement. We suggest a learning environment should be implemented with opportunities to reflect on (pre-service) teachers’ beliefs and creating sufficient space for reflecting on experiences, as professionalization succeeds with self-reflection to raise awareness of blind spots. Future research should focus on the relation of teachers’ actual classroom performance and situation-specific skills. Furthermore, LRT-relevant learning opportunities should be evaluated in detail to learn more about teacher professionalization in this field.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ba32817b7d9e9e90f9c7085376718e5268c417b5",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/2331186X.2024.2352267?download=true"
+  },
+  {
+   "openalex": "https://openalex.org/W3113389856",
+   "doi": "https://doi.org/10.4119/hlz-3374",
+   "title": "Zwischen DaZ-Kompetenz und Performanz",
+   "year": 2020,
+   "cited_by": 15,
+   "authors": [
+    "Sarah-Larissa Hecker",
+    "Stephanie Falkenstern",
+    "Svenja Lemmrich"
+   ],
+   "venue": "Herausforderung Lehrer*innenbildung - Zeitschrift zur Konzeption, Gestaltung und Diskussion",
+   "type": "article",
+   "abstract": "Bei der Transformation von Kompetenz in Performanz, also dem tatsächlichen Unterrichtsverhalten, spielen die sogenannten situationsspezifischen Fähigkeiten laut Forschungsannahmen eine besondere Rolle (Blömeke, Gustafsson & Shavelson, 2015). Ausgangspunkt des Beitrags ist die Frage, ob bzw. welche universitäre(n) und außeruniversitäre(n) Lerngelegenheiten im Bereich DaZ dazu führen, dass angehende und praktizierende Lehrkräfte situationsspezifische Fähigkeiten in der Domäne ausbilden. Die besonderen Umstände der Ausbildung von Fachlehrkräften sowie deren Ausgestaltung im Bereich DaZ werden ebenso herangezogen wie Forschungsergebnisse aus dem Expertiseparadigma, um zunächst die Relevanz der situationsspezifischen Fähigkeiten herauszuarbeiten. Anschließend dienen Ergebnisse aus einer empirischen Studie mit N=151 angehenden und praktizierenden Lehrkräften als Hinweise darauf, inwiefern ihre DaZ-Lerngelegenheiten dazu geeignet waren, situationsspezifische Fähigkeiten auszubilden. Erhoben wurden die Daten mithilfe eines videobasierten Testinstruments, zu welchem auch ein Fragebogen zu DaZ-Lerngelegenheiten gehört. Die Korrelationen zwischen den Ergebnissen zu den situationsspezifischen Fähigkeiten und den Lerngelegenheiten zeigen, dass die situationsspezifischen Fähigkeiten im Bereich DaZ stichprobenübergreifend eher gering ausgeprägt sind. Es ergeben sich aber ebenfalls erste Hinweise darauf, dass bestimmte Lerngelegenheiten die Ausbildung der Fähigkeiten auf einem geringen Niveau fördern konnten. Die Ergebnisse der angehenden und praktizierenden Lehrkräfte werden unter Bezug auf die Rahmenbedingungen ihrer Ausbildung eingeordnet. Abschließend wird der Einsatz von Videos als Chance für eine Lehrkräftebildung vorgeschlagen, die situationsspezifische Fähigkeiten gezielt schult.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0437e015f7e57c71ad9188d9f147b2e3d672fc8d",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  }
+ ]
+}

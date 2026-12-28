@@ -1,0 +1,38 @@
+{
+ "id": "gai",
+ "name": "Growing Awareness Inventory (GAI)",
+ "query": "\"Growing Awareness Inventory\"",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 1,
+  "preservice": 1,
+  "preservice_math": 1
+ },
+ "by_year": {
+  "2016": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W2292599487",
+   "doi": "https://doi.org/10.1111/ssm.12163",
+   "title": "The Growing Awareness Inventory: Building Capacity for Culturally Responsive Science and Mathematics With a Structured Observation Protocol",
+   "year": 2016,
+   "cited_by": 37,
+   "authors": [
+    "Julie C. Brown",
+    "Kent J. Crippen"
+   ],
+   "venue": "School Science and Mathematics",
+   "type": "article",
+   "abstract": "This study represents a first iteration in the design process of the Growing Awareness Inventory (GAIn), a structured observation protocol for building the awareness of preservice teachers (PSTs) for resources in mathematics and science classrooms that can be used for culturally responsive pedagogy (CRP). The GAIn is designed to develop awareness of: how students use language in classrooms; relationships between teacher questioning patterns and student participation; messages conveyed by the classroom environment; and ways to incorporate students’ interests into lesson plans. The methodology took the form of a multiple case study design with fourteen mathematics PSTs as one case and five science PSTs as the other case. The participants' response to the GAIn and lesson plans served as data sources. Findings reveal that the GAIn scaffolded PSTs’ awareness of their students, their own attitudes, and several elements of CRP. However, there were key areas of CRP that were neither explored with the GAIn nor identified by the participants. Consistent with design‐based research, outcomes include a design framework for revision of the GAIn and a theory of action that situates it within a teacher education course that includes a field placement.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/88d2f6c66ab097c679e3f6da957633776f6ff768",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  }
+ ]
+}

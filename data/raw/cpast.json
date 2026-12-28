@@ -1,0 +1,235 @@
+{
+ "id": "cpast",
+ "name": "Candidate Preservice Assessment of Student Teaching (CPAST)",
+ "query": "\"Candidate Preservice Assessment of Student Teaching\" OR CPAST",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 10,
+  "preservice": 4,
+  "preservice_math": 2
+ },
+ "by_year": {
+  "2026": 2,
+  "2009": 1,
+  "2011": 1,
+  "2012": 1,
+  "2013": 1,
+  "2019": 1,
+  "2020": 1,
+  "2021": 1,
+  "2022": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W2044688039",
+   "doi": "https://doi.org/10.1155/2009/576972",
+   "title": "Fast Subspace Tracking Algorithm Based on the Constrained Projection Approximation",
+   "year": 2009,
+   "cited_by": 15,
+   "authors": [
+    "Amir Valizadeh",
+    "Mahmood Karimi"
+   ],
+   "venue": "EURASIP Journal on Advances in Signal Processing",
+   "type": "article",
+   "abstract": "We present a new algorithm for tracking the signal subspace recursively. It is based on an interpretation of the signal subspace as the solution of a constrained minimization task. This algorithm, referred to as the constrained projection approximation subspace tracking (CPAST) algorithm, guarantees the orthonormality of the estimated signal subspace basis at each iteration. Thus, the proposed algorithm avoids orthonormalization process after each update for postprocessing algorithms which need an orthonormal basis for the signal subspace. To reduce the computational complexity, the fast CPAST algorithm is introduced which has complexity. In addition, for tracking the signal sources with abrupt change in their parameters, an alternative implementation of the algorithm with truncated window is proposed. Furthermore, a signal subspace rank estimator is employed to track the number of sources. Various simulation results show good performance of the proposed algorithms.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/737247a7972aa4ae1e99f5c7b63ed80173acd9f7",
+   "tldr": "The proposed algorithm, referred to as the constrained projection approximation subspace tracking (CPAST) algorithm, guarantees the orthonormality of the estimated signal subspace basis at each iteration, which avoids orthonormalization process after each update for postprocessing algorithms which need an orth onormal basis for the signal sub space.",
+   "influential": 1,
+   "oa_pdf": "https://asp-eurasipjournals.springeropen.com/counter/pdf/10.1155/2009/576972"
+  },
+  {
+   "openalex": "https://openalex.org/W2987516319",
+   "doi": "https://doi.org/10.23919/eusipco.2019.8902740",
+   "title": "Spectral Complexity Reduction of Music Signals for Cochlear Implant Users based on Subspace Tracking",
+   "year": 2019,
+   "cited_by": 9,
+   "authors": [
+    "Johannes Gauer",
+    "Ekaterina Krymova",
+    "Denis Vital'evich Belomestny",
+    "Rainer Martin"
+   ],
+   "venue": "European Signal Processing Conference (EUSIPCO)",
+   "type": "conference-paper",
+   "abstract": "Spectral complexity reduction can be used to emphasize the leading voice or melody and attenuate the competing accompaniment of music pieces. This method is known to facilitate music perception in cochlear implant (CI) users as spectrally less complex signals are perceived as being more pleasant. In this paper we investigate a method to obtain a reduced-rank approximation for the desired complexity reduction that extends the established projection approximation subspace tracking methods (PAST, CPAST) with an additional sparsity constraint. We evaluate our method with the instrumental SIR and SAR measures as well as an auditory distortion measure (ADR) on a database of 110 classical chamber music pieces. While the resulting signal quality is found to be comparable to existing methods the iterative structure and the reduced computational complexity of our method make it suitable for real-time and low-latency on-line applications.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/cda5d960e77bd36b88964d1b9849629dab132c57",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W611957253",
+   "doi": "https://doi.org/10.1007/978-1-4614-6585-0_50",
+   "title": "Real-Time Modal Analysis of Shell-Shaped Objects Using High-Frame-Rate Structured-Light-Based Vision",
+   "year": 2013,
+   "cited_by": 1,
+   "authors": [
+    "Hua Shu Yang",
+    "Qingyi Gu",
+    "Tadayoshi Aoyama",
+    "Takeshi Takaki",
+    "Idaku Ishii"
+   ],
+   "venue": "Conference proceedings of the Society for Experimental Mechanics",
+   "type": "conference-paper",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4034b6ad7d7160c53b43d4c9599a164275669d3f",
+   "tldr": "A real-time vision-based modal testing system to estimate the modal parameters of shell-shaped objects simultaneously using high-frame-rate structured-light-based vision and can simultaneously monitor and inspect the input-invariant structural dynamic properties of vibrating shell- shaped objects excited at dozens or hundreds of Hertz.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2152402504",
+   "doi": "https://doi.org/10.1109/icra.2011.5980189",
+   "title": "Dynamics-based visual inspection through real-time modal analysis",
+   "year": 2011,
+   "cited_by": 1,
+   "authors": [
+    "Hua Shu Yang",
+    "Takeshi Takaki",
+    "Idaku Ishii"
+   ],
+   "venue": "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings",
+   "type": "conference-paper",
+   "abstract": "In this study, we propose the concept of dynamics-based visual inspection for the verification of structural dynamic properties of a vibrating object; the inspection method involves the analysis of the vibration distribution of the object by using a high-frame-rate video. Under unknown ambient excitation, modal parameters of an excited object are simultaneously estimated to determine its input-invariant dynamic properties by using a fast output-only modal analysis algorithm, SSI-CPAST. The algorithm was implemented on a 2000-fps vision platform, and it facilitates non-destructive monitoring of the structure of beam-shaped objects vibrating at dozens of hertz; the algorithm detects small changes in the dynamic properties of the objects caused by internal defects such as fatigue cracks. The modal parameters resonant frequency and mode shape were actually estimated for beam-shaped objects excited by human finger tapping to verify the performance of 2000-fps real-time dynamics-based visual inspection.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/070df544609b8ecb27fdd402e6ce76b84909439f",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W7221085086",
+   "doi": "https://doi.org/10.1007/s10563-026-09510-8",
+   "title": "Carbonylation of Glycerol with CO2 to Glycerol Carbonate over Zinc Hydroxystannate",
+   "year": 2026,
+   "cited_by": 0,
+   "authors": [
+    "Hsueh-Lin Chen",
+    "Wan-I Chen",
+    "Ya-Chen Yu",
+    "Bing-Hung Chen"
+   ],
+   "venue": "Catalysis Surveys from Asia",
+   "type": "article",
+   "abstract": "This study investigates the direct carbonylation of glycerol with CO 2 over zinc hydroxystannate (ZHS) catalysts for the synthesis of glycerol carbonate (GLC) under relatively milder reaction conditions. Reactions were conducted in a semi-batch reactor at 120 °C and 5 bar CO 2 for 6 h. ZHS catalysts were prepared by Zn 2+ –Sn 4+ coprecipitation with NaOH (ZSCP), ZSCP by further hydrothermal treatment, or by alkaline-assisted surface treatment (CPAST), and their catalytic performances were compared. Among the catalysts examined, ZHS prepared by CPAST afforded the highest GLC yield of 17.1%, compared with 15.9% for ZSCP-derived ZHS. XPS analysis indicated that the surface basicity of ZHS is associated with partial reduction of Sn 4+ to Sn 2+ and the concomitant formation of surface oxygen vacancies. In the absence of ZHS, glycerol predominantly underwent oligomerization, whereas ZHS promoted the activation and incorporation of CO 2 into glycerol to form GLC. Notably, the GLC yield exhibited a strong linear correlation with the surface basicity of the ZHS catalysts determined by the Hammett indicator method, demonstrating that surface basicity is a key descriptor governing catalytic activity.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W7222391093",
+   "doi": null,
+   "title": "Reducing Structural Barriers In Teacher Preparation: An Improvement Science Study Of A Year-Long Residency Model In Rural Nevada",
+   "year": 2026,
+   "cited_by": 0,
+   "authors": [
+    "Brian Zeiszler"
+   ],
+   "venue": "UND Scholarly Commons (University of North Dakota)",
+   "type": "dissertation",
+   "abstract": "Teacher shortages in Nevada, particularly in rural school districts, have been exacerbated by structural barriers within teacher preparation programs that limit candidate progression to graduation and licensure. This study examines the Teacher Education Program (TEP) at Great Basin College (GBC) as a case to identify these barriers and evaluate the implementation of a year-long teacher residency model as a strategy for improvement. Guided by institutional theory, situated learning theory, and constructivism, this study conceptualizes candidate challenges as systemic rather than individual, focusing on how program structures influence access, persistence, and readiness for licensure. Using a qualitative-dominant mixed-methods case study design, Artifact II investigated current and former teacher candidate experiences through survey data, identifying three primary areas of concern: financial constraints associated with unpaid clinical internships, inconsistencies in program structure and clinical preparation, and procedural complexities related to licensure requirements. Findings indicated that these challenges disproportionately affected nontraditional and rural candidates who have science and math endorsements, highlighting the need for program-level interventions that address structural barriers. Artifact III applies an improvement science framework to examine the implementation of coordinated program changes designed to improve teacher candidate outcomes. These changes include the expansion of licensure examination supports, the standardization of clinical evaluation through the Clinical Practice Assessment for Student Teachers (CPAST), the restructuring of program governance, the alignment of coursework with practice-based experiences, and the integration of a year-long residency model beginning with early clinical immersion. Iterative Plan–Do–Study–Act (PDSA) cycles were used to test and refine these improvements within the program context. Findings from this study suggest that sustained clinical immersion, supported by structured mentorship and aligned coursework, improves candidate confidence, readiness, and progression toward licensure. The residency model addresses both financial and instructional barriers by providing extended, supported teaching experiences within a single classroom context. Additionally, the adoption of standardized evaluation tools and improved licensure navigation systems enhance program coherence and candidate support. This s",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4297034237",
+   "doi": "https://doi.org/10.3102/1889114",
+   "title": "Are \"Pandemic Candidates\" Prepared to Teach?",
+   "year": 2022,
+   "cited_by": 0,
+   "authors": [
+    "Randy Hetherington",
+    "Jacqueline C. Waggoner",
+    "James Carroll",
+    "Bruce N. Weitzel",
+    "Hillary Merk"
+   ],
+   "venue": "American Educational Research Association Annual Meeting (AERA)",
+   "type": "conference-paper",
+   "abstract": "Scores on two performance assessments, the edTPA and the Candidate Preservice Assessment of Student Teaching (CPAST), were compared between teacher licensure candidates in face-to-face clinical experiences and candidates in remote teaching clinical experiences. No statistically significant differences appeared in the edTPA comparison. For the CPAST, candidates were rated higher in the area of instruction and lower in the area of assessment. Implications for assessing teacher candidate performance in remote teaching experiences are discussed.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ac8d46f3dcb086677e68213b645709761f46c714",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3195753446",
+   "doi": null,
+   "title": "The Predictive Relationship between Elementary Pre-service Teacher Praxis Subject Assessment Scores and Pedagogical Knowledge",
+   "year": 2021,
+   "cited_by": 0,
+   "authors": [
+    "Miranda Arnold"
+   ],
+   "venue": "Digital Commons (Liberty University)",
+   "type": "article",
+   "abstract": "The purpose of this study was to examine the relationship of elementary pre-service teachers’ pedagogical knowledge with the predictor variable of content knowledge. This quantitative, correlational study measured content knowledge through the Praxis Subject Assessment – Elementary Education: Multiple Subjects scores, including the four subtests: Reading and Language Arts, Mathematics, Social Studies, and Science. The criterion variable of pedagogical knowledge was obtained through the scores from the Candidate Preservice Assessment of Student Teaching Form. Scores from the two assessment instruments for 167 elementary education pre-service teachers were collected through archived data from one educator preparation program. A multiple regression analysis demonstrates a lack of sufficient evidence to support a significant predictive relationship of the linear combination of the four subtests on elementary pre-service teachers’ pedagogical knowledge or performance.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4296496473",
+   "doi": "https://doi.org/10.3102/1572939",
+   "title": "Concurrent Validity of the edTPA and the Candidate Preservice Assessment of Student Teaching",
+   "year": 2020,
+   "cited_by": 0,
+   "authors": [
+    "Jacqueline Waggoner",
+    "James Carroll",
+    "Nicole Caridad Ralston"
+   ],
+   "venue": "American Educational Research Association Annual Meeting (AERA)",
+   "type": "conference-paper",
+   "abstract": "Seventy-six initial licensure candidates in the final semester of their program who attended a small liberal arts university in the Pacific Northwest completed the edTPA. During the same semester in which the edTPA was completed, the candidates’ performance was evaluated using the Candidate Preservice Assessment of Student Teaching (CPAST). Both are purported to be valid and reliable measures of candidate clinical experience performance related to InTASC standards. Total scores and scores on sections related to planning, instruction, and assessment were compared using a Spearman Rho. No statistically significant correlations appeared.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d683b529593042ec99dbca697d9677e938f19af5",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1562965751",
+   "doi": null,
+   "title": "Determinación de la concentración plasmática y salivar de salicitato en niños con Artritis Crónica Juvenil, mediante Cromatografía Líquida de Alta Resolución",
+   "year": 2012,
+   "cited_by": 0,
+   "authors": [
+    "Elia Acitores Suz"
+   ],
+   "venue": "Library Open Repository (Universidad Complutense Madrid)",
+   "type": "dissertation",
+   "abstract": "Para evitar las repetidas venopunciones practicadas a los pacientes con artritis crónica juvenil, en tratamiento con salicilatos, para ajustar la dosificación de los mismos, se estudió la posibilidad de determinar la concentración plasmática de salicilato total (cpast) a través de la determinación de la concentración salivar de ácido salicílico (csas). Para ello se desarrollo un método de cromatografía líquida de alta resolucion, con el fin de determinar ambas concentraciones en 10 pacientes con artritis crónica juvenil (acj) tratados con ácido acetilsalicílico cada 12 horas. Se comprobó que existía una gran variabilidad interindividual, en ambas concentraciones, en el grupo de pacientes estudiados. Se demostró una buena correlación lineal entre la csas y la cpast con un r=0.74. La relación csas/cpast vario ampliamente entre los 10 pacientes y no se mantuvo constante en ninguno de ellos, a lo largo de un intervalo de 12 horas. Creemos que la monitorización indirecta de la cpast, a través de la saliva, puede resultar útil como control del tratamiento.",
+   "groups": [
+    "top"
+   ]
+  }
+ ]
+}

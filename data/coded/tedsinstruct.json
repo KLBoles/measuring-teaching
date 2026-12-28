@@ -1,0 +1,56 @@
+{
+  "id": "tedsinstruct",
+  "name": "TEDS-Instruct observation instrument",
+  "short": "TEDS-Instruct",
+  "kind": "measure",
+  "category": "Observation protocol (math-specific)",
+  "subject": "Mathematics",
+  "grades": "Secondary (adapted for Grades 5–6 in Norway)",
+  "developer": "Armin Jentsch, Lena Schlesinger, Gabriele Kaiser, Sigrid Blömeke and colleagues (TEDS-Instruct project)",
+  "summary": "The TEDS-Instruct instrument is a standardized observation system for mathematics lessons. It was developed to link teachers' professional competence to their instructional quality and to student learning. It combines the generic dimensions of the German three basic dimensions model with a subject-specific mathematics dimension. It has since been adapted for Norwegian primary mathematics and science and tested in language arts.",
+  "dimensions": [
+    "Classroom management",
+    "Student support",
+    "Cognitive activation",
+    "Educational structuring (subject-specific, mathematics)"
+  ],
+  "format": "Trained raters score video-recorded lessons segment by segment on high-inference items. In the Norwegian studies, lessons were rated in 20-minute segments. Interrater agreement and reliability have been reported as good, and generalizability theory has been used to study the sources of variance.",
+  "practice_domains": [
+    "Classroom environment & management",
+    "Relational & emotional support",
+    "Task selection & cognitive demand",
+    "Mathematical precision & richness",
+    "Explanation & representation of content"
+  ],
+  "tq_layer": ["Enacted instructional practice", "Classroom interactions & climate"],
+  "pbte_uses": [
+    "Decomposition (naming components of practice)",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Little PST evidence found",
+  "preservice_notes": "None of the harvested studies used the instrument with pre-service teachers. Its parent project links teacher competence, measured with tests of knowledge and skills, to observed instructional quality (W3002372465), which is relevant to programs that want to connect what candidates know with how they teach. The Norwegian authors frame their findings as implications for teacher education (W4412754093).",
+  "evidence_notes": "The subject-specific dimension was reported to have good interrater agreement and satisfactory reliability (W4298281796). In 77 German secondary mathematics teachers, competence profiles were related to instructional quality, and the authors argue for stronger subject-specific operationalization (W3002372465). Adapting the instrument for Norwegian Grade 6 used Delphi and generalizability methods and required context-specific changes (W4407542532). A comparison of mathematics and language arts lessons showed that some adaptation is needed for other subjects (W4413353701).",
+  "access": "Varies/unclear",
+  "access_note": "Rating manuals are held by the research teams (Hamburg, Oslo); availability to programs is not clear from the harvested sources.",
+  "considerations": [
+    "It is one of the few observation systems that adds a mathematics-specific dimension to generic quality dimensions, which suits math teacher educators who want both lenses.",
+    "It is a research instrument built for video and trained raters, so field supervisors would need a simplified version.",
+    "Evidence comes mainly from German and Norwegian classrooms; expect to adapt items and examples for other contexts (W4407542532).",
+    "There is no published pre-service use, so any use with candidates would be exploratory."
+  ],
+  "key_papers": [
+    {"openalex": "https://openalex.org/W4298281796", "why": "Describes and tests the subject-specific mathematics dimension"},
+    {"openalex": "https://openalex.org/W3002372465", "why": "Teacher competence profiles related to instructional quality (TEDS-Instruct/TEDS-Validate)"},
+    {"openalex": "https://openalex.org/W4413353701", "why": "Overview of the four-dimension observation system across subjects"},
+    {"openalex": "https://openalex.org/W4407542532", "why": "Adaptation and validation for Norwegian Grade 6 mathematics and science"},
+    {"openalex": "https://openalex.org/W4412754093", "why": "Video ratings of mathematics teaching quality by classroom composition"},
+    {"openalex": "https://openalex.org/W4285269763", "why": "Validation strategy for measuring mathematics teaching quality (German chapter; abstract not available)"}
+  ],
+  "pst_papers": [],
+  "related": ["basicdims", "mqi", "class", "icalt"],
+  "verify": [
+    "Whether 'educational structuring' is the formal name of the subject-specific mathematics dimension (sometimes described as mathematics educational structuring).",
+    "Rating scale and standard segment length in the original German version.",
+    "Developer affiliations and how to obtain the manual."
+  ]
+}

@@ -1,0 +1,614 @@
+{
+ "id": "tru",
+ "name": "Teaching for Robust Understanding (TRU) Framework",
+ "query": "\"Teaching for Robust Understanding\"",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 68,
+  "preservice": 5,
+  "preservice_math": 5
+ },
+ "by_year": {
+  "2026": 14,
+  "2023": 11,
+  "2022": 10,
+  "2024": 7,
+  "2019": 6,
+  "2018": 5,
+  "2020": 5,
+  "2021": 4,
+  "2017": 2,
+  "2025": 2,
+  "2015": 1,
+  "2016": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W2781949442",
+   "doi": "https://doi.org/10.1007/s11858-017-0908-y",
+   "title": "Video analyses for research and professional development: the teaching for robust understanding (TRU) framework",
+   "year": 2018,
+   "cited_by": 154,
+   "authors": [
+    "Alan H. Schoenfeld"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/fe50c029954add1df775b479b614ad38639f23f1",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2944473096",
+   "doi": "https://doi.org/10.1007/s11858-019-01057-5",
+   "title": "Reframing teacher knowledge: a research and development agenda",
+   "year": 2019,
+   "cited_by": 115,
+   "authors": [
+    "Alan H. Schoenfeld"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a0b4b49bdacbea0a3b30c8669d45368eda9e95cc",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2745978660",
+   "doi": "https://doi.org/10.1007/s10857-017-9381-3",
+   "title": "Uses of video in understanding and improving mathematical thinking and teaching",
+   "year": 2017,
+   "cited_by": 64,
+   "authors": [
+    "Alan H. Schoenfeld"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/299e839a6d389679c7e06ab2b5f007412ad4c022",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2013392034",
+   "doi": "https://doi.org/10.1007/s11858-014-0662-3",
+   "title": "Thoughts on scale",
+   "year": 2015,
+   "cited_by": 48,
+   "authors": [
+    "Alan H. Schoenfeld"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/41ab6d29e5e0af7680d3fb80117c1ea20a0f8d44",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2889854641",
+   "doi": "https://doi.org/10.1007/s41979-018-0001-7",
+   "title": "On Classroom Observations",
+   "year": 2018,
+   "cited_by": 44,
+   "authors": [
+    "Alan H. Schoenfeld",
+    "Robert E. Floden",
+    "Fady El Chidiac",
+    "Dennis Gillingham",
+    "Heather Fink",
+    "Sihua Hu",
+    "Alyssa Sayavedra",
+    "Anna Weltman",
+    "Anna Zarkh"
+   ],
+   "venue": "Journal for STEM Education Research",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d50212635f806a433554eb076473632332c030f8",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W7119489218",
+   "doi": "https://doi.org/10.1007/s10857-025-09737-8",
+   "title": "Teacher knowledge and skills for mathematical problem solving: a systematic literature review",
+   "year": 2026,
+   "cited_by": 41,
+   "authors": [
+    "Sabine Lit",
+    "Marjolein Kool",
+    "Paul H. M. Drijvers"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "review",
+   "abstract": "Problem solving is a crucial skill in today’s world that needs to be nurtured in education, particularly in mathematics education. However, teaching problem solving is complex. To get to grips with this complexity, we undertook a systematic literature review to identify the knowledge and skills teachers require to create a learning environment that fosters mathematical problem solving. A literature search on problem solving, mathematics, and teacher knowledge and skills in the databases ERIC, PsycInfo, Scopus, and Web of Science led to a final corpus of 104 articles. These articles were categorized into five categories based on Schoenfeld’s (ZDM Math Educ 52(2):359–376, 2020. https://doi.org/10.1007/s11858-019-01057-5) teaching for robust understanding (TRU) framework, which we adapted to the context of problem solving: (1) problem-solving skills and knowledge of teaching problem solving, (2) teaching practices to adjust cognitive demand, (3) problem solving for all, (4) students’ active involvement in problem solving, and (5) teacher noticing for problem solving. The findings highlight that the essential knowledge and skills for teaching mathematical problem solving span all dimensions and pose significant challenges for teachers. These results align with existing research on teacher noticing, indicating that teachers’ ability to perceive and interpret students’ work is pivotal in teaching problem solving. Therefore, we suggest to enhance the quality of teaching problem solving through teacher education or professional development programs on teacher noticing within the context of problem solving and on facilitating mathematical discussions in class.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8eb953d3ccf1eda4377b99e1d5d13acf5fb36882",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10857-025-09737-8.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4327519697",
+   "doi": "https://doi.org/10.1007/978-3-031-25613-4_6",
+   "title": "A Theory of Teaching",
+   "year": 2023,
+   "cited_by": 36,
+   "authors": [
+    "Alan H. Schoenfeld"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book-chapter",
+   "abstract": "Whether one can claim to have a theory of teaching depends on what one takes to constitute teaching and what one means by theory. This chapter characterizes both. Given those characterizations, I claim that we already have a theory of teaching, which specifies that teachers’ in-the-moment classroom decisions can be modeled by attending to three major factors: the resources at the teachers’ disposal (both their knowledge and material resources), their orientations (beliefs, preferences, values, etc.), and their goals (which exist at multiple levels and change dynamically according to evolving events). Beyond that, the Teaching for Robust Understanding (TRU) framework indicates that the following five dimensions of learning environments are consequential and comprehensive – the degree to which the environment: (1) offers affordances for rich engagement with content; (2) operates within the students’ zone of proximal development; (3) supports all students in engaging with core content; (4) provides opportunities for students to contribute to classroom discourse and develop a sense of agency and disciplinary identity; and, (5) reveals and responds to student thinking. Combining these two theoretical frames yields a theoretical specification of what has been called “ambitious teaching.” There is much more to be concerned with, however. In general, the field’s understanding of relevant knowledge and resources for ambitious teaching is weak, a problem exacerbated by the widespread adoption of virtual instruction due to the presence of Covid-19. Moreover, little is understood regarding teachers’ developmental trajectories. Such knowledge will be necessary to establish effective long-term professional development efforts.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3083209630",
+   "doi": "https://doi.org/10.1007/s11858-020-01187-1",
+   "title": "Capturing teaching practices in language-responsive mathematics classrooms Extending the TRU framework “teaching for robust understanding” to L-TRU",
+   "year": 2020,
+   "cited_by": 31,
+   "authors": [
+    "Susanne Prediger",
+    "Philipp Neugebauer"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "Supporting language in mathematics classrooms requires both curriculum material that follows language-responsive design principles and teaching practices that enact these principles with high instructional quality. This paper presents the analytic framework L-TRU, which was developed to assess language-responsive teaching practices quantitatively. The L-TRU framework draws upon Schoenfeld’s teaching for robust understanding (TRU) framework by adapting its five dimensions to language-responsive classrooms: Mathematical Richness, Cognitive Demand, Equitable Access, Agency, and Use of Student Contributions. It is extended by two further dimensions, namely, Discursive Demand and Connecting Registers. The adapted and extended L-TRU rating scheme was applied to 41 video-recorded lessons of 26 teachers who all used the same language-responsive curriculum material on percentages. The qualitative insights gained from selected transcripts reveal that the dimensions indeed capture important distinctions in valid ways. The analysis of interrater reliability and correlations confirms that distinct dimensions are captured with reliability. The quantitative overview of the ratings of 497 episodes shows that in spite of the shared curriculum material, a large variety of instructional practices were enacted: Consistently high quality was found in the dimensions Cognitive Demand and Equitable Access and a medium quality in Connecting Registers. The dimensions Agency, Discursive Demand and Use of Contributions show the largest variance among teachers, with Discursive Demand separating most. These findings empirically substantiate an important research tool for quantitatively capturing teaching practices with respect to their general mathematics instruction quality and language-responsive quality.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7bf4387e904eb4e9d8adae5c5a55f7656066066c",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s11858-020-01187-1.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4405850313",
+   "doi": "https://doi.org/10.3390/educsci15010018",
+   "title": "Teacher Growth Through Professional Development Centered on the Teaching for Robust Understanding Framework",
+   "year": 2024,
+   "cited_by": 26,
+   "authors": [
+    "Eileen Murray",
+    "Helene Leonard",
+    "Victoria D. Bonaccorso"
+   ],
+   "venue": "Education Sciences",
+   "type": "article",
+   "abstract": "Research on teacher learning has continually defined tenants of effective professional development. However, sweeping overhauls and mandates have not yielded the intended results. Instead, transforming approaches to teaching can and should be achieved through innovative and incremental changes that build upon teachers’ existing expertise. Informed by Communities of Practice theory, we employed case study methodology to describe, explain, and assess the experiences of one middle school mathematics teacher’s longitudinal participation in an innovative and incremental continuous PD model focused on the Teaching for Robust Understanding (TRU) framework. Based on classroom observations and interview data, our findings show evidence of TRU-aligned changes in teaching practice as a result of years of participation in the PD model. These findings strengthen the call for innovative and incremental PD programs.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e0d2e33399229c9bc74ad96dffa2dde88e647634",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.3390/educsci15010018"
+  },
+  {
+   "openalex": "https://openalex.org/W4405172753",
+   "doi": "https://doi.org/10.1080/18117295.2024.2424696",
+   "title": "Harnessing Indigenous Knowledge for Teaching of Mathematics for Sustainable Development in Rural Situated Primary Schools",
+   "year": 2024,
+   "cited_by": 23,
+   "authors": [
+    "Zoleka Gula",
+    "Zingiswa Mybert Monica Jojo"
+   ],
+   "venue": "African Journal of Research in Mathematics Science and Technology Education",
+   "type": "article",
+   "abstract": "Mathematics is not seen as an absolute corpus of well-founded knowledge anymore, but as a human activity, a social phenomenon, part of human culture that evolves historically and intelligibly in a social context. By harnessing the indigenous cultures and their knowledge systems in-depth, this article aims to evaluate how the sustainable development agenda can benefit from the teaching of mathematics in rural primary schools. Underpinned by the Teaching for Robust Understanding in Mathematics framework, the researchers used a phenomenological case study research design in qualitative research methods to respond to the question: how can indigenous knowledge be harnessed in the teaching of mathematics for sustainable development? From a population of 60 intermediate-phase mathematics teachers in the Alfred Nzo East district of the Eastern Cape, the researchers used criterion sampling to choose and conduct semi-structured interviews with three teachers experienced in using indigenous artefacts in their mathematics teaching. The findings indicate that teachers in this study developed skills of embracing culture and taught their learners to connect mathematics content with real-world situations. Productive struggles that enhanced higher-order levels of thinking were observed within their interactions with their learners. It is recommended that cultural practices be included in the curriculum such that the social, economic and environmental domains of sustainable development can be maintained.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/913d3af19650f99fb42ce2385739973b60b33bff",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/18117295.2024.2424696?needAccess=true"
+  },
+  {
+   "openalex": "https://openalex.org/W4225161380",
+   "doi": "https://doi.org/10.1007/s10763-022-10274-6",
+   "title": "Quality of Teaching Practices for All Students: Multilevel Analysis of Language-Responsive Teaching for Robust Understanding",
+   "year": 2022,
+   "cited_by": 22,
+   "authors": [
+    "Philipp Neugebauer",
+    "Susanne Prediger"
+   ],
+   "venue": "International Journal of Science and Mathematics Education",
+   "type": "article",
+   "abstract": "The quality of curriculum resources and teaching practices can constrain or promote students’ opportunities for mathematics learning, in particular, students with diverse language proficiency. The video study investigates 18 classes that all used the same curriculum resources aimed at developing 367 seventh graders’ conceptual understanding of percentages to identify the interaction of quality dimensions, the enactment of given curriculum resources, and students’ mathematical achievement (when controlling for mathematical preknowledge and language proficiency). Multilevel regression analysis revealed that three quality dimensions that can easily be supported by the curriculum resources (Mathematical Richness, Cognitive Demand, and Connecting Registers) were on a high level, and their variance had no additional interaction with students’ achievement. In contrast, the 4 quality dimensions that were enacted in the teacher-student interaction with more variance (Agency, Equitable Access, Discursive Demand, and, in particular, Use of Student Contributions) had a significant additional impact on student achievement. These findings reveal important insights into the implementability of equitable instructional approaches.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/df0c38923e55bef427ad004c2b2dc3b39ea64492",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10763-022-10274-6.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4285386507",
+   "doi": "https://doi.org/10.1186/s40594-022-00362-y",
+   "title": "Documenting professional learning focused on implementing high-quality instructional materials in mathematics: the AIM–TRU learning cycle",
+   "year": 2022,
+   "cited_by": 21,
+   "authors": [
+    "John Lawson Russell",
+    "Joseph DiNapoli",
+    "Eileen Murray"
+   ],
+   "venue": "International Journal of STEM Education",
+   "type": "article",
+   "abstract": "Background To increase teachers’ capacity to implement high-quality instructional materials with fidelity in their classrooms through a video-based professional learning cycle, the Analyzing Instruction in Mathematics Using the Teaching for Robust Understanding framework (AIM–TRU) research–practice partnership was formed. Drawing upon the design-based research paradigm, AIM–TRU created the initial design for the professional learning cycle and wanted to engage in continued iterative redesign as the year progressed. This necessitated a method, common among those who adjust their designs when applying them in context, by which to document and justify changes made over time to our model. The research contained in this article used qualitative methods to articulate and test the design underlying our professional learning cycle by advancing conjecture mapping, a device by which the embodiments of the design are made transparent to be analyzed in practice. Results The initial design conjectures and activity structures teachers engaged in through our model of professional learning were refined to address three themes that emerged. Firstly, it was found that the ways participants engaged with the mathematics of the lesson were underwhelming, in large part, because our own definition of what rich talk around mathematics should entail was lacking in details such as the mathematical objects in the lesson, the presence of multiple solution pathways, or the various representations that students could use. Second, talk structures did not always allow for equitable exchanges among all teachers. Finally, activity structures did not encourage teachers to delve deeply into the mathematics so they could perceive the lesson as a coherent piece of their own classroom curriculum. Our design conjectures and activity structures were revised over the course of the year. Conclusions Our use of conjecture mapping allowed us to address the concern with research–practice partnerships that they should develop and utilize tools that make the systemic inquiry they engage in transparent, allowing for other researchers, practitioners, and stakeholders to see the complete design process and make use of the findings for their local context. Implications for this process as a tool for those who pilot and scale professional development are raised and addressed.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/50e8a3dc694d421c2460d3c89e4c1d060635b248",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://stemeducationjournal.springeropen.com/counter/pdf/10.1186/s40594-022-00362-y"
+  },
+  {
+   "openalex": "https://openalex.org/W4378233404",
+   "doi": "https://doi.org/10.4324/9781003375197",
+   "title": "Helping Students Become Powerful Mathematics Thinkers: Case Studies of Teaching for Robust Understanding",
+   "year": 2023,
+   "cited_by": 20,
+   "authors": [
+    "Alan H. Schoenfeld",
+    "Heather Fink",
+    "Sandra Zu??????iga-Ruiz",
+    "Siqi Huang",
+    "Xinyu Wei",
+    "Brantina Chirinda"
+   ],
+   "venue": "Routledge eBooks",
+   "type": "book",
+   "abstract": "This book supports teacher educators, teachers, coaches, administrators, math-ed faculty, and researchers in understanding and using the Teaching for Robust Understanding (TRU) Framework to improve instruction. Detailed case studies take readers on deep dives into five essential dimensions of classroom practice: The Mathematics; Cognitive Demand; Equitable Access; Agency, Ownership, and Identity; and Formative Assessment. Three case studies form the core of the book. Each case uses the TRU framework to pose conversational questions to the reader on different aspects of the lessons, focusing on the ways that students are led to engage with mathematics and how they make sense of it. These include “What’s important in this classroom episode?,” “What might students be experiencing?,” or “What might the impact of alternative teaching decisions have been in this situation?”. The book concludes with guides for planning, observation, and reflection that readers can use in their own work, continuing the journey toward the ambitious and equitable instruction that each case study describes. This book will support all mathematics educators in developing deeper understandings of mathematics classrooms and in problematizing their own mathematics instruction. By exploring the challenges students face, the decisions teachers make, and the ways that students learn, readers will experience TRU as a powerful way of thinking about instruction – one that can shape lesson planning and reflection and make teaching more impactful and equitable.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c7d3d2d670bfc1c743c3819f102df23dbce90048",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4362556680",
+   "doi": "https://doi.org/10.4324/9781003376903",
+   "title": "Mathematics Teaching On Target: A Guide to Teaching for Robust Understanding at All Grade Levels",
+   "year": 2023,
+   "cited_by": 19,
+   "authors": [
+    "Alan H. Schoenfeld",
+    "Heather Fink",
+    "Alyssa Sayavedra",
+    "Anna Weltman",
+    "Sandra Zuniga-Ruiz"
+   ],
+   "venue": "Routledge eBooks",
+   "type": "book",
+   "abstract": "Mathematics Teaching On Target is a guidebook for improving mathematics teaching, based on the Teaching for Robust Understanding (TRU) Framework and its five dimensions – The Mathematics, Cognitive Demand, Equitable Access, Agency, Ownership, and Identity, and Formative Assessment. You’ll be guided to refine your classroom activities across the five TRU dimensions, and your students will become more knowledgeable and resourceful thinkers and problem solvers. Each chapter in Mathematics Teaching On Target introduces a set of easy-to-use questions for the hands-on improvement of lesson activities, such as: Think of an activity you use with your students. Is it as mathematically rich as it might be? Does it stretch your students in the right ways, inviting “productive struggle”? Can all students engage with it, in ways that allow them to grow as mathematical thinkers? What evidence will student work provide, helping you revise the activity so that it works better both in the moment and next time? You’ll find examples at the elementary, middle, and secondary levels for each dimension that show how addressing these questions can enhance mathematics instruction. Ideal for your individual classroom, learning community, or district-level and wider professional development efforts, this book will enable you to help more students engage with mathematics in increasingly powerful ways. Beyond individual lessons, this book will also accelerate teacher development by helping you focus and reflect on what really counts in your instruction.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bf4b79144d049858cb19d19da45f327d01b3fab3",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3197668407",
+   "doi": "https://doi.org/10.1163/9789004424210_011",
+   "title": "Learning with and from TRU: Teacher Educators and the Teaching for Robust Understanding Framework",
+   "year": 2020,
+   "cited_by": 17,
+   "authors": [
+    "Alan H. Schoenfeld",
+    "Evra M. Baldinger",
+    "Jacob Disston",
+    "Suzanne Donovan",
+    "Angela Dosalmas",
+    "Michael Driskill",
+    "Heather Fink",
+    "David Foster",
+    "Ruth Haumersen",
+    "Catherine Lewis",
+    "Nicole L. Louie",
+    "Alanna Mertens",
+    "Eileen Murray",
+    "Lynn Narasimhan",
+    "Courtney Ortega",
+    "Mary Reed",
+    "Sandra Zuniga-Ruiz",
+    "Alyssa Sayavedra",
+    "Tracy Sola",
+    "Karen Tran",
+    "Anna Weltman",
+    "David Wilson",
+    "Anna Zarkh"
+   ],
+   "venue": "BRILL eBooks",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1a102c87752e6fd144c5f792449c4d647bd44895",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2947044041",
+   "doi": "https://doi.org/10.1007/978-3-030-04031-4_7",
+   "title": "Teaching for Robust Understanding with Lesson Study",
+   "year": 2019,
+   "cited_by": 17,
+   "authors": [
+    "Alan H. Schoenfeld",
+    "Angela Dosalmas",
+    "Heather Fink",
+    "Alyssa Sayavedra",
+    "Karen Tran",
+    "Anna Weltman",
+    "Anna Zarkh",
+    "Sandra Zuniga-Ruiz"
+   ],
+   "venue": "Advances in mathematics education",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/96b7ed863f9839459ee653df9e9aa5580f9fbb53",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4290378821",
+   "doi": "https://doi.org/10.1007/s11858-022-01407-w",
+   "title": "Graph theory and combinatorial calculus: an early approach to enhance robust understanding",
+   "year": 2022,
+   "cited_by": 16,
+   "authors": [
+    "Daniela Ferrarello",
+    "Mario Gionfriddo",
+    "Federico Grasso",
+    "Maria Flavia Mammana"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "The objective of this work is to show an educational path for combinatorics and graph theory that has the aim, on one hand, of helping students understand some discrete mathematics properties, and on the other, of developing modelling skills through a robust understanding. In particular, for the path proposed to middle-school students, we used a connection betweenk-permutations and colourings of graphs: we indicated a way to solve problems related to counting all the possible arrangements of given objects in ak-tuple under given constraints. We solve this kind of problem by associating a graph with the constraints related to thek-tuple and by using graphs’ colourings, in which every colour is associated with one of the objects. The number of arrangements is given by finding the number of colourings through an algorithm called the Connection-Contraction Algorithm. The educational path is set within the Teaching for Robust Understanding framework and the goal, from the mathematical skills perspective, is to enhance modelling, passing from real situations (the fish problem in our experiment) to mathematical problems (the graph’s colouring in our experiment) and vice versa through the use of technology (the Connection-Contraction Algorithm with yEd editor, in our experiment), by using an extended modelling cycle. The meetings with students were videotaped and some results of the experimentation are given.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b3c3649d906d0bdfbe01c44e6698f960c94d6c22",
+   "tldr": "The objective of this work is to show an educational path for combinatorics and graph theory that has the aim of helping students understand some discrete mathematics properties and of developing modelling skills through a robust understanding.",
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s11858-022-01407-w.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4291465571",
+   "doi": null,
+   "title": "\"Doing well\" in the Teaching for Robust Understanding approach revealed by the lens of the semiotic potential of tasks with the GGBot",
+   "year": 2022,
+   "cited_by": 12,
+   "authors": [
+    "Anna Baccaglini‐Frank",
+    "Maria Alessandra Mariotti"
+   ],
+   "venue": "HAL",
+   "type": "conference-paper",
+   "abstract": "In this paper we report on experiences we have provided students in a grade-3 classroom with the aim of introducing concepts in plane geometry through interaction with the GGBot, a drawing robot that can be programmed with SNAP! Blocks. We do this to explore the effectiveness of the use of a new theoretical approach that combines the Teaching for Robust Understanding Framework with the Theory of Semiotic Mediation. We claim that the articulation between the two frames is not only feasible but also insightful, providing an a priori analysis of two tasks, and a detailed analysis of a short excerpt from the corresponding Didactic Cycle.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3031552447",
+   "doi": "https://doi.org/10.1017/s1062798720000940",
+   "title": "Addressing Horizontal and Vertical Gaps in Educational Systems",
+   "year": 2020,
+   "cited_by": 10,
+   "authors": [
+    "Alan H. Schoenfeld"
+   ],
+   "venue": "European Review",
+   "type": "article",
+   "abstract": "Students are often ill-prepared for the leap in expectations within disciplines when they make the transition from secondary to university-level instruction. Moreover, another equally large challenge exacerbates these vertical disciplinary gaps. At all levels, instruction takes place largely in disciplinary silos – in language and literature, history, mathematics, science, and so on. Learning goals in these silos are often phrased in very different language, e.g. ‘becoming a reader’ (or writer) in language arts, ‘inquiry’ in science, and ‘problem solving’ in mathematics. Such horizontal gaps result in instruction being far less coherent from the student’s perspective than it might be. The Teaching for Robust Understanding framework, known as TRU, may provide a means of addressing both kinds of gap. TRU focuses on the nature of learning environments that support the development of students as powerful learners. Through the lens of the TRU framework one can see commonalities across disciplines and across grade levels, and shape instructional practices accordingly. Within any particular discipline, treating students as active sense makers and arranging learning environments to provide opportunities for active sense making may help to bridge the gap between secondary and higher education.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/16b06bb38b663cae4856ee2e9fcf6105fd4ea3f4",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/849AC6F91835085907D5658F872D4E63/S1062798720000940a.pdf/div-class-title-addressing-horizontal-and-vertical-gaps-in-educational-systems-div.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4323029267",
+   "doi": "https://doi.org/10.1007/978-3-031-05254-5_5",
+   "title": "Opportunities and Challenges That Silent Video Tasks Bring to the Mathematics Classroom",
+   "year": 2022,
+   "cited_by": 8,
+   "authors": [
+    "Bjarnheiður Kristinsdóttir"
+   ],
+   "venue": "Mathematics Education in the Digital Era",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4406363832",
+   "doi": "https://doi.org/10.14434/ijpbl.v18i1.36886",
+   "title": "Reimagining Mathematical Understandings Through an Equity Lens: How Students Demonstrate Robust Understandings in Project-Based Classrooms",
+   "year": 2024,
+   "cited_by": 5,
+   "authors": [
+    "Siqi Huang",
+    "Mozzie DosAlmas"
+   ],
+   "venue": "Interdisciplinary Journal of Problem-based Learning",
+   "type": "article",
+   "abstract": "This study reports on the design and implementation of an equity-focused, project-based algebra curriculum in two advanced eighth-grade classrooms. We document with substantial detail a promising approach to capturing how students demonstrate and build robust mathematical understandings in ways that strongly connect to equity issues. We illuminate important avenues through which the proposed framework, design principles, and the Teaching for Robust Understanding framework (Schoenfeld, 2020) can effectively support the design, implementation, and assessment of equity-focused PjBL curricula. The paper concludes by discussing implications for researchers, teachers, curriculum designers, and the broader project-based learning (PjBL) community.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9ad1ce70e308dbcb488964c8aed726fb8692f1c1",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://scholarworks.iu.edu/journals/index.php/ijpbl/article/download/36886/42926"
+  },
+  {
+   "openalex": "https://openalex.org/W3013889074",
+   "doi": null,
+   "title": "Connecting Research and Practice: Teaching for Robust Understanding of Mathematics Framework in a Korean Mathematics Classroom Context",
+   "year": 2017,
+   "cited_by": 4,
+   "authors": [
+    "Hee-jeong Kim"
+   ],
+   "venue": "The Journal of Educational Research in Mathematics",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W7131364689",
+   "doi": "https://doi.org/10.4000/15rjd",
+   "title": "Design and Implementation of a teaching proposal of the Fundamental Theorem of Calculus to explore the conjunction of Mathematics Teacher´s Specialized Knowledge and Teaching for Robust Understanding",
+   "year": 2026,
+   "cited_by": 2,
+   "authors": [
+    "Leticia Sosa",
+    "Cinthia Almaraz"
+   ],
+   "venue": "Annales de didactique et de sciences cognitives",
+   "type": "article",
+   "abstract": "The aim of this research is to design and implement a teaching proposal of the Fundamental Theorem of Calculus at the high school level, to explore the conjunction of the categories of Mathematics Teacher’s Specialized Knowledge (MTSK) model and the dimensions of Teaching for Robust Understanding (TRU). MTSK model and TRU have been used as a framework of reference. The research is a qualitative, exploratory study within an interpretive paradigm, employing the action research method. Subsequently, the data analysis is described through five stages. Finally the results give an approach of the conjunction of MTSK and TRU, we identified elements from the subdomains of the MTSK that can be related to some dimensions of the TRU. However, there are other elements from each model for which relation has not been clear, both in theory and in practice.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1f32ac6712a26cb67d73f1a4e649833b700e7f99",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.4000/15rjd"
+  },
+  {
+   "openalex": "https://openalex.org/W7247616627",
+   "doi": "https://doi.org/10.7468/mathedu.2022.61.2.339",
+   "title": "예비 수학교사의 수학적 사고 중심 수업에 관한 노티싱 역량 탐색",
+   "year": 2022,
+   "cited_by": 2,
+   "authors": [
+    "Hee-jeong Kim"
+   ],
+   "venue": "The Mathematical Education",
+   "type": "article",
+   "abstract": "노티싱(noticing, 주목하기)은 교사의 전문성 신장에서 핵심 역량으로 주목받아왔다. 교사의 노티싱이란 교수·학습 상황과 같이 교사가 접하고 있는상황에서 특정한 현상이나 사물에 주의를 기울이고 그에 대한 해석과 추론을 기반으로 의사결정을 하는 능력으로 초임 교사의 노티싱과 전문가교사의 그것은 그 양상이 다름이 많은 연구에서 밝혀져 왔다. 노티싱의 구성요소로는 선택적 주의집중과 그와 관련한 교수학적 추론, 그리고 그에따른 반응을 결정하기로 구성되어 있으며, 전문가 교사로 성장하기 위해 노티싱은 교사가 계발해야할 전문 역량 중의 하나로 최근 들어 교사 교육과교사 전문성 신장 분야에서 핵심적인 위치를 차지하고 있다. 본 연구의 목적은 예비 중등 수학교사의 수학 수업에 대한 노티싱 역량을 탐색하고, 이를 통해 예비 교사의 전문 역량 신장 방향에 대한 시사점을제시하는 데 있다. 연구 목적을 달성하기 위해 수학교과교수법 강의에 참여한 17명의 예비교사의 ‘수학적 사고 중심 수업’에 대한 노티싱 수준을강의의 초반, 중후반, 말미와 같이 다양한 지점에서 다양한 데이터를 수집하였다. 강의 초반에는 좋은 수학 수업에 관해 논의한 후 작성한 에세이, 수업 중후반부에 실시했던 우수 수업을 분석한 수업 분석록, 동료의 수업을 분석한 수업 분석록, 그리고 학교현장실습이 끝난 후 수업 말미에본인의 수업을 성찰하고 분석한 수업 분석록을 연구 자료로 수집하였다. 수집한 자료는 ‘효과적인 수학 수업을 위한 프레임(Teaching for Robust Understanding of Mathematics Framework; 이하 TRU Math 프레임)을 기반으로 하여 노티싱의 수준을 코딩할 수 있도록 개발한 ‘수학적 사고중심 수업을 위한 노티싱 수준 프레임’을 적용하여 자료 분석을 진행하였다. 분석 결과, 대부분의 예비교사들의 노티싱 수준은 강의가 진행됨에 따라 향상되었고, 수학적 사고 중심 수업(또는 효과적인 수학 수업)과 관련한다섯 가지 핵심 측면에 집중되는 양상을 보였다. 특히, ‘수학적 사고 중심 노티싱 수준 프레임’에서 제시된 각각의 측면들은 예비교사들의노티싱의 구성 요소 중 ‘무엇에 주목할 것인가’에 대한 역량 함양에 대한 함의점을 제시하고 있음을 알 수 있었다. 즉, 강의 초반 어떤 수업이좋은 수학 수업의 모습일지에 대해 논의를 충분히 하고 논의의 결론도 어느 정도 합의가 되었다고 하였지만, 각 개별 에세이에 나타난 ‘무엇에주목할 것인가’와 관련한 분석은 다소 다양하거나 핵심적인 측면 한 두가지만 노티싱을 하고 있는 것으로 보였다. 그러나 TRU Math 프레임을이용하여 수업을 관찰하고 분석하는 활동을 통해 예비교사들의 ‘무엇에 주목할 것인가’와 관련한 선택적 주의 집중의 수준은 향상됨을 알 수있었다. 이는 명시적인 가이드라인이나 좋은 수업 사례, 이론에 기반한 분석틀을 이용하여 깊이 있는 분석과 논의 및 성찰이 예비교사의 노티싱, 특히 ‘무엇에 주목할 것인가’와 관련한 역량 신장에 도움이 됨을 시사하고 있다. 한편, 주의 집중한 것에 대한 해석하기 및 분석하기와 관련 있는교수학적 추론은 그 양상이 수집한 자료들 사이에 다소 다양하게 나타났다. 이는 기존의 연구에서 보고하고 있듯이 단순히 무엇에 주목해야하는 지를 언급하는 것만으로는 노티싱 및 수업 역량을 신장하는데 도움이 되지 않으며, 구체적인 근거를 기반으로 수업 상황을 분석하고 자세히설 ...",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3164304255",
+   "doi": "https://doi.org/10.22318/icls2020.983",
+   "title": "Professional learning to support the implementation of instructional materials: Case studies from an integrity perspective",
+   "year": 2020,
+   "cited_by": 2,
+   "authors": [
+    "John Russell"
+   ],
+   "venue": "Proceedings of the International Conference of the Learning Sciences",
+   "type": "conference-paper",
+   "abstract": "The design of professional learning to support the implementation of instructional materials with fidelity is prefaced on the point of view researchers take of the choices teachers make, consciously and unconsciously, in making adaptations for their classroom. Drawing on evidence from two cases where teachers made adaptations to high quality instructional materials during the Analyzing Instruction in Mathematics through the Teaching for Robust Understanding (AIM-TRU) model for professional learning, we analyze the interplay between the teacher, instructional materials, and other participants as they took an integrity perspective to the curriculum, based on understanding the conceptual framework that underlies its design. In doing so, we show how professional learning effects implementation of materials positively when specific design choices are made.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/108a26ed08d865f165544cee03ec9b9d684318eb",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://repository.isls.org/bitstream/1/6844/1/983-990.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W7140179943",
+   "doi": "https://doi.org/10.37626/ga9783959873680.0.19",
+   "title": "Every Child is Mathematical: Introducing an Innovative Resource in Support of a Curriculum Reform",
+   "year": 2026,
+   "cited_by": 0,
+   "authors": [
+    "Elizabeth Oldham",
+    "Lorraine Harbison",
+    "Miriam Ryan",
+    "Deirdre Ní Chonghaile",
+    "Judith Callan-Gough"
+   ],
+   "venue": "WTM-Verlag Münster eBooks",
+   "type": "book-chapter",
+   "abstract": "A revised mathematics curriculum for primary and special schools was recently introduced in Ireland, foregrounding the importance of inclusive and engaging learning experiences for all. Innovative resources are needed to realise the implementation of playful pedagogies using rich contexts. One such resource is Mathscify (https://mathscify.org), a multilingual online tool developed by a group (of which the authors are members) in the Association for Teacher Education in Europe; it provides a suite of cognitively challenging tasks with rubrics to guide classroom assessment. Tasks were created using the principles of Universal Design for Learning (UDL) to maximise accessibility and appeal. This paper offers an analysis of the tasks’ design in terms of compliance with UDL principles and alignment with the Teaching for Robust Understanding (TRU) framework. A brief account is given of uses of Mathscify to date and of plans for future work.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4408511814",
+   "doi": "https://doi.org/10.63311/mathedu.2022.61.2.339",
+   "title": "Pre-service mathematics teachers' noticing competency: Focusing on teaching for robust understanding of mathematics",
+   "year": 2022,
+   "cited_by": 0,
+   "authors": [
+    "Hee-jeong Kim"
+   ],
+   "venue": "The Mathematical Education",
+   "type": "article",
+   "abstract": "This study explores pre-service secondary mathematics teachers (PSTs)' noticing competency. 17 PSTs participated in this study as a part of the mathematics teaching method class. Individual PST's essays regarding the question ‘what effective mathematics teaching would be?' that they discussed and wrote at the beginning of the course were collected as the first data. PSTs' written analysis of an expert teacher's teaching video, colleague PSTs' demo-teaching video, and own demo-teaching video were also collected and analyzed. Findings showed that most PSTs' noticing level improved as the class progressed and showed a pattern of focusing on each key aspect in terms of the Teaching for Robust Understanding of Mathematics (TRU Math) framework, but their reasoning strategies were somewhat varied. This suggests that the TRU Math framework can support PSTs to improve the competency of 'what to attend' among the noticing components. In addition, the instructional reasoning strategies imply that PSTs' noticing reasoning strategy was mostly related to their interpretation of noticing components, which should be also emphasized in the teacher education program.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/63de600b621def0233c8c3b65c61d2c3fcbe695e",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.jksmea.org/journal/download_pdf.php?doi=10.7468/mathedu.2022.61.2.339"
+  }
+ ]
+}

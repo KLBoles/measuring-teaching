@@ -1,0 +1,718 @@
+{
+ "id": "talkmoves",
+ "name": "Automated classroom discourse measures (talk moves, AI feedback)",
+ "query": "(\"talk moves\" OR \"classroom discourse\") AND (automated OR \"natural language processing\" OR \"machine learning\" OR \"automated feedback\")",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 77,
+  "preservice": 4,
+  "preservice_math": 1
+ },
+ "by_year": {
+  "2026": 27,
+  "2024": 14,
+  "2022": 7,
+  "2025": 7,
+  "2023": 5,
+  "2014": 3,
+  "2018": 3,
+  "2021": 3,
+  "2019": 2,
+  "1992": 1,
+  "2004": 1,
+  "2010": 1,
+  "2015": 1,
+  "2016": 1,
+  "2017": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W4294733895",
+   "doi": "https://doi.org/10.1016/j.caeai.2022.100097",
+   "title": "A systematic review of artificial intelligence techniques for collaborative learning over the past two decades",
+   "year": 2022,
+   "cited_by": 262,
+   "authors": [
+    "Seng Chee Tan",
+    "Alwyn Vwen Yen Lee",
+    "Min Lee"
+   ],
+   "venue": "Computers and Education: Artificial Intelligence",
+   "type": "review",
+   "abstract": "This systematic review focuses on publications related to studies of the use of artificial intelligence (AI) for collaborative learning. The use of AI for collaborative learning is a recent phenomenon and a systematic review of such studies is lacking. Following the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) protocol, 41 journal articles were shortlisted. These articles were analysed in terms of the contexts of study (year, group size, platforms of interaction, and types of learners). Using a thematic approach, two broad foci and five sub-categories of use of AI for collaborative learning were identified: (1) learning outcomes – (a) collective performances, and (b) content of learning; (2) social interactions and processes – (c) sentiments and emotions, (d) discourse patterns and talk moves, and (e) learner characteristic and behaviours. The AI techniques were coded according to three broad purposes (discovering, learning and reasoning) and nine techniques: clustering, ensemble, regression algorithms, deep learning, decision trees, natural language processing, instance-based, fuzzy logic, and agents. A Sankey diagram was used to depict the relationships among the nine AI techniques to the five sub-categories of how AI was used to support collaborative learning. The gaps in the selected articles and limitations of the current review were discussed to suggest future areas of study.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/704f11c8af0385886bc4bb328c4cbf96697a1e9c",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S2666920X22000522/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2809787282",
+   "doi": "https://doi.org/10.3102/0013189x18785613",
+   "title": "Automatically Measuring Question Authenticity in Real-World Classrooms",
+   "year": 2018,
+   "cited_by": 175,
+   "authors": [
+    "Sean Kelly",
+    "Andrew McGregor Olney",
+    "Patrick J. Donnelly",
+    "Martin Nystrand",
+    "Sidney K. D’Mello"
+   ],
+   "venue": "Educational Researcher",
+   "type": "article",
+   "abstract": "Analyzing the quality of classroom talk is central to educational research and improvement efforts. In particular, the presence of authentic teacher questions, where answers are not predetermined by the teacher, helps constitute and serves as a marker of productive classroom discourse. Further, authentic questions can be cultivated to improve teaching effectiveness and consequently student achievement. Unfortunately, current methods to measure question authenticity do not scale because they rely on human observations or coding of teacher discourse. To address this challenge, we set out to use automatic speech recognition, natural language processing, and machine learning to train computers to detect authentic questions in real-world classrooms automatically. Our methods were iteratively refined using classroom audio and human-coded observational data from two sources: (a) a large archival database of text transcripts of 451 observations from 112 classrooms; and (b) a newly collected sample of 132 high-quality audio recordings from 27 classrooms, obtained under technical constraints that anticipate large-scale automated data collection and analysis. Correlations between human-coded and computer-coded authenticity at the classroom level were sufficiently high ( r = .602 for archival transcripts and .687 for audio recordings) to provide a valuable complement to human coding in research efforts.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6cd9b24e9ad3056c5a0d271fd82abacf5c9f458b",
+   "tldr": "This work set out to use automatic speech recognition, natural language processing, and machine learning to train computers to detect authentic questions in real-world classrooms automatically and provide a valuable complement to human coding in research efforts.",
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2075997786",
+   "doi": "https://doi.org/10.1016/j.compedu.2014.05.010",
+   "title": "Automatic classification of activities in classroom discourse",
+   "year": 2014,
+   "cited_by": 126,
+   "authors": [
+    "Zuowei Wang",
+    "Xingyu Pan",
+    "Kevin F. Miller",
+    "Kai S. Cortina"
+   ],
+   "venue": "Computers & Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4c5c16b21d8b260b1f1a99920ec840deed38705b",
+   "tldr": "The development and validation of an automated system for recording and analyzing aspects of classroom discourse that can result in timely feedback is reported on, which enables timely and relatively inexpensive generation of a classroom discourse profile, which helps teachers to visualize and potentially improve their classroom discourse management skills.",
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4205948992",
+   "doi": "https://doi.org/10.1016/j.tate.2022.103631",
+   "title": "Promoting rich discussions in mathematics classrooms: Using personalized, automated feedback to support reflection and instructional change",
+   "year": 2022,
+   "cited_by": 118,
+   "authors": [
+    "Jennifer K. Jacobs",
+    "Karla Scornavacco",
+    "Charis Harty",
+    "Abhijit Suresh",
+    "Vivian W.-M. Lai",
+    "Tamara Sumner"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/85c98a2e4cfd41cee74a3bfe5589f99a7e85eb31",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/am/pii/S0742051X22000026"
+  },
+  {
+   "openalex": "https://openalex.org/W3203068943",
+   "doi": "https://doi.org/10.63317/2azjpibjyj5e",
+   "title": "The TalkMoves Dataset: K-12 Mathematics Lesson Transcripts Annotated for Teacher and Student Discursive Moves",
+   "year": 2022,
+   "cited_by": 112,
+   "authors": [
+    "Abhijit Suresh",
+    "Jennifer Jacobs",
+    "Charis Harty",
+    "Margaret Perkoff",
+    "James H. Martin",
+    "Tamara Sumner"
+   ],
+   "venue": "Language Resources and Evaluation Conference (LREC)",
+   "type": "conference-paper",
+   "abstract": "Transcripts of teaching episodes can be effective tools to understand discourse patterns in classroom instruction. According to most educational experts, sustained classroom discourse is a critical component of equitable, engaging, and rich learning environments for students. This paper describes the TalkMoves dataset, composed of 567 human-annotated K-12 mathematics lesson transcripts (including entire lessons or portions of lessons) derived from video recordings. The set of transcripts primarily includes in-person lessons with whole-class discussions and/or small group work, as well as some online lessons. All of the transcripts are human-transcribed, segmented by the speaker (teacher or student), and annotated at the sentence level for ten discursive moves based on accountable talk theory. In addition, the transcripts include utterance-level information in the form of dialogue act labels based on the Switchboard Dialog Act Corpus. The dataset can be used by educators, policymakers, and researchers to understand the nature of teacher and student discourse in K-12 math classrooms. Portions of this dataset have been used to develop the TalkMoves application, which provides teachers with automated, immediate, and actionable feedback about their mathematics instruction.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4385570127",
+   "doi": "https://doi.org/10.18653/v1/2023.bea-1.44",
+   "title": "The NCTE Transcripts: A Dataset of Elementary Math Classroom Transcripts",
+   "year": 2023,
+   "cited_by": 110,
+   "authors": [
+    "Dorottya Demszky",
+    "Heather C. Hill"
+   ],
+   "venue": "Workshop on Innovative Use of NLP for Building Educational Applications",
+   "type": "conference-paper",
+   "abstract": "Classroom discourse is a core medium of instruction analyzing it can provide a window into teaching and learning as well as driving the development of new tools for improving instruction. We introduce the largest dataset of mathematics classroom transcripts available to researchers, and demonstrate how this data can help improve instruction. The dataset consists of 1,660 45-60 minute long 4th and 5th grade elementary mathematics observations collected by the National Center for Teacher Effectiveness (NCTE) between 2010-2013. The anonymized transcripts represent data from 317 teachers across 4 school districts that serve largely historically marginalized students. The transcripts come with rich metadata, including turn-level annotations for dialogic discourse moves, classroom observation scores, demographic information, survey responses and student test scores. We demonstrate that our natural language processing model, trained on our turn-level annotations, can learn to identify dialogic discourse moves and these moves are correlated with better classroom observation scores and learning outcomes. This dataset opens up several possibilities for researchers, educators and policymakers to learn about and improve K-12 instruction. The dataset can be found at https://github.com/ddemszky/classroom-transcript-analysis.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2124520150",
+   "doi": "https://doi.org/10.1080/02687030903452632",
+   "title": "Automated analysis of the Cinderella story",
+   "year": 2010,
+   "cited_by": 109,
+   "authors": [
+    "Brian MacWhinney",
+    "Davida Fromm",
+    "Audrey L. Holland",
+    "Margaret M. Forbes",
+    "Heather Harris Wright"
+   ],
+   "venue": "Aphasiology",
+   "type": "article",
+   "abstract": "BACKGROUND: AphasiaBank is a collaborative project whose goal is to develop an archival database of the discourse of individuals with aphasia. Along with databases on first language acquisition, classroom discourse, second language acquisition, and other topics, it forms a component of the general TalkBank database. It uses tools from the wider system that are further adapted to the particular goal of studying language use in aphasia. AIMS: The goal of this paper is to illustrate how TalkBank analytic tools can be applied to AphasiaBank data. METHODS & PROCEDURES: Both aphasic (n = 24) and non-aphasic (n = 25) participants completed a 1-hour standardised videotaped data elicitation protocol. These sessions were transcribed and tagged automatically for part of speech. One component of the larger protocol was the telling of the Cinderella story. For these narratives we compared lexical diversity across the groups and computed the top 10 nouns and verbs across both groups. We then examined the profiles for two participants in greater detail. CONCLUSIONS: Using these tools we showed that, in a story-retelling task, aphasic speakers had a marked reduction in lexical diversity and a greater use of light verbs. For example, aphasic speakers often substituted \"girl\" for \"stepsister\" and \"go\" for \"disappear\". These findings illustrate how it is possible to use TalkBank tools to analyse AphasiaBank data.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/abed49399993093f3ccab0ff4977830833e2d0d7",
+   "tldr": "Using TalkBank analytic tools, it is shown that, in a story-retelling task, aphasic speakers had a marked reduction in lexical diversity and a greater use of light verbs.",
+   "influential": 5,
+   "oa_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4110243/pdf/nihms603443.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2591899174",
+   "doi": "https://doi.org/10.1145/3027385.3027417",
+   "title": "Words matter: automatic detection of teacher questions in live classroom discourse using linguistics, acoustics, and context",
+   "year": 2017,
+   "cited_by": 101,
+   "authors": [
+    "Patrick Donnelly",
+    "Nathaniel Blanchard",
+    "Andrew McGregor Olney",
+    "Sean Kelly",
+    "Martin Nystrand",
+    "Sidney K. D’Mello"
+   ],
+   "venue": "International Conference on Learning Analytics and Knowledge (LAK)",
+   "type": "conference-paper",
+   "abstract": "We investigate automatic detection of teacher questions from audio recordings collected in live classrooms with the goal of providing automated feedback to teachers. Using a dataset of audio recordings from 11 teachers across 37 class sessions, we automatically segment the audio into individual teacher utterances and code each as containing a question or not. We train supervised machine learning models to detect the human-coded questions using high-level linguistic features extracted from automatic speech recognition (ASR) transcripts, acoustic and prosodic features from the audio recordings, as well as context features, such as timing and turn-taking dynamics. Models are trained and validated independently of the teacher to ensure generalization to new teachers. We are able to distinguish questions and non-questions with a weighted F1 score of 0.69. A comparison of the three feature sets indicates that a model using linguistic features outperforms those using acoustic-prosodic and context features for question detection, but the combination of features yields a 5% improvement in overall accuracy compared to linguistic features alone. We discuss applications for pedagogical research, teacher formative assessment, and teacher professional development.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/921bb6614ef3d3e74dd1c2a45746cdf4e0bc5590",
+   "tldr": "A comparison of the three feature sets indicates that a model using linguistic features outperforms those using acoustic-prosodic and context features for question detection, but the combination of features yields a 5% improvement in overall accuracy compared to linguistic features alone.",
+   "influential": 6,
+   "oa_pdf": "https://dl.acm.org/doi/pdf/10.1145/3027385.3027417"
+  },
+  {
+   "openalex": "https://openalex.org/W2884992041",
+   "doi": "https://doi.org/10.1002/tea.21484",
+   "title": "Designing educational systems to support enactment of the Next Generation Science Standards",
+   "year": 2018,
+   "cited_by": 93,
+   "authors": [
+    "Charles Anderson",
+    "Elizabeth X. de los Santos",
+    "Sarah Ann Bodbyl-Roels",
+    "Beth A. Covitt",
+    "Kirsten D. Edwards",
+    "James Brian Hancock II",
+    "Qinyun Lin",
+    "Christie Morrison Thomas",
+    "William R. Penuel",
+    "Mary Margaret Welch"
+   ],
+   "venue": "Journal of Research in Science Teaching",
+   "type": "article",
+   "abstract": "This article reports on a design‐based implementation research (DBIR) project that addresses the question: How can classrooms be supported at scale to achieve the three‐dimensional learning goals of the Next Generation Science Standards? Inherent in this question are three key design challenges: (i) three‐dimensional learning— the multidimensional changes in curriculum, assessment, and instruction required for three‐dimensional learning; (ii) scale— the necessity of change at multiple scales in educational systems; and (iii) diversity— achieving rigor in our expectations with responsiveness to the enduring diversity of our students, classrooms, and schools. We discuss findings from the Carbon TIME project, which focuses on teaching carbon cycling and energy transformations at multiple scales. Findings focus on design and knowledge building in three interconnected contexts. (i) Assessment— understanding and assessing students’ three‐dimensional learning. Learning progression frameworks provide insight into students’ reasoning and the basis for efficient and reliable classroom and large‐scale assessments that have used automated scoring of constructed responses for over 80,000 tests. (ii) Classrooms— classroom discourse and learning communities. Six Carbon TIME units are based on an instructional model that scaffolds students’ engagement with phenomena as questioners, investigators, and explainers. The units support substantial learning and reduce the achievement gap between high‐pretest and low‐pretest students, but with substantial differences among teachers. (iii) Professional communities— a professional development course of study and research‐practice partnerships address issues of organizational resources, conflicting norms and obligations, and building practical knowledge in schools and districts. Project results show continuing advantages for schools with more organizational resources. Overall, results provide evidence that it is possible to measure and achieve three‐dimensional learning at scale. However, this accomplishment requires substantial investments in the material, human, and social resources of educational communities of practice.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2294813873",
+   "doi": "https://doi.org/10.1145/2818346.2830602",
+   "title": "Multimodal Capture of Teacher-Student Interactions for Automated Dialogic Analysis in Live Classrooms",
+   "year": 2015,
+   "cited_by": 83,
+   "authors": [
+    "Sidney K. D’Mello",
+    "Andrew McGregor Olney",
+    "Nathan Blanchard",
+    "Borhan Samei",
+    "Xiaoyi Sun",
+    "Brooke Ward",
+    "Sean Kelly"
+   ],
+   "venue": "INTERNATIONAL CONFERENCE ON MULTIMODAL INTERACTION",
+   "type": "conference-paper",
+   "abstract": "We focus on data collection designs for the automated analysis of teacher-student interactions in live classrooms with the goal of identifying instructional activities (e.g., lecturing, discussion) and assessing the quality of dialogic instruction (e.g., analysis of questions). Our designs were motivated by multiple technical requirements and constraints. Most importantly, teachers could be individually micfied but their audio needed to be of excellent quality for automatic speech recognition (ASR) and spoken utterance segmentation. Individual students could not be micfied but classroom audio quality only needed to be sufficient to detect student spoken utterances. Visual information could only be recorded if students could not be identified. Design 1 used an omnidirectional laptop microphone to record both teacher and classroom audio and was quickly deemed unsuitable. In Designs 2 and 3, teachers wore a wireless Samson AirLine 77 vocal headset system, which is a unidirectional microphone with a cardioid pickup pattern. In Design 2, classroom audio was recorded with dual first- generation Microsoft Kinects placed at the front corners of the class. Design 3 used a Crown PZM-30D pressure zone microphone mounted on the blackboard to record classroom audio. Designs 2 and 3 were tested by recording audio in 38 live middle school classrooms from six U.S. schools while trained human coders simultaneously performed live coding of classroom discourse. Qualitative and quantitative analyses revealed that Design 3 was suitable for three of our core tasks: (1) ASR on teacher speech (word recognition rate of 66% and word overlap rate of 69% using Google Speech ASR engine); (2) teacher utterance segmentation (F-measure of 97%); and (3) student utterance segmentation (F-measure of 66%). Ideas to incorporate video and skeletal tracking with dual second-generation Kinects to produce Design 4 are discussed.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c6088885af0dcd0373dae21de2990b53ff63fe6b",
+   "tldr": "Qualitative and quantitative analyses revealed that Design 3 was suitable for three of the core tasks: (1) ASR on teacher speech (word recognition rate of 66% and word overlap rate of 69% using Google Speech ASR engine); (2) teacher utterance segmentation (F-measure of 97%); and (3) student utterance segmentsation.",
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2964410950",
+   "doi": "https://doi.org/10.1609/aaai.v33i01.33019721",
+   "title": "Automating Analysis and Feedback to Improve Mathematics Teachers’ Classroom Discourse",
+   "year": 2019,
+   "cited_by": 64,
+   "authors": [
+    "Abhijit Suresh",
+    "Tamara Sumner",
+    "Jennifer K. Jacobs",
+    "Bill Foland",
+    "Wayne Ward"
+   ],
+   "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "type": "conference-paper",
+   "abstract": "Our work builds on advances in deep learning for natural language processing to automatically analyze transcribed classroom discourse and reliably generate information about teachers’ uses of specific discursive strategies called ”talk moves.” Talk moves can be used by both teachers and learners to construct conversations in which students share their thinking, actively consider the ideas of others, and engage in sustained reasoning. Currently, providing teachers with detailed feedback about the talk moves in their lessons requires highly trained observers to hand code transcripts of classroom recordings and analyze talk moves and/or one-on-one expert coaching, a time-consuming and expensive process that is unlikely to scale. We created a bidirectional long short-term memory (bi-LSTM) network that can automate the annotation process. We have demonstrated the feasibility of this deep learning approach to reliably identify a set of teacher talk moves at the sentence level with an F1 measure of 65%.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0fe3779cffaecb7c6eacf204d474f2990e3a504a",
+   "tldr": "A bidirectional long short-term memory network that can automate the annotation process and demonstrate the feasibility of this deep learning approach to reliably identify a set of teacher talk moves at the sentence level with an F1 measure of 65%.",
+   "influential": 2,
+   "oa_pdf": "https://doi.org/10.1609/aaai.v33i01.33019721"
+  },
+  {
+   "openalex": "https://openalex.org/W4403901579",
+   "doi": "https://doi.org/10.1016/j.caeai.2024.100325",
+   "title": "Evaluating the performance of ChatGPT and GPT-4o in coding classroom discourse data: A study of synchronous online mathematics instruction",
+   "year": 2024,
+   "cited_by": 57,
+   "authors": [
+    "Simin Xu",
+    "Xiaowei Huang",
+    "Chung Kwan Lo",
+    "Gaowei Chen",
+    "Morris Siu–Yung Jong"
+   ],
+   "venue": "Computers and Education: Artificial Intelligence",
+   "type": "article",
+   "abstract": "High-quality instruction is essential to facilitating student learning, prompting many professional development (PD) programmes for teachers to focus on improving classroom dialogue. However, during PD programmes, analysing discourse data is time-consuming, delaying feedback on teachers' performance and potentially impairing the programmes' effectiveness. We therefore explored the use of ChatGPT (a fine-tuned GPT-3.5 series model) and GPT-4o to automate the coding of classroom discourse data. We equipped these AI tools with a codebook designed for mathematics discourse and academically productive talk. Our dataset consisted of over 400 authentic talk turns in Chinese from synchronous online mathematics lessons. The coding outcomes of ChatGPT and GPT-4o were quantitatively compared against a human standard. Qualitative analysis was conducted to understand their coding decisions. The overall agreement between the human standard, ChatGPT output, and GPT-4o output was moderate (Fleiss's Kappa = 0.46) when classifying talk turns into major categories. Pairwise comparisons indicated that GPT-4o (Cohen's Kappa = 0.69) had better performance than ChatGPT (Cohen's Kappa = 0.33). However, at the code level, the performance of both AI tools was unsatisfactory. Based on the identified competences and weaknesses, we propose a two-stage approach to classroom discourse analysis. Specifically, GPT-4o can be employed for the initial category-level analysis, following which teacher educators can conduct a more detailed code-level analysis and refine the coding outcomes. This approach can facilitate timely provision of analytical resources for teachers to reflect on their teaching practices.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2cf31d88dbe276e92b07cfe2e90d4d2fb422ad2c",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S2666920X24001280/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3164182456",
+   "doi": "https://doi.org/10.48550/arxiv.2105.07949",
+   "title": "Using Transformers to Provide Teachers with Personalized Feedback on their Classroom Discourse: The TalkMoves Application",
+   "year": 2021,
+   "cited_by": 57,
+   "authors": [
+    "Abhijit Suresh",
+    "Jennifer K. Jacobs",
+    "Vivian Lai",
+    "Chenhao Tan",
+    "Wayne Ward",
+    "James H. Martin",
+    "Tamara Sumner"
+   ],
+   "venue": "arXiv",
+   "type": "preprint",
+   "abstract": "TalkMoves is an innovative application designed to support K-12 mathematics teachers to reflect on, and continuously improve their instructional practices. This application combines state-of-the-art natural language processing capabilities with automated speech recognition to automatically analyze classroom recordings and provide teachers with personalized feedback on their use of specific types of discourse aimed at broadening and deepening classroom conversations about mathematics. These specific discourse strategies are referred to as \"talk moves\" within the mathematics education community and prior research has documented the ways in which systematic use of these discourse strategies can positively impact student engagement and learning. In this article, we describe the TalkMoves application's cloud-based infrastructure for managing and processing classroom recordings, and its interface for providing teachers with feedback on their use of talk moves during individual teaching episodes. We present the series of model architectures we developed, and the studies we conducted, to develop our best-performing, transformer-based model (F1 = 79.3%). We also discuss several technical challenges that need to be addressed when working with real-world speech and language data from noisy K-12 classrooms.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f222f684560cfcaf42ed3c0fe323a9ebc4830fec",
+   "tldr": "The TalkMoves application's cloud-based infrastructure for managing and processing classroom recordings, and its interface for providing teachers with feedback on their use of talk moves during individual teaching episodes are described.",
+   "influential": 5,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4287855004",
+   "doi": "https://doi.org/10.18653/v1/2022.bea-1.11",
+   "title": "Fine-tuning Transformers with Additional Context to Classify Discursive Moves in Mathematics Classrooms",
+   "year": 2022,
+   "cited_by": 49,
+   "authors": [
+    "Abhijit Suresh",
+    "Jennifer K. Jacobs",
+    "Margaret Perkoff",
+    "James H. Martin",
+    "Tamara Sumner"
+   ],
+   "venue": "Workshop on Innovative Use of NLP for Building Educational Applications",
+   "type": "conference-paper",
+   "abstract": "“Talk moves” are specific discursive strategies used by teachers and students to facilitate conversations in which students share their thinking, and actively consider the ideas of others, and engage in rich discussions. Experts in instructional practices often rely on cues to identify and document these strategies, for example by annotating classroom transcripts. Prior efforts to develop automated systems to classify teacher talk moves using transformers achieved a performance of 76.32% F1. In this paper, we investigate the feasibility of using enriched contextual cues to improve model performance. We applied state-of-the-art deep learning approaches for Natural Language Processing (NLP), including Robustly optimized bidirectional encoder representations from transformers (Roberta) with a special input representation that supports previous and subsequent utterances as context for talk moves classification. We worked with the publically available TalkMoves dataset, which contains utterances sourced from real-world classroom sessions (human- transcribed and annotated). Through a series of experimentations, we found that a combination of previous and subsequent utterances improved the transformers’ ability to differentiate talk moves (by 2.6% F1). These results constitute a new state of the art over previously published results and provide actionable insights to those in the broader NLP community who are working to develop similar transformer-based classification models.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8f9681cdce5fe608999442caff27c30d51134a1f",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": "https://aclanthology.org/2022.bea-1.11.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4391491233",
+   "doi": "https://doi.org/10.1007/s11423-023-10338-6",
+   "title": "Automated feedback on discourse moves: teachers’ perceived utility of a professional learning tool",
+   "year": 2024,
+   "cited_by": 48,
+   "authors": [
+    "Jennifer K. Jacobs",
+    "Karla Scornavacco",
+    "Charis Clevenger",
+    "Abhijit Suresh",
+    "Tamara Sumner"
+   ],
+   "venue": "Educational Technology Research and Development",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/36363c63fbbb674fd4ad2248b2075ecd4faf76e4",
+   "tldr": "Findings indicate that teachers perceived the tool to have a high utility value, especially those who elected to use it over two school years, and increased their use of talk moves over time, suggesting that they were making intentional changes due to their review and uptake of the personalized feedback.",
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4287890998",
+   "doi": "https://doi.org/10.18653/v1/2022.bea-1.27",
+   "title": "Computationally Identifying Funneling and Focusing Questions in Classroom Discourse",
+   "year": 2022,
+   "cited_by": 44,
+   "authors": [
+    "Sterling Alic",
+    "Dorottya Demszky",
+    "Zid Mancenido",
+    "Jing Liu",
+    "Heather C. Hill",
+    "Dan Jurafsky"
+   ],
+   "venue": "Workshop on Innovative Use of NLP for Building Educational Applications",
+   "type": "conference-paper",
+   "abstract": "Responsive teaching is a highly effective strategy that promotes student learning. In math classrooms, teachers might {emph{funnel} students towards a normative answer or {emph{focus} students to reflect on their own thinking depending their understanding of math concepts. When teachers focus, they treat students’ contributions as resources for collective sensemaking, and thereby significantly improve students’ achievement and confidence in mathematics. We propose the task of computationally detecting funneling and focusing questions in classroom discourse. We do so by creating and releasing an annotated dataset of 2,348 teacher utterances labeled for funneling and focusing questions, or neither. We introduce supervised and unsupervised approaches to differentiating these questions. Our best model, a supervised RoBERTa model fine-tuned on our dataset, has a strong linear correlation of .76 with human expert labels and with positive educational outcomes, including math instruction quality and student achievement, showing the model’s potential for use in automated teacher feedback tools. Our unsupervised measures show significant but weaker correlations with human labels and outcomes, and they highlight interesting linguistic patterns of funneling and focusing questions. The high performance of the supervised measure indicates its promise for supporting teachers in their instruction.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6e0478ca564c360cd9ca1235877291f28eb14b0c",
+   "tldr": "The task of computationally detecting funneling and focusing questions in classroom discourse is proposed and supervised and unsupervised approaches to differentiating these questions are introduced, showing the model’s potential for use in automated teacher feedback tools.",
+   "influential": 3,
+   "oa_pdf": "https://aclanthology.org/2022.bea-1.27.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4383181104",
+   "doi": "https://doi.org/10.5281/zenodo.8115771",
+   "title": "Can ChatGPT Detect Student Talk Moves in Classroom Discourse? A Preliminary Comparison with Bert",
+   "year": 2023,
+   "cited_by": 40,
+   "authors": [
+    "Deliang Wang",
+    "Dapeng Shan",
+    "Yaqian Zheng",
+    "Kai Guo",
+    "Gaowei Chen",
+    "Yu Lu"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "type": "conference-paper",
+   "abstract": "Student utterances in classrooms contain valuable information related to learning. Researchers have employed artificial intelligence techniques, particularly supervised machine learning, to analyze student classroom discourse and provide teachers and students with meaningful feedback. However, supervised models necessitate manual annotation of data, which is both tedious and time-consuming. Recently, OpenAI has released the pre-trained large language model, ChatGPT, which can engage in conversations and provide human-like responses to prompts. Therefore, this study examines the use of ChatGPT in automatically analyzing student utterances and evaluates its capability in addressing the challenge of manual data annotation. Specifically, we compare the performance of ChatGPT with a Bert-based model in identifying student talk moves in mathematics lessons. The preliminary results indicate that while ChatGPT may not perform as strongly as the Bert-based model, it demonstrates potential in detecting specific talk moves, such as relating to another student. Additionally, ChatGPT offers clear explanations for its predictions, resulting in higher interpretability compared to the Bert-based model, which operates as a black box.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4392484101",
+   "doi": "https://doi.org/10.1145/3636555.3636937",
+   "title": "Human-tutor Coaching Technology (HTCT): Automated Discourse Analytics in a Coached Tutoring Model",
+   "year": 2024,
+   "cited_by": 39,
+   "authors": [
+    "Brandon M. Booth",
+    "Jennifer K. Jacobs",
+    "Jeffrey B. Bush",
+    "Brent Milne",
+    "Tom Fischaber",
+    "Sidney K. D’Mello"
+   ],
+   "venue": "International Conference on Learning Analytics and Knowledge (LAK)",
+   "type": "conference-paper",
+   "abstract": "High-dosage tutoring has become an effective strategy for bolstering K-12 academic performance and combating education declines accelerated by the COVID-19 pandemic. To achieve high-dosage tutoring at scale, tutoring programs often rely on paraprofessional tutors—recruited tutors with college degrees who lack formal training in education—however, these tutors may require consistent and targeted feedback from instructional coaches for improvement. Accordingly, we developed a human-tutor coaching technology (HTCT) system to automatically extract discourse analytics pertaining to accountable talk moves (or academically productive talk) from tutoring sessions and provide feedback visualizations to coaches to aid their coaching sessions with tutors. We deployed HTCT in a user study using a virtual tutoring platform with 11 real coaches, 40 tutors, and their students to investigate coaches’ usage patterns with HTCT, perceptions of its utility, and changes in tutors’ talk. Overall, we found that coaches had positive perceptions of the system. We also observed an increase in accountable talk from tutors whose coaches used HTCT compared to tutors whose coaches did not. We discuss implications for AI-based applications which offer coaches a promising way to provide personalized, automated, and data-driven feedback to scale high-dosage tutoring.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/20ca561c05a5d23e1b8d6a33476da3e0c011e5cc",
+   "tldr": "A human-tutor coaching technology system to automatically extract discourse analytics pertaining to accountable talk moves (or academically productive talk) from tutoring sessions and provide feedback visualizations to coaches to aid their coaching sessions with tutors is developed.",
+   "influential": 0,
+   "oa_pdf": "https://dl.acm.org/doi/pdf/10.1145/3636555.3636937"
+  },
+  {
+   "openalex": "https://openalex.org/W2564535916",
+   "doi": "https://doi.org/10.18653/v1/w16-3623",
+   "title": "Identifying Teacher Questions Using Automatic Speech Recognition in Classrooms",
+   "year": 2016,
+   "cited_by": 33,
+   "authors": [
+    "Nathaniel Blanchard",
+    "Patrick Donnelly",
+    "Andrew McGregor Olney",
+    "Borhan Samei",
+    "Brooke Ward",
+    "Xiaoyi Sun",
+    "Sean Kelly",
+    "Martin Nystrand",
+    "Sidney K. D’Mello"
+   ],
+   "venue": "Annual Meeting of the Special Interest Group on Discourse and Dialogue",
+   "type": "conference-paper",
+   "abstract": "We investigate automatic question detection from recordings of teacher speech collected in live classrooms. Our corpus contains audio recordings of 37 class sessions taught by 11 teachers. We automatically segment teacher speech into utterances using an amplitude envelope thresholding approach followed by filtering non-speech via automatic speech recognition (ASR). We manually code the segmented utterances as containing a teacher question or not based on an empirically-validated scheme for coding classroom discourse. We compute domain-independent natural language processing (NLP) features from transcripts generated by three ASR engines (AT&T, Bing Speech, and Azure Speech). Our teacher-independent supervised machine learning model detects questions with an overall weighted F 1 score of 0.59, a 51% improvement over chance. Furthermore, the proportion of automatically-detected questions per class session strongly correlates (Pearson's r = 0.85) with human-coded question rates. We consider our results to reflect a substantial (37%) improvement over the state-of-the-art in automatic question detection from naturalistic audio. We conclude by discussing applications of our work for teachers, researchers, and other stakeholders.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/645174ece3125ba48b05f54268681f4b68463e67",
+   "tldr": "This work investigates automatic question detection from recordings of teacher speech collected in live classrooms and considers its results to reflect a substantial improvement over the state-of-the-art in automatic question detection from naturalistic audio.",
+   "influential": 1,
+   "oa_pdf": "https://www.aclweb.org/anthology/W16-3623.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2576216542",
+   "doi": null,
+   "title": "Domain Independent Assessment of Dialogic Properties of Classroom Discourse",
+   "year": 2014,
+   "cited_by": 32,
+   "authors": [
+    "Borhan Samei",
+    "Andrew McGregor Olney",
+    "Sean Kelly",
+    "Martin Nystrand",
+    "Sidney K. D’Mello",
+    "Nathaniel Blanchard",
+    "Xiaoyi Sun",
+    "Marci Glaus",
+    "Arthur C. Graesser"
+   ],
+   "venue": "Educational Data Mining",
+   "type": "article",
+   "abstract": "We present a machine learning model that uses particular attributes of individual questions asked by teachers and students to predict two properties of classroom discourse that have previously been linked to improved student achievement. These properties, uptake and authenticity, have previously been studied by using trained observers to live-code classroom instruction. As a first-step in automating the coding of classroom discourse, we model question properties based on the features of individual questions, without any information about the context or domain. We then compare the machine-coded results to two referents: human-coded individual questions and “gold standard ” codes from existing data. The performance achieved by the models is as good as human experts on the comparable task of coding individual questions out of context. Yet ultimately, this study highlights the need to draw on contextualizing information in order to most completely identify question properties associated with individual questions.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3167373622",
+   "doi": "https://doi.org/10.1007/978-3-030-78270-2_61",
+   "title": "Using AI to Promote Equitable Classroom Discussions: The TalkMoves Application",
+   "year": 2021,
+   "cited_by": 26,
+   "authors": [
+    "Abhijit Suresh",
+    "Jennifer K. Jacobs",
+    "Charis Clevenger",
+    "Vivian Lai",
+    "Chenhao Tan",
+    "James H. Martin",
+    "Tamara Sumner"
+   ],
+   "venue": "Lecture Notes in Computer Science",
+   "type": "conference-paper",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/fbed34a4e6c5de491f593b1aa0d6b2de4897fba9",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2914394663",
+   "doi": "https://doi.org/10.1109/bigdata.2018.8621901",
+   "title": "Using deep learning to automatically detect talk moves in teachers'mathematics lessons",
+   "year": 2018,
+   "cited_by": 26,
+   "authors": [
+    "Abhijit Suresh",
+    "Tamara Sumner",
+    "Isabella Huang",
+    "Jennifer K. Jacobs",
+    "Bill Foland",
+    "Wayne Ward"
+   ],
+   "venue": "IEEE International Conference on Big Data (BigData)",
+   "type": "conference-paper",
+   "abstract": "Currently, providing teachers with detailed feedback about their classroom discourse strategies requires highly trained observers to hand code transcripts of classroom recordings to identify talk moves and/or one-on-one expert coaching. Both approaches are time-consuming and expensive, require considerable human expertise, and do not scale to large numbers of teachers. We are currently developing an innovative application, the TalkBack application, a new type of teacher learning environment based on the automated analysis of classroom recordings. The TalkBack application will utilize a big data infrastructure for managing and analyzing classroom recordings, including an embedded automated talk move classifier. The application will provide teachers with a detailed record of the discourse strategies used in their lessons. A central premise of our research is that this type of personalized, automated feedback can dramatically enhance teacher learning and support improvements in their instruction. The project will exemplify how next-generation repositories of classroom recordings can be architected to support large-scale research by enabling automated analyses based on machine learning models.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/93f3d2a6bbca671dabb0ab5fc0e99f6ae23baa66",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4400406189",
+   "doi": "https://doi.org/10.1007/s40593-024-00417-x",
+   "title": "High School English Teachers Reflect on Their Talk: A Study of Response to Automated Feedback with the Teacher Talk Tool",
+   "year": 2024,
+   "cited_by": 21,
+   "authors": [
+    "Sean Kelly",
+    "Gizem Guner",
+    "Nicholas Hunkins",
+    "Sidney K. D’Mello"
+   ],
+   "venue": "International Journal of Artificial Intelligence in Education",
+   "type": "article",
+   "abstract": "We present the Teacher Talk Tool, which automatically analyzes classroom audio and provides formative feedback on key aspects of teachers’ classroom discourse (e.g., use of open-ended questions). The tool was designed to promote teacher learning by focusing attention and sense-making on their discourse. We conducted a feedback-response study where five English & Language Art teachers used the Teacher Talk Tool in eight classroom sessions. Teachers completed repeated-measure surveys and semi-structured interviews providing quantitative and qualitative evidence of feedback response. Results indicated that the majority of automated feedback was perceived to be accurate and prompted a high degree of reflection, focusing teachers’ attention on the measured talk constructs. This feedback also led teachers to engage in a process of sense-making, linking the measured talk features to classroom processes and contexts. However, evidence of feedback uptake was more limited. Overall, results contribute to the nascent literature on the efficacy of automated feedback on instructional practice.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/799bdaf592e9ed7dbdec952adb51fdf6e0efbecd",
+   "tldr": "The Teacher Talk Tool, which automatically analyzes classroom audio and provides formative feedback on key aspects of teachers’ classroom discourse (e.g., use of open-ended questions), was designed to promote teacher learning by focusing attention and sense-making on their discourse.",
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.1007/s40593-024-00417-x"
+  },
+  {
+   "openalex": "https://openalex.org/W4290803140",
+   "doi": "https://doi.org/10.48550/arxiv.2208.04715",
+   "title": "Computationally Identifying Funneling and Focusing Questions in Classroom Discourse",
+   "year": 2022,
+   "cited_by": 18,
+   "authors": [
+    "Sterling Alic",
+    "Dorottya Demszky",
+    "Zid Mancenido",
+    "Jing Liu",
+    "Heather C. Hill",
+    "Dan Jurafsky"
+   ],
+   "venue": "arXiv",
+   "type": "preprint",
+   "abstract": "Responsive teaching is a highly effective strategy that promotes student learning. In math classrooms, teachers might \"funnel\" students towards a normative answer or \"focus\" students to reflect on their own thinking, deepening their understanding of math concepts. When teachers focus, they treat students' contributions as resources for collective sensemaking, and thereby significantly improve students' achievement and confidence in mathematics. We propose the task of computationally detecting funneling and focusing questions in classroom discourse. We do so by creating and releasing an annotated dataset of 2,348 teacher utterances labeled for funneling and focusing questions, or neither. We introduce supervised and unsupervised approaches to differentiating these questions. Our best model, a supervised RoBERTa model fine-tuned on our dataset, has a strong linear correlation of .76 with human expert labels and with positive educational outcomes, including math instruction quality and student achievement, showing the model's potential for use in automated teacher feedback tools. Our unsupervised measures show significant but weaker correlations with human labels and outcomes, and they highlight interesting linguistic patterns of funneling and focusing questions. The high performance of the supervised measure indicates its promise for supporting teachers in their instruction.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2964383545",
+   "doi": null,
+   "title": "Utterance-Level Modeling of Indicators of Engaging Classroom Discourse",
+   "year": 2019,
+   "cited_by": 16,
+   "authors": [
+    "Cathlyn Stone",
+    "Patrick Donnelly",
+    "Meghan Dale",
+    "Sarah A. Capello",
+    "Sean Kelly",
+    "Amanda J. Godley",
+    "Sidney K. D’Mello"
+   ],
+   "venue": "Educational Data Mining",
+   "type": "conference-paper",
+   "abstract": "We examine the ability of supervised text classification models to identify several discourse properties from teachers' speech with an eye for providing teachers with meaningful automated feedback about the quality of their classroom discourse. We collected audio recordings from 28 teachers from 10 schools in 164 authentic classroom sessions, which we then automatically transcribed into text utterances and then manually coded to identify whether: (1) the utterance contained a question (as opposed to a statement), (2) the question or statement was Instructional vs. Non-Instructional, and (3) the question or statement was Content-Specific. We experimented with Random Forest classifiers and engineered (linguistic, acoustic-prosodic, and contextual) features vs. open-vocabulary n-grams as features to discriminate these discourse variables at the utterance level in a teacher-independent fashion. We achieved AUC scores ranging from 0.71 to 0.77 using open-vocabulary language modeling, which were well above chance (AUC = 0.5), an important step towards our predominant goal of constructing of an automated feedback system for teacher reflection and learning. [For the full proceedings, see ED599096.]",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4415034411",
+   "doi": "https://doi.org/10.1109/nmitcon65824.2025.11187450",
+   "title": "Design and Development of Evaluating Ideological and Political Intelligent Classroom Teaching Quality Based on Deep Learning Algorithm",
+   "year": 2025,
+   "cited_by": 3,
+   "authors": [
+    "Weijuan Xie"
+   ],
+   "venue": "International Conference on Networks, Multimedia and Information Technology (NMITCON)",
+   "type": "conference-paper",
+   "abstract": "With the advancement of smart education and artificial intelligence, evaluating the quality of ideological and political (I&P) classroom teaching requires intelligent, datadriven approaches beyond traditional observation methods. This paper presents the design and development of a deep learning-based evaluation system for assessing teaching quality in intelligent ideological and political classrooms. The system integrates multimodal data sources including classroom video recordings, real-time student-teacher interactions, speech transcripts, and student feedback logs. A hybrid deep learning architecture, combining Convolutional Neural Networks (CNNs) for visual behavior analysis and Bidirectional Long Short-Term Memory (BiLSTM) networks for semantic understanding of classroom discourse, is implemented to extract key indicators such as instructional clarity, ideological depth, student engagement, emotional tone, and classroom participation. The proposed model is trained with the smart classroom behavior dataset (SCB-D) and performance metrics such as accuracy, precision, recall, specificity and $\\mathbf{F 1}$-score are measured. Experimental results demonstrate that the proposed model achieves a classification accuracy of 99.1 %, a precision of $\\mathbf{9 8. 7 \\%}$, and an $\\mathbf{F 1}$-score of $\\mathbf{9 8. 2 \\%}$, significantly outperforming traditional rule-based and manual evaluation methods. The deep learning framework also enables automated feedback generation and heatmaps of classroom engagement, supporting continuous professional development and smart decisionmaking for educational institutions.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/dc293bf15de530b8fe31486f0a3549793afc7b7c",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4417413019",
+   "doi": "https://doi.org/10.1080/10494820.2025.2592125",
+   "title": "What are effective classroom dialogue patterns? A study on classroom dialogue patterns of pre-service and expert teachers based on large language models",
+   "year": 2025,
+   "cited_by": 2,
+   "authors": [
+    "Jianxia Ling",
+    "Jia Zhu",
+    "Jie Sun",
+    "Jianyang Shi",
+    "Congcong Ke",
+    "Zilong Li",
+    "Mike Timms",
+    "Gwo‐Jen Hwang"
+   ],
+   "venue": "Interactive Learning Environments",
+   "type": "article",
+   "abstract": "Classrooms are pivotal arenas in which teachers transmit knowledge and learners cultivate understanding. Drawing on social-constructivist and dialogic-teaching theories, a substantial body of research positions classroom dialogue as the principal mechanism for the coconstruction and transformation of knowledge, as well as the critical nexus linking instruction and learning. Capitalising on authentic dialogue data from junior-secondary mathematics classrooms, we leveraged a fine-tuned large language model (LLM) to automate the encoding of classroom discourse. Descriptive statistics and lag-sequential analyses were then employed to juxtapose the interactional profiles of pre-service and expert teachers. Based on this, we derived an integrated dialogue pattern that amplifies the strengths of both cohorts and, through follow-up teacher interviews, obtained preliminary evidence of its capacity to enhance the professional growth of teachers in the pre-service and the quality of dialogue. Our findings indicate that the fine-tuned LLM achieves robust classification accuracy. Regardless of the level of expertise, prior knowledge activation dominates classroom exchanges; nevertheless, expert teachers orchestrate dialogue more strategically, eliciting higher-order thinking, and construct discourse trajectories that are demonstrably more intricate and adaptive.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2088dfb1521af49995c003fd0edafcdc68e9a823",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W7240237841",
+   "doi": "https://doi.org/10.68070/2vvawp06",
+   "title": "基于人工智能的教学语音分析与教育应用研究综述",
+   "year": 2026,
+   "cited_by": 0,
+   "authors": [
+    "玉涵 张",
+    "王超"
+   ],
+   "venue": "计算机与智能教育技术",
+   "type": "article",
+   "abstract": "This narrative review traces the development of AI-assisted teaching speech analysis from acoustic measurement and classroom observation coding to discourse recognition and formative feedback. It compares acoustic statistics, self-supervised speech representations, transcript analysis, and multimodal approaches. Studies on Chinese classroom discourse, multimodal training for preservice teachers, and automated feedback in other settings show how these tools can help users locate and review episodes. Measurement error, recognition performance, and educational effects require separate validation. For microteaching, the review discusses timestamped evidence, human verification, and follow-up practice, and proposes grouped evaluation and blinded assessment of subsequent performance and transfer.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/eef6d627289c90014b3d761d4f3e5d6e0725054b",
+   "tldr": "This narrative review traces the development of AI-assisted teaching speech analysis from acoustic measurement and classroom observation coding to discourse recognition and formative feedback and proposes grouped evaluation and blinded assessment of subsequent performance and transfer.",
+   "influential": 0,
+   "oa_pdf": "https://www.bsjn.com/ciet/article/download/416/548"
+  },
+  {
+   "openalex": "https://openalex.org/W7214027752",
+   "doi": "https://doi.org/10.22318/icls2026.912079",
+   "title": "Rehearsing and reflecting on questioning practices: Science pre-service teacher engagement with an AI-based classroom simulator",
+   "year": 2026,
+   "cited_by": 0,
+   "authors": [
+    "Jennifer L. Chiu",
+    "Sarah Lilly",
+    "James P. Bywater"
+   ],
+   "venue": "Proceedings of the International Conference of the Learning Sciences",
+   "type": "conference-paper",
+   "abstract": "Engaging learners in science involves equitable participation in rich scientific discourse. However, leading scientific discussions can be difficult for teachers to orchestrate and for pre-service teachers (PSTs) to rehearse and learn. Artificial intelligence-based simulations offer opportunities for teachers to rehearse science teaching practices and receive automated feedback on performance. However, very few tools have been used with science methods courses. This pilot study investigates the use of an AI-based classroom simulator that provides feedback to PSTs on the types of questions asked during a simulated conversation. Results demonstrate that the PSTs were able to use the tool to practice science talk moves and reflect upon their performance with automated feedback. Findings highlight the potential of the tool to be used in science methods courses to support pre-service teachers’ rehearsal of leading productive science talk.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/05062d43f4ef71d3922deaf2fe55240fb664c421",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://repository.isls.org/bitstream/1/12676/1/ICLS2026_699-706.pdf"
+  }
+ ]
+}

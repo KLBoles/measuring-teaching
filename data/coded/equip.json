@@ -1,0 +1,61 @@
+{
+  "id": "equip",
+  "name": "Equity QUantified In Participation",
+  "short": "EQUIP",
+  "kind": "measure",
+  "category": "Practical measure / formative tool",
+  "subject": "Mathematics",
+  "grades": "K–16",
+  "developer": "Daniel L. Reinholz and Niral Shah",
+  "summary": "EQUIP is an equity-oriented classroom observation tool that codes each student contribution in a discussion with relatively low-inference indicators and cross-tabulates them with student demographics such as race and gender. Its visual reports show whether participation is distributed equitably across groups of students, including intersectional patterns that can be missed otherwise. It was developed in mathematics classrooms and is designed as a reflective, not evaluative, tool for teachers' own improvement.",
+  "dimensions": [],
+  "format": "An observer (or the teacher) codes video or live whole-class discussion contribution by contribution in a web application; teachers can customize the discourse dimensions coded. The application produces charts of participation disaggregated by social markers.",
+  "practice_domains": [
+    "Equity & participation",
+    "Orchestrating discussion & discourse",
+    "Eliciting & interpreting student thinking"
+  ],
+  "tq_layer": [
+    "Classroom interactions & climate",
+    "Situated perception & decision-making",
+    "Student experience"
+  ],
+  "pbte_uses": [
+    "Representation (making practice visible)",
+    "Field observation (practicum/student teaching)",
+    "Feedback & coaching",
+    "Approximation (scoring rehearsals/simulations)",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Used or adapted with PSTs",
+  "preservice_notes": "In a secondary mathematics methods course, 25 White prospective teachers recorded and coded their own field-based Number Talks with EQUIP and used the resulting charts to examine racialized and gendered participation patterns (a practice the authors call EQUIP-ing). PSTs began to question taken-for-granted practices, but some attributed marginalizing patterns to minoritized students without plans to address them, so the authors stress explicit support for asset-based noticing. Other harvested studies use EQUIP with in-service teachers, teacher leaders and university faculty.",
+  "evidence_notes": "The harvested literature reports how EQUIP is used and what it reveals rather than formal reliability or validity statistics. An early analysis of an experienced teacher's elementary class found participation mostly balanced by gender and race, but an intersectional view revealed significant inequity for Latino boys. Professional development studies describe it as useful for reflection and for prompting low-cost changes such as seating and solicitation routines.",
+  "access": "Free with registration/training",
+  "access_note": "Free web application at equip.ninja; requires an account.",
+  "considerations": [
+    "Works well for analyzing short, recordable PST teaching such as Number Talks or rehearsals.",
+    "Collecting and handling student demographic data needs care, consent and clear norms about how results are discussed.",
+    "Data alone can reinforce deficit explanations; plan debriefs that push toward asset-based interpretation and concrete next moves.",
+    "Keep it formative; the developers and users frame it as reflective, not evaluative.",
+    "Coding is contribution-by-contribution, so budget time or code short segments."
+  ],
+  "key_papers": [
+    {"openalex": "https://openalex.org/W2886245094", "why": "Early description of EQUIP's quantitative approach and an intersectional case analysis"},
+    {"openalex": "https://openalex.org/W4379653170", "why": "EQUIP-ing practice in a secondary methods course (Mathematics Teacher Educator)"},
+    {"openalex": "https://openalex.org/W4283777960", "why": "EQUIP learning communities with university faculty"},
+    {"openalex": "https://openalex.org/W7163397694", "why": "EQUIP-informed professional development model with K–12 teacher leaders"},
+    {"openalex": "https://openalex.org/W4387452079", "why": "PDSA cycles in which teacher educators coded teachers' discussions with EQUIP"},
+    {"openalex": "https://openalex.org/W7133690110", "why": "EQUIP used in science teacher professional learning"}
+  ],
+  "pst_papers": [
+    {"openalex": "https://openalex.org/W4379653170", "why": "25 prospective teachers coded their own Number Talks with EQUIP"},
+    {"openalex": "https://openalex.org/W4386366706", "why": "Conference version of the EQUIP-ing study with prospective teachers"}
+  ],
+  "related": ["gai", "talkmoves", "noticing", "practical", "tru", "crmt"],
+  "verify": [
+    "The default discourse dimensions in EQUIP (left blank because they are not stated in the harvested abstracts)",
+    "Current access terms of the web application",
+    "Whether published reliability evidence exists outside the harvest",
+    "Category choice: coded as a practical/formative tool rather than a math-specific observation protocol"
+  ]
+}

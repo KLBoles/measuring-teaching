@@ -1,0 +1,244 @@
+{
+ "id": "utop",
+ "name": "UTeach Observation Protocol (UTOP)",
+ "query": "\"UTeach Observation Protocol\"",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 11,
+  "preservice": 4,
+  "preservice_math": 4
+ },
+ "by_year": {
+  "2012": 2,
+  "2013": 1,
+  "2014": 1,
+  "2015": 1,
+  "2016": 1,
+  "2018": 1,
+  "2019": 1,
+  "2024": 1,
+  "2025": 1,
+  "2026": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W2789314476",
+   "doi": "https://doi.org/10.1007/s11858-018-0923-7",
+   "title": "Using the UTeach Observation Protocol (UTOP) to understand the quality of mathematics instruction",
+   "year": 2018,
+   "cited_by": 45,
+   "authors": [
+    "Candace Walkington",
+    "Michael P Marder"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3bb60ce0724783ab3fc5857beff242f8b4b47d56",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2567017912",
+   "doi": null,
+   "title": "The Content, Predictive Power, and Potential Bias in Five Widely Used Teacher Observation Instruments. REL 2017-191",
+   "year": 2016,
+   "cited_by": 37,
+   "authors": [
+    "Brian P. Gill",
+    "Megan N. Shoji",
+    "Thomas Coen",
+    "Kate Place"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "report",
+   "abstract": "School districts and states across the Regional Educational Laboratory Mid-Atlantic Region and the country as a whole have been modifying their teacher evaluation systems to identify more effective and less effective teachers and provide better feedback to improve instructional practice. The new systems typically include components related to student achievement growth and instruments for observing and rating instructional practice. Many school districts and states are considering adopting commercially available instruments for the instructional practice component of their evaluation systems. Yet little data are available to help districts and states choose among available instruments or determine which dimensions of instructional practice merit the greatest emphasis. Most existing data comparing different observation instruments, including their statistical characteristics and their relationship to student achievement, come from the Bill & Melinda Gates Foundation's Measures of Effective Teaching project (Kane & Staiger, 2012). This study examined data from the Measures of Effective Teaching project to address three research questions that might inform district and state decisions about selecting and using five widely used teacher observation instruments: the Classroom Assessment Scoring System, the Framework for Teaching, the Protocol for Language Arts Teaching Observations, the Mathematical Quality of Instruction, and the UTeach Observational Protocol. Specifically, the research questions focused on the major differences and similarities in the dimensions of instructional practice rated by the five observation instruments, whether some dimensions of instructional practice consistently show stronger correlations with teachers' value-added scores across the different observation instruments, and the extent to which characteristics of students in the classroom affect instrument scores. Key findings include: (1) Eight of ten dimensions of instructional practice are common across all five examined teacher observation instruments, demonstrating that large parts of the various instruments are conceptually consistent; (2) All seven of the dimensions of instructional practice with quantitative data are modestly but significantly related to teachers' value-added scores; (3) The classroom management dimension is most consistently and strongly related to teachers' value-added scores across instruments, subjects, and grades; and (4) The characteristics of students i",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2179350419",
+   "doi": "https://doi.org/10.1002/9781119210856.ch8",
+   "title": "Classroom Observation and Value‐Added Models Give Complementary Information About Quality of Mathematics Teaching",
+   "year": 2015,
+   "cited_by": 32,
+   "authors": [
+    "Candace Walkington",
+    "Michael P Marder"
+   ],
+   "venue": "Wiley eBooks",
+   "type": "book-chapter",
+   "abstract": "The authors developed the UTeach Observation Protocol (UTOP), a program to prepare secondary mathematics and science teachers at UT Austin. The National Math and Science Initiative enabled them to collaborate with the Measures of Effective Teaching (MET) project and rate a large set of video lessons from the MET database using the UTOP. This chapter explores the connections between observation scores and value-added measures and explains the conclusions reached. UTOP measurements found that teaching became systematically worse in moving from elementary to middle school. Neither measure, UTOP scores nor Balanced Assessment of Mathematics (BAM) value-added, appears on its own adequate to capture good teaching. The main conclusion is that classroom observation and value-added models supply, complementary and separately, valuable information on what happens in classrooms. Neither can be used in isolation, nor does averaging the results together retain enough information.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5bf348819e37e17323a76db1c172774866dd3ffa",
+   "tldr": "The main conclusion is that classroom observation and value-added models supply complementary and separately valuable information on what happens in classrooms.",
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4255103603",
+   "doi": "https://doi.org/10.3886/icpsr34771.v2",
+   "title": "Measures of Effective Teaching: 1 - Study Information",
+   "year": 2013,
+   "cited_by": 15,
+   "authors": [
+    "Bill And Melinda Gates Foundation"
+   ],
+   "venue": "ICPSR Data Holdings",
+   "type": "dataset",
+   "abstract": "The Measures of Effective Teaching Project (MET) The MET project is based on two premises: First, a teacher's evaluation should depend to a significant extent on his/her students' achievement gains; second, any additional components of the evaluation (e.g., classroom observations) should be valid predictors of student achievement gain. Student achievement was measured in two ways -- through existing state assessments, designed to assess student progress on the state curriculum for accountability purposes, and supplemental assessments, designed to assess higher-order conceptual understanding. The supplemental assessments used were Stanford 9 Open-Ended Reading Assessment in grades 4 through 8, Balanced Assessment in Mathematics (BAM) in grades 4 through 8, and the ACT QualityCore series for Algebra I, English 9, and Biology. Panoramic digital video of classroom sessions were taken of participating teachers and students, teachers submitted commentary on their lessons (e.g., specifying the learning objective) and then trained raters scored the lesson based on classroom observation protocols using the following five observation protocols: Classroom Assessment Scoring System (CLASS), developed by Robert Pianta, University of Virginia Framework for Teaching, developed by Charlotte Danielson Mathematical Quality of Instruction (MQI), developed by Heather Hill, Harvard University, and Deborah Loewenberg Ball, University of Michigan Protocol for Language Arts Teaching Observations (PLATO), developed by Pam Grossman, Stanford University Quality Science Teaching (QST) Instrument, developed by Raymond Pecheone, Stanford University A subset of the videos also are being scored using an observational protocol developed by the National Board for Professional Teaching Standards (NBPTS) and using the UTeach Observational Protocol (UTOP), developed by the UTeach Preparation Program. Close to 3,000 teacher volunteers from across the following six, predominantly urban, school districts participated in the MET project: Charlotte-Mecklenburg Schools, Dallas Independent School District, Denver Public Schools, Hillsborough County Public Schools, Memphis City Schools, and the New York City Department of Education. Participants teach math and English language arts (ELA) in grades 4-8, Algebra I, grade 9 English, and high school biology. The Study Information Release Contained in this release are a comprehensive user guide, an observation measures report, a randomization file, a vide",
+   "groups": [
+    "top",
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4404300384",
+   "doi": "https://doi.org/10.1186/s12909-024-06317-x",
+   "title": "The impact of UTeach observation protocol-based multiple-source feedback on improving the quality of online teaching in medical education",
+   "year": 2024,
+   "cited_by": 7,
+   "authors": [
+    "Tongyan Zhang",
+    "Na Li",
+    "Qian Du",
+    "Yanyan Ren",
+    "Wei Mu",
+    "Yujie Duan",
+    "Xin Yang",
+    "Hailong Ran",
+    "Jiao Li"
+   ],
+   "venue": "BMC Medical Education",
+   "type": "article",
+   "abstract": "BACKGROUND: The ability to teach, as a core competency, has always suffered from a lack of systematic cultivation. OBJECTIVE: This study aimed to explore the difference in teaching quality before and after the application of the UTOP (UTeach observation protocol)-based multiple source feedback (MSF) formative assessment of the quality improvement of medical education classrooms. METHODS: This study retrospectively analyzed the teaching quality of the Second Affiliated Hospital of Tianjin University of Traditional Chinese Medicine and the Third Affiliated Hospital of Chongqing Medical University. The participants were divided into control and UTOP groups according to the actual training they took in the teaching. All the participants, including teachers and trainee teachers, who were under conventional teaching methods were in the control group, and those who were under MSF training were in the UTOP group. UTOP and New Teacher Assessment Scores (NTAS) were evaluated, and the differences between the two courses were analyzed. The UTOP group was divided into a teacher group and a practice group according to differences in the participants' teaching experience. The UTOP-MSF evaluation data were extracted and analyzed, and the differences in teaching quality were compared before and after the implementation of MSF training. RESULTS: The study was conducted for 10 months, with 43 participants completing 120 web-based lectures. In the control group, 32 participants were included, including 22 teachers with 27 courses and 10 trainee teachers who had no teaching experience with 13 courses. Eleven participants in the UTOP group received 9 rounds of MSF feedback training and completed 80 online lectures, including 3 teachers with 19 courses and 8 trainee teachers with 61 courses. A total of 324 evaluations from researchers were extracted and analyzed, including 162 UTOP scores and 162 NTAS; 575 MSF assessments were analyzed, including 438 from the teachers and 137 from the trainee teachers. The participants in the UTOP group had significantly higher UTOP and NTAS scores than did those in the control group did (59.84 ± 14.64 vs. 40.74 ± 6.80, p = 0.000; 73.00 (62.25, 80.00) vs. 53.00 (50.75, 57.00), p = 0.000, respectively). Among the participants who performed UTOP training, the UTOP-MSF scores increased for both teachers and trainee teachers (51.50 (37.75, 68.25) vs. 73.00 (68.00, 76.50), p = 0.022; 41.00 (36.00, 51.75) vs. 68.00 (59.75, 77.00), p = 0.000, respectiv",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/fbc4525a9f4f6fe9e720373324c00b2ebfa960d7",
+   "tldr": "UTOP-based MSF training significantly improved teaching quality in medical education, and it can be an effective tool for evaluating teaching quality.",
+   "influential": 0,
+   "oa_pdf": "https://bmcmededuc.biomedcentral.com/counter/pdf/10.1186/s12909-024-06317-x"
+  },
+  {
+   "openalex": "https://openalex.org/W4411320374",
+   "doi": "https://doi.org/10.1080/00313831.2025.2516439",
+   "title": "Variability in the use of ambitious mathematics instructional practices in the context of a national-scale professional development program",
+   "year": 2025,
+   "cited_by": 4,
+   "authors": [
+    "Jannika Lindvall"
+   ],
+   "venue": "Scandinavian Journal of Educational Research",
+   "type": "article",
+   "abstract": "This study aims to explore what ambitious mathematics instructional practices are carried out in the classroom during a national-scale mathematics teacher professional development program and investigate the variability in use of those practices. By using data from 174 video-recorded lessons that were coded with the UTeach Observation Protocol, lesson profiles that represent typical instructional styles enacted during the program are characterized. Overall, lessons typically included ambitious mathematics instructional practices related to lesson structure (e.g., the mathematical tasks used in the lesson) rather than teachers’ classroom actions (e.g., their moves to involve students in the lesson). Moreover, the results from a cluster analysis show four different lesson profiles with large variations in relation to which ambitious mathematics instructional practices are included, to what extent and with what quality. Based on the study’s results, possible sources for variability are suggested, including class size and parents’ level of education.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8a501c51213e61464e8fa15bc5b1af4a22013ea4",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/00313831.2025.2516439?needAccess=true"
+  },
+  {
+   "openalex": "https://openalex.org/W4229821587",
+   "doi": "https://doi.org/10.3886/icpsr34345.v2",
+   "title": "Measures of Effective Teaching: 3d - Base Data: Item-Level Surveys and Assessment Teacher Files, 2009-2011",
+   "year": 2012,
+   "cited_by": 4,
+   "authors": [
+    "Bill And Melinda Gates Foundation"
+   ],
+   "venue": "ICPSR Data Holdings",
+   "type": "dataset",
+   "abstract": "The MET project is based on two premises: First, a teacher's evaluation should depend to a significant extent on his/her students' achievement gains; second, any additional components of the evaluation (e.g., classroom observations) should be valid predictors of student achievement gain. Student achievement was measured in two ways -- through existing state assessments, designed to assess student progress on the state curriculum for accountability purposes, and supplemental assessments, designed to assess higher-order conceptual understanding. The supplemental assessments used were Stanford 9 Open-Ended Reading Assessment in grades 4 through 8, Balanced Assessment in Mathematics (BAM) in grades 4 through 8, and the ACT QualityCore series for Algebra I, English 9, and Biology. Panoramic digital video of classroom sessions were taken of participating teachers and students, teachers submitted commentary on their lessons (e.g., specifying the learning objective) and then trained raters scored the lesson based on classroom observation protocols using the following five observation protocols: Classroom Assessment Scoring System (CLASS), developed by Robert Pianta, University of Virginia; Framework for Teaching (FFT), developed by Charlotte Danielson; Mathematical Quality of Instruction (MQI), developed by Heather Hill, Harvard University, and Deborah Loewenberg Ball, University of Michigan; Protocol for Language Arts Teaching Observations (PLATO), developed by Pam Grossman, Stanford University; Quality Science Teaching (QST) Instrument, developed by Raymond Pecheone, Stanford University; A subset of the videos also are being scored using an observational protocol developed by the National Board for Professional Teaching Standards (NBPTS) and using the UTeach Observational Protocol (UTOP), developed by the UTeach Preparation Program. Close to 3,000 teacher volunteers from across the following six, predominantly urban, school districts participated in the MET project: Charlotte-Mecklenburg Schools, Dallas Independent School District, Denver Public Schools, Hillsborough County Public Schools, Memphis City Schools, and the New York City Department of Education. Participants teach math and English language arts (ELA) in grades 4-8, Algebra I, grade 9 English, and high school biology. The Item-Level Survey Instruments and Assessment Files release consists of data files created from the six collection instruments described below: The Principal Survey focuses on whether",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/099a9dae48e2557d28688d5a970e595fc586942b",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.3886/icpsr34345"
+  },
+  {
+   "openalex": "https://openalex.org/W3036765239",
+   "doi": null,
+   "title": "Questioning strategies to promote Participation in important scientific ideas of junior high school students in the schools for expanding educational opportunities in the upper northern region",
+   "year": 2019,
+   "cited_by": 1,
+   "authors": [
+    "Hanwong, Uraiwan"
+   ],
+   "venue": "International Journal of Science and Innovative Technology",
+   "type": "article",
+   "abstract": "Abstract The purpose of this research is to study the questioning strategies of teachers teaching science in the School for the Expansion of Educational Opportunities by studying teachers' questioning methods, teacher efforts in making students in the whole class participate in lessons and in methods to motivate students. Sample group used in the research contains science teachers in the School for the Expansion of Educational Opportunities in the upper north region teaching in the 1st semester, the academic year of 2018. This research uses an integrated research methodology consisting of quantitative and qualitative research. The tools used in the study include (1) video recording for teaching, UTeach Observation Protocol (UTOP) and (2) teacher interview. The researchers collect data by recording the video for the atmosphere of learning management and in-depth interview with science teachers. After that, the instructional video will be analyzed using classroom observation record using the rating scale. Qualitative data is analyzed by content analysis, percentage analysis and presented by dedicated tables. The research results indicate that questioning strategies that science teachers use to promote the most important scientific participation of junior high school students are the open-ended questioning method for students to come up with an analytical process with science teachers questioning to encourage students on a regular basis throughout the learning session. It is found that there is a clear attempt to make students in the whole class participate in the lesson and teachers use questioning to stimulate the interest of the whole class to help each other to think periodically. The results of this research can be used to promote and develop science teachers to apply questioning strategies that stimulate a thought process and the extension of knowledge. That is, if used in teaching and learning, students will be able to develop the skills necessary in various fields while they can help and improve the quality of basic education in the country better which will make the learner become a quality person that will be an important force for the future development of the country.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4242305372",
+   "doi": "https://doi.org/10.3886/icpsr34346.v4",
+   "title": "Measures of Effective Teaching: 3c - Base Data: Item-Level Observational Scores, 2009-2011",
+   "year": 2012,
+   "cited_by": 1,
+   "authors": [
+    "Bill And Melinda Gates Foundation"
+   ],
+   "venue": "ICPSR Data Holdings",
+   "type": "dataset",
+   "abstract": "The MET project is based on two premises: First, a teacher's evaluation should depend to a significant extent on his/her students' achievement gains; second, any additional components of the evaluation (e.g., classroom observations) should be valid predictors of student achievement gain. Student achievement was measured in two ways -- through existing state assessments, designed to assess student progress on the state curriculum for accountability purposes, and supplemental assessments, designed to assess higher-order conceptual understanding. Panoramic digital video of classroom sessions were taken of participating teachers and students, teachers submitted commentary on their lessons (e.g., specifying the learning objective) and then trained raters scored the lesson based on classroom observation protocols using the following five observation protocols: Classroom Assessment Scoring System (CLASS), developed by Robert Pianta, University of Virginia; Framework for Teaching (FFT), developed by Charlotte Danielson; Mathematical Quality of Instruction (MQI), developed by Heather Hill, Harvard University, and Deborah Loewenberg Ball, University of Michigan; Protocol for Language Arts Teaching Observations (PLATO), developed by Pam Grossman, Stanford University; Quality Science Teaching (QST) Instrument, developed by Raymond Pecheone, Stanford University; A subset of the videos also are being scored using an observational protocol developed by the National Board for Professional Teaching Standards (NBPTS) and using the UTeach Observational Protocol (UTOP), developed by the UTeach Preparation Program. Close to 3,000 teacher volunteers from across the following 6, predominantly urban, school districts participated in the MET project: Charlotte-Mecklenburg Schools, Dallas Independent School District, Denver Public Schools, Hillsborough County Public Schools, Memphis City Schools, and the New York City Department of Education. Participants teach math and English language arts (ELA) in grades 4-8, Algebra I, grade 9 English, and high school biology. The Item-Level Observational Scores Release This release consists of data files for the five observational protocols listed (CLASS, FFT, MQI, PLATO, and QST) and the UTOP subset. Also included are rater comment files explaining rater scores on the CLASS instrument and master coded scores for the CLASS, FFT, PLATO, MQI and QST observational measures.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W7166310977",
+   "doi": "https://doi.org/10.1007/978-3-032-29760-0_55",
+   "title": "Using LLMs to Score Mathematics Lessons for Instructional Quality with the UTOP",
+   "year": 2026,
+   "cited_by": 0,
+   "authors": [
+    "Katie Bainbridge",
+    "Jessica Boyle",
+    "Candace Walkington"
+   ],
+   "venue": "Lecture Notes in Computer Science",
+   "type": "conference-paper",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a64a72754fc1d9c0b5b98962ec32df5714de1313",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1918248153",
+   "doi": null,
+   "title": "Incorporating engineering specificity in the UTeach Observation Protocol",
+   "year": 2014,
+   "cited_by": 0,
+   "authors": [
+    "Spencer Holmes Martin"
+   ],
+   "venue": "Texas ScholarWorks (Texas Digital Library)",
+   "type": "dissertation",
+   "abstract": "The UTeach Observation Protocol (UTOP) is designed to capture what occurs in a classroom. The UTOP was developed for use in the nationally recognized UTeach program (uteach.utexas.edu) and has been validated nationally in the Gates Foundation Measures of Effective Teaching. (http://www.metproject.org/downloads/Preliminary_Findings-Research_Paper.pdf) Currently the UTOP has been used in both science and math classrooms and is being developed for use in English language arts and social studies classrooms as well. This report serves to begin the modification of the UTOP for use in an engineering classroom to evaluate engineering specific content. The UTOP has been described as a lens for reflection on teaching practices and the goal of this report is to help focus that lens more clearly on the engineering classroom. This tool was created for utilization in both educator and administrator roles. Teachers can use the UTOP to self-assess their own teaching practices as well as in observing other teachers and identify classroom best practices. Administrators and other classroom visitors can use the UTOP to understand and evaluate what occurs in a classroom for a multitude of outcomes. The methodology chosen in this report to create the engineering specific examples used real lessons that have been implemented in engineering classrooms and vetted in actual practice. Using both initial lessons from the teachers and their feedback along with language taken from the Next Generation Science Standard Framework and the UTeachEngineering Engineering Design Protocol, the examples were developed to show how to score each indicator on a scale of 1 to 5, with 1 being the lowest and 5 being the highest score, in a secondary engineering classroom. The next steps recommended for this work are to pilot the examples created in this report and test the usefulness of the examples created. This can be accomplished by field-testing it in UTOP training with teachers and modifying the information based on the feedback that they provide. The work described in this paper was made possible by a grant from the National Science Foundation (Award DUE-0831811).",
+   "groups": [
+    "top"
+   ]
+  }
+ ]
+}

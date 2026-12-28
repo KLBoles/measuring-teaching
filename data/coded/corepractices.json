@@ -1,0 +1,106 @@
+{
+  "id": "corepractices",
+  "name": "Core practices (Core Practice Consortium)",
+  "short": "Core practices",
+  "kind": "framework",
+  "category": "Practice framework",
+  "subject": "Content-general",
+  "grades": "K–12",
+  "developer": "Core Practice Consortium, a cross-institution group of teacher educators (including Pam Grossman, Morva McDonald, Elham Kazemi and Sarah Schneider Kavanagh)",
+  "summary": "Core practices are a small set of teaching practices that are frequent, research-grounded, learnable by novices and central to ambitious teaching, such as facilitating discussion. The Core Practice Consortium pairs these practices with a pedagogy of teacher education built on representations, decompositions and approximations of practice, often organized as a cycle of learning, rehearsing, enacting with students and analyzing. Like HLPs, it is a framework, not a scored instrument, and it informs how programs design and assess rehearsals and field work.",
+  "dimensions": [],
+  "format": "A framework rather than an instrument. McDonald, Kazemi and Kavanagh propose a learning cycle for teacher education organized around a core practice; teacher educators then develop practice-specific rubrics, rehearsal protocols and feedback routines. Practice sets differ by subject.",
+  "practice_domains": [
+    "Orchestrating discussion & discourse",
+    "Eliciting & interpreting student thinking",
+    "Explanation & representation of content",
+    "Planning",
+    "Equity & participation"
+  ],
+  "tq_layer": [
+    "Enacted instructional practice"
+  ],
+  "pbte_uses": [
+    "Representation (making practice visible)",
+    "Decomposition (naming components of practice)",
+    "Approximation (scoring rehearsals/simulations)",
+    "Feedback & coaching",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Designed for PSTs",
+  "preservice_notes": "Core practices were developed for initial teacher education. In the harvested studies, candidates rehearse a core practice such as facilitating sensemaking discussions; Kloser and colleagues found that talk moves practiced in rehearsals were taken up extensively in candidates' classrooms, while framing and closing discussions were taken up less. Newer work uses clinical and AI-supported simulations as approximations, for example to have PSTs orchestrate a responsive discussion with virtual students.",
+  "evidence_notes": "A systematic review by Matsumoto-Royo and colleagues found that assessment of candidates' learning of core practices 'remains incipient', so validated scoring tools are scarce. Grossman and Pupik Dean describe the work of building a common language for one practice (discussion) across institutions, which is a precondition for shared rubrics. Philip and colleagues argue that centering core practices risks making equity and justice peripheral.",
+  "access": "Open",
+  "access_note": "The framework is described in published articles and books; practice-specific tools vary by program.",
+  "considerations": [
+    "Choose a practice that recurs across your program so rehearsals, field observation and feedback can use one rubric.",
+    "Expect to build or adapt the scoring tool; the review literature finds few validated assessments of core practices.",
+    "Use the rehearsal cycle to collect formative data (what candidates do during coached rehearsals), not only end-of-course scores.",
+    "Make equity explicit in how the practice is defined and scored, in response to critiques of the core practices movement.",
+    "Mathematics-specific versions (for example, discussion or launching tasks) will give more useful feedback than content-general ones."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W2160053845",
+      "why": "Representations, decompositions and approximations of practice (Grossman et al.)"
+    },
+    {
+      "openalex": "https://openalex.org/W2098613120",
+      "why": "Foundational: core practices and a pedagogy of teacher education (learning cycle), call for common language."
+    },
+    {
+      "openalex": "https://openalex.org/W2885671611",
+      "why": "Edited book: Teaching Core Practices in Teacher Education (Grossman)."
+    },
+    {
+      "openalex": "https://openalex.org/W2081824497",
+      "why": "Review: historical comparison of practice-based teacher education approaches."
+    },
+    {
+      "openalex": "https://openalex.org/W2913894053",
+      "why": "Negotiating a common language for one core practice (discussion) across teacher educators."
+    },
+    {
+      "openalex": "https://openalex.org/W3166900434",
+      "why": "Systematic review of core practices and how they are taught and assessed; assessment is still incipient."
+    },
+    {
+      "openalex": "https://openalex.org/W2891007613",
+      "why": "Critique: core practices may make justice peripheral."
+    }
+  ],
+  "pst_papers": [
+    {
+      "openalex": "https://openalex.org/W2914202406",
+      "why": "Secondary science candidates' uptake of facilitating sensemaking discussions from rehearsals into classrooms."
+    },
+    {
+      "openalex": "https://openalex.org/W4402484204",
+      "why": "PSTs orchestrated responsive discussions with AI-powered virtual students; talk moves were analyzed."
+    },
+    {
+      "openalex": "https://openalex.org/W2109082669",
+      "why": "Clinical simulations as a core pedagogy across five preparation programs."
+    },
+    {
+      "openalex": "https://openalex.org/W1995228301",
+      "why": "Preservice formative assessment interviews and development of questioning (science and mathematics)."
+    },
+    {
+      "openalex": "https://openalex.org/W2530163186",
+      "why": "Teacher educators' challenges in developing a practice-based pedagogy with candidates."
+    }
+  ],
+  "related": [
+    "hlp",
+    "rehearsal",
+    "nctm",
+    "fivepractices",
+    "mixedreality"
+  ],
+  "verify": [
+    "Membership of the Core Practice Consortium as named in 'developer'.",
+    "The phases of the McDonald, Kazemi and Kavanagh learning cycle are described in the article but not in the harvested abstract; check wording before listing them.",
+    "Abstracts were missing for Grossman (2018) and Grossman & Pupik Dean (2019); 'why' lines rely on titles."
+  ]
+}

@@ -1,0 +1,548 @@
+{
+ "id": "tripod",
+ "name": "Student perception surveys (e.g., Tripod 7Cs)",
+ "query": "Tripod AND (student AND survey AND teacher)",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 40,
+  "preservice": 3,
+  "preservice_math": 1
+ },
+ "by_year": {
+  "2017": 5,
+  "2023": 5,
+  "2014": 3,
+  "2016": 3,
+  "2021": 3,
+  "2004": 2,
+  "2015": 2,
+  "2018": 2,
+  "2019": 2,
+  "2020": 2,
+  "2024": 2,
+  "2025": 2,
+  "2026": 2,
+  "1995": 1,
+  "2007": 1,
+  "2011": 1,
+  "2013": 1,
+  "2022": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W2548512122",
+   "doi": "https://doi.org/10.3102/0002831216671864",
+   "title": "What Can Student Perception Surveys Tell Us About Teaching? Empirically Testing the Underlying Structure of the Tripod Student Perception Survey",
+   "year": 2016,
+   "cited_by": 188,
+   "authors": [
+    "Tanner LeBaron Wallace",
+    "Benjamin M. Kelcey",
+    "Erik A. Ruzek"
+   ],
+   "venue": "American Educational Research Journal",
+   "type": "article",
+   "abstract": "We conducted a theory-based analysis of the underlying structure of the Tripod student perception survey instrument using the Measures of Effective Teaching (MET) database ( N = 1,049 middle school math class sections; N = 25,423 students). Multilevel item factor analyses suggested that an alternative bifactor structure best fit the Tripod items, and preliminary evidence suggests that both the general responsivity and the classroom management–specific dimensions are positively associated with teacher value-added scores. In our discussion, we consider the distinct characterizing features of adolescents as raters of teaching, the implications for teacher professional learning opportunities, and key areas for future research.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e82d5f17f3b77871672b05c4c6f525972c900ccb",
+   "tldr": null,
+   "influential": 15,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2108639563",
+   "doi": "https://doi.org/10.1002/9781119210856.ch4",
+   "title": "How Framework for Teaching and Tripod 7Cs Evidence Distinguish Key Components of Effective Teaching",
+   "year": 2015,
+   "cited_by": 154,
+   "authors": [
+    "Ronald F. Ferguson",
+    "Charlotte Danielson"
+   ],
+   "venue": "Wiley eBooks",
+   "type": "book-chapter",
+   "abstract": "This chapter distinguishes multiple aspects of teaching that together predict student engagement and learning. Using data from the Measures of Effective Teaching (MET) project, it applies two popular frameworks and associated assessment tools for measuring what teachers actually do in their classrooms. These are the Framework for Teaching (FfT) and 7Cs framework from the Tripod Project survey assessments. The chapter first demonstrates that specific domains and components of the FfT and Tripod 7Cs frameworks are compatible, not only conceptually, but also empirically. It also considers ways that combining and comparing data generated can contribute to quality control by helping to uncover dishonesty or other problems with implementation. The chapter proposes that paying attention to the components of the FfT and Tripod 7Cs frameworks can enrich the quality of reflection, discourse, and support that teachers experience in collaboration with supervisors and peers concerning their teaching.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4ec7c76d00cb004fe769a8c81071004e6773680a",
+   "tldr": null,
+   "influential": 12,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2767094318",
+   "doi": "https://doi.org/10.1080/10627197.2017.1381555",
+   "title": "When Students Grade Their Teachers: A Validity Analysis of the Tripod Student Survey",
+   "year": 2017,
+   "cited_by": 67,
+   "authors": [
+    "Megan R. Kuhfeld"
+   ],
+   "venue": "Educational Assessment",
+   "type": "article",
+   "abstract": "This article develops a validity argument for the use of the Tripod student survey of instructional practices to assess teacher effectiveness in summative teacher evaluations and professional development decisions. This paper expands upon previous research in three ways: (a) it draws from current validity thinking to examine the evidence for separate summative and formative purposes of the Tripod survey, (b) it takes advantage of a large, multiple measure data set collected by the Measures of Effective Teaching Project, and (c) it accounts for both the multilevel nature of school data and contextual classroom features. Preliminary evidence was found for a two-dimensional structure, representing classroom management (Control) and academic support (Support). The Control and Support Tripod scores are fairly reliable and correlated with classroom observation ratings and teacher value-added scores. However, caution is suggested in interpreting these results as an endorsement for use in high-stakes teacher evaluations.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a17be524c610a983980287b7d3ae3407d2868bb3",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2888698557",
+   "doi": "https://doi.org/10.1177/2332858418794492",
+   "title": "Does Teaching Quality Cross Subjects? Exploring Consistency in Elementary Teacher Practice Across Subjects",
+   "year": 2018,
+   "cited_by": 62,
+   "authors": [
+    "Julie Cohen",
+    "Erik A. Ruzek",
+    "Lia E. Sandilos"
+   ],
+   "venue": "AERA Open",
+   "type": "article",
+   "abstract": "Teacher evaluation systems treat instructional quality as generic. Principals often observe elementary teachers in one subject and generalize assessments to all subjects. However, there is little empirical work to justify these decisions. This study provides needed evidence about whether elementary teachers engage in comparable instruction across the school day. We draw on data from the Measures of Effective Teaching (MET) project, including student survey and classroom observational data from more than 500 elementary teachers. Findings indicate that there is moderate within-teacher, cross-subject consistency on the Tripod and Classroom Observation Scoring System (CLASS). Cross-subject correlations are higher on the Tripod scales (r values from 0.55 to 0.73) than the CLASS dimensions and domains (r values from 0.25 to 0.55). These findings suggest that teaching quality is not a uniform construct across subjects, even though current teaching evaluation systems largely treat it as such. Implications for elementary teacher preparation, professional development, and evaluation are discussed.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/192b0f566d6acf9420c8594c700948dfe50252fc",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://journals.sagepub.com/doi/pdf/10.1177/2332858418794492"
+  },
+  {
+   "openalex": "https://openalex.org/W2214686562",
+   "doi": "https://doi.org/10.1002/9781119210856.ch6",
+   "title": "To What Extent Do Student Perceptions of Classroom Quality Predict Teacher Value Added",
+   "year": 2015,
+   "cited_by": 51,
+   "authors": [
+    "Stephen W. Raudenbush",
+    "Marshall Jean"
+   ],
+   "venue": "Wiley eBooks",
+   "type": "book-chapter",
+   "abstract": "Surveys of student perceptions produce multiple measures of classroom quality. This chapter explores which of these measures are most useful in predicting student learning. It introduces the Multilevel Variable Selection Model (MVSM) as standard methods of statistical prediction do not help much and can produce highly misleading results when the predictors of interest are highly correlated. This method is applied to the Tripod survey of student perceptions, which provides seven indicators of classroom effectiveness based on twenty-eight items. Control, challenge and captivate are three indicators that seem to capture nearly all of the information that Tripod provides about student learning. While past research suggests that student perceptions give important information about teacher effectiveness, the analytic approach presented in this chapter suggests that Tripod as a whole explains more of the variance in teacher value added than is suggested using conventional analytic approaches.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5a56531dd7e06137731a47fee1d65c5ea1f6d164",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2933816519",
+   "doi": "https://doi.org/10.1080/02673843.2019.1598449",
+   "title": "Exploring academic teasing: predictors and outcomes of teasing for making mistakes in classrooms",
+   "year": 2019,
+   "cited_by": 15,
+   "authors": [
+    "Lars Dietrich",
+    "Josef Hofman"
+   ],
+   "venue": "International Journal of Adolescence and Youth",
+   "type": "article",
+   "abstract": "People in ideal learning environments recognize the value of making mistakes and welcome them. However, the reality in many classrooms is that students are ridiculed by their peers for making mistakes. This paper explores academic teasing in schools, i.e. making fun of others for making mistakes. Using Tripod student survey data from spring 2017, this paper demonstrates the prevalence of academic teasing in a large, diverse and urban district in the Southern United States. Additionally, using Tripod data from 2012–15, this study tests potential predictors and outcomes of academic teasing. Analyses apply hierarchical linear modeling (HLM). Results indicate that some students of color are significantly more exposed to academic teasing than White students, and that academic teasing is a significant predictor of students’ hiding and holding back academic effort. Furthermore, teachers with better teaching skills have less academic teasing in their classrooms, controlling for student body composition. Implications are discussed.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f4b73a008c7028e86fda1d6e66c5d2c27456bce4",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/02673843.2019.1598449?needAccess=true"
+  },
+  {
+   "openalex": "https://openalex.org/W4403491881",
+   "doi": "https://doi.org/10.1080/10627197.2024.2414966",
+   "title": "Students Can Identify Quality Teachers, but can They Distinguish Between Dimensions of Quality Teaching? a Comparative Analysis of the Structure Behind the Tripod Survey",
+   "year": 2024,
+   "cited_by": 11,
+   "authors": [
+    "Michael Witter",
+    "Luke I. Rowe"
+   ],
+   "venue": "Educational Assessment",
+   "type": "article",
+   "abstract": "Student perception surveys are prominent and pervasive tools for teacher appraisal and feedback across international contexts, buoyed by the strong relationship between higher student ratings of teachers and additional measures of teacher effectiveness. Yet, there is disagreement and conflicting evidence regarding the underlying structure of student perception survey instruments, including whether students distinguish multiple dimensions of teaching or form more general impressions (or unidimensional conceptions) of teaching. This study examined the structure of the Tripod student survey in Australian schools using a competing model analysis of different survey structures and examination of discriminant validity to identify the best model fit. Findings challenge the purported Tripod model structure and raise larger questions regarding elements of teaching that students distinguish via student perception surveys. Implications for the use of and continued research on student perception surveys, including those originating in other countries, are discussed.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6436a2ec94b09cbecce38be87486bbf28eb124e9",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/10627197.2024.2414966?needAccess=true"
+  },
+  {
+   "openalex": "https://openalex.org/W4311650399",
+   "doi": "https://doi.org/10.23865/nse.v42.3636",
+   "title": "Connecting Student Perceptions and Classroom Observations as Measures of Cognitive Activation",
+   "year": 2022,
+   "cited_by": 11,
+   "authors": [
+    "Jóhann Örn Sigurjónsson",
+    "Anna Kristín Sigurðardóttir",
+    "Berglind Gísladóttir",
+    "Jorryt Walthera Petronella Van Bommel"
+   ],
+   "venue": "Nordic Studies in Education",
+   "type": "article",
+   "abstract": "Which dimensions of instruction can be reliably captured using student perception surveys, is subject for debate. The aim of this study is to empirically explore the validity and limitations of two different measures of cognitive activation: systematic classroom observations and student perceptions. 34 video-recorded lessons from ten lower secondary mathematics teachers in Iceland were analysed using an observation system and compared to 217 responses to the Tripod student perception survey. The results indicate that for the cognitive activation dimension, the connection between observer ratings and student perceptions is weak, raising questions about the validity of different measures of instructional quality.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/73cc9d2d4224127585d0aec5f55e2cc3dd90ec7d",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://noredstudies.org/index.php/nse/article/download/3636/8017"
+  },
+  {
+   "openalex": "https://openalex.org/W1874402385",
+   "doi": "https://doi.org/10.1177/003172170408500702",
+   "title": "Schools That Engage Children",
+   "year": 2004,
+   "cited_by": 9,
+   "authors": [
+    "Anne C. Lewis"
+   ],
+   "venue": "Phi Delta Kappan",
+   "type": "article",
+   "abstract": "EVER tried stuffing a week's worth of clothes into an overnight bag? No matter how carefully you roll up the dresses, jeans, sweaters, and whatnot, they get wrinkled and out of shape, and they require a lot of fixing once unpacked. This is the only picture I could think of as I listened to some very good presentations on the importance of restoring to the nation's schools the tradition of educating students for a civic life. The American Youth Policy Forum event -- one of three in a series -- focused on the research justification for integrating community service and civic education with academic goals. The evidence is there; these initiatives do enhance academic learning. But speaking in the august hearing room of the U.S. House of Representatives, most of the researchers felt compelled to use the No Child Left Behind (NCLB) Act as the framework for their findings. They rolled up their message and stuffed it into the NCLB bag, where, in addition to getting wrinkled, it could easily be ignored. To their credit, the panelists and the entire forum attempted to provide more balance to a public school system that is now hell-bent on chasing higher scores on standardized tests. I wish them luck. Looking at the U.S. Department of Education press releases and at most of the media coverage of education, however, I get the clear message that any role the schools might play and any values they might endorse other than those embodied in NCLB are being squeezed out of shape. Indeed, they are totally out of the picture right now. This is more than shortsighted. Certainly, the core goals of NCLB are essential and not in dispute. It's how the law expects schoolpeople to achieve them that makes NCLB its own worst enemy. Take the use of research-based evidence, for example. Studies, reports, and initiatives are coming from all directions to affirm that engagement in learning, environments that value trust, and integrity in relationships between teachers and students and their families work together to make a critical difference in learning. In fact, consistent improvements in teaching and learning essentially depend on factors such as these. The Board on Children, Youth, and Families of the National Research Council recently surveyed the research about student engagement in learning, especially among urban high-schoolers, and found three factors to be equally important contributors to student engagement: high academic standards, skillful instruction, and the supports stude",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c233086e809ca15f751e656724f5ed1f4858541c",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2462304865",
+   "doi": null,
+   "title": "Multilevel Item Factor Analysis and Student Perceptions of Teacher Effectiveness.",
+   "year": 2016,
+   "cited_by": 7,
+   "authors": [
+    "Megan R. Kuhfeld"
+   ],
+   "venue": "eScholarship (California Digital Library)",
+   "type": "dissertation",
+   "abstract": "Measures of teacher effectiveness have become a major research and policy issue due to the increased focus on teacher accountability during the past decade. Growing concerns about the variability in the quality of teaching and traditional approaches to measuring teacher effectiveness led to federal and state policies calling for more rigorous measures of teacher effectiveness (Kane & Cantrell, 2010; Weisberg et al., 2009). One of the increasingly used teacher effectiveness measures is student surveys of instructional practice. These surveys are now being given in grades K-12 for accountability purposes, to provide teachers with feedback to improve their teaching, and to guide professional development (Bill & Melinda Gates Foundation, 2012). Given student surveys are widely used to assess and improve teacher effectiveness, it is important to examine the reliability and validity of these measures. This dissertation focused on the secondary Tripod Survey, which is the most widely used off-the-shelf student survey instrument for use in middle and high schools (Ferguson, 2010). The Tripod survey asks students to provide feedback on teacher practices and student behavior, which are operationalized as the Tripod 7Cs framework of teacher effectiveness. The seven domains are Care, Control, Clarify, Challenge, Captivate, Confer and Consolidate (Ferguson, 2012). According to the survey developer, over 100,000 teachers have received feedback using Tripod surveys (Tripod Project, 2016). Despite this widespread use, astonishingly little has been published regarding the psychometric properties of the instrument, the reliability of subscales, or the predictive validity of the survey (Camburn, 2012). In this dissertation, I describe an innovative methodological approach for exploring the dimensionality and collecting validity evidence to support the use of the Tripod survey as a measure of teacher quality. This approach uses a multilevel extension of full-information item factor analysis models. Item factor analysis (IFA) models are widely used in educational measurement research (Wirth & Edwards, 2007), though these models have traditionally ignored the hierarchical, nested structure of educational systems and treated all individuals as independent. Multilevel IFA models enable the data to be treated in an appropriate manner, instead of reducing our inferences to a single level. However, multilevel IFA models have not yet been widely applied in educational contexts due to",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2942808307",
+   "doi": "https://doi.org/10.15694/mep.2019.000101.1",
+   "title": "The educational environment of a traditional public school of medicine in Brazil with the DREEM questionnaire",
+   "year": 2019,
+   "cited_by": 6,
+   "authors": [
+    "Débora Alves dos Santos Fernandes",
+    "Stella Regina Taquette",
+    "Nádia Cristina Pinheiro Rodrigues"
+   ],
+   "venue": "MedEdPublish",
+   "type": "article",
+   "abstract": "This article was migrated. The article was marked as recommended. Introduction: The educational environment (EE) of medical education is the set of factors of a material and affective nature that permeates the tripod formed by the educational institution, by the teacher and by the student. A healthy environment results in quality learning and, consequently, a professional with a higher level of competence and satisfaction. Objectives: To analyze the educational environment of a medical school public university in Brazil in the view of its students and to investigate the presence of association between the sociodemographic variables of the students and their perceptions about the EE. Methods: A cross-sectional observational study with medical students from four different periods of the course, using the questionnaire DREEM and a sociodemographic questionnaire. Results: 210 students participated. Although DREEM's overall score shows that students have a more positive rather than negative view of EE in general, there was a large discrepancy in results among the groups surveyed, indicating that the more students progress in the medical course, the more negative your view on the educational environment. The perception about the general teaching environment and social relations was negative in the four groups. Female students, white, and those who lived outside Rio de Janeiro before attending in medical school perceived EE more negatively. The perception of EE by students who entered the system of racial or social quotas and those who did not join the quota system was similar. Conclusion: the analysis of the educational environment the students' dissatisfaction with the traditional Flexnerian models. Low-income, self-declared non-white and female students experience more problems and negative situations in the medical school. That teacher-centered teaching is an unfavorable factor in EE and discourages the progressive intellectual and professional autonomy advocated by the current National Curricular Guidelines of the Brazil.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b862f7982aac9188e39466646a96150b9c415780",
+   "tldr": "The analysis of the educational environment the students’ dissatisfaction with the traditional Flexnerian models suggests that low-income, self-declared non-white and female students experience more problems and negative situations in the medical school.",
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.15694/mep.2019.000101.1"
+  },
+  {
+   "openalex": "https://openalex.org/W4410511951",
+   "doi": "https://doi.org/10.5617/adno.11921",
+   "title": "Elevers opplevelse av engelskundervisning i Norge",
+   "year": 2025,
+   "cited_by": 5,
+   "authors": [
+    "Ulrikke Elisabeth Rindal",
+    "Lisbeth M. Brevik",
+    "Mark Christopher White",
+    "Christine Germundson"
+   ],
+   "venue": "Acta Didactica Norden",
+   "type": "article",
+   "abstract": "In a society with reports of increasing mental health challenges and decreasing school motivation, English teachers are tasked with developing the English proficiency of students who simultaneously access an abundance of English-language content in mass and social media. Assuming that students’ reported experiences can give valuable insight into the dynamics of the socially situated language classroom, this study explores students’ experiences of their English instruction. A Tripod survey was administered to three cohorts of lower secondary school students between 2015 and 2022 (N=316), and descriptive statistics were used to explore differences across classrooms, time points, and gender. The results showed that student experiences were, for the most part, in line with teacher instruction that predicts higher student achievement, engagement and motivation. Students reported to experience academic press and personal support from their English teachers to a considerable extent, while boys reported to experience curricular support more than girls. No significant differences were found across time or classrooms or between genders. Rather, considerable within-classroom variation highlights the individual student and the role of the English teacher in the socially situated practice of classroom instruction. A negative development in the reported intelligibility of the teacher’s spoken English from pre- to post-Covid-19 suggests the importance of the personal and academic communication between students and teachers when they are physically present together in the classroom. The study highlights the need to focus on the role of the English teacher in a society with a considerable presence of English.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0d4f0e4d91b5e01fd30b12097febb376db0f2edd",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://journals.uio.no/adnorden/article/download/11921/10309"
+  },
+  {
+   "openalex": "https://openalex.org/W249141977",
+   "doi": null,
+   "title": "Alternative Measures of Teacher Performance. Policy-to-Practice Brief",
+   "year": 2011,
+   "cited_by": 5,
+   "authors": [
+    "Amy Potemski",
+    "Mahua Baral",
+    "Cassandra Meyer"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "report",
+   "abstract": "This Policy-to-Practice Brief introduces five current examples of measures of teacher performance. The goal is to assist regional comprehensive centers and state education agencies in building local capacity to incorporate the use of alternative measures of teacher performance into the overhaul of state evaluation systems--especially in states with looming legislative deadlines. Appended are: (1) Gallup Student Poll; (2) Scoop Notebook: Examining Classroom Artifacts; (3) Surveys of Enacted Curriculum; (4) Teacher Portfolios; and (5) Tripod Surveys: Student, Teacher, and Parent Surveys. (Contains 2 tables and 2 footnotes.) [This paper was written with Lisa S. Johnson and Sabrina W. M. Laine.]",
+   "groups": [
+    "top",
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W1567889588",
+   "doi": null,
+   "title": "The Utility of Teacher and Student Surveys in Principal Evaluations: An Empirical Investigation. REL 2015-047",
+   "year": 2014,
+   "cited_by": 4,
+   "authors": [
+    "Keke Liu",
+    "David A. Stuit",
+    "Jeffrey A. Springer",
+    "Jim Lindsay",
+    "Yinmei Wan"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "report",
+   "abstract": "This study examined whether adding student and teacher survey measures to existing principal evaluation measures increases the overall power of the principal evaluation model to explain variation in student achievement across schools. The study was conducted using data from 2011-12 on 39 elementary and secondary schools within a midsize urban school district in the Midwest. The research team used the results of the district's Tripod student and teacher surveys to construct six school-level measures of school conditions that prior research has shown to associate with effective school leadership. The study finds that adding the full set of six survey measures as a group results in statistically significant increases in variance explained in mathematics and composite value-added outcomes, but not in reading. A stepwise regression procedure identified two measures--instructional leadership and classroom instructional environment--as an optimal subset of the six measures. This evidence indicates that student and teacher survey measures can have utility for principal performance evaluation. The following are appended: (1) Literature Review; (2) Data and Methodology; (3) Supplemental Analysis; (4) Descriptive Statistics and Regression Coefficients for the Principal Evaluation Measures; and (5) Tripod Student Perception Survey.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3084022939",
+   "doi": null,
+   "title": "Student Voices in Teacher Evaluation: A Multilevel, Latent Factor Investigation of Teacher Quality",
+   "year": 2020,
+   "cited_by": 3,
+   "authors": [
+    "Kathleen J. Hoff"
+   ],
+   "venue": "ScholarWorks (Walden University)",
+   "type": "dissertation",
+   "abstract": "Teacher effectiveness is a key driver of student achievement but persistently difficult to measure. Although precollege student surveys are one cost-effective alternative to traditional observation measures, little empirical research has been conducted on their factor structure. The purpose of this study was to investigate the validity of the Tripod Survey, a widely adopted precollege survey, as a measure of teacher effectiveness. The dataset was the Measures of Effective Teaching (Year 1, N = 1,024 Grade 9 classroom sections, 20,500 students; Year 2, N = 488 Grade 9 classroom sections, 8,658 students). The dynamic model of educational effectiveness guided the study. Multilevel confirmatory and exploratory factor methods were used to evaluate the factor structure of the Tripod Survey at the student- and classroom-levels to determine the degree of construct isomorphism. None of the hypothesized Tripod specifications adequately fit the data at the classroom level and only marginally at the student level. Several alternative bifactor specifications also did not meet minimum requirements for model fit at the classroom level. Additionally, the negatively worded Tripod items appeared to be challenging for students to interpret. These findings suggest that the 36 items composing the Tripod instrument do not capture effective teaching as hypothesized by the Tripod authors. A reduced-form of the Tripod, a two-factor model with 11 items, fit the data well, at both levels. Thus, the full Tripod Survey did not capture a shared perception of students about effective teaching and should be used cautiously to differentiate teachers at the classroom level. This study contributes to positive social change by providing educational leaders with more robust information about the validity of teacher evaluation tools, which can lead to improved learning opportunities for students.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2784441550",
+   "doi": null,
+   "title": "Student perceptions on the impact of career and technical education programs: a mixed methods study",
+   "year": 2017,
+   "cited_by": 3,
+   "authors": [
+    "Kimberly Eimers"
+   ],
+   "venue": "ProQuest LLC eBooks",
+   "type": "book-chapter",
+   "abstract": "This mixed-methods study analyzed student perceptions regarding the impact of career and technical education (CTE) programs on student engagement, mind-set, support of teachers, and school climate. The Tripod 7C instrument was utilized to gather quantitative data, while focus groups were utilized for gathering qualitative data. Survey results showed statistically significant differences between CTE and non-CTE subjects in the areas of care, captivate, and clarify. These findings were used to develop the questions and structure for the focus group discussions. The focus groups revealed four student-perception themes: teacher, environment, student engagement, and content. In the settings studied, CTE programs were noted to have significantly higher levels of student engagement, environments that are welcoming and warm, and caring adults.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2748328326",
+   "doi": null,
+   "title": "Improvement in Tripod student survey ratings of secondary school instruction over three years",
+   "year": 2017,
+   "cited_by": 3,
+   "authors": [
+    "R.L. Bradshaw"
+   ],
+   "venue": "OpenBU (Boston University)",
+   "type": "dissertation",
+   "abstract": "This study examined data from Tripod student and teacher surveys administered over three academic years in a midsized urban school district in the United States. Two multifaceted questions guided the research: (1) How do teachers’ student survey ratings tend to behave over time? (2) How, if at all, do trends in student survey ratings relate to certain teacher background characteristics and professional experiences as reported on teacher surveys? Analyses indicated significant improvement in ratings, but only during the district’s first year of student survey implementation. Teachers’ perceptions of principal leadership emerged as the variable most closely tied to increases in ratings over time. Findings varied, however, depending on the dimension of teaching measured. Taken together, the study’s results translate into several specific recommendations for leaders and policymakers interested in instructional improvement and its relationship to student surveys.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W96343338",
+   "doi": null,
+   "title": "Language Awareness Surveys: A Rationale and Three Instruments.",
+   "year": 1995,
+   "cited_by": 3,
+   "authors": [
+    "Joe Belanger"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "report",
+   "abstract": "Noting that language study (one leg of the traditional English tripod of language, literature, and composition) has received mixed attention internationally and is almost forgotten in North America, this paper presents a rationale for researching language awareness and three instruments that can be used in such research. The paper begins with definitions of \"language awareness,\" and then discusses the attention given to language awareness in the United Kingdom and in Canada. The paper then discusses a language awareness study in progress. Contains 19 references. Teacher interview questions, a teacher questionnaire, a student questionnaire, and a student questionnaire with suggested answers are attached.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3186574193",
+   "doi": null,
+   "title": "Formação e atuação em coensino dos egressos de licenciatura em educação especial",
+   "year": 2021,
+   "cited_by": 2,
+   "authors": [
+    "Paula Cristina Stopa"
+   ],
+   "venue": "Repositório Institucional da UFSCar (Universidade Federal de São Carlos)",
+   "type": "dissertation",
+   "abstract": "This study problematizes the initial training of Special Education teachers and the acting model based on co-teaching or collaborative teaching. The theoretical framework adopted in this study is based on the tripod: legal frameworks of the Special Education policy in Brazil; background on the training of specialized teachers for school inclusion; and the concept of Co-teaching or Collaborative Teaching as a Model for Provision of Services provided to PAEE students, as presented in the Special Education literature. The general objective was to analyze and evaluate the Degree courses in Special Education (LEEsp), in the aspect of training for acting in Co-teaching, understanding the training experiences provided and the perspective of professionals who graduated from Degree courses in Special Education. The specific objectives were: i. Analyze training experiences in the curriculum of LEEsp courses; ii. Identify the space of professional performance, in co-teaching, of graduates in LEEsp; iii. To analyze the influence of training bases in Co-teaching on the performance of professionals who graduated from LEEsp courses; and iv. Identify and analyze the training experiences lived and how they contributed to the training of professionals who graduated from LEEsp. The design involved a descriptive research study with a qualitative focus, having as context two LEEsp courses (Federal University of Santa Maria and Federal University of São Carlos) and involved 51 Special Education teachers graduated from LEEsp courses. The study took place in the following stages: 1) Survey with 51 professors who graduated from both courses, with collections via Google Form; 2) Study on formative and acting experiences in Co-teaching, based on semi-structured interviews with 17 participants; 3) Documentary study of the political pedagogical projects of the LEEsp courses. The results involve analysis of the training experiences contained in the LEEsp course curriculum; the spaces of professional performance in co-teaching of graduates in LEEsp; the influence of training bases in Co-teaching on the performance of professionals who graduated from LEEsp courses; and how the training experiences lived contributed to the training of professionals who graduated from LEEsp. It was concluded that the curriculum has provided training for the collaborative work articulated between the Special Educator and the common Educator, demonstrating that the courses have revised the acting models of t",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W1560594212",
+   "doi": null,
+   "title": "Facing up to Realities: Harvard Economist Investigates the Racial Achievement Gap",
+   "year": 2004,
+   "cited_by": 2,
+   "authors": [
+    "Ronald Roach"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "article",
+   "abstract": "As an economist, Dr. Ronald F. Ferguson often applies quantitative analysis to public policy dilemmas, which yields data models and quantitative measures of complex issues. In tackling the racial achievement gap, the Harvard-based social policy expert has added investigation techniques from sociology and psychology to explore what might seem a forbidding topic for an economist. During his career, Ferguson has consulted and has served as a policy adviser on education, employment, youth development and urban development issues. As a father, he understands the challenges of raising African American children and brings that knowledge to his writings on teacher and parental impact on student academic performance. In his investigation of minority student achievement in Shaker Heights, Ohio, Ferguson has conducted considerable survey work learning first-hand from students about their lives and school experiences. The research effort in Ohio, called the Tripod Project, \"is to increase communication and build knowledge among teachers about ways of achieving success in the classroom by attending to all three legs of the instructional tripod--content, pedagogy and relationships--with the aim of helping all students, but especially African Americans and Latinos, to achieve at higher levels,\" according to Ferguson. Ferguson's project recalls investigation efforts also undertaken in Shaker Heights by the late anthropologist Dr. John Ogbu. In contrast to findings by Ogbu that Blacks students are \"disengaged\" from their studies, Ferguson reports that they are just as motivated as Whites, but often lack the study skills necessary to improve upon their learning.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4385455247",
+   "doi": "https://doi.org/10.55905/cuadv15n7-008",
+   "title": "Unconventional food plants in teaching, research and extension activities at the Instituto Federal Baiano Campus Serrinha",
+   "year": 2023,
+   "cited_by": 1,
+   "authors": [
+    "Carla Teresa dos Santos Marques",
+    "Erasto Viana Silva Gama"
+   ],
+   "venue": "Cuadernos de Educación y Desarrollo",
+   "type": "article",
+   "abstract": "This article aims to highlight how Unconventional Food Plants – UFPs have constituted themselves as an interdisciplinary educational-investigative element in the courses offered at the Federal Institute of Education, Science and Technology, Serrinha campus, enabling the rescue, re-signification and construction of knowledge and knowledge based on the tripod of teaching-research-extension. To do so, a survey was carried out in the institutional documents, results of public notices, records of the teaching, research and extension coordinations of the IF Baiano Campus Serrinha, records of the Núcleo de Estudos em Agroecologia do IF Baiano Campus Serrinha – NEA Abelmanto, besides a survey of the productions of the teachers and students registered in the lattes curriculum. In five years, nine teaching, research and extension projects have been developed, addressing NCP as a central and/or auxiliary theme. In two projects, the planned actions were already articulating the teaching-research-extension tripod, three projects framed as extension projects, two as research projects, one as teaching projects and one as research and extension projects. Twenty nine publications and technical productions were surveyed, with the involvement of students, professors from the Serrinha campus and from the external community, resulting from the actions and projects with UFPs. The unconventional food plants have been a formative element and integrator/articulator of the teaching-research-extension tripod at the Federal Institute of Bahia Campus Serrinha and have contributed to the realization of a holistic, integrated, dynamic and contributory PTE with the local development processes.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5149280177e67a33deb1a7c5ba532f1a5de743c1",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://ojs.europubpublications.com/ojs/index.php/ced/article/download/1513/1299"
+  },
+  {
+   "openalex": "https://openalex.org/W4392857867",
+   "doi": "https://doi.org/10.51420/report.2021.6",
+   "title": "Investigating Which Elements of ECS Teaching Motivate Subsequent Computer Science Course Taking",
+   "year": 2021,
+   "cited_by": 1,
+   "authors": [
+    "McGee, Steven",
+    "Randi McGee‐Tekula",
+    "Lucia Dettori",
+    "Ronald I. Greenberg",
+    "John Wachen",
+    "Johnson, Mark"
+   ],
+   "venue": null,
+   "type": "report",
+   "abstract": "A key strategy for broadening computer science participation in a large urban school district has been the enactment of a high school computer science graduation requirement. The Exploring Computer Science (ECS) curriculum and professional development program serves as a core foundation for supporting the enactment of this policy. ECS seeks to foster broadening participation in computer science through activities designed to engage students in computer science inquiry connected to meaningful problems. Prior research has shown that student motivation is an important mediating factor for the impact of ECS on broadening participation in future CS coursework. The current study was undertaken to investigate which ECS teaching practices inuence students' motivation to pursue additional high school computer science coursework. Researchers used the Danielson Framework for Teaching and the Tripod 7C as indicators of ECS teaching practices and expectancy-value-cost as a proxy for the likelihood of students taking additional coursework. Researchers collected and analyzed video observations and student surveys from one ECS lesson from 21 teachers. The results indicate that ECS teaching practices related to equity play a signifcant role in supporting inquiry around important computer science content. Those practices related to inquiry and computer science content were in turn correlated with student measures of motivation to enroll in future CS coursework. The results of this research provide evidence of the central role that equitable teaching practices play in broadening participation in computer science by increasing student motivation to enroll in future CS coursework.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b276dd785b884b4f826c7c5987ff4d31cd9154c8",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://ecommons.luc.edu/context/cs_facpubs/article/1361/viewcontent/Effect_of_CS_teaching_on_student_outcomes.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3033059641",
+   "doi": null,
+   "title": "Evaluation of PBIS Implementation in an Urban School District",
+   "year": 2020,
+   "cited_by": 1,
+   "authors": [
+    "Melissa Friez"
+   ],
+   "venue": "D-Scholarship@Pitt (University of Pittsburgh)",
+   "type": "article",
+   "abstract": "This study examined the use of a Positive Behavioral Intervention System (PBIS) to promote a positive school culture. PBIS focuses on promoting a positive school culture through behavioral interventions specific to the school, and providing feedback to students to reinforce positive behaviors (Contractor & Staats, 2014). The study focuses on the current implementation and evaluation of PBIS in six schools in a large urban district in Pennsylvania. Secondary data analysis was the methodology used to retrospectively construct a theory of action and a logic model. The logic model was then used to evaluate PBIS implementation related to adequate resources and activities, and to determine if expected outputs/outcomes occurred. Then existing data were used to further evaluate the expected outcomes/outputs aligned to the logic model: three-year trend of school suspensions, three-year trend of multidisciplinary referrals, suspension rates and attendance rates; three-year survey results for the survey administered to teachers called the Teaching and Learning Conditions (TLC) Survey and three-year survey results for a survey administered to students called the Tripod Student Perceptions Survey. Based on the findings of this study, there were three implications. The first implication is that developing and using a theory of action and logic model might assist with implementation of PBIS. The second implication is that collection and use of data are important to guide implementation of PBIS. The third implication is that training and coaching is essential to the implementation of PBIS. There are also three recommendations for practice. The first is to put data into practice, the second is how to sustain the effort and the third is to include stakeholders in setting goals and creating policy, sharing information and accomplishments with the community, and making PBIS a major goal of the school system.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2899909776",
+   "doi": null,
+   "title": "Instructional Quality and Middle School Student Engagement, Achievement, Attendance, and Gender",
+   "year": 2018,
+   "cited_by": 1,
+   "authors": [
+    "Pauline Monsegue-Bailey"
+   ],
+   "venue": "ScholarWorks (Walden University)",
+   "type": "dissertation",
+   "abstract": "Gaps in middle school students' outcomes such as engagement, achievement, and attendance have been linked to instruction. In addition, the effect of instructional quality might not be the same for male and female students. The purpose of this quantitative study was to measure the relationship between instructional quality, student engagement, achievement, and attendance, with gender as a moderator in middle school. The ecological systems model and Vygotsky's social development theory formed the theoretical framework for this study, as they help understand how the environment, including instructional support, is likely to correlate with student behavior and motivation toward learning. The CLASS Observation Tool and Tripod survey were used to measure instructional quality and engagement for students (N = 160) in 11 middle school math classes from a large southern state. Achievement and attendance data were gathered from teachers and administrators. Two-way MANOVA was used for the independent grouping variable for the classroom score. Two-way ANOVA was conducted to examine 2 main effects of the independent variables of CLASS and Tripod. Multiple regression was used for gender as the moderating variable. Gender did not moderate the association between instructional quality and the 3 outcome variables. Additional research is needed to improve the understanding of instructional quality and the connection between the 3 outcome variables. Implications for positive social change include informing public policy of study results to improve instruction, engagement, achievement and attendance.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2525899739",
+   "doi": null,
+   "title": "Identifying the Perspectives of Undergraduate Students on Effective Teacher Dispositions",
+   "year": 2016,
+   "cited_by": 1,
+   "authors": [
+    "Liza Zehner"
+   ],
+   "venue": "Digital Commons - George Fox University (George Fox University)",
+   "type": "dissertation",
+   "abstract": "The desire to study the topic of effective teacher dispositions began about 20 years ago and has now led to the completion of this study. It is evident for everyone who either has gone through school or has had children go through school that an effective teacher can have a tremendous influence on how we function in school and even how much we believe in ourselves. Research has shown effective teachers possess certain dispositions. These dispositions reflect their character through values, beliefs, and behaviors. The impact to which these dispositions have on student learning is a topic in need of further research. I desired to gain the perspectives of undergraduate students on effective teacher dispositions using an adaptation of Tripod’s Seven Cs student survey. The purpose of gaining their perspectives was to determine if there were differences between at-risk students and not-at-risk students’ perceptions of effective teacher dispositions. The achievement gap between underrepresented students and their peers is one of the most prevalent aspects in modern education. Data dating back more than four decades shows the consistent discrepancy of student test scores in math and reading between at-risk students and not-at-risk students (National Assessment of Educational Progress, 2016). Determining how students perceive effective teacher dispositions may give insight on how to better prepare educators to teach all students successfully. Albeit, this study did not provide data that showed any difference between the undergraduate participants’ perceptions of effective teachers based on their status of being at-risk or not-at-risk. The Seven Cs student survey did provide data on the consistency of the scale used for the Seven Cs items. Student voice, when collected in its entirety, is a strong predictor of effective teaching and is a resource needing further research.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W7240134971",
+   "doi": null,
+   "title": "Assistance and pandemic: access to social justice during the COVID-19 crisis in Brazil",
+   "year": 2024,
+   "cited_by": 0,
+   "authors": [
+    "Vítor Prestes Olinto"
+   ],
+   "venue": "Repositório Institucional da FURG (Universidade Federal do Rio Grande)",
+   "type": "dissertation",
+   "abstract": "Theme: This dissertation deals with access to social justice through social assistance during the COVID-19 pandemic in Brazil. Problem: Identify and analyze ways of accessing and improving social justice, especially through the assistance pillar, during the pandemic caused by the coronavirus. Hypothesis(s): Guaranteeing the rights that make up social security, precisely those aimed at assistance, can bring countless benefits not only to the society that would be a direct beneficiary, but also to the State itself as a subject with the duty to provide greater social justice. Objectives: The general objective of the research is to understand the pillar of assistance within the tripod of social security and its importance in a pandemic scenario caused by the coronavirus and to analyze its availability and implementation by the State in favor of social justice for the society that finds itself in situation of social vulnerability in a broad sense. The specific objectives will be to understand the process of formation of assistance in Brazil, present the 2020 health crisis and analyze its social protection instruments to, in the end, examine the accessibility and effectiveness of assistance benefits from the point of view of society and the State. Methodology: As for its objective, it will be exploratory research. Regarding the source of data, it will be a bibliographical research, focused on the study of bibliographies, books, scientific articles and legislation. Regarding the data collection procedure, the research is classified as qualitative. From the collection of references arising from the bibliographic and documentary survey, the critical analysis of the work will begin, seeking to understand the problem that motivated the research to arrive at the final reflections. Result: It was possible to verify that the construction of assistance in the country that covers the largest number of people possible is a process still in formation, despite its urgent need. This condition took on greater proportions during the pandemic. The search for social justice, regardless of how it is conceived, must be a priority in a country marked by various forms of social inequality. The arguments presented made it possible to confirm the hypothesis. Contributions: The work developed below intends to contribute academically on the topic for students, teachers, jurists and, mainly, for society as the final beneficiary of social assistance, given the scarcity of works that deal w",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W1529520023",
+   "doi": null,
+   "title": "Using and Validating a Triadic Survey Instrument",
+   "year": 2007,
+   "cited_by": 0,
+   "authors": [
+    "Dianne S. Goldsby",
+    "Donald G. Allen"
+   ],
+   "venue": "Academic exchange quarterly",
+   "type": "article",
+   "abstract": "This project implemented/validated a triadic survey instrument previously used to survey pre-service teacher educator preferences. The instrument, basically a three way slider, was validated using a simple preference study based on a comparison to an identical survey using a radio button selector. The triadic instrument demonstrated a greater sensitivity of expressing preference. Introduction and Conceptual Framework Most research on teacher conceptions about mathematics teaching and learning is interpretive and uses qualitative measures such as interviews and stimulated recall interviews, classroom observations or Likert-scale questionnaires (Thompson 1992). Houston & Williamson (1993) listed areas of concern for pre-service teachers in teacher preparation programs: classroom management, teaching computers, instructional planning, curriculum development, evaluation of student learning, and the selection and use of instructional materials. The original project used on-line surveys to assess education community members' viewpoints of teacher preparation programs using a new type of survey instrument, the triadic slider with two directional degrees of freedom (Goldsby, Allen, & Kelly, 2005.) Although studies have targeted some of these perceptions before (Houston & Williamson 1993; Rodd 1997; Whetstone & Carr-Chellman 2001), the triadic instrument was a new approach to determine this information. In the study, pre-service teachers indicated classroom management, technology skills, use of concrete models in teaching, course management, assessing student understanding and meeting state standards as issues of prime importance. The literature is void of the assessment of pre-service preferences toward various aspects of their teaching mission with respect to the tripod of pedagogy, content knowledge and course management, and other triples of applicable teaching elements. In this work, a solution to measure a teacher's views toward such a triple is offered by way of a three-way slider embedded in an equilateral triangle. The triple of features to be compared is placed at the vertices of the triangle (See appendix). The participants move a dot to the position in the triangle where their preference is the right and proper balance. The triads provide the respondent with the opportunity to indicate comparisons between 3 components in a way Likert scales or one-dimensional movable slider bars cannot. This gives considerably more opportunity for the researcher to faci",
+   "groups": [
+    "top_preservice"
+   ]
+  }
+ ]
+}

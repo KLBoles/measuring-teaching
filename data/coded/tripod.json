@@ -1,0 +1,54 @@
+{
+  "id": "tripod",
+  "name": "Student perception surveys (Tripod 7Cs)",
+  "short": "Tripod",
+  "kind": "measure",
+  "category": "Practical measure / formative tool",
+  "subject": "Content-general",
+  "grades": "Elementary and secondary versions",
+  "developer": "Ronald F. Ferguson (Harvard University), Tripod Project",
+  "summary": "The Tripod survey asks students about their teacher's practices and their classroom experience. It is organized around the 7Cs framework. It grew out of Ferguson's work on achievement gaps, which attended to the three 'legs' of instruction: content, pedagogy and relationships. It was the student survey used in the MET project. Student perception surveys like Tripod give a low-cost view of teaching from the learners' side.",
+  "dimensions": ["Care", "Control", "Clarify", "Challenge", "Captivate", "Confer", "Consolidate"],
+  "format": "Students complete a survey of Likert-type items about their class. The number of items differs by version and analysis: one MET analysis used 28 items, and the secondary version has been described as 36 items. Results are aggregated to the classroom level.",
+  "practice_domains": [
+    "Relational & emotional support",
+    "Classroom environment & management",
+    "Explanation & representation of content",
+    "Task selection & cognitive demand",
+    "Student sense-making & agency"
+  ],
+  "tq_layer": ["Student experience", "Classroom interactions & climate"],
+  "pbte_uses": [
+    "Feedback & coaching",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Little PST evidence found",
+  "preservice_notes": "No harvested study used Tripod with pre-service teachers. In a student-teaching placement, students' responses would partly reflect the mentor teacher's classroom, and short placements give few occasions to survey. A short, locally adapted student survey may be a realistic formative tool for candidates, especially for dimensions that observers capture poorly from one visit.",
+  "evidence_notes": "Analyses of MET data do not support the intended seven-factor structure. They point instead to a general factor plus classroom management (W2548512122), to two dimensions, Control and Support (W2767094318), or to a reduced 11-item two-factor form (W3084022939). Australian data also challenged the 7Cs structure (W4403491881). Scores are fairly reliable and relate to observation ratings and value-added, with Control, Challenge and Captivate carrying most of the predictive information (W2767094318, W2214686562). Agreement between students and observers on cognitive activation was weak in Icelandic mathematics classrooms (W4311650399).",
+  "access": "Varies/unclear",
+  "access_note": "Tripod has been administered commercially to districts; the item set is not openly published in full.",
+  "considerations": [
+    "Students seem to form an overall impression of the teacher plus a separate view of classroom management, so treat the seven subscale scores with caution (W2548512122, W4403491881).",
+    "It is better suited to formative feedback than to high-stakes judgment; its validity analysis advises caution about summative use (W2767094318).",
+    "Students and observers may not agree on cognitive demand, so do not use the survey alone to judge how mathematically challenging a candidate's teaching is (W4311650399).",
+    "Responses were more consistent across subjects than CLASS ratings, which suggests students rate the teacher more than the subject-specific teaching (W2888698557).",
+    "Consider ethics and logistics before surveying students in a placement classroom: consent, anonymity, and whose teaching students are actually rating."
+  ],
+  "key_papers": [
+    {"openalex": "https://openalex.org/W2548512122", "why": "Factor structure of Tripod in MET middle-school math data (bifactor model)"},
+    {"openalex": "https://openalex.org/W2767094318", "why": "Validity argument for summative and formative uses"},
+    {"openalex": "https://openalex.org/W2214686562", "why": "Which Tripod scales predict teacher value-added"},
+    {"openalex": "https://openalex.org/W2108639563", "why": "How FFT and Tripod 7Cs evidence fit together (Ferguson and Danielson)"},
+    {"openalex": "https://openalex.org/W4403491881", "why": "Structure of Tripod in Australian schools"},
+    {"openalex": "https://openalex.org/W4311650399", "why": "Student perceptions vs. observations of cognitive activation in mathematics"},
+    {"openalex": "https://openalex.org/W2888698557", "why": "Cross-subject consistency of Tripod and CLASS in elementary classrooms"},
+    {"openalex": "https://openalex.org/W2462304865", "why": "Dissertation describing the 7Cs and multilevel item factor analysis"}
+  ],
+  "pst_papers": [],
+  "related": ["met", "fft", "class", "basicdims"],
+  "verify": [
+    "Current owner and access terms for the Tripod survey.",
+    "Grade range of elementary and secondary versions and current item counts.",
+    "Many harvest hits for 'Tripod' were unrelated (medical education, Brazilian policy, food plants); only papers on the student survey were used."
+  ]
+}

@@ -1,0 +1,974 @@
+{
+ "id": "rtop",
+ "name": "Reformed Teaching Observation Protocol (RTOP)",
+ "query": "\"Reformed Teaching Observation Protocol\"",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 159,
+  "preservice": 22,
+  "preservice_math": 8
+ },
+ "by_year": {
+  "2018": 14,
+  "2020": 13,
+  "2010": 12,
+  "2017": 12,
+  "2015": 10,
+  "2011": 9,
+  "2022": 9,
+  "2012": 8,
+  "2013": 8,
+  "2019": 7,
+  "2025": 7,
+  "2014": 6,
+  "2016": 6,
+  "2023": 6,
+  "2002": 5,
+  "2009": 4,
+  "2021": 4,
+  "2024": 4,
+  "2026": 4,
+  "2001": 3,
+  "2007": 3,
+  "2000": 2,
+  "2006": 2,
+  "2003": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W1990731512",
+   "doi": "https://doi.org/10.1111/j.1949-8594.2002.tb17883.x",
+   "title": "Measuring Reform Practices in Science and Mathematics Classrooms: The Reformed Teaching Observation Protocol",
+   "year": 2002,
+   "cited_by": 758,
+   "authors": [
+    "Daiyo Sawada",
+    "Michael D. Piburn",
+    "Eugene Judson",
+    "Jeff Turley",
+    "Kathleen Ann Falconer",
+    "Russell Benford",
+    "Irene Bloom"
+   ],
+   "venue": "School Science and Mathematics",
+   "type": "article",
+   "abstract": "The National Science Foundation has funded 22 Collaboratives for Excellence in Teacher Preparation. Despite the remarkable allocation of resources to this effort, it has proven exceptionally difficult to demonstrate the effectiveness of collaborative reform. In large part, this has resulted because of the difficulty of defining and measuring reform. The Reformed Teaching Observation Protocol (RTOP) was designed by the Evaluation Facilitation Group of the Arizona Collaborative for Excellence in the Preparation of Teachers (ACEPT). It is a 25‐item classroom observation protocol that is (a) standards based, (b) inquiry oriented, and (c) student centered. This instrument has provided the definition for reform and the basis for evaluation of the ACEPT collaborative. The data upon which this report is based were collected over a period of more than 2 years from 153 public school, college, and university mathematics and science classrooms. A trained team of observers consisting of two faculty members and seven graduate students was able to achieve exceptionally high levels of interrater reliability. Internal consistency, as estimated by Cronbach's alpha, was also remarkably high. Correlation coefficients ranging from 0.88 to 0.97 between RTOP scores for classrooms, and mean normalized gain scores for students in those classrooms on achievement measures demonstrate that reform, as defined by ACEPT and measured by the RTOP, has been effective.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6d7c85278b2d11962e2d6ab66e97213b944f1e4d",
+   "tldr": null,
+   "influential": 75,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2006462526",
+   "doi": "https://doi.org/10.1002/sce.20390",
+   "title": "Is inquiry possible in light of accountability?: A quantitative comparison of the relative effectiveness of guided inquiry and verification laboratory instruction",
+   "year": 2010,
+   "cited_by": 667,
+   "authors": [
+    "Margaret R. Blanchard",
+    "Sherry A. Southerland",
+    "Jason W. Osborne",
+    "Victor D. Sampson",
+    "Leonard A. Annetta",
+    "Ellen M. Granger"
+   ],
+   "venue": "Science Education",
+   "type": "article",
+   "abstract": "In this quantitative study, we compare the efficacy of Level 2, guided inquiry–based instruction to more traditional, verification laboratory instruction in supporting student performance on a standardized measure of knowledge of content, procedure, and nature of science. Our sample included 1,700 students placed in the classrooms of 12 middle school and 12 high school science teachers. The instruction for both groups included a week long, laboratory‐based, forensics unit. Students were given pre‐, post‐, and delayed posttests, the results of which were analyzed through a Hierarchical Linear Model (HLM) using students' scores, teacher, level of school, Reformed Teaching Observation Protocol (RTOP) scores, and school socioeconomic status. Overall, compared to students in traditional sections, students who participated in an inquiry‐based laboratory unit showed significantly higher posttest scores; had the higher scores, more growth, and long‐term retention at both the high school and middle school levels, if their teacher had stronger implementation of inquiry methods (as measured by RTOP scores); and tended to have better outcomes than those who learned through traditional methods, regardless of level of poverty in the school. Our findings suggest that Level 2 inquiry can be an effective teaching approach to support student learning as measured through standardized assessments. © 2010 Wiley Periodicals, Inc. Sci Ed 94:577–616, 2010",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c7c0a82859bb67c2b734c711c2120bd4d560a5f0",
+   "tldr": null,
+   "influential": 45,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2124837052",
+   "doi": "https://doi.org/10.1002/tea.20404",
+   "title": "The impact of science content and professional learning communities on science teaching efficacy and standards‐based instruction",
+   "year": 2010,
+   "cited_by": 254,
+   "authors": [
+    "Aruna Lakshmanan",
+    "Barbara P. Heath",
+    "Aaron Perlmutter",
+    "Michael Elder"
+   ],
+   "venue": "Journal of Research in Science Teaching",
+   "type": "article",
+   "abstract": "This study examines the impact of standards‐based professional development on teacher efficacy and instructional practice of elementary and middle school science teachers. Professional development activities were conducted over a period of 3 years and included content courses as well as teacher involvement in professional learning communities. Teacher efficacy was assessed at five time points using the Science Teacher Efficacy Beliefs Instrument (STEBI), and instructional practice was evaluated at four time points with classroom observations using the Reformed Teaching Observation Protocol (RTOP). Results indicate that there was significant growth in teacher self‐efficacy but not in outcome expectancy. There was also significant growth in the extent to which teachers implemented inquiry‐based instruction in the classroom. Additionally, a positive correlation was observed between changes in self‐efficacy and changes in the use of inquiry‐based instructional practice. These results are discussed in terms of a model of teacher learning wherein changes in teacher beliefs and changes in classroom practice mutually influence each other, and also in terms of the impact of collaboration on teacher efficacy and practice. © 2010 Wiley Periodicals, Inc., Inc. J Res Sci Teach 48: 534–551, 2011",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/36e8c05781e67937ba2811dfac7861ac313e5e0c",
+   "tldr": null,
+   "influential": 17,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1575656879",
+   "doi": null,
+   "title": "Reformed Teaching Observation Protocol (RTOP) Reference Manual. Technical Report.",
+   "year": 2000,
+   "cited_by": 211,
+   "authors": [
+    "Michael D. Piburn",
+    "Daiyo Sawada"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "other",
+   "abstract": "The Reformed Teaching Observation Protocol (RTOP) was created by the Evaluation Group of the Arizona Collaborative for Excellence in the Preparation of Teachers (ACEPT) as an observational instrument designed to measure \"reformed\" teaching. This document is a guide to its use. The theoretical concepts that guided the development of the instrument are presented, as are reliability and validity information. In addition, the results of an exploratory factor analysis of the RTOP are presented. The RTOP, developed in 1998 and 1999, was used on all courses in the Fall 1999 evaluation of the ACEPT program. Results show that the RTOP is highly worthwhile in the study of mathematics and science classrooms in middle and high schools, colleges, and universities. With appropriate training, it is possible to achieve very high interrater reliability with the instrument. RTOP scores predict student learning in mathematics and science classrooms at all levels. Analysis of the RTOP suggests that it is largely a uni-factorial instrument that taps a single construct of inquiry. A finer-scale analysis lends new meaning to the phrases \"pedagogical content knowledge: and \"community of learners.\" The instrument seems to be able to measure what it purports to measure, reformed teaching. An appendix contains the RTOP. (Contains 17 references.)",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2588811889",
+   "doi": "https://doi.org/10.1126/sciadv.1600193",
+   "title": "Improving undergraduate STEM education: The efficacy of discipline-based professional development",
+   "year": 2017,
+   "cited_by": 176,
+   "authors": [
+    "Cathryn A. Manduca",
+    "Ellen Iverson",
+    "Michael G. Luxenberg",
+    "R. Heather Macdonald",
+    "DAVID A. McCONNELL",
+    "David William Mogk",
+    "Barbara Jarvis Tewksbury"
+   ],
+   "venue": "Science Advances",
+   "type": "article",
+   "abstract": "We sought to determine whether instructional practices used by undergraduate faculty in the geosciences have shifted from traditional teacher-centered lecture toward student-engaged teaching practices and to evaluate whether the national professional development program On the Cutting Edge (hereinafter Cutting Edge) has been a contributing factor in this change. We surveyed geoscience faculty across the United States in 2004, 2009, and 2012 and asked about teaching practices as well as levels of engagement in education research, scientific research, and professional development related to teaching. We tested these self-reported survey results with direct observations of teaching using the Reformed Teaching Observation Protocol, and we conducted interviews to understand what aspects of Cutting Edge have supported change. Survey data show that teaching strategies involving active learning have become more common, that these practices are concentrated in faculty who invest in learning about teaching, and that faculty investment in learning about teaching has increased. Regression analysis shows that, after controlling for other key influences, faculty who have participated in Cutting Edge programs and who regularly use resources on the Cutting Edge website are statistically more likely to use active learning teaching strategies. Cutting Edge participants also report that learning about teaching, the availability of teaching resources, and interactions with peers have supported changes in their teaching practice. Our data suggest that even one-time participation in a workshop with peers can lead to improved teaching by supporting a combination of affective and cognitive learning outcomes.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2208011556",
+   "doi": "https://doi.org/10.1187/cbe.14-10-0168",
+   "title": "The Best of Both Worlds: Building on the COPUS and RTOP Observation Protocols to Easily and Reliably Measure Various Levels of Reformed Instructional Practice",
+   "year": 2015,
+   "cited_by": 157,
+   "authors": [
+    "Travis J. Lund",
+    "Matthew Pilarz",
+    "Jonathan B. Velasco",
+    "Devasmita Chakraverty",
+    "Kaitlyn Rosploch",
+    "Molly A. Undersander",
+    "Marilyne Stains"
+   ],
+   "venue": "CBE—Life Sciences Education",
+   "type": "article",
+   "abstract": "Researchers, university administrators, and faculty members are increasingly interested in measuring and describing instructional practices provided in science, technology, engineering, and mathematics (STEM) courses at the college level. Specifically, there is keen interest in comparing instructional practices between courses, monitoring changes over time, and mapping observed practices to research-based teaching. While increasingly common observation protocols (Reformed Teaching Observation Protocol [RTOP] and Classroom Observation Protocol in Undergraduate STEM [COPUS]) at the postsecondary level help achieve some of these goals, they also suffer from weaknesses that limit their applicability. In this study, we leverage the strengths of these protocols to provide an easy method that enables the reliable and valid characterization of instructional practices. This method was developed empirically via a cluster analysis using observations of 269 individual class periods, corresponding to 73 different faculty members, 28 different research-intensive institutions, and various STEM disciplines. Ten clusters, called COPUS profiles, emerged from this analysis; they represent the most common types of instructional practices enacted in the classrooms observed for this study. RTOP scores were used to validate the alignment of the 10 COPUS profiles with reformed teaching. Herein, we present a detailed description of the cluster analysis method, the COPUS profiles, and the distribution of the COPUS profiles across various STEM courses at research-intensive universities.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/05a99a97c7710ea3061253e286203a1fbe98a03d",
+   "tldr": "A cluster analysis using observational data from 269 class periods and including 73 science, technology, engineering, and mathematics (STEM) faculty from 28 research universities to produce 10 clusters of instructional styles across a range of Reformed Teaching Observation Protocol scores.",
+   "influential": 23,
+   "oa_pdf": "https://doi.org/10.1187/cbe.14-10-0168"
+  },
+  {
+   "openalex": "https://openalex.org/W2089709454",
+   "doi": "https://doi.org/10.1119/1.1526620",
+   "title": "Reforming Physics Instruction Via RTOP",
+   "year": 2002,
+   "cited_by": 146,
+   "authors": [
+    "Dan MacIsaac",
+    "Kathleen Ann Falconer"
+   ],
+   "venue": "The Physics Teacher",
+   "type": "article",
+   "abstract": "We report how physics teachers can use recent science education research developments to refine their own teaching and improve their students' conceptual achievement gains. The development of the Reformed Teaching Observation Protocol (RTOP) has produced a valuable tool for reflecting upon and improving physics teaching. Instructor RTOP scores have been found to strongly correlate with student conceptual gains in introductory science and physics courses. We discuss the underpinnings of reformed teaching and RTOP, how to use it to constructively evaluate and critique physics teaching and to guide personal teaching improvement.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e20e34b8fff55d27382f7addeca00e43cf278a82",
+   "tldr": null,
+   "influential": 10,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2023435336",
+   "doi": "https://doi.org/10.1007/s10763-010-9250-3",
+   "title": "IMPLEMENTATION OF THE SCIENCE WRITING HEURISTIC (SWH) APPROACH IN 8TH GRADE SCIENCE CLASSROOMS",
+   "year": 2010,
+   "cited_by": 116,
+   "authors": [
+    "Jeonghee Nam",
+    "Aeran Choi",
+    "Brian M. Hand"
+   ],
+   "venue": "International Journal of Science and Mathematics Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ac7ba2de660865224030d83e6fec5b2a1b709a76",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2020163417",
+   "doi": "https://doi.org/10.1007/s10212-013-0174-5",
+   "title": "Preservice teachers’ teacher efficacy beliefs and constructivist-based teaching practice",
+   "year": 2013,
+   "cited_by": 102,
+   "authors": [
+    "Tuğba Temiz",
+    "Mustafa Sami Topçu"
+   ],
+   "venue": "European Journal of Psychology of Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/faf1b403bb878fa21fe138860831b6d3df295d60",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2130973010",
+   "doi": "https://doi.org/10.1007/s10972-010-9224-x",
+   "title": "Chemistry Teachers’ Emerging Expertise in Inquiry Teaching: The Effect of a Professional Development Model on Beliefs and Practice",
+   "year": 2011,
+   "cited_by": 97,
+   "authors": [
+    "Gregory T. Rushton",
+    "Christine R. Lotter",
+    "Jonathan Singer"
+   ],
+   "venue": "Journal of Science Teacher Education",
+   "type": "article",
+   "abstract": "This study investigates the beliefs and practices of seven high school chemistry teachers as a result of their participation in a year-long inquiry professional development (PD) project. An analysis of oral interviews, written reflections, and in-class observations were used to determine the extent to which the PD affected the teachers’ beliefs and practice. The data indicated that the teachers developed more complete conceptions of classroom inquiry, valued a “phenomena first” approach to scientific investigations, and viewed inquiry approaches as helpful for facilitating improved student thinking. Analysis of classroom observations with the Reformed Teaching Observation Protocol indicated that features of the PD were observed in the teachers’ practice during the academic year follow-up. Implications for effective science teacher professional development models are discussed.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/54f311cf4c3e48bad20471c75f649cf38268ba89",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1485129874",
+   "doi": null,
+   "title": "Reformed Teaching Observation Protocol (RTOP):Reference Manual",
+   "year": 2002,
+   "cited_by": 89,
+   "authors": [
+    "Michael D. Piburn"
+   ],
+   "venue": null,
+   "type": "article",
+   "abstract": "The EFG consists of Daiyo Sawada (External Evaluator), Michael Piburn (Internal Evaluator), Bryce Bartley and Russell Benford (Biology), Apple Bloom and Matt Isom (Mathematics), Kathleen Falconer (Physics), Eugene Judson (Beginning Teacher Evaluation) and Jeff Turley (Field Experiences). The hard work and intellectual contributions of all of these people are herein acknowledged. Without their efforts, this work could not have been conducted.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2011409375",
+   "doi": "https://doi.org/10.1007/s11165-012-9322-1",
+   "title": "Enhancing the Student Experiment Experience: Visible Scientific Inquiry Through a Virtual Chemistry Laboratory",
+   "year": 2012,
+   "cited_by": 86,
+   "authors": [
+    "Dermot Francis Donnelly-Hermosillo",
+    "John O’Reilly",
+    "Oliver McGarr"
+   ],
+   "venue": "Research in Science Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/41e02a8ea9d71319b93b4ba7d33bd2d55958b15a",
+   "tldr": "This study presents case studies of four science teachers using a virtual chemistry laboratory (VCL) with their students in an explicitly guided inquiry manner and suggests key aspects of practical work that hinder teachers in adequately supporting inquiry and highlights where a VCL can overcome many of these difficulties.",
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2607660462",
+   "doi": "https://doi.org/10.25267/rev_eureka_ensen_divulg_cienc.2017.v14.i2.11",
+   "title": "Dificultades de maestros en formación inicial para diseñar unidades didácticas usando la metodología de indagación",
+   "year": 2017,
+   "cited_by": 68,
+   "authors": [
+    "Radu Bogdan Toma",
+    "Ileana M. Greca",
+    "Jesús Ángel Meneses Villagrá"
+   ],
+   "venue": "Revista eureka sobre enseñanza y divulgación de las ciencias",
+   "type": "article",
+   "abstract": "El propósito de este estudio fue identificar las dificultades que presentan maestros en formación para elaborar programaciones didácticas de ciencias naturales para educación primaria utilizando una metodología de indagación. Se analizan 157 unidades didácticas, primero clasificándolas atendiendo al grado de indagación que proponen. En aquellas con tipología más indagatoria, se identifican los componentes principales del proceso indagatorio que contienen, siguiendo una rúbrica elaborada a partir del protocolo 'Reformed Teaching Observation Protocol' (RTOP). Los resultados muestran que solamente un tercio de las unidades didácticas permitirían desarrollar una indagación, y parecen indicar que muchos estudiantes tienden a concebir la indagación como un quehacer práctico en el laboratorio, descontextualizado en la mayoría de las ocasiones, existiendo una dicotomía entre lo que recoge el marco teórico y la praxis que plantean los futuros docentes. Palabras clave: Metodología de indagación, formación inicial de maestros, ciencias en primaria, unidades didácticas. Elementary pre-service teachers' difficulties for designing science-teaching units by inquiryThe purpose of this study was to identify the difficulties that pre-service teachers show to develop science teaching units for primary education, using a methodology of inquiry.157 didactic units were analysed, first classifying them according to the degree of investigation proposed. In those showing more inquisitive traits, the main components of the investigative process, according to a rubric developed from the Reformed Teaching Observation Protocol (RTOP) Protocol were identified. The results obtained established that only a third of the didactic units prepared by the pre-service teachers would be useful for developing an inquiry, and they seem to indicate that many students tend to conceived inquiry only as practical work in the laboratory, decontextualized in the majority of occasions.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/40a4b6b1317c049a5fc0a23c591e342b81e9585f",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://doi.org/10.25267/rev_eureka_ensen_divulg_cienc.2017.v14.i2.11"
+  },
+  {
+   "openalex": "https://openalex.org/W2466965345",
+   "doi": "https://doi.org/10.1186/s40594-016-0044-1",
+   "title": "Situated instructional coaching: a case study of faculty professional development",
+   "year": 2016,
+   "cited_by": 67,
+   "authors": [
+    "Charles Doug Czajka",
+    "DAVID A. McCONNELL"
+   ],
+   "venue": "International Journal of STEM Education",
+   "type": "article",
+   "abstract": "Barriers to reforming traditional lecture-based undergraduate STEM classes are numerous and include time constraints, lack of training, and instructor’s beliefs about teaching and learning. This case study documents the use of a situated instructional coaching process as a method of faculty professional development. In this model, a geoscience education graduate student (the coach) assisted a faculty member in reforming and teaching an introductory geoscience course on dinosaurs using evidence-based teaching strategies. The revision process occurred in three phases to progressively transfer responsibility for lesson design from the coach to the instructor over the length of the course. Data on instructional practices were collected using the Reformed Teaching Observation Protocol (RTOP), and belief changes experienced by the instructor were captured using the Teacher Beliefs Interview (TBI) and Beliefs about Reformed Science Teaching and Learning (BARSTL) survey. RTOP data confirm that the instructor was successful in teaching the lessons as designed and also gained skills in designing reformed lessons. TBI and BARSTL were indicative of a shift in the instructor's beliefs toward a more student-centered perspective. Data collected on instructional practice and teaching beliefs indicate that this model served as an effective method of professional development for the instructor.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/77855f1166747097a267918a39597ce091d22245",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://stemeducationjournal.springeropen.com/counter/pdf/10.1186/s40594-016-0044-1"
+  },
+  {
+   "openalex": "https://openalex.org/W3094630033",
+   "doi": "https://doi.org/10.1002/rev3.3235",
+   "title": "A systematic review of observation protocols used in postsecondary STEM classrooms",
+   "year": 2020,
+   "cited_by": 62,
+   "authors": [
+    "Saira Anwar",
+    "Muhsin Menekşe"
+   ],
+   "venue": "Review of Education",
+   "type": "review",
+   "abstract": "Prior research studies have extensively used different classroom observation protocols to identify the characteristics of the lecture and instructional methods used by course instructors, to observe student and instructor behaviours, to evaluate the fidelity of certain implementations, and to understand classroom dynamics. This systematic review provides a synthesis and comparison of the features and dimensions of commonly used observation protocols in postsecondary (undergraduate or college) classrooms. This study identifies eight observation protocols, which are: Reformed Teaching Observation Protocol, Oregon Teacher Observation Protocol, VaNTH Observation System, Cooperative Learning Observation Protocol, Teaching Dimension Observation Protocol, Classroom Observation Protocol for the Undergraduate STEM, Classroom Interactive Engagement Observation Protocol, and Student Resistance and Instructional Practices. Based on 35 articles included in the full review, we present an overview description of each protocol. Further, we describe the strength and limitations of these protocols using deductive thematic and content analysis. Also, we evaluate these protocols by using the assessment triangle approach. The study advances the existing literature by providing usability details and suggestions to use each protocol. This review study also enhances the literature in science, technology, engineering and mathematics (STEM) education as the first study that evaluates all these observation protocols and provides a reference point for future researchers.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2025093751",
+   "doi": "https://doi.org/10.1007/s10972-011-9229-0",
+   "title": "Exploring a Model of Situated Professional Development: Impact on Classroom Practice",
+   "year": 2011,
+   "cited_by": 61,
+   "authors": [
+    "Jonathan Singer",
+    "Christine R. Lotter",
+    "Robert J. Feller",
+    "Harry Gates"
+   ],
+   "venue": "Journal of Science Teacher Education",
+   "type": "article",
+   "abstract": "A hallmark of current science education reform involves teaching through inquiry. However, the widespread use of inquiry-based instruction in many classrooms has not occurred (Roehrig and Luft in Int J Sci Educ 26:3–24, 2004 RoehrigGHLuftJAConstraints experienced by beginning secondary science teachers in implementing scientific inquiry lessonsInternational Journal of Science Education20042632410.1080/0950069022000070261[Taylor & Francis Online], [Web of Science ®] , [Google Scholar]; Schneider et al. in J Res Sci Teach 42:283–312, 2005 SchneiderRMKrajcikJSBlumenfeldPEnacting reform-based science materials: The range of teacher enactments in reform classroomsJournal of Research in Science Teaching20054228331210.1002/tea.20055[Crossref], [Web of Science ®] , [Google Scholar]). The purpose of this study was to investigate the impact of a professional development program on middle school science teachers’ ability to enact inquiry-based pedagogical practices. Data were generated through evaluation of teacher practice using the Reformed Teaching Observation Protocol (RTOP) (Sawada et al. in School Sci Math 102:245–253, 2002 SawadaDPiburnMJudsonETurleyJFalconerKRussellBBloomIMeasuring reform practices in science and mathematics classrooms: The reformed teaching observation protocolSchool Science and Mathematics200210224525310.1111/j.1949-8594.2002.tb17883.x[Crossref] , [Google Scholar]) at three distinct junctures, before, during, and after the professional development treatment. Analysis of teacher-participant post-institute reflections was then utilized to determine the perceived role of the various institute components. Statistical significant changes in RTOP scores indicated that the teachers were able to successfully transfer the enactment of the inquiry-based practices into their classrooms. The subsequent discussion provides connection between these pedagogical changes with use of professional development strategies that provide a situated learning environment.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8ee4b1f92335638162451ba571ba4bc1aae5b683",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2167806902",
+   "doi": null,
+   "title": "Factors Affecting Student Academic Success in Gateway Courses at Northern Arizona University",
+   "year": 2006,
+   "cited_by": 61,
+   "authors": [
+    "Russell Benford",
+    "Julie Gess‐Newsome"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "report",
+   "abstract": "Students in gateway business, math, and science courses at Northern Arizona University receive non-passing grades (grades of D, F, and W) at high rates. To identify possible trends in demographic groups that receive DFWs and to investigate why students receive DFWs in these courses, a student survey was administered to 719 students in 7 gateway courses, and institutional data were collected on 23,255 students enrolled in 15 gateway courses. Student achievement and socioeconomic data on high schools from which gateway students originated were also collected. Student and high school data were analyzed to elucidate differences between ABC and DFW students, and to determine if differences in DFW rates existed between genders and among ethnicities. To determine if instructional style of gateway courses affected DFW rates or patterns in the demographics of DFW distribution, an instrument was used to characterize instructional styles used in the 15 gateway courses. Resulting data were analyzed for trends in DFW rates, gender, and ethnicity. Data suggest that possible causes of DFWs are inadequate student recruitment standards, student academic under-preparedness, lack of student and faculty ethnic and cultural diversity and interaction, and ineffective and inequitable instructional techniques. Possible interventions are discussed. Appended are: (1) High Schools of Origin; (2) Survey on Factors Contributing to Student Success; and (3) Reformed Teaching Observation Protocol. (Contains 33 graphs and 9 tables.)",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2972489817",
+   "doi": "https://doi.org/10.29333/ejmste/109236",
+   "title": "Teaching Style Differences between Male and Female Science Teachers in Qatari Schools: Possible Impact on Student Achievement",
+   "year": 2019,
+   "cited_by": 60,
+   "authors": [
+    "Ziad F. M. Said",
+    "Ahmad A. El-Emadi",
+    "Heather Friesen"
+   ],
+   "venue": "Eurasia Journal of Mathematics, Science and Technology Education",
+   "type": "article",
+   "abstract": "In Qatar’s gender-segregated public schools, female students outperform male students in international science tests such as PISA and TIMMS. In contrast to the international trend for top performing countries, however, female students report lower levels of interest in science-based careers than males. One possible factor that may contribute to this discrepancy is the difference in teaching styles between female teachers and their male counterparts. In this paper we focus on results obtained from 105 classroom observations (39 males and 66 females) selected from 50 different public schools as part of two independent research projects to study the motivation factors and attitudes toward and interest in science among Qatari students. In addition, 40 semi-structured interviews of students, teachers and administrators were conducted. The observations were guided using an adopted Reformed Teaching Observation Protocol (RTOP) evaluation rubric consisting of 13 teaching traits which provides a standardized mean for detecting the degree to which science classroom instruction is reformed through a focus on Lesson Design, Content, Pedagogic Knowledge and classroom culture. Female teachers provided better delivery during theory classes, whereas male teachers demonstrated better performance in laboratory-based classes.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c7a78fac0a1172aa9e6abcff1b2913c58d92ad8c",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.ejmste.com/download/teaching-style-differences-between-male-and-female-science-teachers-in-qatari-schools-possible-7753.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W1663224857",
+   "doi": null,
+   "title": "Characterizing Teaching in Introductory Geology Courses: Measuring Classroom Practices",
+   "year": 2013,
+   "cited_by": 58,
+   "authors": [
+    "David A. Budd",
+    "Katrien J. van der Hoeven Kraft",
+    "DAVID A. McCONNELL",
+    "T. Vislova"
+   ],
+   "venue": "Journal of Geoscience Education",
+   "type": "article",
+   "abstract": "Most research about reformed teaching practices in the college science classroom is based on instructor self-report. This research describes what is happening in some introductory geology courses at multiple institutions across the country using external observers. These observations are quantified using the Reformed Teaching Observation Protocol (RTOP). A scoring rubric created to support consistent application of the 25 items on the RTOP yields very high inter-rater agreement over multiple observations throughout a 3 y period. Using the adapted RTOP instrument, 66 separate observations of introductory physical geology classrooms at 11 different institutions (four associate's colleges, three baccalaureate colleges, a master's university, and three research universities) were collected, and those observations indicate three categories of instruction: (1) teacher-centered, traditional lecture-dominated classrooms (RTOP < 30) with little student talk and minimal student activity beyond listening and note taking; (2) transitional classrooms with some activities involving brief student discussions centered around right/wrong answers; and (3) student-centered classrooms (RTOP = 50) with considerable time devoted to active learning and student communications to promote conceptual understanding. The progression from teacher-centered to transitional and then to student-centered categories is incremental across all subscales of the RTOP instrument except for propositional knowledge (character of the lesson's content and instructor's command of the material), which only increases between teacher-centered and transitional categories. This means there is no single path to an active learning, student-centered introductory geology classroom. Such learning environments are achieved with a holistic approach to all aspects of constructivist teaching as measured by RTOP. If the instructor incorporates small changes in multiple aspects of their teaching from disseminator of knowledge to supporter of student learning, then the transition to a student-centered classroom becomes an approachable process. Faculty can also use the RTOP and rubric to guide course planning, promote self-reflection of their teaching, and assist in the peer evaluation of other's teaching.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2008637626",
+   "doi": "https://doi.org/10.1007/s11092-011-9135-1",
+   "title": "Peer observations among faculty in a college of education: investigating the summative and formative uses of the Reformed Teaching Observation Protocol (RTOP)",
+   "year": 2011,
+   "cited_by": 58,
+   "authors": [
+    "Audrey Amrein‐Beardsley",
+    "Sharon E. Osborn Popp"
+   ],
+   "venue": "Educational Assessment, Evaluation and Accountability",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/578fb10e377da4d9db689ef19c8418438075e9d0",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3042373501",
+   "doi": "https://doi.org/10.29333/ejmste/8395",
+   "title": "Implementation of the Competence-Based Learning in Rwandan Physics Classrooms: First Assessment Based on the Reformed Teaching Observation Protocol",
+   "year": 2020,
+   "cited_by": 57,
+   "authors": [
+    "Kizito Ndihokubwayo",
+    "Jean Uwamahoro",
+    "Irenée Ndayambaje"
+   ],
+   "venue": "Eurasia Journal of Mathematics, Science and Technology Education",
+   "type": "article",
+   "abstract": "Regular class observations are one of the means to monitor factors and dynamics that influence quality learning. From 2016, the Rwanda education system introduced a new curriculum known as Competence-Based Curriculum (CBC), which ensures fosters more the learner-centered approach. This study was carried out to assess CBC input after four years of implementation. For this assessment, the reformed teaching observation protocol (RTOP) was used to observe 42 classes from 17 classrooms taught by nine teachers from the eastern province and Kigali city in Rwanda. Outcomes of our analysis indicated that after four years of CBC implementation, learners’ active participation has improved. The overall aggregate scores of observed lessons were 2.16 out of 4 ratings (54%) across all the 25 RTOP statements. Grouping the RTOP statements into six factors, learner-centered physics class is practiced at a 61% level while the overall reformed physics class is at a level of 53%. The results of this study led us to formulate some recommendations that would more improve physics students’ active learning.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/603bbe684fd151d1f9213c4a0cfc25640e145b37",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://www.ejmste.com/download/implementation-of-the-competence-based-learning-in-rwandan-physics-classrooms-first-assessment-based-8395.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2915766422",
+   "doi": "https://doi.org/10.1080/09500693.2019.1578908",
+   "title": "The adoption of student-centered teaching materials as a professional development experience for college faculty",
+   "year": 2019,
+   "cited_by": 57,
+   "authors": [
+    "Charles Doug Czajka",
+    "DAVID A. McCONNELL"
+   ],
+   "venue": "International Journal of Science Education",
+   "type": "article",
+   "abstract": "Efforts to promote the use of student-centered learning environments in STEM education have been tempered by a lack of professional development strategies that help faculty overcome common barriers to reform. This study investigated the impact that adopting a suite of student-centered teaching materials had on the teaching practices and beliefs of eight geoscience faculty at a variety of US institutions. Each instructor adopted 18 class lessons that were developed as part of the InTeGrate (Interdisciplinary Teaching about the Earth for a Sustainable Future) project into a semester-long course. The Teaching Practices Inventory (TPI) and Reformed Teaching Observation Protocol (RTOP) were used to collect data on teaching practices whereas instructor beliefs were captured with the Teacher Beliefs Interview (TBI). Data were collected over three semesters, a control semester using traditional materials, a pilot semester using the new materials, and a final treatment semester. While the TPI survey showed no self-reported changes in the practices, RTOP observations recorded the incorporation of more student-centered teaching practices. TBI results confirm that most of the instructors also made at least moderate shifts toward more student-centered beliefs about teaching and learning. These findings demonstrate that the adoption of well-crafted, student-centered instructional materials can have a positive impact on both the teaching practices and beliefs of college faculty.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1990b8e2b224e035e7459627a14343d9855d7b0c",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2589895215",
+   "doi": "https://doi.org/10.1130/ges01479.1",
+   "title": "A multidimensional assessment of reformed teaching practice in geoscience classrooms",
+   "year": 2017,
+   "cited_by": 54,
+   "authors": [
+    "Rachel Teasdale",
+    "Karen M. Viskupic",
+    "Julie K. Bartley",
+    "DAVID A. McCONNELL",
+    "Cathryn A. Manduca",
+    "Monica Z. Bruckner",
+    "Dori J. Farthing",
+    "Ellen Iverson"
+   ],
+   "venue": "Geosphere",
+   "type": "article",
+   "abstract": "This study analyzed quantitative and qualitative data from classroom observations combined with instructor survey results to characterize the application of reformed teaching practices in undergraduate geoscience classes in the United States. Trained observers used the Reformed Teaching Observation Protocol (RTOP) to score 204 geoscience classes. Observed faculty represent a diversity of institutions, teaching rank, and years of experience. Classrooms observed included introductory and upper-level undergraduate courses that ranged in size from 6 to 275 students. Total RTOP scores do not correlate with class size, class level, institution type, instructor gender, instructor rank, or years of teaching experience. Classroom instruction was separated into three categories based on total RTOP scores: Teacher Centered (≤30), Transitional (31–49), or Student Centered (≥50). Statistical analyses of RTOP subscales and individual item scores are used to identify the instructional practices that are characteristic of each category. Instructor survey responses and qualitative classroom observations provide additional details about instructional practices common within each instructional category. Results of these analyses provide a coherent picture of instructional strategies used in geoscience classrooms. Instruction in the most Student Centered classrooms differs from that in Transitional and Teacher Centered classrooms in at least one of three ways. Student Centered classes are more likely to include (1) students engaged in class activities with one another; (2) activities in which instructors assess student learning and adjust lessons accordingly; and (3) opportunities for students to answer and pose questions that determine the focus of a lesson.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b2ac6033b6f4759952c4301acadb15b8d9570c4f",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://pubs.geoscienceworld.org/geosphere/article-pdf/13/2/608/1001023/608.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W1972041690",
+   "doi": "https://doi.org/10.1039/c1rp90010b",
+   "title": "Target inquiry: changing chemistry high school teachers' classroom practices and knowledge and beliefs about inquiry instruction",
+   "year": 2011,
+   "cited_by": 53,
+   "authors": [
+    "Deborah G. Herrington",
+    "Ellen J. Yezierski",
+    "Karen M. Luxford",
+    "Cynthia J. Luxford"
+   ],
+   "venue": "Chemistry Education Research and Practice",
+   "type": "article",
+   "abstract": "Inquiry-based instruction requires a deep, conceptual understanding of the process of science combined with a sophisticated knowledge of teaching and learning. This study examines the changes in classroom instructional practices and corresponding changes to knowledge and beliefs about inquiry instruction for eight high school chemistry teachers. These teachers were part of a 2½ year program that supported a research experiences for teachers with a summer of materials adaptation and a year-long action research project. Classroom observations scored with the Reformed Teaching Observation Protocol and semi-structured teacher interviews using the Inquiry Teaching Beliefs (ITB) instrument were used to examine changes in teachers' classroom teaching practices and their knowledge and beliefs about inquiry instruction. Results indicate that both teachers' instructional practices and their knowledge and beliefs about inquiry instruction changed during the program; however, in most cases, substantial changes to classroom instruction did not occur until after the materials adaptation component. Additionally, validity issues associated with using the ITB instrument for long-term interventions were discovered.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1bdf2852fdabaea9b94ef383a907225920d53520",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2101586438",
+   "doi": "https://doi.org/10.1002/tea.20117",
+   "title": "What is the role of constructivist teachers within faculty communication networks?",
+   "year": 2007,
+   "cited_by": 53,
+   "authors": [
+    "Eugene Judson",
+    "Anton E. Lawson"
+   ],
+   "venue": "Journal of Research in Science Teaching",
+   "type": "article",
+   "abstract": "Using the biology faculty of one high school (n = 9) and the mathematics faculty of another (n = 16), this study tested the hypothesis that constructivist teachers play an active role within teacher communication networks (the constructivist‐teacher hypothesis). This hypothesis contrasts with the view that constructivist teachers operate alone and largely severed from communications among colleagues. Two types of representations of communication patterns among faculty members (i.e., sociographs) were created and analyzed for each faculty. One type of sociograph plotted communications concerning content/pedagogical issues while the other type plotted social/informal communications. Trained raters assessed constructivist‐teaching practices using the Reformed Teaching Observation Protocol (RTOP). Positive relationships were found between constructivist‐teaching practices and the frequency and significance of communications within both faculties—more so for content/pedagogical issues than for social/informal communications. Importantly, peers sought out constructivist teachers more often than they did traditional teachers, presumably seeking advice regarding teaching practice. Results support the constructivist‐teacher hypothesis and indicate that constructivist teachers are not isolated from their peers. Instead, they appear to play an active role, particularly when colleagues are discussing issues related to content and pedagogy. © 2007 Wiley Periodicals, Inc. J Res Sci Teach 44: 490–505, 2007",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/dffaf3941b68fc1e3f0a93707c6c113ed81f0709",
+   "tldr": "Positive relationships were found between constructivist-teaching practices and the frequency and significance of communications within both faculties—more so for content/pedagogical issues than for social/informal communications.",
+   "influential": 5,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2806685964",
+   "doi": "https://doi.org/10.29333/ejmste/91910",
+   "title": "Relationship between Teaching Context and Teachers’ Orientations to Science Teaching",
+   "year": 2018,
+   "cited_by": 24,
+   "authors": [
+    "Lydia Mavuru",
+    "Umesh Dewnarain Ramnarain"
+   ],
+   "venue": "Eurasia Journal of Mathematics, Science and Technology Education",
+   "type": "article",
+   "abstract": "The social context available to science teachers is known to influence their classroom practices or pedagogical orientation. This study investigated how social context influences pedagogical orientations at three township schools in South Africa. The study employed a qualitative case-study design involving three Grade 9 Natural Sciences teachers. Data collection involved pre-lesson interviews; lesson observations using the Reformed Teaching Observation Protocol (RTOP); post-lesson interviews; and analysis of documents. Data were analysed using a constant comparative method. Findings revealed that learners’ socio-cultural practices, experiences and beliefs influenced teachers’ pedagogical orientations in two important ways. Firstly, their teaching became more process- and activity-driven. Secondly, teachers’ views about the goals of science teaching changed. Rather than a focus purely on curriculum coverage and exam preparation, building learner confidence, stimulating appreciation for the relevance of science, and motivating learners also became important. Implications drawn for in-service and pre-service teacher development programmes are discussed.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d6037e0907082c961d0cd1a5a2c76d0e254271db",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.ejmste.com/download/relationship-between-teaching-context-and-teachers-orientations-to-science-teaching-5524.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3152523678",
+   "doi": "https://doi.org/10.17860/mersinefd.684571",
+   "title": "Van Hiele Levels of Geometric Thinking and Constructivist-Based Teaching Practices",
+   "year": 2021,
+   "cited_by": 18,
+   "authors": [
+    "Tuğba UYGUN",
+    "Pınar Güner"
+   ],
+   "venue": "Mersin Üniversitesi Eğitim Fakültesi Dergisi",
+   "type": "article",
+   "abstract": "This study aimed to establish the relationship between pre-service elementary mathematics teachers’ (PEMTs) van Hiele geometric thinking levels and their constructivist-based teaching practices. In order to address the research questions framing this study, data related to the PEMTs’ van Hiele geometry reasoning stages were gathered through the van Hiele Geometry Test (VHGT). In addition, constructivist-based teaching practice was examined by conducting the observation protocol named as Reformed Teaching Observation Protocol (RTOP) to the 108 PEMTs. Moreover, interviews were conducted to 15 Turkish PEMTs in order to obtain detailed information about the research question. The results of the data analysis represented that there was a statistically significant positive correlation between the PEMTs’ constructivist-based teaching practice and their van Hiele geometry reasoning levels. As a conclusion, the PEMTs having high level of van Hiele geometry thinking were likely to enact their teaching practices more appropriately to the constructivist approach.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/97b801d08048b1e8fe8f7d52fdfe927f8d2ec996",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://dergipark.org.tr/en/download/article-file/956288"
+  },
+  {
+   "openalex": "https://openalex.org/W1966530380",
+   "doi": "https://doi.org/10.1007/s11165-014-9404-3",
+   "title": "Problematizing the Practicum to Integrate Practical Knowledge",
+   "year": 2014,
+   "cited_by": 16,
+   "authors": [
+    "Wayne Melville",
+    "Todd Campbell",
+    "Xavier E. Fazio",
+    "Antonio Stefanile",
+    "Nicholas Tkaczyk"
+   ],
+   "venue": "Research in Science Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7a1ba6ceaa69a713193b81331313d08a9b36f9b8",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4311160192",
+   "doi": "https://doi.org/10.46606/eajess2022v03i05.0228",
+   "title": "Impact of Inquiry-Based Learning Using the 5E Model on Teachers’ Practices and Learners’ Achievement in Force and Motion in Secondary Schools of Jinja District, Uganda",
+   "year": 2022,
+   "cited_by": 11,
+   "authors": [
+    "Cissy Nazziwa",
+    "Jean Uwamahoro",
+    "Robert Wakumire"
+   ],
+   "venue": "East African Journal of Education and Social Sciences",
+   "type": "article",
+   "abstract": "This study aimed to assess the impact of Inquiry-Based Learning using the 5E model on teacher's practices and students' achievement in Force and Motion in Secondary Schools in Jinja District. The study employed a quantitative research method and a pretest-posttest non-equivalent quasi-experimental research design. The study sample was one hundred forty-one students and teachers who were sampled through simple random sampling procedures. Four teachers were trained in implementing the IBL in the classroom and they taught the experimental classes while two teachers were not trained and they taught the control classes with the traditional teaching method. Reformed Teaching Observation Protocol (RTOP) was used to collect observation data while Force and Motion Conceptual Evaluation was used to test students' performance and conceptual understanding of mechanics-related topics. Data from student achievement tests were analysed under SPSS using the independent samples t-test while data from classroom observation was analysed by the MS Excel 2016. The study concludes that IBL has the potential to improve teachers' classroom practices as well as students' achievement in physics, especially if the teachers are given training on IBL. The study recommends that additional support in form of training be given to teachers to help them adapt to IBL. Also, teacher education programs ought to provide IBL instruction and training to educators.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a9603fe36d0f9f01278894ada368ffad2a7822ff",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://eajess.ac.tz/wp-content/uploads/2022/12/EAJESS-3-5-0228.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3010113884",
+   "doi": "https://doi.org/10.25891/fz78-1847",
+   "title": "Tracking Transfer of Reform Methodology from Science and Math College Courses to the Teaching Style of Beginning Teachers of Grades 5-12",
+   "year": 2002,
+   "cited_by": 10,
+   "authors": [
+    "Eugene Judson",
+    "Daiyo Sawada"
+   ],
+   "venue": "Journal of Mathematics and Science: Collaborative Explorations",
+   "type": "article",
+   "abstract": "The purpose of this study was to determine if reformed science and math courses at community colleges and the university were impacting education majors as they began a teaching career. The reformed courses, in contrast to typical lecture classes, implemented inquiry-based methods that emphasized deep understanding of fundamental science and math concepts. Trained evaluators, utilizing the Reformed Teaching Observation Protocol (RTOP) gathered a total of 86 classroom observations to gauge the level of reform that beginning teachers (one to three years’ teaching experience) were implementing in grades 5-12. The pre-service experience of the beginning teachers varied from having had zero to four reform courses. Results indicated that teachers who had completed reform college courses instructed in a signiﬁcantly more reformed manner. Furthermore, analysis of years of teaching experience revealed that, while both control and experimental groups achieved higher RTOP scores as they progressed from year to year, the experimental group significantly outpaced their counterparts.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/da28a9a19d64a8061cce81e0932461907458cac7",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://scholarscompass.vcu.edu/cgi/viewcontent.cgi?article=1186&context=jmsce_vamsc"
+  },
+  {
+   "openalex": "https://openalex.org/W2743810531",
+   "doi": "https://doi.org/10.18260/1-2--28793",
+   "title": "Relationships Between Engineering Faculty Beliefs and Classroom Practices",
+   "year": 2017,
+   "cited_by": 9,
+   "authors": [
+    "Lydia Ross",
+    "Eugene Judson",
+    "Stephen J. Krause",
+    "Casey J. Ankeny",
+    "Robert J. Culbertson",
+    "Keith D. Hjelmstad"
+   ],
+   "venue": "ASEE Annual Conference & Exposition",
+   "type": "conference-paper",
+   "abstract": "This study examines the impact of an NSF-funded professional development program on instructors’ attitudes towards, and use of, student-centered learning practices in engineering undergraduate courses. The project launched during spring 2016 and involves promoting communities of practice within engineering disciplines and delivering a series of train-the-trainer workshops to the engineering faculty. The workshops strongly promote tenets of student-centered learning and active engagement practices in the classroom. As part of the overall program evaluation, pre- and post-assessments have been administered throughout the workshop series. Since self-reported practices can be biased, classroom observations (both pre- and post-observations) were also conducted to determine actual classroom practices of the instructors. For the purpose of this study we focus on the comparison of beliefs about student-centered instruction and observed practices. Specifically, this is a point-in-time analysis of the relationship between beliefs and use of active learning practices in the classroom. Beliefs were assessed with the Approaches to Teaching Inventory (ATI). The ATI is a survey that measures the extent of faculty teaching beliefs toward teacher-centered (TC) knowledge transmission vs. student-centered (SC) conceptual change. While the ATI measured beliefs, the degree to which classroom practices were student-centered was assessed via classroom visits by trained observers using the Reformed Teaching Observational Protocol (RTOP). The RTOP is a classroom observation protocol that was designed specifically for STEM classrooms and it allows observers to quantify the degree of student-centered teaching and learning occurring during a lesson. Results indicated a moderate, positive correlation (r= 0.458, p < 0.05) existed between average ATI SC scores and overall RTOP scores. This implies that beliefs did indeed manifest in the engineering classrooms, although the relationship was not considered particularly strong. Correspondingly, no significant relationship existed between mean ATI teacher-centered scores and overall RTOP scores. Further analysis of the relationships between attitudes towards student-centered and teacher-centered teaching practices (as measured by ATI) with the five dimensions of RTOP (e.g., communicative interactions, student/teacher relationships) are explored in the full paper.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5b7ad19276f9b02ccc8172a5ece96996d1d3912f",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3013091779",
+   "doi": "https://doi.org/10.18009/jcer.636037",
+   "title": "The Effect of Self-Reflection Activities on Preservice Science Teachers’ Classroom Teaching Practices",
+   "year": 2020,
+   "cited_by": 7,
+   "authors": [
+    "Didem Karakaya Cirit",
+    "Selçuk Aydemir"
+   ],
+   "venue": "Journal of Computer and Education Research",
+   "type": "article",
+   "abstract": "The aim of this study was to determine the effect of self-reflection activities on preservice science teachers’ classroom teaching practices. An action research model was used. The study sample consisted of 17 (8 male, 9 female) senior students of the department of primary science education. This 10-week study was carried out within the scope of the course of Teaching Practice. Participants were asked to prepare a lesson plan for a science subject and teach it every week in their practice schools. Afterwards, they were asked to complete a Self-Reflection Form, which was developed based on discussions with them. Lecture video recordings, observation notes and Reformed Teaching Observation Protocol (RTOP) were used to determine the effect of self-reflection activities on participants’ classroom teaching practices. Participants’ lectures were evaluated using the RTOP. Furthermore, 30-40 min semi-structured interviews were conducted with participants to obtain more detailed information on the cause of the change in their classroom teaching practices. Results showed that self-reflection activities improved participants’ classroom teaching practices.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a63da8fc5598e8065a2776d4228633fd946040e8",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://dergipark.org.tr/en/download/article-file/1018812"
+  },
+  {
+   "openalex": "https://openalex.org/W4286520782",
+   "doi": "https://doi.org/10.36315/2022v1end119",
+   "title": "THE IMPACT OF SCIENTIFIC LANGUAGE ON THE TEACHING AND LEARNING OF GRADE 7 NATURAL SCIENCES",
+   "year": 2022,
+   "cited_by": 4,
+   "authors": [
+    "Mzwakhe Msipha",
+    "Lydia Mavuru"
+   ],
+   "venue": "Education and New Developments 2022 – Volume I",
+   "type": "conference-paper",
+   "abstract": "\"Questions have been asked about whether science is more special than any other subject in being less culture bound, and less subject to the usual differences between languages. At so many angles scientific language has been viewed as difficult because of its academic, authoritative and impersonal nature which makes it difficult for both teachers and learners to understand. This is an unfortunate reality because learners ought to develop a strong foundational understanding of scientific concepts in order to comprehend scientific knowledge and processes. Previous studies have shown how language acts as a possible barrier to scientific concept formation. Consequently, the current paper reports on a study to determine how the nature of scientific language impact on the teaching of grade 7 Natural Sciences. Guided by the socio-cultural theory as a framework the study adopted a qualitative case-study research approach. From two different schools in Johannesburg, four Natural Sciences teachers and their grade 7 Natural Sciences learners were purposefully selected to participate in the study. Each teacher was observed twice while teaching Natural Sciences to grade 7 learners and the observations were captured using Reformed Teaching Observation Protocol (RTOP). Each lesson observation was followed by semi-structured interviews to accord the teachers an opportunity to explain some of the episodes observed in the lessons. Data collected was subjected to constant comparative analysis. The results showed that both teachers and learners struggled with writing, pronouncing and spelling scientific terminologies regardless of their proficiency in the language of teaching and learning. The teachers indicated that their learners failed to understand the scientific concepts and processes when they explain to them in English. The lack of fluency in English reduced the participation of learners during the teaching and learning process particularly where teachers had zero tolerance for learners’ use of home languages to answer questions. What came out strongly from the lesson observations was that whether learners were first or second English language speakers, the teachers’ abilities to scaffold learning was essential to ensure science concepts were comprehensible to the learners. Concepts were more accessible to the learners in classrooms where the teachers utilised different ICT tools which lowered the impact of scientific language. The findings have implications for both p",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/50d058500a1c4d3b6632dc84087802b650c5348e",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.36315/2022v1end119"
+  },
+  {
+   "openalex": "https://openalex.org/W2777511595",
+   "doi": "https://doi.org/10.9761/jasss7428",
+   "title": "FEN BİLGİSİ ÖĞRETMEN ADAYLARININ PEDAGOJİK ALAN BİLGİSİ VE SINIF İÇİ ÖĞRETİMLERİ",
+   "year": 2017,
+   "cited_by": 4,
+   "authors": [
+    "Didem Karakaya Cirit"
+   ],
+   "venue": "The Journal of Academic Social Science Studies",
+   "type": "article",
+   "abstract": "The purpose of this study is to explore the pre-service science teachers’ (PST’) Pedagogical Content Knowledge (PCK) and Classroom Teaching Practices (CTP) involving the topic of Renewable Energy Sources (RES). In thıs study, pedagogical content knowledge ıs consist of four categories: Specific to the topic of renewable energy, 1-Knowledge of Science Curriculum, 2- Knowledge of Areas of Student Dificulty, 3- Knowledge of Instructional Strategies, 4-Knowledge of Assessment. 10 (7 female, 3 male) Pre-service Science Teachers in their fourth grade during 2014-2015 academic years participated in the study. The Content Representations (CoRes) and semi-structured individual interviews test were used to determine PSTs’ PCK in the topic of RES. Besides, Reformed Teaching Observation Protocol (RTOP), observation notes and video recording were used to determine PSTs’ classroom teaching practices. The content analysis method was used for the data analysis. The results showed that the PSTs’ PCK and CTP were inadequate in the topic of RES. In the two components of pedagogical content knowledge of pre-services science teacher; 1-knowledge of science curriculum and 2- knowledge of assessment. were inadequate. Also, data related to the PSTs’ teaching practices in the elementary school science classrooms indicated the following success rates as percentage: %39 for the lesson design and implementation, %47 for the content, %39,5 for the procedural knowledge, % 44,5 for the communicative interactions and %67 for the student/teacher relationships for the topic of RES.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ff966cba2b305bad94e3da33bebde89351f3fe1f",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.9761/jasss7428"
+  },
+  {
+   "openalex": "https://openalex.org/W2566384231",
+   "doi": "https://doi.org/10.18260/p.26573",
+   "title": "Connections Among University Faculty Engaged in the First Two Years of Engineering and Their Impact on Faculty Attitudes and Practice",
+   "year": 2016,
+   "cited_by": 4,
+   "authors": [
+    "James A. Middleton",
+    "Stephen J. Krause",
+    "Eugene Judson",
+    "Robert J. Culbertson",
+    "Lydia Ross",
+    "Keith D. Hjelmstad",
+    "Yong-Seok Park",
+    "James Collofello",
+    "Bethany Smith"
+   ],
+   "venue": "ASEE Annual Conference & Exposition",
+   "type": "conference-paper",
+   "abstract": "This evidence-based paper reports the results of a multi-wave Social Network Analysis (SNA) of faculty engaged in teaching courses in the first two years of undergraduate engineering programs at a major research university. The research question under investigation was: To what extent is the degree of social connectedness among faculty within and among departments related to faculty attitudes about learner-centered instruction, and to their subsequent practice? Participants were recruited from Physics, Chemistry, Mathematics, and Teacher Education departments, and from six other departments in the College of Engineering. The sample began with 21 randomly-selected faculty from each department engaged in the STEM instruction of first and second year engineering students. The second level consisted of 81 additional colleagues identified by the first level as people they utilize as resources for improving their instruction. Faculty were presented with the names of each colleague, and asked to state their relationship with each, pertaining to three critical facets of instruction: instructional strategies, assessment practices, and instructional technology. Attitudes were measured using the Approaches to Teaching Inventory. The Reformed Teaching Observation Protocol was used to measure implementation of Learner-Centered practices. Results show that both indegree (the extent to which faculty members are seen as sources of information and support) and outdegree (the extent to which faculty members were seen by their peers as seeking out information and support) were positively related to more positive Learner-Centered attitudes and practices. In particular, faculty who had higher outdegree in the network showed highest Learner-Centered/Student Focused attitudes, lowest Teacher-Centered/Information Transmission attitudes, and highest implementation of Learner-Centered practices. However, big differences were found regarding degree of connectedness within departments and across departments. Mathematics, for example, had a mean indegree among its faculty of 0.45 connections. First Year Engineering faculty showed the highest mean indegree of all departments at 4.25. As a community, First Year Engineering faculty meet regularly, sharing tasks, strategies, assessments, and technological tools. This is not true among most other departments. We discuss these results in light of recent information showing that developing communities of practice in early engineering program",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/472ca432cda49709985566c72226e506c35c3e4a",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://peer.asee.org/26573.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2896439028",
+   "doi": "https://doi.org/10.18260/1-2--30971",
+   "title": "Social Network Analysis of Faculty Connections in a Multi-year Professional Development Program",
+   "year": 2018,
+   "cited_by": 3,
+   "authors": [
+    "James A. Middleton",
+    "Eugene Judson",
+    "Stephen J. Krause",
+    "Robert J. Culbertson",
+    "Keith D. Hjelmstad",
+    "Lindy Mayled",
+    "Lydia Ross",
+    "Kara Hjelmstad",
+    "Ying‐Chih Chen"
+   ],
+   "venue": "ASEE Annual Conference & Exposition",
+   "type": "conference-paper",
+   "abstract": "This study reports on a follow-up administration of a multi-wave Social Network Analysis (SNA) of faculty engaged in teaching courses in the first two years of undergraduate engineering programs at a major research university. The research question under investigation was: How can a university exploit the social networks of faculty teaching first-year engineers to create impactful professional development program? In an earlier paper (author reference) we reported on the results of a large scale SNA involving 81 faculty participants from Physics, Chemistry, Mathematics, and Teacher Education departments, and from six other departments in the College of Engineering. That study showed that number of connections a particular faculty member had (in particular indegree, the extent to which faculty members are seen as sources of information and support) was positively related to more positive learner-centered attitudes, and practices as measured by the Attitudes Toward Engineering scale and the Reformed Teaching Observation Protocol, respectively. There were significant differences in the extent and connectedness of faculty across departments, reflecting departmental instructional climate. In this follow-up, we examine the social networks of faculty, many of whom were not included in the original sample, who were recruited to participate in a 1-year series of workshops on learner-centered pedagogy, active learning methods, and use of advanced instructional technology and assessment. Twenty faculty were recruited participated in eight professional development workshops (approximately one every two weeks). In between workshops, faculty were asked to implement one or two new teaching practices and reflect on their efficacy. Faculty were provided time to reflect with each other, share their experiences, and get assistance from experienced educators. Results show that, like the original sample, faculty were very isolated. Both in-degree and out-degree averaged less than 3 connections, though there was departmental variability. In particular, new faculty, on the tenure-track showed extreme isolation with respect to colleagues to whom they interacted with significantly regarding improving their instruction. Current data show that the social networks for faculty, when the University incentivizes and structures professional development, grow both within and across departments. Moreover, the participation in professional development, and reflection with colleagues positiv",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f3248a553c0bbcca070371774c8d157cf556ae6d",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2337134093",
+   "doi": "https://doi.org/10.14697/jkase.2012.32.7.1157",
+   "title": "Effects of Simulated Instruction Activities through a Constructivist Lens on Preservice Biology Teachers' Epistemological Belief, Science Teaching Efficacy Belief and Teaching Motivation",
+   "year": 2012,
+   "cited_by": 3,
+   "authors": [
+    "Sun Young Kim"
+   ],
+   "venue": "Journal of The Korean Association For Science Education",
+   "type": "article",
+   "abstract": "This study examined the effect of simulated instruction activities based on a constructivist teaching approach on epistemological belief, science teaching efficacy belief, and teaching motivation. The RTOP (Reformed Teaching Observation Protocol) played a role to guide preservice biology teachers to obtain insights on current reformed teaching and to further practice teaching based on constructivism. The results indicated that preservice teachers changed their epistemological beliefs toward more sophisticated views, especially for 'simple knowledge'. They also improved their science teaching efficacy beliefs, both personal science teaching efficacy belief (PSTEB) and science teaching outcome expectancy (STOE). In addition, these perservice teachers decreased their scores of extrinsic teaching motivation. The Pearson correlation represented the negative relationship between personal science teaching efficacy belief (PSTEB) and extrinsic teaching motivation. After intervention, the preservice teachers mentioned inquiry, active participation and discussion as ideal science teaching methods and qualifications for science teachers.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/99a7ed94bc92e047c714e28705f6e9a036c28f07",
+   "tldr": "The results indicated that preservice biology teachers changed their epistemological beliefs toward more sophisticated views, especially for 'simple knowledge', and improved their science teaching efficacy beliefs, both personalScience teaching efficacy belief (PSTEB) and science teaching outcome expectancy (STOE).",
+   "influential": 0,
+   "oa_pdf": "https://koreascience.or.kr/article/JAKO201213459004927.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2188925702",
+   "doi": null,
+   "title": "Translation and validation of the reformed teaching observation protocol into Turkish",
+   "year": 2014,
+   "cited_by": 2,
+   "authors": [
+    "Tuğba Temiz",
+    "Mustafa Sami Topçu"
+   ],
+   "venue": "Yildiz Technical University - AVESIS",
+   "type": "article",
+   "abstract": "The purposes of this study were to adapt the Reformed Teaching Observation Protocol (RTOP) into Turkish context, to examine the validity and the reliability of the scores obtained from this form and to address preservice science and mathematics teachers’ (PSMT) constructivist-based instruction quality. A total number of 114 PSMT from a university in Turkey participated in this study. The construct validity of them was estimated by exploratory and confirmatory factor analysis. The results of confirmatory factor analysis verified that the scale with 25 items consists of four subscales as proposed. Each dimension derived from factor analysis had a satisfactory reliability value. As a result, this study provided the Turkish adaptation of the RTOP observation form, providing evidences for reliability, to the field. Moreover, it could be explained that PSMT could instruct their lessons appropriate for constructivist-based teaching method effectively with respect to the results of this study. Keywords : Adaptation of observation protocol, reformed teaching observation protocol, constructivist-based teaching, preservice science and mathematics teachers",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4400828985",
+   "doi": "https://doi.org/10.59915/jes.2024.si1.4",
+   "title": "An Analysis of a Physical Sciences Novice Teacher’s Pedagogical Content Knowledge: A Case Study in Kwazulu-Natal",
+   "year": 2024,
+   "cited_by": 1,
+   "authors": [
+    "Thasmai Dhurumraj",
+    "Sam Mabune Ramaila"
+   ],
+   "venue": "Journal of Educational Studies",
+   "type": "article",
+   "abstract": "This study examined the pedagogical content knowledge of a physical sciences novice teacher as a key construct in science education. The study was underpinned by the model of topic-specific pedagogical content knowledge as the underlying theoretical framework. A case study design was adopted and involved a purposively selected physical sciences novice teacher practising at a South African urban school. Qualitative data were collected through lesson observation. The lesson observation was guided by the Reformed Teaching Observation Protocol. The key focus areas were lesson design and implementation, content, and classroom culture. Lesson observation revealed that the physical sciences novice teacher exhibited inadequate pedagogical content knowledge as evidenced by a lack of professional competence in the enactment of innovative pedagogical strategies which can essentially catalyze fostering meaningful teaching and learning. The inadequate pedagogical content knowledge exhibited by the physical sciences novice teacher can partly be attributed to the nature of the pre-service professional training received. The key findings of the study provide insightful elucidation into teachers' professional capacity to transform domain-specific knowledge as a key ingredient of professional practice. Implications for sustainable teacher professional development are discussed.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0ecbb36e69e9c3cdb28884b4419573ac6adf7c0d",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4284663798",
+   "doi": "https://doi.org/10.1126/aaas.add8024",
+   "title": "How Early-Career Science Teachers Negotiate Their Beliefs and Practices During an Online Induction Program",
+   "year": 2022,
+   "cited_by": 1,
+   "authors": [
+    "Joshua A. Ellis",
+    "Natalie Carro",
+    "Andrew Marichal",
+    "Preethi Titu",
+    "Gillian Roehrig"
+   ],
+   "venue": "American Association for the Advancement of Science eBooks",
+   "type": "book-chapter",
+   "abstract": "Prior research has reported that, in the absence of high-quality, science-specific induction support, science teachers’ beliefs and classroom practices are consolidated into teacher-centered, didactic practices as they are socialized into the classroom (Luft et al., 2003; Simmons et al., 1999). This study presents findings from A Study on Promoting Reflective and Equitable Practice Through Science Induction (PREPScI), an NSF Noyce Track 4 project focused on developing a strong empirical understanding of effective induction support for early-career secondary science teachers working in high-need schools. A primary goal of this project is to explore how participating teachers’ reform-based beliefs and practices change through their first year in an induction program. An explanatory sequential mixed-methods design (Creswell, 2014) was used to assess how 16 beginning science teachers who participated in our online induction program understood and enacted reform-based strategies within their K–12 classrooms. Quantitative analysis of changes in teacher responses to the Beliefs About Reformed Science Teaching and Learning instrument (BARSTL; Sampson, Enderle, & Grooms, 2013) over the span of one academic year revealed statistically significant changes in beliefs related to Lesson Design and Implementation and The Nature of the Science Curriculum. Similar analysis of observational data from the Reformed Teaching Observation Protocol (RTOP; Sawada et al., 2002) over the same span of time revealed no statistically significant changes over the academic year but suggested some evidence for an increase in reformed practices related to Student/Teacher Relationships. Qualitative analysis of Teacher Beliefs Interviews (TBIs; Luft & Roehrig, 2007) conducted with these teachers served to contextualize and explain findings from the BARSTL and RTOP. The three themes resulting from this analysis are making learning meaningful, agency in planning, and listening to student conversations. These findings illustrate how our early-career science teachers negotiated between the reform-based theories presented in their preservice licensure program and the realities of the classroom.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4206423754",
+   "doi": "https://doi.org/10.36315/2021end007",
+   "title": "TEACHING LIFE SCIENCES USING SECOND LANGUAGE: HOW DO TEACHERS COPE?",
+   "year": 2021,
+   "cited_by": 0,
+   "authors": [
+    "Amos Ntokozo Motloung Amos Ntokozo Motloung",
+    "Lydia Mavuru"
+   ],
+   "venue": "Education and new developments",
+   "type": "conference-paper",
+   "abstract": "Language plays a pivotal role in science teaching and learning as it serves as both the medium through which the teachers and learners think and also communicate in the classrooms. Science and Life sciences in particular comprises of a unique scientific language register with a lot of technical words and terms borrowed from other languages other than English. Previous researchers acknowledged the difficulty teachers face when teaching science in a language different from their own and that of the learners. Consequently, the current study explored the various ways in which English-second-language Life Sciences teachers taught Life Sciences in order to mitigate language difficulties for themselves and those of their learners. The study was guided by the research question: how does English as a second language influence teacher practices when teaching Life Sciences to grade 12 learners? Using a qualitative research design, six Life Sciences teachers with various levels of teaching experience, two novices, two relatively experienced and two very experienced teachers, were purposefully selected from six different schools. The assumption was that teachers at various levels of experience may have different experiences of teaching the subject in a second language. Each teacher was observed once whilst teaching the same topic to grade 11 Life Sciences learners to establish their teaching practices. Incidences of learner engagement with the content, teacher-learner and learner-learner interactions were captured and scored using the Reformed Teaching Observation Protocol rubric. Lesson observations were suitable for data collection as they allowed the researcher to examine even non-elicited behaviour as it happened. The findings indicated that language difficulties were prevalent and affected both teachers and learners in engaging with the concepts at hand. For instance, most of the teachers whether experienced or not, struggled to explain and elaborate vital Life Sciences concepts in a comprehensible manner due to lack of proficiency in the language of instruction. The teachers mostly utilised code-switching as it enabled them to explain and elaborate scientific terms and processes in both English and their home languages. Because learners were allowed to express themselves in their home languages, the level of interaction also increased. In addition, teachers used transliteration and demonstrations as teaching strategies that also reduced the challenges of using En",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c4ddbb01032de86df9bbf15d8f13e66b928c85e0",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.36315/2021end007"
+  },
+  {
+   "openalex": "https://openalex.org/W4309499658",
+   "doi": "https://doi.org/10.5281/zenodo.7340174",
+   "title": "Pre-Service Biology Teachers' Exposure, Understanding, Attitude, Self-Efficacy. Predisposition, Progressivist Views, and Application of Inquiry-Based Instruction",
+   "year": 2020,
+   "cited_by": 0,
+   "authors": [
+    "Apler J. Bansiong"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "type": "dissertation",
+   "abstract": "This piece of work described pre-service biology teachers (PSBTs) in terms of their exposure to inquiry-based science instruction (IBSI), and how they were able to apply IBSI practices during teaching practicum. Moreover, the study profiled the PSBTS according to their IBSI understanding, attitudes, self-efficacy, and predispositions, including their learner-centered views. Finally, the study determined the inter-relationships among the PSBTs' IBSI variables. Sixty-six (66) PSBTs from three teacher-education institutions in Baguio City and Benguet participated in the study. Eight instruments were used to gather data -Science Teachers' Inquiry Practices Scale (STIPS), Pedagogy of Science Testing Test - Biology Items (POSTT-B), Attitude Scale for IBSI Use (ASIU), Inquiry-Based Science Instruction Self-efficacy Scale (IBSISES), Test for Inquiry Pedagogy in Science - Biology (TIPS-B), Modified Reformed Teaching Observation Protocol (mRTOP), Modified Inquiry Teaching Self-Assessment Instrument (mITSAI), and the Educational Philosophies Self-Assessment Instrument (EPSAI). The PSBTs lesson plans were also analyzed to support the result on the level of IBSI application during teaching internship. Follow-up interviews on both PSBTS and their cooperating teachers were also conducted to supplement the quantitative results gathered from the research instruments. Descriptive statistics (mean and standard deviation) were used to summarize data, while inferential statistics (Analysis of Variance and Tukey HSD) were used to test for significance among means. Pearson correlation and step-wise multiple regression procedures were employed to describe the relationship among the PSBTS' IBSI variables. Based on the findings, the study concludes that the PSBTs were sufficiently exposed to IBSI in all of its aspects - lesson planning and implementation, content knowledge, and classroom culture. They possessed a strong IBSI foundation which was built not only during their college science courses but also during their field study experiences and even during their pre-college science courses. While their IBSI knowledge and understanding were both insufficient, they nevertheless hold a very positive attitude toward the teaching approach, even regarding it as useful, interesting, and likable. The PSBTS highly adhere to the learner-centered philosophies, specifically constructivism and progressivism. They are highly self-efficacious toward IBSI specifically along classroom culture, but",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W326523980",
+   "doi": null,
+   "title": "Tracking Transfer of Reform: Tracking Transfer of Reform Methodology from Science and Math College Courses to the Teaching Style of Beginning Teachers of Grades 5-12. Technical Report.",
+   "year": 2001,
+   "cited_by": 0,
+   "authors": [
+    "Eugene Judson",
+    "Daiyo Sawada"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "conference-paper",
+   "abstract": "The purpose of this study was to determine whether reformed science and math courses at community colleges and universities were impacting education majors as they began a teaching career. The reformed courses, in contrast to typical lecture classes, implemented inquiry-based methods that emphasized deep understanding of fundamental science and math concepts. Trained evaluators, utilizing the Reformed Teaching Observation Protocol (RTOP) gathered a total of 86 classroom observations to gauge the level of reform that beginning teachers (1-3 years teaching experience) were implementing in grades 5-12. The preservice experience of the beginning teachers varied from having had zero to four reform courses. Results indicated that teachers who had completed reform college courses instructed in a significantly more reformed manner. Furthermore, analysis of years of teaching experience revealed that, while both control and experimental groups achieved higher RTOP scores as they progressed from year to year, the experimental group significantly outpaced their counterparts. Appended are Points of Interest on the Graph. (Contains 15 references and 6 tables.)",
+   "groups": [
+    "top_preservice"
+   ]
+  }
+ ]
+}

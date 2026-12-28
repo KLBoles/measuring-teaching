@@ -1,0 +1,783 @@
+{
+ "id": "basicdims",
+ "name": "Three basic dimensions of teaching quality",
+ "query": "(\"cognitive activation\" AND \"classroom management\" AND (\"student support\" OR \"supportive climate\")) AND (\"teaching quality\" OR \"instructional quality\")",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 69,
+  "preservice": 9,
+  "preservice_math": 1
+ },
+ "by_year": {
+  "2026": 18,
+  "2024": 11,
+  "2025": 8,
+  "2019": 7,
+  "2022": 6,
+  "2023": 6,
+  "2018": 3,
+  "2021": 3,
+  "2013": 2,
+  "2016": 2,
+  "2008": 1,
+  "2017": 1,
+  "2020": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W2788963943",
+   "doi": "https://doi.org/10.1007/s11858-018-0918-4",
+   "title": "Generic dimensions of teaching quality: the German framework of Three Basic Dimensions",
+   "year": 2018,
+   "cited_by": 1003,
+   "authors": [
+    "Anna‐Katharina Praetorius",
+    "Eckhard Klieme",
+    "Benjamin Herbert",
+    "Petra Pinger"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/65a458678e5b834f33491bcf811e50dccc8424c4",
+   "tldr": null,
+   "influential": 63,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2970287884",
+   "doi": "https://doi.org/10.1016/j.tate.2019.102882",
+   "title": "The effects of teacher competence on student outcomes in elementary science education: The mediating role of teaching quality",
+   "year": 2019,
+   "cited_by": 852,
+   "authors": [
+    "Benjamin Fauth",
+    "Jasmin Decristan",
+    "Anna‐Theresia Decker",
+    "Gerhard Büttner",
+    "Ilonca Hardy",
+    "Eckhard Klieme",
+    "Mareike Kunter"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6c1ec56b5c8728a70000764f5621df5544b2eaf7",
+   "tldr": null,
+   "influential": 21,
+   "oa_pdf": "https://www.pedocs.de/volltexte/2022/19149/"
+  },
+  {
+   "openalex": "https://openalex.org/W1973109793",
+   "doi": "https://doi.org/10.1016/j.learninstruc.2013.07.001",
+   "title": "Student ratings of teaching quality in primary school: Dimensions and prediction of student outcomes",
+   "year": 2013,
+   "cited_by": 847,
+   "authors": [
+    "Benjamin Fauth",
+    "Jasmin Decristan",
+    "Svenja Rieser",
+    "Eckhard Klieme",
+    "Gerhard Büttner"
+   ],
+   "venue": "Learning and Instruction",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/93aa42469c26690f94afb443ff1624b2d5ad2e07",
+   "tldr": null,
+   "influential": 43,
+   "oa_pdf": "https://doi.org/10.25656/01:18135"
+  },
+  {
+   "openalex": "https://openalex.org/W2093040787",
+   "doi": "https://doi.org/10.1016/j.learninstruc.2008.11.001",
+   "title": "Quality of geometry instruction and its short-term impact on students' understanding of the Pythagorean Theorem",
+   "year": 2008,
+   "cited_by": 627,
+   "authors": [
+    "Frank Lipowsky",
+    "Katrin Rakoczy",
+    "Christine Pauli",
+    "Barbara Drollinger-Vetter",
+    "Eckhard Klieme",
+    "Kurt Reusser"
+   ],
+   "venue": "Learning and Instruction",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/dcc499639801ac017481f2f569707aae36fb5cfd",
+   "tldr": null,
+   "influential": 35,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2998630617",
+   "doi": "https://doi.org/10.1016/j.learninstruc.2019.101302",
+   "title": "Teacher self-efficacy, instructional quality, and student motivational beliefs: An analysis using multilevel structural equation modeling",
+   "year": 2020,
+   "cited_by": 595,
+   "authors": [
+    "Irena Burić",
+    "Lisa E. Kim"
+   ],
+   "venue": "Learning and Instruction",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ef3de4071c0ce00e021741e3fd133318d86fc26f",
+   "tldr": null,
+   "influential": 12,
+   "oa_pdf": "https://eprints.whiterose.ac.uk/155353/1/Buric_Kim_2020_.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4321368366",
+   "doi": "https://doi.org/10.1016/j.compedu.2023.104761",
+   "title": "Teacher-reported instructional quality in the context of technology-enhanced teaching: The role of teachers’ digital competence-related beliefs in empowering learners",
+   "year": 2023,
+   "cited_by": 206,
+   "authors": [
+    "Isabell Runge",
+    "Rebecca Lazarides",
+    "Charlott Rubach",
+    "Dirk Richter",
+    "Katharina Scheiter"
+   ],
+   "venue": "Computers & Education",
+   "type": "article",
+   "abstract": "Teachers' competence-related beliefs are crucial in determining teachers' professional competence and instructional quality. However, in the context of technology-enhanced teaching, studies regarding competence-related beliefs, specifically competence dimensions and their relations to instructional quality, are limited. Against this backdrop, the purpose of the present study is twofold: The first is to test the factorial structure of a measure that assesses teachers' competence-related beliefs in the dimension of empowering learners with its subdimensions of differentiation and actively engaging learners based on the European Framework for the Digital Competence of Educators (DigCompEdu). The second is to examine the relations between competence-related beliefs and teachers' reported use of digital technologies to enhance classroom management, cognitive activation, and supportive climate. Based on data from 145 teachers (73.1% female), both the factorial structure and the relations were analyzed using various approaches of structural equation modeling. The results supported the bifactor confirmatory factor analysis model with a general factor defined as empowering learners as well as two subdimensions representing differentiation and actively engaging learners. Teachers' competence-related beliefs regarding differentiation and empowering learners are positively related to the teacher-reported use of technologies to enhance instructional quality. Understanding the structure of teachers' competence-related beliefs about empowering learners and their relations to instructional quality in technology-enhanced teaching is relevant for teacher education to address learners’ diverse learning needs, as well as to promote active and creative engagement.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/938fc5d895d8097e6f15d3dce58c236724dd6710",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S0360131523000386/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2786172882",
+   "doi": "https://doi.org/10.1007/s11858-018-0917-5",
+   "title": "Subject-specific characteristics of instructional quality in mathematics education",
+   "year": 2018,
+   "cited_by": 169,
+   "authors": [
+    "Lena Schlesinger",
+    "Armin Jentsch",
+    "Gabriele Kaiser",
+    "Johannes König",
+    "Sigrid Blömeke"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4209c8d00a94aa7ac2a12aa1b9eb18ad0672e682",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4385604822",
+   "doi": "https://doi.org/10.1016/j.learninstruc.2023.101822",
+   "title": "Teacher emotions are linked with teaching quality: Cross-sectional and longitudinal evidence from two field studies",
+   "year": 2023,
+   "cited_by": 117,
+   "authors": [
+    "Irena Burić",
+    "Anne Christiane Frenzel"
+   ],
+   "venue": "Learning and Instruction",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5b8458b4f8d749337e5096d6c145d51608eca396",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2952548927",
+   "doi": "https://doi.org/10.1016/j.learninstruc.2019.05.008",
+   "title": "Instructional quality and achievement inequality: How effective is teaching in closing the social achievement gap?",
+   "year": 2019,
+   "cited_by": 101,
+   "authors": [
+    "Cansu Atlay",
+    "Nicole Tieben",
+    "Steffen Hillmert",
+    "Benjamin Fauth"
+   ],
+   "venue": "Learning and Instruction",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6d249ea0847868ed1ac39549ed1f0e503b450e29",
+   "tldr": null,
+   "influential": 11,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2796883422",
+   "doi": "https://doi.org/10.1016/j.learninstruc.2018.03.001",
+   "title": "Effects of three basic dimensions of instructional quality on students’ situational interest in sixth-grade biology instruction",
+   "year": 2018,
+   "cited_by": 99,
+   "authors": [
+    "Tobias Dorfner",
+    "Christian Förtsch",
+    "Birgit Jana Neuhaus"
+   ],
+   "venue": "Learning and Instruction",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/93ce5d0500c0da956ba69f4baafb1ec0fa35299d",
+   "tldr": "The findings indicate subject-specific characteristics are necessary to foster students’ situational interest and suggest further studies for deeper examination and analysis of these characteristics are suggested.",
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4307374503",
+   "doi": "https://doi.org/10.3389/feduc.2022.994739",
+   "title": "Conceptualizing and measuring instructional quality in mathematics education: A systematic literature review",
+   "year": 2022,
+   "cited_by": 97,
+   "authors": [
+    "Jin Mu",
+    "Aslihan Bayrak",
+    "Stefan Ufer"
+   ],
+   "venue": "Frontiers in Education",
+   "type": "review",
+   "abstract": "Conceptualizing and measuring instructional quality is important to understand what can be understood as “good teaching” and develop approaches to improve instruction. There is a consensus in teaching effectiveness research that instructional quality should be considered multidimensional with at least three basic dimensions rather than a unitary construct: student support, cognitive activation, and classroom management. Many studies have used this or similar frameworks as a foundation for empirical research. The purpose of this paper is to investigate the relation between the conceptual indicators underlying the conceptual definitions of the quality dimensions in the literature, and the various operational indicators used to operationalize these factors in empirical studies. We examined (a) which conceptual indicators are used to conceptualize the basic dimensions theoretically, (b) to which extent the operational indicator in the literature cover these conceptual indicators, and (c) if which additional indicators are addressed by the measurement instruments, which are not part of the theoretical conceptualization. We conducted a systematic literature review on the conceptualization and operationalization of Instructional Quality in Primary and Secondary Mathematics Education based on PRISMA procedures. We describe the span of conceptual indicators connected to the three basic dimensions over all articles (a) and analyze to which extent the measurement instruments are in line with these conceptual indicators (b, c). For each measurement dimension, the identified quality dimensions identified are, taken together, largely representative of the conceptual indicators connected to the core factor, but also a number of critical misconceptions occurred. Our review provides a comprehensive overview of the three basic dimensions of instructional quality in mathematics based on theoretical conceptualizations and measurement instruments in the literature. Beyond this, we observed that the descriptions of a substantial amount of quality dimensions and their conceptualizations did not clearly specify if the intended measurement referred to the learning opportunities orchestrated by the teacher, or the utilization of these opportunities by students. It remains a challenge to differentiate measures of instructional quality (as orchestrated by the teacher) from (perceived) teacher competencies/knowledge, and students’ reactions to the instruction. Recommendations are made",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/da1940f0c98100e8e3ff585b8336489b26a4dcf3",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": "https://www.frontiersin.org/articles/10.3389/feduc.2022.994739/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2921538828",
+   "doi": "https://doi.org/10.1186/s40536-019-0069-2",
+   "title": "Instructional quality: catalyst or pitfall in educational systems’ aim for high achievement and equity? An answer based on multilevel SEM analyses of TIMSS 2015 data in Flanders (Belgium), Germany, and Norway",
+   "year": 2019,
+   "cited_by": 94,
+   "authors": [
+    "Kim Bellens",
+    "Jan Van Damme",
+    "Wim Van Den Noortgate",
+    "Heike Wendt",
+    "Trude Nilsen"
+   ],
+   "venue": "Large-scale Assessments in Education",
+   "type": "article",
+   "abstract": "In the Trends in Mathematics and Science Study (TIMSS) 2015, the educational systems from the Dutch speaking part of Belgium (Flanders), Germany, and Norway included scales capturing three dimensions of instructional quality (INQUA): classroom management, supportive climate, and cognitive activation. With the inclusion of these extra scales, a unique opportunity was created to investigate the various dimensions of INQUA and their relation to educational outcomes. In this study, multilevel structural equational modelling analyses are conducted to answer three research questions: (a) ‘Do the items reliably measure the three dimensions of INQUA as classroom constructs? And if not, can we build reliable scales with the items, capturing the dimensions of INQUA as classroom constructs?’ (b) ‘To what extent can INQUA contribute to achievement?’, and (c) ‘To what extent can INQUA contribute to (social and ethnic) equity?’. Results indicate that INQUA might serve as a catalyst in increasing achievement in education systems. Furthermore, results indicate that INQUA does not relate to equity and consequently that all students benefit from the same educational practices. However, issues in the cross-cultural conceptualization and measurement of INQUA are raised, questioning the extent to which the three well-known dimensions of INQUA (a) are well-defined and might be sufficiently differentiated from each other, (b) sufficiently capture the diverse set of educational practices relating to students’ educational outcomes, and (c) can be established across countries in a unified manner. The results of this study give direction to educational practitioners and policy makers in creating and providing effective learning environments.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b37f28f92959bf11d2811c9cbe42be6c18442a9b",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://largescaleassessmentsineducation.springeropen.com/track/pdf/10.1186/s40536-019-0069-2"
+  },
+  {
+   "openalex": "https://openalex.org/W4377861844",
+   "doi": "https://doi.org/10.1016/j.stueduc.2023.101274",
+   "title": "The validity of student ratings of teaching quality: Factorial structure, comparability, and the relation to achievement",
+   "year": 2023,
+   "cited_by": 69,
+   "authors": [
+    "Bas Senden",
+    "Trude Nilsen",
+    "Nani Teig"
+   ],
+   "venue": "Studies In Educational Evaluation",
+   "type": "article",
+   "abstract": "Student ratings are widely used to assess teaching quality in primary and secondary education. This necessitates a thorough examination their validity and reliability in such contexts. To this end, we present validity evidence for using student ratings of teaching quality based on their factorial structure, comparability across grades and subjects, and relation to achievement. Based on data from the 2019 Trends in Mathematics and Science Study (TIMSS) and its national extensions in Norway (N = 3951 5th graders and N = 4575 9th graders), we could confirm a theoretically assumed three-dimensional factor structure (i.e., classroom management, cognitive activation, and supportive climate). Moreover, classroom management and supportive climate were more comparable across grades and subjects then cognitive activation. Finally, classroom management was associated with achievement across all groups, whereas other dimensions showed mixed results, especially across grades. Overall, the findings indicate that students, especially in Grade 9, can provide a valid assessment of teaching quality.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4fadabb551c440c038bc7d20d6816fc337abb129",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://doi.org/10.1016/j.stueduc.2023.101274"
+  },
+  {
+   "openalex": "https://openalex.org/W2483106555",
+   "doi": "https://doi.org/10.1111/bjep.12121",
+   "title": "The connection between teaching and learning: Linking teaching quality and metacognitive strategy use in primary school",
+   "year": 2016,
+   "cited_by": 69,
+   "authors": [
+    "Svenja Rieser",
+    "Alexander Naumann",
+    "Jasmin Decristan",
+    "Benjamin Fauth",
+    "Eckhard Klieme",
+    "Gerhard Büttner"
+   ],
+   "venue": "British Journal of Educational Psychology",
+   "type": "article",
+   "abstract": "BACKGROUND: In order for teaching to be successful, students need to be actively involved in learning. However, research on teaching effectiveness often neglects students' learning activities. Although it is assumed that effective teaching promotes the use of beneficial learning activities, empirical evidence for this connection is still limited. AIMS: This study aimed to investigate the connection between effective teaching and reported learning activities. We hypothesize specific relations between a three-dimensional model of teaching quality (i.e., cognitive activation, supportive climate, and classroom management) and students' reported use of metacognitive strategies. Students' intrinsic motivation is considered as a mediator and a moderator of this connection. SAMPLE: N = 1,052 students from 53 German primary school classes and their science teachers participated. METHODS: Data were collected through classroom or video observation and questionnaires over a period of approximately 2 months. Multilevel analysis was utilized to test our hypotheses. RESULTS: Each dimension of teaching quality positively predicted students' reported use of metacognitive strategies. For supportive climate, this connection was mediated by students' intrinsic motivation. Cognitive activation negatively predicted the slopes between students' reported metacognitive strategy use and motivation. CONCLUSIONS: The results support the notion that effective teaching is connected to learning activities and stress the importance of students' learning motivation. Results from the cross-level interaction could indicate that especially less motivated students' reported metacognitive strategy use might be supported by cognitively activating teaching.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/786686fdcf8bcf567e3d2875d620624ae7f8ad9b",
+   "tldr": "The results support the notion that effective teaching is connected to learning activities and stress the importance of students' learning motivation.",
+   "influential": 3,
+   "oa_pdf": "https://www.pedocs.de/volltexte/2020/20400/pdf/BJEP_2016_4_Rieser_et_al_The_connection_between_teaching_and_learning_A.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4403301660",
+   "doi": "https://doi.org/10.1002/ijop.13255",
+   "title": "Teacher self‐efficacy and teaching quality: A three‐wave longitudinal investigation",
+   "year": 2024,
+   "cited_by": 60,
+   "authors": [
+    "Irena Burić",
+    "Krešimir Jakšić",
+    "Barbara Balaž"
+   ],
+   "venue": "International Journal of Psychology",
+   "type": "article",
+   "abstract": "Self-efficacy beliefs have cyclical nature as they enhance performance and performance, in turn, influences subsequent self-efficacy beliefs. Likewise, teacher self-efficacy is proposed to shape teaching quality which, in turn, informs future teacher self-efficacy beliefs. To examine these associations, longitudinal studies are needed but are still sparse. Therefore, the present research employed a three-wave longitudinal design to examine the predictive effects of teacher self-efficacy on teaching quality as well as the predictive effects of teaching quality on future teacher self-efficacy by using data from large samples of secondary school teachers (N = 1030) and their students (N = 17,381). Teachers self-reported their efficacy for student engagement, efficacy for instructional strategies and efficacy for classroom management whereas students rated the teaching quality (i.e., cognitive activation, classroom management, and student support) of their teachers. The results of the multilevel structural equation modelling showed that all three dimensions of teacher self-efficacy predicted teaching quality but teaching quality, in turn, predicted only teacher efficacy for student engagement. These results suggest that efforts in raising teacher self-efficacy may show fruitful in raising overall teaching effectiveness.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/253c21cf1ca8bccc6c3c2327044a5325b2101e1f",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2935972067",
+   "doi": "https://doi.org/10.1007/s11092-019-09295-7",
+   "title": "The impact of linguistic similarity on cross-cultural comparability of students’ perceptions of teaching quality",
+   "year": 2019,
+   "cited_by": 53,
+   "authors": [
+    "Jessica Fischer",
+    "Anna‐Katharina Praetorius",
+    "Eckhard Klieme"
+   ],
+   "venue": "Educational Assessment, Evaluation and Accountability",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2ba58d3cc55e7ab5d18ea83a531a8e71f795fe76",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.pedocs.de/volltexte/2020/19065/pdf/EAEA_2019_2_Fischer_Praetorius_Klieme_The_impact_of_linguistic_similarity_A.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3205072674",
+   "doi": "https://doi.org/10.1007/978-3-030-75150-0_7",
+   "title": "Student Ratings of Teaching Quality Dimensions: Empirical Findings and Future Directions",
+   "year": 2021,
+   "cited_by": 45,
+   "authors": [
+    "Richard Göllner",
+    "Benjamin Fauth",
+    "Wolfgang Wagner"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book-chapter",
+   "abstract": "This chapter discusses current issues in research on the validity of student ratings of teaching quality. We first discuss the advantages and limitations of student ratings of teaching quality based on theoretical considerations regarding the teaching quality concept. Research reveals that the validity of student ratings differs depending on the aspect of teaching quality being rated (i.e., classroom management, cognitive activation, or student support). Extending this research, we propose that future studies on the validity of student ratings should take into account students’ cognitive processing while responding to survey items. We discuss three areas that seem promising for future research: the complexity and comprehensibility of survey items, the referent and addressee of items, and finally, the idiosyncratic nature of student ratings.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/80255a22327adb0696514d99b993c44155b00031",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007%2F978-3-030-75150-0_7.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W7128770940",
+   "doi": "https://doi.org/10.1186/s40561-026-00442-4",
+   "title": "Artificial intelligence in K-12 instruction: the role of teacher professional development",
+   "year": 2026,
+   "cited_by": 35,
+   "authors": [
+    "Dana-Kristin Mah",
+    "Nele Groß",
+    "Marc Egloffstein",
+    "Christopher Neil Prilop"
+   ],
+   "venue": "Smart Learning Environments",
+   "type": "article",
+   "abstract": "This study examines 532 school teachers’ perspectives on instructional quality, new teaching and learning opportunities, and the necessity for professional development (PD) activities related to artificial intelligence (AI) for K-12 education. Quantitative analyses revealed that AI-related PD opportunities are utilized to a limited extent thus far. However, the frequency of participation and satisfaction with the training are significantly and positively associated with key aspects of instructional quality (cognitive activation, classroom management, individualization, supportive climate). Furthermore, qualitative analyses indicate that the teaching profession is in its early stages of AI integration. The findings suggest that the transformative potential of AI for instruction remains either unclear to practitioners or beyond their current capacity for implementation. These results emphasize the importance of PD in AI for teaching in K-12 schools in the age of AI.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/df6d6969b49b51652e2a3155917cc5f175d6b83e",
+   "tldr": "The findings suggest that the transformative potential of AI for instruction remains either unclear to practitioners or beyond their current capacity for implementation, and the importance of PD in AI for teaching in K-12 schools in the age of AI is emphasized.",
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1186/s40561-026-00442-4.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4379600500",
+   "doi": "https://doi.org/10.1111/bjep.12620",
+   "title": "Achievement goal profiles and their associations with math achievement, self‐efficacy, anxiety and instructional quality: A single and multilevel mixture study",
+   "year": 2023,
+   "cited_by": 29,
+   "authors": [
+    "Melvin Chee Yeen Chan",
+    "Gregory Arief D. Liem"
+   ],
+   "venue": "British Journal of Educational Psychology",
+   "type": "article",
+   "abstract": "BACKGROUND: There is growing interest in studying the co-occurrence of multiple achievement goals and how different goal profiles relate to educational outcomes. Further, contextual aspects of the classroom have been known to influence the goals students pursue but existing studies remain confined within certain traditions and confounded by methods not well suited for studying classroom climate effects. AIMS: This study sought to investigate achievement goal profiles in mathematics and their associations with background covariates (i.e., gender, prior achievement) and correlates at the student-level (i.e., achievement, self-efficacy, anxiety) and class-level (instructional quality dimensions of classroom management, supportive climate, instructional clarity and cognitive activation). SAMPLE: Participants were 3836 Secondary-3 (Grade-9) students from 118 mathematics classes in Singapore. METHODS: Achievement goal profiles and their relationships with covariates and student-level correlates were examined with updated procedures of latent profile analysis. Subsequently, multilevel mixture analysis assessed the associations of student-level goal profiles and different class-level dimensions of instructional quality. RESULTS: Four profiles were identified: Average-All, Low-All, High-All and High-Approach. These profiles differed across covariates and correlates, with High-Approach students associated with positive outcomes and High-All students with math anxiety. Cognitive activation and instructional clarity predicted stronger membership in High-Approach profile than Average-All and Low-All, but not High-All. CONCLUSION: Certain goal profile patterns were consistent with past studies and supported the fundamental separation of approach and avoidance goals. Less differentiating profiles were associated with undesirable educational outcomes. Instructional quality can be considered as an alternative framework for examining classroom climate effects of achievement goals.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3a9d5bc6f955fa67354335dc737c17bd3499878a",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2755310919",
+   "doi": "https://doi.org/10.1007/s11165-017-9663-x",
+   "title": "Instructional Quality Features in Videotaped Biology Lessons: Content-Independent Description of Characteristics",
+   "year": 2017,
+   "cited_by": 22,
+   "authors": [
+    "Tobias Dorfner",
+    "Christian Förtsch",
+    "William John Boone",
+    "Birgit Jana Neuhaus"
+   ],
+   "venue": "Research in Science Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/de229df8ba052a0cbb61fb3da8cb0099d5cea37d",
+   "tldr": "Claims about the qualities for biology instruction—working with concentration in a content-structured environment, getting challenged in higher order thinking, and getting praised for performance—that could have positive influence on students’ achievement are made.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2318779439",
+   "doi": "https://doi.org/10.1891/1945-8959.12.2.138",
+   "title": "The Connection Between Primary School Students’ Self-Regulation in Learning and Perceived Teaching Quality",
+   "year": 2013,
+   "cited_by": 22,
+   "authors": [
+    "Svenja Rieser",
+    "Benjamin Fauth",
+    "Jasmin Decristan",
+    "Eckhard Klieme",
+    "Gerhard Büttner"
+   ],
+   "venue": "Journal of Cognitive Education and Psychology",
+   "type": "article",
+   "abstract": "Effective self-regulation is needed to foster student learning. A meta-analysis has shown that even primary school children benefit from training in self-regulated learning. However, there is a lack of research considering the connection between key aspects of regular classroom instruction and students’ self-regulated learning. This study investigates the hypothesis that in primary school, self-regulated learning is systematically related to the quality of teaching. Teaching quality is conceptualized as a multidimensional construct comprising classroom management, supportive climate, and cognitive activation. All three dimensions of teaching quality, as well as metacognitive strategy use and volitional control, were reliably assessed for 996 third graders from 54 classes in German primary schools via questionnaire. Because of the clustered data structure, we used multilevel regression analyses for identifying the assumed connections. Most notably, at the classroom level, metacognitive strategy use was significantly predicted by cognitive activation, whereas volitional control was predicted by a supportive climate.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/94bf6fdcff6ee5cefa49fdfbc1d341c2af6ec844",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4406778230",
+   "doi": "https://doi.org/10.1108/qae-10-2024-0200",
+   "title": "Impact of technology-supported personalized learning 5.0 on instructional quality: insights from the higher education institutions of Pakistan",
+   "year": 2025,
+   "cited_by": 21,
+   "authors": [
+    "Muhammad Mujtaba Asad",
+    "Neha Suleman"
+   ],
+   "venue": "Quality Assurance in Education",
+   "type": "article",
+   "abstract": "Purpose The conventional teaching methods in higher education institutions often seem unsuccessful in meeting diverse learning needs of learners, leading to suboptimal instructional outcomes. In Pakistani context, where teaching methods and educational infrastructure still need improvement, there is dire need to examine the impact of technology-supported personalized learning (TSPL) on dimensions of instructional quality (IQ) such as cognitive activation (CA), supportive climate (SC) and classroom management (CM) in higher education institutions. Design/methodology/approach This study used quantitative method specifically correlational research design in which data was collected from 290 undergraduates enrolled in one of the universities of Sindh, Pakistan. The questionnaire comprised 27 items including 12 items focusing descriptive statistics and 15 items addressing inferential statistics. The respondents marked on five-point Likert scale and data was analyzed through SPSS software version 27.0 by conducting Pearson’s correlation test to determine the relationship between TSPL and IQ. Findings The study concluded that there is strong positive relationship between TSPL and the three dimensions of IQ. Specifically, TSPL was found to be correlational with CA (r = 0.85), SC (r = 0.78) and CM (r = 0.80). It indicates that TSPL has major role in enhancing CA, SC and CM contributing to improvement in IQ. Moreover, the results indicate that learners who engage in TSPL experiences depict higher level of engagement, better academic performance and enhanced collaborative learning environment. It suggests that TSPL not only improves learners’ cognitive processes but also fosters a supportive and well-managed learning environment that is crucial for improvement in IQ. Practical implications The results of the study emphasize the significance of integrating TSPL in higher education institutions to enhance IQ. Among practical implications, investment in technological infrastructure, professional learning of teachers and active participation of stakeholders in planning and implementation of TSPL are major steps to maximize its benefits. Furthermore, this study serves as an empirical evidence for multi-dimensional benefits of TSPL in a context-specific learning environment. Mainly, it highlights the contextual adaptation of TSPL that can help policymakers and educators in improving educational outcomes. Originality/value This study adds empirical evidence to the existing ",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1c391f8df59f8fe1b5aa49eab5994aa9cf590ce4",
+   "tldr": "The results indicate that learners who engage in TSPL experiences depict higher level of engagement, better academic performance and enhanced collaborative learning environment, and suggest that TSPL not only improves learners’ cognitive processes but also fosters a supportive and well-managed learning environment that is crucial for improvement in IQ.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2984168686",
+   "doi": "https://doi.org/10.1007/s42010-019-00061-8",
+   "title": "Variabilität und Generalisierbarkeit von Ratings zur Qualität von Mathematikunterricht zwischen und innerhalb von Unterrichtsstunden",
+   "year": 2019,
+   "cited_by": 20,
+   "authors": [
+    "Armin Jentsch",
+    "Gino Casale",
+    "Lena Schlesinger",
+    "Gabriele Kaiser",
+    "Johannes König",
+    "Sigrid Blömeke"
+   ],
+   "venue": "Unterrichtswissenschaft",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/51d6539b3a9547dbc802f75ea313531cc996886d",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://hdl.handle.net/10852/77781"
+  },
+  {
+   "openalex": "https://openalex.org/W4402029962",
+   "doi": "https://doi.org/10.1016/j.learninstruc.2024.102005",
+   "title": "Links between instructional quality and classroom composition in classes taught by the same teacher",
+   "year": 2024,
+   "cited_by": 18,
+   "authors": [
+    "Anne Heinschel",
+    "Sofie Henschel",
+    "Camilla Rjosk"
+   ],
+   "venue": "Learning and Instruction",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f75a2e3acfd2d84f3e1f8a9a5d2edf4ada4e397a",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4393246505",
+   "doi": "https://doi.org/10.1016/j.learninstruc.2024.101908",
+   "title": "It counts in every single lesson: Between- and within-person associations of teaching quality and student self-regulation",
+   "year": 2024,
+   "cited_by": 17,
+   "authors": [
+    "Friederike Blume",
+    "Florian Schmiedek"
+   ],
+   "venue": "Learning and Instruction",
+   "type": "article",
+   "abstract": "The significant influence that classroom interactions have on the development of students' self-regulation has been acknowledged for a long time. Nonetheless, past research has emphasised their impact on differences in self-regulation amongst students, without considering intra-individual variations. We examined whether there is a link between average and lesson-level student-perceived teaching quality, which includes student support, classroom management and cognitive activation, and student self-regulation in individual lessons. Moreover, we investigated whether the magnitude of the associations depended on students' dispositional self-regulation. We analysed data collected from 61 students (recruited sample N = 64 students; Mage = 11.71, SDage = 0.93). Participants completed a baseline questionnaire (demographics, dispositional self-regulation) as well as 15 daily diaries in which they reported on their own self-regulation and the perceived quality of teaching in the last lesson of the day. The findings revealed positive associations between student support and classroom management, both at the average and lesson level, and student self-regulation in individual lessons. No associations were found between the average and lesson level cognitive activation and students' self-regulation in individual lessons. The aforementioned associations were not moderated by students' dispositional self-regulation. The findings emphasise the importance of student-perceived teaching quality at both the average and lesson-level for student self-regulation in individual lessons.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/35649f88e24d3671709b0618e85c3ba96622fffa",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://doi.org/10.1016/j.learninstruc.2024.101908"
+  },
+  {
+   "openalex": "https://openalex.org/W7125821364",
+   "doi": "https://doi.org/10.1016/j.tate.2026.105410",
+   "title": "To plan or not to plan: Technology integration in student teachers' lesson plans and their relation to dimensions of instructional quality",
+   "year": 2026,
+   "cited_by": 15,
+   "authors": [
+    "Florian Hebibi",
+    "Isabell Runge",
+    "Rebecca Lazarides"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "Technology integration is an important aspect of modern classrooms. However, research is scarce that empirically addresses the question of how technology can be integrated into classroom settings in ways that support high-quality teaching. This study uses lesson plans of student teachers to examine how the integration of digital technologies into teaching processes aligns with theoretical principles of technology integration and dimensions of instructional quality. We analysed 130 anonymized lesson plans from teacher training seminars in Germany, identifying 568 instances of technology integration. Each instance was coded using two frameworks: the SAMR model (Substitution, Augmentation, Modification, Redefinition) and dimensions of instructional quality (cognitive activation, student support, classroom management). Most technology integrations remained at lower SAMR levels, such as substitution or minor enhancement. Higher SAMR levels were more likely to be associated with dimensions of instructional quality, particularly student support. By combining different theoretical perspectives, this study provides knowledge on how student teachers integrate technology into their lessons. The findings call for more systematic support for meaningful and theoretically grounded planning practices in teacher training.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3ad334973c59c14cb984baf11c89d65b62c1a75d",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.1016/j.tate.2026.105410"
+  },
+  {
+   "openalex": "https://openalex.org/W4399430757",
+   "doi": "https://doi.org/10.1016/j.system.2024.103356",
+   "title": "Unraveling the relationships among EFL teacher emotions, immunity, and teaching quality: A multilevel structural-equation modelling analysis",
+   "year": 2024,
+   "cited_by": 15,
+   "authors": [
+    "Anne Li Jiang",
+    "Ke Sun",
+    "Limin Tony Qin"
+   ],
+   "venue": "System",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b92d3e6a470f18b742dad551e99df2250aa1c20f",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4286355684",
+   "doi": "https://doi.org/10.1007/978-3-031-12848-6_10",
+   "title": "How Social Robots Can Facilitate Teaching Quality – Findings from an Explorative Interview Study",
+   "year": 2022,
+   "cited_by": 12,
+   "authors": [
+    "Stefan Sonderegger",
+    "Josef Guggemos",
+    "Sabine Seufert"
+   ],
+   "venue": "Lecture Notes in Networks and Systems",
+   "type": "conference-paper",
+   "abstract": "",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3899b7a2a2f8eb1e0eb9862520e077c146b88e68",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4412754093",
+   "doi": "https://doi.org/10.1007/s11858-025-01722-y",
+   "title": "Mathematics teaching quality in classrooms of different compositions in Norway",
+   "year": 2025,
+   "cited_by": 11,
+   "authors": [
+    "Trude Nilsen",
+    "Bas Senden",
+    "Wangqiong Ye",
+    "Armin Jentsch",
+    "Nani Teig",
+    "Johannes König"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "Educational inequalities are increasing globally, including in Norway. Many studies have highlighted the importance of teaching quality (TQ) in reducing these inequalities. However, it remains unclear how different classroom compositions shape TQ and how TQ is distributed between advantaged and disadvantaged classrooms in Norway. This knowledge is crucial for teacher education and educational policy, especially given that substantial compensatory funding is allocated to schools with high proportions of disadvantaged students. The present study examined the association between classroom composition and TQ in mathematics. We also examined the distribution of TQ and the number of teachers per classroom across classrooms of diverse compositions (in terms of socio-economic status (SES) and immigrant background). Two-level structural equation modelling was used to analyze data from a representative sample of 5th-graders from Norway (N = 3951) and Oslo (N = 922). To contextualize the results in terms of segregation and educational inequality across classrooms, the study also estimated the compositional effects of SES and immigration backgrounds on mathematics achievement across these classrooms. To examine the characteristics of TQ more deeply, we also analyzed video observations from a subsample of 15 Oslo classrooms (121 twenty-minute segments) using the TEDS-Instruct observational instrument. Findings from student questionnaires and the video study were consistent. Low-SES classrooms and those with many immigrants showed higher cognitive activation, a more supportive climate, and more teachers per classroom. In contrast, high-SES classrooms and those with few immigrants exhibited higher levels of classroom management. Implications for teacher education and further research are discussed.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6adb76a9f6f2cb470ee6e1c8854d8e6c2a521d39",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s11858-025-01722-y.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4312535175",
+   "doi": "https://doi.org/10.1007/978-3-031-13639-9_12",
+   "title": "Promoting Teaching Quality Through Classroom Observation and Feedback: Design of a Program in the German State of Baden-Württemberg",
+   "year": 2022,
+   "cited_by": 8,
+   "authors": [
+    "Evelin Herbein",
+    "Julia Larissa Maier",
+    "Benjamin Fauth"
+   ],
+   "venue": "Teacher Education, Learning Innovation and Accountability",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4386533568",
+   "doi": "https://doi.org/10.1080/00131911.2023.2250571",
+   "title": "The structure and predictors of instructional quality in private tutoring: a study among German private tutors",
+   "year": 2023,
+   "cited_by": 6,
+   "authors": [
+    "Anna Hawrot",
+    "A. Katharina Peters",
+    "Janina Roloff",
+    "Karin Guill"
+   ],
+   "venue": "Educational Review",
+   "type": "article",
+   "abstract": "Research on the instructional quality of private tutoring is scarce. Meanwhile, poor instructional quality may be a reason for the minimal or null effects of private tutoring on academic achievement reported in many studies. It is also not clear what makes a good private tutor. To fill in these gaps, the study examined whether the structure of instructional quality in private tutoring could be described using dimensions typically applied to classroom teaching. Moreover, it verified whether tutor enthusiasm for teaching and tutor emotional exhaustion, two central but under-researched antecedents of instructional quality, predicted the quality of private tutoring. We used data of 402 German private tutors (76.74% were female, 57.1% reported being either pre-service or in-service teachers). Confirmatory factor analyses confirmed the expected structure of instructional quality consisting of cognitive activation, classroom management, and student support. Latent regression analyses revealed enthusiasm and emotional exhaustion to predict the dimensions. The findings suggest that research on instructional quality in private tutoring can connect to research on instructional quality in regular lessons. Moreover, it might be fruitful for tutoring companies and parents to search for tutors who are enthusiastic about teaching.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e22610854bd578e6bd968093310fd92f87bfc7f1",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4392719401",
+   "doi": "https://doi.org/10.1123/jtpe.2023-0135",
+   "title": "Beliefs of German Prospective Physical Education Teachers: A Qualitative Examination Through the Lens of Teaching Quality",
+   "year": 2024,
+   "cited_by": 1,
+   "authors": [
+    "Sophie Engelhardt",
+    "Julia Hapke"
+   ],
+   "venue": "Journal of Teaching in Physical Education",
+   "type": "article",
+   "abstract": "Purpose: Prospective physical education teachers (PPETs) acquire beliefs during acculturation, which is the time before teacher education begins. Beliefs are based on shared experiences and influential in PPETs’ professional development. We examined German PPETs’ shared beliefs through the lens of teaching quality, comprising classroom management, student support, and cognitive activation. Method: Three focus group discussions were conducted, in which 13 German PPETs were instructed to work on shared lesson planning. The data were analyzed using reflexive thematic analysis. Findings: The PPETs believed that physical education should enable students’ participation in sports. Therefore, classroom management was reflected as “managing a physical education class as a prerequisite for the complexity of teaching.” Student support was reflected as “providing easy access to sports for all students.” Cognitive activation was reflected as “disregarding cognitive activation in favor of transmissive teaching.” The PPETs drew on their own physical education experiences as former students. Conclusion: Longitudinal studies focusing on cognitive activation are recommended.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d1b45ce14cea2f74b470ee27bfbf5892c87657e4",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W7246010308",
+   "doi": null,
+   "title": "Teacher Emotion Regulation Strategies in the Classroom: Associations with Teaching Quality and Student-Teacher Relationship",
+   "year": 2022,
+   "cited_by": 0,
+   "authors": [
+    "Irena Burić",
+    "Ana Butković",
+    "Barbara Balaž",
+    "Aleksandra Huić",
+    "Izabela Sorić"
+   ],
+   "venue": "CROSBI - Croatian Scientific Bibliography (CroRIS)",
+   "type": "conference-abstract",
+   "abstract": "Teaching is an emotional endeavor. To prevent interference of emotions with their job performance, teachers use different emotion regulation strategies which can have distinct effects on teaching quality and their relationship with students. Thus, in the present research, we examined the associations of emotion regulation strategies (i.e., reappraisal, suppression, and genuine expression of emotions) with three basic dimensions of teaching quality (i.e., cognitive activation, classroom management, and supportive climate) and student-teacher relationships (i.e., closeness and conflict). In total, 1, 043 Croatian secondary-school teachers, who provided self-reports on their emotion regulation strategies, were matched with 18, 673 of their students, who rated the teaching quality and student-teacher relationship. A multilevel analysis indeed indicated distinct associations of emotion regulation strategies with teacher performance–genuine expression of emotions was positively related to teaching quality, while suppression was negatively related to both teaching quality and student-teacher relationship. Surprisingly, reappraisal was unrelated to analyzed outcomes.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ]
+  }
+ ]
+}

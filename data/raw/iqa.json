@@ -1,0 +1,657 @@
+{
+ "id": "iqa",
+ "name": "Instructional Quality Assessment (IQA)",
+ "query": "\"Instructional Quality Assessment\"",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 86,
+  "preservice": 6,
+  "preservice_math": 5
+ },
+ "by_year": {
+  "2026": 12,
+  "2015": 11,
+  "2006": 9,
+  "2022": 9,
+  "2023": 6,
+  "2025": 6,
+  "2012": 4,
+  "2019": 4,
+  "2024": 4,
+  "2017": 3,
+  "2018": 3,
+  "2020": 3,
+  "2021": 3,
+  "2007": 2,
+  "2014": 2,
+  "2016": 2,
+  "2003": 1,
+  "2004": 1,
+  "2013": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W2131855198",
+   "doi": "https://doi.org/10.1086/666387",
+   "title": "Assessing Instructional Quality in Mathematics",
+   "year": 2012,
+   "cited_by": 244,
+   "authors": [
+    "Melissa D. Boston"
+   ],
+   "venue": "The Elementary School Journal",
+   "type": "article",
+   "abstract": "Assessments of instructional quality based on classroom observations and artifacts have the potential to measure and improve mathematics instruction and learning. This article describes the Instructional Quality Assessment (IQA) Mathematics Toolkit and examines its ability to identify the nature and quality of classroom instruction. The IQA assesses elements of ambitious instruction in mathematics; specifically, the level of instructional tasks and task implementation, opportunities for mathematical discourse, and teachers' expectations. Results are reported from a study of 13 middle school teachers in a mid-sized urban district, following a professional development initiative and the adoption of standards-based mathematics curricula. The IQA identified high-quality assignments and student work, and that teachers who utilized cognitively challenging tasks could maintain the cognitive demands in lesson observations. The IQA also identified that observed instruction lacked high-quality whole-group discussions. The article closes by discussing how IQA can provide feedback for instructional improvement at the district level.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/14866295695eab78d917b50a2d63786433ecff53",
+   "tldr": null,
+   "influential": 33,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4388516332",
+   "doi": "https://doi.org/10.1007/s41979-023-00112-x",
+   "title": "A Systematic Review of AI-Driven Educational Assessment in STEM Education",
+   "year": 2023,
+   "cited_by": 153,
+   "authors": [
+    "Fan Ouyang",
+    "Tuan Anh Dinh",
+    "Weiqi Xu"
+   ],
+   "venue": "Journal for STEM Education Research",
+   "type": "review",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/54b5563f6d4e918756fd6e71f967ad8603be49f2",
+   "tldr": "A systematic review examined the functions, algorithms, and effects of AI applications in STEM educational assessment and proposed educational and technological implications to guide the future practice and research of AI-driven educational assessment in STEM education.",
+   "influential": 5,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2755553157",
+   "doi": "https://doi.org/10.5951/mathteaceduc.3.2.0154",
+   "title": "A Comparison of Mathematics Classroom Observation Protocols",
+   "year": 2015,
+   "cited_by": 77,
+   "authors": [
+    "Melissa D. Boston",
+    "Jonathan David Bostic",
+    "Kristin Lesseig",
+    "Milan F. Sherman"
+   ],
+   "venue": "Mathematics Teacher Educator",
+   "type": "article",
+   "abstract": "In this article, we provide information to assist mathematics teacher educators in selecting classroom observation tools. We review three classroom observation tools: (1) the Reform-Oriented Teaching Observation Protocol (RTOP); (2) the Instructional Quality Assessment (IQA) in Mathematics; and (3) the Mathematical Quality of Instruction (MQI). We begin by describing each tool and providing examples of research studies or program evaluations using each tool. We then look across tools to identify each tool's specific focus, and we discuss how the features of each tool (and the protocol for its use) might serve as affordances or constraints in relation to the goals, purposes, and resources of a specific investigation. We close the article with suggestions for how each tool might be used by mathematics teacher educators to support teachers' learning and instructional change.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4afd5797b716cdb3c9f0577fbb27b56bbb177c7b",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W64789736",
+   "doi": null,
+   "title": "Assessing Academic Rigor in Mathematics Instruction: The Development of the Instructional Quality Assessment Toolkit. CSE Technical Report 672",
+   "year": 2006,
+   "cited_by": 69,
+   "authors": [
+    "Melissa D. Boston",
+    "Mikyung Kim Wolf"
+   ],
+   "venue": "National Center for Research on Evaluation, Standards, and Student Testing",
+   "type": "report",
+   "abstract": "The development of an assessment tool to measure the quality of instruction is necessary to provide an informative accountability system in education. Such a tool should be capable of characterizing the quality of teaching and learning that occurs in actual classrooms, schools, or districts. The purpose of this paper is to describe the development of the Academic Rigor in Mathematics (AR-Math) rubrics of the Instructional Quality Assessment Toolkit and to share the findings from a small pilot study conducted in the Spring of 2003. The study described in this paper examined the instructional quality of mathematics programs in elementary classrooms in two urban school districts. The study assessed the reliability of the AR-Math rubrics, the ability of the AR-Math rubrics to distinguish important difference between districts, the relationships between rubric dimensions, and the generalizability of the assignment collection. Overall, exact reliability ranged from poor to fair, though 1-point reliability was excellent. Even with the small sample size, the rubrics were capable of detecting difference in students' opportunities to learn mathematics in each district. The paper concludes by suggesting how the AR-Math rubrics might serve as professional development tools for mathematics teachers. The following are appended: (1) Score Distributions of AR-Math Lesson Observation Rubrics by District; (2) Score Distributions of AR-Math Assignment Rubrics by District; and (3) 2003 Draft Observation and Assignment Rubrics for Mathematics. (Contains 8 figures and 8 tables.)",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2786453333",
+   "doi": "https://doi.org/10.1007/s11858-018-0916-6",
+   "title": "The Instructional Quality Assessment as a tool for reflecting on instructional practice",
+   "year": 2018,
+   "cited_by": 63,
+   "authors": [
+    "Melissa D. Boston",
+    "Amber G. Candela"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/84933c9c290ac41548280378254956c39f038f5a",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2003810645",
+   "doi": "https://doi.org/10.1177/0042085915574528",
+   "title": "Middle School Mathematics Instruction in Instructionally Focused Urban Districts",
+   "year": 2015,
+   "cited_by": 62,
+   "authors": [
+    "Melissa D. Boston",
+    "Anne Garrison Wilhelm"
+   ],
+   "venue": "Urban Education",
+   "type": "article",
+   "abstract": "Direct assessments of instructional practice (e.g., classroom observations) are necessary to identify and eliminate opportunity gaps in students’ learning of mathematics. This study examined 114 middle school mathematics classrooms in four instructionally focused urban districts. Results from the Instructional Quality Assessment identified high percentages of lessons featuring cognitively challenging tasks, but declines in cognitive challenge during implementation and discussions. Overall instructional quality exceeded results from studies with nationally representative samples and paralleled results of studies of instructionally focused urban middle schools. Significant differences existed between districts, favoring the district with veteran teachers, long-term use of Standards-based curricula, and professional development initiatives.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/825e241125e291f1a4a2eb387634ffe0a1974720",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W39679553",
+   "doi": null,
+   "title": "Accountable Talk in Reading Comprehension Instruction. CSE Technical Report 670",
+   "year": 2006,
+   "cited_by": 51,
+   "authors": [
+    "Mikyung Kim Wolf",
+    "Amy C. Crosson",
+    "Lauren Β. Resnick"
+   ],
+   "venue": "National Center for Research on Evaluation, Standards, and Student Testing",
+   "type": "report",
+   "abstract": "This study examined the relationship between the quality of classroom talk and academic rigor in reading comprehension lessons. In addition, the study aimed to characterize effective questions to support rigorous reading comprehension lessons. The data were collected as a part of the Instructional Quality Assessment (IQA) pilot. The IQA is a tool-kit being developed to evaluate the quality of instruction. As for the indicators of instructional quality, IQA included a set of rubrics to measure the extent to which the classroom talk is accountable (Accountable Talk rubrics), the lesson is rigorous (Academic Rigor rubrics), and the teacher's expectations are communicated to the students (Clear Expectations rubrics). Specifically, Accountable Talk rubrics consist of seven dimensions in classroom talk: (1) \"participation,\" (2) \"teacher's linking ideas,\" (3) \"students' linking ideas,\" (4) \"asking for knowledge,\" (5) \"providing knowledge,\" (6) \"asking for rigorous thinking,\" (7) \"providing rigorous thinking.\" The data for this study included 21 reading comprehension lessons in several elementary and middle schools from three urban school districts. Quantitative analyses showed that the ratings on students' \"providing knowledge\" and \"providing thinking\" rubrics had strong, positive relationships with the rating of academic rigor. These results suggest that students' participation in classroom talk allows for a rigorous lesson. Qualitatively, the lesson transcripts were closely examined to find characteristics of teachers' questions that engage students in high-level thinking. This study also discussed implications for effective questioning in classroom and effective indicators for instructional quality. Rubrics of Accountable Talk and Academic Rigor is appended. (Contains 4 tables.)",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2185409225",
+   "doi": null,
+   "title": "Measuring Reading Comprehension and Mathematics Instruction in Urban Middle Schools: A Pilot Study of the Instructional Quality Assessment. CSE Technical Report 681",
+   "year": 2006,
+   "cited_by": 49,
+   "authors": [
+    "Lindsay Clare Matsumura",
+    "Sharon Cadman Slater",
+    "Brian W. Junker",
+    "Maureen Peterson",
+    "Melissa D. Boston",
+    "Michael D. Steele",
+    "Lauren Β. Resnick"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "report",
+   "abstract": "The quality of reading comprehension and mathematics instruction was explored in five urban middle schools using the Instructional Quality Assessment (IQA) toolkit (N = 34 teachers). The IQA is comprised of protocols for rating observed instruction and the quality of teachers' assignments with student work. The purpose of this research was to investigate the reliability and potential validity of the ratings of these data sources. Commensurate with other research on the quality of middle schools, our results indicated that the quality of instruction varied a great deal within schools and was of a \"basic\" quality overall. Results indicated a moderate to high level of reliability. Four assignments with student work yielded a stable estimate of quality in both content areas, and when teachers complied with the requirements of the research as few as two observations yielded a stable estimate of teaching quality in both content areas as well. The quality of teachers' observations and assignments were significantly associated in mathematics, but not in reading comprehension. Because of the small sample size it was not possible to apply multi-level models. The relation between the IQA and student achievement on the SAT-10 was explored using linear regression techniques. Results indicated that after controlling for students' prior achievement, socio-economic status (SES), ethnicity, language, and IEP status, the IQA assignment measure in reading comprehension predicted student achievement on the Total Reading, Reading Comprehension, and Vocabulary subscores of the SAT-10. The observation measure in reading comprehension predicted student outcomes on the Reading Comprehension subscore of the SAT-10 only. In mathematics, the quality of teachers' assignments predicted students' achievement on the Procedures subscore of the SAT-10. The quality of observed instruction in mathematics predicted students' achievement on the Procedures and Total Math subscores. Without accounting for clustering within classrooms and schools as multilevel models do, our linear regression analyses may lead to results that appear stronger than they actually are. Nevertheless our analyses indicate the direction of trend in these relationships and raise important questions regarding which data sources may be best (classroom assignments or observations) for measuring specific aspects of instruction and student outcomes. Additional research with larger samples of teachers is needed to make definit",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2317324895",
+   "doi": "https://doi.org/10.1037/e644942011-001",
+   "title": "Overview of the Instructional Quality Assessment",
+   "year": 2006,
+   "cited_by": 46,
+   "authors": [
+    "Brian W. Junker",
+    "Yanna J. Weisberg",
+    "Lindsay Clare Matsumura",
+    "Amy C. Crosson",
+    "Mikyung Kim Wolf",
+    "Allison Levison",
+    "Lauren Β. Resnick"
+   ],
+   "venue": "PsycEXTRA Dataset",
+   "type": "dataset",
+   "abstract": "Lauren Resnick and Brian Junker as authors, with a full list of correct authors on a subsequent page. This error was corrected on September 29th. The complete list of contributing authors is: Brian Junker, Yanna Weisberg,",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6dfcca1d3613968d35a9057ce027131f38f1623f",
+   "tldr": null,
+   "influential": 7,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2469390846",
+   "doi": "https://doi.org/10.1177/016146811611800507",
+   "title": "Teacher Knowledge and Instructional Quality of Beginning Teachers: Growth and Linkages",
+   "year": 2016,
+   "cited_by": 33,
+   "authors": [
+    "Laura M. Desimone",
+    "Eric D. Hochberg",
+    "Jennifer McMaken"
+   ],
+   "venue": "Teachers College Record: The Voice of Scholarship in Education",
+   "type": "article",
+   "abstract": "Background/Context We lack strong and consistent information about which measures of knowledge matter most for good teaching and student learning, and what are trajectories of improvement for novice teachers. Research Questions We explore the level, variation, and change in teacher knowledge and instruction in the first two years of teaching, the relationship between Mathematical Knowledge for Teaching (MKT) and more distal measures such as certification. Sample We studied 45 middle school math teachers in their first two years of teaching, in 11 districts of varying size and urban status in two southeastern and two mid-Atlantic states. Research Design and Analysis This is a longitudinal (two-year) study of natural variation, which includes descriptive, correlational, individual growth curve, and regression analyses. Data Collection Based on multiple administrations of survey data, MKT assessments, and classroom observations using the Instructional Quality Assessment (IQA), we developed measures of (a) the rigor of lesson activities and classroom discussion, (b) the quality of classroom discussion, (c) the relative emphasis on procedural versus higher-order cognitive demands, (d) the proportion of time spent on basic versus advanced math topics, and (e) the number of topics covered, or instructional breadth. Findings Key findings are as follows: (1) many beginning math teachers in our sample had neither a degree in math nor substantial coursework in math; (2) teachers generally had low MKT scores, a balanced approach to emphasizing cognitive demands, low levels of discussion quality, and substantial across-teacher variation in topic coverage; (3) teachers improved in some but not all measures of instructional quality; (4) there were no direct relationships between MKT and instructional quality; (5) we found little evidence that MKT is a better predictor of instructional quality than distal measures, but we did find suggestive evidence that MKT may help to explain their predictive power; (6) we found suggestive evidence that taking more advanced math courses predicts desirable teaching practices; and (7) the number of weeks of student teaching in math was consistently related to more rigorous instruction and less emphasis on basic topics. Conclusions These results have implications for shaping teacher preparation programs, teacher in-service professional development, and certification policies, as well as how we study new teachers and calibrate our expectat",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8eacd35449e4e0ae6a1ca034c117fe2a8e6ddb4f",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4237674825",
+   "doi": "https://doi.org/10.1037/e644922011-001",
+   "title": "Assessing Academic Rigor in Mathematics Instruction: The Development of the Instructional Quality Assessment Toolkit",
+   "year": 2006,
+   "cited_by": 28,
+   "authors": [
+    "Melissa D. Boston",
+    "Mikyung Kim Wolf"
+   ],
+   "venue": "PsycEXTRA Dataset",
+   "type": "dataset",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/69f012ccaa8c3b409f96541047de2ef8ccedab13",
+   "tldr": null,
+   "influential": 7,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4402732802",
+   "doi": "https://doi.org/10.1016/j.learninstruc.2024.102018",
+   "title": "Improving the teaching and learning of statistics",
+   "year": 2024,
+   "cited_by": 25,
+   "authors": [
+    "Robert C. Schoen",
+    "Christopher H. Rhoads",
+    "Alexandra Lane Perez",
+    "Tim Jacobbe",
+    "Lanrong Li"
+   ],
+   "venue": "Learning and Instruction",
+   "type": "article",
+   "abstract": "Structured Abstract Background Statistical literacy is more important now than ever. Mathematics teachers are often expected to teach statistics, but statistics and mathematics differ in important ways. The mathematics teaching workforce needs more opportunities to learn statistics and how to teach it accurately and effectively. Aims This study was designed to estimate the effects of an intervention. The intervention consisted of a combination of an inquiry-oriented curriculum replacement unit and teacher learning opportunities in statistics and probability. Primary outcomes of interest were instructional practice and student understanding of statistics and probability. Sample The study sample included seventh-grade teachers and their students (age 13) in a single, urban school district in the southeastern United States. There were 74 classrooms represented in the analytic sample for the instructional outcome and 2,283 students in the analytic sample for the student outcome. Methods Schools were randomly assigned to the treatment or control conditions with equal probability of assignment to condition. Treatment-condition teachers participated in four days of professional learning workshops focused on teaching a 20-day curriculum unit. The Instructional Quality Assessment was used to measure instructional practice. The Levels of Conceptual Understanding in Statistics assessment instrument was used to measure student learning outcomes. Data analysis used hierarchical linear modeling. Results Positive, statistically significant effects on both instructional practice (ES = .99) and student understanding of statistics (ES = .25) were found. Conclusions The study results indicate that the inquiry-oriented lessons in the curriculum—with the support of teacher-learning opportunities—can improve instruction and increase student learning in statistics.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6eae4ca632119008f729a828e3dc316c9ad06506",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.1016/j.learninstruc.2024.102018"
+  },
+  {
+   "openalex": "https://openalex.org/W3049014646",
+   "doi": "https://doi.org/10.1002/tea.21651",
+   "title": "Assessing instructional quality in science in the era of ambitious reforms: A pilot study",
+   "year": 2020,
+   "cited_by": 22,
+   "authors": [
+    "Miray Tekkumru‐Kisa",
+    "Courtney Preston",
+    "Zahid Kısa",
+    "Elif Oz",
+    "Jennifer Morgan"
+   ],
+   "venue": "Journal of Research in Science Teaching",
+   "type": "article",
+   "abstract": "Recent instructional reforms in science education bring a new vision that aims to move science teaching away from a focus on discrete facts covered at a superficial level to a focus on a smaller number of disciplinary core ideas that can be explored in depth. The success of these reforms depends on the instructional quality in science classrooms. Our goal in this paper is to introduce an instructional quality assessment tool that can provide a window into the extent to which students learn science through rigorous opportunities as envisioned in these reforms. We present the conceptual grounding of the tool and its development process with findings from a pilot test. Data collection involved in‐class assignments, students' work, and video‐records from nine science teachers' classrooms at a local school. The analysis revealed that the instructional quality assessment tool can reliably capture the variation in rigor in science classrooms. Specifically, the tool has the potential to assess elements of ambitious science teaching focusing on the rigor of tasks and talk that shape students' high‐level thinking and sensemaking in science classrooms. The article concludes by discussing future directions for the further development of this tool and the ways in which it can be used for instructional improvement and teacher learning.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3e607fc8c8f2a95ff64bdf53f8fe795a06e2cfbe",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4285613702",
+   "doi": "https://doi.org/10.23960/jpp.v12.i2.202214",
+   "title": "Competence of Secondary Science Teachers in Developing Self-Learning Modules",
+   "year": 2022,
+   "cited_by": 21,
+   "authors": [
+    "Nessel Auditor",
+    "Romel Cayao Mutya"
+   ],
+   "venue": "Jurnal Pendidikan Progresif",
+   "type": "article",
+   "abstract": "Competence of Filipino Secondary Science Teachers in Developing Self-Learning Modules. Objectives: This study investigates the competence of Filipino secondary science teachers in developing self-learning modules (SLMs) in terms of intellectual property compliance, learning competencies, instructional design and organization, instructional quality, assessment, and readability. Methods: Data were gathered from 68 Filipino teachers using simple random sampling and clustered sampling techniques. To analyze the data, frequency count and percentage, mean and standard deviation, and one–way Analysis of Variance (ANOVA) were utilized. Findings: Results revealed that science teachers were highly competent in developing SLMs across all six variables. Furthermore, there was a statistically significant difference in the competence in developing SLMs in terms of intellectual property compliance based on their highest educational attainment and in terms of the aspects of learning competencies, instructional design, and organization, and assessment based on their sex. Conclusions: Teachers’ competence is essential in improving the quality of performance in the learning process.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/278b4ae3fe9b8e7659197adf6dbfbad57767a490",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://jurnal.fkip.unila.ac.id/index.php/jpp/article/download/24243/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2346644144",
+   "doi": "https://doi.org/10.5951/jresematheduc.46.3.0270",
+   "title": "Generalizing From Observations of Mathematics Teachers' Instructional Practice Using the Instructional Quality Assessment",
+   "year": 2015,
+   "cited_by": 19,
+   "authors": [
+    "Anne Garrison Wilhelm",
+    "Sungyeun Kim"
+   ],
+   "venue": "Journal for Research in Mathematics Education",
+   "type": "article",
+   "abstract": "One crucial question for researchers who study teachers' classroom practice is how to maximize information about what is happening in classrooms while minimizing costs. This report extends prior studies of the reliability of the Instructional Quality Assessment (IQA), a widely used classroom observation toolkit, and offers insight into the often asked question: “What is the number of observations required to reliably measure a teacher's instructional practice using the IQA?” We found that in some situations, as few as three observations are needed to reliably measure a teacher's instructional practice using the IQA. However, that result depends on a variety of other factors.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f12adb1dd5792c24e5fdd9ce67edee7496cb36bd",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W158944039",
+   "doi": null,
+   "title": "Assessing the Quality of Online Instruction: Integrating Instructional Quality and Web Usability Assessments.",
+   "year": 2003,
+   "cited_by": 19,
+   "authors": [
+    "Anthony P. Ciavarelli"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "report",
+   "abstract": "A great deal has been written in the educational literature about the use of distance education, given the rapid expansion of the World Wide Web on the Internet. Web-based courses are now available or under development at many academic institutions and through corporate universities. Educators are concerned, however, about ensuring the quality of online courses, and many question whether online courses can maintain the same high standards of excellence as traditional classroom instruction. One way to ensure quality control over online instruction is to establish an ongoing instructional quality assessment process. This chapter discusses background information and several considerations for assessing the quality of online instruction. (Contains 47 references.)",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3152694464",
+   "doi": null,
+   "title": "Virtual Pre-Service Teacher Assessment and Feedback via Conversational Agents",
+   "year": 2021,
+   "cited_by": 18,
+   "authors": [
+    "Debajyoti Datta",
+    "Maria Phillips",
+    "James P. Bywater",
+    "Jennifer L. Chiu",
+    "G. S. Watson",
+    "Laura E. Barnes",
+    "Donald E. Brown"
+   ],
+   "venue": "Workshop on Innovative Use of NLP for Building Educational Applications",
+   "type": "conference-paper",
+   "abstract": "Conversational agents and assistants have been used for decades to facilitate learning. There are many examples of conversational agents used for educational and training purposes in K-12, higher education, healthcare, the military, and private industry settings. The most common forms of conversational agents in education are teaching agents that directly teach and support learning, peer agents that serve as knowledgeable learning companions to guide learners in the learning process, and teachable agents that function as a novice or less-knowledgeable student trained and taught by a learner who learns by teaching. The Instructional Quality Assessment (IQA) provides a robust framework to evaluate reading comprehension and mathematics instruction. We developed a system for pre-service teachers, individuals in a teacher preparation program, to evaluate teaching instruction quality based on a modified interpretation of IQA metrics. Our demonstration and approach take advantage of recent advances in Natural Language Processing (NLP) and deep learning for each dialogue system component. We built an open-source conversational agent system to engage pre-service teachers in a specific mathematical scenario focused on scale factor with the aim to provide feedback on pre-service teachers’ questioning strategies. We believe our system is not only practical for teacher education programs but can also enable other researchers to build new educational scenarios with minimal effort.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4283745042",
+   "doi": "https://doi.org/10.36088/islamika.v4i3.1902",
+   "title": "Model Media Interaktif Articulate Storyline Untuk Menumbuhkan Kemandirian Membaca Permulaan Peserta Didik SD",
+   "year": 2022,
+   "cited_by": 15,
+   "authors": [
+    "Yuni Yati",
+    "Sutama Sutama",
+    "Markhamah Markhamah"
+   ],
+   "venue": "ISLAMIKA",
+   "type": "article",
+   "abstract": "Obstacles that occur when teaching early reading in low grades are the lack of media used to help students learn to read and the lack of human resources in the use of technological devices, especially in the current pandemic era. This study aims to develop an Android-based interactive learning media for beginning reading with the help of Articulate Storyline software and determine the feasibility of the learning media. The method used is the Research & Development (R&D) method. The data collection technique was done through a questionnaire, the research instrument used a questionnaire sheet. This study resulted in Android-based applications and products assessed from the feasibility of using media as measured by the quality of content and objectives and instructional quality. Assessors are conducted by peers, on the assessment of the quality of content and objectives, the assessor states that the learning media is in the appropriate category, and based on the instructional quality assessment questionnaire on the trial, the learning media is also declared to be in the appropriate category so that the learning media can be used to assist the learning process.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/907a5d229403bbe0e0a39bf4339e01ecc905622d",
+   "tldr": "This study resulted in Android-based applications and products assessed from the feasibility of using media as measured by the quality of content and objectives and instructional quality.",
+   "influential": 0,
+   "oa_pdf": "https://ejournal.stitpn.ac.id/index.php/islamika/article/download/1902/1267"
+  },
+  {
+   "openalex": "https://openalex.org/W7124446720",
+   "doi": "https://doi.org/10.1007/s44217-025-01085-2",
+   "title": "A systematic review of MOOC platforms, evaluation frameworks and development of integrated model",
+   "year": 2026,
+   "cited_by": 14,
+   "authors": [
+    "Shahid Maqbool Mir",
+    "Nadim Akhtar Khan"
+   ],
+   "venue": "Discover Education",
+   "type": "review",
+   "abstract": "Purpose The study aims to systematically evaluate studies focused on the evaluation of Massive Open Online Course (MOOC) platforms and existing frameworks to evolve an integrated model for the comprehensive evaluation of MOOC platforms. Design/methodology/approach The study follows the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines, and the Web of Science (WoS) database was used to retrieve the data. A thematic analysis method was used to critically examine the existing frameworks identified in different studies to identify different criteria concerning various aspects of MOOC platforms. The identified criteria were further analysed to include different components concerning different aspects of MOOC platforms to propose a theoretically grounded integrated evaluation framework for MOOC platforms. Findings The findings highlight a diverse set of evaluation frameworks used in MOOC research, including Kirkpatrick’s Model, Quality Matters (QM) Evaluation Framework, and Web Content Accessibility Guidelines (WCAG). After critical analysis and discussion among peers, the study identified six major evaluation dimensions: course design and structure, learner engagement, instructional quality, assessment and learning outcomes, technical and administrative factors, and demographic and completion metrics. Furthermore, the results reveal that most MOOC research is concentrated in China, the UK and the US. Additionally, most studies employed quantitative and mixed-method approaches, with surveys being the most commonly used data-collection tool. Furthermore, xMOOC is a commonly studied platform, and the highest number of publications were published in 2024. Originality/value The study offers a unique integrated framework by synthesizing existing MOOC evaluation frameworks, providing a practical tool for the consistent and comprehensive assessment of MOOC platforms.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/60a1048a449b0abbfb6f12c6915849c5237e77b0",
+   "tldr": "The study offers a unique integrated framework by synthesizing existing MOOC evaluation frameworks, providing a practical tool for the consistent and comprehensive assessment of MOOC platforms.",
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.1007/s44217-025-01085-2"
+  },
+  {
+   "openalex": "https://openalex.org/W4382567126",
+   "doi": "https://doi.org/10.1007/978-3-031-36336-8_76",
+   "title": "Utilizing Natural Language Processing for Automated Assessment of Classroom Discussion",
+   "year": 2023,
+   "cited_by": 13,
+   "authors": [
+    "Nhat Tran",
+    "Benjamin Pierce",
+    "Diane J. Litman",
+    "Richard J. Correnti",
+    "Lindsay Clare Matsumura"
+   ],
+   "venue": "Communications in Computer and Information Science",
+   "type": "conference-paper",
+   "abstract": "",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4377985371",
+   "doi": "https://doi.org/10.56874/jeel.v3i2.883",
+   "title": "Evaluation of English Self-Learning Modules in the Implementation of Modular Distance Learning",
+   "year": 2023,
+   "cited_by": 13,
+   "authors": [
+    "Paul Joshua S. de Dios",
+    "Eunice Marie M. Bronzal",
+    "Airiks L. Lorda",
+    "Emharie D. Calleja",
+    "Cyra A. Carinan",
+    "Roldan C. Cabiles"
+   ],
+   "venue": "Journal of English Education and Linguistics",
+   "type": "article",
+   "abstract": "In response to the call that education must continue in the midst of the COVID- 19 pandemic, Self-Learning Modules (SLM) became the Department of Education’s primary learning resource in the implementation of a wide-scale Modular Distance Learning. With the educational landscape being confronted with numerous concerns that questions the quality of its SLMs, their evaluation plays an extremely crucial role in pursuit of quality education. The study evaluated English Self-Learning Modules used by Grade 7 students in the First Quarter and propose an enhanced learning material that will be helpful in their modular distance learning experience. The study sought to answer the following questions: (1) What are the strengths and weaknesses of the Self-Learning Modules in terms of: Intellectual Property Rights Compliance, Learning Competencies, Instructional Design and Organization, Instructional Quality, Assessment, and, Readability?; (2) What are the Alternative Interventions suggested to strengthen the identified weaknesses in the Self-Learning Modules?; and, (3) What Enhanced Self-Learning Modules may be proposed based on the strengths and weaknesses of the evaluated materials? Using a purposive sampling, the Key Informants of the study included a total of eight (8) English teachers coming from three different secondary school locales from Legazpi City Division namely: Legazpi City National High School, Gogon High School and Cabangan High School. The study used a mixed method using a Descriptive –Evaluative Design where Key Informants answered a Survey Questionnaire and underwent Key Informants Interview to record the strengths and weaknesses of the Self-Learning Modules. Thematic analysis and percentage were used in the study to identify salient themes from qualitative and quantitative responses of the participants, respectively. Relevant findings revealed that the strengths of Self-Learning Modules are (1) accuracy in citations, (2) copyright compliance (3) proper acknowledgement of the references, (4) accuracy in content, (5) appropriate presentation of objectives, (6) logical organization of content, (7) integration of valuable traits, (8) development of 21st century skills, (9) alignment of assessments to lesson objectives and (10) appropriateness of content and vocabulary to the learners’ level. On the other hand, Self-Learning Modules displayed weaknesses on the following areas: (1) rotten links, (2) missing bibliographies and references, (3) unpacking o",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2f55be6c269284a08cbc2729e5144a9a521f1a9c",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://jurnal.stain-madina.ac.id/index.php/je2l/article/download/883/872"
+  },
+  {
+   "openalex": "https://openalex.org/W129577764",
+   "doi": null,
+   "title": "Measuring reading comprehension and mathematics instruction in urban middle schools: A pilot study of the Instructional Quality Assessment (CSE Technical Report 681)",
+   "year": 2006,
+   "cited_by": 13,
+   "authors": [
+    "Lindsay Clare Matsumura",
+    "Sharon Cadman Slater",
+    "Brian W. Junker",
+    "Maureen Peterson",
+    "Melissa D. Boston",
+    "Michael D. Steele",
+    "Lauren Β. Resnick"
+   ],
+   "venue": "D-Scholarship@Pitt (University of Pittsburgh)",
+   "type": "book",
+   "abstract": "The quality of reading comprehension and mathematics instruction was explored in five urban middle schools using the Instructional Quality Assessment (IQA) toolkit (N = 34 teachers). The IQA is comprised of protocols for rating observed instruction and the quality of teachers' assignments with student work. The purpose of this research was to investigate the reliability and potential validity of the ratings of these data sources. Commensurate with other research on the quality of middle schools, our results indicated that the quality of instruction varied a great deal within schools and was of a \"basic\" quality overall. Results indicated a moderate to high level of reliability. Four assignments with student work yielded a stable estimate of quality in both content areas, and when teachers complied with the requirements of the research as few as two observations yielded a stable estimate of teaching quality in both content areas as well. The quality of teachers' observations and assignments were significantly associated in mathematics, but not in reading comprehension. Because of the small sample size it was not possible to apply multi-level models. The relation between the IQA and student achievement on the SAT-10 was explored using linear regression techniques. Results indicated that after controlling for students' prior achievement, socio-economic status (SES), ethnicity, language, and IEP status, the IQA assignment measure in reading comprehension predicted student achievement on the Total Reading, Reading Comprehension, and Vocabulary subscores of the SAT-10. The observation measure in reading comprehension predicted student outcomes on the Reading Comprehension subscore of the SAT-10 only. In mathematics, the quality of teachers' assignments predicted students' achievement on the Procedures subscore of the SAT-10. The quality of observed instruction in mathematics predicted students' achievement on the Procedures and Total Math subscores. Without accounting for clustering within classrooms and schools as multilevel models do, our linear regression analyses may lead to results that appear stronger than they actually are. Nevertheless our analyses indicate the direction of trend in these relationships and raise important questions regarding which data sources may be best (classroom assignments or observations) for measuring specific aspects of instruction and student outcomes. Additional research with larger samples of teachers is needed to make definit",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2731913186",
+   "doi": null,
+   "title": "Beyond Summative Evaluation: The Instructional Quality Assessment as a Professional Development Tool. CSE Technical Report 691",
+   "year": 2006,
+   "cited_by": 13,
+   "authors": [
+    "Amy C. Crosson",
+    "Melissa D. Boston",
+    "Allison Levison",
+    "Lindsay Clare Matsumura",
+    "Lauren Β. Resnick",
+    "Mikyung Kim Wolf",
+    "Brian W. Junker"
+   ],
+   "venue": "National Center for Research on Evaluation, Standards, and Student Testing",
+   "type": "conference-paper",
+   "abstract": "In order to improve students' opportunities to learn, educators need tools that can assist them to reflect on and analyze their own and others' teaching practice. Many available observation tools and protocols for studying student work are inadequate because they do not directly engage educators in core issues about rigorous content and pedagogy. In this conceptual paper, we argue that the Instructional Quality Assessment (IQA)--a formal toolkit for rating instructional quality that is based primarily on classroom observations and student assignments--has strong potential to support professional development within schools at multiple levels. We argue that the IQA could be useful to \"teachers\" for analyzing their own and their colleagues' practice; additionally, the IQA could aid the efforts of \"principals\" in their work as instructional leaders, identifying effective practitioners to help lead professional development within a school and targeting professional development needs that would require external support. Although the IQA was designed for summative, external evaluation, we argue that the steps taken to improve the reliability of the instrument--particularly the efforts to make the rubric descriptors for gradations of instructional quality as transparent as possible--also serve to make the tool a resource for professional growth among educators. The following are appended: (1) Abridged Version of the Principles of Learning; (2) Relationship between Checklist Ratings and Rubric Scores; and (3) Accountable Talk Function Checklist. (Contains 3 notes, 1 table, and 1 figure.)",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4280639688",
+   "doi": "https://doi.org/10.1007/s11858-022-01365-3",
+   "title": "Characteristics of Chinese high-quality mathematics lessons from a lesson structure perspective",
+   "year": 2022,
+   "cited_by": 12,
+   "authors": [
+    "Xinlian Li",
+    "Zhang Shu",
+    "Yiming Cao"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d7b8ef014dc193210c552495c689c1567ce0fea5",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4224331065",
+   "doi": "https://doi.org/10.1145/3524610.3527906",
+   "title": "QuLog: data-driven approach for log instruction quality assessment",
+   "year": 2022,
+   "cited_by": 11,
+   "authors": [
+    "Jasmin Bogatinovski",
+    "Sasho Nedelkoski",
+    "Alexander Acker",
+    "Jorge Cardoso",
+    "Odej Kao"
+   ],
+   "venue": "IEEE International Conference on Program Comprehension (ICPC)",
+   "type": "conference-paper",
+   "abstract": "In the current IT world, developers write code while system operators run the code mostly as a black box. The connection between both worlds is typically established with log messages: the developer provides hints to the (unknown) operator, where the cause of an occurred issue is, and vice versa, the operator can report bugs during operation. To fulfil this purpose, developers write log instructions that are structured text commonly composed of a log level (e.g., \"info\", \"error\"), static text (\"IP {} cannot be reached\"), and dynamic variables (e.g. IP {}). However, opposed to well-adopted coding practices, there are no widely adopted guidelines on how to write log instructions with good quality properties. For example, a developer may assign a high log level (e.g., \"error\") for a trivial event that can confuse the operator and increase maintenance costs. Or the static text can be insufficient to hint at a specific issue. In this paper, we address the problem of log quality assessment and provide the first step towards its automation. We start with an in-depth analysis of quality log instruction properties in nine software systems and identify two quality properties: 1) correct log level assignment assessing the correctness of the log level, and 2) sufficient linguistic structure assessing the minimal richness of the static text necessary for verbose event description. Based on these findings, we developed a data-driven approach that adapts deep learning methods for each of the two properties. An extensive evaluation on large-scale open-source systems shows that our approach correctly assesses log level assignments with an accuracy of 0.88, and the sufficient linguistic structure with an F1 score of 0.99, outperforming the baselines. Our study highlights the potential of the data-driven methods in assessing log instructions quality.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8e9e2f07780e6af9c773bd43fb564d5452822d25",
+   "tldr": "This paper starts with an in-depth analysis of quality log instruction properties in nine software systems and identifies two quality properties: correct log level assignment assessing the correctness of the log level, and sufficient linguistic structure assessing the minimal richness of the static text necessary for verbose event description.",
+   "influential": 0,
+   "oa_pdf": "https://arxiv.org/pdf/2204.02618"
+  },
+  {
+   "openalex": "https://openalex.org/W3094359024",
+   "doi": "https://doi.org/10.48550/arxiv.2010.12710",
+   "title": "Improving Classification through Weak Supervision in Context-specific Conversational Agent Development for Teacher Education",
+   "year": 2020,
+   "cited_by": 11,
+   "authors": [
+    "Debajyoti Datta",
+    "Maria Phillips",
+    "Jennifer L. Chiu",
+    "Watson, Ginger S.",
+    "James P. Bywater",
+    "Laura E. Barnes",
+    "Donald E. Brown"
+   ],
+   "venue": "arXiv",
+   "type": "preprint",
+   "abstract": "Machine learning techniques applied to the Natural Language Processing (NLP) component of conversational agent development show promising results for improved accuracy and quality of feedback that a conversational agent can provide. The effort required to develop an educational scenario specific conversational agent is time consuming as it requires domain experts to label and annotate noisy data sources such as classroom videos. Previous approaches to modeling annotations have relied on labeling thousands of examples and calculating inter-annotator agreement and majority votes in order to model the necessary scenarios. This method, while proven successful, ignores individual annotator strengths in labeling a data point and under-utilizes examples that do not have a majority vote for labeling. We propose using a multi-task weak supervision method combined with active learning to address these concerns. This approach requires less labeling than traditional methods and shows significant improvements in precision, efficiency, and time-requirements than the majority vote method (Ratner 2019). We demonstrate the validity of this method on the Google Jigsaw data set and then propose a scenario to apply this method using the Instructional Quality Assessment(IQA) to define the categories for labeling. We propose using probabilistic modeling of annotator labeling to generate active learning examples to further label the data. Active learning is able to iteratively improve the training performance and accuracy of the original classification model. This approach combines state-of-the art labeling techniques of weak supervision and active learning to optimize results in the educational domain and could be further used to lessen the data requirements for expanded scenarios within the education domain through transfer learning.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2cdb3e8652643d65da0f46b3d6e5d5350a46ef1a",
+   "tldr": "This approach combines state-of-the art labeling techniques of weak supervision and active learning to optimize results in the educational domain and could be further used to lessen the data requirements for expanded scenarios within the education domain through transfer learning.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2806940554",
+   "doi": "https://doi.org/10.1007/978-3-319-91059-8_9",
+   "title": "Preservice Mathematics Teachers’ Effective Use of Technology: Analyzing the Cognitive Demands of Technology-Based Instructional Activities",
+   "year": 2018,
+   "cited_by": 4,
+   "authors": [
+    "Ahmet Oğuz Akçay",
+    "Melissa D. Boston"
+   ],
+   "venue": "ICME-13 Monographs",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5fa2d4e7ebe5b6adaa48a22b77fd517253c3675e",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3047193835",
+   "doi": null,
+   "title": "Improving Elementary School Mathematics Instruction with Principal Coaching and Peer Collaboration: A Pilot Experimental Study",
+   "year": 2020,
+   "cited_by": 2,
+   "authors": [
+    "Colleen Melnyk"
+   ],
+   "venue": "Fordham Research Commons (Fordham University)",
+   "type": "dissertation",
+   "abstract": "Teacher quality accounts for as much as 30% of the variation for in-school factors that influence student achievement. Previous studies have found no significant relationship between teachers’ education, experience, or certification and student outcomes. Therefore, researchers must shift the focus to specific, high-leverage classroom practices and high-impact interactions between teachers and students as the source of student achievement. This pilot experimental study explored the extent to which teachers’ instructional skills improved after participating in an intensive principal coaching-based evaluation cycle, augmented by peer interaction and peer coaching through teacher study groups. The Instructional Quality Assessment measured the quality of mathematics instruction in relation to inquiry-oriented instruction. The results support the research hypothesis that the experimental group would show greater improvement to their teaching. Teachers in the experimental group showed an overall mean pre-test score of 16.83 and a mean post-test score of 24.67. Pairwise comparisons of marginal means revealed that the intervention group scored an average of 12.1 points higher on post-test scores when controlling for pre-test scores.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2995749244",
+   "doi": null,
+   "title": "A Single Case Study on the Influence of Feedback on the Instructional Quality of a Preservice Elementary Teacher in Mathematics: The Instructional Quality Assessment Toolkit as a Resource",
+   "year": 2018,
+   "cited_by": 0,
+   "authors": [
+    "Makini Campbell Sutherland"
+   ],
+   "venue": "STARS (University of Central Florida)",
+   "type": "article",
+   "abstract": "The purpose of this single case study was to determine if a preservice elementary teacher's instruction would be influenced by feedback on mathematics lessons. The focus of the research was on the use of the Instructional Quality Assessment (IQA) (Boston 2012) toolkit as an integral part in the feedback process. The IQA toolkit provides number ratings as well as qualitative descriptive ratings of various aspects of the mathematics lesson, defined under two constructs, or groups, labeled Academic Rigor and Accountable Talk. The researcher evaluated a preservice teacher's instruction on three occasions and facilitated feedback sessions following those observation sessions, integrating the number ratings of the IQA toolkit with the qualitative descriptions of expectations. It was found that there was an increase in ratings for both constructs of Academic Rigor and Accountable Talk over the period of three feedback cycles. There was a difference in how the students were facilitated in instruction over the three observations. The teacher became more aware of some of her behaviors in the classroom that contributed to the type of instruction given to students. In reviewing the literature, there was limited evidence of the use of the IQA toolkit for the iterative process of teaching, feedback, and teaching informed by feedback. This research is therefore useful in expanding the use of the IQA toolkit for feedback purposes. Preservice teachers as well as in-service teachers can benefit from feedback focused on mathematics teaching that makes them more aware of their strengths and weaknesses so they are able to adjust instruction based on the feedback received.",
+   "groups": [
+    "top_preservice"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,671 @@
+{
+ "id": "icalt",
+ "name": "ICALT Observation Instrument",
+ "query": "ICALT AND (observation OR teaching)",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 62,
+  "preservice": 5,
+  "preservice_math": 0
+ },
+ "by_year": {
+  "2023": 10,
+  "2022": 6,
+  "2018": 5,
+  "2020": 5,
+  "2026": 5,
+  "2021": 4,
+  "2025": 4,
+  "2014": 3,
+  "2016": 3,
+  "2019": 3,
+  "2003": 2,
+  "2009": 2,
+  "2010": 2,
+  "2017": 2,
+  "2024": 2,
+  "2007": 1,
+  "2011": 1,
+  "2012": 1,
+  "2015": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W2801392632",
+   "doi": "https://doi.org/10.1080/13540602.2018.1465404",
+   "title": "The relationship between beginning teachers’ stress causes, stress responses, teaching behaviour and attrition",
+   "year": 2018,
+   "cited_by": 661,
+   "authors": [
+    "Ruth Harmsen",
+    "Michelle Helms‐Lorenz",
+    "Ridwan Maulana",
+    "Klaas van Veen"
+   ],
+   "venue": "Teachers and Teaching",
+   "type": "article",
+   "abstract": "In this study, the relationships between beginning teachers’ perceived stress causes, stress responses, observed teaching behaviour and attrition is investigated employing structural equation modelling (SEM). A total of 143 BTs were surveyed using the Questionnaire on the Experience and Evaluation of Work-BTs (QEEW-BT). Teaching behaviour was observed using the ICALT observation instrument. Results show that BTs’ perceived negative pupil aspects relate positively to the stress responses perceived tension, discontent and negative emotions. Negative emotions, in turn, are negatively associated with observed teaching behaviour. This study also shows that discontent positively relates to attrition. Additionally, this study provides important cues to improve professional support programmes for BTs.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8b527b3efba0081bb48aca351fd0bd7ff104b1ef",
+   "tldr": null,
+   "influential": 17,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/13540602.2018.1465404?needAccess=true"
+  },
+  {
+   "openalex": "https://openalex.org/W2102261514",
+   "doi": "https://doi.org/10.1080/00131880701369651",
+   "title": "Quality of teaching in four European countries: a review of the literature and application of an assessment instrument",
+   "year": 2007,
+   "cited_by": 399,
+   "authors": [
+    "Wim J.C.M. van de Grift"
+   ],
+   "venue": "Educational Research",
+   "type": "article",
+   "abstract": "Background From 2002 onwards, initiatives and first steps for the project International Comparative Analysis of Learning and Teaching (ICALT) have been taken by the inspectorates of education in England, Flanders (Belgium), Lower Saxony (Germany) and The Netherlands. The inspectorates of education in these European countries reviewed the results of research on the basic characteristics of good and effective teaching and selected standards and indicators for an observation instrument that could be used to evaluate the quality of teaching. The inspectorates from these countries jointly developed an instrument to observe and analyse the quality of learning and teaching in primary schools. Purpose The observation instrument was piloted for reliability and inter-rater reliability, and for validity, in the four countries. Sample Mathematics lessons in England, Flanders (Belgium), Lower Saxony (Germany) and The Netherlands were observed in 854 classrooms, with children who were about 9 years old when they started the school year. Design and methods Inspectors in the four countries were trained in the proper use of the observation instrument, and used the instrument during their own inspections or evaluations. Results This study shows that the quality of teaching in the four countries can be compared in a reliable and valid way as regards five aspects: ‘efficient classroom management’, ‘safe and stimulating learning climate’, ‘clear instruction’, ‘adaptation of teaching’ and ‘teaching–learning strategies’. Conclusions It is found that only a few percentage points of difference between teachers are due to differences existing in the four countries. Furthermore, it may be concluded that the five aspects of quality of teaching are positively and significantly correlated with pupil involvement, attitude, behaviour and attainment.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3f21e137929800b4229fbcb34b9a085ce7a6491f",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2571205566",
+   "doi": "https://doi.org/10.1080/00220973.2016.1268086",
+   "title": "Developing an Instrument for Teacher Feedback: Using the Rasch Model to Explore Teachers' Development of Effective Teaching Strategies and Behaviors",
+   "year": 2017,
+   "cited_by": 175,
+   "authors": [
+    "Rikkert M. van der Lans",
+    "Wim J.C.M. van de Grift",
+    "Klaas van Veen"
+   ],
+   "venue": "The Journal of Experimental Education",
+   "type": "article",
+   "abstract": "This study connects descriptions of effective teaching with descriptions of teacher development to advance an initial understanding of how effective teaching may develop. The study's main premise is that descriptions of effective teaching develop cumulatively where more basic teaching strategies and behaviors are required before teachers may advance to more complex teaching behaviors. The sample incorporates teaching behaviors observed across 878 classrooms. Teaching behaviors were observed using the International Comparative Analysis of Learning and Teaching (ICALT) observation protocol. Using Rasch analysis, the study reveals that 31 of 32 effective teaching behaviors fit cumulative ordering. The ordering also parallels descriptions of teacher development. Together the results indicate that the instrument is a potentially useful tool to describe teachers' development of effective teaching.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c2e6ac37fa59786bb4bb17d37661f2e9acdbaf2e",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/00220973.2016.1268086?needAccess=true"
+  },
+  {
+   "openalex": "https://openalex.org/W3033084648",
+   "doi": "https://doi.org/10.1080/09243453.2020.1777170",
+   "title": "Observed teaching behaviour in secondary education across six countries: measurement invariance and indication of cross-national variations",
+   "year": 2020,
+   "cited_by": 77,
+   "authors": [
+    "Ridwan Maulana",
+    "Stéfanie C. H. André",
+    "Michelle Helms‐Lorenz",
+    "James Ko",
+    "Seyeoung Chun",
+    "Abid Shahzad",
+    "Yulia Irnidayanti",
+    "Okhwa Lee",
+    "Thelma DE JAGER",
+    "Thys Coetzee",
+    "Nurul Fadhilah"
+   ],
+   "venue": "School Effectiveness and School Improvement",
+   "type": "article",
+   "abstract": "Effective teaching is a key factor in educational effectiveness and improvement. To facilitate the knowledge exchange regarding effective teaching in secondary education internationally, there has been a growing interest in using classroom observation measures. However, little is known regarding the comparability of observation measures across various national contexts (measurement invariance). Consequently, comparing effective teaching behaviour across contexts is compromised by issues of construct and measurement equivalence. In the present study, we investigated measurement invariance of the International Comparative Analysis of Learning and Teaching (ICALT) for measuring teaching behaviour across various national contexts including the Netherlands, South Korea, South Africa, Indonesia, Hong Kong-China, and Pakistan. Results showed that ICALT indicates full strict invariance in four out of the six countries, which provides a possibility to compare teaching behaviour in the Netherlands, South Korea, South Africa, and Indonesia. South Korea indicated the highest quality of teaching behaviour, while Indonesia indicated the lowest.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/094b3e8b7c5828eb23624fb9bece49f8cf128cf1",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/09243453.2020.1777170?needAccess=true"
+  },
+  {
+   "openalex": "https://openalex.org/W4382462311",
+   "doi": "https://doi.org/10.1007/978-3-031-31678-4_10",
+   "title": "Teaching Quality in Indonesia: What Needs to Be Improved?",
+   "year": 2023,
+   "cited_by": 47,
+   "authors": [
+    "Yulia Irnidayanti",
+    "Nurul Fadhilah"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book-chapter",
+   "abstract": "Based on international testing results (e.g., PISA, 2015; TIMSS, 2015), the performance of Indonesian students remains poor. The low quality of education in Indonesia is determined by many factors, including the teacher’s quality. Teachers have a very strategic role in the learning process. Effective teaching behavior is used as an indicator of teaching quality and is the main target of this study, which is needed to improve the teaching quality of teachers in Indonesia. Research on effective, evidence-based, teaching behavior has identified six domains of effective teaching behavior, which are relevant to the Indonesian context. In this chapter, we will describe Indonesian secondary school teachers’ teaching behavior based on trained observers’ and students’ reports. The ICALT and My Teacher Questionnaire were used to gather data across 13 provinces in Indonesia, covering about 375 teachers and 6410 students. The quality level of effective teaching behavior was examined, and similarities and differences between observers and student reports were discussed. This study result shows the profile of teacher teaching quality in Indonesia that can be used as a basis for policy making related to improving teaching and professional development of teachers in Indonesia.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6c856f644516e39ad8b898009694659644531532",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/978-3-031-31678-4_10.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4388198575",
+   "doi": "https://doi.org/10.3390/educsci13111075",
+   "title": "Teaching in a Shared Classroom: Unveiling the Effective Teaching Behavior of Beginning Team Teaching Teams Using a Qualitative Approach",
+   "year": 2023,
+   "cited_by": 37,
+   "authors": [
+    "Dries Mariën",
+    "Ruben Vanderlinde",
+    "Elke Struyf"
+   ],
+   "venue": "Education Sciences",
+   "type": "article",
+   "abstract": "This study aims to gain insight into the experiences of beginning team teaching teams and the dimensions of effective teaching behavior that are perceived as clear added value in their pedagogical practices. Sixteen beginning team teaching teams from twelve different elementary schools participated in team interviews. The more complex dimensions of effective teaching behavior, based on the International Comparative Analysis of Learning and Teaching (ICALT) framework, such as adaptive teaching and activating learning, were perceived as clear added value in their team teaching practices. Meanwhile, the more basic teaching dimensions—including efficient classroom management, providing clear instruction, and creating a safe and stimulating learning climate—were reported to a lesser extent.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/10b4064a067be9cead1243410451aaf95db5188d",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://www.mdpi.com/2227-7102/13/11/1075/pdf?version=1698368185"
+  },
+  {
+   "openalex": "https://openalex.org/W4205303648",
+   "doi": "https://doi.org/10.21009/jpud.142.12",
+   "title": "E-Comic: Media for Understanding Flood Disaster Mitigation in Early Childhood Education",
+   "year": 2020,
+   "cited_by": 31,
+   "authors": [
+    "Rafika Septia Artha",
+    "Dadan Suryana",
+    "Farida Mayar"
+   ],
+   "venue": "JPUD - Jurnal Pendidikan Usia Dini",
+   "type": "article",
+   "abstract": "The existence of several early childhood education institutions in Indonesia, such as in the Riau Province region, often faces the risk of catastrophic floods overflowing the Kampar River resulting in casualties. The results of preliminary research found that children lacked insight into flood disaster mitigation, and schools did not have appropriate mitigation programs or media. This study aims to develop a product in the form of an E-Comic to introduce flood disaster mitigation in a practical and effective early childhood education. Research and development procedures in this study using the ADDIE model. The data collection techniques for this study were the results of expert validation, practicality tests, and media effectiveness tests on children aged 5-6 years using the mitigation understanding instrument and descriptive statistical analysis of Aiken's V validation. Flood disaster is very suitable for use in early childhood learning, with the average Aiken's V result by material experts is 89% and media expert is 96%. E-Comic practicality with an average percentage of 85.5% and effectiveness test results with an average value of 90%. It can be concluded that the E-Comic introduction of flood disaster mitigation in Kindergarten children is suitable for use as a learning medium and has a practical and effective quality. Keywords: E-Comic, Flood Disaster Mitigation References: Apriyani, R., Sumarni, S., & Rukiyah, R. (2018). Pengembangan Media Pembelajaran Komik Tema Alam Semesta untuk Anak. Cakrawala Dini: Jurnal Pendidikan Anak Usia Dini, 9(2), 110–124. https://doi.org/10.17509/cd.v9i2.11004 Azizah, N., & Khanafiyah, S. (2014). Pengaruh Komik Sains dalam Pembelajaran IPA terhadap Pengembangan Karakter Siswa di Kecamatan Semarang Tengah. 3(3), 34–42. https://doi.org/10.15294/upej.v3i3.4329 Bolton-Gary, C. (2012). Connecting Through Comics: Expanding Opportunities for Teaching and Learning. 7. Branch, R. M. (2009). Instructional Design: The ADDIE Approach. Springer US. https://doi.org/10.1007/978-0-387-09506-6 Courtis, A. (2012). Tech Module: Using Comic Life in the Classroom. 61. S. Syarah, E. Yetti, L. Fridani, Yufiarti, Hapidin, B. Pupala. (2019). Electronic Comics in Elementary School Science Learning for Marine Conservation. Jurnal Pendidikan IPA Indonesia, 8(4). https://doi.org/10.15294/jpii.v8i4.19377 Ersoy, Ş., & Koçak, A. (2016). Disasters and earthquake preparedness of children and schools in Istanbul, Turkey. Geomatics, Natural Hazards and Ris",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/90dd3108ac50551defd8177e8a60d6a7cead58b0",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://journal.unj.ac.id/unj/index.php/jpud/article/download/17519/10390"
+  },
+  {
+   "openalex": "https://openalex.org/W2803513908",
+   "doi": "https://doi.org/10.1016/j.stueduc.2018.05.005",
+   "title": "Learning to teach: Effects of classroom observation, assignment of appropriate lesson preparation templates and stage focused feedback",
+   "year": 2018,
+   "cited_by": 21,
+   "authors": [
+    "Tamar Tas",
+    "Thoni A. M. Houtveen",
+    "Wim J.C.M. van de Grift",
+    "Melissa Willemsen"
+   ],
+   "venue": "Studies In Educational Evaluation",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/48d424058c43416fac89d9715e9a5627d511eb7f",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S0191491X17302730"
+  },
+  {
+   "openalex": "https://openalex.org/W4385211458",
+   "doi": "https://doi.org/10.3389/feduc.2023.1068938",
+   "title": "Observing secondary school teachers’ effective teaching behavior in the Netherlands, England, and the United States using the ICALT observation instrument",
+   "year": 2023,
+   "cited_by": 19,
+   "authors": [
+    "Ridwan Maulana",
+    "Alison Kington",
+    "James Ko",
+    "Xiangyuan Feng",
+    "Michelle Helms‐Lorenz",
+    "Ben Looker",
+    "Kimberley Hibbert-Mayne",
+    "Karen Blackmore"
+   ],
+   "venue": "Frontiers in Education",
+   "type": "article",
+   "abstract": "Introduction The purpose of this study was to examine measurement invariance in observer scoring of effective teaching behavior in three secondary education contexts–the Netherlands, England, and the United States. It also aimed to describe what effective teaching behavior looks like in secondary education across the three education contexts. Methods A uniform observation measure called International Comparative Analysis of Learning and Teaching (ICALT) was used to observe teachers. Results Results revealed that the hypothesized factor structure of effective teaching behavior was confirmed for the Dutch and English data, but not for the US data. Teachers in the Netherlands showed higher levels of more basic teaching behaviors, but lower levels of more complex teaching behaviors, compared to teachers in England. Discussion Implications of the findings are discussed.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2a20890c060999eb3356d0545f7f39ff08e2a0e6",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://www.frontiersin.org/articles/10.3389/feduc.2023.1068938/pdf?isPublishedV2=False"
+  },
+  {
+   "openalex": "https://openalex.org/W4382462405",
+   "doi": "https://doi.org/10.1007/978-3-031-31678-4_9",
+   "title": "Dialogic Interactions in Higher Vocational Learning Environments in Mainland China: Evidence Relating to the Effectiveness of Varied Teaching Strategies and Students’ Learning Engagement",
+   "year": 2023,
+   "cited_by": 18,
+   "authors": [
+    "Yanmin Zhao",
+    "Marc Kleinknecht",
+    "James Ko"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book-chapter",
+   "abstract": "The study aims to explore students’ learning in the vocational classroom learning environment and the teaching practices of vocation-oriented subjects in Chinese higher vocational institutions. Based on sixty lesson observations, four selected videotaped lessons were used to conduct in-depth dialogic interaction analysis of teacher-led (the teacher to students), student-led (students to the teacher), students to students, and students to the course content according to ICALT and CETIT dimensions of effective teaching. Vocational collaborative learning and adaptive instructions were analysed through the in-class activities of the learning processes that students were engaged in within the classroom. Findings suggest that dialogic teaching in classrooms enhanced practical understanding in specialised vocational subjects and students’ learning engagement, for example, classroom practices such as small group teaching of vocational skills and lesson activities connected to work-related learning situations. The study also reveals that a built-in flexible teaching arrangement stimulates vocational students’ involvement in collaborative learning and promotes interactions between students’ classroom-based training activities. The study implies that effective dialogic classroom learning environments should integrate vocational students’ career learning and work-based instructions.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/22fc6240e9aed0c99c074299eda89e6177e526dd",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/978-3-031-31678-4_9.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W107306578",
+   "doi": null,
+   "title": "The effect of differentiated instruction on student mathematics achievement in primary school classrooms",
+   "year": 2014,
+   "cited_by": 18,
+   "authors": [
+    "Quinten Mulder"
+   ],
+   "venue": null,
+   "type": "dissertation",
+   "abstract": "Differentiated instruction becomes more and more important in primary education, because students of the same age differ in the extent to which they need instruction and support during learning. Providing differentiated instruction means adapting instruction to the needs of students. It is assumed that differentiated instruction leads to more student achievement, but that is not clear. The aim of this study was to determine to what extent differentiated instruction has effect on student mathematics achievement in primary school classrooms.\r\n Twenty-four primary school teachers in the Netherlands were observed three times by three observers with the purpose of determining the extent of differentiated instruction to explore what effect this has on mathematics achievement. The participants were selected on the basis of non-random sampling. The instrument used for the observations was developed for this study, partly based on the theoretical framework and partly based on the ICALT observation instrument from Van de Grift. Student mathematics achievement was measured through CITO mathematics test results. Multi-level analyses were performed to identify the effect of differentiated instruction on student mathematics achievement.\r\n \tResults showed that differentiated instruction has no statistically significant effect on student mathematics achievement, which was against expectations. The relationship between differentiated instruction and mathematics achievement was positive, which means that the more the teacher differentiates, the higher the mathematics achievement of the students is. However, this can also be due to chance. This result may be due to the low variation between the extent of differentiated instruction provided by the teachers. The low variation may have been influenced by the way the data was collected. The conducted evaluations of teacher behavior were quite strict, making it difficult for teachers to obtain sufficient scores on providing differentiated instruction. Another reason for the low variation between teachers may have been the selection of the schools that was made by Focus staff. Focus staff selected strong, average and weak achievement-oriented approach schools to promote variation between the schools. However, this selection tells nothing about individual teachers within schools. If schools are selected as weak achievement-oriented schools, there is still much variation possible in the abilities of teachers within those schools. Re",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2972299391",
+   "doi": "https://doi.org/10.1111/emip.12267",
+   "title": "Same, Similar, or Something Completely Different? Calibrating Student Surveys and Classroom Observations of Teaching Quality Onto a Common Metric",
+   "year": 2019,
+   "cited_by": 17,
+   "authors": [
+    "Rikkert M. van der Lans",
+    "Wim J.C.M. van de Grift",
+    "Klaas van Veen"
+   ],
+   "venue": "Educational Measurement: Issues and Practice",
+   "type": "article",
+   "abstract": "Using item response theory, this study explores whether student survey and classroom observation items can be calibrated onto a common metric of teaching quality. The data comprises 269 lessons of 141 teachers that were scored on the International Comparative Analysis of Learning and Teaching (ICALT) observation instrument and the My Teacher student survey. Using Rasch model concurrent calibration, items from both instruments were calibrated onto a common one‐dimensional metric of teaching quality. Most items were found to fit the model. Challenges pertain mainly to items measuring teaching students learning strategies and differentiation. Explanations for these difficulties are discussed.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1b2488cc164a5afa79afcebb804a1fe631ce5c6f",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://pure.rug.nl/ws/files/99112535/Lans_et_al_2019_Educational_Measurement_Issues_and_Practice.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2165867728",
+   "doi": "https://doi.org/10.1007/978-1-4419-1551-1_17",
+   "title": "Practices in Old Age ICT Education",
+   "year": 2009,
+   "cited_by": 16,
+   "authors": [
+    "Minnamari Naumanen",
+    "Markku Tukiainen"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f6bc568b60579b3c34b5f004b249dafeee8d08e8",
+   "tldr": "This chapter presents the experience gained from guiding elderly into the use of computers and Internet from three contexts and presents principles from literature on old age education based on cognitive aging (compensating and supporting the deficiencies and strengths) not forgetting the impact of empowerment by current ICTs in the life of elderly people.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4312928772",
+   "doi": "https://doi.org/10.21009/jpud.161.01",
+   "title": "Instilling Children's Ocean Literacy Through Comic Media: STEAM to R-SLAMET Learning Design for ECE educators",
+   "year": 2022,
+   "cited_by": 12,
+   "authors": [
+    "Hapidin",
+    "Erie Siti Syarah",
+    "Yuli Pujianti",
+    "Winda Gunarti"
+   ],
+   "venue": "JPUD - Jurnal Pendidikan Usia Dini",
+   "type": "article",
+   "abstract": "Ocean literacy is currently at the forefront of the development of the notion of marine environmental sustainability. It is critical to compare ocean literacy ideas in curriculum standards. Comics Convey various messages of maritime insight content on integrated, contextual, and meaningful learning. This study aims to design STEAM (to R-SLAMET; Religion, Science, Literacy, Art, Math, Engineer, and Technology) learning that contains ocean literacy messages in a comic media. Through the qualitative research method with study case type, researchers seek to aid early childhood education (ECE) educators in designing R-SLAMET learning through the media to overcome maritime cultural literacy problems. The participants of this study consisted of three educators and 43 children. The findings show that the natural play experience of early childhood can be a source of inspiration to find ocean literacy through R-SLAMET learning activities. Contextual play by children becomes a reference for designing comic-based R-SLAMET learning. Comic media can integrate R-SLAMET learning in improving children's ocean literacy. Keywords: children ocean literacy, comic media, STEAM to R-SLAMET learning design References: Arthur, J. (1990). Cultural Literacy. College English, 52(3), 281–281. JSTOR. https://doi.org/10.2307/377758 Campbell, D. T., & Stanley, J. C. (2015). Experimental and Quasi-Experimental Designs for Research. Ravenio Books. https://books.google.co.id/books?id=KCTrCgAAQBAJ Castek, E. J., Hagerman, M. S., Woodard, R., Bonine, K., Coiro, J., Graville, C., Jordan, M., Mencher, R., Olivares, M., Smith, B. E., Stornaiuolo, A., Sult, L., Tan, E., Tucker-raymond, E., & Wen, W. (2019). Principles for Equity-centered Design of STEAM Learning-through-Making. 34–35. Chang, C.-C., Hirenkumar, T. C., & Wu, C.-K. (2021). The Concept of Ocean Sustainability in Formal Education—Comparative Ocean Literacy Coverage Analysis of the Educational Standards of India and the USA. Sustainability, 13(8), 4314. https://doi.org/10.3390/su13084314 Chujan, W., Kilenthong, W. T., Patricia, A., Robert, J., Richard, C., Charles, D., John, D., Jere, E., Leslie, A., Jerome, S., Robert, C., Bancroft, K., Lee, J., Carol, S., Lees, N., Mills, R., Haley, S., Eleanor, E., Robert, P., … Erden, F. T. (2019). An early evaluation of a HighScope-based curriculum intervention in rural Thailand. International Journal of Innovation, Creativity and Change, 12(103), 17–25. https://doi.org/10.7822/omuefd.604939 Cresw",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/aba8a67d8af9b6fd4322680e997a0553b1f62630",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://journal.unj.ac.id/unj/index.php/jpud/article/download/26762/12491"
+  },
+  {
+   "openalex": "https://openalex.org/W785207981",
+   "doi": null,
+   "title": "Distance Learning Management Based on Information Technology",
+   "year": 2014,
+   "cited_by": 10,
+   "authors": [
+    "Maria Andronie"
+   ],
+   "venue": "Contemporary Readings in Law and Social Justice",
+   "type": "article",
+   "abstract": "Distance learning reshaped itself in the recent years as a consequence of the general informatization of the modern society that affected all the domains of human life, from students studying alone using printed materials provided by teaching institutions to learning by playing educational games on the internet. Between these two extremes there are many approaches to distance learning, usually involving the use of technology (computers, mobile devices, wireless networks, internet and so on). Because the possibilities are numerous, managing the diversity of these approaches becomes a more and more difficult task to attain. Learning institutions, in order to keep pace with the student's requirements have to find the distance learning approaches that best satisfy the needs of their students and are also effective to transmit knowledge and abilities. Distance learning management must address multiple related issues. Among these can be enumerated: management of the learning type used to transmit knowledge and abilities to students; management of the relation between teacher, as the source of information, and students as the beneficiaries of learning (relation in time and space, according to the type of separation between them); management of the barriers that must be overcame to ensure effective learning processes; management of the communication necessary to transmit knowledge to the students; management of the relationship with other learning institutions (collaboration, complementarities etc.). In all of the above mentioned issues Information and Communication Technology (ITC distance learning management; information technology1. Previous ResearchThe management of distance learning programs by information technology specific tools emmerged with the advances in computers and communication networks that permitted real time communication and real time transmitting of learning content to the pearsons who are interested to study. Previous researches have been conducted in the field of eLearning and distance learning that stood at the basis of the present research. Among them we have to mention: Designing a Dynamic e-Learning Project Performance Evaluation Framework, Seventh IEEE International Conference on Advanced Learning Technologies (ICALT 2007); Measuring Learning Results: Creating Fair and Valid Assessments by Considering Findings from Fundamental Learning Research, by Will Thalheimer - A Work-Learning Research Publication 2007; Providing Learners with Feed",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4413353729",
+   "doi": "https://doi.org/10.1080/09243453.2025.2527742",
+   "title": "The value of assessing the generic teaching quality of Norwegian secondary education lessons: International Comparative Analysis of Learning and Teaching as a measure of effective teaching behavior",
+   "year": 2025,
+   "cited_by": 9,
+   "authors": [
+    "Ridwan Maulana",
+    "Michelle Helms‐Lorenz",
+    "Xiangyuan Feng"
+   ],
+   "venue": "School Effectiveness and School Improvement",
+   "type": "article",
+   "abstract": "Research on teacher effectiveness has consistently shown that teaching quality is a primary means for enhancing student learning and outcomes. Improving teaching quality has been a main goal of the educational improvement agenda. The field has witnessed a growing interest in using classroom observation instruments to facilitate the improvement of teaching quality in terms of effective teaching behavior. International Comparative Analysis of Learning and Teaching (ICALT) is a generic, non-subject-specific teaching observation instrument originally developed by the Dutch Inspectorate of Education in cooperation with the Central Inspectorates in several European countries. This research reveals the value of ICALT as a framework for assessing teaching quality, using two video-recorded Norwegian mathematics and language arts lessons as demonstrative materials. Results show that the use of ICALT provides useful information regarding the general quality of the observed individual lessons. General patterns and fine-grained differences between the observed lessons could be identified.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/14cab38abe111fc8ca99541e80d58902594a4758",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/09243453.2025.2527742?needAccess=true"
+  },
+  {
+   "openalex": "https://openalex.org/W4382245231",
+   "doi": "https://doi.org/10.1007/978-3-031-31678-4_13",
+   "title": "Teaching Effectiveness in Spain: Towards an Evidence–Based Approach for Informing Policymakers",
+   "year": 2023,
+   "cited_by": 8,
+   "authors": [
+    "Carmen María Fernández García",
+    "Mercedes Inda",
+    "María Paulina Viñuela Hernández"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book-chapter",
+   "abstract": "This chapter uses a three-stage process of documentary analysis to illustrate how teaching effectiveness is assessed and studied in Spain. We begin by presenting the Spanish legal context, giving a historical overview of the most important education legislation. This is important, as there have been several reforms over recent years, and because of the decentralized model in Spain, which means that competencies and responsibilities are split between the Ministry of Education, Culture, and Sport and the regional administrations in the autonomous communities. The second part focuses on educational innovations and effective teaching behaviors resulting from policy changes and the traditional and dominant paradigms in the Spanish educational landscape. We use the six teaching effectiveness domains from the ICALT project as a reference: safe learning climate, efficient classroom management, clarity of instruction, activating teaching, teaching-learning strategies, and differentiation. The third part describes empirical research undertaken in three autonomous communities in Spain to assess teaching quality. We look at organizational, human, and curricular factors which can help in interpreting teaching standards and their impact on student engagement. Finally, the conclusions from the research are considered and discussed in terms of potential policy recommendations and practical decisions at both regional and national levels about teachers’ initial training, continued training, and professional development.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5becf0b2357e5d0a296ebf2c774f4298fa28e854",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/978-3-031-31678-4_13.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4382245239",
+   "doi": "https://doi.org/10.1007/978-3-031-31678-4_17",
+   "title": "Secondary Education Teachers’ Effective Teaching Behaviour Across Five Countries: Does it Change Over Time?",
+   "year": 2023,
+   "cited_by": 7,
+   "authors": [
+    "Ridwan Maulana",
+    "Amanda Maraschin Bruscato",
+    "Michelle Helms‐Lorenz",
+    "Yulia Irnidayanti",
+    "Thelma DE JAGER",
+    "Ulziisaikhan Galindev",
+    "Amarjargal Adiyasuren",
+    "Abid Shahzad",
+    "Nurul Fadhilah",
+    "Seyeoung Chun",
+    "Okhwa Lee",
+    "Thys Coetzee",
+    "Pieter Moorer"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book-chapter",
+   "abstract": "Over the last decade, a limited number of studies have documented changes in effective teaching behaviour in secondary education over time. However, the studies are rather fragmented and heterogeneous in terms of measurements, contexts, and time intervals. This study aims to investigate changes in secondary school teachers’ teaching behaviour over time, by using a uniform observation instrument in five contrasting national contexts. The study focuses on the examination of inter- and intra-individual differences in teachers’ effective teaching behaviour across Indonesia, Mongolia, Pakistan, South Africa, and the Netherlands. A total of 3158 teachers across the five countries participated in this study. Their classroom lessons were observed by trained observers in the natural classroom setting longitudinally using a uniform observation measure called International Comparative Analysis of Learning and Teaching (ICALT). Results show that, in general, between-schools, between-teachers, and within-teacher differences are visible, with some degree of variations in proportion depending on the country and the type of teaching behaviour. Within-teacher differences are consistently large across countries. This provides evidence regarding the dynamic characteristics (i.e., change) of teaching behaviour cross-nationally. Implications for research and practice are discussed.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4382468443",
+   "doi": "https://doi.org/10.1007/978-3-031-31678-4_7",
+   "title": "Differences in Perceived Instructional Quality of the Same Classrooms with Two Different Classroom Observation Instruments in China: Lessons Learned from Qualitative Analysis of Four Lessons Using TEACH and ICALT",
+   "year": 2023,
+   "cited_by": 7,
+   "authors": [
+    "Jieyan Celia Lei",
+    "Zhijun Chen",
+    "James Ko"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book-chapter",
+   "abstract": "Research accumulated has suggested that narrowing instructional quality gaps can improve educational equity and the well-being of children in social and economic backgrounds. Considering that the disparity of instructional quality may affect educational inequality across different regions in China, this study explored how teaching quality varied in 30 lessons primary English classrooms in an economically disadvantaged province in China. This study adopted a mixed-method strategy with quantitative classroom observation data to select four lessons contrastive in teaching quality for subsequent qualitative analysis to explore classroom processes in-depth. Using two internationally validated classroom observation instruments, ICALT and TEACH, added a further dimension to examine how characteristics of instruments might influence perceived instructional quality. Results revealed that while both high-inference instruments were theoretically comparable in distinguishing teaching quality, only ICALT predicted learner engagement. While quantitative instruments could not provide detailed accounts of classroom processes, qualitative accounts of the four lessons could uncover the deep relationships between teacher-student interactions and differences in instructional quality. These findings suggest that conceptually similar instruments may vary in predictive power and that systematic qualitative analysis is indispensable in complementing high-inference instruments to provide an objective teacher evaluation.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/405392b3f77f8a694b20d0e1633eac88d66d7e40",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/978-3-031-31678-4_7.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4412844407",
+   "doi": "https://doi.org/10.1016/j.stueduc.2025.101494",
+   "title": "Teachers’ effective teaching behaviour during team teaching: A video-based observation study",
+   "year": 2025,
+   "cited_by": 6,
+   "authors": [
+    "Aron Decuyper",
+    "Mathea Simons",
+    "Ruben Vanderlinde"
+   ],
+   "venue": "Studies In Educational Evaluation",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d0ae5c45179268bee9a8432a116603c2759f0d53",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://biblio.ugent.be/publication/01K1QX1KYW37Y6H9A9QDW9ATVJ"
+  },
+  {
+   "openalex": "https://openalex.org/W3026036095",
+   "doi": "https://doi.org/10.54346/sjer.2020.29.1.53",
+   "title": "A Study on the Applicability of ICALT for Comparing Teaching Skills between Secondary Schools in Korea and Mongolia",
+   "year": 2020,
+   "cited_by": 6,
+   "authors": [
+    "Seyeoung Chun",
+    "Galindev Ulziisaikhan",
+    "Deuk-Joon Kim",
+    "Amarjargal Adiyasuren",
+    "Jieun Kim"
+   ],
+   "venue": "The SNU Journal of Education Research",
+   "type": "article",
+   "abstract": "이 연구의 목적은 한국과 몽골 중등교사의 수업전문성을 객관적이고 과학적인 방법으로 분석하고 비교하는 것이다. 이를 위해 ICALT 수업관찰도구를 활용하였으며 도구의 객관성을 검증하기 위해 다중집단 확인적 요인분석 (MG-CFA, Multiple Group Confirmative Factor Analysis)과 차별기능문항(DIF, Differential Item Functioning) 분석을 실시하였다. 분석결과 한국과 몽골 중등교사의 수업전문성은 동일한 요인구조로 구성되어 있으며 차별기능문항에 관계없이 동일한 해석이 가능한 것으로 나타났다. 이를 토대로 두 나라 중등교사의 수업전문성 차이를 검증한 결과 6개 영역(안전하고 고무적인 수업분위기, 효율적 운영, 명료하고 구조화된 수업, 집중적이고 활발한 수업, 개별화 학습지도, 교수·학습전략) 모두 통계적으로 유의한 수준에서 한국 교사의 수업전문성이 높은 것으로 나타났다. The purpose of this study is to analyse and compare the teaching skill between Korean and Mongolian secondary teachers in an scientific way by utilizing ICALT classroom observation tool. Multiple group confirmative factor analysis (MG-CFA) and differential item functioning (DIF) analysis were used to verify objectivity of tools. Results say that teaching skill of two countriesteachers is composed of the same factor structure, which supports comparison is possible regardless of some differential item functioning. By the result, statistically meaningful differences of teaching skill were found between Korean and Mongolian teachers, the former higher than the latter in all six domains(SSLC, EO, CSI, IAT, AIPID, TLS) by ICALT framework",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b18cec625f0efc123a4208988df2f4e9a7bd3e8a",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2930974035",
+   "doi": "https://doi.org/10.15833/kafeiam.24.4.755",
+   "title": "Analysis of teaching skill development by teaching career",
+   "year": 2018,
+   "cited_by": 6,
+   "authors": [
+    "Okhwa Lee",
+    "SoonSun Jang"
+   ],
+   "venue": "Korean Association for Educational Information and Media",
+   "type": "article",
+   "abstract": "본 연구의 목적은 교사경력에 따라 수업전문성이 어떻게 발달하는지 분석하는 데 있다. 교사의 수업전문성 분석을 위하여 ICALT 수업관찰 도구를 활용하여 충청남북, 대전, 울산 및 경기도 초․중등학교의 직접 수업관찰로 수집된 초․중등학교 수업 958건을 분석하였다. 분석 결과 교사의 수업전문성은 경력에 따라 발달하다가 낮아지다가 다시 올라가는 M자 유형을 그린다. 일반적으로 경력 15~17년을 정점으로 낮아지던 교사의 수업전문성은 22년을 기준으로 다시 상승하여 27년 사이에 두 번째 작은 정점을 찍고 하강하게 된다. 그러나 난이도가 높은 수업전문성은 교사의 은퇴 직전에 최고점을 보인다. 본 연구를 통해 교사는 경력별로 수업전문성에 관하여 발달 과업이 다르다는 것을 알아내었다. 교원의 경력별로 낮은 수준의 수업전문성으로부터 점차 더 복잡한 수업전문성을 발달 시켜 나가야 한다. 초임교사에게 난이도가 낮은 수업기술인 수업분위기나 수업의 효율적 운영에 관한 연수를 제공하고, 경력이 높아짐에 따라 난이도가 높은 교수학습 전략이나 개별화 수업에 관한 연수를 제공해야 할 것이다. 수업전문성 발달의 정체기에 들어가는 경력 교사들을 위해 그들의 전문성을 유지할 수 있는 방안이 필요할 것이다.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/46e155ecfb6203ec56fdf30ab11d8c4a5b3441b8",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2734437930",
+   "doi": "https://doi.org/10.17232/kset.33.2.517",
+   "title": "Analysis of teachers’ teaching effectiveness by utilizing the ICALT observation tool",
+   "year": 2017,
+   "cited_by": 6,
+   "authors": [
+    "Seyeoung Chun",
+    "Okhwa Lee",
+    "Me-ae Jeon"
+   ],
+   "venue": "Journal of Educational Technology",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8d63d268a1cb4acf8ccba34782941541a55329bb",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4293055514",
+   "doi": "https://doi.org/10.15366/reice2022.20.3.006",
+   "title": "Docencia Universitaria en Pandemia. Peculiaridades en los Grados de Educación",
+   "year": 2022,
+   "cited_by": 5,
+   "authors": [
+    "Carmen María Fernández García",
+    "Mercedes Inda",
+    "Susana Torío López",
+    "Omar García‐Pérez"
+   ],
+   "venue": "REICE Revista Iberoamericana sobre Calidad Eficacia y Cambio en Educación",
+   "type": "article",
+   "abstract": "The main objective of this paper is to study university students’ perception about teaching effectiveness, during 2020 confinement. Based on the general framework stablished by the ICALT- International Comparative Analysis of Learning and Teaching project, the research will focus on a theoretical model made up by six domains (safe learning climate, efficient classroom management, clarity of instruction, activating teaching, differentiation and teaching-learning strategies). The influence of all these factors on students’ behavioral and emotional engagement will also be studied, trying to verify the existence of differences between Education degrees’ students and all the others. 782 university students made up the sample. The instrument used to collect information was an adaptation to the Spanish university context of the My Teacher questionnaire (Van de Grift, 2007). Results suggest differences between the subjects of the first and second semester, and also in the evaluations carried out by the students of Education vs. other degrees. Among all teaching effectiveness domains, two are the most decisive due to their relationship with students' behavioral and emotional engagement: efficient classroom management and differentiation.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4399393498",
+   "doi": "https://doi.org/10.36948/ijfmr.2024.v06i03.21821",
+   "title": "Teachers’ Continuing Professional Development Initiatives as Predictor of the Quality of Teaching in E-Commerce",
+   "year": 2024,
+   "cited_by": 4,
+   "authors": [
+    "Qian Wang"
+   ],
+   "venue": "International Journal For Multidisciplinary Research",
+   "type": "article",
+   "abstract": "The study is about e-commerce teachers’ continuing professional development (CPD) initiatives and their quality of teaching. It determined whether the teachers’ CPD initiatives predict significantly their quality of teaching. In measuring the CPD initiatives of the respondents, the study utilized the following constructs: collaborative, reflective, constructive, digital, and financial initiatives. For the quality of teaching, the International Comparative Analysis of Learning and Teaching (ICALT) scale was used. It has the following sub-variables: safe learning climate, classroom management, clear instruction, activating teaching methods, learning strategies, and differentiation. Out of the five sub-variables of the CPD initiative, only collaborative, reflective, and constructive initiatives were proven predictors of teaching quality.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/59592233c7c460157b3adff21621fef931727bf5",
+   "tldr": "Out of the five sub-variables of the CPD initiative, only collaborative, reflective, and constructive initiatives were proven predictors of teaching quality.",
+   "influential": 0,
+   "oa_pdf": "https://www.ijfmr.com/papers/2024/3/21821.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4382463662",
+   "doi": "https://doi.org/10.1007/978-3-031-31678-4_14",
+   "title": "An Explanation of the ICALT Instrument’s Measurement of Teaching Quality in Relation to Teacher Education and Policy in South Korea",
+   "year": 2023,
+   "cited_by": 4,
+   "authors": [
+    "Seyeoung Chun",
+    "Okhwa Lee",
+    "Deuk-Joon Kim"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book-chapter",
+   "abstract": "The rapid development of South Korea’s educational system has attracted international interest. The country is well-known for its high student achievement, as indicated by the OECD PISA research, yet the causes for the high achievement remain unclear. Many argue that high teacher quality is an explanatory variable, even though accurate and rigorous measurement of teaching quality at both the practical and theoretical levels has yet to be established. The ICALT (International Comparative Analysis of Learning and Teaching) developed by van de Grift and colleagues in the Netherlands was recently utilized to assess the teaching quality of Korean teachers, and the results demonstrated a high level of teaching quality when compared to other countries. In this chapter, we discuss the relationship between the ICALT’s reported high level of teaching quality and teacher education and policy in South Korea. Several components of teacher education and policy are identified as factors that lead to the quality of the teaching force. They are the well-developed teacher training system, higher level of teachers’ socioeconomic status, in- & external-school supervision for enhancing teacher competency, and efficient personal administration for teachers including homeroom teacher, rotation and promotion.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2478096071",
+   "doi": "https://doi.org/10.1007/978-3-319-30295-9_21",
+   "title": "A Synthesizing Look Forward in Teaching, Learning, and Educational Leadership in the Digital Age",
+   "year": 2016,
+   "cited_by": 3,
+   "authors": [
+    "J. Michael Spector",
+    "Dirk Ifenthaler",
+    "Demetrios G. Sampson",
+    "Pedro Teixeira Isaias"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c0e0b64d457948f7e7ed2eaac7b6d3d25b6d9fb7",
+   "tldr": "This chapter offers a conceptual framework for research and development at multiple levels in support of improved teaching, learning, and educational systems in a wide variety of contexts.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4285061762",
+   "doi": "https://doi.org/10.3102/1886838",
+   "title": "Informed Intake: A Way to Improve Graduate Quality in Preservice Teacher Education?",
+   "year": 2022,
+   "cited_by": 2,
+   "authors": [
+    "Cor J. M. Suhre",
+    "Ridwan Maulana",
+    "Marjon Fokkens-Bruinsma"
+   ],
+   "venue": "American Educational Research Association Annual Meeting (AERA)",
+   "type": "conference-paper",
+   "abstract": "1. Objectives As the efficiency and effectiveness of pre-service teacher training programmes partly depends on characteristics of commencing students (cf. Tang et al., 2015), it is important to identify prior to entry which students need personal advice or extracurricular training in specific skills to achieve the pursued standards of effective teaching performance. In this contribution we report on the development of an online self-assessment instrument which can be used to identify critical student characteristics that make it difficult for students to achieve a good level of effective teaching performance during their internships in schools. 2. Perspective(s) Teaching effectively during internships and professional job settings after graduation depends on various factors, including students’ personality, job motivation, attitudes, and available soft skills (Tang et al., 2015). In addition to personality dimensions as conscientiousness, openness to experience and agreeableness (Salgado, 1997), efficient study and work management, communication, leadership and teamwork skills as well as cultural empathy may be important factors that contribute to effective teaching performance in internships (Dembo, 2004, Tang et al, 2015, McAllister & Irvine, 2002). 3. Methods, techniques, or modes of inquiry The diagnostic self-assessment instrument consisted of a combination of open questions regarding motivation to become a teacher and a series of multi-item scales to assess students’ personality, work management disposition and self-perceptions of skills concerning communication, leadership, cooperation with others and cultural empathy. The assessment was delivered online to students from three cohorts of qualified bachelor students who entered a two-year pre-service teacher programme. 4. Data sources, evidence, objects, or materials The data from the assessment were linked to data about students’ performance in three consecutive internships, collected with the ICALT observation instrument (Van de Grift et al., 2014) at three time points. Effective teaching performance data, converted to grades, were obtained from an administrative database provided by the departmental administration. The relationship between student characteristics and effective teaching grades was investigated by means of stepwise multiple regression analyses and a path analysis. 5. Results and/or substantiated conclusions or warrants for arguments/point of view The study showed that an efficient w",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/db04ce8c766eb1b1b48521776e205a0766630fa6",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3193217177",
+   "doi": null,
+   "title": "The Illusion of Perspective: Examining the dynamic between teacher effectiveness and self-efficacy",
+   "year": 2021,
+   "cited_by": 0,
+   "authors": [
+    "Ben Looker",
+    "Alison Kington",
+    "Kimberley Hibbert-Mayne"
+   ],
+   "venue": "Worcester Research and Publications (University of Worcester)",
+   "type": "conference-paper",
+   "abstract": "This presentation investigates the interplay of perception through data collected from secondary school teachers via the ICALT observation instrument and teacher questionnaire. This is set within a larger theoretical framework exploring the relationship of teacher effectiveness and teacher self-efficacy, drawing parallels where applicable, to previous research findings. This presentation presents findings from a longitudinal study which explored observed measures of effectiveness alongside teachers’ self-reported perceptions of their classroom efficacy. Focusing on the final wave of data collection, observational data were examined and compared with teachers’ questionnaire responses. Links between career phase, teacher-student relationships and teacher self-efficacy in the literature led to the examination of these concepts. Analyses of observed and perceived effectiveness identified variations in practice depending on career phase. In addition, principal component analysis suggested that constructs relating to student-teacher relationships featured heavily in teachers’ views of effectiveness.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "rehearsal",
+  "name": "Rehearsals and approximations of practice",
+  "short": "Coached rehearsals",
+  "kind": "framework",
+  "category": "Approximation of practice / performance task",
+  "subject": "Mathematics",
+  "grades": "K–12 (most work elementary)",
+  "developer": "Magdalene Lampert, Megan Franke, Elham Kazemi, Hala Ghousseini and colleagues (rehearsals); Pam Grossman and colleagues (pedagogies of practice framework)",
+  "summary": "Coached rehearsal is a teacher-education pedagogy in which a novice teaches a planned instructional activity to peers who play students, while a teacher educator pauses the action to coach, ask questions or redirect. It grows out of Grossman and colleagues' framework of representations, decompositions and approximations of practice. Rehearsals are not a scored instrument, but teacher educators often use them to give structured feedback on core practices and to observe what candidates can do.",
+  "dimensions": [
+    "Representations of practice",
+    "Decompositions of practice",
+    "Approximations of practice"
+  ],
+  "format": "A novice leads a short instructional activity (such as a whole-class discussion or counting routine) with peers acting as students; the teacher educator and peers can call time-outs for in-the-moment coaching. Some designs plant student errors to make the student role more realistic. Any scoring is local to the program.",
+  "practice_domains": [
+    "Eliciting & interpreting student thinking",
+    "Orchestrating discussion & discourse",
+    "Explanation & representation of content"
+  ],
+  "tq_layer": [
+    "Enacted instructional practice",
+    "Situated perception & decision-making"
+  ],
+  "pbte_uses": [
+    "Approximation (scoring rehearsals/simulations)",
+    "Decomposition (naming components of practice)",
+    "Feedback & coaching"
+  ],
+  "preservice_status": "Designed for PSTs",
+  "preservice_notes": "Rehearsals were developed in elementary mathematics methods courses to prepare novices for ambitious teaching (W305071837, W2102143840). Later work adapts them for secondary candidates, for example by planting student errors to practice responding to errors in discussion (W3049496651), coaching through questions (W2313200263), and multilingual learner practices (W4387164374). A review of 41 studies identified eight types of approximations and argued for a continuum of authenticity (W4368368799).",
+  "evidence_notes": "The evidence is mainly qualitative and design-based. Lampert and colleagues coded what teacher educators and novices worked on during rehearsals, with eliciting and responding to student thinking as a central focus (W2102143840). Kavanagh and colleagues address the critique that practice-based teacher education can become technocratic and identify features of approximations that support responsiveness to students' ideas (W2936654151). The harvested abstracts did not report rubrics with reliability evidence for scoring rehearsals.",
+  "access": "Open",
+  "access_note": "The pedagogy and many instructional activities are described in published articles; no license is needed.",
+  "considerations": [
+    "Choose a well-specified instructional activity so coaching can focus on a few practices.",
+    "Decide in advance when the coach will interrupt and what feedback will target.",
+    "Make the student role realistic, for example with scripted or planted errors.",
+    "If you score rehearsals, build and pilot a short rubric; none with reliability evidence appeared in the harvest.",
+    "Keep responsiveness to students' ideas in view so rehearsal does not become practicing isolated moves."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W2160053845",
+      "why": "Representations, decompositions and approximations of practice (Grossman et al.)"
+    },
+    {
+      "openalex": "https://openalex.org/W2160053845",
+      "why": "Grossman et al.'s framework of representations, decompositions and approximations of practice"
+    },
+    {
+      "openalex": "https://openalex.org/W2102143840",
+      "why": "Core analysis of coached rehearsals in ambitious mathematics teaching"
+    },
+    {
+      "openalex": "https://openalex.org/W305071837",
+      "why": "Early description of instructional activities and guided public rehearsal"
+    },
+    {
+      "openalex": "https://openalex.org/W290784876",
+      "why": "Decomposing mathematics discussion practice in an elementary methods course"
+    },
+    {
+      "openalex": "https://openalex.org/W2936654151",
+      "why": "Approximations of practice that support responsiveness; responds to critiques of PBTE"
+    },
+    {
+      "openalex": "https://openalex.org/W4368368799",
+      "why": "Synthesis of 41 studies on approximations of practice in mathematics teacher education"
+    },
+    {
+      "openalex": "https://openalex.org/W3049496651",
+      "why": "Planted errors in coached rehearsals with secondary mathematics candidates"
+    },
+    {
+      "openalex": "https://openalex.org/W3046136269",
+      "why": "Patterns of teacher time-outs in rehearsals (in-service)"
+    }
+  ],
+  "pst_papers": [
+    {
+      "openalex": "https://openalex.org/W2102143840",
+      "why": "Novice teachers rehearsed with teacher educators in methods courses"
+    },
+    {
+      "openalex": "https://openalex.org/W3049496651",
+      "why": "Secondary mathematics teacher candidates rehearsed responding to errors"
+    },
+    {
+      "openalex": "https://openalex.org/W2313200263",
+      "why": "Student teachers' rehearsals with in-the-moment coaching questions across four years"
+    },
+    {
+      "openalex": "https://openalex.org/W4387164374",
+      "why": "One PST's approximations of mathematics language routines"
+    },
+    {
+      "openalex": "https://openalex.org/W3004429018",
+      "why": "PSTs' written reflections on science rehearsals at three universities"
+    },
+    {
+      "openalex": "https://openalex.org/W2998288646",
+      "why": "Secondary mathematics PSTs developed assessment criteria through approximations (no abstract harvested)"
+    },
+    {
+      "openalex": "https://openalex.org/W4390347860",
+      "why": "Micro-teaching program built on core practices and approximations"
+    },
+    {
+      "openalex": "https://openalex.org/W3150020007",
+      "why": "Social studies PSTs used digital simulations to lead discussions"
+    }
+  ],
+  "related": [
+    "spt",
+    "mixedreality",
+    "noticing",
+    "corepractices",
+    "hlp"
+  ],
+  "verify": [
+    "kind is set to 'framework' because rehearsal is a pedagogy rather than a scored instrument; confirm this fits the site",
+    "Whether any published rubric for scoring mathematics rehearsals has reliability evidence"
+  ]
+}

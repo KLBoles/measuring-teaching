@@ -1,0 +1,527 @@
+{
+ "id": "artzt",
+ "name": "Artzt & Armour-Thomas observation and self-assessment framework",
+ "query": "\"Becoming a Reflective Mathematics Teacher\" OR (Artzt AND \"Armour-Thomas\")",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 27,
+  "preservice": 5,
+  "preservice_math": 5
+ },
+ "by_year": {
+  "2009": 3,
+  "2013": 3,
+  "2018": 3,
+  "2002": 2,
+  "2015": 2,
+  "2025": 2,
+  "1994": 1,
+  "2000": 1,
+  "2001": 1,
+  "2003": 1,
+  "2005": 1,
+  "2006": 1,
+  "2007": 1,
+  "2008": 1,
+  "2012": 1,
+  "2014": 1,
+  "2017": 1,
+  "2020": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W2729929573",
+   "doi": "https://doi.org/10.5951/mt.87.3.0195",
+   "title": "Connecting Research to Teaching: Problem Solving: Managing It All",
+   "year": 1994,
+   "cited_by": 73,
+   "authors": [
+    "Maria L. Fernandez",
+    "Nelda Hadaway",
+    "James W. Wilson",
+    "Anna O. Graeber"
+   ],
+   "venue": "Mathematics Teacher Learning and Teaching PK-12",
+   "type": "article",
+   "abstract": "Teachers and researchers have found that students presented with mathematics problems often begin performing calculations without giving much thought to the problem (e.g., Artzt and Armour-Thomas [1990]; Lester [1985]; Schoenfeld [1983, 1985a, 1985b, 1987]). Students often attend primarily to such surface features of the problem as context or type and the size of the given numbers. Such students often pursue unfruitful directions without monitoring or assessing their knowledge or actions, only to become frustrated and withdraw from the problem-solving activity. Schoenfeld (1983, 1985a, 1985b, 1987) presents examples of students' Jack of monitoring or managing their actions or knowledge during problem-solving episodes, which result in their pursuit of “wild mathematical geese.” Kilpatrick (1985) indicates that school instruction often reinforces students' impulsivity. Typically, students are not given much time to think about and make sense of the mathematics concepts they are learning. They are not encouraged to invoke managelial processes to monitor, regulate, or assess their understanding and actions. This article includes a blief review of research dealing with the individual's managelial processes during problem solving and discusses the implications of this research for problem-solving instruction.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6ced0a33a24b15e820a3cb0e045b9eca3d8a9353",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1794130236",
+   "doi": "https://doi.org/10.1111/ssm.12027",
+   "title": "Cross‐Cultural Study of Cognitive and Metacognitive Processes During Math Problem Solving",
+   "year": 2013,
+   "cited_by": 31,
+   "authors": [
+    "Barbara Cozza",
+    "Maria J. Oreshkina"
+   ],
+   "venue": "School Science and Mathematics",
+   "type": "article",
+   "abstract": "The purpose of this qualitative study was: (a) to explore the cognitive and metacognitive processes of mathematics problem‐solving discourse of 10‐year‐old students in Russia, Spain, Hungary, and the United States; and (b) to explore the patterns of social interactions during small group work. Data were analyzed using a cognitive/metacognitive framework adopted from Artzt and Armour‐Thomas. The analysis of think‐aloud transcripts, students' reflective journals, and field observation notes revealed similar patterns of cognitive/metacognitive processes of the problem‐solving discourse at the four research sites and distinct patterns of social interactions. Implications of how children used metacognition to impact learning during mathematics problem solving are discussed.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/545bfaab8f5578a7c7278616d2855fda9e2e5e26",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3148920600",
+   "doi": "https://doi.org/10.4324/9781315776941",
+   "title": "Becoming a Reflective Mathematics Teacher",
+   "year": 2015,
+   "cited_by": 30,
+   "authors": [
+    "Alice F. Artzt",
+    "Eleanor Armour-Thomas",
+    "Frances R. Curcio",
+    "Theresa J. Gurl"
+   ],
+   "venue": "Routledge eBooks",
+   "type": "book",
+   "abstract": "Ideal for preservice mathematics teachers who are taking methods courses or are student teaching, this research-based, activity-oriented guide offers a highly effective framework for teacher reflection and self-assessment. Highlighting inquiry-based, learner-centered teaching and grounded in a cognitive perspective, Becoming a Reflective Teacher of Mathematics, Third Edition features: Detailed observation instruments for observing other teachers Reflective activities that provide a structure for beginning teachers to think about their teaching Guidelines and instruments for supervisors to use when observing, conferencing with, and assessing beginning or student teachers The Third Edition of Becoming a Reflective Teacher of Mathematics is aligned with the latest standards for teaching mathematics including the Common Core State Standards-Mathematics, and the latest assessments for mathematics teacher certification which place a high priority on reflective practice. Thoroughly revised and updated throughout, the Third Edition continues to provide preservice and in-service mathematics teachers with practical ideas for developing and honing reflective and self-analytical skills needed to advance and improve instruction.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/602304f117afdb9c8899e145da8214c47352d1ef",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1822057960",
+   "doi": null,
+   "title": "Is Metacognitive Strategies Effective In Problem Solving",
+   "year": 2013,
+   "cited_by": 25,
+   "authors": [
+    "Sedat Kanadlı",
+    "Yılmaz Sağlam"
+   ],
+   "venue": "İlköğretim Online",
+   "type": "article",
+   "abstract": "Bu araştırmanın amacı; üstbilişsel davranışları olarak görülen soruyu anlamak için tekrar tekrar okumanın, soruyla ilgili şekiller (resim, tablo vb.) çizmenin, sonucun mantıksal ve matematiksel kontrolünü yapmanın (Wheatley, 1984; Garofalo ve Lester, 1985; Artzt ve Armour-Thomas, 1992; Georghiades, 2004; Schoenfeld, 2006) problem çözmeye etkisi olup olmadığını belirlemektir. Bu çalışma bir vaka incelemesidir ve araştırmanın çalışma grubunu, Gaziantep’te bir ilköğretim okulunda okuyan 25 tane 7. sınıf öğrencisi oluşturmuştur. Bu çalışma grubu amaçlı örnekleme yöntemiyle (Patton, 2002, s.230) belirlenmiştir. Veriler, sesli düşünme (think aloud) (Ericsson & Simon, 1980) yöntemi kullanılarak bir ses kayıt cihazı ile toplanmıştır. Ses kayıtları yazıya çevrilmiş daha sonra içerik (tümevarım) analizi yapılarak kategori ve kodlar tespit edilmiştir . Araştırmanın sonucunda soruyu tekrar tekrar okuma, soruyla ilgili şekil çizme, sonucun mantıksal ve matematiksel kontrolünü yapma yöntemlerinin alıştırma sorularının çözümünde etkili olduğu, problem çözümünde herhangi bir etkisinin olmadığı belirlenmiştir",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W1487409558",
+   "doi": "https://doi.org/10.5860/choice.39-4100",
+   "title": "Becoming a reflective mathematics teacher: a guide for observations and self-assessment",
+   "year": 2002,
+   "cited_by": 24,
+   "authors": [],
+   "venue": "Choice Reviews Online",
+   "type": "book-review",
+   "abstract": "Becoming a Reflective Mathematics Teacher: A Guide for Observations and Self-Assessment offers what every mathematics teacher educator or supervisor has been looking for. Ideally suited for use with students who are taking a methods course or who are student teaching, this activity-oriented, research-based text: *supplies detailed observation instruments that preservice teachers can use when they observe other teachers. Each instrument focuses on a critical aspect of instructional practice in mathematics (e.g., tasks, learning environment, discourse). In addition, it requires the observer to make conjectures regarding the teachers' underlying cognitions (e.g., knowledge, beliefs, goals) that might account for the instructional practice they observe. *offers reflective activities that provide a structure through which beginning teachers can think about their teaching in an insightful, thorough, and productive manner. Students can work through the activities over the period of a year. The structured observations and reflective activities are modular, and the framework applies to all observations of teaching, no matter what the instructional content. *includes guidelines and instruments for supervisors to use when observing, conferencing with, and assessing beginning or student teachers. The unique aspect of these guidelines and instruments is the link they make between teachers' cognitions and their instructional practice. All instruments and suggested activities are couched within a highly effective framework for teacher reflection and self-assessment that was developed in the spirit of the NCTM professional teaching standards. This framework is grounded in a cognitive perspective on learner-centered teaching. In Part I, the framework is explained and its validity is documented. Part II shows how teachers can use the framework to observe other teachers' classroom work, and to reflect on their own teaching. Part III offers case studies to help readers see how the method works.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W37809871",
+   "doi": null,
+   "title": "Becoming a Reflective Mathematics Teacher: A Guide for Observations and Self-Assessment. Studies in Mathematical Thinking and Learning Series.",
+   "year": 2002,
+   "cited_by": 22,
+   "authors": [
+    "Alice F. Artzt",
+    "Eleanor Armour-Thomas"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "book",
+   "abstract": "This activity-oriented book for preservice mathematics teachers who are taking methods courses or who have been student teaching offers a framework for teacher reflection and self- assessment. It supplies detailed observation instruments for observing other teachers, reflective activities, and guidelines and instruments for supervisors. There are eight chapters in three parts. Part 1, \"Philosophical Basis for the Model,\" includes (1) \"Toward an Understanding of Student-Centered Teaching\"; (2) \"A Framework for the Examination of Instructional Practice\"; (3) \"A Framework for the Examination of Teacher Cognition\"; and (4) \"Putting It All Together.\" Part 2, \"How To Use This Model,\" includes (5) \"Using the Model to Examine the Instructional Practice and Cognitions of Other Teachers\"; (6) \"Using the Model to Examine Your Own Instructional Practice and Cognitions\"; and (7) \"Using a Portfolio to Document How You Engage in Self-Assessment and Reflection.\" Part 3, \"Evidence: The Model in Action,\" includes (8) \"Case Studies of the Model in Action: Five Cases.\" Four appendixes present research results, observation forms, observation charts made by preservice teachers, and guides and forms for supervised observations. (Contains 100 references.)",
+   "groups": [
+    "top",
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W1491956384",
+   "doi": null,
+   "title": "Exploring mathematical literacy : the relationship between teachers’ knowledge and beliefs and their instructional practices",
+   "year": 2012,
+   "cited_by": 20,
+   "authors": [
+    "Johanna Jacoba Botha"
+   ],
+   "venue": "UpSpace Institutional Repository (University of Pretoria)",
+   "type": "dissertation",
+   "abstract": "South Africa is the first country in the world to offer Mathematical Literacy as a school subject. This subject was introduced in 2006 as an alternative to Mathematics in the Further Education and Training band. The purpose of this subject is to provide learners with an awareness and understanding of the role that mathematics plays in the modern world, but also with opportunities to engage in real-life problems in different contexts. A problem is the beliefs some people in and outside the classroom have regarding this subject such as teachers believing ML is the dumping ground for mathematics underperformers (Mbekwa, 2007). Another problem is the belief of some principals that any nonmathematics teacher can teach ML. In practice there is Mathematics teachers who teach ML in the same way that they teach Mathematics; non-Mathematics teachers who in many cases lack the necessary mathematical content knowledge and skills to teach ML competently; and Mathematics teachers who adapted their practices to teach ML using different approaches than those required for teaching Mathematics. Limited in-depth research has been done on the ML teachers, what they believe and what knowledge is required to teach this subject effectively and proficiently. The purpose of this study is to investigate the way in which ML is taught in a limited number of classrooms with the view to exploring the relationship between ML teachers’ knowledge and beliefs and their instructional practices. According to Artzt, Armour-Thomas and Curcio (2008) the instructional practice of the teacher plays out in the classroom where teachers’ goals, knowledge and beliefs serve as the driving force behind their instructional efforts to guide and mentor learners in their search for knowledge. To accomplish this aim, an in-depth case study was conducted to explore the nature of teachers’ knowledge and beliefs about ML as manifested in their instructional practices. A qualitative research approach was used in which observations and interviews served as data collection techniques enabling me to interpret the reality as I became part of the lives of the teachers. My study revealed that there is a dynamic but complex relationship between ML teachers’ knowledge and beliefs and their instructional practices. The teachers’ knowledge, but not their stated beliefs were reflected in their instructional practices. Conversely, in one case, the teacher’s instructional practice also had a positive influence on her knowle",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4206022601",
+   "doi": "https://doi.org/10.21009/jrpmj.v2i1.10446",
+   "title": "Proses Kognitif dan Metakognitif Siswa dalam Memecahkan Masalah Matematika",
+   "year": 2020,
+   "cited_by": 18,
+   "authors": [
+    "Tian Abdul Aziz",
+    "Mustafa Buğra Akgül"
+   ],
+   "venue": "Jurnal Riset Pendidikan Matematika Jakarta",
+   "type": "article",
+   "abstract": "Penelitian ini dilakukan untuk menginvestigasi proses kognitif dan metakognitif siswa yang memiliki tingkat kemampuan matematika yang tinggi dalam aktivitas pemecahan masalah dalam kelompok kecil. Dengan menggunakan studi kasus dan model pemecahan masalah yang dikembangkan oleh Artzt dan Armour-Thomas, penelitian ini mengungkap aktivitas pemecahan masalah dari tiga siswa SMP kelas 8 yang menempuh studi di salah satu sekolah menengah swasta di Kota Ankara, Turki. Dalam kelompok kecil, siswa menunjukkan aktivitas kognitif dan metakognitif yang selalu bergantian. Aktivitas metakognitif merupakan aktivitas yang paling menonjol dan memainkan peranan penting dalam proses menemukan penyelesaian dari masalah yang diberikan. Wawancara terhadap siswa juga dilakukan untuk menginvestigasi cara berpikir, kontribusi, dan kesadaran yang mempengaruhi interaksi dan aktifitas pemecahan masalah mereka. Kemampuan matematika siswa yang tinggi membuat interaksi dalam kelompok kecil menjadi lebih fleksibel. Penelitian ini menjadi dasar yang kuat untuk penelitian selanjutnya mengenai aktivitas pemecahan masalah matematika dalam kelompok kecil bagi siswa yang memiliki kemampuan matematika tingkat tinggi.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f8045c115ede85e9e3f5720669d0be18f6ae370e",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://journal.unj.ac.id/unj/index.php/jrpmj/article/download/10446/9093"
+  },
+  {
+   "openalex": "https://openalex.org/W1513663738",
+   "doi": "https://doi.org/10.1163/9789087900977_018",
+   "title": "Students’ Metacognitive Problem-Solving Strategies in Solving Openended Problems in Pairs",
+   "year": 2006,
+   "cited_by": 18,
+   "authors": [
+    "Luis Tirtasanjaya Lioe",
+    "Kai Fai Ho",
+    "John Gordon Hedberg"
+   ],
+   "venue": "BRILL eBooks",
+   "type": "book-chapter",
+   "abstract": "Lioe, Ho and Hedberg describe the metacognitive behaviours of students as they solve open-ended mathematical problems. Using Artzt and Armour-Thomas’s framework, they examine both the regulation patterns and the cooperative levels of the students’ problem-solving techniques. They suggest a redesigned pedagogy that encourages more non-routine and open-ended problems to enhance critical thinking and further develop metacognitive skills.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/45680b412e7b43f20388917a3a496cef78032951",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2545922864",
+   "doi": null,
+   "title": "Developing the repertoire of heuristics for mathematical problem solving, project 1: establishing baseline data for mathematical problem solving practices in Singapore schools",
+   "year": 2009,
+   "cited_by": 16,
+   "authors": [
+    "Su Kwang Teong",
+    "John Gordon Hedberg",
+    "Kai Fai Ho",
+    "Luis Tirtasanjaya Lioe",
+    "John Yeun Siew Tiong",
+    "Khoon Yoong Wong",
+    "Yanping Fang"
+   ],
+   "venue": "NIE Digital Repository (National Institute of Education, Nanyang Technological University)",
+   "type": "report",
+   "abstract": "List of Figures 3 List of Tables 5 Introduction 7 Overview 7 Background 8 The Mathematical Problem Solving Suite of Studies 8 Literature Review 9 Mathematics Problem Solving 9 Metacognition and Problem Solving 11 Mathematical tasks as developed by the teachers 14 Methodology 15 Design of the Study 15 Explanation of changes in work program due to shifts in Principal Investigators ...... 17 Data collection 18 Data analysis approach 21 Findings 25 Overall findings 25 The Teachers‘ Classroom Practices 31 Student Pair Work 44 Student Problem Solving Exercises 67 Discussion 83 Pedagogical implications 83 Limitations of the current study 91 Conclusions and Further Research 92 Acknowledgement 94 References 95 Appendices 101 Appendix 1: Information for participants 102 Appendix 2: Coding Scheme Manual 105 Appendix 3: Pair work exercise 115 Appendix 4: An Adapted Artzt & Armour-Thomas Cognitive-Metacognitive Framework 117 Appendix 5: Problem solving exercise – Pretest 120 FINAL RESEARCH REPORT for Project No. CRP 1/04 JH",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2501116545",
+   "doi": null,
+   "title": "The Effect of Instruction in Cognitive and Metacognitive Strategies on Ninth-Grade Students' Metacognitive Abilities",
+   "year": 2013,
+   "cited_by": 11,
+   "authors": [
+    "Chih Ting Yang",
+    "Shin-Yi Lee"
+   ],
+   "venue": null,
+   "type": "article",
+   "abstract": "Metacognition plays an essential role in effective mathematical problem solving (Artzt & Armour-Thomas, 1992; Cai, 1994; Garofalo & Lester, 1985; Mayer, 1987; Schoenfeld, 1985, 1987, 1989, 1992). Schoenfeld (1985) indicated that students usually did not recognize or select appropriate approaches to problems when solving mathematical problems. Rather, they often adopt what initially seems like a reasonable approach to a problem and then proceed to follow it without further evaluation of their decision as long as they are able to keep working (Charles, Lester, and O'Daffer, 1987, p. 10). Metacognition involves a variety of decisions and strategies such as monitoring and selecting. If students are unable to monitor or make decisions, they will not learn mathematics successfully. As indicated by Kroll and Miller (1993), lack of metacognitive skills is one of the major factors that cause students' difficulties with mathematics. Studies have shown that metacognitive skills can be learned (Campione, Brown, & Connell, 1989; Garofalo, 1987; Lester, 1989), and that students who have better metacognitive abilities perform better in mathematical problem solving (Artzt & Armour-Thomas, 1992; Carpenter & Fennema, 1996; Lambdin, 1993). They devise solution plans before starting to solve problems. When they get stuck with problems, they reflect, pose alternatives, and choose among them. Metacognition is important in students' mathematics learning because it affects their acquisition, comprehension and application of what is learned (Wilson, 1999). Thus, developing students' metacognitive abilities should help them improve their mathematical abilities. Consequently, it is important to develop instructional activities that enhance students' metacognitive abilities in mathematics classrooms. The purpose of this study was to investigate the effect of the use of a Metacognitive-Strategy Worksheet (MSW) on ninth-grade students' metacognitive abilities. The MSW was developed based on Montague's (1992, 1995, 1997) cognitive-metacognitive strategies for mathematical problem solving and was used to aid students in solving mathematical problems during instruction in cognitive and metacognitive strategies. Montague's cognitive-metacognitive strategies for mathematical problem solving have been shown to improve metacognitive abilities of students with learning disabilities. However, little has been done to develop instructional procedures for average students based on these cognitive-",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2183967308",
+   "doi": null,
+   "title": "American Educational Research Association 2001 Seattle, Washington The Influence of Metacognitive Self-Regulation and Ability Levels on Problem Solving",
+   "year": 2001,
+   "cited_by": 9,
+   "authors": [
+    "Bruce C. Howard",
+    "Steven McGee",
+    "Regina M. Shia",
+    "Namsoo S. Hong"
+   ],
+   "venue": null,
+   "type": "article",
+   "abstract": "Research states that metacognitive monitoring and control are important skills for successful problem solving (e.g., Artzt & Armour-Thomas 1992; Carr & Jessup, 1997; Hmelo & Cote, 1996; Tobias & Everson, 1995). In particular, research has demonstrated that certain self-regulatory and metacognitive skills predict problem solving success as well as or better than traditional predictors of general ability such as achievement scores (Swanson, 1990). The purpose of this research study was twofold. First, we sought to examine particular metacognitive monitoring and regulatory skills in the context of solving science problems in a computer-based learning environment. Second we sought to confirm and extend Swanson's (1990) work using a different measure for metacognition and multiple measures of ability, achievement, and aptitude. There were several noteworthy findings. Knowledge of Cognition, Objectivity, and Problem Representation predicted successful problem solving, as hypothesized. In terms of confirming and extending Swanson's (1990) work, we found congruent results— high levels of metacognitive self-regulation compensated for low overall abilities. This research also confirmed Swanson's assertion that the constructs of metacognition and ability, achievement, and aptitude operate as independent processe s. Results further demonstrated that metacognitive self-regulation was a better predictor of success at problem solving than many standardized measures used in classrooms across the country. It is our hope that such research will eventually lead to the development of a model for problem-solving activities and computer-based materials that would foster metacognitive self-regulation.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W7110684767",
+   "doi": null,
+   "title": "PISA 2003 matematik okur yazarlığı soruları bağlamında oğrenci stratejileri, adımları ve üstbilişleri.",
+   "year": 2008,
+   "cited_by": 8,
+   "authors": [
+    "Serkan Okur"
+   ],
+   "venue": "Middle East Technical University - AVESIS",
+   "type": "dissertation",
+   "abstract": "The purpose of this study was to investigate the problem solving strategies, problem solving episodes, and metacognition of five Turkish students just graduated from elementary school and explore the interplay of these factors on their problem solving success in mathematics. The research data had been collected by clinical interviews and a self monitoring questionnaire followed by the interviews. Ten mathematical problems that participant students had worked on were selected among the released mathematical literacy items used in Programme for International Student Assessment (PISA) 2003. The problem solving strategies used by participants were coded according to the descriptions given by Posamentier & Krulik (1999). The cognitive-metacognitive problem solving framework developed by Artzt and Armour-Thomas (1992) has been used to observe the problem solving episodes of the participants. The coding system developed by Pappas et al. (2003) has been utilized to examine the major components of metacognition (mistake recognition, adaptability, awareness and expression of thought) of the participants. The self-monitoring questionnaire responses were analyzed to crosscheck the results obtained from the clinical interviews. The problem solving behaviors of the participants observed in the study confirmed their academic success levels. The study confirmed that the problem solving success is too complex to be clarified by a unique property or a behavior of the problem solver. The problem solving requires overcoming various obstacles to reach a successful result. Hence, not only the students should have the required mathematical knowledge and a good repertoire of different problem solving strategies, but also they should know when and how to use those strategies, and also they could monitor and regulate their problem solving processes using their metacognitive skills. So mathematics teachers should provide problems that require different problem solving strategies and encourage the students to explore new strategies, to take risks in trying and to discuss failures and successes with peers and teacher.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3165651741",
+   "doi": null,
+   "title": "Mathematics teachers' metacognitive skills and mathematical language in the teaching-learning of trigonometric functions in township schools",
+   "year": 2014,
+   "cited_by": 7,
+   "authors": [
+    "Van der Walt",
+    "Martha S. Van Der Walt"
+   ],
+   "venue": "Boloka Institutional Repository (North-west University)",
+   "type": "dissertation",
+   "abstract": "Metacognition is commonly understood in the context of the learners and not their teachers. Extant literature focusing on how Mathematics teachers apply their metacognitive skills in the classroom, clearly distinguishes between teaching with metacognition (TwM) referring to teachers thinking about their own thinking and teaching for metacognition (TfM) which refers to teachers creating opportunities for learners to reflect on their thinking. However, in both of these cases, thinking requires a language, in particular appropriate mathematical language to communicate the thinking by both teacher and learners in the Mathematics classroom. In this qualitative study, which forms part of a bigger project within SANPAD (South Africa Netherlands Research Programme on Alternatives in Development), the metacognitive skills and mathematical language used by Mathematics teachers who teach at two township schools were interrogated using the design-based research approach with lesson study. Data collection instruments included individual interviews and a trigonometric assessment task. Lessons were also observed and video-taped to be viewed and discussed during focus group discussions in which the teachers, together with five Mathematics lecturers, participated. The merging of the design-based research approach with lesson study brought about teacher-lecturer collaboration, referred to in this study as the Mathematics Educators’ Reflective Inquiry (ME’RI) group, and enabled the design of a hypothetical teaching and learning trajectory (HTLT) for the teaching of trigonometric functions. A metacognitive performance profile for the two grade 10 teachers was also developed. The Framework for Analysing Mathematics Teaching for the Advancement of Metacognition (FAMTAM) from Ader (2013) and the Teacher Metacognitive Framework (TMF) from Artzt and Armour-Thomas (2002) were adjusted and merged to develop a new framework, the Metacognitive Teaching for Metacognition Framework (MTMF) to analyse the metacognitive skills used by mathematics teachers TwM as well as TfM. Without oversimplifying the magnitude of these concepts, the findings suggest a simple mathematical equation: metacognitive skills + enhanced mathematical language = conceptualization skills. The findings also suggest that both TwM and TfM are required for effective mathematics instruction. Lastly the findings suggest that the ME’RI group holds promise to enhance the use of the metacognitive skills and mathematical lan",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2971467270",
+   "doi": null,
+   "title": "Thinker-listener pair interactions to develop students metacognitive strategies for mathematical problem solving",
+   "year": 2005,
+   "cited_by": 7,
+   "authors": [
+    "Luis Tirtasanjaya Lioe",
+    "Kai Fai Ho",
+    "John Gordon Hedberg"
+   ],
+   "venue": "Macquarie University",
+   "type": "conference-paper",
+   "abstract": "This paper describes a strand of a larger project examining student mathematical problem solving (Hedberg, Wong, Ho, Lioe, & Tiong, 2005). The initial parts of the project studied the effectiveness of students’ metacognitive strategies as they solved problems in pairs. This follow-up study employed the Whimbey & Lochhead (1999) Thinker-Listener pair approach and one of the same pairs was selected to solve problems within this context. The protocols when the pair solved a similar problem in pre- and post-tests were transcribed and analysed using modified Artzt & Armour-Thomas’s (1992) framework classifying their cognitive and metacognitive thinking, and their performances were compared. The analysis revealed that within the Thinker-Listener context, they were more engaged in each other’s ideas, spent more time on metacognitive behaviours, and had higher regulatory behaviour. The results suggest that Thinker-Listener approach can be effectively extended on to a larger scale of pairs with longer periods of time to observe the effectiveness in developing students’ metacognitive strategies",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2184277978",
+   "doi": null,
+   "title": "American Educational Research Association 2000, New Orleans: Poster Session The Influence of Metacognitive Self-Regulation on Problem-Solving in Computer-Based Science Inquiry",
+   "year": 2000,
+   "cited_by": 5,
+   "authors": [
+    "Bruce C. Howard",
+    "Steven McGee",
+    "Namsoo S. Hong",
+    "Regina M. Shia"
+   ],
+   "venue": null,
+   "type": "article",
+   "abstract": "Research from several quarters has shown that metacognitive monitoring and control are important skills for successful problem solving (e.g., Artzt & Armour-Thomas 1992; Carr & Jessup, 1997; Hmelo & Cote, 1996; Tobias & Everson, 1995). In particular, research has demonstrated that self-regulation and use of metacognitive skills predicts problem solving success as well as or better than traditional predictors of general ability such as achievement scores (Swanson, 1990). The purpose of this research study was to examine particular metacognitive monitoring and regulatory skills (Knowledge of Cognition, Objectivity, Problem Representation, Subtask Monitoring, and Evaluation) in the context of solving science problems within a computer-based learning environment. We also sought to replicate the results of Swanson’s (1990) study, which examined the interactions between problem solving outcomes for students categorized according to high and low levels of metacognition and high and low levels of aptitude. Overall, the total score for metacognitive monitoring and regulatory skills was a significant predictor of both Content Understanding and Problem Solving. Three of the five factors (Knowledge Of Cognition, Objectivity, & Problem Representation) were significant predictors of Content Understanding. In addition, four of five factors (Knowledge Of Cognition, Objectivity, Problem Representation, & Evaluation) were significant predictors of Problem Solving. Results also showed that those with High Metacognitive Self-Regulation compensated for Low Aptitude on both Content Understanding and Problem Solving measures. These results have several implications for researchers and classroom educators alike. Most researchers in the learning sciences agree that metacognition and self-regulation are important predictors of student success in school. The research briefly presented here helps to justify such claims by demonstrating that particular metacognitive self-regulation variables are important for success in both content understanding and problem solving. It is our hope that such research will eventually lead to the development of a model for problem-solving activities and materials that would foster metacognitive self-regulation. Background Metacognitive Self-Regulation Various definitions and models of self-regulated learning abound in the research literature (Bruning, Schraw and Ronning, 1995). Zimmerman (1989) captured the sweeping purview of self-regulated learning wh",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4411845004",
+   "doi": "https://doi.org/10.4324/9781003515241",
+   "title": "Becoming a Reflective Mathematics Teacher: A Guide for Observations and Self-Assessment",
+   "year": 2025,
+   "cited_by": 2,
+   "authors": [
+    "Alice F. Artzt",
+    "Eleanor Armour-Thomas",
+    "Frances R. Curcio",
+    "Theresa J. Gurl",
+    "Mara P. Markinson"
+   ],
+   "venue": "Routledge eBooks",
+   "type": "book",
+   "abstract": "This research-based, activity-oriented guide offers a highly effective framework for teacher reflection and self-assessment. Highlighting inquiry-based, learner-centered teaching and grounded in a cognitive perspective, this fourth edition features: Updated observation instruments for preservice or beginning teachers to use when observing other teachers. Additional guidelines, instruments, and rubrics for supervisors to use when observing, conferencing with, and assessing beginning or student teachers. Added focus on teaching for understanding via engagement and critical thinking. Chapter-specific updates include updated research literature, refinements to Tables 2.1 and 3.1 for depth and clarity, and updated examples of student work. Thoroughly revised throughout, the fourth edition continues to provide preservice mathematics teachers with practical ideas for developing and honing reflective and self-analytical skills needed to advance and improve their instructional practice.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3920c489883ca272c301ae5717a6228616eaa691",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2321998642",
+   "doi": "https://doi.org/10.1007/bf02655741",
+   "title": "Becoming a reflective mathematics teacher",
+   "year": 2003,
+   "cited_by": 2,
+   "authors": [
+    "Alfred S. Posamentier"
+   ],
+   "venue": "ZDM",
+   "type": "book-review",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c61a167eccb67c93c379da0150a7a257ac9332f0",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W7215631276",
+   "doi": null,
+   "title": "การศึกษาความสามารถในการแก้ปัญหาทางคณิตศาสตร์ผ่านการจัดกิจกรรมการเรียนรู้โดยใช้วิธีการแบบเปิด",
+   "year": 2018,
+   "cited_by": 1,
+   "authors": [
+    "วิรัลยุพา คงภักดี"
+   ],
+   "venue": "STOU Education Journal",
+   "type": "article",
+   "abstract": "The purposes of this research were (1) to study the mathematical problem-solving abilities; and (2) to study mathematical problem-solving behaviors via open approach activities. The research sample included thirty-two Mathayomsuksa III students in the first semester of the 2018 academic year at Suwannaram Wittayakom School, obtained by cluster sampling. They were divided into groups of 4 students which were mixed of the high, medium and low academic achievement. One group was selected as target case to study in depth regarded to the mathematical problem-solving behaviors. The experiment lasted for twelve fifty-minute periods using the one-group pretest - posttest design. The research tools included (1) lesson plans via open approach activities, (2) the mathematical problem-solving ability tests (pre-test and post-test); and (3) the observation forms for mathematical problem-solving behaviors. The data were statistically analyzed using a t-test and a z-test; and the mathematical problem-solving behaviors were analyzed by using the Artzt and Armour-Thomas form. The research findings shown that students who had studied via open approach activities were as follows: (1) had the mathematical problem-solving abilities after learning significantly higher than before learning at the .05 level and were able to solve mathematical problems above the criterion more than sixty percent of Mathayomsuksa III students significantly at the .05 level; and (2) conducted the mathematical problem-solving behaviors follow steps: the posing open-ended problem step, students took more times in reading and participated more in discussing the problems; the student’s self-learning step, students explained the problems using their own language, specified the main variables, planned before solving the problems, explained steps used for solving the problems and verified the answers more before submitted; the discussing and comparing step, students discussed and compared their problem-solving method to the other groups; and the summing-up by interlink the classroom’s concepts step, students gave more answers to interlink to the conclusion.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3118273234",
+   "doi": null,
+   "title": "The investigation of mathematical problem-solving processes of fifth grade students in small groups",
+   "year": 2017,
+   "cited_by": 1,
+   "authors": [
+    "Firdevs İclal KARATAŞ AYDIN",
+    "Öznur Soyak",
+    "Ayşenur Alp Christ"
+   ],
+   "venue": "HAL",
+   "type": "conference-paper",
+   "abstract": "The purpose of the study is to investigate mathematical non-routine problem solving processes of students in small groups. The study was conducted with nine fifth grade students in three small groups. A framework developed by Artzt and Armour-Thomas (1992) for protocol analysis of problem solving in mathematics is used for this study to determine problem-solving behaviors observed within different episodes of problem solving. The findings revealed that although the understanding episode was coded as the greatest percentage, the analyzing episode was coded as the lowest percentage within the three groups.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2203131293",
+   "doi": "https://doi.org/10.1080/10986060802426776",
+   "title": "Becoming a Reflective Mathematics Teacher: A Guide for Observations and Self-Assessment",
+   "year": 2009,
+   "cited_by": 1,
+   "authors": [
+    "Michael N Fried"
+   ],
+   "venue": "Mathematical Thinking and Learning",
+   "type": "book-review",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6a51966ba37a916fc3635af6bee7112a3dc566eb",
+   "tldr": null,
+   "influential": 10,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4413946637",
+   "doi": "https://doi.org/10.37217/tebd.1646525",
+   "title": "Sınıf Öğretmeni Adaylarının Model Oluşturma Etkinliği Tasarlama Becerileri ve Yansıtıcı Görüşleri",
+   "year": 2025,
+   "cited_by": 0,
+   "authors": [
+    "H. Beyza ALBAYRAK"
+   ],
+   "venue": "Türk Eğitim Bilimleri Dergisi",
+   "type": "article",
+   "abstract": "Bu çalışmada sınıf öğretmeni adaylarının ilkokul öğrencilerine yönelik model oluşturma etkinliği tasarlama becerileri ve tasarladıkları model oluşturma etkinliklerine ilişkin yansıtıcı görüşlerinin belirlenmesi amaçlanmıştır. Araştırma, nitel araştırma yöntemi kapsamında gerçekleştirilmiştir. Araştırma Türkiye’nin güneyinde yer alan bir devlet üniversitesinin Sınıf Eğitimi Ana Bilim Dalının üçüncü sınıfında öğrenim gören 25 sınıf öğretmeni adayı ile gerçekleştirilmiştir. Sınıf öğretmeni adayları tarafından tasarlanan model oluşturma etkinlikleri ve öğretmen adaylarının bu etkinliklere yönelik yansıtıcı görüşleri, araştırmanın veri toplama araçlarıdır. Sınıf öğretmeni adaylarının tasarladıkları model oluşturma etkinlikleri, Tekin Dede vd. (2017) tarafından oluşturulan değerlendirme formuna; yansıtıcı görüşleri ise Artzt ve Armour-Thomas (1999) tarafından oluşturulan yansıtıcı düşünme modeline göre betimsel ve içerik analizi yapılmıştır. Elde edilen sonuçlara göre sınıf öğretmeni adayları etkinlik tasarlarken yapı belgelendirme, model genelleme ve etkili prototip prensiplerine kısmen uygun etkinlikler tasarlamışlardır. Sınıf öğretmeni adaylarının tasarladıkları model oluşturma etkinliklerine ilişkin yansıtıcı görüşlerinde ise matematik ve gerçek yaşam ilişkisi kurma, problem durumu tasarlama, tasarladıkları problemi çözme ve problem durumu için bağlam oluşturma süreçlerinde zorlandıkları görüşleri dikkat çeken bulgular arasında yer almaktadır.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a9f34622f19410a2c2ab050659da529b7baa0652",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://dergipark.org.tr/tr/download/article-file/4639396"
+  },
+  {
+   "openalex": "https://openalex.org/W7217635223",
+   "doi": null,
+   "title": "การศึกษาความสามารถในการแก้ปัญหา เรื่อง อสมการเชิงเส้นตัวแปรเดียว ผ่านการจัดกิจกรรมการตั้งปัญหาสำหรับนักเรียนชั้นมัธยมศึกษาปีที่ 3",
+   "year": 2018,
+   "cited_by": 0,
+   "authors": [
+    "พศุตม์ ชูศักดิ์",
+    "ญานิน กองทิพย์"
+   ],
+   "venue": "Journal of Industrial Education",
+   "type": "article",
+   "abstract": "The purposes of this research were to study mathematical problem-solving ability in inequality via problem posing activities and to study behaviors on problem-solving in inequality for Mathayomsuksa III students. The subjects of this study included thirty students in the second semester of the 2016 academic years from Phraharuthai Nonthaburi school. They were selected by using the cluster random sampling technique. Four of them were chosen as target students for case study in their behaviors on problem-solving in inequality. The experiment lasted for twelve fifty minutes period. One – Group Posttest-Only Design were used in this study. The research instruments included lesson plans via problem posing activities, the mathematical problem-solving ability in inequality test, and observation forms for mathematical problem-solving. The data were statistically analyzed using Z-Test for Population Proportion and behaviors analyzed using Artzt, Alice F.; & Armour-Thomas, Eleanor form. The results were as follow: 1. More than 60% of students participating in mathematics problem posing activities had ability in solving mathematical problems on inequality at the .05 level of significance. 2. Mathematical problem-solving behaviors of students participating in mathematics problem posing were expressed in three dimensions: Understanding the problem, Exploring and Planning, and Implementing.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2973085883",
+   "doi": null,
+   "title": "PROSES KOGNITIF-METAKOGNITIF DALAM PEMECAHAN MASALAH MATEMATIS SISWA SMP DITINJAU DARI KERANGKA KERJA ARTZT DAN ARMOUR-THOMAS",
+   "year": 2018,
+   "cited_by": 0,
+   "authors": [
+    "Angga Nugraha"
+   ],
+   "venue": "Repository at Universitas Pendidikan Indonesia (Universitas Pendidikan Indonesia)",
+   "type": "dissertation",
+   "abstract": "Tujuan dari penilitian ini adalah untuk mengetahui proses kognitif dan metakognitif siswa dalam pemecahan matematis, serta mengetahui bagaimana peran metakognitif dalam pemecahan masalah. Kerangka kerja kognitif-metakognitif dari artzt & Armour-Thomas (1992) digunakan untuk menganalisis data dari proses pemecahan masalah tiga pasang siswa kelas VIII. Ketiga pasangan ini mempunyai kemampuan yang berbeda, yaitu kemampuan tinggi, sedang, dan rendah. Adapun data penelitian ini diperoleh melalui tes dan observasi saat pemecahan masalah. Metode penilitian ini adalah kualitatif dengan pendekatan deskriptif. Hasil analisis data menunjukkan siswa mempunyai perilaku kognitif dan metakognitif berbeda saat pemecahan masalah. Proses kognitif dan metakognitif siswa dikategorikan menjadi tiga model pemecahan pemecahan masalah, yaitu model M, model N, dan model O. Proses pemecahan masalah siswa ini berhubungan langsung dengan keberhasilan siswa untuk menyelesaikan masalah. Siswa yang menggunakan model M cenderung berhasil dalam pemecahan masalahnya. Sementara itu, siswa yang menggunakan model O cenderung gagal dalam memecahkan permasalahan matematis. Hasil analisis data juga memunjukan bahwa Munculnya episode metakognitif dalam proses pemecahan masalah siswa memberi pengaruh positif terhadap keberhasilan siswa dalam menyelesaikan masalah, seperti diperlihatkan oleh pasangan siswa yang diteliti. Meskipun demikian, adanya proses metakognitif tidak menjadi jaminan jika siswa dapat menyelesaikan masalah;--The goals of this study are to examine students’ cognitive and metacognitive process in problem solving, and to examine the role of metacognition in problem solving. artzt & Armour-Thomas’ (1992) framework is used to analyse the data from three pairs of eight grader problem solving process. These pairs have different achievement in mathematics, High achiever, middle achiever, and low achiever. The data from this study is collected from test and observation of problem solving process. The method of this study is qualitative with descriptive approach. The result of data analysis show that student have different cognitive-metacognitive behaviors in problem solving process. These processes was categorized into three model problem solving process which are, model M, model N, model O . These cognitive and metacognitive behaviors directly relate with students’ success in problem solving. The student whose progression of problem solving activity is model M are more likely to be succ",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4206872598",
+   "doi": null,
+   "title": "Evaluating the effectiveness of a framework for measuring students' engagement with problem solving episodes",
+   "year": 2015,
+   "cited_by": 0,
+   "authors": [
+    "Patrick Johnson",
+    "Seán Moylett"
+   ],
+   "venue": "HAL",
+   "type": "conference-paper",
+   "abstract": "The purpose of this study is to investigate the problem solving episodes that a group of post-primary students in Ireland engaged with during the problem solving process and to determine an effective assessment technique for measuring their problem solving abilities. A framework developed by Artzt and Armour-Thomas was implemented and evaluated within the classroom over a nine week period to assist students in developing their problem solving skills. Testing was conducted on the students to be able to differentiate between their abilities prior to the introduction of the framework. It was found that when students utilised the framework the number of episodes engaged with by the students increased and the number of correct answers to the problems also increased.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4299862738",
+   "doi": "https://doi.org/10.4324/9780203054024",
+   "title": "Becoming a Reflective Mathematics Teacher",
+   "year": 2007,
+   "cited_by": 0,
+   "authors": [
+    "Alice F. Artzt",
+    "Eleanor Armour-Thomas",
+    "Frances R. Curcio",
+    "Theresa J. Gurl"
+   ],
+   "venue": "Routledge eBooks",
+   "type": "book",
+   "abstract": "Offers what every mathematics teacher educator or supervisor has been looking for. Ideally suited for use with students who are taking a methods course or who are student teaching, this activity-oriented, research-based text: Supplies detailed observation instruments that preservice teachers can use when they observe other teachers. Offers reflective activities that provide a structure through which beginning teachers can think about their teaching in an insightful, thorough, and productive manner. Includes guidelines and instruments for supervisors to use when observing, conferencing with, and assessing beginning or student teachers.",
+   "groups": [
+    "top_preservice"
+   ]
+  }
+ ]
+}

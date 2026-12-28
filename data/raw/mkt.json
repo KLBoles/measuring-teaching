@@ -1,0 +1,1369 @@
+{
+ "id": "mkt",
+ "name": "Mathematical Knowledge for Teaching (MKT/LMT) measures",
+ "query": "\"mathematical knowledge for teaching\" OR \"Learning Mathematics for Teaching\"",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 1192,
+  "preservice": 455,
+  "preservice_math": 455
+ },
+ "by_year": {
+  "2017": 89,
+  "2019": 79,
+  "2015": 78,
+  "2016": 75,
+  "2013": 73,
+  "2012": 70,
+  "2014": 70,
+  "2020": 69,
+  "2018": 67,
+  "2022": 67,
+  "2011": 64,
+  "2026": 62,
+  "2023": 61,
+  "2021": 56,
+  "2024": 55,
+  "2025": 52,
+  "2009": 28,
+  "2010": 25,
+  "2008": 20,
+  "2007": 14,
+  "2005": 3,
+  "2006": 3,
+  "2001": 2,
+  "2004": 2,
+  "1996": 1,
+  "1997": 1,
+  "1998": 1,
+  "2000": 1,
+  "2003": 1,
+  "2027": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W2115258890",
+   "doi": "https://doi.org/10.1177/0022487108324554",
+   "title": "Content Knowledge for Teaching: What Makes It Special?",
+   "year": 2008,
+   "cited_by": 9671,
+   "authors": [
+    "Deborah Loewenberg Ball",
+    "Mark N. Hoover",
+    "Geoffrey Phelps"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "This article reports the authors' efforts to develop a practice-based theory of content knowledge for teaching built on Shulman's (1986) notion of pedagogical content knowledge. As the concept of pedagogical content knowledge caught on, it was in need of theoretical development, analytic clarification, and empirical testing. The purpose of the study was to investigate the nature of professionally oriented subject matter knowledge in mathematics by studying actual mathematics teaching and identifying mathematical knowledge for teaching based on analyses of the mathematical problems that arise in teaching. In conjunction, measures of mathematical knowledge for teaching were developed. These lines of research indicate at least two empirically discernable subdomains within pedagogical content knowledge ( knowledge of content and students and knowledge of content and teaching) and an important subdomain of “pure” content knowledge unique to the work of teaching, specialized content knowledge , which is distinct from the common content knowledge needed by teachers and nonteachers alike. The article concludes with a discussion of the next steps needed to develop a useful theory of content knowledge for teaching.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/59f5bbc99d2a98bf1f75bc60e6ccd1873690f6f2",
+   "tldr": null,
+   "influential": 343,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2122081458",
+   "doi": "https://doi.org/10.3102/00028312042002371",
+   "title": "Effects of Teachers’ Mathematical Knowledge for Teaching on Student Achievement",
+   "year": 2005,
+   "cited_by": 4109,
+   "authors": [
+    "Heather C. Hill",
+    "Brian P. Rowan",
+    "Deborah Loewenberg Ball"
+   ],
+   "venue": "American Educational Research Journal",
+   "type": "article",
+   "abstract": "This study explored whether and how teachers’ mathematical knowledge for teaching contributes to gains in students’ mathematics achievement. The authors used a linear mixed-model methodology in which first and third graders’ mathematical achievement gains over a year were nested within teachers, who in turn were nested within schools. They found that teachers’ mathematical knowledge was significantly related to student achievement gains in both first and third grades after controlling for key student- and teacher-level covariates. This result, while consonant with findings from the educational production function literature, was obtained via a measure focusing on the specialized mathematical knowledge and skills used in teaching mathematics. This finding provides support for policy initiatives designed to improve students’ mathematics achievement by improving teachers’ mathematical knowledge.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4272837bc0843202982574a1fdecc15cf0f2dfc1",
+   "tldr": "It is found that teachers’ mathematical knowledge was significantly related to student achievement gains in both first and third grades after controlling for key student- and teacher-level covariates.",
+   "influential": 195,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2115565953",
+   "doi": "https://doi.org/10.1080/07370000802177235",
+   "title": "Mathematical Knowledge for Teaching and the Mathematical Quality of Instruction: An Exploratory Study",
+   "year": 2008,
+   "cited_by": 1404,
+   "authors": [
+    "Heather C. Hill",
+    "Merrie L. Blunk",
+    "Charalambos Y. Charalambous",
+    "Jennifer M. Lewis",
+    "Geoffrey Phelps",
+    "Laurie Sleep",
+    "Deborah Loewenberg Ball"
+   ],
+   "venue": "Cognition and Instruction",
+   "type": "article",
+   "abstract": "This study illuminates claims that teachers' mathematical knowledge plays an important role in their teaching of this subject matter. In particular, we focus on teachers' mathematical knowledge for teaching (MKT), which includes both the mathematical knowledge that is common to individuals working in diverse professions and the mathematical knowledge that is specialized to teaching. We use a series of five case studies and associated quantitative data to detail how MKT is associated with the mathematical quality of instruction. Although there is a significant, strong, and positive association between levels of MKT and the mathematical quality of instruction, we also find that there are a number of important factors that mediate this relationship, either supporting or hindering teachers' use of knowledge in practice.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/af2eaab78f299be3c8ab44b72d691bf37a8049c1",
+   "tldr": null,
+   "influential": 110,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/07370000802177235?needAccess=true&role=button"
+  },
+  {
+   "openalex": "https://openalex.org/W2884987732",
+   "doi": "https://doi.org/10.1080/14794802.2018.1479981",
+   "title": "The mathematics teacher’s specialised knowledge (MTSK) model",
+   "year": 2018,
+   "cited_by": 856,
+   "authors": [
+    "José Carrillo",
+    "Nuria Climent",
+    "Miguel Montes",
+    "Luis Carlos Contreras González",
+    "Eric Flores-Medrano",
+    "Dinazar Escudero-Ávila",
+    "Diana Vasco Mora",
+    "Nielka Rojas",
+    "Pablo Flores",
+    "Álvaro Aguilar-González",
+    "Carlos Miguel Ribeiro",
+    "M. Cinta Muñoz-Catalán"
+   ],
+   "venue": "Research in Mathematics Education",
+   "type": "article",
+   "abstract": "This paper presents the Mathematics Teacher’s Specialised Knowledge (MTSK) model. It acknowledges earlier contributions to understanding and structuring teachers’ knowledge, in particular, the special debt owed to Shulman’s notion of pedagogical content knowledge and to Ball and collaborators’ Mathematical Knowledge for Teaching (MKT), influential for the specialised nature of one of its sub-domains. The authors’ research with teachers has led them to explore the characteristics of MKT and to refine the descriptors relating to its sub-domains, a task which has underlined the difficulty involved in unambiguously delimiting the boundaries which separate these. As a result, and taking into consideration a broader view of the specialised nature of the teacher’s mathematical knowledge, the authors propose a framework which, whilst respecting the major domains of Content Knowledge and Pedagogical Content Knowledge, regards the specialisation in respect of mathematical knowledge as a property which is inherent to the model and extends across all sub-domains.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/53cb936c77172616523885edf377a93ba3bdaf55",
+   "tldr": null,
+   "influential": 45,
+   "oa_pdf": "http://hdl.handle.net/10272/17572"
+  },
+  {
+   "openalex": "https://openalex.org/W2055150088",
+   "doi": "https://doi.org/10.2307/30034819",
+   "title": "Learning Mathematics for Teaching: Results from California's Mathematics Professional Development Institutes",
+   "year": 2004,
+   "cited_by": 705,
+   "authors": [
+    "Heather C. Hill",
+    "Deborah Loewenberg Ball"
+   ],
+   "venue": "Journal for Research in Mathematics Education",
+   "type": "article",
+   "abstract": "Widespread agreement exists that U.S. teachers need improved mathematics knowledge for teaching. Over the past decade, policymakers have funded a range of professional development efforts designed to address this need. However, there has been little success in determining whether and when teachers develop mathematical knowledge from professional development, and if so, what features of professional development contribute to such teacher learning. This was due, in part, to a lack of measures of teachers' content knowledge for teaching mathematics. This article attempts to fill these gaps. In it we describe an effort to evaluate California's Mathematics Professional Development Institutes (MPDIs) using novel measures of knowledge for teaching mathematics. Our analyses showed that teachers participating in the MPDIs improved their performance on these measures during the extended summer workshop portion of their experience. This analysis also suggests that program length as measured in days in the summer workshop and workshop focus on mathematical analysis, reasoning, and communication predicted teachers' learning.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/84502e9ffe84bcb309044aa55a2024ae1e8fe6b9",
+   "tldr": null,
+   "influential": 53,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2128231646",
+   "doi": "https://doi.org/10.1007/s10857-008-9089-5",
+   "title": "Toward a framework for the development of mathematical knowledge for teaching",
+   "year": 2008,
+   "cited_by": 404,
+   "authors": [
+    "Jason H. Silverman",
+    "Patrick W Thompson"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/76ac47e5fb14dfd3d4def20d4dccb9e76f783f53",
+   "tldr": null,
+   "influential": 24,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2026796636",
+   "doi": "https://doi.org/10.3102/0013189x12442801",
+   "title": "Learning Trajectory Based Instruction: Toward a Theory of Teaching",
+   "year": 2012,
+   "cited_by": 345,
+   "authors": [
+    "Paola Sztajn",
+    "Jere Confrey",
+    "P. Holt Wilson",
+    "Cynthia Edgington"
+   ],
+   "venue": "Educational Researcher",
+   "type": "article",
+   "abstract": "In this article, we propose a theoretical connection between research on learning and research on teaching through recent research on students’ learning trajectories (LTs). We define learning trajectory based instruction (LTBI) as teaching that uses students’ LTs as the basis for instructional decisions. We use mathematics as the context for our argument, first examining current research on LTs and then examining emerging research on how mathematics teachers use LTs to support their teaching. We consider how LTs provide specificity to four highly used frameworks for examining mathematics teaching, namely mathematical knowledge for teaching, task analysis, discourse facilitation practices, and formative assessment. We contend that by unifying various teaching frameworks around the science of LTs, LTBI begins to define a theory of teaching organized around and grounded in research on student learning. Thus, moving from the accumulation of various frameworks into a reorganization of the frameworks, LTBI provides an integrated explanatory framework for teaching.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e7c37a4ed42f0e0a6a1defb1e2dd95667ec264a2",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2167449351",
+   "doi": "https://doi.org/10.5951/jresematheduc.40.5.0491",
+   "title": "Mathematical Knowledge for Teaching in Planning and Evaluating Instruction: What Can Preservice Teachers Learn?",
+   "year": 2009,
+   "cited_by": 306,
+   "authors": [
+    "Anne Morris",
+    "James Hiebert",
+    "Sandy M. Spitzer"
+   ],
+   "venue": "Journal for Research in Mathematics Education",
+   "type": "article",
+   "abstract": "The goal of this study is to uncover the successes and challenges that preservice teachers are likely to experience as they unpack lesson-level mathematical learning goals (i.e., identify the subconcepts and subskills that feed into target learning goals). Unpacking learning goals is a form of specialized mathematical knowledge for teaching, an essential starting point for studying and improving one's teaching. Thirty K–8 preservice teachers completed 4 written tasks. Each task specified a learning goal and then asked the preservice teachers to complete a teaching activity with this goal in mind. For example, preservice teachers were asked to evaluate whether a student's responses to a series of mathematics problems showed understanding of decimal number addition. The results indicate that preservice teachers can identify mathematical subconcepts of learning goals in supportive contexts but do not spontaneously apply a strategy of unpacking learning goals to plan for, or evaluate, teaching and learning. Implications for preservice education are discussed.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/31aaa13d3617fc699e3e63723f7470bb7b7e5898",
+   "tldr": null,
+   "influential": 18,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2575600720",
+   "doi": "https://doi.org/10.1080/19345747.2016.1273411",
+   "title": "The Impact of a Professional Development Program on Teachers' Mathematical Knowledge for Teaching, Instruction, and Student Achievement",
+   "year": 2017,
+   "cited_by": 275,
+   "authors": [
+    "Robin Tepper Jacob",
+    "Heather C. Hill",
+    "Douglas Lyman Corey"
+   ],
+   "venue": "Journal of Research on Educational Effectiveness",
+   "type": "article",
+   "abstract": "In this paper, we describe findings from a three-year evaluation of a well-developed mathematics professional development program that is commercially available on a wide scale. The professional development is designed to improve teachers' mathematical knowledge for teaching and to enable them to elicit more student thinking and reasoning during mathematics lessons. Specifically, it focused on helping teachers (a) learn more mathematics, (b) understand how children learn math, (c) use formative assessment to develop insight into what specific students know and do not know, and (d) develop effective classroom instructional strategies that enable student problem solving. Participants included 105 fourth- and fifth-grade teachers teaching in 19 low-income schools within a single district. Teachers were randomly assigned within schools either to a “business as usual” control group or to receive the professional development. The training consisted of a week-long summer institute and four to six in-service days during the school year. The training was run by full-time trained associates. We find some limited evidence of positive impacts on teachers' mathematical knowledge for teaching, but no effects on instructional practice or student outcomes.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/26392872793784fec69db35ca100a27ea3cc8589",
+   "tldr": null,
+   "influential": 14,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1995931192",
+   "doi": "https://doi.org/10.1177/003172170909100215",
+   "title": "The Curious — and Crucial — Case of Mathematical Knowledge for Teaching",
+   "year": 2009,
+   "cited_by": 267,
+   "authors": [
+    "Heather C. Hill",
+    "Deborah Loewenberg Ball"
+   ],
+   "venue": "Phi Delta Kappan",
+   "type": "article",
+   "abstract": "Good teachers know both content and how to get it across to their students. But specifying this knowledge has proven surprisingly difficult. A common approach is to require teachers to major in the fields they will teach and then add knowledge of how children learn and classroom experience. But some argue that the content knowledge that teachers need is different from that needed by mathematicians or physicists. Take the case of something as apparently simple as what knowledge is involved in teaching operations with integers. Most adults remember a rule for subtracting negative numbers--subtracting a negative is the same as adding a positive. Is knowing this rule enough to teach this material? Note that this isn't the same as asking what students need to learn. Rather, we ask about the mathematical understanding needed to teach this topic. To focus the question, we drop in on Ms. Gonzalez, a 7th-grade mathematics teacher. She begins her lesson by using black chips to represent positive numbers and red chips for negative numbers. Adding one black and one red chip results in zero. Her students have been solving such problems as +4 + (-8) = x by matching as many black and red chips as possible, then counting the chips left over (in this case, four reds). The model seems to help her students solve addition problems. But the next problem in the text is different: Find the missing part for this chip problem. What would be a number sentence for this problem? Ms. Gonzalez begins by modeling -1 - (-3) on the overhead projector by combining two red chips and one black, or -2 + (+1), which is -1, and then subtracting three reds: The students struggle with this representation. A student ventures that the answer is -1; another proposes that the answer is 5; and a third argues for an answer of -2. Many more note that matching a black with red leaves four reds, or a result of -4. Ms. Gonzalez checks the answer in the teacher's edition; the answer it gives is 2. Unclear how to use the chips to show this, she abandons the model and demonstrates how to solve -1 - (-3) = 2 by showing that the minus sign in front of the 3 and the subtraction sign combine to make addition of a positive. What is the mathematical knowledge needed to teach this material and to interpret and use the text? Knowing the conventional procedure is clearly useful, and Ms. Gonzalez did know it. She is able to easily use it to solve problems involving subtraction of integers. But our analysis of the mathe",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3024d151d3c27e94d1f56e7fb889164bece83b98",
+   "tldr": null,
+   "influential": 13,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2060397636",
+   "doi": "https://doi.org/10.1007/s10857-008-9077-9",
+   "title": "Understanding and describing mathematical knowledge for teaching: knowledge about proof for engaging students in the activity of proving",
+   "year": 2008,
+   "cited_by": 250,
+   "authors": [
+    "Andreas J. Stylianides",
+    "Deborah Loewenberg Ball"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/cff43798c384ece71978ae61b88de2ea3c8df582",
+   "tldr": null,
+   "influential": 13,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2045814268",
+   "doi": "https://doi.org/10.5951/jresematheduc.27.1.0002",
+   "title": "Talking about Rates Conceptually, Part II: Mathematical Knowledge for Teaching",
+   "year": 1996,
+   "cited_by": 243,
+   "authors": [
+    "Alba G. Thompson",
+    "Patrick W Thompson"
+   ],
+   "venue": "Journal for Research in Mathematics Education",
+   "type": "article",
+   "abstract": "Part I of this report (Thompson & Thompson, 1994) described the attempts of one teacher, Bill, to teach concepts of speed to one child, Ann. We analyzed sources of their eventual dysfunctional communication, concluding that Bill had encapsulated his deep understandings of rate and proportionality within his language for numbers and operations. Part II presents the session of the researcher, Pat, with Ann, analyzing his instructional actions in light of his agenda for having Ann build a scheme of operations by which to understand distance, time, and speed. We contrast Pat's agenda with Bill's, focusing on the mathematical knowledge that guided their instructional decisions and actions and briefly discuss implications for the preparation of teachers with regard to content knowledge.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W133683625",
+   "doi": "https://doi.org/10.5951/jresematheduc.41.5.0513",
+   "title": "The Nature and Predictors of Elementary Teachers' Mathematical Knowledge for Teaching",
+   "year": 2010,
+   "cited_by": 236,
+   "authors": [
+    "Heather C. Hill"
+   ],
+   "venue": "Journal for Research in Mathematics Education",
+   "type": "article",
+   "abstract": "This article explores elementary school teachers' mathematical knowledge for teaching and the relationship between such knowledge and teacher characteristics. The Learning Mathematics for Teaching project administered a multiple-choice assessment covering topics in number and operation to a nationally representative sample of teachers (n = 625) and at the same time collected information on teacher and student characteristics. Performance did not vary according to mathematical topic (e.g., whole numbers or rational numbers), and items categorized as requiring specialized knowledge of mathematics proved more difficult for this sample of teachers. There were few substantively significant relationships between mathematical knowledge for teaching and teacher characteristics, including leadership activities and self-reported college-level mathematics preparation. Implications for current policies aimed at improving teacher quality are addressed.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c2144cc6f65bbab88a3aee714670fe1a4605d935",
+   "tldr": null,
+   "influential": 40,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2127751238",
+   "doi": "https://doi.org/10.1080/10986061003786349",
+   "title": "Advanced Mathematical Knowledge in Teaching Practice: Perceptions of Secondary Mathematics Teachers",
+   "year": 2010,
+   "cited_by": 226,
+   "authors": [
+    "Rina Zazkis",
+    "Роза Лейкин"
+   ],
+   "venue": "Mathematical Thinking and Learning",
+   "type": "article",
+   "abstract": "For the purpose of our research we define Advanced Mathematical Knowledge (AMK) as knowledge of the subject matter acquired during undergraduate studies at colleges or universities. We examine the responses of secondary school teachers about their usage of AMK in teaching. We find that the majority of teachers focus on the purposes and advantages of their AMK for student learning, such as personal confidence, the ability to make connections, and to respond to students' questions; only a few provide content-specific examples. We conclude with a call for a more articulated relationship between AMK and mathematical knowledge for teaching.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/dc2724be6714a58b9b0772e35dde1cc9507de0f3",
+   "tldr": null,
+   "influential": 7,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2092536451",
+   "doi": "https://doi.org/10.1007/s10857-011-9179-7",
+   "title": "Extending students’ mathematical thinking during whole-group discussions",
+   "year": 2011,
+   "cited_by": 210,
+   "authors": [
+    "Nesrin Cengiz",
+    "Kate Kline",
+    "Theresa J. Grant"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a4e5ce22a8f43e126c6e4dd4095b7cc72561fcb8",
+   "tldr": null,
+   "influential": 13,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1578022551",
+   "doi": "https://doi.org/10.1023/a:1009911200478",
+   "title": "Learning Mathematics for Teaching: From a Teachers' Seminar to the Classroom",
+   "year": 1998,
+   "cited_by": 199,
+   "authors": [
+    "Deborah E. Schifter"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/91dbc16b67f11d8edf19a35b698003f1b6342cc8",
+   "tldr": null,
+   "influential": 21,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2116708032",
+   "doi": "https://doi.org/10.3102/0162373707301711",
+   "title": "Mathematical Knowledge of Middle School Teachers: Implications for the No Child Left Behind Policy Initiative",
+   "year": 2007,
+   "cited_by": 198,
+   "authors": [
+    "Heather C. Hill"
+   ],
+   "venue": "Educational Evaluation and Policy Analysis",
+   "type": "article",
+   "abstract": "This article explores middle school teachers’ mathematical knowledge for teaching and the relationship between such knowledge and teachers’subject matter preparation, certification type, teaching experience, and their students’ poverty status. The author administered multiple-choice measures to a nationally representative sample of teachers and found that those with more mathematical course work, a subject-specific certification, and high school teaching experience tended to possess higher levels of teaching-specific mathematical knowledge. However, teachers with strong mathematical knowledge for teaching are, like those with full credentials and preparation, distributed unequally across the population of U.S. students. Specifically, more affluent students are more likely to encounter more knowledgeable teachers. The author discusses the implications of this for current U.S. policies aimed at improving teacher quality.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/882317ba58b6a70933dea107fa607df423938062",
+   "tldr": null,
+   "influential": 32,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2059250413",
+   "doi": "https://doi.org/10.1007/s10857-008-9072-1",
+   "title": "“Mathematical knowledge for teaching”: adapting U.S. measures for use in Ireland",
+   "year": 2008,
+   "cited_by": 196,
+   "authors": [
+    "Seán Delaney",
+    "Deborah Loewenberg Ball",
+    "Heather C. Hill",
+    "Stephen G. Schilling",
+    "Deborah Zopf"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ea599d877966e2f99d1394af6a2756514c868511",
+   "tldr": null,
+   "influential": 22,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2221618677",
+   "doi": "https://doi.org/10.1007/s13394-015-0159-6",
+   "title": "Digital natives come of age: the reality of today’s early career teachers using mobile devices to teach mathematics",
+   "year": 2015,
+   "cited_by": 192,
+   "authors": [
+    "Joanne Orlando",
+    "Catherine Attard"
+   ],
+   "venue": "Mathematics Education Research Journal",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/213fec065760fd1e7f8a3d1b9e7f77854537dd79",
+   "tldr": "The research presented in this paper suggest that ECT’s uses of technology to teach mathematics may not be without complications, and that the teachers’ mathematical knowledge for teaching appeared to be directly related to the ways they used their technology.",
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W65819119",
+   "doi": null,
+   "title": "Toward a Conceptualization of Statistical Knowledge for Teaching",
+   "year": 2007,
+   "cited_by": 192,
+   "authors": [
+    "Randall E. Groth"
+   ],
+   "venue": "Journal for Research in Mathematics Education",
+   "type": "article",
+   "abstract": "The purpose of this article is to sketch a hypothetical descriptive framework of statistical knowledge for teaching. Because statistics is a discipline in its own right rather than a branch of mathematics, the knowledge needed to teach statistics is likely to differ from the knowledge needed to teach mathematics. Doing statistics involves many primarily nonmathematical activities, such as building meaning for data by examining the context and choosing appropriate study designs to answer questions of interest. Although there are differences between mathematics and statistics, the two disciplines do share common ground in that statistics utilizes mathematics. This connection suggests that existing research on mathematical knowledge for teaching can help inform research on statistical knowledge for teaching. (Contains 1 figure and 1 table.)",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2008206803",
+   "doi": "https://doi.org/10.1007/s11092-013-9157-y",
+   "title": "Development and use of a test instrument to measure biology teachers’ content knowledge (CK) and pedagogical content knowledge (PCK)",
+   "year": 2013,
+   "cited_by": 186,
+   "authors": [
+    "Melanie Jüttner",
+    "William John Boone",
+    "Soonhye Park",
+    "Birgit Jana Neuhaus"
+   ],
+   "venue": "Educational Assessment, Evaluation and Accountability",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4b6847d1fae716d3248299a6c25e4cc9ce302229",
+   "tldr": "The results indicate that the instruments measured teachers’ CK and PCK in an objective, valid, and reliable way, and suggests that the new instruments can be used in combination with classroom observations to examine teaching quality and further its relation to student learning.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2074089429",
+   "doi": "https://doi.org/10.1080/00220272.2011.650215",
+   "title": "Teacher knowledge, curriculum materials, and quality of instruction: Unpacking a complex relationship",
+   "year": 2012,
+   "cited_by": 182,
+   "authors": [
+    "Charalambos Y. Charalambous",
+    "Heather C. Hill"
+   ],
+   "venue": "Journal of Curriculum Studies",
+   "type": "article",
+   "abstract": "The set of papers presented in this issue comprise a multiple-case study which attends to instructional resources—teacher knowledge and curriculum materials—to understand how they individually and jointly contribute to instructional quality. We approach this inquiry by comparing lessons taught by teachers with differing mathematical knowledge for teaching who were using either the same or different editions of a US Standards-based curriculum. This introductory paper situates the work reported in the next four case-study papers by outlining the analytic framework guiding the exploration and detailing the methods for addressing the research questions.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/dc29c12ecb52c894d4b15de0f0cb64db8dbedc14",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2005299819",
+   "doi": "https://doi.org/10.1177/0022487109341150",
+   "title": "Conceptualizing the Work of Leading Mathematical Tasks in Professional Development",
+   "year": 2009,
+   "cited_by": 163,
+   "authors": [
+    "Rebekah L. Elliott",
+    "Elham Kazemi",
+    "Kristin Lesseig",
+    "Judith Mumme",
+    "Cathy Carroll",
+    "Megan Kelley-Petersen"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "Filling the knowledge gap in the limited research on professional development leaders is an urgent issue if teacher learning is to be improved. This research and development project is studying how leaders learn to cultivate mathematically rich professional development environments. The authors adapted two frameworks from classroom-based research—sociomathematical norms and practices for orchestrating productive discussion—to support leaders’ understanding of facilitation of mathematics professional development. In this article, the authors describe the use of these frameworks in their work and argue for a third framework—the mathematical knowledge for teaching. Based on the analysis of their work, they believe that mathematics professional development leaders need to cultivate particular sociomathematical norms for teacher explanation and employ practices for orchestrating discussions to achieve the purposeful development of teachers’ specialized knowledge of mathematics for teaching.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/217e7645ec1d3d969a01b6d54bda80eb075381b3",
+   "tldr": null,
+   "influential": 19,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W144352834",
+   "doi": "https://doi.org/10.5951/jresematheduc.41.5.0479",
+   "title": "Measuring the Effects of Professional Development on Teacher Knowledge: The Case of Developing Mathematical Ideas",
+   "year": 2010,
+   "cited_by": 156,
+   "authors": [
+    "Courtney A. Bell",
+    "Suzanne M. Wilson",
+    "Traci Higgins",
+    "D. Betsy McCoach"
+   ],
+   "venue": "Journal for Research in Mathematics Education",
+   "type": "article",
+   "abstract": "This study examines the impact of a nationally disseminated professional development program, Developing Mathematical Ideas (DMI), on teachers' specialized knowledge for teaching mathematics and illustrates how such research could be conducted. Participants completing 2 DMI modules were compared with similar colleagues who had not taken DMI. Teacher knowledge was measured with multiple-choice items developed by the Learning Mathematics for Teaching project and open-ended items based on problems initially developed by DMI experts. After controlling for pretest scores, a hierarchical linear model identified statistically significant differences: The DMI group outperformed the comparison group on both assessments. Gains in teachers' scores on the more closely aligned measure were related to the degree of facilitator experience with DMI. This study adds to our understanding of the ways in which professional development program features, facilitators, and issues of scale interact in the development of teachers' mathematical knowledge for teaching. Study limitations and challenges are discussed.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/731e32b22f734bb2dee4f9dcf85330574bff1897",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1976522438",
+   "doi": "https://doi.org/10.1086/648978",
+   "title": "Mathematical Knowledge for Teaching and Task Unfolding: An Exploratory Study",
+   "year": 2010,
+   "cited_by": 151,
+   "authors": [
+    "Charalambos Y. Charalambous"
+   ],
+   "venue": "The Elementary School Journal",
+   "type": "article",
+   "abstract": "Although teachers' knowledge is thought to contribute to the selection and implementation of mathematical tasks, empirical evidence supporting this claim is scarce. To investigate this relationship and understand its nature, this exploratory study examines the unfolding of tasks in a series of lessons led by 2 elementary school teachers who differed in their level of mathematical knowledge for teaching (MKT). The Mathematical Tasks Framework (MTF) was applied to 9 videotaped lessons from each teacher, with results showing notable differences in the unfolding of tasks in the teachers' lessons. A close examination of data from several other sources—curriculum documents and teachers' general, clinical, and postlesson interviews—suggested a positive association between teachers' MKT and the cognitive level at which tasks are enacted in their lessons. Three tentative hypotheses about specific manifestations of this relationship and directions for future studies situated at the intersection of MKT and MTF are outlined.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/44d8f66f054b91c7f90ecff87908778672a95ec2",
+   "tldr": null,
+   "influential": 18,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1986618457",
+   "doi": "https://doi.org/10.1007/s10857-009-9119-y",
+   "title": "How to develop mathematics-for-teaching and for understanding: the case of meanings of the equal sign",
+   "year": 2009,
+   "cited_by": 150,
+   "authors": [
+    "Susanne Prediger"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/185690a8154948c8cea73f126eaa2851caeae7e7",
+   "tldr": null,
+   "influential": 13,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W177223955",
+   "doi": null,
+   "title": "Lesson Plays: Planning Teaching versus Teaching Planning.",
+   "year": 2009,
+   "cited_by": 146,
+   "authors": [
+    "Rina Zazkis",
+    "Peter Liljedahl",
+    "Nathalie Sinclair"
+   ],
+   "venue": "for the learning of mathematics",
+   "type": "article",
+   "abstract": "Planning for instruction is an important and integral part of the complex activity of teaching. Learning how to plan for instruction continues to challenge teacher educators, who seek effective ways of supporting prospective teachers in this endeavor. Among different options available, creating lesson plans continues to be a popular one. In fact, almost everyone who has undergone a formal teacher education program has had to devise a lesson plan according to some prescribed format. We conjecture that almost no one, having become a teacher (even a very good one), plans lessons according to this same format. If so, why is there such discordance between what successful teachers do and what prospective teachers learn to do? How can teacher educators support and foster preparation for the practice of teaching a lesson, without turning that preparation into an activity of filling tables of rubrics? [1] We examine the roots of the traditional lesson and address several studies of teachers' planning. We then consider an example of a traditional plan and analyse its characteristic features and potential for success. With these features in mind, and somewhat as a counterpoint to them, we introduce the notion of lesson play, in which part of a lesson is presented in dialogue format between a teacher and students. The lesson play is offered as a means to support the preparation for a lesson, which involves, as Lampert (2001) argues, both the work involved in being able to teach a lesson, but also to learn from whatever happens in the lesson (p. 119). However, in contrast with the lesson plan, our model of preparation is one that speaks to the possible, the contingent, and the imaginative. We provide an example of a lesson play and discuss the implementation of this strategy with a dual agenda as a professional development tool for teachers and as a window for researchers to investigate mathematical knowledge for teaching (Ball & Bass, 2003; Davis & Simmt, 2006; Hill et al, 2007) and its various components.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2349836853",
+   "doi": "https://doi.org/10.1007/s10857-016-9349-8",
+   "title": "Assessing key epistemic features of didactic-mathematical knowledge of prospective teachers: the case of the derivative",
+   "year": 2016,
+   "cited_by": 134,
+   "authors": [
+    "Luis Roberto Pino-Fan",
+    "Juan D. Godino",
+    "Vicenç Font"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b57c7a7fdb19b909a5dc98b9a1087dd4d92c2c49",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1970711379",
+   "doi": "https://doi.org/10.1080/00220272.2013.839003",
+   "title": "Preservice elementary school teachers’ knowledge of fractions: a mirror of students’ knowledge?",
+   "year": 2013,
+   "cited_by": 112,
+   "authors": [
+    "Hendrik Van Steenbrugge",
+    "Ellen Lesage",
+    "Martín Valcke",
+    "Annemie Desoete"
+   ],
+   "venue": "Journal of Curriculum Studies",
+   "type": "article",
+   "abstract": "This research analyses preservice teachers’ knowledge of fractions. Fractions are notoriously difficult for students to learn and for teachers to teach. Previous studies suggest that student learning of fractions may be limited by teacher understanding of fractions. If so, teacher education has a key role in solving the problem. We first reviewed literature regarding students’ knowledge of fractions. We did so because assessments of required content knowledge for teaching require review of the students’ understanding to determine the mathematics difficulties encountered by students. The preservice teachers were tested on their conceptual and procedural knowledge of fractions, and on their ability in explaining the rationale for a procedure or the conceptual meaning. The results revealed that preservice teachers’ knowledge of fractions indeed is limited and that last-year preservice teachers did not perform better than first-year preservice teachers. This research is situated within the broader domain of mathematical knowledge for teaching and suggests ways to improve instruction and student learning.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1c97332cb4bf30e1ae5218a47a33f26cc2eabeb4",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": "https://biblio.ugent.be/publication/5671645/file/5671651.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W1659949061",
+   "doi": "https://doi.org/10.1007/s10857-015-9318-7",
+   "title": "Working at the intersection of teacher knowledge, teacher beliefs, and teaching practice: a multiple-case study",
+   "year": 2015,
+   "cited_by": 91,
+   "authors": [
+    "Charalambos Y. Charalambous"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b04d3dabac0162a2c36ffe6ac0749df21704f677",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4405012554",
+   "doi": "https://doi.org/10.7146/nomad.v19i3-4.148652",
+   "title": "Norwegian prospective teachers’ MKT when interpreting pupils’ productions on a fraction task",
+   "year": 2014,
+   "cited_by": 91,
+   "authors": [
+    "Arne Jakobsen",
+    "Carlos Miguel Ribeiro",
+    "Maria Mellone"
+   ],
+   "venue": "NOMAD Nordic Studies in Mathematics Education",
+   "type": "article",
+   "abstract": "This paper focuses on Norwegian prospective primary teachers’ mathematical knowledge for teaching (MKT) when interpreting and making sense of pupils’ answers. We named such knowledge interpretative knowledge and we consider it to be linked with common content knowledge and specialized content knowledge. In order to deepen these links and to access and develop such knowledge in prospective teachers, we designed a suitable set of tasks on a problem concerning fractions in order to investigate this particular kind of knowledge and clarify its features and dimensions. The results reveal the importance of developing such types of knowledge as a basis for teachers to effectively make sense and interpret pupils’ productions and to make it possible to provide effective and meaningful feedback.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/28487c0db24d3fee6816136953795844d95b90e2",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://tidsskrift.dk/NOMAD/article/download/148652/191604"
+  },
+  {
+   "openalex": "https://openalex.org/W3018140769",
+   "doi": "https://doi.org/10.1016/j.jmathb.2020.100779",
+   "title": "Preservice teachers learning to teach proof through classroom implementation: Successes and challenges",
+   "year": 2020,
+   "cited_by": 82,
+   "authors": [
+    "Orly Buchbinder",
+    "Sharon McCrone"
+   ],
+   "venue": "The Journal of Mathematical Behavior",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/44116e54a131af31e347a1283947f1d6cd4d4e74",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/am/pii/S0732312320300432"
+  },
+  {
+   "openalex": "https://openalex.org/W2096879825",
+   "doi": "https://doi.org/10.1007/s10857-012-9204-5",
+   "title": "Relationships between mathematical knowledge for teaching and teaching practice: the case of proof",
+   "year": 2012,
+   "cited_by": 82,
+   "authors": [
+    "Michael D. Steele",
+    "Kimberly Cervello Rogers"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8b2c9a740209fe2f7ba1db3cbfb8e5bf947fb4d6",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2758093401",
+   "doi": "https://doi.org/10.63301/tme.v26i2.2030",
+   "title": "Noticing and Knowledge: Exploring Theoretical Connections between Professional Noticing and Mathematical Knowledge for Teaching",
+   "year": 2017,
+   "cited_by": 80,
+   "authors": [
+    "Jonathan Norris Thomas",
+    "Cindy Jong",
+    "Molly H. Fisher",
+    "Edna O. Schack"
+   ],
+   "venue": "THE MATHEMATICS EDUCATOR",
+   "type": "article",
+   "abstract": "For the past two decades, the development of preservice elementary teachers’ mathematical knowledge and skills has been central to mathematics education research. Two frameworks that researchers have drawn upon to examine such development are mathematical knowledge for teaching and professional noticing (of children’s mathematical thinking). We have identified shared theoretical space between these two frameworks, and we hypothesize that effective professional noticing occurs at the intersection of developed mathematical knowledge for teaching and a high level of responsiveness with respect to the mathematical activities of students.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/570e5acfad61575d89116b723c51da69303b51f3",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://openjournals.libs.uga.edu/tme/article/download/2030/1935"
+  },
+  {
+   "openalex": "https://openalex.org/W2167173505",
+   "doi": null,
+   "title": "PREPARATION OF MATHEMATICS TEACHERS: LESSONS FROM REVIEW OF LITERATURE ON TEACHERS’ KNOWLEDGE, BELIEFS, AND TEACHER EDUCATION",
+   "year": 2015,
+   "cited_by": 78,
+   "authors": [
+    "Dumma C. Mapolelo",
+    "Mojeed Kolawole Akinsola"
+   ],
+   "venue": "American Journal of Educational Research",
+   "type": "article",
+   "abstract": "Teachers’ mathematics knowledge has been known to have a significant impact on instructional practices. This paper discusses research on teachers’ mathematics knowledge. The paper has been summarised in five main areas: (a) the role of subject matter knowledge in teaching and learning, (b) teachers’ beliefs about mathematics teaching and learning, (c) beliefs and beliefs-in-practice: inconsistencies, (d) teacher education and its impact on instructional practices, and (e) future research on teachers’ mathematics knowledge. The review indicated that teachers are critical factors in the learning of mathematics and the extents of their content and pedagogical knowledge do determine students’ achievement. Also, the paper acceded to the view that, a teacher’s memories from the school years is a central influencing factor that affects its mathematics related beliefs, hence there is a need to enhance pre-service teachers’ positive attitude towards mathematics during training. The paper suggested further areas of research should look at: different theoretically-and empirically distinction in content knowledge for teaching and investigate their relationship, separately and in combination, to student achievement; whether mathematics teachers’ knowledge affects their lesson planning strategies and whether the provision of ‘mathematical knowledge for teaching’ by teacher training institutions improve pre-service teachers’ beliefs about mathematics and mathematics teaching. The paper concluded that, mathematics teacher education programme should provide pre-service teachers with awareness of conception of mathematics which may influence their teaching.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W1976970228",
+   "doi": "https://doi.org/10.1007/s13394-014-0131-x",
+   "title": "Generating procedural and conceptual knowledge of fractions by pre-service teachers",
+   "year": 2014,
+   "cited_by": 78,
+   "authors": [
+    "Mohan Chinnappan",
+    "Tricia Forrester"
+   ],
+   "venue": "Mathematics Education Research Journal",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9aa8a890b1806bd8d1f30e7562e575e7900948e7",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://hdl.handle.net/1959.8/159925"
+  },
+  {
+   "openalex": "https://openalex.org/W2616741000",
+   "doi": "https://doi.org/10.1080/07370008.2017.1323903",
+   "title": "Rehearsals of Teaching and Opportunities to Learn Mathematical Knowledge for Teaching",
+   "year": 2017,
+   "cited_by": 74,
+   "authors": [
+    "Hala N. Ghousseini"
+   ],
+   "venue": "Cognition and Instruction",
+   "type": "article",
+   "abstract": "This study addresses how rehearsals of teaching could support teachers in developing mathematical knowledge for teaching (MKT). The analysis of 30 rehearsals, from elementary methods courses in 3 teacher education programs, attends to what novice teachers and teacher educators did in rehearsal that enlisted MKT. The findings elaborate the tasks that enlisted MKT in practice and the work of the teacher educator in supporting novice teachers' learning of MKT inside the interactive work of teaching.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2ef2634c163d48a86b4b8c47938c96f587a6cfbf",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1989822322",
+   "doi": "https://doi.org/10.1007/s10857-015-9304-0",
+   "title": "Decentering: A construct to analyze and explain teacher actions as they relate to student thinking",
+   "year": 2015,
+   "cited_by": 71,
+   "authors": [
+    "Dawn Teuscher",
+    "Kevin C. Moore",
+    "Marilyn P. Carlson"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/dac1a93116db591a233eb81e21ff8506d2adabe0",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1658213505",
+   "doi": "https://doi.org/10.1007/s13394-015-0151-1",
+   "title": "Learning to teach upper primary school algebra: changes to teachers’ mathematical knowledge for teaching functional thinking",
+   "year": 2015,
+   "cited_by": 66,
+   "authors": [
+    "Karina Joyce Wilkie"
+   ],
+   "venue": "Mathematics Education Research Journal",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/76053ab5b3fc71c8dbb1d948022850d79e4af72b",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2770506604",
+   "doi": "https://doi.org/10.1007/s13394-017-0228-0",
+   "title": "Noticing numeracy now! Examining changes in preservice teachers’ noticing, knowledge, and attitudes",
+   "year": 2017,
+   "cited_by": 62,
+   "authors": [
+    "Molly H. Fisher",
+    "Jonathan Norris Thomas",
+    "Edna O. Schack",
+    "Cindy Jong",
+    "Janet Lynne Tassell"
+   ],
+   "venue": "Mathematics Education Research Journal",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b589e4d33ebbb527efb0c98d0c23a258d3e9bad5",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2954943671",
+   "doi": "https://doi.org/10.1007/s13394-019-00274-1",
+   "title": "“Well, they understand the concept of area”: pre-service teachers’ responses to student area misconceptions",
+   "year": 2019,
+   "cited_by": 58,
+   "authors": [
+    "Cristina Runnalls",
+    "Dae Sik Hong"
+   ],
+   "venue": "Mathematics Education Research Journal",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b8a994f17cd778b7e5a791570faaa876fd2856ee",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2775101430",
+   "doi": "https://doi.org/10.1016/j.jmathb.2017.11.003",
+   "title": "Knowledge of nonlocal mathematics for teaching",
+   "year": 2017,
+   "cited_by": 57,
+   "authors": [
+    "Nicholas H. Wasserman"
+   ],
+   "venue": "The Journal of Mathematical Behavior",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7f58b9ad2c1bc0436bcdc6c967cd4bde33cb8e91",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2272350924",
+   "doi": "https://doi.org/10.1080/0020739x.2015.1068390",
+   "title": "Implementation and outcomes of inquiry-based learning in mathematics content courses for pre-service teachers",
+   "year": 2015,
+   "cited_by": 54,
+   "authors": [
+    "Sandra L. Laursen",
+    "Marja-Liisa Hassi",
+    "Sarah Hough"
+   ],
+   "venue": "International Journal of Mathematical Education in Science and Technology",
+   "type": "article",
+   "abstract": "This mixed-methods study describes classroom characteristics and student outcomes from university mathematics courses that are based in mathematics departments, targeted to future pre-tertiary teachers, and taught with inquiry-based learning (IBL) approaches. The study focused on three two-term sequences taught at two research universities, separately targeting elementary and secondary pre-service teachers. Classroom observation established that the courses were taught with student-centred methods that were comparable to those used in IBL courses for students in mathematics-intensive fields at the same institutions. To measure pre-service teachers' gains in mathematical knowledge for teaching, we administered the Learning Mathematics for Teaching (LMT) instrument developed by Hill, Ball and Schilling for in-service teacher professional development. Results from the LMT show that pre-service teachers made significant score gains from beginning to end of their course, while data from interviews and from surveys of learning gains show that pre-service teachers viewed their gains as relevant to their future teaching work. Measured changes on pre-/post-surveys of attitudes and beliefs were generally supportive of learning mathematics but modest in magnitude. The study is distinctive in applying the LMT to document pre-service teachers' growth in mathematical knowledge for teaching. The study also suggests IBL is an approach well suited to mathematics departments seeking to strengthen their pre-service teacher preparation offerings in ways consistent with research-based recommendations.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bae1ffd9a64fddd1c0f8277780196b0658165d5f",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2615135491",
+   "doi": "https://doi.org/10.1007/978-3-319-46753-5_20",
+   "title": "Investigating the Relationship Between Professional Noticing and Specialized Content Knowledge",
+   "year": 2017,
+   "cited_by": 52,
+   "authors": [
+    "Lara K. Dick"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/676da7666a5527723849d74caaa9caa82c14ef66",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://digitalcommons.bucknell.edu/cgi/viewcontent.cgi?article=1193&context=fac_books"
+  },
+  {
+   "openalex": "https://openalex.org/W4300505034",
+   "doi": null,
+   "title": "Mathematical Knowledge for Teaching Teachers: The Mathematical Work of and Knowledge Entailed by Teacher Education.",
+   "year": 2010,
+   "cited_by": 52,
+   "authors": [
+    "Deborah Zopf"
+   ],
+   "venue": "Deep Blue (University of Michigan)",
+   "type": "dissertation",
+   "abstract": "This dissertation investigates the mathematical work and knowledge demands of this work to teach mathematics to teachers. The last 20 years have seen progress in the study of the specialized knowledge of mathematics needed for the work of teaching, as well as much discussion about the importance of strengthening teachers’ mathematical preparation. However, less attention has been paid to the mathematical work and the knowledge demands of the work for those who must teach the courses, write textbooks, or develop programs to help teachers learn mathematics. This study investigated the work of teaching teachers and the mathematical knowledge entailed by that work. The overarching question of the study is: What is the work of teaching teachers mathematics and what are the mathematical knowledge demands entailed by this work? Two sub-questions are: • What are some of the key tasks of teaching mathematical knowledge for teaching that are involved in teaching teachers mathematics? • What are the mathematical knowledge demands entailed by teaching teachers mathematics? This study examines the teaching of two mathematics teacher educators, educators significantly different in professional training. Their students are different. One teaches in-service teachers. The other teaches student teachers. The contrasting sites provided data to probe recurrent tasks and demands of the work of teaching mathematics to teachers. First, I identified several task domains within the work of both teacher educators. Three appeared to be central: selecting interpretations and representations, selecting examples, and managing mathematical tasks. Four cases of teaching, two from each teacher educator were analyzed for elements of these task domains. Based on my cross case analysis I differentiate elements that seemed to be consistent and idiosyncratic across the cases. I proposed a framework for the study of the work of teacher education. Second, I examined the mathematical work of these cases for the mathematical knowledge demands. I proposed a domain of mathematical knowledge, mathematical knowledge for teaching teachers (MKTT), discussed distinctive qualities of MKTT that appeared to characterize the ways MKTT is held and used for the work of teacher education.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2000664468",
+   "doi": "https://doi.org/10.1080/10986065.2011.608345",
+   "title": "Characterizing the Development of Specialized Mathematical Content Knowledge for Teaching in Algebraic Reasoning and Number Theory",
+   "year": 2011,
+   "cited_by": 51,
+   "authors": [
+    "Sherry L. Bair",
+    "Beverly S. Rich"
+   ],
+   "venue": "Mathematical Thinking and Learning",
+   "type": "article",
+   "abstract": "This article characterizes the development of a deep and connected body of mathematical knowledge categorized by Ball and Bass' (2003b) Ball, D. L. and Bass, H. Toward a practice-based theory of mathematical knowledge for teaching. Proceedings of the 2002 Annual Meeting of the Canadian Mathematics Education Study Group. Edmonton, AB, Canada. Edited by: Davis, B. and Simmt, E. pp.3–14. CMESG/GCEDM. [Google Scholar] model of Mathematical Knowledge for Teaching (MKT), as Specialized Content Knowledge for Teaching (SCK) in algebraic reasoning and number sense. The research employed multiple cases across three years from two content courses designed for elementary and middle-level mathematics specialists. Qualitative data were collected and a grounded theory approach to data analysis was employed. The resulting framework characterizes developmental levels of deep and connected mathematical content knowledge for teaching algebraic reasoning and number theory content. The framework consists of four intertwined components related to a teacher's ability to (1) solve problems and justify his/her reasoning, (2) use multiple representations, (3) recognize, use, and generalize conceptually similar tasks, and (4) pose problems. Implications for mathematics teacher education programs are discussed as well as directions for further research.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/739516209afb21ddc007b7ea15ae41c4e9c8c23d",
+   "tldr": null,
+   "influential": 7,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W151036084",
+   "doi": "https://doi.org/10.1007/978-3-319-02562-9_16",
+   "title": "Overall Commentary: Understanding and Changing Mathematics Teachers",
+   "year": 2014,
+   "cited_by": 49,
+   "authors": [
+    "Olive Chapman"
+   ],
+   "venue": "Springer eBooks",
+   "type": "editorial",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a3dfc5737af51f3d2939a4ddb766902aaa6041ba",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2042325631",
+   "doi": "https://doi.org/10.1177/0022487112473836",
+   "title": "The Influence of University Courses and Field Experiences on Chinese Elementary Candidates’ Mathematical Knowledge for Teaching",
+   "year": 2013,
+   "cited_by": 47,
+   "authors": [
+    "Peter A. Youngs",
+    "Hong Qian"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "In this article, we draw on survey data to investigate associations between Chinese elementary teaching candidates’ mathematical knowledge for teaching (MKT) and their experiences in mathematics courses, mathematics methods courses, and student teaching. In our study, we found that (a) Chinese teaching candidates’ completion of courses in number theory and mathematical reasoning, (b) their exposure to certain topics and learning experiences in mathematics methods courses and general pedagogy courses, and (c) the extent to which candidates had full instructional responsibility during student teaching were associated with significantly higher levels of MKT in number and operations (N&O). At the same time, our analyses also revealed that candidates’ MKT was not affected by the overall number of university-level mathematics courses that they had completed or the overall length of their student teaching (including weeks when they did not have full responsibility for instruction).",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d7735f6b9d64ba5c73349d0f1a93297ee175ed20",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3120901357",
+   "doi": "https://doi.org/10.1007/s10763-020-10143-0",
+   "title": "Assessing the Epistemic Analysis Competence of Prospective Primary School Teachers on Proportionality Tasks",
+   "year": 2021,
+   "cited_by": 45,
+   "authors": [
+    "María J. Burgos",
+    "Juan D. Godino"
+   ],
+   "venue": "International Journal of Science and Mathematics Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f2785a3dcde64317d7496a6dd3614555c4e86e63",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3080248222",
+   "doi": "https://doi.org/10.1177/0022487120949836",
+   "title": "Mathematics Teachers’ Knowledge, Networks, Practice, and Change in Instructional Visions",
+   "year": 2020,
+   "cited_by": 43,
+   "authors": [
+    "Charles Munter",
+    "Anne Garrison Wilhelm"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "An instructional vision is the discourse that teachers or others currently employ to characterize the kind of “ideal classroom practice” to which they aspire but have not yet necessarily mastered. In mathematics education, prior work has demonstrated relations between teachers’ instructional vision and a variety of aspects of their classroom practice and professional pursuits. We examined what might contribute to teachers’ development of mathematics instructional visions through a quantitative analysis of a longitudinal data set collected in four urban school districts. Controlling for instructional vision in the prior year, we found middle school mathematics teachers’ current instructional vision to be related to their prior mathematical knowledge for teaching, their prior instructional practice, and their colleagues’ prior instructional visions—with the strength of the relation depending on the density of teachers’ advice networks. Based on these findings, we discuss implications for both inservice teacher professional development and preservice teacher education.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bc9fadebff3ad3954600b3e8fbcc0b2551134e69",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://journals.sagepub.com/doi/pdf/10.1177/0022487120949836"
+  },
+  {
+   "openalex": "https://openalex.org/W4385754973",
+   "doi": "https://doi.org/10.3389/feduc.2023.1165977",
+   "title": "Mathematical knowledge for teaching as a didactic praxeology",
+   "year": 2023,
+   "cited_by": 39,
+   "authors": [
+    "Anna Pansell"
+   ],
+   "venue": "Frontiers in Education",
+   "type": "article",
+   "abstract": "It is widely acknowledged that teachers' work has both practical and theoretical dimensions, both praxis and logos, and that teacher education should address both dimensions. However, as argued in this article, existing discourses for describing the mathematical knowledge of teachers and what it takes to become competent in it are not always clear to what extent these discourses address knowledge about the practices of mathematics teaching or theories that provide arguments for the practices. Specifically, I argue for the coordination of the framework of mathematical knowledge for teaching (MKT) with the analytical distinction of logos and praxis combined in teaching practices. Moreover, I have backed this argument with examples of the proposed categories of the adjusted framework from the existing body of work in mathematics education. Each category of the proposed framework, whether concerning a teaching method or a theoretical consideration, was indeed exemplified by some concept, approach, or perspective from the field of mathematics education. The framework, I believe, would prove useful in engaging mathematics teacher education discursively, for instance, in analyzing teacher education materials to determine the extent to which they offer mere methods, theoretical arguments, or a combination of both.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8910eba57a8c0c8aa2ec3643faa339c62f9f2b68",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.frontiersin.org/articles/10.3389/feduc.2023.1165977/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3010718015",
+   "doi": "https://doi.org/10.54870/1551-3440.1492",
+   "title": "Exploring mathematical knowledge for teaching teachers: Supporting prospective elementary teachers’ relearning of mathematics",
+   "year": 2020,
+   "cited_by": 38,
+   "authors": [
+    "Alison Castro Superfine",
+    "Priya Vinata Prasad",
+    "Rachael M. Welder",
+    "Dana Olanoff",
+    "Christina Eubanks-Turner"
+   ],
+   "venue": "The Mathematics Enthusiast",
+   "type": "article",
+   "abstract": "The growing number of studies on mathematics teacher educator knowledge have consistently argued that mathematics teacher educators require specialized knowledge in their work with prospective teachers (beyond the knowledge needed for teaching students), what researchers refer to as mathematical knowledge for teaching teachers. Drawing from existing research and aspects of our own work as mathematics teacher educators, we offer our own conceptualization of mathematical knowledge for teaching teachers and illustrate ways in which we as mathematics teacher educators use our own knowledge in teaching mathematics content to prospective teachers. We are particularly concerned with the knowledge mathematics teacher educators use to support prospective teachers’ relearning of mathematics, which involves prospective teachers ultimately reconstructing their previously developed knowledge of mathematics. We will illustrate ways in which we use various aspects of mathematical knowledge for teaching teachers to support prospective teachers’ relearning of mathematics through the lens of three different tasks of teaching. We conclude with a discussion of the implications of our analysis for informing the growing knowledge base for mathematics teacher educators.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ba3dad4062c5ff3ff529a807ce14c6a6bf8fc2fb",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://scholarworks.umt.edu/cgi/viewcontent.cgi?article=1492&context=tme"
+  },
+  {
+   "openalex": "https://openalex.org/W3124136357",
+   "doi": "https://doi.org/10.1007/s11858-020-01210-5",
+   "title": "What role does professional noticing play? Examining connections with affect and mathematical knowledge for teaching among preservice teachers",
+   "year": 2021,
+   "cited_by": 37,
+   "authors": [
+    "Cindy Jong",
+    "Edna O. Schack",
+    "Molly H. Fisher",
+    "Jonathan Norris Thomas",
+    "David M. Dueber"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ef4aa0af6872ea4136900159497dcce169f5a314",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3163641413",
+   "doi": "https://doi.org/10.1177/00224871211014128",
+   "title": "Developmental Trajectories for Novice Elementary Teachers: Teaching Efficacy and Mathematics Knowledge",
+   "year": 2021,
+   "cited_by": 31,
+   "authors": [
+    "Margareta Maria Thomson",
+    "DeLeon L. Gray",
+    "Temple A. Walkowiak",
+    "Reema Alnizami"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "This study investigated developmental trajectories of novice elementary teachers’ efficacy beliefs (i.e., personal teaching efficacy and outcome expectancy) and their mathematical knowledge for teaching (MKT). Overall, study findings indicated growth in participants’ personal efficacy beliefs and in various assessments for dimensions of MKT. Additional relationships between participants’ MKT trajectories and their mathematics efficacy beliefs trajectories were found. Findings from our study can help teacher educators, researchers, and school leaders in better understanding how novice teachers develop their MKT and their teaching efficacy beliefs during the teacher education program and in their first years of teaching.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/adceb38630198733fcc4dbfd2b2ee92f7f57a8df",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4200331033",
+   "doi": "https://doi.org/10.3390/math9243300",
+   "title": "What Mathematical Knowledge Do Prospective Teachers Reveal When Creating and Solving a Probability Problem?",
+   "year": 2021,
+   "cited_by": 28,
+   "authors": [
+    "Marlén Alonso-Castaño",
+    "Pedro Alonso",
+    "Maria Mellone",
+    "Luis José Rodríguez-Muñiz"
+   ],
+   "venue": "Mathematics",
+   "type": "article",
+   "abstract": "The teaching of probability is conditioned by teachers’ mathematical knowledge. In this paper, an exploratory study is carried out with prospective teachers. A training task was designed requiring them to create and solve a probability problem using the values of euro coins, which was adapted to students aged 11 to 12. The study aimed at determining what mathematical knowledge prospective teachers show when dealing with the task. The data were collected through the Moodle online Campus. We framed the data analysis in the Mathematical Knowledge for Teaching model and we used content analysis as the methodological approach. The results indicate that, despite finding evidence of adequate common and specialised mathematical knowledge, in approximately half of the prospective teachers participating in the study, too many of them still show a lack of knowledge in both subdomains. There was also little evidence of knowledge of the curriculum. The main finding of the research is that, when prospective teachers get involved in complex creative tasks, they mobilised together specialised and common mathematical knowledge, working into different mathematical processes such as problem posing and solving, communication, and argumentation, which reinforces the need to continue working on these types of complex tasks.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/716f7dc8c6c417a2c9f074e7d58e9b2ad93196d2",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.mdpi.com/2227-7390/9/24/3300/pdf?version=1639817897"
+  },
+  {
+   "openalex": "https://openalex.org/W4321494139",
+   "doi": "https://doi.org/10.1080/10986065.2023.2172617",
+   "title": "Promoting elements of mathematical knowledge for teaching related to the notion of assumptions",
+   "year": 2023,
+   "cited_by": 24,
+   "authors": [
+    "Gabriel J. Stylianides",
+    "Andreas J. Stylianides"
+   ],
+   "venue": "Mathematical Thinking and Learning",
+   "type": "article",
+   "abstract": "Although the notion of assumptions is important in mathematical activity as early as the elementary school, there is limited research on how to help elementary teachers develop mathematical knowledge for teaching related to assumptions. In this paper, we discuss the theoretical foundation and implementation of an intervention that aimed to promote three key elements of this knowledge among prospective elementary teachers. We developed the intervention in a 4-year design experiment that we conducted in an undergraduate mathematics course for prospective elementary teachers. The intervention’s design utilized the notion of productive ambiguity in the context of a deliberately ambiguous task where the role of assumptions surfaced and was reflected upon in purposefully organized ways. We focus on the implementation of the intervention in the last of 5 research cycles of our design experiment to exemplify our theoretical framework and to discuss the promise of the intervention to promote the three targeted elements of knowledge. The approach to promoting mathematical knowledge for teaching that we discuss in the paper offers a paradigmatic case of how teacher educators can use productive ambiguity to design learning opportunities for prospective teachers to intertwine mathematical learning with pedagogical awareness thus developing pedagogically functional mathematical knowledge.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/713376d78e8e46f196504349e90e12518fc7c237",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://doi.org/10.1080/10986065.2023.2172617"
+  },
+  {
+   "openalex": "https://openalex.org/W4400281782",
+   "doi": "https://doi.org/10.1007/s10763-024-10478-y",
+   "title": "Mathematical Knowledge of Early Algebra Exhibited by Pre-Service Early Childhood Education Teachers",
+   "year": 2024,
+   "cited_by": 22,
+   "authors": [
+    "Nataly Pincheira",
+    "́Àngel Alsina"
+   ],
+   "venue": "International Journal of Science and Mathematics Education",
+   "type": "article",
+   "abstract": "This study analyzes the mathematical knowledge to teach early algebra exhibited by pre-service early childhood education teachers, from the perspective of the Mathematical Knowledge for Teaching (MKT) model. The research adopts a mixed exploratory-descriptive methodological approach, based on the application of the MKT-early algebra questionnaire (3–6), consisting of six open-ended items that place teachers in various teaching situations reflecting the knowledge that characterizes early algebra at this stage of schooling. The analysis of the answers given by the pre-service teachers of early childhood education revealed a level general of insufficient mathematical knowledge, with the common content knowledge exhibiting fewer limitations compared to the other subdomains that comprise the model, and the horizon content knowledge the weakest. We conclude that it is necessary to offer teacher training programs that deepen the didactics of early algebra and provide tools to further the effective teaching of this content block in early childhood education.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b6e44d25b500c3f49f562a23711ebb252379d77d",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.1007/s10763-024-10478-y"
+  },
+  {
+   "openalex": "https://openalex.org/W2998765567",
+   "doi": "https://doi.org/10.54870/1551-3440.1503",
+   "title": "Teaching the mathematics that teachers need to know: Classroom ideas for supporting prospective elementary teachers’ development of mathematical knowledge for teaching",
+   "year": 2020,
+   "cited_by": 22,
+   "authors": [
+    "Eric W. Kuennen",
+    "John E. Beam"
+   ],
+   "venue": "The Mathematics Enthusiast",
+   "type": "article",
+   "abstract": "The goal of this article is to articulate aspects of mathematical knowledge for teaching (MKT) that should be addressed in college mathematics content courses for prospective teachers (PTs), and to make research- and practice-based recommendations of class activities, materials, and strategies in support of developing this knowledge. We describe class activities that engage PTs in problem solving as a means of making sense of the content that they will later teach and that immerse them in the mathematics practices that they will later need to foster with their own students. We also provide examples of how mathematics manipulatives, school curriculum materials, and samples of children’s thinking can be integrated as instructional tools in content courses. In developing these activities, we were guided by the research regarding the depth and breadth of knowledge required for the effective teaching of mathematics at the early childhood and upper elementary levels, and by the recommendations of professional organizations for math teacher education.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1ee62df2e1e0104bbbe86f6121b2edc44941fcbc",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://scholarworks.umt.edu/cgi/viewcontent.cgi?article=1503&context=tme"
+  },
+  {
+   "openalex": "https://openalex.org/W2999451803",
+   "doi": "https://doi.org/10.54870/1551-3440.1504",
+   "title": "Strategies for assessing mathematical knowledge for teaching in mathematics content courses",
+   "year": 2020,
+   "cited_by": 22,
+   "authors": [
+    "Cody L. Patterson",
+    "Amy Parrott",
+    "Jason Knight Belnap"
+   ],
+   "venue": "The Mathematics Enthusiast",
+   "type": "article",
+   "abstract": "In their practice, teachers must not only know how to solve mathematics problems; they must also be able to make sense of students’ mathematical thinking, understand the organization and intent of curricular materials, and select contexts to motivate and highlight mathematical ideas. Similarly, mathematics content courses for prospective teachers (PTs) should not only seek to convey mathematical content; they should prepare PTs to use mathematical knowledge in ways that enhance school teaching and learning of the subject. Accordingly, mathematics teacher educators (MTEs) should assess not only the mathematics that PTs know but also whether this mathematical knowledge is organized in ways that are likely to support their teaching. In this article, we present some of the existing research on the assessment of mathematical knowledge for teaching and discuss ways in which MTEs can draw upon the work of elementary school teaching to help assess PTs’ content knowledge and habits of mind. These include assessments that focus on using representations that occur in elementary textbooks, building mathematical arguments, selecting problems to bring out important ideas, and making sense of students’ thinking.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e4cd5eb0c0ffbb7de075bd8348eb1a787a879a7e",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://scholarworks.umt.edu/cgi/viewcontent.cgi?article=1504&context=tme"
+  },
+  {
+   "openalex": "https://openalex.org/W3037271518",
+   "doi": "https://doi.org/10.23917/jramathedu.v5i2.10556",
+   "title": "Pre-service teacher’s mathematical knowledge for teaching in problem-based learning",
+   "year": 2020,
+   "cited_by": 21,
+   "authors": [
+    "Ifada Novikasari"
+   ],
+   "venue": "JRAMathEdu (Journal of Research and Advances in Mathematics Education)",
+   "type": "article",
+   "abstract": "Mathematical Knowledge for Teaching (MKT), comprising Mathematics Content Knowledge (MCK) and Mathematics Pedagogy Content Knowledge (MPCK), is essential for pre-service teachers. However, numerous studies have shown that pre-service teachers are weak in content and difficult to plan to teach. Therefore, a shifting effort dealing with the learning activities within the teacher training program from a teacher-centered to student-centered approach should be made. One learning model succeeding in the student-centered approach is ProblemBased Learning (PBL). Studies on PBL as an effort to improve the MCK and MPCK of pre-service teachers have never been done before. There were two models of PBL applied in this experimental study: PBL with authentic problems (PBL1) and PBL with authentic problems and teaching practices (PBL2). The aspects of MCK studied are knowing, applying, and reasoning. While the aspects of MPCK are creating representation for the explanation, understanding mathematical structures, and anticipating students' thinking. The results of the study showed that there were significant differences between MCK and MPCK achievements in PBL1, PBL2, and conventional learning classes conventional. PBL1 and PBL2 classes were considered superiors since the pre-service teachers predominantly control the learning activities and were active in finding solutions. Hence, there were differences in the effect of the learning models on the aspects of MCK and MPCK.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5b016322f6f812416419962cf0c7949352df529a",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://journals.ums.ac.id/index.php/jramathedu/article/download/10556/5530"
+  },
+  {
+   "openalex": "https://openalex.org/W3201347516",
+   "doi": "https://doi.org/10.31129/lumat.9.1.1661",
+   "title": "Student teachers’ knowledge of students’ difficulties with the concept of function",
+   "year": 2021,
+   "cited_by": 20,
+   "authors": [
+    "Mikael Borke"
+   ],
+   "venue": "LUMAT: International Journal on Math, Science and Technology Education",
+   "type": "article",
+   "abstract": "An important part of the mathematics syllabuses at the secondary school level in most countries is the concept of function. However, secondary school students often experience difficulties with this concept. These difficulties are well-known in the research literature. The study applies the mathematical knowledge for teaching (MKT) framework, including the category knowledge of content and students (KCS). Teachers’ ability to anticipate students’ difficulties is one aspect of KCS. The aim of this study is to investigate secondary mathematics student teachers’ KCS regarding the concept of function. Ten mathematics student teachers participating in a Supplementary Teacher Education Program answered a questionnaire about fictive secondary school students’ various difficulties with the concept of function. Follow-up interviews were conducted with four of the respondents. Compared to the findings of previous research on students’ difficulties with the concept of function, the respondents in the study sometimes provide reasonable suggestions about the sources of students’ difficulties. Some of the respondents demonstrate an aspect of KCS when they suggest that students can reason that a function must be defined by one algebraic expression only, and that students only know about continuous functions. However, no respondent suggests that one source of students’ difficulties with a constant function with an implicit domain is the missing domain. In addition, some respondents take for granted that students can interpret the algebraic representation of a piecewise-defined function and translate it into a graph.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a2824410e41260a0616029632a54e6c17ff8996a",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://journals.helsinki.fi/lumat/article/download/1661/1544"
+  },
+  {
+   "openalex": "https://openalex.org/W3126384350",
+   "doi": "https://doi.org/10.1007/s10857-021-09488-2",
+   "title": "Instructional quality of mathematics teaching and mathematics teacher education",
+   "year": 2021,
+   "cited_by": 20,
+   "authors": [
+    "Salvador Llinares"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "editorial",
+   "abstract": "",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/02666f3d8da7cb7281796dab627487af1ac5c57c",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10857-021-09488-2.pdf"
+  }
+ ]
+}

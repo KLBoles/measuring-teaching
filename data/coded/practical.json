@@ -1,0 +1,91 @@
+{
+  "id": "practical",
+  "name": "Practical measures for improvement (e.g., PMR2 discourse measures)",
+  "short": "Practical measures",
+  "kind": "measure",
+  "category": "Practical measure / formative tool",
+  "subject": "Mathematics",
+  "grades": "Varies (examples mainly middle and secondary)",
+  "developer": "Improvement-science tradition (Carnegie Foundation); in mathematics, Kara Jackson, Paul Cobb and colleagues developed practical measures of whole-class discussion",
+  "summary": "Practical measures are short, frequent measures built into routine work so that teachers and coaches can see quickly whether a change is improving teaching and learning. They are designed for improvement, not for evaluation or research alone. In mathematics, the best-known examples are brief student surveys given after a lesson that ask about students' experience of whole-class discussion, with results returned quickly to teachers and coaches.",
+  "dimensions": [],
+  "format": "A small number of items administered often (for example, at the end of a lesson), with fast summaries for teachers, coaches or improvement teams. Items are written to be recognizable and relevant to practitioners and feasible to collect. Details vary by project.",
+  "practice_domains": [
+    "Orchestrating discussion & discourse",
+    "Equity & participation",
+    "Student sense-making & agency",
+    "Formative assessment & feedback"
+  ],
+  "tq_layer": [
+    "Student experience",
+    "Classroom interactions & climate"
+  ],
+  "pbte_uses": [
+    "Feedback & coaching",
+    "Field observation (practicum/student teaching)",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Little PST evidence found",
+  "preservice_notes": "The harvest has little on practical measures used with PSTs in classrooms. Ion, Herbst and colleagues developed practical measures to improve Geometry for Teachers courses for preservice secondary teachers across institutions, a program-level use. Jensen and colleagues built a practical self-report measure of equity dispositions with teacher candidates. A student discussion survey could give candidates fast feedback during student teaching, but this use is not documented in the harvest.",
+  "evidence_notes": "Jensen and colleagues found that designing for practicality (recognizability, relevance, feasibility) improved the factor structure of their measure, arguing that face validity can support construct validity. Krumm and colleagues describe building practical measures from digital learning system data. Rigby and colleagues show a research–practice partnership in elementary mathematics designing a district-wide practical measure, and how that design work changed the team's routines. Validity evidence for the mathematics discussion surveys themselves is not in the harvest.",
+  "access": "Varies/unclear",
+  "access_note": "Some practical measures are shared by projects online; check each project for terms.",
+  "considerations": [
+    "Use for rapid, low-stakes feedback cycles (for example, a candidate and mentor reviewing student responses weekly), not for grading.",
+    "Student surveys need school permission and age-appropriate wording; keep them short.",
+    "Treat a single administration as noisy; look at trends across several lessons.",
+    "Pair with a talk-move tally or observation so candidates can link student reports to specific teaching moves.",
+    "Practical measures can also guide program improvement, such as in content courses for PSTs."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W4296877426",
+      "why": "Practical measure of teachers' PD experiences (Nieman, Jackson et al.)"
+    },
+    {
+      "openalex": "https://openalex.org/W4412673449",
+      "why": "Teachers' interpretations of practical-measure data on students' perceptions (Jackson et al.)"
+    },
+    {
+      "openalex": "https://openalex.org/W4406047784",
+      "why": "Practical measurement oriented to equity and justice"
+    },
+    {
+      "openalex": "https://openalex.org/W2519513989",
+      "why": "Defines practical measurement in improvement science and builds measures from learning-system data."
+    },
+    {
+      "openalex": "https://openalex.org/W2806538327",
+      "why": "RPP in elementary mathematics designing a practical measure of instruction district-wide."
+    },
+    {
+      "openalex": "https://openalex.org/W4386233001",
+      "why": "Practicality and validity in a measure of teacher candidates' equity dispositions."
+    },
+    {
+      "openalex": "https://openalex.org/W3104529542",
+      "why": "Practical measures to improve Geometry for Teachers courses for preservice secondary teachers."
+    }
+  ],
+  "pst_papers": [
+    {
+      "openalex": "https://openalex.org/W3104529542",
+      "why": "Measures used to improve a mathematics content course taken by preservice secondary teachers."
+    },
+    {
+      "openalex": "https://openalex.org/W4386233001",
+      "why": "Surveys of teacher candidates to develop a practical equity-dispositions measure."
+    }
+  ],
+  "related": [
+    "talkmoves",
+    "tripod",
+    "equip",
+    "fivepractices"
+  ],
+  "verify": [
+    "The core papers by Jackson, Cobb, Henrick and colleagues on practical measures of whole-class discussion (PMR2) were not in the harvest; the raw file is mostly off-topic noise. The description of those measures is from general knowledge and should be checked.",
+    "Grade levels and item content of the PMR2 student surveys.",
+    "Whether the PMR2 measures are publicly available and on what terms."
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "id": "spt",
+  "name": "Standardized performance tasks / simulations of teaching",
+  "short": "Standardized teaching simulations",
+  "kind": "measure",
+  "category": "Approximation of practice / performance task",
+  "subject": "Mathematics",
+  "grades": "K–8 (mostly elementary)",
+  "developer": "Meghan Shaughnessy, Timothy Boerst and colleagues at the University of Michigan (standardized-student eliciting tasks); related simulated-classroom tasks by Jamie Mikeska, Heather Howell and colleagues at ETS",
+  "summary": "Standardized teaching simulations ask a preservice teacher to carry out a bounded piece of teaching, such as eliciting one student's thinking about a mathematics problem, with a trained person who plays a student according to a scripted profile. Because every candidate meets the same 'student' with the same thinking, performances can be compared and scored. Teacher educators use them to learn what skills candidates bring into a program, to give targeted feedback, and to track growth in specific practices.",
+  "dimensions": [],
+  "format": "Live one-on-one (or small-group) simulation with a trained adult who plays a student, or a small group of avatars voiced by a trained person, following a predesigned profile of student thinking. Sessions are video-recorded and scored against the targeted practice (for example, eliciting the student's process versus their understanding). Scoring rubrics and task protocols vary by project.",
+  "practice_domains": [
+    "Eliciting & interpreting student thinking",
+    "Orchestrating discussion & discourse",
+    "Formative assessment & feedback"
+  ],
+  "tq_layer": [
+    "Enacted instructional practice",
+    "Situated perception & decision-making"
+  ],
+  "pbte_uses": [
+    "Approximation (scoring rehearsals/simulations)",
+    "Decomposition (naming components of practice)",
+    "Feedback & coaching",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Designed for PSTs",
+  "preservice_notes": "Shaughnessy and Boerst used a standardized simulation at program entry to sort beginning PSTs' eliciting into skills to build on, skills to learn and approaches to unlearn (W2724863856); a follow-up task with a student who has made a mistake found PSTs better at eliciting process than conceptual understanding (W3023394394). Mikeska, Howell and colleagues built performance tasks in an avatar-based simulated classroom and found measurable growth in elementary PSTs' facilitation of argumentation-focused discussions in mathematics and science (W3080615502, W4313364577). German studies have used trained actors as simulated students in diagnostic interviews about decimal fractions (W3135163038).",
+  "evidence_notes": "The harvested abstracts mostly describe what simulations reveal about PSTs rather than the psychometrics of the scores; reliability and rater-agreement data were not reported in them. Mikeska and colleagues report statistically significant pre-post growth after simulation use in methods courses (W4313364577). PSTs generally rated simulated tasks as authentic, but their sense of avatar and performance authenticity varied (W3176898793). An early study found that prospective teachers' conceptual knowledge predicted teaching for conceptual understanding in a simulated episode (W2139999854).",
+  "access": "Varies/unclear",
+  "access_note": "Task protocols and student profiles appear in publications; full scoring materials and simulation platforms generally come from the developing projects.",
+  "considerations": [
+    "Pick one narrow practice (such as eliciting a single student's thinking) and design the student profile so the practice is actually required.",
+    "Train the person playing the student to stay in role and respond consistently, or the task is no longer standardized.",
+    "Give the same task at program entry and later to see growth, as the Michigan studies did at entry.",
+    "Use the task for feedback and program decisions rather than high-stakes judgments unless you have checked scoring reliability yourself.",
+    "Plan debriefing time; Mikeska and colleagues studied how teacher educators prepare PSTs for and debrief simulations (W4313418767)."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W2724863856",
+      "why": "Core study: a standardized simulation used to describe the eliciting skills PSTs bring to teacher education"
+    },
+    {
+      "openalex": "https://openalex.org/W3023394394",
+      "why": "Simulation in which the standardized student has made a mistake; shows what the task reveals about eliciting"
+    },
+    {
+      "openalex": "https://openalex.org/W4313364577",
+      "why": "Evidence that simulated teaching experiences in methods courses improved PSTs' discussion facilitation"
+    },
+    {
+      "openalex": "https://openalex.org/W3080615502",
+      "why": "Design of performance tasks in an avatar-based simulated classroom with human-in-the-loop student profiles"
+    },
+    {
+      "openalex": "https://openalex.org/W3176898793",
+      "why": "PSTs' perceptions of task, avatar and performance authenticity in simulations"
+    },
+    {
+      "openalex": "https://openalex.org/W3135163038",
+      "why": "Live simulated diagnostic interviews with trained actors playing students with set misconceptions"
+    },
+    {
+      "openalex": "https://openalex.org/W2139999854",
+      "why": "Early use of a simulated teaching episode as an indicator of elementary mathematics teaching competence"
+    }
+  ],
+  "pst_papers": [
+    {
+      "openalex": "https://openalex.org/W2724863856",
+      "why": "Beginning elementary PSTs completed a standardized eliciting simulation"
+    },
+    {
+      "openalex": "https://openalex.org/W3023394394",
+      "why": "Prospective teachers at program entry elicited the thinking of a student who had made a mistake"
+    },
+    {
+      "openalex": "https://openalex.org/W4313364577",
+      "why": "Elementary PSTs used simulated teaching experiences in methods courses"
+    },
+    {
+      "openalex": "https://openalex.org/W3080615502",
+      "why": "Elementary PSTs facilitated argumentation discussions with student avatars"
+    },
+    {
+      "openalex": "https://openalex.org/W3135163038",
+      "why": "Pre-service mathematics teachers ran 30-minute simulated diagnostic interviews"
+    },
+    {
+      "openalex": "https://openalex.org/W2753452968",
+      "why": "PSTs used web-based storyboard simulations to revise questioning practices"
+    },
+    {
+      "openalex": "https://openalex.org/W3159595624",
+      "why": "Mathematics PSTs did a formative assessment task in a video-based simulation"
+    },
+    {
+      "openalex": "https://openalex.org/W4313418767",
+      "why": "How teacher educators prepared PSTs for and helped them learn from online simulations (no abstract harvested)"
+    }
+  ],
+  "related": [
+    "mixedreality",
+    "rehearsal",
+    "noticing",
+    "hlp",
+    "corepractices"
+  ],
+  "verify": [
+    "Exact scoring rubrics, number of scored components and session length for the Michigan standardized-student tasks",
+    "Whether the Michigan tasks or the ETS simulated-classroom tasks are available to other programs and on what terms",
+    "Whether reliability or rater-agreement data are published for these simulations (none appeared in the harvested abstracts)"
+  ]
+}

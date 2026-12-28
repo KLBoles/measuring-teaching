@@ -1,0 +1,113 @@
+{
+  "id": "fivepractices",
+  "name": "5 Practices for Orchestrating Productive Mathematics Discussions",
+  "short": "5 Practices",
+  "kind": "framework",
+  "category": "Planning & task tool",
+  "subject": "Mathematics",
+  "grades": "K–12",
+  "developer": "Mary Kay Stein, Randi Engle, Margaret Smith and Elizabeth Hughes (2008); expanded by Smith and Stein (2011)",
+  "summary": "The 5 Practices model breaks the work of leading a whole-class discussion of a cognitively demanding task into five practices: anticipating, monitoring, selecting, sequencing and connecting student work. It helps teachers plan for and enact discussions that build on students' strategies rather than 'show and tell'. For teacher educators it is both a planning tool and a decomposition of discussion practice that can anchor rubrics for lesson plans, rehearsals and observed lessons.",
+  "dimensions": [
+    "Anticipating",
+    "Monitoring",
+    "Selecting",
+    "Sequencing",
+    "Connecting"
+  ],
+  "format": "A planning and enactment framework, not a validated rating scale. Teachers typically plan by anticipating solutions and deciding in advance which strategies to look for, then use those plans while monitoring and choosing whom to share. Assessments built on it are local rubrics or coding schemes for lesson plans, rehearsals or discussion transcripts.",
+  "practice_domains": [
+    "Orchestrating discussion & discourse",
+    "Eliciting & interpreting student thinking",
+    "Task selection & cognitive demand",
+    "Planning",
+    "Student sense-making & agency"
+  ],
+  "tq_layer": [
+    "Situated perception & decision-making",
+    "Enacted instructional practice"
+  ],
+  "pbte_uses": [
+    "Decomposition (naming components of practice)",
+    "Representation (making practice visible)",
+    "Approximation (scoring rehearsals/simulations)",
+    "Field observation (practicum/student teaching)",
+    "Feedback & coaching"
+  ],
+  "preservice_status": "Used or adapted with PSTs",
+  "preservice_notes": "Tyminski and colleagues used representations, decompositions and approximations to support prospective elementary teachers in organizing discussions with the five practices. Other studies follow PSTs through lesson study, planning assignments and microteaching, and find that connecting is the hardest practice: Gil and colleagues saw PSTs struggle to move beyond presenting multiple strategies to making mathematical connections. Rupe and Borowski describe strategies for supporting elementary PSTs in planning discussions with the framework.",
+  "evidence_notes": "The harvest contains design, case and professional development studies, not psychometric work; any reliability depends on the rubric or coding scheme a program builds. Researchers have proposed refinements, such as a framework for selecting strategies (Dunning) and adding the practice of arguing to the model (Larsson). PD studies report changes in teachers' discourse practices when the framework is used, but these are small, qualitative samples.",
+  "access": "Varies/unclear",
+  "access_note": "Described in a 2008 journal article; the full books (Smith & Stein, and the '5 Practices in Practice' series) are sold commercially.",
+  "considerations": [
+    "Works best with a high-level task; pair it with the Task Analysis Guide so candidates choose tasks worth discussing.",
+    "Anticipating and planning can be assessed from written plans; selecting, sequencing and connecting need a rehearsal, video or observed lesson.",
+    "Expect connecting to be the weakest practice for PSTs and give it explicit attention in feedback.",
+    "If you need scores, write a rubric for each practice and calibrate raters; the framework itself has no scale."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W1983811012",
+      "why": "Original article introducing the five practices (Stein, Engle, Smith & Hughes, 2008)."
+    },
+    {
+      "openalex": "https://openalex.org/W593054344",
+      "why": "Book: 5 Practices for Orchestrating Productive Mathematics Discussions (Smith & Stein)."
+    },
+    {
+      "openalex": "https://openalex.org/W2973430696",
+      "why": "Follow-up book applying the practices in middle-school classrooms."
+    },
+    {
+      "openalex": "https://openalex.org/W4226016796",
+      "why": "Framework for the selecting practice."
+    },
+    {
+      "openalex": "https://openalex.org/W2194218220",
+      "why": "Proposes incorporating arguing into the model, drawing on in-service and pre-service teachers."
+    },
+    {
+      "openalex": "https://openalex.org/W2891559378",
+      "why": "PD case study of teacher learning in discourse-rich practices."
+    }
+  ],
+  "pst_papers": [
+    {
+      "openalex": "https://openalex.org/W2025182842",
+      "why": "Prospective elementary teachers learned to organize discussions through representations, decompositions and approximations."
+    },
+    {
+      "openalex": "https://openalex.org/W3011737708",
+      "why": "PSTs in a methods course struggled to connect multiple solution strategies."
+    },
+    {
+      "openalex": "https://openalex.org/W4323644658",
+      "why": "Pre-service middle school teachers used the five practices in statistics lessons during lesson study."
+    },
+    {
+      "openalex": "https://openalex.org/W4226217836",
+      "why": "Strategies for supporting elementary PSTs in planning discussions with the five practices."
+    },
+    {
+      "openalex": "https://openalex.org/W2942813433",
+      "why": "Student teachers used the five-practices model to orchestrate discussions for reasoning."
+    },
+    {
+      "openalex": "https://openalex.org/W7138135578",
+      "why": "Rehearsal arc (number talks and microteaches) in an elementary methods course."
+    }
+  ],
+  "related": [
+    "taskanalysis",
+    "nctm",
+    "talkmoves",
+    "rehearsal",
+    "lessonplan",
+    "iqa"
+  ],
+  "verify": [
+    "A later edition of the Smith & Stein book adds a goal-setting/task-selection step ('Practice 0'); confirm before stating.",
+    "Abstracts were missing for Tyminski et al. (2013), Dunning (2022) and Heyd-Metzuyanim et al. (2018); 'why' lines rely on titles.",
+    "Whether Jakopovic (2026) explicitly uses the five practices."
+  ]
+}

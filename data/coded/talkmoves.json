@@ -1,0 +1,111 @@
+{
+  "id": "talkmoves",
+  "name": "Automated classroom discourse measures (talk moves, AI feedback)",
+  "short": "Automated discourse feedback",
+  "kind": "measure",
+  "category": "Practical measure / formative tool",
+  "subject": "Mathematics",
+  "grades": "K–12",
+  "developer": "Several groups, including Jennifer Jacobs, Abhijit Suresh, Tamara Sumner and colleagues (TalkMoves, University of Colorado Boulder); Dorottya Demszky and Heather Hill (NCTE transcripts); Sean Kelly, Andrew Olney, Sidney D'Mello and colleagues (question authenticity, Teacher Talk Tool)",
+  "summary": "These tools use speech recognition and natural language processing to code classroom talk automatically and give teachers private, quick feedback on their discourse. TalkMoves classifies teacher and student utterances into discursive moves based on accountable talk theory; related work detects authentic questions, funneling versus focusing questions, and dialogic moves. For teacher educators they offer a low-cost, repeatable way to give candidates feedback on discussion practice, though most validation is with in-service teachers.",
+  "dimensions": [
+    "Teacher and student talk moves based on accountable talk theory (TalkMoves, ten moves)",
+    "Authentic questions (Kelly, Olney, D'Mello and colleagues)",
+    "Funneling vs. focusing questions (Alic, Demszky and colleagues)",
+    "Dialogic discourse moves linked to observation scores (NCTE transcripts)"
+  ],
+  "format": "Teachers record a lesson; the audio is transcribed automatically and each utterance is classified by a trained model. The teacher receives a report on how often each move occurred. The TalkMoves classifier reached F1 = 79.3% in its developers' study; large language models are also being tested as coders.",
+  "practice_domains": [
+    "Orchestrating discussion & discourse",
+    "Eliciting & interpreting student thinking",
+    "Equity & participation",
+    "Formative assessment & feedback"
+  ],
+  "tq_layer": [
+    "Enacted instructional practice",
+    "Classroom interactions & climate"
+  ],
+  "pbte_uses": [
+    "Approximation (scoring rehearsals/simulations)",
+    "Feedback & coaching",
+    "Field observation (practicum/student teaching)",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Little PST evidence found",
+  "preservice_notes": "Only a few harvested studies involve PSTs. Ling and colleagues used a fine-tuned language model to code junior-secondary mathematics dialogue and compared PSTs' patterns with experts', finding experts elicited more higher-order thinking. Chiu and colleagues piloted an AI classroom simulator that gave science PSTs automated feedback on their questions during rehearsals. These tools could give candidates feedback on rehearsals and practicum lessons between supervisor visits, but that use is mostly untested.",
+  "evidence_notes": "Automated codes agree reasonably with human coding at the classroom level (for question authenticity, r = .60 to .69) but are noisier at the utterance level. Demszky and Hill report that model-identified dialogic moves correlated with classroom observation scores and student outcomes. In-service teachers rated TalkMoves feedback as useful and increased their use of talk moves over time. GPT-4o agreed moderately with human coders at the category level (Cohen's kappa = .69) but performed poorly on fine-grained codes, so its authors suggest human review.",
+  "access": "Varies/unclear",
+  "access_note": "Research datasets (TalkMoves, NCTE transcripts) are public; availability of the feedback applications to teacher education programs is unclear.",
+  "considerations": [
+    "Best used for low-stakes, private formative feedback, not for grading candidates.",
+    "Recording and transcription require consent from schools, students and families; check policies before using in placements.",
+    "Counts of talk moves say nothing about mathematical quality; pair with a content-specific lens.",
+    "Accuracy drops with noisy audio and small-group talk; rehearsal or simulation recordings may work better than field recordings.",
+    "Help candidates interpret reports (for example, more revoicing is not always better)."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W3169947649",
+      "why": "Automated measurement of teacher uptake of student ideas, and a randomized trial of automated feedback"
+    },
+    {
+      "openalex": "https://openalex.org/W3208686870",
+      "why": "Automated measurement of teacher uptake of student ideas, and a randomized trial of automated feedback"
+    },
+    {
+      "openalex": "https://openalex.org/W3203068943",
+      "why": "TalkMoves dataset: 567 K-12 math transcripts annotated for ten discursive moves."
+    },
+    {
+      "openalex": "https://openalex.org/W3164182456",
+      "why": "TalkMoves application and transformer classifier (development and accuracy)."
+    },
+    {
+      "openalex": "https://openalex.org/W4385570127",
+      "why": "NCTE transcripts dataset; automated discourse moves correlate with observation scores and outcomes."
+    },
+    {
+      "openalex": "https://openalex.org/W2809787282",
+      "why": "Automated measurement of question authenticity, validated against human coding."
+    },
+    {
+      "openalex": "https://openalex.org/W4287855004",
+      "why": "Computational identification of funneling and focusing questions."
+    },
+    {
+      "openalex": "https://openalex.org/W4205948992",
+      "why": "Personalized automated feedback to support teachers' reflection and instructional change."
+    },
+    {
+      "openalex": "https://openalex.org/W4391491233",
+      "why": "Teachers' perceived utility of automated discourse feedback over time."
+    },
+    {
+      "openalex": "https://openalex.org/W4403901579",
+      "why": "Evaluates ChatGPT and GPT-4o as coders of classroom discourse."
+    }
+  ],
+  "pst_papers": [
+    {
+      "openalex": "https://openalex.org/W4417413019",
+      "why": "LLM coding of mathematics classroom dialogue compared PSTs with expert teachers."
+    },
+    {
+      "openalex": "https://openalex.org/W7214027752",
+      "why": "Science PSTs rehearsed questioning with an AI simulator that gave automated feedback."
+    }
+  ],
+  "related": [
+    "equip",
+    "fivepractices",
+    "practical",
+    "mixedreality",
+    "rehearsal"
+  ],
+  "verify": [
+    "Demszky and colleagues' randomized studies of automated feedback on teachers' uptake of student ideas were not in the harvest; consider adding them.",
+    "The 'ten moves' count comes from the TalkMoves dataset abstract; check the names of the moves before listing them.",
+    "Whether TalkMoves or similar applications are currently available to teacher education programs, and at what cost.",
+    "Alic et al. appears twice in the harvest (workshop and arXiv versions); only the workshop version is cited."
+  ]
+}

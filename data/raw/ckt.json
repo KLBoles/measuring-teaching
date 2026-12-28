@@ -1,0 +1,1075 @@
+{
+ "id": "ckt",
+ "name": "Content Knowledge for Teaching – Mathematics (CKT-M, ETS)",
+ "query": "\"content knowledge for teaching\" AND (ETS OR assessment OR measure)",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 118,
+  "preservice": 52,
+  "preservice_math": 26
+ },
+ "by_year": {
+  "2014": 9,
+  "2013": 8,
+  "2022": 8,
+  "2023": 8,
+  "2017": 7,
+  "2019": 7,
+  "2015": 6,
+  "2021": 6,
+  "2024": 6,
+  "2008": 5,
+  "2010": 5,
+  "2012": 5,
+  "2016": 5,
+  "2018": 5,
+  "2020": 5,
+  "2005": 4,
+  "2025": 4,
+  "2004": 3,
+  "2006": 3,
+  "2009": 2,
+  "2011": 2,
+  "2026": 2,
+  "1999": 1,
+  "2007": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W2115258890",
+   "doi": "https://doi.org/10.1177/0022487108324554",
+   "title": "Content Knowledge for Teaching: What Makes It Special?",
+   "year": 2008,
+   "cited_by": 9671,
+   "authors": [
+    "Deborah Loewenberg Ball",
+    "Mark N. Hoover",
+    "Geoffrey Phelps"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "This article reports the authors' efforts to develop a practice-based theory of content knowledge for teaching built on Shulman's (1986) notion of pedagogical content knowledge. As the concept of pedagogical content knowledge caught on, it was in need of theoretical development, analytic clarification, and empirical testing. The purpose of the study was to investigate the nature of professionally oriented subject matter knowledge in mathematics by studying actual mathematics teaching and identifying mathematical knowledge for teaching based on analyses of the mathematical problems that arise in teaching. In conjunction, measures of mathematical knowledge for teaching were developed. These lines of research indicate at least two empirically discernable subdomains within pedagogical content knowledge ( knowledge of content and students and knowledge of content and teaching) and an important subdomain of “pure” content knowledge unique to the work of teaching, specialized content knowledge , which is distinct from the common content knowledge needed by teachers and nonteachers alike. The article concludes with a discussion of the next steps needed to develop a useful theory of content knowledge for teaching.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/59f5bbc99d2a98bf1f75bc60e6ccd1873690f6f2",
+   "tldr": null,
+   "influential": 343,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2152881131",
+   "doi": "https://doi.org/10.1086/428763",
+   "title": "Developing Measures of Teachers’ Mathematics Knowledge for Teaching",
+   "year": 2004,
+   "cited_by": 1329,
+   "authors": [
+    "Heather C. Hill",
+    "Stephen G. Schilling",
+    "Deborah Loewenberg Ball"
+   ],
+   "venue": "The Elementary School Journal",
+   "type": "article",
+   "abstract": "In this article we discuss efforts to design and empirically test measures of teachers’ content knowledge for teaching elementary mathematics. We begin by reviewing the literature on teacher knowledge, noting how scholars have organized such knowledge. Next we describe survey items we wrote to represent knowledge for teaching mathematics and results from factor analysis and scaling work with these items. We found that teachers’ knowledge for teaching elementary mathematics was multidimensional and included knowledge of various mathematical topics (e.g., number and operations, algebra) and domains (e.g., knowledge of content, knowledge of students and content). The constructs indicated by factor analysis formed psychometrically acceptable scales.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e2ce8e9f362fb1caf22cf5b7ad038dc9753c1190",
+   "tldr": null,
+   "influential": 93,
+   "oa_pdf": "http://www.sii.soe.umich.edu/documents/hill_schill_ball.db.r59E46.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2055150088",
+   "doi": "https://doi.org/10.2307/30034819",
+   "title": "Learning Mathematics for Teaching: Results from California's Mathematics Professional Development Institutes",
+   "year": 2004,
+   "cited_by": 705,
+   "authors": [
+    "Heather C. Hill",
+    "Deborah Loewenberg Ball"
+   ],
+   "venue": "Journal for Research in Mathematics Education",
+   "type": "article",
+   "abstract": "Widespread agreement exists that U.S. teachers need improved mathematics knowledge for teaching. Over the past decade, policymakers have funded a range of professional development efforts designed to address this need. However, there has been little success in determining whether and when teachers develop mathematical knowledge from professional development, and if so, what features of professional development contribute to such teacher learning. This was due, in part, to a lack of measures of teachers' content knowledge for teaching mathematics. This article attempts to fill these gaps. In it we describe an effort to evaluate California's Mathematics Professional Development Institutes (MPDIs) using novel measures of knowledge for teaching mathematics. Our analyses showed that teachers participating in the MPDIs improved their performance on these measures during the extended summer workshop portion of their experience. This analysis also suggests that program length as measured in days in the summer workshop and workshop focus on mathematical analysis, reasoning, and communication predicted teachers' learning.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/84502e9ffe84bcb309044aa55a2024ae1e8fe6b9",
+   "tldr": null,
+   "influential": 53,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2043750942",
+   "doi": "https://doi.org/10.1177/0013164407313369",
+   "title": "Using Video Clips of Mathematics Classroom Instruction as Item Prompts to Measure Teachers' Knowledge of Teaching Mathematics",
+   "year": 2008,
+   "cited_by": 328,
+   "authors": [
+    "Nicole B. Kersting"
+   ],
+   "venue": "Educational and Psychological Measurement",
+   "type": "article",
+   "abstract": "Responding to the scarcity of suitable measures of teacher knowledge, this article reports on a novel assessment approach to measuring teacher knowledge of teaching mathematics. The new approach uses teachers' ability to analyze teaching as a proxy for their teaching knowledge. Video clips of classroom instruction, which respondents were asked to analyze in writing, were used as item prompts. Teacher responses were scored along four dimensions: mathematical content, student thinking, alternative teaching strategies, and overall quality of interpretation. A prototype assessment was developed and its reliability and validity were examined. Respondents' scores were found to be reliable. Positive, moderate correlations between teachers' scores on the video-analysis assessment, a criterion measure of mathematical content knowledge for teaching, and expert ratings provide initial evidence for the criterion-related validity of the video-analysis assessment. Results suggest that teachers' ability to analyze teaching might be reflective of their teaching knowledge.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0e0a269226423112fcd386b7545a21661681998a",
+   "tldr": null,
+   "influential": 21,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2034746755",
+   "doi": "https://doi.org/10.1002/sce.20404",
+   "title": "Elementary teachers' pedagogical content knowledge for teaching the nature of science",
+   "year": 2010,
+   "cited_by": 297,
+   "authors": [
+    "Deborah L. Hanuscin",
+    "Michele H. Lee",
+    "Valarie L. Akerson"
+   ],
+   "venue": "Science Education",
+   "type": "article",
+   "abstract": "Although teacher educators have achieved some success in improving teachers' understanding of the nature of science (NOS), helping teachers teach NOS has proved a much greater challenge. Currently, there are few examples in the literature of teachers who effectively teach NOS, and fewer still that rely on student outcomes as a measure of teachers' effectiveness. Much remains to be understood regarding the sources, nature, and development of teachers' pedagogical content knowledge (PCK) in regard to NOS. Using S. Magnusson, J. Krajcik, and H. Borko's (1999) framework, we examined the PCK for NOS of three elementary teachers who have been successful in improving their students' understanding of NOS. We relied on interviews, questionnaires, classroom observations, and classroom artifacts collected over a 3‐year period to characterize their PCK for NOS. Although each had robust knowledge of instructional strategies for teaching NOS, teachers lacked the requisite knowledge of assessment that would provide a feedback loop to support continued development of their knowledge of learners and lead to improvement in their teaching of NOS. Our findings highlight a need for professional development that focuses on developing aspects of PCK for NOS such as teachers' knowledge of assessment as well as educative curriculum materials to support continued development of teachers' PCK for NOS in practice. © 2010 Wiley Periodicals, Inc. Sci Ed 95: 145–167, 2011",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d2b52e14aed2dc2076e413ddba637a8bc2ce3757",
+   "tldr": "This conference paper was presented at the annual meeting of the National Association for Research on Science Teaching in Baltimore, MD in April 2008.",
+   "influential": 15,
+   "oa_pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/sce.20404"
+  },
+  {
+   "openalex": "https://openalex.org/W1639170082",
+   "doi": "https://doi.org/10.1086/428764",
+   "title": "Developing Measures of Content Knowledge for Teaching Reading",
+   "year": 2004,
+   "cited_by": 265,
+   "authors": [
+    "Geoffrey Phelps",
+    "Stephen G. Schilling"
+   ],
+   "venue": "The Elementary School Journal",
+   "type": "article",
+   "abstract": "In this article we present results from a project to develop survey measures of the content knowledge teachers need to teach elementary reading. In areas such as mathematics and science, there has been great interest in the specialized ways teachers need to know a subject to teach it to others—often referred to as pedagogical content knowledge. However, little is known about what teachers need to know about reading to teach it effectively. We begin the article by discussing what might constitute content knowledge for teaching reading and by describing the survey items we wrote. Next, factor and scaling results are presented from a pilot study of 261 multiple‐choice items with 1,542 elementary teachers. We found that content knowledge for teaching reading included multiple dimensions, defined both by topic and by how teachers use knowledge in teaching practice. Items within these constructs formed reliable scales.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/163b238f286ce42de07fa50cc138ad36a21bdd5d",
+   "tldr": null,
+   "influential": 18,
+   "oa_pdf": "https://repository.upenn.edu/bitstreams/8c4bc86f-84c4-492e-b67d-614a1930ba01/download"
+  },
+  {
+   "openalex": "https://openalex.org/W1952708778",
+   "doi": "https://doi.org/10.1177/016146811411600303",
+   "title": "Proposing a Knowledge Base for Teaching Academic Content to English Language Learners: Disciplinary Linguistic Knowledge",
+   "year": 2014,
+   "cited_by": 191,
+   "authors": [
+    "Sultan Türkan",
+    "Luciana C. de Oliveira",
+    "Okhee Lee",
+    "Geoffrey Phelps"
+   ],
+   "venue": "Teachers College Record: The Voice of Scholarship in Education",
+   "type": "article",
+   "abstract": "Background/Context The current research on teacher knowledge and teacher accountability falls short on information about what teacher knowledge base could guide preparation and accountability of the mainstream teachers for meeting the academic needs of ELLs. Most recently, research on specialized knowledge for teaching has offered ways to understand the tasks of teaching that constitute the work of teaching a subject and a set of content-based problems. However, in this paper, we have argued that this domain does not address whether or not teaching academic content to English language learners (ELLs) involves any specialized knowledge for teaching. We sought to understand what specialized knowledge base for teaching, if any, is included in the work of teaching content to special student populations such as ELLs. In this exploration, we drew on the main perspective from literature about Systemic Functional Linguistics and academic language. Purpose Grounding the theoretical argument based on these two areas of research, we propose the teachers’ use of Disciplinary Linguistic Knowledge (DLK) for academic discourse of a discipline or content area. DLK is proposed as the knowledge base needed to facilitate ELLs’ understanding of oral and written discourse within a discipline and their accurate use of language to engage them in the disciplinary discourse. Findings/Results DLK refers to teachers’ knowledge of a particular disciplinary discourse and involves knowledge for (a) identifying linguistic features of the disciplinary discourse and (b) modeling for ELLs how to communicate meaning in the discipline and engaging them in using the language of the discipline orally or in writing. We offer examples illustrating how teachers’ knowledge of Disciplinary Linguistic Knowledge might manifest itself when teachers engage in the work of teaching content to ELLs. Conclusions/Recommendations The use of DLK as a specialized knowledge base for teaching content to ELLs might help to further specify the role of teachers’ knowledge of students within the larger research area of content knowledge for teaching. Also, operationalizing DLK as an assessment construct could address the need for next generation teacher assessments that aim to measure teachers’ knowledge base for teaching content to ELLs.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2472ed4e0ec890dffe95043474c3e1378514413a",
+   "tldr": null,
+   "influential": 13,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2023718567",
+   "doi": "https://doi.org/10.1080/09500693.2013.786852",
+   "title": "Revisiting the Translation of Nature of Science Understandings into Instructional Practice: Teachers' nature of science pedagogical content knowledge",
+   "year": 2013,
+   "cited_by": 160,
+   "authors": [
+    "Nader Wahbeh",
+    "Fouad Abd‐El‐Khalick"
+   ],
+   "venue": "International Journal of Science Education",
+   "type": "article",
+   "abstract": "This study (a) assessed the influence of an integrated nature of science (NOS) instructional intervention on inservice secondary science teachers' understandings, retention of those understandings, and their NOS instructional planning and practices; and (b) examined factors that mediated the translation of teachers' NOS understandings into practice. Nineteen teachers participated in an intensive, 6-week NOS course, which concluded with teachers developing plans to address NOS in their classrooms. Next, 6 participants were observed as they implemented their instructional plans. Data sources included pretest, posttest, and delayed-test NOS assessments, classroom observations, and several teacher-generated artifacts. The NOS course was effective in helping teachers develop informed NOS conceptions and retain those understandings 5 months after its conclusion. Teachers met with challenges and successes as they attempted to address NOS instructionally. The translation of NOS conceptions into practice was primarily mediated by the very nature of teachers' newly acquired NOS understandings, which were situated within the science contents, contexts, and experiences in which they were developed (i.e. the NOS course); thus, limiting participants' abilities to transfer their understandings into novel contexts and contents. The results helped build a model of the sources of science teachers' pedagogical content knowledge for teaching about NOS in content-rich contexts.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/09253e662b97e57d8a77b4b02925e3b47ffca9d3",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W620899567",
+   "doi": null,
+   "title": "Handbook of professional development in education : successful models and practices, PreK-12",
+   "year": 2014,
+   "cited_by": 112,
+   "authors": [
+    "Linda E. Martin",
+    "Sherry Kragler",
+    "Diana J. Quatroche",
+    "Kathryn L. Bauserman",
+    "Andy Hargreaves"
+   ],
+   "venue": "Guilford Press eBooks",
+   "type": "book",
+   "abstract": "Foreword, Andy Hargreaves I. Professional Development, Past and Present 1. Teachers as Professionals: Evolving Definitions of Staff Development, Ann Lieberman & Lynne Miller 2. Federal Investments in Professional Development: What Do 50 Years of Experience Tell Us about What It Takes to Make a Difference?, Richard Long 3. High-Quality Research-Based Professional Development: An Essential for Enhancing High-Quality Teaching, Allison Swan Dagen & Rita M. Bean II. The Complexity of Professional Development in Today's Schools 4. Shaping the Contours of Professional Development, PreKa 12: Successful Models and Practices, D. Ray Reutzel & Sarah K. Clark 5. Changing the Relationship between Professional Development Policy and the Practitioner's Role, Ann Jaquith 6. Communities, Schools, and Teachers, Mavis G. Sanders & Claudia Galindo 7. District Issues: Administrators at All Levels Involved In Teachersa (TM) Professional Development, Marilyn Tallerico 8. Sociocultural Approaches to Professional Development: Supporting Sustainable School Change, Taffy E. Raphael, Jaime Madison Vasquez, Angela Joy Fortune, James R. Gavelek, & Kathryn H. Au 9. Professional Development in Early Childhood Education: Models and Recommendations, Maryann Mraz & Brian Kissel 10. The Design and Implementation of Effective Professional Development in Elementary and Early Childhood Settings, Priscilla L. Griffith, Jiening Ruan, Jennifer Stepp, & Susan J. Kimmel 11. Effective Professional Development in Secondary Schools, Douglas Fisher & Nancy Frey III. Developing Solutions for Effective Professional Development 12. Characteristics of Adult Learning: Implications for the Design and Implementation of Professional Development Programs, Ruth L. Rohlwing & Maureen Spelman 13. Focusing Attention on Beliefs about Capability and Knowledge in Teachersa (TM) Professional Development, Megan Tschannen-Moran & Jason A. Chen 14. Investing in Youth by Investing in Teachers: Transforming Adolescent Literacy through Responsive Professional Development, William G. Brozo 15. Involving Teachers in Their Own Professional Development, Peter Youngs & John Lane 16. Using Action Research to Target and Generate Professional Learning, Jennifer Jacobs & Diane Yendol-Hoppey 17. Leading Professional Learning in Districts with a Student Learning Culture, William A. Firestone & Melinda M. Mangin 18. Developing Partnerships through Collaboration to Promote Professional Development, Shelley B. Wepner 19. Content Knowledge ",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W1970711379",
+   "doi": "https://doi.org/10.1080/00220272.2013.839003",
+   "title": "Preservice elementary school teachers’ knowledge of fractions: a mirror of students’ knowledge?",
+   "year": 2013,
+   "cited_by": 112,
+   "authors": [
+    "Hendrik Van Steenbrugge",
+    "Ellen Lesage",
+    "Martín Valcke",
+    "Annemie Desoete"
+   ],
+   "venue": "Journal of Curriculum Studies",
+   "type": "article",
+   "abstract": "This research analyses preservice teachers’ knowledge of fractions. Fractions are notoriously difficult for students to learn and for teachers to teach. Previous studies suggest that student learning of fractions may be limited by teacher understanding of fractions. If so, teacher education has a key role in solving the problem. We first reviewed literature regarding students’ knowledge of fractions. We did so because assessments of required content knowledge for teaching require review of the students’ understanding to determine the mathematics difficulties encountered by students. The preservice teachers were tested on their conceptual and procedural knowledge of fractions, and on their ability in explaining the rationale for a procedure or the conceptual meaning. The results revealed that preservice teachers’ knowledge of fractions indeed is limited and that last-year preservice teachers did not perform better than first-year preservice teachers. This research is situated within the broader domain of mathematical knowledge for teaching and suggests ways to improve instruction and student learning.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1c97332cb4bf30e1ae5218a47a33f26cc2eabeb4",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": "https://biblio.ugent.be/publication/5671645/file/5671651.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2096879825",
+   "doi": "https://doi.org/10.1007/s10857-012-9204-5",
+   "title": "Relationships between mathematical knowledge for teaching and teaching practice: the case of proof",
+   "year": 2012,
+   "cited_by": 82,
+   "authors": [
+    "Michael D. Steele",
+    "Kimberly Cervello Rogers"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8b2c9a740209fe2f7ba1db3cbfb8e5bf947fb4d6",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4390638058",
+   "doi": "https://doi.org/10.1016/j.heliyon.2024.e24280",
+   "title": "Metacognitive scaffolding for preservice teachers’ self-regulated design of higher order thinking tasks",
+   "year": 2024,
+   "cited_by": 79,
+   "authors": [
+    "Tova Michalsky"
+   ],
+   "venue": "Heliyon",
+   "type": "article",
+   "abstract": "This study compared two professional training courses targeting self-regulated learning (SRL) amongst preservice secondary science teachers in the context of didactic content knowledge for teaching higher-order thinking (HOT-PCK), either with metacognitive scaffolding (Meta group) or without (Control group). Measures included trainees' comprehension and design of HOT-PCK learning tasks, online SRL reflections about learning-teaching events, and self-reported SRL aptitude. Results indicated skill improvement in both groups, but the metacognitive support provided by the IMPROVE self-questioning technique better enhanced the preservice teachers' (PSTs) development of HOT-PCK, both as students (comprehension skills) and as future teachers (design skills), additionally as their ability to reflect on and control their studying. Findings also revealed significant correlations between SRL assessments (self-reports, event-based reflections) and between SRL and HOT-PCK indices. Consequences for teacher education combining SRL and HOT-PCK contexts are discussed.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/598d5d80434cd29c3cbdd3f4c75a553d1370134a",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://doi.org/10.1016/j.heliyon.2024.e24280"
+  },
+  {
+   "openalex": "https://openalex.org/W2792647118",
+   "doi": "https://doi.org/10.1177/0022487118761860",
+   "title": "An Empirical Study of the Dimensionality of the Mathematical Knowledge for Teaching Construct",
+   "year": 2018,
+   "cited_by": 57,
+   "authors": [
+    "Yasemin Copur‐Gencturk",
+    "Tammy D. Tolar",
+    "Erik D. Jacobson",
+    "Weihua Fan"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "This study explores the dimensionality of mathematical knowledge needed by elementary school teachers. Specifically, we focus on the construct of Mathematical Knowledge for Teaching to investigate whether common mathematical content knowledge (the generic mathematical knowledge that is held by an educated adult), specialized content knowledge (the content knowledge that is unique to teaching), and pedagogical content knowledge (knowledge of the content, students, and teaching) can be distinguished empirically. Findings from a secondary analysis of data collected from upper elementary teachers in the Measures of Effective Teaching project ( N = 397) suggest the most parsimonious explanation of Mathematical Knowledge for Teaching construct is that it is unidimensional. We argue, based on the findings and limitations we identified, that researchers should reconsider both the structure of the components that make up the content knowledge for teaching and the effects of item design on the dimensionality of the construct.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/892523d1f3ffe1c4fd89e29c232e1db5c0848cf3",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2479579617",
+   "doi": "https://doi.org/10.1007/978-94-6209-140-5",
+   "title": "Teaching Chemistry – A Studybook",
+   "year": 2013,
+   "cited_by": 57,
+   "authors": [
+    "Ingo Eilks",
+    "Avi Hofstein"
+   ],
+   "venue": "SensePublishers eBooks",
+   "type": "book",
+   "abstract": "This book focuses on developing and updating prospective and practicing chemistry teachers’ pedagogical content knowledge. The 11 chapters of the book discuss the most essential theories from general and science education, and in the second part of each of the chapters apply the theory to examples from the chemistry classroom. Key sentences, tasks for self-assessment, and suggestions for further reading are also included. The book is focused on many different issues a teacher of chemistry is concerned with. The chapters provide contemporary discussions of the chemistry curriculum, objectives and assessment, motivation, learning difficulties, linguistic issues, practical work, student active pedagogies, ICT, informal learning, continuous professional development, and teaching chemistry in developing environments. This book, with contributions from many of the world’s top experts in chemistry education, is a major publication offering something that has not previously been available. Within this single volume, chemistry teachers, teacher educators, and prospective teachers will find information and advice relating to key issues in teaching (such as the curriculum, assessment and so forth), but contextualised in terms of the specifics of teaching and learning of chemistry, and drawing upon the extensive research in the field. Moreover, the book is written in a scholarly style with extensive citations to the literature, thus providing an excellent starting point for teachers and research students undertaking scholarly studies in chemistry education; whilst, at the same time, offering insight and practical advice to support the planning of effective chemistry teaching. This book should be considered essential reading for those preparing for chemistry teaching, and will be an important addition to the libraries of all concerned with chemical education. Dr Keith S. Taber (University of Cambridge; Editor: Chemistry Education Research and Practice) The highly regarded collection of authors in this book fills a critical void by providing an essential resource for teachers of chemistry to enhance pedagogical content knowledge for teaching modern chemistry. Through clever orchestration of examples and theory, and with carefully framed guiding questions, the book equips teachers to act on the relevance of essential chemistry knowledge to navigate such challenges as context, motivation to learn, thinking, activity, language, assessment, and maintaining professional expe",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/003e7e35a7b08a6adfef549999e541636bccb8a4",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2802354144",
+   "doi": "https://doi.org/10.1103/physrevphyseducres.14.010127",
+   "title": "Design of an assessment to probe teachers’ content knowledge for teaching: An example from energy in high school physics",
+   "year": 2018,
+   "cited_by": 56,
+   "authors": [
+    "Eugenia Etkina",
+    "Drew H. Gitomer",
+    "Charles Iaconangelo",
+    "Geoffrey Phelps",
+    "Lane H. Seeley",
+    "Stamatis Vokos"
+   ],
+   "venue": "Physical Review Physics Education Research",
+   "type": "article",
+   "abstract": "Research into teacher learning and practice over the last three decades shows that the teachers of a specific subject need to possess knowledge that is different from the knowledge of other content experts. Yet this specialized version of content knowledge that teachers need to plan instruction, respond to student ideas, and assess student understanding in real time is a theoretically elusive construct. It is crucial for the fields of precollege teacher preparation, teacher professional education, and postsecondary faculty professional development to (a) clarify the construct that underlies this specialized content knowledge, (b) operationalize it in some domain, (c) measure it in both static contexts and as it is enacted in the classroom, and (d) correlate its presence with “richness” of classroom instruction and its effect on student learning. This paper documents a piece of a multiyear, multi-institutional effort to investigate points (a)–(d) in the domain of energy in the first high school physics course. In particular, we describe the framework that we developed to clarify content knowledge for teaching in the context of high school energy learning. We then outline the process through which we developed, tested, and refined a “paper-and-pencil” assessment administered on a computer and discuss the substantive and psychometric features of several items based on a field test of the final form of the assessment. We choose to discuss these items for a dual purpose: to illustrate the application of our general framework and to present performance findings from a sample of 362 practicing high school teachers of physics.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d5428f5532d17ad1691ce8ad11726ef7188927d7",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://link.aps.org/pdf/10.1103/PhysRevPhysEducRes.14.010127"
+  },
+  {
+   "openalex": "https://openalex.org/W2992786914",
+   "doi": null,
+   "title": "Depth of Teachers' Knowledge: Frameworks for Teachers' Knowledge of Mathematics",
+   "year": 2012,
+   "cited_by": 54,
+   "authors": [
+    "Vicki-Lynn Holmes"
+   ],
+   "venue": "Journal of STEM Education: Innovations and Research",
+   "type": "article",
+   "abstract": "This article describes seven teacher knowledge frameworks and relates these frameworks to the teaching and assessment of elementary teacher’s mathematics knowledge. The frameworks classify teachers’ knowledge and provide a vocabulary and common language through which knowledge can be discussed and assessed. These frameworks are categorized into two classes: content knowledge and content knowledge for teaching. Content knowledge frameworks include Bloom’s Taxonomy (1956); Skemp’s (1976) Instrumental and Relational Understandings; Hiebert and Carpenter’s (1992) Procedural and Conceptual Understandings; Webb’s (2002) Depth of Knowledge; and Porter’s (2002) Cognitive Complexities. Content knowledge for teaching frameworks includes Schulman’s (1986) Type of Teachers Knowledge and Ball’s (2000) Mathematical Knowledge for Teaching. The article concludes with examples of quantitative assessments of teachers mathematics knowledge based on these teacher knowledge frameworks.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2602227838",
+   "doi": "https://doi.org/10.1007/s10857-017-9366-2",
+   "title": "Promoting teacher learning: a framework for evaluating the educative features of mathematics curriculum materials",
+   "year": 2017,
+   "cited_by": 43,
+   "authors": [
+    "Sarah Quebec Fuentes",
+    "Jingjing Ma"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e61ac6ade2665c2004ee3611c86e88d861e82d3e",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1515933309",
+   "doi": "https://doi.org/10.1002/ets2.12031",
+   "title": "Developing Content Knowledge for Teaching Assessments for the Measures of Effective Teaching Study",
+   "year": 2014,
+   "cited_by": 40,
+   "authors": [
+    "Geoffrey Phelps",
+    "Barbara Weren",
+    "Andrew J. Croft",
+    "Drew H. Gitomer"
+   ],
+   "venue": "ETS Research Report Series",
+   "type": "article",
+   "abstract": "This report documents the development of assessments of content knowledge for teaching (CKT) as part of the Measures of Effective Teaching (MET) study, funded by the Bill and Melinda Gates Foundation. The MET study was designed to develop a set of measures that together serve as an accurate indicator of teaching effectiveness. The study was implemented during the 2009–2010 and 2010–2011 school years with more than 3,000 teachers in 6 predominately urban school districts. A total of 5 assessments of CKT were developed, piloted, and then administered as part of the MET study. The CKT assessments focused on the content knowledge used in recognizing, understanding, and responding to the content problems that teachers encounter as they teach a subject. In English language arts (ELA), 2 assessments were developed: 1 for teachers of Grades 4–6 and 1 for Grades 7–9. In mathematics, 3 assessments were developed: 1 for teachers of Grades 4–5, 1 for Grades 6–8, and 1 algebra I. A total of 2,080 final assessments were administered to 1,718 teachers in the 6 participating MET study districts. Assessment results for 194 teachers were excluded due to evidence that assessments were either completed together by 2 or more participants or that insufficient time was devoted to represent a good faith effort at answering the assessment questions. The final sample included 1,886 assessments. Assessment scores included both selected‐response and constructed‐response (CR) questions. We used information from item level statistics, including percent correct and biserial correlations, to systematically remove poorly performing items in order to improve assessment reliabilities. Item level statistics for each assessment are presented. Descriptive statistics and histograms indicate that participants are well distributed over the range of possible score responses. Assessments had moderate to strong levels of reliability, ranging from 0.69 to 0.83.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d5a83514076736dbfdd8e889a231b32b302e0993",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ets2.12031"
+  },
+  {
+   "openalex": "https://openalex.org/W4389089969",
+   "doi": "https://doi.org/10.3389/feduc.2023.1214396",
+   "title": "Rwandan teacher training college’s mathematics teachers’ pedagogical content knowledge for teaching: assessment toward competency-based curriculum",
+   "year": 2023,
+   "cited_by": 38,
+   "authors": [
+    "Hashituky Telesphore Habiyaremye",
+    "Celestin Ntivuguruzwa",
+    "Philothère Ntawiha"
+   ],
+   "venue": "Frontiers in Education",
+   "type": "article",
+   "abstract": "Introduction Teachers’ knowledge and positive attitudes significantly impact educational settings. This study aimed to assess teachers’ mathematical knowledge for teaching (MKT) and their pedagogical content knowledge (PCK) attitudes. Methodology It was conducted on all 23 mathematics teachers from Rwandan teacher training colleges (TTCs). Employing a survey design, standardized performance and attitude tests were utilized, employing instruments known for their standardization, validity, and reliability. Results The findings informed that teachers possess a low MKT but a high PCK attitude. Thus, they performed the MKT test poorly as the average score was below 50%. However, teachers were found to have better content knowledge than other MKT constructs and performed better in pattern function and algebra than in other areas of mathematics. Teachers demonstrated a highly positive attitude toward integrating PCK in teaching mathematics. Discussion Such a positive attitude was inferred from the pedagogical training offered by implementing a competency-based curriculum. Therefore, teachers need to improve their MKT performance, and more research is needed on other teachers apart from those in TTCs.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6f2704f107a8f1d53ec5f5519b1c9e8d2a8026ec",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://public-pages-files-2025.frontiersin.org/journals/education/articles/10.3389/feduc.2023.1214396/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2669912206",
+   "doi": "https://doi.org/10.1007/s10857-017-9373-3",
+   "title": "Variations in coaching knowledge and practice that explain elementary and middle school mathematics teacher change",
+   "year": 2017,
+   "cited_by": 34,
+   "authors": [
+    "David A. Yopp",
+    "Elizabeth A. Burroughs",
+    "John T. Sutton",
+    "Mark C. Greenwood"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6b2ae2d1078beb2a1dfc32e8f5f8c311cf8c70f5",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3118268960",
+   "doi": "https://doi.org/10.1039/c9rp00286c",
+   "title": "Development and validation of an instrument for measuring Chinese chemistry teachers’ perceptions of pedagogical content knowledge for teaching chemistry core competencies",
+   "year": 2021,
+   "cited_by": 33,
+   "authors": [
+    "Peng He",
+    "Changlong Zheng",
+    "Tingting Li"
+   ],
+   "venue": "Chemistry Education Research and Practice",
+   "type": "article",
+   "abstract": "This study aims to develop and validate a new instrument for measuring chemistry teachers’ perceptions of Pedagogical Content Knowledge for teaching Chemistry Core Competencies (PCK_CCC) in the context of new Chinese chemistry curriculum reform. The five constructs and the initial 17 items in the new instrument were contextualized by the PCK pentagon model (Park S. and Oliver J. S., (2008), J. Res. Sci. Teach., 45(7), 812–834.) with the notions of the Senior High School Chemistry Curriculum Standards (Ministry of Education, P. R. China, 2017). 210 chemistry teachers from a University-Government-School initiative voluntarily participated in this study. The findings from item analysis, confirmatory factor analysis and correlation analysis provide sufficient empirical evidence to support the convergent and discriminant validity of the instrument. The concurrent validity of the instrument was confirmed by testing mean differences among teacher demographic groups. The high Cronbach's coefficient alpha values show good internal consistency reliability of the instrument. Integrating the evidence from theory and data, we documented a valid and reliable PCK_CCC instrument with five constructs consisting of 16 items. This study provides a thorough process for developing and validating instruments that address teacher perceptions of their PCK in a particular subject domain. The valid and reliable PCK_CCC instrument would be beneficial for teacher education researchers and teacher professional programs.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/339b33928cb59e288a65376ecdf81323e8217ece",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2974166946",
+   "doi": "https://doi.org/10.3390/educsci9040247",
+   "title": "Self-Efficacy Beliefs of Interdisciplinary Science Teaching (SElf-ST) Instrument: Drafting a Theory-Based Measurement",
+   "year": 2019,
+   "cited_by": 32,
+   "authors": [
+    "Kevin Handtke",
+    "Susanne Bögeholz"
+   ],
+   "venue": "Education Sciences",
+   "type": "article",
+   "abstract": "Interdisciplinary science teaching is an issue in various countries. One example in Europe is Germany, especially regarding comprehensive schools. At the same time, German teacher education is primarily subject-specific. An examination of data on self-efficacy beliefs is helpful for understanding the qualifications of teachers for interdisciplinary science. Previous measurement instruments for teaching biology, chemistry, physics, and science lack a literature-based, theory-based, or curricular-valid measurement or a systematic obstacle to overcome. Thus, to meet these requirements, this research developed a draft for a new instrument to measure self-efficacy beliefs of interdisciplinary science teaching (SElf-ST). As the theoretical base, the instrument operationalizes a model of pedagogical content knowledge for teaching science and adapts it to self-efficacy beliefs. In a cross-sectional study (N = 114 pre-service and trainee teachers), a ten-factor-solution for self-efficacy beliefs resulted from an exploratory factor analysis (Kaiser–Meyer–Olkin-criterion = 0.858, α = 0.70–0.86). Nine factors are linked to the theoretical model. An additional tenth factor emerged: Teaching Ethically Relevant Issues. Nine factors show low and medium correlations with teaching experience. Eight factors show at least low correlations with self-rated content knowledge in no less than one of the three subjects. In general, science-specific factors show rather low or medium correlations, and generic factors (e.g., Applying Media, and Applying Methods of Evaluation) show low or no correlations. This result is in accordance with the context specificity of self-efficacy beliefs. These results meet most of the research expectations and provide initial indications of the concurrent, curricular, and divergent validity of the SElf-ST instrument. The paper argues for the development of a new, theory-based instrument to measure self-efficacy beliefs of interdisciplinary science teaching.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5bd30f5dc8a3c597540c6660a385f96ab4a85ff5",
+   "tldr": "The paper argues for the development of a new, theory-based instrument to measure self-efficacy beliefs of interdisciplinary science teaching (SElf-ST), and provides initial indications of the concurrent, curricular, and divergent validity of the SElf- ST instrument.",
+   "influential": 1,
+   "oa_pdf": "https://www.mdpi.com/2227-7102/9/4/247/pdf?version=1569458075"
+  },
+  {
+   "openalex": "https://openalex.org/W2805775593",
+   "doi": "https://doi.org/10.1002/ets2.12207",
+   "title": "Assessing Elementary Teachers' Content Knowledge for Teaching Science for the ETS® Educator Series: Pilot Results",
+   "year": 2018,
+   "cited_by": 27,
+   "authors": [
+    "Jamie N. Mikeska",
+    "Christopher Kurzum",
+    "Jonathan H. Steinberg",
+    "Jun Xu"
+   ],
+   "venue": "ETS Research Report Series",
+   "type": "article",
+   "abstract": "The purpose of this report is to examine the performance of assessment items designed to measure elementary teachers' content knowledge for teaching (CKT) science as part of the ETS® Educator Series. The Elementary Education: CKT Science assessment is 1 component of licensure examination through the PRAXIS® assessments. The Elementary Education: CKT Science assessment is designed to determine whether kindergarten through 6th‐grade elementary teacher candidates have the essential content knowledge needed for teaching elementary science as new teachers at the entry level. This report provides information about the development of the Elementary Education: CKT Science framework and the associated assessment items. The main part of the report focuses on the evidence gathered when piloting 104 CKT science assessment items with 417 preservice and novice elementary teachers. This evidence included the following: (a) how these new CKT science assessment items function, including their item difficulties and discrimination, and reliabilities of the pilot forms and of the classification of examinees; (b) how teachers perceive the importance and relevance of these new assessment items; (c) how teachers' performances on these items relate to their background characteristics and professional and academic preparation; and (d) how teachers' performances on the CKT science items compare to their performances on an assessment designed to measure only their science subject matter knowledge.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e59c6da1b5b21c0c5b0342923bc65bafaf82e33a",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ets2.12207"
+  },
+  {
+   "openalex": "https://openalex.org/W2141931962",
+   "doi": null,
+   "title": "Infusing Mathematics Content into a Methods Course: Impacting Content Knowledge for Teaching.",
+   "year": 2008,
+   "cited_by": 27,
+   "authors": [
+    "Megan Burton",
+    "C. J. Daane",
+    "J. Martin Giesen"
+   ],
+   "venue": "IUMPST The Journal",
+   "type": "article",
+   "abstract": "This study compared content knowledge for teaching mathematics differences between elementary pre-service teachers in a traditional versus an experimental mathematics methods course. The experimental course replaced 20 minutes of traditional methods, each class, with an intervention of elementary mathematics content. The difference between groups was measured by the Content Knowledge for Teaching Mathematics Measure. Using a mixed ANOVA design, analysis revealed that experimental mathematics methods course participants demonstrated greater growth in mathematics knowledge for teaching. This study suggests that even limited amount of mathematical content embedded in a methods course may make a difference in mathematical content knowledge for teaching.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2987731836",
+   "doi": "https://doi.org/10.1080/0020739x.2019.1688402",
+   "title": "Development of mathematics trainee teachers’ knowledge while creating a MOOC",
+   "year": 2019,
+   "cited_by": 26,
+   "authors": [
+    "Anat Klemer",
+    "Einav Keisar",
+    "Shirley Rapoport"
+   ],
+   "venue": "International Journal of Mathematical Education in Science and Technology",
+   "type": "article",
+   "abstract": "This article describes how creating a MOOC (Massive Open Online Course) about ratio and proportion in a collaborative, technological environment during mathematics teacher training, benefited the development of content, pedagogical and technological knowledge for teaching. Twenty-nine trainee mathematics teachers, divided into groups, created teaching units as part of a MOOC in the subject of ratio and proportion. Before MOOC creation, the trainee teachers held misconceptions about the meaning of ratio and proportion, but through a process of reflective thinking, collaboration and peer assessment, they developed a sequence of teaching units about different aspects of the subject. This process allowed them to acquire a broad perspective on the subject, develop their Specialized Content Knowledge (SCK) [Ball, D. L., Thames, M. H., & Phelps, G. (2008). Content knowledge for teaching. What makes it special? Journal of Teacher Education, 59(5), 389–407] and let go of their own misconceptions. The trainee teachers also integrated into their units realistic situations of ratio and proportion, facilitating involvement and understanding, hence MOOC development also promoted Knowledge of Content and Teaching (KCT) [Ball, D. L., Thames, M. H., & Phelps, G. (2008). Content knowledge for teaching. What makes it special? Journal of Teacher Education, 59(5), 389–407]. Lastly, the need to select and adapt computerized tools to meet teaching objectives, promoted Technological Pedagogical Content Knowledge (TPCK) [Mishra, P., & Koehler, M. J. (2006). Technological Pedagogical content knowledge: A framework for teacher knowledge. Teachers College Record, 108(6), 1017–1054]. From their reports, we can gather the trainee teachers learned how to translate theoretical knowledge to practical pedagogical tools.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/337a92f12663c724be0093a8d15eec7332f2bbe5",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W44394635",
+   "doi": null,
+   "title": "Middle grades geometry and Measurement: Examining change in knowledge needed for teaching through a practice-based teacher education experience",
+   "year": 2006,
+   "cited_by": 23,
+   "authors": [
+    "Michael D. Steele"
+   ],
+   "venue": "D-Scholarship@Pitt (University of Pittsburgh)",
+   "type": "article",
+   "abstract": "Geometry and measurement represent topics of great significance in mathematics; however, efforts to teach this content in the middle grades have been formulaic, with students memorizing formulas and definitions without conceptual understanding. Moreover, students and teachers demonstrate gaps and misconceptions in their knowledge of geometry and measurement, particularly with respect to relationships between measurable quantities of geometric figures and proof. This study investigated changes in knowledge needed for teaching geometry and measurement through engagement in a practice-based course for preservice and practicing teachers. Pre- and post-course measures showed significant teacher growth along all three aspects of knowledge needed for teaching. Teachers grew in their ability to attack non-routine problems relating dimension, perimeter, and area and dimension, surface area, and volume; and in their use of multiple solution methods, multiple representations, and production of mathematically sophisticated solutions. Teachers also grew in content knowledge for teaching, becoming more representationally fluent and increasingly able to modify tasks to target key geometry ideas and about the affordances of different formulas for area and volume, and in knowledge of proof, including identification of the key aspects of the definition of proof, the role of proof in the classroom, and creation of proofs and proof-like arguments. Teachers grew in knowledge of mathematics for student learning as conceptualized by the five practices for productive use of student thinking: anticipating student solutions to a mathematical task, the use of high-level questions to assess and advance student thinking, selecting and sequencing student work to share, and connecting that work in ways that targeted the big mathematical ideas. Teachers also grew in their identification of routines, an example of practices that support teaching. Qualitative analysis of the course tied these results to opportunities to learn in the course. The results suggest that teachers can grow in their knowledge of content and pedagogy through practice-based teacher education experiences. The results suggest a value for focusing methods courses on particular slices of mathematical content. The design principles articulated in the analysis predicted teacher learning, and generalize to the design of teacher education experiences that enhance knowledge needed for teaching mathematics.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3200187780",
+   "doi": "https://doi.org/10.1080/19477503.2021.1963145",
+   "title": "Exploring Teachers' Pedagogical Content Knowledge of Teaching Fractions",
+   "year": 2021,
+   "cited_by": 19,
+   "authors": [
+    "Maryam Zolfaghari",
+    "Christopher Austin",
+    "Karl Wesley Kosko"
+   ],
+   "venue": "Investigations in Mathematics Learning",
+   "type": "article",
+   "abstract": "The quality of teachers’ mathematical knowledge for teaching (MKT) is critical for effective teaching and mathematical learning of students. However, most efforts on measuring MKT tend to focus on teachers’ content knowledge (CK), with less attention to teachers’ pedagogical content knowledge for teaching (PCK). This study reports on our initial efforts to develop and pilot a measure for assessing teachers’ PCK for fractions. Analysis of cognitive interviews from two expert teachers combined with Rasch modeling of 85 pre-service and in-service teachers was conducted to examine validity evidence for the PCK-Fractions measure. Results provide useful validity evidence for the initial validity argument of the measure. Namely, evidence suggests differences between pre-service (PSTs) and in-service teachers’ (ISTs) scores based on their professional level (junior PSTs, senior PSTs, & ISTs). Implications of this and additional validity evidence suggest a measure useful for assessing the effect of teacher education and professional experience initiatives, as well as indicators for revising this initial measure.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6b5baba3657b56f3b1848d38fe6f1bd917d8d026",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2983238463",
+   "doi": "https://doi.org/10.1080/19404476.2019.1681624",
+   "title": "Turkish Pre-service Middle Level Mathematics Teachers’ Knowledge for Teaching Fractions",
+   "year": 2019,
+   "cited_by": 19,
+   "authors": [
+    "Ramazan Avcu"
+   ],
+   "venue": "RMLE Online",
+   "type": "article",
+   "abstract": "Fractions are a crucial mathematical topic, which is known as being challenging for both students, pre- and in-service teachers. The current study attempted to explore the extent of pre-service middle level mathematics teachers’ knowledge for teaching fractions. Fifty-one senior pre-service teachers took part in the study. The Knowledge for Teaching Fractions Test, which includes almost all characteristics of fractions, was employed to measure participants’ knowledge for teaching fractions. The Pre-service Teachers’ Mathematics Knowledge for Teaching Framework was used to conceptualize participants’ responses to the tasks in the Knowledge for Teaching Fractions Test. The findings showed that participants’ mathematical knowledge for teaching fractions was not satisfactory. Meanwhile, while they had sound common content knowledge for teaching fractions, their specialized content knowledge for teaching this topic was very poor. The implications for teaching fractions are discussed in the context of pre-service middle level teacher preparation.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/240b4c79e0312f48be78193ae818b343b5c0ed1d",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/19404476.2019.1681624"
+  },
+  {
+   "openalex": "https://openalex.org/W2546505835",
+   "doi": "https://doi.org/10.1007/s40573-016-0045-0",
+   "title": "Das Fachdidaktische Wissen von Lehramtsstudierenden zur Förderung von systemischem Denken: Konzeptualisierung, Operationalisierung und Erhebungsmethode",
+   "year": 2016,
+   "cited_by": 14,
+   "authors": [
+    "Frank Rosenkränzer",
+    "Elmar Stahl",
+    "Christian Hörsch",
+    "Stephan Schuler",
+    "Werner Rieß"
+   ],
+   "venue": "Zeitschrift für Didaktik der Naturwissenschaften",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4ed93fd184ffbef0cfed47a8351178bd206e4fbc",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2735804968",
+   "doi": "https://doi.org/10.1007/978-3-319-58685-4_20",
+   "title": "Designing a Course for Enhancing Prospective Teachers’ Inquiry Competence",
+   "year": 2017,
+   "cited_by": 12,
+   "authors": [
+    "Marios Papaevripidou",
+    "Maria Irakleous",
+    "Zacharias C. Zacharia"
+   ],
+   "venue": "Contributions from Science Education Research",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bd340bb15ec17c7d12b5de2af3cf5371cc1609c7",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4386687876",
+   "doi": "https://doi.org/10.1002/tea.21894",
+   "title": "Developing and using a scalable assessment to measure preservice elementary teachers' content knowledge for teaching about matter",
+   "year": 2023,
+   "cited_by": 11,
+   "authors": [
+    "Katherine Elizabeth Castellano",
+    "Jamie N. Mikeska"
+   ],
+   "venue": "Journal of Research in Science Teaching",
+   "type": "article",
+   "abstract": "There is strong agreement in science teacher education of the importance of teachers' content knowledge for teaching (CKT), which includes their subject matter knowledge and their pedagogical content knowledge. However, there are limited instruments that can be easily administered and scored on a large scale to assess and study elementary science teachers' CKT. Such measures would support strategic monitoring of large groups of science teachers' CKT and the investigation of comparative questions about science teachers' CKT longitudinally across the professional continuum or across teacher education or professional development sites. To address this gap, this study focused on designing an automatically scorable summative assessment that can be used to measure preservice elementary teachers' (PSETs') CKT in one high‐leverage science content area: matter and its interactions. We conducted a field test of this CKT instrument with 822 PSETs from across the United States and used the response data to examine how this instrument functions as a potential tool for measuring PSETs' CKT in this science content area. Results suggest this instrument is reliable and can be used on large scale to support valid inferences about PSETs' CKT in this content area. In addition, the dimensionality analysis showed that all items measure a single construct of CKT about matter and its interactions, as participants did not show any differential performance by content topic or work of teaching science instructional tool categories. Implications for progressing the field's understanding of the nature of CKT and approaches to developing summative instruments to assess science teachers' CKT are discussed.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7e479894b006738dd8cabe00fd24e3ce72d6d169",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2791557663",
+   "doi": null,
+   "title": "Aproximación al conocimiento común del contenido matemático en estudiantes para maestro de primaria de nuevo ingreso desde la prueba de evaluación final de educación primaria",
+   "year": 2017,
+   "cited_by": 11,
+   "authors": [
+    "Matías Arce Sánchez",
+    "José María Marbán Prieto",
+    "Belén Palop"
+   ],
+   "venue": "Dialnet (Universidad de la Rioja)",
+   "type": "book-chapter",
+   "abstract": "espanolEl conocimiento matemático necesario para una buena docencia en matemáticas en Educación Primaria es un dominio cuya descripción, delimitación y comprensión facilita y orienta el diseño y el desarrollo de programas de formación inicial y permanente de maestros. En este trabajo se realiza una aproximación parcial al conocimiento común del contenido de 298 alumnos de primer curso del Grado en Educación Primaria con anterioridad al inicio de su formación matemática y didácticomatemática en la universidad, empleando para ello la prueba de evaluación final de la Educación Primaria empleada en el marco LOMCE. Los resultados obtenidos permiten detectar carencias y dificultades que facilitan el establecimiento de elementos para una reflexión orientada al diseño y la utilización de estrategias de apoyo al estudiante en su proceso formativo. EnglishMathematics Content Knowledge for teaching in Primary Education is a complex domain whose description, delimitation and understanding eases and guides the design and development of initial and on-going teacher training programs. In this work, a partial approximation to Common Content Knowledge of 298 first year students of the Degree in Primary Education is made prior to mathematics education courses at the university. For this purpose, we use a final assessment test for Primary Education as in the LOMCE framework. The results obtained allow us the identification of some deficiencies and difficulties as well as a reflection towards the design and use of strategies for supporting the students through their training process as pre-service teachers.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4211022978",
+   "doi": "https://doi.org/10.1080/1046560x.2021.2015831",
+   "title": "Elementary Preservice Teachers’ Perceptions of Assessment Tasks that Measure Content Knowledge for Teaching about Matter",
+   "year": 2022,
+   "cited_by": 10,
+   "authors": [
+    "Dante Cisterna",
+    "Allison K. Bookbinder",
+    "Jamie N. Mikeska",
+    "Heena Lakhani"
+   ],
+   "venue": "Journal of Science Teacher Education",
+   "type": "article",
+   "abstract": "Developing knowledge about science instruction is critical for preservice teachers. This study explores how 79 elementary preservice teachers perceive the relevance and importance of assessment task scenarios designed to elicit information about content knowledge for teaching (CKT) about matter and its interactions—a foundational topic for teaching physical science. Participants completed practice-based assessment tasks that described teaching scenarios about elementary science teaching and that addressed five matter topics: properties of matter, changes in matter, the model of matter, materials, and conservation of matter. We aimed to explore how relevant preservice teachers felt these task scenarios were to their teaching experience and how important knowing how to answer these tasks was for the work of elementary teachers. Findings suggest that preservice teachers tended to recognize the centrality of these task scenarios for the work typically done in elementary classrooms, even if they do not report having firsthand experience with the content and practices represented in the scenarios. Moreover, participants tended to provide a general rationale about why these scenarios were important for the work of teaching science, but a limited number of responses made explicit connections between a task scenario and the specific instructional practice related to elementary teachers’ work. This study poses implications for the use of CKT tasks in elementary education programs.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/836d16d3fcd288f18028b3e065a677a2460e5420",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1769912203",
+   "doi": "https://doi.org/10.1111/ssm.12093",
+   "title": "Applying NAEP to Improve Mathematics Content and Methods Courses for Preservice Elementary and Middle School Teachers",
+   "year": 2014,
+   "cited_by": 10,
+   "authors": [
+    "Tracy J. Goodson-Espy",
+    "Victor V. Cifarelli",
+    "David K. Pugalee",
+    "Kathleen Lynch‐Davis",
+    "Shelby P. Morge",
+    "Tracie McLemore Salinas"
+   ],
+   "venue": "School Science and Mathematics",
+   "type": "article",
+   "abstract": "This study explored how mathematics content and methods courses for preservice elementary and middle school teachers could be improved through the integration of a set of instructional materials based on the National Assessment of Educational Progress (NAEP). A set of eight instructional modules was developed and tested. The study involved 7 university instructors and 542 preservice teachers (PSTs) from three different universities. A quasi‐experimental nonequivalent groups design was used for this study in which the following data sources were collected and analyzed. Three versions of a Learning Mathematics for Teaching test were given to assess PSTs‘ mathematical content knowledge for teaching: (a) Elementary Number Concepts and Operations—Content Knowledge; (b) Elementary Geometry—Content Knowledge; and (c) Middle School Number Concepts and Operations—Content Knowledge. In addition, the Mathematics Teacher Efficacy Beliefs Instrument was given to assess PSTs’ teacher efficacy beliefs. Test results were analyzed using paired samples t‐tests. Findings suggest that use of instructional materials, based on NAEP, with PSTs results in increases in their mathematical content knowledge for teaching and in their teaching efficacy beliefs.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/efd2ce8cbec47edb3ac70145069003ba07511c92",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2132870490",
+   "doi": null,
+   "title": "Reliability of the Content Knowledge for Teaching-Mathematics Instrument for Pre-Service Teachers.",
+   "year": 2010,
+   "cited_by": 10,
+   "authors": [
+    "Jim Gleason"
+   ],
+   "venue": "IUMPST The Journal",
+   "type": "article",
+   "abstract": "The Content Knowledge for Teaching Mathematics instrument was developed by the Study for Instructional Improvement and Learning Mathematics for Teaching projects at the University of Michigan to measure elementary school and middle school in-service teachers’ mathematical knowledge for teaching to assist in the evaluation of professional development programs for mathematics teachers. This instrument is currently in widespread use among colleges and universities for the purpose of evaluating mathematics education programs for prospective elementary and middle school teachers. Since this is an “off-label use of this instrument, this article establishes the reliability of the instrument among this new population of pre-service teachers.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3084068801",
+   "doi": "https://doi.org/10.1007/s41297-020-00118-0",
+   "title": "Conceptions about teaching and learning that influence Thai preservice biology teachers’ orientations to teaching science",
+   "year": 2020,
+   "cited_by": 9,
+   "authors": [
+    "Luecha Ladachart"
+   ],
+   "venue": "Curriculum Perspectives",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/233fe9514eef36bc00ef32d27183e263be0e02b7",
+   "tldr": "The science teacher education curriculum should facilitate more inquiry-based orientations to teaching science by making preservice science teachers’ initial conceptions about science teaching and learning explicit and challenging them to broaden those initial conceptions to better align inquiry- based instruction.",
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4313450437",
+   "doi": "https://doi.org/10.1002/sce.21779",
+   "title": "Examining elementary science teachers' responses to assessments tasks designed to measure their content knowledge for teaching about matter and its interactions",
+   "year": 2022,
+   "cited_by": 8,
+   "authors": [
+    "Jamie N. Mikeska",
+    "Dante Cisterna",
+    "Heena Lakhani",
+    "Allison K. Bookbinder",
+    "David L. Myers",
+    "Luronne Vaval"
+   ],
+   "venue": "Science Education",
+   "type": "article",
+   "abstract": "Despite the importance of developing elementary science teachers' content knowledge for teaching (CKT), there are limited assessments that have been designed to measure the full breadth of their CKT at scale. Our overall research project addressed this gap by developing an online assessment to measure elementary preservice teachers' CKT about matter and its interactions. This study, which was part of our larger project, reports on findings from one component of the item development process examining the construct validity of 118 different CKT about matter assessment items. In this study, 86 elementary teachers participated in cognitive interviews to examine: (a) the knowledge and reasoning they used when responding to these CKT about matter assessment items and (b) the nature of the content challenges and the content teaching challenges they encountered. Findings showed that over 80% of participant interview responses indicated that the CKT about matter items functioned as hypothesized, providing evidence to support future use of these items on a large‐scale assessment and in studies of science teachers' CKT. When responding to the items, participants showed evidence of four main challenges with the science content: (a) using scientific concepts to reason about science tasks, (b) using adequate evidence to reason about science phenomenon, (c) drawing upon examples of scientific phenomena, and (d) drawing upon science vocabulary. Findings also showed that participants experienced challenges regarding the following content teaching aspects when responding to these items: (a) connecting to key scientific concepts involved in the work of teaching science, (b) attending to instructional goal(s), and (c) recognizing features of grade‐level appropriateness. Implications for using CKT items as part of large‐scale science assessment systems and identifying areas to target in elementary science teachers' CKT development are addressed.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/45256efc3e9f9b2eb97cccdb67ce00bb5ecfdd4c",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2166284934",
+   "doi": null,
+   "title": "Exploring the understanding of whole number concepts and operations: A case study analysis of prospective elementary school teachers",
+   "year": 2009,
+   "cited_by": 8,
+   "authors": [
+    "Farshid Safi"
+   ],
+   "venue": "STARS (University of Central Florida)",
+   "type": "article",
+   "abstract": "This research project aimed to extend the research literature by providing greater insight into the way individual prospective teachers develop their conceptual understanding of whole number concepts and operations in a social context. In this qualitative study, a case study analysis provided the opportunity for careful exploration of the manner in which prospective teachers' understanding changed and the ways two selected participants reorganized their mathematical thinking within a classroom teaching experiment. While previous research efforts insisted on creating a dichotomy of choosing the individual or the collective understanding, through the utilization of the emergent perspective both the individual and the social aspects were considered. Specifically, using the emergent perspective as a theoretical framework, this research endeavor has outlined the mathematical conceptions and activities of individual prospective teachers and thus has provided the psychological perspective correlate to the social perspective's classroom mathematical practices. As the research participants progressed through an instructional sequence taught entirely in base-8, a case study approach was used to select and analyze two individuals. In order to gain a more thorough understanding of the individual perspective, this research endeavor focused on whether teachers with varying initial content knowledge developed differently through this instructional sequence. The first participant initially demonstrated \"Low-Content\" knowledge according to the CKT-M instrument database questions which measure content knowledge for teaching mathematics. She developed a greater understanding of place value concepts and was able to apply this new knowledge to gain a deeper sense of the rationale behind counting strategies and addition and subtraction operations. She did not demonstrate the ability to consistently make sense of multiplication and division strategies. She participated in the classroom argumentation primarily by providing claims and data as she illustrated the way she would use different procedures to solve addition and subtraction problems. The second participant illustrated \"High-Content\" knowledge based on the CKT-M instrument. She already possessed a solid foundation in understanding place value concepts and throughout the instructional sequence developed various ways to connect and build on her initial understanding through the synthesis of multiple pedagogical content tool",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4293197295",
+   "doi": null,
+   "title": "Pre-service teachers' pedagogical content knowledge for teaching simulations and mathematical modelling with digital tools",
+   "year": 2022,
+   "cited_by": 7,
+   "authors": [
+    "Sebastian Gerber",
+    "Jascha Quarder",
+    "Gilbert Greefrath",
+    "Hans-Stefan Siller"
+   ],
+   "venue": "HAL",
+   "type": "conference-paper",
+   "abstract": "Dealing with simulation and modelling tasks with digital tools in mathematics lessons puts high demands on teachers when it comes to the preparation and implementation of lessons. These must be met in teacher education. To measure the pre-service mathematics teachers' professional knowledge for teaching simulations and mathematical modelling with digital tools, we propose a theory-based model and subsequently present items of an associated test instrument. Using a one-parameter Rasch model, we show that the underlying model can be confirmed empirically and discuss the potentials and limitations of the results.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W838948761",
+   "doi": "https://doi.org/10.54870/1551-3440.1286",
+   "title": "Making Explicit the Commonalities of MSP Projects: Learning from Doing",
+   "year": 2013,
+   "cited_by": 5,
+   "authors": [
+    "Marilyn E. Strutchens",
+    "W. Gary Martin"
+   ],
+   "venue": "The Mathematics Enthusiast",
+   "type": "article",
+   "abstract": "The seven projects discussed in the preceding articles are funded by the National Science Foundation (NSF) Math and Science Partnership (MSP) program (Hamos et al., 2009), which began in 2002. One of the main goals of the MSP program is to build capacity and integrate the work of higher education, especially its STEM disciplinary faculty, with that of K‐12 to strengthen and reform mathematics and science education (Hamos et al., 2009). Thus, the MSP program brought together three sets of people (disciplinary faculty, teacher educators, and school system personnel) who do not usually work together to reform the mathematics and science education of teachers. For many of the MSP partnerships this was the first time that members of these groups were purposefully working together to develop mechanisms designed to 1) increase both preservice and inservice teachers’ mathematical content knowledge for teaching; 2) provide teachers with the opportunity to learn mathematics in the manner in which their students should learn mathematics in order to develop habits of mind similar to those of mathematicians, such as making conjectures and testing them out, modeling contextual situations with mathematics, and persevering in solving problems; and 3) engage all of the partners in collaborative opportunities focused on student learning and assessment. Accordingly, the seven partnerships discussed throughout this issue and other partnerships chose coursework at universities, some combination of coursework and professional development, and/or study groups as the mechanisms to accomplish the objectives of the MSP program.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/28a5c7f3567c3de252ff587b75e295022dfe7869",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://scholarworks.umt.edu/cgi/viewcontent.cgi?article=1286&context=tme"
+  },
+  {
+   "openalex": "https://openalex.org/W1547874127",
+   "doi": "https://doi.org/10.30827/pna.v7i2.6130",
+   "title": "Teacher knowledge and classroom practice: Examining the connection",
+   "year": 2013,
+   "cited_by": 5,
+   "authors": [
+    "Michael J. Gilbert",
+    "Barbara Gilbert"
+   ],
+   "venue": "PNA",
+   "type": "article",
+   "abstract": "This paper extends existing research regarding content knowledge for teaching (CKT) and the role it plays in advancing student learning. Two teachers, with high and low measured CKT respectively, are observed on the same day teaching similar content. Many studies have recently been published linking student achievement to teacher’s CKT and many US schools have begun including CKT measures in teacher hiring and retention decisions. Teaching observed for this study illustrates that content can be taught effectively by teachers across the spectrum of CKT levels, but observable and significant differences in teaching leads to important questions for in-service and pre-service teacher educators. Conocimiento del profesor y práctica en el aula: estudio de su conexiónEste artículo amplía la investigación existente sobre el conocimiento del contenido para la enseñanza (CKT) y su papel en el progreso del aprendizaje del alumno. Dos profesores, con medidas altas y bajas de CKT respectivamente, fueron observados el mismo día enseñando contenidos similares. Numerosos estudios publicados recientemente relacionan el logro de los estudiantes con el CKT del profesor y muchos colegios estadounidenses han empezado a considerar medidas de CKT en la toma de decisiones para la contratación y permanencia de profesores. La enseñanza observada en este estudio muestra que el contenido puede ser enseñado efectivamente por profesores con niveles distintos de CKT. No obstante, se observan diferencias significativas en la enseñanza que conducen a cuestiones importantes para formadores de profesores en formación y en ejercicio. Handle: http://hdl.handle.net/10481/22366",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d6fd47aaf5d61a078427bc90219a6221333833ba",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://revistaseug.ugr.es/index.php/pna/article/download/6130/5448"
+  },
+  {
+   "openalex": "https://openalex.org/W4387022884",
+   "doi": "https://doi.org/10.1080/03004279.2023.2260828",
+   "title": "Developing an instrument for assessing pedagogical content knowledge in teaching reading comprehension based on the 2018 Literacy Curriculum Guideline in Vietnam",
+   "year": 2023,
+   "cited_by": 4,
+   "authors": [
+    "Nguyen-Bich-Thy Bui",
+    "Khanh-Le Ngoc Tuong",
+    "Yih-Sheue Lin"
+   ],
+   "venue": "Education 3-13",
+   "type": "article",
+   "abstract": "In Vietnam, the Ministry of Education and Training recently issued the 2018 Literacy Curriculum Guideline, which required elementary teachers to add different knowledge for teaching reading comprehension based on the competency-based approach. This study aimed to develop an instrument to assess pedagogical content knowledge for teaching reading comprehension based on this curriculum guideline. Participants were a group of four experts, 126 pre-service teachers in three universities of education, and 105 in-service teachers in ten elementary schools in Ho Chi Minh City. Using four stages of instrument development, the Pedagogical Content Knowledge for Teaching Reading Comprehension Instrument (PCK-RC) was developed, including 58 items. Data analyses found high levels of validity and reliability for the PCK-RC instrument. Moreover, data collection with larger samples and integration with interviews, and observations are recommended to measure teacher knowledge in reading comprehension more profoundly.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b53afc7e257d2a5991fd209621dc0573b41bf2bf",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4404084508",
+   "doi": "https://doi.org/10.1080/18117295.2024.2391672",
+   "title": "The Design of a Valid and Reliable Instrument to Measure Pre-service Teachers’ Content Knowledge for Teaching Organic Chemistry",
+   "year": 2024,
+   "cited_by": 3,
+   "authors": [
+    "Bongani Prince Ndlovu"
+   ],
+   "venue": "African Journal of Research in Mathematics Science and Technology Education",
+   "type": "article",
+   "abstract": "Recently, the question of which version of content knowledge (CK) is suitable for pre-service teacher (PST) development has gained prominence in teacher education research. A version of CK argued to be appropriate for science PST development has been introduced and referred to as teacher-related science content knowledge (TerSCK). This CK version is distinct from academic discipline and school subject CK in science. However, TerSCK plays a relational role between the two. Without valid and reliable instruments to measure this version of CK, this study used the case of organic chemistry to design a valid and reliable instrument to measure this version of CK. A mixed-methods research approach was followed with 35 PSTs who were purposively sampled. A reference team of experts in the field was also set up to provide insights into the judgement of items and to ensure the instrument’s content and face validity. Data collected through the designed instrument was analysed using Rasch statistical software. Findings indicated an acceptable range of fit statistics of 0.5–1.5 mean-square values and −2 to +2 standardised values confirming the validity of the instrument. The reliability indices were also found to be good at 0.65 and 0.93 for person and item reliability indices, respectively. This paper further discusses the implications that this instrument has for teacher development. Even though the findings were limited in scope, the study serves as a baseline for further studies to develop and validate such instruments for measuring CK for teaching science in other topics.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/539e72802d837436433e7578c0a4587fac24fd57",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.1080/18117295.2024.2391672"
+  },
+  {
+   "openalex": "https://openalex.org/W4283311883",
+   "doi": "https://doi.org/10.1007/s10956-022-09971-2",
+   "title": "Examining Preservice Elementary Teachers’ Answer Changing Behavior on a Content Knowledge for Teaching Science Assessment",
+   "year": 2022,
+   "cited_by": 3,
+   "authors": [
+    "Katherine Elizabeth Castellano",
+    "Jamie N. Mikeska",
+    "Jung Aa Moon",
+    "Steven L. Holtzman",
+    "Jie Gao",
+    "Yang Jiang"
+   ],
+   "venue": "Journal of Science Education and Technology",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/644ac5463b18b909f400aae70fe26f15060c8ae6",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4407265208",
+   "doi": "https://doi.org/10.1080/10627197.2025.2456059",
+   "title": "Score Reports for Teacher Educators: Informing Assessment Results for Content Knowledge for Teaching",
+   "year": 2025,
+   "cited_by": 2,
+   "authors": [
+    "Dante Cisterna",
+    "Jamie N. Mikeska",
+    "Katherine Elizabeth Castellano",
+    "Jennifer E. Lentini"
+   ],
+   "venue": "Educational Assessment",
+   "type": "article",
+   "abstract": "We explored how a group of elementary science teacher educators evaluated a classroom score report for assessment results on a class of preservice teachers’ (PSTs) content knowledge for teaching (CKT) about matter and its interactions. We interviewed a group of elementary teacher educators about their understanding of the PST performance described in the score report, the type of information included in the report, and how well the report communicated information to teacher educators that could be used to support PSTs’ learning of CKT. Results suggest teacher educators interpreted the score report information accurately and recognized the importance of resources to support PST learning. We identified three areas of difficulty described by teacher educators to guide future design: (1) understanding uncertainty of measurement in the information reported, (2) connecting information about PST performance with levels of difficulty, and (3) linking individual assessment results and actions to support learners in future performance.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2bb5017814ebdee0ff1895ae60799e1536fb9a2e",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4403651489",
+   "doi": "https://doi.org/10.1002/tea.21994",
+   "title": "Supporting elementary preservice teachers' content knowledge for teaching about matter and its interactions",
+   "year": 2024,
+   "cited_by": 2,
+   "authors": [
+    "Dustin S. J. Van Orman",
+    "Josie Melton",
+    "Daniel Hanley",
+    "Katherine Elizabeth Castellano",
+    "Jamie N. Mikeska",
+    "Deborah L. Hanuscin",
+    "Emily J. Borda"
+   ],
+   "venue": "Journal of Research in Science Teaching",
+   "type": "article",
+   "abstract": "Knowledge of science content and the ability to translate knowledge into effective teaching is known as teachers' content knowledge for teaching (CKT). Teachers with developed CKT are able to more effectively determine instructional and assessment activities that will deepen K‐12 students' scientific literacy. However, preservice teachers (PSTs) can have limited opportunities to develop CKT, and little is known about how to support PST CKT development in elementary science teacher preparation. In our work, we developed instructional materials (i.e., “CKT Packets”) intended to support teacher educators (TEs) in developing elementary PSTs' CKT for one content area—matter and its interactions. We facilitated a professional learning community for TEs to support their learning how to implement the materials in their courses. We report on results from a mixed‐methods study using a quasi‐experimental cohort control design with a pretest and posttest to understand differences in PSTs' CKT (N = 250) in eight TEs' science classrooms. Nesting PSTs within their TEs' courses, and controlling for PSTs' prior CKT, engagement time on the assessments, prior coursework, and TE time‐invariant effects, we found preliminary evidence that PSTs achieved greater CKT when TEs implemented more CKT Packets. Salient factors that we hypothesize influenced TEs' productive uses of CKT Packets included disruptions to courses/contexts, TEs' sources of motivation for implementing Packets, TEs' entry points for the alignment of curricular materials with existing topics and pedagogical course emphases, TEs' approaches for first‐time use of curricular materials, and TEs' experiences with the instructional routines of the Packets. We bound our interpretation of results within limitations (e.g., small sample size, quasi‐experimental design) and suggest avenues for new research. Throughout this article, we include implications for TEs, PSTs, educative curricula developers, and researchers working to improve science teaching and learning for students.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7f2c7bafe72f5704970280f5995b1eb940061f43",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4391351633",
+   "doi": "https://doi.org/10.47750/jett.2023.14.05.015",
+   "title": "Pedagogical Content Knowledge of Pre-Service Mathematics Teachers Leading to Continual Improvement",
+   "year": 2023,
+   "cited_by": 2,
+   "authors": [
+    "Quilang, Liezl Joy"
+   ],
+   "venue": "Journal for Educators, Teachers and Trainers",
+   "type": "article",
+   "abstract": "The Department of Education recently underwent curricular revamp from kindergarten to senior high school which paved the way to the inclusion of statistics and probability. In effect, the K to 12 curriculum posted a challenge on the ability of the future teachers in handling the additional content area. Hence, the pedagogical content knowledge of the thirty-nine pre-service teachers was explored. Concurrent triangulation mixed method design which is a combination of descriptive-comparative and multiple-case study methods was employed in the study. Data were gathered using pedagogical content knowledge test, interview, and lesson plans from thirty-nine pre-service teachers. The results revealed that the pre-service teachers had strong pedagogical content knowledge for teaching fundamental counting techniques and combinatorics but their pedagogical content knowledge for teaching inferential statistics, measures of variability, and measures of central tendency should be developed further. Thus, tertiary level institutions should strengthen the pedagogical content knowledge through focusing the instruction more on developing the conceptual understanding and in checking the misconceptions of the pre-service teachers, applying constructivist perspectives in pre-service teacher education, and integrating pedagogical content knowledge in the different subjects in the new mathematics curriculum for tertiary education.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c5d9bcf405226518493387019a762e20a2d0878a",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://jett.labosfor.com/index.php/jett/article/download/1478/1168/7385"
+  },
+  {
+   "openalex": "https://openalex.org/W7217980162",
+   "doi": null,
+   "title": "An assessment of preservice teachers’ content knowledge for teaching algebra: Evidence from Ghana Central Region",
+   "year": 2023,
+   "cited_by": 1,
+   "authors": [
+    "Leticia Nana Sam",
+    "Samuel Kwesi Asiedu-Addo",
+    "Justice Enu"
+   ],
+   "venue": "Faculty of Natural and Applied Sciences Journal of Mathematics and Science Education",
+   "type": "article",
+   "abstract": "Teachers’ content knowledge plays a pivotal role in the development of mathematical knowledge for teaching. This paper investigates pre-service teacher (PST) content knowledge for teaching Algebra. The study adopts a quantitative descriptive survey design. Seventy-nine (79) second-year pre-service teachers were selected as participants, from two Colleges of Education in the Central Region of Ghana. Content Knowledge Test in Algebra (CTA) and a questionnaire were used in generating data. Analysis of PST responses to the CTA showed that pre-service teachers’ content knowledge for handling algebraic concepts in mathematics was superficial. Among other things, the study also found methods of teaching, previous algebraic content knowledge of pre-service teachers, level of interest, pre-service teachers’ first-year performance in mathematics, and lack of practice as factors which hinder pre-service teachers’ content knowledge in algebra. We conclude that mathematics teachers at the high school level should pay attention to their students’ algebraic knowledge since algebra forms the basis of mathematics and it is at this level that a strong foundation is laid for higher education.",
+   "groups": [
+    "recent_preservice"
+   ]
+  }
+ ]
+}

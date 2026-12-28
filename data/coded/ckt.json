@@ -1,0 +1,100 @@
+{
+  "id": "ckt",
+  "name": "Content Knowledge for Teaching – Mathematics (CKT-M, ETS)",
+  "short": "CKT (ETS)",
+  "kind": "measure",
+  "category": "Knowledge assessment",
+  "subject": "Mathematics",
+  "grades": "Grades 4–9 and Algebra I (MET forms); elementary forms in later ETS work",
+  "developer": "Educational Testing Service (Geoffrey Phelps, Drew Gitomer and colleagues), building on the LMT/MKT work",
+  "summary": "ETS developed assessments of content knowledge for teaching (CKT) that ask about the content problems teachers meet while teaching, such as recognizing and responding to student work. Mathematics forms were built for the Measures of Effective Teaching (MET) study, and ETS later applied the same approach to elementary science and to licensure-related tests. For teacher educators, the research forms and the item design are more relevant than the licensure tests, which are out of scope here.",
+  "dimensions": [],
+  "format": "Selected-response items set in teaching scenarios. For MET, three mathematics forms (Grades 4–5, Grades 6–8 and Algebra I) were developed and administered to teachers in six districts.",
+  "practice_domains": [
+    "Explanation & representation of content",
+    "Eliciting & interpreting student thinking"
+  ],
+  "tq_layer": [
+    "Knowledge for teaching"
+  ],
+  "pbte_uses": [
+    "Program improvement & research"
+  ],
+  "preservice_status": "Little PST evidence found",
+  "preservice_notes": "The harvest contains little PST work with the ETS mathematics CKT forms. ETS's PST work is in science: an automatically scorable CKT assessment about matter was field-tested with 822 preservice elementary teachers (W4386687876), PSTs judged the task scenarios relevant to teaching (W4211022978), and teacher educators reviewed class-level score reports (W4407265208). Studies that use the name 'Content Knowledge for Teaching Mathematics' with PSTs usually mean the Michigan LMT instrument, not the ETS forms (W2132870490, W2141931962).",
+  "evidence_notes": "The MET technical report describes development of the CKT forms and excluded 194 of 2,080 assessments because of signs of collaboration or too little effort (W1515933309). A secondary analysis of MET elementary data found MKT/CKT scores were best described as one dimension rather than separate CCK, SCK and PCK components (W2792647118). In science, cognitive interviews showed over 80% of responses fit the intended reasoning (W4313450437), and the matter assessment was reliable and unidimensional (W4386687876).",
+  "access": "Varies/unclear",
+  "access_note": "MET research forms are not generally distributed; related ETS CKT content appears in licensure tests, which are out of scope.",
+  "considerations": [
+    "Check which instrument a paper means: 'CKT-M' often refers to the Michigan LMT items, not ETS.",
+    "The ETS mathematics forms were built for in-service teachers in MET; PST evidence is thin.",
+    "The ETS science score-report work shows how class-level CKT results can inform course design.",
+    "Do not use licensure-linked versions as a course assessment; they are summative and out of scope.",
+    "Treat scores as one overall knowledge measure; subscale distinctions may not hold up."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W1515933309",
+      "why": "ETS report on developing CKT assessments for the MET study"
+    },
+    {
+      "openalex": "https://openalex.org/W2115258890",
+      "why": "Content knowledge for teaching framework underlying the assessments"
+    },
+    {
+      "openalex": "https://openalex.org/W2792647118",
+      "why": "Dimensionality analysis of MET teachers' knowledge scores"
+    },
+    {
+      "openalex": "https://openalex.org/W2152881131",
+      "why": "Original LMT measure development (Michigan); source of the CKT/MKT item approach"
+    },
+    {
+      "openalex": "https://openalex.org/W2805775593",
+      "why": "ETS pilot of elementary CKT science items with preservice and novice teachers"
+    },
+    {
+      "openalex": "https://openalex.org/W4386687876",
+      "why": "Scalable ETS CKT science assessment field-tested with 822 PSTs"
+    },
+    {
+      "openalex": "https://openalex.org/W2132870490",
+      "why": "Reliability of the Michigan CKT-M instrument with PSTs; illustrates the naming overlap"
+    }
+  ],
+  "pst_papers": [
+    {
+      "openalex": "https://openalex.org/W4386687876",
+      "why": "822 preservice elementary teachers took a CKT assessment about matter"
+    },
+    {
+      "openalex": "https://openalex.org/W4211022978",
+      "why": "79 elementary PSTs rated the relevance of CKT task scenarios"
+    },
+    {
+      "openalex": "https://openalex.org/W2805775593",
+      "why": "CKT science items piloted with 417 preservice and novice elementary teachers"
+    },
+    {
+      "openalex": "https://openalex.org/W4407265208",
+      "why": "Teacher educators interpreted class score reports of PSTs' CKT"
+    },
+    {
+      "openalex": "https://openalex.org/W2132870490",
+      "why": "Reliability of the Michigan CKT-M instrument among PSTs"
+    },
+    {
+      "openalex": "https://openalex.org/W2141931962",
+      "why": "PSTs' growth on the Michigan CKT-M measure after a content-infused methods course"
+    }
+  ],
+  "related": [
+    "mkt",
+    "met"
+  ],
+  "verify": [
+    "Whether ETS mathematics CKT research forms are available to teacher educators outside licensure testing",
+    "That W2792647118 analyzed scores from the ETS CKT forms administered in MET",
+    "Grade bands of any later ETS elementary mathematics CKT work"
+  ]
+}

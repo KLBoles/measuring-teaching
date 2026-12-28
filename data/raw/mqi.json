@@ -1,0 +1,963 @@
+{
+ "id": "mqi",
+ "name": "Mathematical Quality of Instruction (MQI)",
+ "query": "\"Mathematical Quality of Instruction\"",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 75,
+  "preservice": 22,
+  "preservice_math": 22
+ },
+ "by_year": {
+  "2017": 12,
+  "2012": 10,
+  "2019": 9,
+  "2020": 5,
+  "2025": 5,
+  "2013": 4,
+  "2015": 4,
+  "2016": 4,
+  "2018": 4,
+  "2021": 4,
+  "2026": 3,
+  "2014": 2,
+  "2023": 2,
+  "2024": 2,
+  "2000": 1,
+  "2008": 1,
+  "2010": 1,
+  "2011": 1,
+  "2022": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W2115565953",
+   "doi": "https://doi.org/10.1080/07370000802177235",
+   "title": "Mathematical Knowledge for Teaching and the Mathematical Quality of Instruction: An Exploratory Study",
+   "year": 2008,
+   "cited_by": 1404,
+   "authors": [
+    "Heather C. Hill",
+    "Merrie L. Blunk",
+    "Charalambos Y. Charalambous",
+    "Jennifer M. Lewis",
+    "Geoffrey Phelps",
+    "Laurie Sleep",
+    "Deborah Loewenberg Ball"
+   ],
+   "venue": "Cognition and Instruction",
+   "type": "article",
+   "abstract": "This study illuminates claims that teachers' mathematical knowledge plays an important role in their teaching of this subject matter. In particular, we focus on teachers' mathematical knowledge for teaching (MKT), which includes both the mathematical knowledge that is common to individuals working in diverse professions and the mathematical knowledge that is specialized to teaching. We use a series of five case studies and associated quantitative data to detail how MKT is associated with the mathematical quality of instruction. Although there is a significant, strong, and positive association between levels of MKT and the mathematical quality of instruction, we also find that there are a number of important factors that mediate this relationship, either supporting or hindering teachers' use of knowledge in practice.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/af2eaab78f299be3c8ab44b72d691bf37a8049c1",
+   "tldr": null,
+   "influential": 110,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/07370000802177235?needAccess=true&role=button"
+  },
+  {
+   "openalex": "https://openalex.org/W1862185716",
+   "doi": null,
+   "title": "Gathering Feedback for Teaching: Combining High-Quality Observations with Student Surveys and Achievement Gains. Research Paper. MET Project",
+   "year": 2012,
+   "cited_by": 454,
+   "authors": [
+    "Thomas J. Kane",
+    "Douglas O. Staiger"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "report",
+   "abstract": "There is a growing consensus that teacher evaluation in the United States is fundamentally broken. Few would argue that a system that tells 98 percent of teachers they are \"satisfactory\" benefits anyone--including teachers. The nation's collective failure to invest in high-quality professional feedback to teachers is inconsistent with decades of research reporting large disparities in student learning gains in different teachers' classrooms (even within the same schools). Many states and school districts are looking to reinvent the way they do teacher evaluation and feedback, and they want better tools. With the help of nearly 3,000 teacher-volunteers, the Measures of Effective Teaching (MET) project is evaluating alternative ways to provide valid and reliable feedback to teachers for professional development and improvement. In this report, the authors focus on the value of classroom observations. They test five different approaches to classroom observations. Each observation instrument is designed to do two things: (1) focus an observer's attention on specific aspects of teaching practice and (2) establish common evidentiary standards for each level of practice. In this report, the authors investigate the properties of the following five instruments: (1) Framework for Teaching (or FFT, developed by Charlotte Danielson of the Danielson Group); (2) Classroom Assessment Scoring System (or CLASS, developed by Robert Pianta, Karen La Paro, and Bridget Hamre at the University of Virginia); (3) Protocol for Language Arts Teaching Observations (or PLATO, developed by Pam Grossman at Stanford University); (4) Mathematical Quality of Instruction (or MQI, developed by Heather Hill of Harvard University); and (5) UTeach Teacher Observation Protocol (or UTOP, developed by Michael Marder and Candace Walkington at the University of Texas-Austin). Appended are: (1) Sample Restrictions Leading to Video Sample; and (2) Regression Coefficients Used for Criterion-Based Weighting. (This report was written with the assistance of Steve Cantrell, Jeff Archer, Sarah Buhayar, Kerri Kerr, Todd Kawakita, and David Parker. Contains 10 figures, 20 tables, and 45 footnotes.) [For related reports, see \"Gathering Feedback for Teaching: Combining High-Quality Observations with Student Surveys and Achievement Gains. Policy and Practice Summary. MET Project\" (ED540961) and \"Gathering Feedback for Teaching: Combining High-Quality Observations with Student Surveys and Achievement Gains. Poli",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4254999541",
+   "doi": "https://doi.org/10.1007/s10857-010-9140-1",
+   "title": "Measuring the mathematical quality of instruction",
+   "year": 2010,
+   "cited_by": 190,
+   "authors": [
+    "Learning Mathematics for Teaching Project"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/cee0589900d8b9e831e9de41ae757471fc8cf64c",
+   "tldr": null,
+   "influential": 13,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2024824912",
+   "doi": "https://doi.org/10.1007/s10857-014-9294-3",
+   "title": "Examining the use of a structured analysis framework to support prospective teacher noticing",
+   "year": 2014,
+   "cited_by": 136,
+   "authors": [
+    "Rebecca N. Mitchell",
+    "Katherine Ariemma Marin"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/36c07cf3c81712a09f49b40d5650689aa2d8bc10",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2027375110",
+   "doi": "https://doi.org/10.1080/10627197.2012.715019",
+   "title": "Validating Arguments for Observational Instruments: Attending to Multiple Sources of Variation",
+   "year": 2012,
+   "cited_by": 80,
+   "authors": [
+    "Heather C. Hill",
+    "Charalambos Y. Charalambous",
+    "David Blazar",
+    "Daniel McGinn",
+    "Matthew A. Kraft",
+    "Mary Beisiegel",
+    "Andrea Humez",
+    "Erica G. Litke",
+    "Kathleen Lynch"
+   ],
+   "venue": "Educational Assessment",
+   "type": "article",
+   "abstract": "Measurement scholars have recently constructed validity arguments in support of a variety of educational assessments, including classroom observation instruments. In this article, we note that users must examine the robustness of validity arguments to variation in the implementation of these instruments. We illustrate how such an analysis might be used to assess a validity argument constructed for the Mathematical Quality of Instruction instrument, focusing in particular on the effects of varying the rater pool, subject matter content, observation procedure, and district context. Variation in the subject matter content of lessons did not affect rater agreement with master scores, but the evaluation of other portions of the validity argument varied according to the composition of the rater pool, observation procedure, and district context. These results demonstrate the need for conducting such analyses, especially for classroom observation instruments that are subject to multiple sources of variation.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7d29729fe6af3bd27d8f272609f01e634a964670",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2951916440",
+   "doi": "https://doi.org/10.3102/0002831220916840",
+   "title": "Developing Ambitious Mathematics Instruction Through Web-Based Coaching: A Randomized Field Trial",
+   "year": 2020,
+   "cited_by": 78,
+   "authors": [
+    "Matthew A. Kraft",
+    "Heather C. Hill"
+   ],
+   "venue": "American Educational Research Journal",
+   "type": "article",
+   "abstract": "This article describes and evaluates a web-based coaching program designed to support teachers in implementing Common Core–aligned math instruction. Web-based coaching programs can be operated at relatively lower costs, are scalable, and make it more feasible to pair teachers with coaches who have expertise in their content area and grade level. Results from our randomized field trial document sizable and sustained effects on both teachers’ ability to analyze instruction and on their instructional practice, as measured by the Mathematical Quality of Instruction instrument and student surveys. However, these improvements in instruction did not result in corresponding increases in math test scores as measured by state standardized tests or interim assessments. We discuss several possible explanations for this pattern of results.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b7a32968f6d876c2d44ae7027e99e5b1fe7f8d01",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2755553157",
+   "doi": "https://doi.org/10.5951/mathteaceduc.3.2.0154",
+   "title": "A Comparison of Mathematics Classroom Observation Protocols",
+   "year": 2015,
+   "cited_by": 77,
+   "authors": [
+    "Melissa D. Boston",
+    "Jonathan David Bostic",
+    "Kristin Lesseig",
+    "Milan F. Sherman"
+   ],
+   "venue": "Mathematics Teacher Educator",
+   "type": "article",
+   "abstract": "In this article, we provide information to assist mathematics teacher educators in selecting classroom observation tools. We review three classroom observation tools: (1) the Reform-Oriented Teaching Observation Protocol (RTOP); (2) the Instructional Quality Assessment (IQA) in Mathematics; and (3) the Mathematical Quality of Instruction (MQI). We begin by describing each tool and providing examples of research studies or program evaluations using each tool. We then look across tools to identify each tool's specific focus, and we discuss how the features of each tool (and the protocol for its use) might serve as affordances or constraints in relation to the goals, purposes, and resources of a specific investigation. We close the article with suggestions for how each tool might be used by mathematics teacher educators to support teachers' learning and instructional change.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4afd5797b716cdb3c9f0577fbb27b56bbb177c7b",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2771188267",
+   "doi": "https://doi.org/10.1016/j.jmathb.2017.11.007",
+   "title": "Investigating the relationships among elementary teachers’ perceptions of the use of students’ thinking, their professional noticing skills, and their teaching practices",
+   "year": 2017,
+   "cited_by": 73,
+   "authors": [
+    "Mi Yeon Lee",
+    "Dionne Cross Francis"
+   ],
+   "venue": "The Journal of Mathematical Behavior",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4e864dfb31866b04a3e6a31e0c4d8a87b91714e3",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2600654447",
+   "doi": "https://doi.org/10.1080/10627197.2017.1309274",
+   "title": "Attending to General and Mathematics-Specific Dimensions of Teaching: Exploring Factors Across Two Observation Instruments",
+   "year": 2017,
+   "cited_by": 69,
+   "authors": [
+    "David Blazar",
+    "David Braslow",
+    "Charalambos Y. Charalambous",
+    "Heather C. Hill"
+   ],
+   "venue": "Educational Assessment",
+   "type": "article",
+   "abstract": "New systems that seek to evaluate teachers with regard to their classroom quality often rely on observation instruments that capture general instructional pedagogies. However, decades of research suggest that content-specific dimensions of instruction also are important to differentiate teachers and improve student outcomes. We explore the degree of overlap between a general and a content-specific instrument when capturing upper elementary teachers’ mathematics instruction. To do so, we conducted exploratory and confirmatory factor analyses on data from more than 2,000 videotaped lessons scored using both the Classroom Assessment Scoring System, a general instrument, and the Mathematical Quality of Instruction, a content-specific instrument. Findings indicate that there is some overlap between instruments but that preferred factor structures include both general and content-specific practices.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c10ec419d890b825d13baf11b20a2a879d0677d8",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2782930828",
+   "doi": "https://doi.org/10.1007/s11858-018-0913-9",
+   "title": "Studying instructional quality by using a content-specific lens: the case of the Mathematical Quality of Instruction framework",
+   "year": 2018,
+   "cited_by": 60,
+   "authors": [
+    "Charalambos Y. Charalambous",
+    "Erica G. Litke"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6376f0c10b2cd73f9a9ad2ea8062a023083a1ffd",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1675381551",
+   "doi": null,
+   "title": "Gathering Feedback for Teaching: Combining High-Quality Observations with Student Surveys and Achievement Gains. Policy and Practice Brief. MET Project",
+   "year": 2012,
+   "cited_by": 57,
+   "authors": [
+    "Thomas J. Kane",
+    "Douglas O. Staiger"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "report",
+   "abstract": "Research has long been clear that teachers matter more to student learning than any other in-school factor. Improving the quality of teaching is critical to student success. Yet only recently have many states and districts begun to take seriously the importance of evaluating teacher performance and providing teachers with the feedback they need to improve their practice. The MET project is working with nearly 3,000 teacher-volunteers in public schools across the country to improve teacher evaluation and feedback. MET project researchers are investigating a number of alternative approaches to identifying effective teaching: systematic classroom observations; surveys collecting confidential student feedback; a new assessment of teachers' pedagogical content knowledge; and different measures of student achievement. In this report, the authors investigate the properties of the following five instruments for classroom observation: (1) Framework for Teaching (or FFT, developed by Charlotte Danielson of the Danielson Group); (2) Classroom Assessment Scoring System (or CLASS, developed by Robert Pianta, Karen La Paro, and Bridget Hamre at the University of Virginia); (3) Protocol for Language Arts Teaching Observations (or PLATO, developed by Pam Grossman at Stanford University); (4) Mathematical Quality of Instruction (or MQI, developed by Heather Hill of Harvard University); and (5) UTeach Teacher Observation Protocol (or UTOP, developed by Michael Marder and Candace Walkington at the University of Texas-Austin). (Contains 11 figures and 16 endnotes.) [For related reports, see \"Gathering Feedback for Teaching: Combining High-Quality Observations with Student Surveys and Achievement Gains. Research Paper. MET Project\" (ED540960) and \"Gathering Feedback for Teaching: Combining High-Quality Observations with Student Surveys and Achievement Gains. Policy and Practice Summary. MET Project\" (ED540961).]",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2989433414",
+   "doi": "https://doi.org/10.1007/s10857-019-09447-y",
+   "title": "Mathematical knowledge for teaching and the mathematical quality of instruction: a study of novice elementary school teachers",
+   "year": 2019,
+   "cited_by": 52,
+   "authors": [
+    "Rossella Santagata",
+    "Jiwon Lee"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/10bfc7dce6f2d1d2ecc399568e36860ed9d21fb6",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2014253567",
+   "doi": "https://doi.org/10.1080/00220272.2012.716977",
+   "title": "MKT and curriculum materials are only part of the story: Insights from a lesson on fractions",
+   "year": 2012,
+   "cited_by": 49,
+   "authors": [
+    "Laurie Sleep",
+    "Samuel L. Eskelson"
+   ],
+   "venue": "Journal of Curriculum Studies",
+   "type": "article",
+   "abstract": "This paper investigates the contribution of mathematical knowledge for teaching (MKT) and curriculum materials to the mathematical quality of instruction by comparing the enactment of a fractions problem taught by two teachers with differing MKT. It was found that MKT seem to support teachers' precise use of mathematical language and to prevent errors; the curriculum materials provided a rich representational context for mathematical work. However, teachers' orientations toward mathematics and mathematics teaching and their goals for student learning also seemed to contribute to their use of curriculum materials to engage students with rich mathematics and to support students' participation in the development of the mathematics. Although orientations and goals made it more likely for a teacher to use multiple representations and elicit multiple solution methods, MKT was needed to productively use these elements in instruction. Based on this analysis, it is argued that there are aspects of developing orientations and goals that are related to MKT.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1c1fad5c360a3a9d56395bf93bfe83a41538e07d",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2889854641",
+   "doi": "https://doi.org/10.1007/s41979-018-0001-7",
+   "title": "On Classroom Observations",
+   "year": 2018,
+   "cited_by": 44,
+   "authors": [
+    "Alan H. Schoenfeld",
+    "Robert E. Floden",
+    "Fady El Chidiac",
+    "Dennis Gillingham",
+    "Heather Fink",
+    "Sihua Hu",
+    "Alyssa Sayavedra",
+    "Anna Weltman",
+    "Anna Zarkh"
+   ],
+   "venue": "Journal for STEM Education Research",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d50212635f806a433554eb076473632332c030f8",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2637726946",
+   "doi": "https://doi.org/10.1086/692662",
+   "title": "Relationships between Observations of Elementary Mathematics Instruction and Student Achievement: Exploring Variability across Districts",
+   "year": 2017,
+   "cited_by": 41,
+   "authors": [
+    "Kathleen Lynch",
+    "Mark J. Chin",
+    "David Blazar"
+   ],
+   "venue": "American Journal of Education",
+   "type": "article",
+   "abstract": "Much debate surrounding teacher quality has focused on students’ standardized test scores, but recent federal and state initiatives have emphasized the use of multiple measures to evaluate teacher quality, including classroom observations. In this study, we explore differences across school districts in the relationship between student achievement outcomes and the observed quality of teachers’ instruction. Using data from 298 elementary mathematics teachers in five urban US districts, we examine relationships between teachers’ performance on the Mathematical Quality of Instruction observation instrument and their students’ scores on both state standardized and researcher-developed tests. We find that these relationships differ across school districts. We explore the extent to which differences in skills and expectations for students across tests may explain this variability. An improved understanding of the relationship between classroom observations and student tests may help districts to better support teachers in developing their instructional effectiveness.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/33b03aa062e22c066670b01a0403d5b7ac25f27a",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2997525599",
+   "doi": "https://doi.org/10.1007/s11858-019-01123-y",
+   "title": "A longitudinal study of novice primary school teachers’ knowledge and quality of mathematics instruction",
+   "year": 2020,
+   "cited_by": 38,
+   "authors": [
+    "Jiwon Lee",
+    "Rossella Santagata"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ce6841c95cda1e1217e934689aa82c2caae92d07",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2567017912",
+   "doi": null,
+   "title": "The Content, Predictive Power, and Potential Bias in Five Widely Used Teacher Observation Instruments. REL 2017-191",
+   "year": 2016,
+   "cited_by": 37,
+   "authors": [
+    "Brian P. Gill",
+    "Megan N. Shoji",
+    "Thomas Coen",
+    "Kate Place"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "report",
+   "abstract": "School districts and states across the Regional Educational Laboratory Mid-Atlantic Region and the country as a whole have been modifying their teacher evaluation systems to identify more effective and less effective teachers and provide better feedback to improve instructional practice. The new systems typically include components related to student achievement growth and instruments for observing and rating instructional practice. Many school districts and states are considering adopting commercially available instruments for the instructional practice component of their evaluation systems. Yet little data are available to help districts and states choose among available instruments or determine which dimensions of instructional practice merit the greatest emphasis. Most existing data comparing different observation instruments, including their statistical characteristics and their relationship to student achievement, come from the Bill & Melinda Gates Foundation's Measures of Effective Teaching project (Kane & Staiger, 2012). This study examined data from the Measures of Effective Teaching project to address three research questions that might inform district and state decisions about selecting and using five widely used teacher observation instruments: the Classroom Assessment Scoring System, the Framework for Teaching, the Protocol for Language Arts Teaching Observations, the Mathematical Quality of Instruction, and the UTeach Observational Protocol. Specifically, the research questions focused on the major differences and similarities in the dimensions of instructional practice rated by the five observation instruments, whether some dimensions of instructional practice consistently show stronger correlations with teachers' value-added scores across the different observation instruments, and the extent to which characteristics of students in the classroom affect instrument scores. Key findings include: (1) Eight of ten dimensions of instructional practice are common across all five examined teacher observation instruments, demonstrating that large parts of the various instruments are conceptually consistent; (2) All seven of the dimensions of instructional practice with quantitative data are modestly but significantly related to teachers' value-added scores; (3) The classroom management dimension is most consistently and strongly related to teachers' value-added scores across instruments, subjects, and grades; and (4) The characteristics of students i",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2080985556",
+   "doi": "https://doi.org/10.1007/s11858-012-0382-5",
+   "title": "A validation study of the use of mathematical knowledge for teaching measures in Ireland",
+   "year": 2012,
+   "cited_by": 34,
+   "authors": [
+    "Seán Delaney"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/04bdccf2c637e152ed5f64020352a288c65d41a2",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3189139560",
+   "doi": "https://doi.org/10.1007/s10857-021-09509-0",
+   "title": "(Mis)alignment between noticing and instructional quality: the role of psychological and cognitive constructs",
+   "year": 2021,
+   "cited_by": 26,
+   "authors": [
+    "Dionne Cross Francis",
+    "Ayfer Eker",
+    "Jinqing Liu",
+    "Kemol Lloyd",
+    "Pavneet Kaur Bharaj"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/93ffb55bbffecd3fad7571d6c1309a343354e664",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1985156118",
+   "doi": "https://doi.org/10.1080/00220272.2012.716975",
+   "title": "Reading between the lines: Teaching linear algebra",
+   "year": 2012,
+   "cited_by": 26,
+   "authors": [
+    "Jennifer M. Lewis",
+    "Merrie L. Blunk"
+   ],
+   "venue": "Journal of Curriculum Studies",
+   "type": "article",
+   "abstract": "This paper compares lessons on linear equations from the same curriculum materials taught by two teachers of different levels of mathematical knowledge for teaching (MKT). The analysis indicates that the mathematical quality of instruction in these two classrooms appears to be a function of differences in MKT. Although the two teachers were teaching from the same curriculum materials, the teacher with higher MKT had more complete and concise ways to describe key concepts, had multiple ways to represent ideas about linear equations, could move nimbly among different mathematical expressions of linear relationships, and gave students a larger role in articulating the mathematical ideas of the lesson. However, curriculum materials seem to have moderated what would otherwise have been larger disparities in the quality of instruction between the two teachers. The lower-MKT teacher made minor mathematical errors, stayed on topic, and defined concepts in reasonably accurate ways when he followed the curriculum materials closely.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a9a5ff4d5bfb82111e2fa187f491291fc26df37b",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2941245162",
+   "doi": "https://doi.org/10.1086/703176",
+   "title": "The Quality of Mathematics Instruction in Kindergarten: Associations with Students’ Achievement and Motivation",
+   "year": 2019,
+   "cited_by": 17,
+   "authors": [
+    "Panayota Y. Mantzicopoulos",
+    "Brian F. French",
+    "Helen Patrick"
+   ],
+   "venue": "The Elementary School Journal",
+   "type": "article",
+   "abstract": "We examined associations between the quality of kindergarten teachers’ mathematics instruction and their students’ achievement and motivation in mathematics. Using a sample of 20 kindergarten teachers and their 285 students, we rated 5 video-recorded mathematics lessons per teacher throughout the spring semester with the Mathematical Quality of Instruction (MQI). We collected information about students’ achievement from teacher ratings of student performance relative to state standards and an individually administered standardized measure of mathematical reasoning. We obtained data about students’ mathematics motivation (self-competence beliefs, interest, effort expenditure, and need for support) through individual interviews with the children and via teacher ratings. Multilevel modeling analyses indicated that scores on the MQI’s “ambitious mathematics instruction” scale and the “whole lesson” scale predicted students’ end-of-year progress on kindergarten mathematics standards but not their standardized test scores. The whole lesson scores were associated with teacher-rated students’ motivation for mathematics (interest and need for support).",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4ba0aa36bbfff526d7bd92faf70151aa72b6e9f4",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2943005982",
+   "doi": null,
+   "title": "Observing Effective Mathematics Teaching: A Review of the Literature",
+   "year": 2018,
+   "cited_by": 17,
+   "authors": [
+    "Jenni Ingram",
+    "Pam Sammons",
+    "Ariel Mariah Lindorff"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "report",
+   "abstract": "This review examines a range of lesson observation frameworks designed for and used in the observation of teaching in mathematics. This includes frameworks specifically designed for international comparisons of teaching practices and teacher effectiveness, as well as those used for teaching development. Five chapters focus on: (1) Introduction (different frameworks for classroom observations; breadth of focus; reliability; validity; and observation frameworks); (2) Tools for the Observation of Effective Teaching (The International System for Teacher Observation and Feedback; the Quality of Teaching Framework; and The Mathematics Education Traditions of Europe Project); (3) The Use of Frameworks for Research in the UK (comparing the three frameworks; (4) Alternative Frameworks (the Knowledge Quartet; Mathematical Quality of Instruction; and Watson's Framework); and (5) Observing to Improve Teaching (observing effective mathematics teaching and observing to develop teaching).",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2749610847",
+   "doi": "https://doi.org/10.1590/s1678-4634201702165144",
+   "title": "¿Qué nos revelan los instrumentos de observación de aula sobre clases de matemática en escuelas con trayectoria de mejoramiento?",
+   "year": 2017,
+   "cited_by": 15,
+   "authors": [
+    "María Victoria Martínez",
+    "Felipe Godoy",
+    "Ernesto Treviño",
+    "Leonor Varas",
+    "Gabriela Fajardo"
+   ],
+   "venue": "Educação e Pesquisa",
+   "type": "article",
+   "abstract": "Resumen El presente estudio analiza la capacidad de dos instrumentos de observación de aula, Classroom Assessment Scoring System (CLASS) y Mathematical Quality of Instruction (MQI), para describir el funcionamiento de aulas de matemática que pertenecen a escuelas municipales chilenas con trayectorias de mejoramiento. En concreto, se busca indagar, por una parte, cómo ambos instrumentos correlacionan y coinciden en encontrar determinados rasgos de la enseñanza, y por otra, en las descripciones cualitativas que esconden los puntajes asignados a cada sala. Los resultados nos indican, por un lado, que solamente la dimensión Diálogo Instruccional de CLASS correlaciona significativamente con algunas de las dimensiones de MQI y que los puntajes asignados a las aulas efectivamente permiten discriminar la calidad o frecuencia con que cada rasgo de la enseñanza aparece en cada aula. Sin embargo, las descripciones cualitativas mostraron que en cada sala es posible encontrar múltiples rasgos positivos de la enseñanza que permitieron a los profesores conducir una buena clase de matemática, con errores y elementos ausentes, pero que fueron reemplazados exitosamente por otros elementos de la enseñanza efectiva.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a7cebf09492ecdacf0234b8ee2b2dd2139e75e07",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.scielo.br/pdf/ep/v44/1517-9702-ep-S1678-4634201702165144.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4255103603",
+   "doi": "https://doi.org/10.3886/icpsr34771.v2",
+   "title": "Measures of Effective Teaching: 1 - Study Information",
+   "year": 2013,
+   "cited_by": 15,
+   "authors": [
+    "Bill And Melinda Gates Foundation"
+   ],
+   "venue": "ICPSR Data Holdings",
+   "type": "dataset",
+   "abstract": "The Measures of Effective Teaching Project (MET) The MET project is based on two premises: First, a teacher's evaluation should depend to a significant extent on his/her students' achievement gains; second, any additional components of the evaluation (e.g., classroom observations) should be valid predictors of student achievement gain. Student achievement was measured in two ways -- through existing state assessments, designed to assess student progress on the state curriculum for accountability purposes, and supplemental assessments, designed to assess higher-order conceptual understanding. The supplemental assessments used were Stanford 9 Open-Ended Reading Assessment in grades 4 through 8, Balanced Assessment in Mathematics (BAM) in grades 4 through 8, and the ACT QualityCore series for Algebra I, English 9, and Biology. Panoramic digital video of classroom sessions were taken of participating teachers and students, teachers submitted commentary on their lessons (e.g., specifying the learning objective) and then trained raters scored the lesson based on classroom observation protocols using the following five observation protocols: Classroom Assessment Scoring System (CLASS), developed by Robert Pianta, University of Virginia Framework for Teaching, developed by Charlotte Danielson Mathematical Quality of Instruction (MQI), developed by Heather Hill, Harvard University, and Deborah Loewenberg Ball, University of Michigan Protocol for Language Arts Teaching Observations (PLATO), developed by Pam Grossman, Stanford University Quality Science Teaching (QST) Instrument, developed by Raymond Pecheone, Stanford University A subset of the videos also are being scored using an observational protocol developed by the National Board for Professional Teaching Standards (NBPTS) and using the UTeach Observational Protocol (UTOP), developed by the UTeach Preparation Program. Close to 3,000 teacher volunteers from across the following six, predominantly urban, school districts participated in the MET project: Charlotte-Mecklenburg Schools, Dallas Independent School District, Denver Public Schools, Hillsborough County Public Schools, Memphis City Schools, and the New York City Department of Education. Participants teach math and English language arts (ELA) in grades 4-8, Algebra I, grade 9 English, and high school biology. The Study Information Release Contained in this release are a comprehensive user guide, an observation measures report, a randomization file, a vide",
+   "groups": [
+    "top",
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2939111465",
+   "doi": "https://doi.org/10.18404/ijemst.552452",
+   "title": "Portraying Primary Fraction Teaching: A Variety of Mathematical Richness, Pedagogic Strategies, and Use of Curriculum Materials",
+   "year": 2019,
+   "cited_by": 13,
+   "authors": [
+    "Marieke C. G. Thurlings",
+    "Maaike Koopman",
+    "Perry J. Den Brok",
+    "Birgit Pepin"
+   ],
+   "venue": "International Journal of Education in Mathematics, Science and Technology",
+   "type": "article",
+   "abstract": "In this study, the variety in quality of instruction in fraction lessons at Grade 5 in Dutch primary schools was investigated. Twenty-four teachers participated in the study. To examine the quality of instruction of fraction lessons, Hill’s mathematical quality of instruction framework and general pedagogical instruction strategies (seen to contribute to effective teaching) were combined into an observational scheme. In particular, it was investigated if profiles based on lesson observations could be identified using cluster analysis, and how these profiles could be characterized. The cluster analysis was validated by comparing different types of cluster analyses, discriminant analysis as well as via expert consultation sessions. Results showed six profiles of fraction lessons, which differed in terms of the extent to whether teaching was connectivist or transmissionist in nature, and the extent to which teaching was student-focused or content-focused. The study contributes to existing studies by developing the Quality of Instruction for Fraction Lessons (QIFL) framework, and by showing a more nuanced and richer picture of the teaching of fractions than previous studies. In terms of practical implications, the study showed that it is the combination of organizing a lesson well, a good pedagogical climate, and a focus on understanding the subject matter that contributes to good teaching. In this study, the variety in quality of instruction in fraction lessons at Grade 5 in Dutch primary schools was investigated. Twenty-four teachers participated in the study. To examine the quality of instruction of fraction lessons, Hill‟s mathematical quality of instruction framework and general pedagogical instruction strategies (seen to contribute to effective teaching) were combined into an observational scheme. In particular, it was investigated if profiles based on lesson observations could be identified using cluster analysis, and how these profiles could be characterized. The cluster analysis was validated by comparing different types of cluster analyses, discriminant analysis as well as via expert consultation sessions. Results showed six profiles of fraction lessons, which differed in terms of the extent to whether teaching was connectivist or transmissionist in nature, and the extent to which teaching was student-focused or content-focused. The study contributes to existing studies by developing the Quality of Instruction for Fraction Lessons (QIFL) framework, a",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c1a98127cc5967d9562ea5ff2033073782a0cef1",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://research.tue.nl/p/file/document/123400401/10.18404_ijemst.552452_693024.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4256359889",
+   "doi": "https://doi.org/10.3886/icpsr34414.v3",
+   "title": "Measures of Effective Teaching: 2 - Core Files, 2009-2011",
+   "year": 2012,
+   "cited_by": 7,
+   "authors": [
+    "Bill And Melinda Gates Foundation"
+   ],
+   "venue": "ICPSR Data Holdings",
+   "type": "dataset",
+   "abstract": "The Measures of Effective Teaching (MET) ProjectThe MET project is based on two premises: First, a teacher's evaluation should depend to a significant extent on his/her students' achievement gains; second, any additional components of the evaluation (e.g., classroom observations) should be valid predictors of student achievement gain. Student achievement was measured in two ways -- through existing state assessments, designed to assess student progress on the state curriculum for accountability purposes, and supplemental assessments, designed to assess higher-order conceptual understanding. The supplemental assessments used were: Stanford 9 (SAT-9) Open-Ended Reading Assessment in grades 4 through 8Balanced Assessment in Mathematics (BAM) in grades 4 through 8ACT QualityCore series for Algebra I, English 9, and Biology Panoramic digital video of classroom sessions were taken of participating teachers and students, teachers submitted commentary on their lessons (e.g., specifying the learning objective) and then trained raters scored the lesson based on classroom observation protocols using the following five observation protocols: Classroom Assessment Scoring System (CLASS), developed by Robert Pianta, University of Virginia Framework for Teaching (FFT), developed by Charlotte Danielson Mathematical Quality of Instruction (MQI), developed by Heather Hill, Harvard University, and Deborah Loewenberg Ball, University of Michigan Protocol for Language Arts Teaching Observations (PLATO), developed by Pam Grossman, Stanford University Quality Science Teaching (QST) Instrument, developed by Raymond Pecheone, Stanford University A subset of the videos are also being scored using an observational protocol developed by the National Board for Professional Teaching Standards (NBPTS). Close to 3,000 teacher volunteers from across the following 6, predominantly urban, school districts participated in the MET project: Charlotte-Mecklenburg Schools, Dallas Independent School District, Denver Public Schools, Hillsborough County Public Schools, Memphis City Schools, and the New York City Department of Education. Participants teach math and English language arts (ELA) in grades 4-8, Algebra I, grade 9 English, and high school biology. Data File Description District/School File - This data file contains an ID for the district where MET teachers taught and data on the schools where they taught. All data are from year one of the study. The data included for schools include limit",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/01005ca3036f1f51d10c5934a3422247eaa11fba",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.3886/icpsr34414"
+  },
+  {
+   "openalex": "https://openalex.org/W2949959930",
+   "doi": null,
+   "title": "ORTAOKUL MATEMATİK ÖĞRETMENLERİNİN UZMANLIK ALAN BİLGİLERİNİN MATEMATİKSEL HATALAR BAĞLAMINDA İNCELENMESİ",
+   "year": 2019,
+   "cited_by": 4,
+   "authors": [
+    "Feriha Hande İdil",
+    "Serkan Narlı"
+   ],
+   "venue": "International Journal of New Trends in Arts, Sports & Science Education (IJTASE)",
+   "type": "article",
+   "abstract": "In this study, a secondary school teacher's specialized content knowledge in the linear equations with one unknown for 7th grade students have been examined with respect to mathematical errors made in class. Teachers' duties and responsibilities regarding mathematics within the conceptual framework of \"Mathematical Knowledge for Teaching\" (MKT) developed by Ball, Thames and Phelps (2008) is adopted in the examination of mathematics teachers' specialized content knowledge (SCK). Information was obtained about teachers' specialized content knowledge by way of observing the duties in question in classroom environment. In the meantime, the researcher noted the mathematical errors the teacher made in classes. Conducting detailed analysis by focusing on a middle school mathematics teacher, knowledge used in teaching the concept of equation and the errors made by the teacher during class were examined. The study was carried out using special case study design, one of several qualitative study methods. The middle school mathematics teacher who agreed to participate in the study was interviewed on the specialized content knowledge component of the MKT model. 8 class hours of teaching process of the teacher was observed, and video recorded. Once the teaching processes were completed, another general interview was made with the mathematics teacher. A descriptive analysis and content analysis were performed on the obtained data. In conclusion, the mathematics teacher was found to lack a sufficient level of specialized content knowledge. In particular, missing information provided and errors made by the teacher during lecturing adversely affected the learning process. Keywords: mathematical knowledge for teaching, specialized content knowledge, mathematics teacher, equation concept. Öz Bu çalışmada, bir ortaokul matematik öğretmeninin 7. Sınıf birinci dereceden bir bilinmeyenli denklemler konusuna ilişkin uzmanlık alan bilgisi, derste ortaya çıkan matematiksel hatalar bağlamında incelenmiştir. Matematik öğretmeninin uzmanlık alan bilgisinin (UAB) incelenmesinde, Ball, Thames ve Phelps (2008) tarafından geliştirilen, “Öğretmek İçin Matematik Bilgisi” (ÖMB) kuramsal çerçevesindeki, öğretmenin matematik ile ilişkili görev ve sorumluluklarından yararlanılmıştır. Söz konusu görevlerin sınıf ortamında gözlemlenmesiyle öğretmenin uzmanlık alan bilgisine dair bilgiler edinilmiştir. Bu süreçte öğretmenin derslerinde yapmış olduğu matematiksel hatalar araştırmacı tarafından not ",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2973303809",
+   "doi": null,
+   "title": "The Richness of Mathematics Noticed by Teacher Candidates in a Professional Development School Model",
+   "year": 2019,
+   "cited_by": 4,
+   "authors": [
+    "Melissa A. Gallagher",
+    "Lesley King",
+    "Jennifer M. Suh",
+    "Dori L. Hargrove"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "article",
+   "abstract": "This study examined how 16 female teacher candidates in two sections of a math methods course, which implemented high leverage professional development school practices, described the aspects of richness of mathematics (i.e., linking between representations, explanations, mathematical sense-making, multiple procedures or solution methods, patterns and generalizations, and mathematical language) from the \"mathematical quality of instruction\" (MQI; Hill et al., 2008) when observing a clinical faculty, their peers, and their own instruction. After analyzing written reflections and reflections using the Edthena video tool, we found that the teacher candidates were mainly focused on mathematical language and explanations. They described patterns and generalizations and linking between representations least frequently. Furthermore, their descriptions of mathematical language and explanations centered around instructional practices they could implement in their own classrooms, critical reflections of their teaching, and noticing how the teachers fostered students' use of mathematical language and rich explanations.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2602923306",
+   "doi": "https://doi.org/10.63311/mathedu.2016.55.4.397",
+   "title": "Analysis of Mathematical Quality of Instruction between Preservice and Inservice Mathematics Teachers",
+   "year": 2016,
+   "cited_by": 4,
+   "authors": [
+    "Seong-Kyeong Kim"
+   ],
+   "venue": "The Mathematical Education",
+   "type": "article",
+   "abstract": "This study analyzed the quality of mathematics classes with observations using the instrument, MQI(Mathematical Quality of Instruction). Class recordings and interviews were conducted on 2 pre-service teachers and 4 in-service teachers. This study recorded and analyzed 3 or 4 classes for each mathematics teacher by using revised MQI. There were a total of 8 raters: 2 or 3 raters analyzed each class. MQI has four dimensions: Richness of the Mathematics, Working with Students and Mathematic, Errors and Imprecision, Student Participation in Meaning-Making and Reasoning. In the dimension of 'Richness of Mathematics', all teachers had good scores of 'explanations of teacher' but had lower scores of 'linking and connections', 'multiple procedures or solution methods' and 'developing mathematical generalizations.' In the dimension of 'Working with Students and Mathematics', two in-service teachers who have worked and having more experience had higher scores than others. In the dimension of 'Errors and Imprecision', all teachers had high scores. In the dimension of 'Student Participation in Meaning-Making and Reasoning', two pre-service teachers had contrast and also two in-service teachers who hadn't worked not long had contrast. Implications were deducted from finding to improving quality of mathematics classes.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4229821587",
+   "doi": "https://doi.org/10.3886/icpsr34345.v2",
+   "title": "Measures of Effective Teaching: 3d - Base Data: Item-Level Surveys and Assessment Teacher Files, 2009-2011",
+   "year": 2012,
+   "cited_by": 4,
+   "authors": [
+    "Bill And Melinda Gates Foundation"
+   ],
+   "venue": "ICPSR Data Holdings",
+   "type": "dataset",
+   "abstract": "The MET project is based on two premises: First, a teacher's evaluation should depend to a significant extent on his/her students' achievement gains; second, any additional components of the evaluation (e.g., classroom observations) should be valid predictors of student achievement gain. Student achievement was measured in two ways -- through existing state assessments, designed to assess student progress on the state curriculum for accountability purposes, and supplemental assessments, designed to assess higher-order conceptual understanding. The supplemental assessments used were Stanford 9 Open-Ended Reading Assessment in grades 4 through 8, Balanced Assessment in Mathematics (BAM) in grades 4 through 8, and the ACT QualityCore series for Algebra I, English 9, and Biology. Panoramic digital video of classroom sessions were taken of participating teachers and students, teachers submitted commentary on their lessons (e.g., specifying the learning objective) and then trained raters scored the lesson based on classroom observation protocols using the following five observation protocols: Classroom Assessment Scoring System (CLASS), developed by Robert Pianta, University of Virginia; Framework for Teaching (FFT), developed by Charlotte Danielson; Mathematical Quality of Instruction (MQI), developed by Heather Hill, Harvard University, and Deborah Loewenberg Ball, University of Michigan; Protocol for Language Arts Teaching Observations (PLATO), developed by Pam Grossman, Stanford University; Quality Science Teaching (QST) Instrument, developed by Raymond Pecheone, Stanford University; A subset of the videos also are being scored using an observational protocol developed by the National Board for Professional Teaching Standards (NBPTS) and using the UTeach Observational Protocol (UTOP), developed by the UTeach Preparation Program. Close to 3,000 teacher volunteers from across the following six, predominantly urban, school districts participated in the MET project: Charlotte-Mecklenburg Schools, Dallas Independent School District, Denver Public Schools, Hillsborough County Public Schools, Memphis City Schools, and the New York City Department of Education. Participants teach math and English language arts (ELA) in grades 4-8, Algebra I, grade 9 English, and high school biology. The Item-Level Survey Instruments and Assessment Files release consists of data files created from the six collection instruments described below: The Principal Survey focuses on whether",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/099a9dae48e2557d28688d5a970e595fc586942b",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.3886/icpsr34345"
+  },
+  {
+   "openalex": "https://openalex.org/W3217154576",
+   "doi": "https://doi.org/10.14687/jhs.v18i4.6136",
+   "title": "A Turkish adaptation of a framework for evaluating the mathematical quality of instruction",
+   "year": 2021,
+   "cited_by": 3,
+   "authors": [
+    "Tuğba Hangül",
+    "Mehmet Fatih Özmantar",
+    "Gülay Ağaç",
+    "İlyas Yavuz"
+   ],
+   "venue": "Journal of Human Sciences",
+   "type": "article",
+   "abstract": "A structured assessment tool on the quality of mathematics instruction is considered to be important. It is believed that such a tool could play an important role in providing feedbacks to the preservice teachers during their trainings as well as in evaluating the quality of in-service teachers’ practices. From this point of view, firstly, it has been performed a comprehensive examination of the relevant frameworks developed to evaluate the quality of mathematics instruction. As a result, it was observed that the Mathematical Quality of Instruction (MQI) framework differed from the others with respect to both functional and structural features. Within the scope of this study, the adaptation of the MQI framework to Turkish language has been realized. In this study, the characteristics, usage, components and theoretical background of the MQI framework are shared with the reader. In addition, the adapted version of MQI framework was shared and the performance indicators to help potential users were elaborated. Extended English summary is in the end of Full Text PDF (TURKISH) file. Özet Matematik öğretiminin niteliğine ilişkin yapılandırılmış bir değerlendirme aracı oldukça önemlidir. Bu türden bir araç gerek öğretmen yetiştirme sürecinde öğretmen adaylarına geri dönüt vermek gerekse halen hizmet veren matematik öğretmenlerinin uygulamalarının niteliğini değerlendirerek uygulamaların geliştirilmesine katkıda bulunabilecektir. Bu düşüncelerle öncelikle matematik öğretiminin niteliğine ilişkin değerlendirme yapmak için kullanılabilecek çerçevelere ilişkin kapsamlı bir tarama yapılmıştır. Bu tarama neticesinde kullanışlılığı ve yapısal özellikleri nedeniyle Mathematical Quality of Instruction (MQI) çerçevesinin diğerlerinden ayrıldığı görülmüştür. Bu makale çalışması kapsamında matematik öğretiminin niteliğine ilişkin işlevsel bir değerlendirme yapmak amacıyla geliştirilen MQI çerçevesinin ülkemizde kullanılabilmesi amacıyla Türkçe’ye adaptasyonu gerçekleştirilmiştir. Bu çalışmada söz konusu çerçevenin özellikleri, kullanım şekli, bileşenleri ve kuramsal arka planı okuyucuyla paylaşılmıştır. Ayrıca adaptasyonu yapılan çerçeve paylaşılmış ve potansiyel kullanıcılara yardımcı olacak performans göstergeleri detaylandırılmıştır.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/aa3884f040f5c5aaa0b8ead632ecc35756a73e39",
+   "tldr": "The adapted version of MQI framework was shared and the performance indicators to help potential users were elaborated and the characteristics, usage, components and theoretical background of the M QI framework are shared with the reader.",
+   "influential": 0,
+   "oa_pdf": "https://www.j-humansciences.com/ojs/index.php/IJHS/article/download/6136/3483"
+  },
+  {
+   "openalex": "https://openalex.org/W2616025061",
+   "doi": "https://doi.org/10.1063/1.4983887",
+   "title": "Mathematical knowledge for teaching: Making the tacit more explicit in mathematics teacher education",
+   "year": 2017,
+   "cited_by": 3,
+   "authors": [
+    "Mohd Faizal Nizam Lee Abdullah",
+    "Lena Vimalanandan"
+   ],
+   "venue": "AIP conference proceedings",
+   "type": "conference-paper",
+   "abstract": "Teaching practice during school based experiences, afford an opportunity for pre service teachers to put into practice their knowledge for teaching mathematics. Like all knowledge, Mathematical Knowledge for Teaching (MKT) is held in both tacit and explicit form, making it especially difficult to study and map during instruction. This study investigates the tacit and explicit nature of MKT held by pre service teachers in a Malaysian Teacher Education Program and how it impacts the Mathematical Quality of their instruction (MQI). This study of three mathematics pre-service teachers (PSTs), utilised videos of mathematics lessons, reflective debriefs and interviews. The findings suggest that factors such as reflecting, peer-sharing, conferencing with mentors and observing support in making tacit knowledge more explicit during planning and instruction. Implications for preparation of mathematics teachers capable of high Mathematical Quality of Instruction are also discussed.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f6d3449506160e76834d3e764626104251c3e65e",
+   "tldr": "Investigating the tacit and explicit nature of MKT held by pre service teachers in a Malaysian Teacher Education Program and how it impacts the Mathematical Quality of their instruction (MQI) suggests factors such as reflecting, peer-sharing, conferencing with mentors and observing support in making tacit knowledge more explicit during planning and instruction.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2270005778",
+   "doi": null,
+   "title": "Dimensionality of Upper Elementary Mathematics Instruction: Exploring Factors across Two Observational Instruments",
+   "year": 2015,
+   "cited_by": 2,
+   "authors": [
+    "David Blazar",
+    "David Braslow",
+    "Charalambos Y. Charalambous"
+   ],
+   "venue": "Society for Research on Educational Effectiveness",
+   "type": "report",
+   "abstract": "Over the past several years, research teams have developed observational instruments to measure the quality of teachers' instructional practices. Instruments such as Framework for Teaching (FFT) and the Classroom Assessment Scoring System (CLASS) assess general teaching practices, including student-teacher interactions, behavior management, and instructional pedagogy (Kane, Taylor, Tyler, & Wooten, 2011; Pianta, Belsky, Vandergrift, Houts, & Morrison, 2008). Other instruments such as the Protocol for Language Arts Teaching Observations (PLATO) and the Mathematical Quality of Instruction (MQI) attend to content specific practices that are more pertinent for teaching and learning in specific disciplines (Grossman et al, 2012; Hill et al, 2008). Working at the intersection of both types of practices, the authors attempt to describe instruction using both generic and content-specific measures of teaching practice. As research teams have focused on the measurement properties of individual instruments, the extent to which generic and content-specific instruments capture related constructs is unclear. This research is of value to both researchers and school leaders, who might be interested in enumerating a parsimonious list of teaching practices that brings together generic and content-specific aspects of instruction; such a list could be useful for a number of purposes, including the creation of comprehensive evaluation frameworks and studies of the relationships between different domains of teaching practice and student learning. An appendix contains tables and figures.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4242305372",
+   "doi": "https://doi.org/10.3886/icpsr34346.v4",
+   "title": "Measures of Effective Teaching: 3c - Base Data: Item-Level Observational Scores, 2009-2011",
+   "year": 2012,
+   "cited_by": 1,
+   "authors": [
+    "Bill And Melinda Gates Foundation"
+   ],
+   "venue": "ICPSR Data Holdings",
+   "type": "dataset",
+   "abstract": "The MET project is based on two premises: First, a teacher's evaluation should depend to a significant extent on his/her students' achievement gains; second, any additional components of the evaluation (e.g., classroom observations) should be valid predictors of student achievement gain. Student achievement was measured in two ways -- through existing state assessments, designed to assess student progress on the state curriculum for accountability purposes, and supplemental assessments, designed to assess higher-order conceptual understanding. Panoramic digital video of classroom sessions were taken of participating teachers and students, teachers submitted commentary on their lessons (e.g., specifying the learning objective) and then trained raters scored the lesson based on classroom observation protocols using the following five observation protocols: Classroom Assessment Scoring System (CLASS), developed by Robert Pianta, University of Virginia; Framework for Teaching (FFT), developed by Charlotte Danielson; Mathematical Quality of Instruction (MQI), developed by Heather Hill, Harvard University, and Deborah Loewenberg Ball, University of Michigan; Protocol for Language Arts Teaching Observations (PLATO), developed by Pam Grossman, Stanford University; Quality Science Teaching (QST) Instrument, developed by Raymond Pecheone, Stanford University; A subset of the videos also are being scored using an observational protocol developed by the National Board for Professional Teaching Standards (NBPTS) and using the UTeach Observational Protocol (UTOP), developed by the UTeach Preparation Program. Close to 3,000 teacher volunteers from across the following 6, predominantly urban, school districts participated in the MET project: Charlotte-Mecklenburg Schools, Dallas Independent School District, Denver Public Schools, Hillsborough County Public Schools, Memphis City Schools, and the New York City Department of Education. Participants teach math and English language arts (ELA) in grades 4-8, Algebra I, grade 9 English, and high school biology. The Item-Level Observational Scores Release This release consists of data files for the five observational protocols listed (CLASS, FFT, MQI, PLATO, and QST) and the UTOP subset. Also included are rater comment files explaining rater scores on the CLASS instrument and master coded scores for the CLASS, FFT, PLATO, MQI and QST observational measures.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4410863199",
+   "doi": "https://doi.org/10.1080/10901027.2025.2508957",
+   "title": "Count me in: An intervention model to promote positive mathematics attitudes among early childhood preservice teachers",
+   "year": 2025,
+   "cited_by": 0,
+   "authors": [
+    "Kathryn Lavin Brave",
+    "Ming C. Tomayko"
+   ],
+   "venue": "Journal of Early Childhood Teacher Education",
+   "type": "article",
+   "abstract": "Cultivating positive mathematics attitudes and identities of preservice teachers (PSTs) is crucial in developing the competencies of early childhood educators. However, there is a scarcity of literature that identifies interventions aimed at promoting positive mathematics attitudes among PSTs. For this reason, we utilized the Whole Teacher Approach for Early Mathematics Education (Chen & McCray, 2012) to create and implement a series of research-based workshops focused on fostering positive mathematics attitudes. In this article, we highlight relevant literature, linking teachers’ attitudes toward mathematics to pedagogical practices and mathematical quality of instruction. We also describe each workshop and relate the participation in the workshop series to changes in PSTs’ attitudes toward teaching and learning mathematics. Implications for early childhood teacher educators who aim to promote positive mathematics attitudes and identities among PSTs are discussed.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f0f64c71d2e5f3832860b30cb8540da801f08d53",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4413802859",
+   "doi": "https://doi.org/10.57090/sm.2025.03.27.1.23",
+   "title": "From Moves to Quality: How Teachers' C irculating Moves and Characteristics Shape Mathematics Instruction",
+   "year": 2025,
+   "cited_by": 0,
+   "authors": [
+    "The Korea Society Of Educational Studies In Mathematics",
+    "Yeon Kim"
+   ],
+   "venue": null,
+   "type": "article",
+   "abstract": "This study examines the impact of teachers' circulating moves on the quality of mathematics instruction and investigates the relationship between teachers' characteristics and the types of circulating moves. Data were collected from 32 mathematics lessons conducted by 16 teachers, coded using distinct circulating move types and the Mathematical Quality of Instruction (MQI) framework. Pearson correlation analysis explored the linear relationships between teacher characteristics—such as school level, gender, teaching experience, and mathematical knowledge for teaching (MKT) scores—and circulating move types. Multiple linear regression analysis was conducted to predict specific MQI domains based on circulating moves, with ��² statistics assessing model fit. Principal axis factor analysis identified latent factors by extracting common variance among observed variables, while multivariate analysis of variance evaluated group differences in instructional quality, accounting for circulating move diversity and interrelated dependent variables. Results reveal that inquiry-based and participatory circulating moves, such as suggesting directions for inquiry, remediating conceptually, eliciting and validating student ideas, and facilitating small-group discussions, positively influence instructional quality. In contrast, procedural moves, such as explaining procedurally, validating student ideas without eliciting their reasoning, and showing exemplary solutions, negatively affect lesson quality. Teachers with higher MKT scores demonstrated greater effectiveness in employing inquiry-based and participatory circulating moves. These findings emphasize the need to prioritize inquiry-based circulating moves in teacher education programs to enhance the quality of mathematics instruction.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2829df95429c0aa0a5c2273a869bec74af7d0176",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4417005338",
+   "doi": null,
+   "title": "An investigation of TPACK using a 3D Techno-pedagogical integration matrix in the context of mathematics teaching",
+   "year": 2025,
+   "cited_by": 0,
+   "authors": [
+    "Hatice Akkoç",
+    "Tuğba Hangül"
+   ],
+   "venue": "HAL",
+   "type": "conference-paper",
+   "abstract": "This study uses a three-dimensional Techno-Pedagogical Integration Matrix (3D-TPIM) to reconceptualize TPACK. Our case involved a senior pre-service mathematics teacher (PMT) in a teacher preparation program. The data consisted of a video recording of his lesson in a real classroom setting. The video was analyzed using the 3D-TPIM. The x-axis represents the sub-codes of the richness of the mathematics dimension of the Mathematical Quality of Instruction (MQI) framework. The y-axis represents levels of the MQI sub-codes. The z-axis represents the levels of technology integration using the SAMR (Substitution, Augmentation, Modification, and Redefinition) model. The findings indicated that the PMT used technology mainly at the augmentation and modification levels for linking representations and mathematical sense-making. We will discuss the theoretical and practical implications of our conceptualization of TPACK using the 3D-TPIM.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4386911482",
+   "doi": "https://doi.org/10.1080/03323315.2023.2258501",
+   "title": "Supporting student teachers’ enactment of relational mathematics in the classroom: an Action Research study",
+   "year": 2023,
+   "cited_by": 0,
+   "authors": [
+    "Eddie Costello",
+    "Zerrin Doğança Küçük"
+   ],
+   "venue": "Irish Educational Studies",
+   "type": "article",
+   "abstract": "The problem of enactment describes a teacher’s inability to translate effective theories of teaching into practice. This is common for student-teachers, and invariably results in instructional practices that are ineffective and inconsistent with their beliefs. The motivation for this study was based on the observation that student-teachers move away from practices linked to relational understanding of mathematics and regularly fail to enact their mathematical knowledge in the classroom, despite having proven competence in the area. Therefore, the objective was to understand the reasons for this failure and make subsequent changes in the designated module to address the problem of enactment. Action Research was chosen as the research design considering the changes into one’s practice and subsequently evaluating those changes. The current study represents Cycle 1 of a larger two-cycle Action Research study. Qualitative data were gathered from student-teachers using focus groups and classroom observations and analysed using Braun & Clarkes (2006) thematic analysis and the Mathematical Quality of Instruction framework, respectively. The findings indicated that the intervention was effective in addressing the problem of enactment, but further changes needed to be made in Cycle 2 to ensure it meets the needs of student-teachers and the pupils they teach.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/15a34e178b49cf338a9bc1ee23525defcd4ad990",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/03323315.2023.2258501?needAccess=true"
+  },
+  {
+   "openalex": "https://openalex.org/W4232840216",
+   "doi": "https://doi.org/10.4018/978-1-7998-7294-8.ch039",
+   "title": "Preservice Teachers Decomposing Ambitious Mathematics Teaching: Video Analysis and Professional Learning Communities",
+   "year": 2020,
+   "cited_by": 0,
+   "authors": [
+    "Jennifer M. Suh",
+    "Melissa A. Gallagher"
+   ],
+   "venue": "IGI Global eBooks",
+   "type": "book-chapter",
+   "abstract": "We examined preservice teachers' experiences during a clinically embedded mathematics methods course, specifically examining the impact of video-based professional learning structures using the Mathematical Quality of Instruction (MQI; Learning Mathematics for Teaching, 2014) instruments on their collaborative planning and collective observations. Preservice teachers co-taught the summer PDS Math Lab within a Professional Learning Community with structured observations with video analysis that entailed: a) Collaborative planning; b) Structured Observations targeting instructional analysis focused on ambitious teaching practices; c) Use of the MQI that focused on the richness of mathematics. The authors detail the specific affordances of the structured observation with video analysis in a math methods course in a teacher preparation program and how the clinically embedded coursework supported preservice teachers' decomposition of ambitious teaching and bridge practitioner and academic knowledge.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/cf1b17cd217b3ccea5749faa5d28304ace80d747",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2768236975",
+   "doi": "https://doi.org/10.4018/978-1-5225-3068-8.ch003",
+   "title": "Preservice Teachers Decomposing Ambitious Mathematics Teaching: Video Analysis and Professional Learning Communities",
+   "year": 2017,
+   "cited_by": 0,
+   "authors": [
+    "Jennifer M. Suh",
+    "Melissa A. Gallagher"
+   ],
+   "venue": "Advances in higher education and professional development book series",
+   "type": "book-chapter",
+   "abstract": "We examined preservice teachers' experiences during a clinically embedded mathematics methods course, specifically examining the impact of video-based professional learning structures using the Mathematical Quality of Instruction (MQI) instruments on their collaborative planning and collective observations. Preservice teachers co-taught the summer PDS Math Lab within a Professional Learning Community with structured observations with video analysis that entailed: a) Collaborative planning; b) Structured Observations targeting instructional analysis focused on ambitious teaching practices; c) Use of the MQI that focused on the richness of mathematics. The authors detail the specific affordances of the structured observation with video analysis in a math methods course in a teacher preparation program and how the clinically embedded coursework supported preservice teachers' decomposition of ambitious teaching and bridge practitioner and academic knowledge.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e8e79c555eb9a2be15f1c6015441fe974acf6031",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2594763387",
+   "doi": "https://doi.org/10.1007/978-3-319-51187-0_12",
+   "title": "The Instructional Quality of Mathematics Student Teachers in the United States and Japan: The Possible Impact of the Structure of Student Teaching",
+   "year": 2017,
+   "cited_by": 0,
+   "authors": [
+    "Douglas Lyman Corey",
+    "Keith R. Leatham",
+    "Blake E. Peterson"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/340ea1d353e4a77f9841a1ac9d9af42f38060ce7",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2766641094",
+   "doi": null,
+   "title": "Videos in teacher professional development: fostering an international community of practice",
+   "year": 2017,
+   "cited_by": 0,
+   "authors": [
+    "Greg Oates",
+    "Kim Beswick",
+    "Mary Beisiegel",
+    "Teresa M. Evans",
+    "Dwight King",
+    "Jill Fielding-Wells"
+   ],
+   "venue": "UTAS Research Repository",
+   "type": "article",
+   "abstract": "This working session seeks to address questions that emerged from the Discussion Group Videos in Teacher Professional Development at the 13th International Congress on Mathematical Education (Leong, Ho & Evans, ICME13, 24-31 July 2016, Hamburg). The ICME13 Discussion Group considered experiences from a number of international projects using videos to observe teacher practice for professional development (PD) purposes including: The use of recorded lectures for PD in undergraduate mathematics at theUniversity of Auckland, a collaborative project between researchmathematicians and mathematics educators (Barton, Oates, Paterson &Thomas, 2015), based on the theoretical Resources, Orientations and Goals(ROGs) framework developed by Schoenfeld (2010;• A cross-institutional study using videos to aid tutor reflection by King &Lonsdale in Australia (First Year in Maths project, King & Cattlin, 2017); The use of a video databank, based on the Japanese Lesson-Study approach,with pre-service teachers in Singapore (Ho, Leong & Ho, 2015); Using the Mathematical Quality of Instruction (MQI) observational tool withelementary teachers in the Pacific Northwest and New England in the USA, asa lens to discuss mathematics instruction (Hill et al., 2012); Gaps in PD provision identified by the TEMPEST project in Australia, whichexamines the extent and quality of PD opportunities for mathematics teachers(Reaburn, Kilpatrick, Fraser, Beswick, & Muir, 2016)",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2784435357",
+   "doi": "https://doi.org/10.5353/th_991043979529803414",
+   "title": "Advanced mathematics knowledge of senior secondary school teachers in China and its influence on classroom teaching",
+   "year": 2017,
+   "cited_by": 0,
+   "authors": [
+    "Haode Zuo"
+   ],
+   "venue": "The HKU Scholars Hub (University of Hong Kong)",
+   "type": "dissertation",
+   "abstract": "Results of international studies suggest East Asian students’ outstanding mathematics achievement can be partially attributed to their teachers’ high levels of competence in mathematics knowledge. Also, the image of the mathematics teacher in East Asian tradition is that of an expert scholar in mathematics. These phenomena suggest a consensus that teachers should possess sufficient advanced mathematics knowledge (AMK) to become, in the school context, a mathematician or mathematics expert. However, evidence for this is still lacking, and the relevance of AMK to the quality of classroom teaching is ambiguous. This research developed a test of teachers’ AMK on the topic complex numbers. Four teachers with different performances in the AMK test were selected from 243 in-service senior secondary school teachers in China who completed that test. A series of lessons taught by these four teachers on the same topic, complex numbers, were videotaped and analyzed using the Mathematical Quality of Instruction (MQI) video analysis protocol. In addition, the classroom teachings of the four teachers were compared in a more detailed manner, by means of case study. The results of the AMK test indicate that a large percentage of teachers failed to reach the crucial “advanced standpoint” in school mathematics, although some teachers got excellent scores. Moreover, we found that teachers’ first degree major, gender, and the level of the schools in which they taught were three influential factors in their AMK competence. The findings also suggest that although some contextual factors, such as students’ or school characteristics, might mediate the expression of AMK in teaching senior secondary school mathematics, AMK was still strongly positively related to the quality of classroom teaching. This study confirms that AMK occupies a significant place in the knowledge system of senior secondary school teachers, and is indispensable for the high-quality teaching of senior secondary school mathematics. Recommendations are offered for mathematics teacher education programs, the professional development of mathematics teachers, and teacher recruitment criteria.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4246388574",
+   "doi": "https://doi.org/10.3886/icpsr34798",
+   "title": "Measures of Effective Teaching: 4 - District-Wide Files, 2008-2010",
+   "year": 2013,
+   "cited_by": 0,
+   "authors": [
+    "Bill And Melinda Gates Foundation"
+   ],
+   "venue": "ICPSR Data Holdings",
+   "type": "dataset",
+   "abstract": "The Measures of Effective Teaching Project (MET) The MET project is based on two premises: First, to a significant extent a teacher's evaluation should depend on his/her students' achievement gains; second, any additional components of the evaluation (e.g., classroom observations) should be valid predictors of student achievement gain. Student achievement was measured in two ways -- through existing state assessments, designed to assess student progress on the state curriculum for accountability purposes, and supplemental assessments, designed to assess higher-order conceptual understanding. The supplemental assessments used were Stanford 9 Open-Ended Reading Assessment in grades 4 through 8, Balanced Assessment in Mathematics (BAM) in grades 4 through 8, and the ACT QualityCore series for Algebra I, English 9, and Biology. Panoramic digital video of classroom sessions were taken of participating teachers and students, teachers submitted commentary on their lessons (e.g., specifying the learning objective) and then trained raters scored the lesson based on classroom observation protocols using the following five observation protocols: Classroom Assessment Scoring System (CLASS), developed by Robert Pianta, University of Virginia; Framework for Teaching, developed by Charlotte Danielson; Mathematical Quality of Instruction (MQI), developed by Heather Hill, Harvard University, and Deborah Loewenberg Ball, University of Michigan; Protocol for Language Arts Teaching Observations (PLATO), developed by Pam Grossman, Stanford University; Quality Science Teaching (QST) Instrument, developed by Raymond Pecheone, Stanford University; A subset of the videos also are being scored using an observational protocol developed by the National Board for Professional Teaching Standards (NBPTS). Close to 3,000 teacher volunteers from across the following six, predominantly urban, school districts participated in the MET project: Charlotte-Mecklenburg Schools, Dallas Independent School District, Denver Public Schools, Hillsborough County Public Schools, Memphis City Schools, and the New York City Department of Education. Participants teach math and English language arts (ELA) in grades 4-8, Algebra I, grade 9 English, and high school biology. The District-Wide Files The district wide files are comprised of one data file per district for each of the 2008-2009, 2009-2010, 2010-2011, 2011-2012, 2012-2013, and 2013-2014 school years, for a total of thirty-six data files. Each file ",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4248902213",
+   "doi": "https://doi.org/10.3886/icpsr34309",
+   "title": "Measures of Effective Teaching: 3a - Base Data: Section-Level Analytical Files, 2009-2011",
+   "year": 2012,
+   "cited_by": 0,
+   "authors": [
+    "Bill And Melinda Gates Foundation"
+   ],
+   "venue": "ICPSR Data Holdings",
+   "type": "dataset",
+   "abstract": "The MET project is based on two premises: First, a teacher's evaluation should depend to a significant extent on his/her students' achievement gains; second, any additional components of the evaluation (e.g., classroom observations) should be valid predictors of student achievement gain. Student achievement was measured in two ways--through existing state assessments, designed to assess student progress on the state curriculum for accountability purposes, and supplemental assessments, designed to assess higher-order conceptual understanding. The supplemental assessments used were Stanford 9 Open-Ended Reading Assessment in grades 4 through 8, Balanced Assessment in Mathematics (BAM) in grades 4 through 8, and the ACT QualityCore series for Algebra I, English 9, and Biology. Panoramic digital video of classroom sessions were taken of participating teachers and students, teachers submitted commentary on their lessons (e.g., specifying the learning objective) and then trained raters scored the lesson based on classroom observation protocols using the following five observation protocols: Classroom Assessment Scoring System (CLASS), developed by Robert Pianta, University of Virginia; Framework for Teaching, developed by Charlotte Danielson; Mathematical Quality of Instruction (MQI), developed by Heather Hill, Harvard University, and Deborah Loewenberg Ball, University of Michigan; Protocol for Language Arts Teaching Observations (PLATO), developed by Pam Grossman, Stanford University; Quality Science Teaching (QST) Instrument, developed by Raymond Pecheone, Stanford University; A subset of the videos also are being scored using an observational protocol developed by the National Board for Professional Teaching Standards (NBPTS) Close to 3,000 teacher volunteers from across the following six, predominantly urban, school districts participated in the MET project: Charlotte-Mecklenburg Schools, Dallas Independent School District, Denver Public Schools, Hillsborough County Public Schools, Memphis City Schools, and the New York City Department of Education. Participants teach math and English language arts (ELA) in grades 4-8, Algebra I, grade 9 English, and high school biology.",
+   "groups": [
+    "top_preservice"
+   ]
+  }
+ ]
+}

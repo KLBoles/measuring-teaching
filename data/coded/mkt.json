@@ -1,0 +1,130 @@
+{
+  "id": "mkt",
+  "name": "Mathematical Knowledge for Teaching (MKT/LMT) measures",
+  "short": "MKT / LMT",
+  "kind": "measure",
+  "category": "Knowledge assessment",
+  "subject": "Mathematics",
+  "grades": "K–8 (elementary and middle school forms)",
+  "developer": "Learning Mathematics for Teaching (LMT) project, University of Michigan (Deborah Ball, Heather Hill, Stephen Schilling and colleagues)",
+  "summary": "The LMT measures are multiple-choice items that assess the mathematical knowledge teachers use in teaching, such as evaluating unusual student methods, choosing representations and explaining why procedures work. They rest on the MKT framework, which separates common content knowledge from specialized content knowledge and knowledge of content combined with students and with teaching. They were built to evaluate professional development and to study links between teacher knowledge, instruction and student learning.",
+  "dimensions": [
+    "Common content knowledge (CCK)",
+    "Specialized content knowledge (SCK)",
+    "Knowledge of content and students (KCS)",
+    "Knowledge of content and teaching (KCT)"
+  ],
+  "format": "Paper or online multiple-choice items set in classroom scenarios, grouped into forms by topic (for example number and operations) and scaled with item response theory. Used as pre/post measures in group-level studies.",
+  "practice_domains": [
+    "Explanation & representation of content",
+    "Eliciting & interpreting student thinking",
+    "Mathematical precision & richness"
+  ],
+  "tq_layer": [
+    "Knowledge for teaching"
+  ],
+  "pbte_uses": [
+    "Program improvement & research"
+  ],
+  "preservice_status": "Used or adapted with PSTs",
+  "preservice_notes": "The items were built for practicing teachers, but programs use them, and the MKT framework, with PSTs. Harvested studies track MKT growth in novice elementary teachers from preparation into early teaching (W3163641413), relate Chinese candidates' MKT to their coursework and student teaching (W2042325631), and connect PSTs' MKT with professional noticing and affect (W3124136357). Patterson and colleagues describe classroom assessments of MKT for mathematics content courses (W2999451803), and Ghousseini shows how rehearsals create opportunities to use MKT (W2616741000).",
+  "evidence_notes": "Teachers' MKT scores predicted first- and third-graders' achievement gains after controls (W2122081458) and were strongly associated with mathematical quality of instruction, though other factors mediated the link (W2115565953). A national sample found SCK items hardest and few strong links between MKT and teacher background (W133683625); middle school results showed more knowledgeable teachers were unequally distributed toward affluent students (W2116708032). The measures detected PD-related gains in some studies (W2055150088, W144352834) but only limited effects in a randomized PD trial (W2575600720). Adapting items for another country required careful attention to culture and language (W2059250413).",
+  "access": "Free with registration/training",
+  "access_note": "Items have been available from the LMT project to approved users after training; current terms should be confirmed.",
+  "considerations": [
+    "Scores are designed for group comparisons and program evaluation, not individual grades or gatekeeping.",
+    "Match the form to the content of your course (for example number and operations versus geometry).",
+    "Items were normed on practicing teachers; check reliability with your PST population.",
+    "Use pre/post forms to see whether content or methods courses move specialized knowledge.",
+    "Consider pairing with a practice measure, since knowledge and instruction are linked but not interchangeable."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W2152881131",
+      "why": "Original development of the LMT/MKT measures (Hill, Schilling & Ball)"
+    },
+    {
+      "openalex": "https://openalex.org/W2115258890",
+      "why": "Theory of content knowledge for teaching and the MKT subdomains"
+    },
+    {
+      "openalex": "https://openalex.org/W2055150088",
+      "why": "Early use of LMT measures to evaluate California PD institutes"
+    },
+    {
+      "openalex": "https://openalex.org/W2122081458",
+      "why": "MKT predicts student achievement gains"
+    },
+    {
+      "openalex": "https://openalex.org/W2115565953",
+      "why": "MKT and mathematical quality of instruction"
+    },
+    {
+      "openalex": "https://openalex.org/W133683625",
+      "why": "National sample: nature and predictors of elementary teachers' MKT"
+    },
+    {
+      "openalex": "https://openalex.org/W2116708032",
+      "why": "Middle school teachers' MKT and its distribution"
+    },
+    {
+      "openalex": "https://openalex.org/W2059250413",
+      "why": "Adapting the U.S. measures for use in Ireland (no abstract harvested)"
+    },
+    {
+      "openalex": "https://openalex.org/W144352834",
+      "why": "LMT items used to measure effects of the DMI professional development program"
+    },
+    {
+      "openalex": "https://openalex.org/W2792647118",
+      "why": "Examines the dimensionality of the MKT construct"
+    }
+  ],
+  "pst_papers": [
+    {
+      "openalex": "https://openalex.org/W2132870490",
+      "why": "Reliability of the CKT-M (LMT) instrument with pre-service teachers"
+    },
+    {
+      "openalex": "https://openalex.org/W3163641413",
+      "why": "Trajectories of novice elementary teachers' MKT and efficacy from preparation into teaching"
+    },
+    {
+      "openalex": "https://openalex.org/W2042325631",
+      "why": "Chinese elementary candidates' MKT related to courses and student teaching"
+    },
+    {
+      "openalex": "https://openalex.org/W3124136357",
+      "why": "PSTs' MKT related to professional noticing and affect (no abstract harvested)"
+    },
+    {
+      "openalex": "https://openalex.org/W2999451803",
+      "why": "Strategies for assessing MKT in content courses for prospective teachers"
+    },
+    {
+      "openalex": "https://openalex.org/W2167449351",
+      "why": "PSTs' specialized knowledge in unpacking learning goals"
+    },
+    {
+      "openalex": "https://openalex.org/W2616741000",
+      "why": "Rehearsals in elementary methods courses as opportunities to learn MKT"
+    },
+    {
+      "openalex": "https://openalex.org/W1970711379",
+      "why": "Belgian PSTs' fraction knowledge tested within an MKT lens"
+    }
+  ],
+  "related": [
+    "ckt",
+    "cva",
+    "mqi",
+    "noticing",
+    "tedsinstruct"
+  ],
+  "verify": [
+    "Current access route and training requirement for LMT items",
+    "Grade bands and topics of available forms (some high school items may exist)",
+    "Whether W2042325631 used LMT items or a separate MKT survey",
+    "The LMT development paper (Hill, Schilling & Ball 2004) and Gleason's PST reliability study were harvested under ckt, not mkt, so they cannot be cited here"
+  ]
+}

@@ -1,0 +1,947 @@
+{
+ "id": "rehearsal",
+ "name": "Rehearsals and approximations of practice",
+ "query": "\"approximations of practice\" OR (rehearsal AND \"ambitious teaching\") OR \"teacher rehearsals\" OR \"instructional activities\" AND rehearsal",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 174,
+  "preservice": 118,
+  "preservice_math": 64
+ },
+ "by_year": {
+  "2026": 24,
+  "2025": 18,
+  "2021": 15,
+  "2024": 15,
+  "2022": 13,
+  "2019": 12,
+  "2020": 12,
+  "2023": 10,
+  "2018": 8,
+  "2014": 7,
+  "2009": 5,
+  "2011": 5,
+  "2017": 4,
+  "2012": 3,
+  "2013": 3,
+  "2015": 3,
+  "2016": 3,
+  "2000": 2,
+  "2001": 2,
+  "2008": 2,
+  "2010": 2,
+  "1990": 1,
+  "1992": 1,
+  "1996": 1,
+  "1998": 1,
+  "2002": 1,
+  "2003": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W2160053845",
+   "doi": "https://doi.org/10.1177/016146810911100905",
+   "title": "Teaching Practice: A Cross-Professional Perspective",
+   "year": 2009,
+   "cited_by": 2108,
+   "authors": [
+    "Pam Grossman",
+    "Christa Compton",
+    "Danielle Igra",
+    "Matthew Ronfeldt",
+    "Emily Shahan",
+    "Peter Williamson"
+   ],
+   "venue": "Teachers College Record: The Voice of Scholarship in Education",
+   "type": "article",
+   "abstract": "Background/Context This study investigates how people are prepared for professional practice in the clergy, teaching, and clinical psychology. The work is located within research on professional education, and research on the teaching and learning of practice. Purpose/Objective/Research Question/Focus of Study The purpose of the study is to develop a framework to describe and analyze the teaching of practice in professional education programs, specifically preparation for relational practices. Setting The research took place in eight professional education programs located in seminaries, schools of professional psychology, and universities across the country. Population/Participants/Subjects Our research participants include faculty members, students, and administrators at each of these eight programs. Research Design This research is a comparative case study of professional education across three different professions—the clergy, clinical psychology, and teaching. Our data include qualitative case studies of eight preparation programs: two teacher education programs, three seminaries, and three clinical psychology programs. Data Collection and Analysis For each institution, we conducted site visits that included interviews with administrators, faculty, and staff; observations of multiple classes and field-work; and focus groups with students who were either at the midpoint or at the end of their programs. Conclusions/Recommendations We have identified three key concepts for understanding the pedagogies of practice in professional education: representations, decomposition, and approximations of practice. Representations of practice comprise the different ways that practice is represented in professional education and what these various representations make visible to novices. Decomposition of practice involves breaking down practice into its constituent parts for the purposes of teaching and learning. Approximations of practice refer to opportunities to engage in practices that are more or less proximal to the practices of a profession. In this article, we define and provide examples of the representation, decomposition, and approximation of practice from our study of professional education in the clergy, clinical psychology, and teaching. We conclude that, in the program we studied, prospective teachers have fewer opportunities to engage in approximations that focus on contingent, interactive practice than do novices in the other two professions we studie",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6018abe8f22ac30ec7937edf6dea8989f3e9b105",
+   "tldr": null,
+   "influential": 186,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2102143840",
+   "doi": "https://doi.org/10.1177/0022487112473837",
+   "title": "Keeping It Complex: Using Rehearsals to Support Novice Teacher Learning of Ambitious Teaching",
+   "year": 2013,
+   "cited_by": 961,
+   "authors": [
+    "Magdalene Lampert",
+    "Megan Loef Franke",
+    "Elham Kazemi",
+    "Hala N. Ghousseini",
+    "Angela Chan Turrou",
+    "Heather L. Beasley",
+    "Adrian Cunard",
+    "Kathleen Crowe"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "We analyze a particular pedagogy for learning to interact productively with students and subject matter, which we call “rehearsal.” Our goal is to specify a way in which teacher educators (TEs) and novice teachers (NTs) can interact around teaching that is both embedded in practice and amenable to analysis. We address two main research questions: (a) What do TEs and NTs do together during the kind of rehearsals we have developed to prepare novices for the complex, interactive work of teaching? and (b) Where, in what they do, are there opportunities for NTs to learn to enact the principles, practices, and knowledge entailed in ambitious teaching? We detail what happens in rehearsals using quantitative and qualitative methods. We begin with the results of our quantitative analyses to characterize how typical rehearsals were structured and what was worked on. We then show how NTs and TEs worked together to enable novices to study principled practice through qualitative analyses of a particularly salient aspect of ambitious teaching, namely, eliciting and responding to students’ performance.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/becf8eaaf9e69224fc87f068d191de156691aaa0",
+   "tldr": null,
+   "influential": 49,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4296982224",
+   "doi": "https://doi.org/10.1016/j.compedu.2022.104646",
+   "title": "Developing an AI-based chatbot for practicing responsive teaching in mathematics",
+   "year": 2022,
+   "cited_by": 336,
+   "authors": [
+    "Dabae Lee",
+    "Sheunghyun Yeo"
+   ],
+   "venue": "Computers & Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a13e6cfda59bffc181bcb94aa66bad77c7893c4d",
+   "tldr": null,
+   "influential": 10,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W305071837",
+   "doi": null,
+   "title": "Developing Pedagogies in Teacher Education to Support Novice Teachers' Ability to Enact Ambitious Instruction",
+   "year": 2009,
+   "cited_by": 295,
+   "authors": [
+    "Elham Kazemi",
+    "Megan Loef Franke",
+    "Magdalene Lampert"
+   ],
+   "venue": null,
+   "type": "article",
+   "abstract": "What might it take to support novice teachers to develop the commitment and the capacity to enact ambitious mathematics instruction? In this paper, we describe our experimentation with pedagogies in teacher education to develop novice teachers ’ competence in eliciting, responding to, and advancing students ’ mathematical thinking. Our efforts centre on the use instructional activities as a tool in supporting the learning and doing of features of ambitious instruction. We explain our use of guided public rehearsal as a pedagogical practice for helping novices practice the interactive contingent nature of classroom teaching in a way that supports their direct interaction with children. This paper describes the aims of a collaborative effort1 to support novices2 to teach mathematics. We will discuss our efforts to re-imagine and develop our practice for supporting mathematics instruction. To accomplish this, we will describe what we mean by preparing novice teachers for ambitious practice, explain why we have chosen to use instructional activities as the unit of practice to engage novice teachers, and describe our use of public guided rehearsals in teacher education courses. We end this paper with challenges we have faced thus far in developing our pedagogies.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2065701108",
+   "doi": "https://doi.org/10.1007/s10857-013-9240-9",
+   "title": "Prospective elementary school teachers’ professional noticing of children’s early numeracy",
+   "year": 2013,
+   "cited_by": 260,
+   "authors": [
+    "Edna O. Schack",
+    "Molly H. Fisher",
+    "Jonathan Norris Thomas",
+    "Sara Eisenhardt",
+    "Janet Lynne Tassell",
+    "Margaret Yoder"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/fa6151a44d1fc0aeb436be557e5651e9fcaf57ac",
+   "tldr": null,
+   "influential": 16,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W290784876",
+   "doi": "https://doi.org/10.1177/016146811111301207",
+   "title": "Preparing Teachers to Lead Mathematics Discussions",
+   "year": 2011,
+   "cited_by": 190,
+   "authors": [
+    "Timothy A. Boerst",
+    "Laurie Sleep",
+    "Deborah Loewenberg Ball",
+    "Hyman Bass"
+   ],
+   "venue": "Teachers College Record: The Voice of Scholarship in Education",
+   "type": "article",
+   "abstract": "Background/Context Discussion is central to mathematics teaching and learning, as well as to mathematics as an academic discipline. Studies have shown that facilitating discussions is complex work that is not easily done or learned. To make such complex aspects of the work of teaching learnable by beginners, recent research has focused on approaches to teacher education that decompose practice into smaller tasks or routines that can be articulated, unpacked, studied, and rehearsed. Purpose/Objective/Research Question/Focus of Study Drawing on the elements of Grossman et al.'s (2009) framework for pedagogies of practice in professional education, this article describes an approach to analyzing teaching practice that supports the design of teacher education in which novices to learn how to engage in high-leverage teaching practices and simultaneously develop a sense of why the work is done. Setting The context for the study is a mathematics methods course for prospective elementary teachers. Research Design The study involved qualitative analysis of both the design of the course and its implementation. Conclusions/Recommendations Results from this study suggest that: (1) Decomposing teaching into nested practices of varying grain sizes that maintain the connection between techniques and domains can support beginning teachers in attending simultaneously to the how and the why of practice, as well as provide a map of teaching that teacher educators can use to support the learning of teaching. (2) Nesting early approximations of practice inside subsequent ones is a way to support beginning teachers in building toward recom-posed teaching practice. As practices are nested, teacher educators can increase the complexity of the approximations by adjusting the content and authenticity of the context of practice as well as by decreasing the amount scaffolding provided. (3) Assessment is vital to pedagogies of practice. Decompositions, approximations, and representations of practice need to be developed in ways that support assessment for the array of teacher education purposes. (4) Because subject matter is at the heart of teaching, it is crucial to attend to the ways in which the content interacts with pedagogies of practice.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/97273be7d599f8093b6fd452c0615b3cdc99b0a0",
+   "tldr": null,
+   "influential": 20,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2936654151",
+   "doi": "https://doi.org/10.1177/0022487119841884",
+   "title": "Practicing Responsiveness: Using Approximations of Teaching to Develop Teachers’ Responsiveness to Students’ Ideas",
+   "year": 2019,
+   "cited_by": 188,
+   "authors": [
+    "Sarah Schneider Kavanagh",
+    "Mike Metz",
+    "Mary E Hauser",
+    "Brad Fogo",
+    "Megan Westwood Taylor",
+    "Janet Carlson"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "As practice-based teacher education (PBTE) has become more prevalent, debates about its contribution have emerged. Critics of PBTE question whether emphasizing practice will support a technocratic approach to teacher education rather than promoting instruction that is responsive to students’ ideas. This qualitative case study was motivated by an interest in understanding whether and in what ways practice-based approaches to teacher learning can support teachers in practicing responsiveness as opposed to practicing decontextualized moves. To this end, we investigated how early-career teachers in a practice-based professional development program were supported to approximate teaching practices. We focused on the extent to which approximations of practice supported teachers to hone their skill at being responsive to students’ ideas. Findings revealed characteristics of approximations of practice that support teachers in developing their capacity to enact responsive instruction. These findings have implications for program design, teacher educator pedagogy, and future research.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6e80e9285a7d4e3f9c990dc3c393ec62eca5db7b",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2057024859",
+   "doi": "https://doi.org/10.2307/3345442",
+   "title": "Time Use in Instrumental Rehearsals: A Comparison of Experienced, Novice, and Student Teachers",
+   "year": 1996,
+   "cited_by": 188,
+   "authors": [
+    "Thomas W. Goolsby"
+   ],
+   "venue": "Journal of Research in Music Education",
+   "type": "article",
+   "abstract": "Sixty instrumental music rehearsals were videotaped to measure the use of rehearsal time by three groups of teachers. Rehearsals were equally divided among those conducted by experienced teachers, novice teachers, and student teachers at the middle and high school levels. Dependent variables included preparation time, initial teacher talk, time in warm-up, time during each musical selection, breaks, final teacher talk, and dismissal. Variables were measured in real time and converted to percentages of class period. The primary variables for teaching activities were time spent in verbal instruction, nonverbal modeling, verbal discipline (disapproval-social), and performance. Findings include: student teachers talked most and allowed students to play least; experienced teachers provided the most break time, divided rehearsal time more equally between a warm-up and two musical selections, spent more than half the period on performance, used the most nonverbal modeling got the ensembles on-task the quickest, and talked the I least during rehearsals.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/19e2827909d4325ab565f87d50fc838b102c4d2a",
+   "tldr": null,
+   "influential": 30,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2026450370",
+   "doi": "https://doi.org/10.2307/3345394",
+   "title": "Observation and Analysis of Suzuki String Teaching",
+   "year": 2000,
+   "cited_by": 176,
+   "authors": [
+    "Elaine J. Colprit"
+   ],
+   "venue": "Journal of Research in Music Education",
+   "type": "article",
+   "abstract": "This study is an examination of teacher and student behavior in 48 violin and cello lessons taught by 12 expert Suzuki string teachers. One representative excerpt of work on a repertoire piece that had been introduced in a preceding lesson was extracted from each lesson videotape and analyzed in detail. Each excerpt was divided into segments (labeled “rehearsal frames”) that encompassed the instructional activities devoted to proximal performance goals (labeled “targets”) identified by the teacher. Targets were recorded for each rehearsal frame and categorized according to the teacher's description of the target and according to the aspect of performance to which the target pertained. Instructional activities within 338 rehearsal frames were examined in terms of the rates, durations, and proportions of time devoted to aspects of teacher and student behavior. Across all rehearsal frames ( N = 338), approximately 45% of the total time was devoted to teacher verbalizations, 20% to teacher modeling, and 41% to student performance. Episodes of teacher and student activity were frequent and brief, indicating a rapid pace of instruction. Lessons were characterized by high rates of approvals and a clear focus on one aspect of performance at a time.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d9c1c1e3a544d6a3306a7e66a79b214c0230b0a8",
+   "tldr": null,
+   "influential": 25,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2232052440",
+   "doi": null,
+   "title": "Measures of Instructional Effectiveness in Music Research",
+   "year": 2000,
+   "cited_by": 140,
+   "authors": [
+    "Robert A. Duke"
+   ],
+   "venue": "Bulletin of the Council for Research in Music Education",
+   "type": "article",
+   "abstract": "For this investigation, I reviewed 25 years of published experimental and descriptive research (1 972-1 997) involving the evaluation of music teaching in group and individual lesson settings. The Journal of Research in Music Education, the Bulletin of the Council for Research in Music Education, and the Journal of Music Therapy were the primary sources for the review, but I also included additional published articles that had been cited in the reference lists of the articles identified in these three primary journals. A total of 86 articles satisfying the criteria for inclusion were categorized according to methodology and purpose and were examined to determine both the dependent measure(s) and the unit(s) of analysis used in the evaluations of teaching. Measurements of teaching effectiveness in the research reviewed varied in specificity from frequency counts of verbal feedback to global evaluations of overall effectiveness. Although a number of studies included assessments of student attentiveness as a dependent measure, only 13 of the 86 investigations measured student achievement. In those instances in which aspects of teacher behavior were measured in relation to accomplishment of the learner, the strength of association between the behavior of the teacher and student achievement was found to be either very weak or statistically nonsignificant. All of the investigations reviewed used either the teacher or therapist, the instructional session (e.g., rehearsal, class), or a specified period of instructional activity as units of analysis. The underrepresentation of student achievement as a component dependent measure in research on music teaching and the averaging of teacher assessment data across rehearsals, classes, or lessons suggests a need to expand the research base to include the systematic measurement of teaching effectiveness in relation to the accomplishment of instructional goals.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2079403177",
+   "doi": "https://doi.org/10.1007/s10857-014-9296-1",
+   "title": "Pedagogies of practice and opportunities to learn about classroom mathematics discussions",
+   "year": 2014,
+   "cited_by": 129,
+   "authors": [
+    "Hala N. Ghousseini",
+    "Patricio Herbst"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8379b17f99e8483fe1763039974915b44d71188e",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W108506771",
+   "doi": "https://doi.org/10.1080/02796015.2008.12087878",
+   "title": "Theoretical and Applied Implications of Precisely Measuring Learning Rates",
+   "year": 2008,
+   "cited_by": 100,
+   "authors": [
+    "Christopher H. Skinner"
+   ],
+   "venue": "School Psychology Review",
+   "type": "editorial",
+   "abstract": "Nist and Joseph (2008) have confirmed earlier research showing that adding and interspersing a large number of time-consuming learning trials targeting known items (e.g., incremental rehearsal [IR] or intersperal) retards student learning rates (Cates et al., 2003 Joseph & Nist, 2006; Schmidgall & Joseph, 2007). In addition, their current study has confirmed earlier research that adding and interspersing known items can improve the quality of learning trials, or the amount learned per unknown-word trials (Burns, Dean, & Foley, 2004; MacQuarrie-Klender, Tucker, Burns, & Hartman, 2002). Learning Levels Versus Learning Rates Learning is often described as a relatively permanent change in behavior or behavioral potential brought about by experience, with some experiences (e.g., an accident causing severe brain damage) being excluded. Across many applied and theoretical experiments, the experience is the instructional activity (e.g., intervention, remedial procedure). In the Nist and Joseph study, the learning experience was held constant across all conditions is the flashcard drill procedure. Across all conditions, each session included six trials, across six unknown words, repeated nine times per session. However, these flashcard trials were not the independent variable or the experience under investigation. Rather, the independent variable was the presence of additional flashcard trials targeting known words. These known-word trials were placed around the unknown-word trials using either IR (nine known-word trials placed among six unknown-word trials using a folding-in strategy) or interspersal (three known-word trials evenly distributed among six unknown-word trials). In the control condition, no known-word trials were added. In many intervention studies, the behavior change (learning) often serves as the primary dependent variable. Nist and Joseph used unknown words read accurately in isolation (acquisition and maintenance) and in sentences (generalization) as their dependent variables and repeated assessments were used to assess behavior change (learning) as intervention procedures were applied over time and across sets of unknown words. Their study has strong applied value because they compared three strategies and assessed changes in learning levels by including acquisition, maintenance, and generalization measures. Changes in levels of behavior (e.g., number correct, number maintained, number of words read correctly in sentences) do not take into consi",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a00e8579dfb504fa2576c50e18168f30dc0f1741",
+   "tldr": null,
+   "influential": 19,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3133499335",
+   "doi": "https://doi.org/10.1080/15391523.2020.1809033",
+   "title": "Approximations of practice as a framework for understanding authenticity in simulations of teaching",
+   "year": 2021,
+   "cited_by": 82,
+   "authors": [
+    "Heather Howell",
+    "Jamie N. Mikeska"
+   ],
+   "venue": "Journal of Research on Technology in Education",
+   "type": "article",
+   "abstract": "Human-in-the-loop simulation is a valuable tool that can support novice teachers in learning how to lead classroom discussions. We ground our use of simulation in a theory of practice-based teacher education, examining how authenticity is theorized around approximations of practice. We then illustrate the use an approximation of practice approach, discussing guiding principles of project work in which novice teachers learn to facilitate small-group discussions with digitally simulated fifth-grade students. Several provocative vignettes illustrate the complexity of authenticity, suggesting additional theorization to help us authenticity as more a malleable attribute than as simulation’s end goal. One implication is that more study is needed, in the context of using virtual environments and humans in teacher education, addressing authenticity, participant perception of authenticity, and their interaction.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9de892b5ee9baf0f948d005d6c1c36ce28a09e27",
+   "tldr": "The use of simulation is ground in a theory of practice-based teacher education, examining how authenticity is theorized around approximations of practice, and discussing guiding principles of project work in which novice teachers learn to facilitate small-group discussions with digitally simulated fifth-grade students.",
+   "influential": 5,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4297998694",
+   "doi": "https://doi.org/10.1016/j.learninstruc.2022.101689",
+   "title": "Pre-service teachers’ learning of diagnostic skills in a video-based simulation: Effects of conceptual vs. interconnecting prompts on judgment accuracy and the diagnostic process",
+   "year": 2022,
+   "cited_by": 71,
+   "authors": [
+    "Daniel Sommerhoff",
+    "Elias Codreanu",
+    "Michael Nickl",
+    "Stefan Ufer",
+    "Tina Seidel"
+   ],
+   "venue": "Learning and Instruction",
+   "type": "article",
+   "abstract": "Video-based simulations are considered authentic approximations of practice that can support pre-service teachers' acquisition of diagnostic skills. Still, there is insufficient knowledge on the (differential) effectiveness of different types of prompts on learning in such environments. The presented study experimentally compared the effects of two types of prompts on participants’ judgment accuracy and diagnostic processes in a video-based simulation for diagnostic skills in the context of secondary mathematical argumentation skills. The prompts focused learners either on one indicator of argumentation skills (conceptual prompts) or two indicators and their relation (interconnecting prompts). Results indicate that the prompts effectively supported learning in short interventions. While conceptual prompts led to generally higher learning, interconnecting prompts showed a differential effectiveness based on prior knowledge. Besides highlighting a prototypical video-based simulation for diagnostic skills and prompts to support these, results give indications for teaching diagnostic skills and the adaptive use of prompts for simulation-based learning.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/30675a353d727d1e76684a959eb14ea889ba7085",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.1016/j.learninstruc.2022.101689"
+  },
+  {
+   "openalex": "https://openalex.org/W2605629454",
+   "doi": "https://doi.org/10.1007/s10857-017-9367-1",
+   "title": "Preservice teachers’ articulated noticing through pedagogies of practice",
+   "year": 2017,
+   "cited_by": 66,
+   "authors": [
+    "Anne T. Estapa",
+    "Julie M. Amador",
+    "Karl Wesley Kosko",
+    "Tracy L. Weston",
+    "Zandra de Araujo",
+    "Rachael Aming-Attai"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bf97fb164770dfbd1c7fc7aa62cc485dcd903b73",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2159765028",
+   "doi": "https://doi.org/10.2307/3345770",
+   "title": "A Scale Assessing Music Student Teachers' Rehearsal Effectiveness",
+   "year": 1992,
+   "cited_by": 62,
+   "authors": [
+    "Martin J. Bergee"
+   ],
+   "venue": "Journal of Research in Music Education",
+   "type": "article",
+   "abstract": "In this study, I sought to construct a scale assessing music student teachers' rehearsal effectiveness. A total of 251 qualified respondents indicated the extent to which each of 54 scale items represented an essential aspect of music student teachers' rehearsal effectiveness. Data were factor-analyzed, three interpretable factors were extracted and obliquely rotated, and, based on their pattern of loadings, 10 items were chosen for each factor subscale. The three factors were Conducting Technique, Teacher-Student Rapport, and Instructional Skills. To examine interjudge reliability, I asked a panel of experienced music educators to use the 30-item Student Teachers' Rehearsal Effectiveness Rating Scale to rate eight student teachers' videotaped rehearsals of secondary choral or instrumental ensembles. To determine criterion-related validity, I compared the adjudication panel's ratings with the student teachers' final performance-based teaching evaluations.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f83a9ca330e7b09799d2cefce71460f455c9ec24",
+   "tldr": null,
+   "influential": 10,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4390347860",
+   "doi": "https://doi.org/10.3390/educsci14010035",
+   "title": "Developing Micro-Teaching with a Focus on Core Practices: The Use of Approximations of Practice",
+   "year": 2023,
+   "cited_by": 60,
+   "authors": [
+    "Joanne O’Flaherty",
+    "Rachel Lenihan",
+    "Ann-Marie Young",
+    "Orla McCormack"
+   ],
+   "venue": "Education Sciences",
+   "type": "article",
+   "abstract": "Micro-teaching as a pedagogical approach is practiced in many higher education programmes focused on building knowledge, understanding, skills and attitudes that can be applied in a professional setting. The previous literature attests to the usefulness of micro-teaching experiences in supporting the development of the beginning professional. This paper describes the design and implementation of a micro-teaching programme in one teacher preparation programme with a dual focus on core practices and Approximation of Practice (AoP). AoPs, in this instance, are defined as opportunities to engage in core practices that are proximal to the practices of a particular profession. The paper begins by exploring practice-based education, focusing on core practices and approximations of practice. Micro-teaching as a pedagogical approach is briefly introduced before describing the design and implementation of a specific enactment of pedagogy, a micro-teaching programme using core practices and AoPs. Opportunities and challenges of designing and implementing the micro-teaching programme are discussed and problematised. Finally, some practice considerations are offered to the broader higher education audience regarding the use of AoPs in higher education in the preparation of beginning professionals.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5f385de36c4250e226e581bafcd60ff79d00f087",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.mdpi.com/2227-7102/14/1/35/pdf?version=1703754928"
+  },
+  {
+   "openalex": "https://openalex.org/W1463505874",
+   "doi": "https://doi.org/10.1007/s10643-015-0733-2",
+   "title": "Making it Real: A Practice-Based Early Childhood Teacher Education Program",
+   "year": 2015,
+   "cited_by": 60,
+   "authors": [
+    "Sue Vartuli",
+    "Karrie A. Snider",
+    "Maggie Holley"
+   ],
+   "venue": "Early Childhood Education Journal",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/60ee2256f539f3d97171dc6d58c0af13780adc54",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3046136269",
+   "doi": "https://doi.org/10.1007/s10857-020-09474-0",
+   "title": "Teacher time outs in rehearsals: in-service teachers learning ambitious mathematics teaching practices",
+   "year": 2020,
+   "cited_by": 57,
+   "authors": [
+    "Kjersti Wæge",
+    "Janne Fauskanger"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "The article focuses on rehearsals as part of a practice-based approach to professional development. Fourteen Norwegian elementary in-service teachers (ISTs) collaborate in learning cycles of enactment and investigation, where the overarching aim is to learn to enact the practices that constitute ambitious mathematics teaching. Rehearsals are an important part of these cycles. We examine the patterns of use of teacher time outs (TTOs) in rehearsals and how TTOs enable the ISTs to learn core practices of ambitious teaching. The findings reveal that approximately 60% of the time in rehearsals is spent on ISTs’ teaching and 40% on TTOs. The TTOs enable the ISTs to learn together the practices of using representations, aiming towards goals, launching problems, organising the board and facilitating student talk. The findings reveal that the participants were able to work simultaneously on multiple practices, and a recurrent theme in the TTOs is representing students’ ideas as accurately as possible whilst simultaneously considering the mathematical correctness of the representations.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f7a73c2a53cc731d18aad31345f6536ceeb6c517",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10857-020-09474-0.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2313200263",
+   "doi": "https://doi.org/10.1080/1359866x.2016.1169503",
+   "title": "The use of questions within in-the-moment coaching in initial mathematics teacher education: enhancing participation, reflection, and co-construction in rehearsals of practice",
+   "year": 2016,
+   "cited_by": 55,
+   "authors": [
+    "Robin Margaret Averill",
+    "Michael Drake",
+    "Dayle Anderson",
+    "Glenda J. Anthony"
+   ],
+   "venue": "Asia-Pacific Journal of Teacher Education",
+   "type": "article",
+   "abstract": "Managing mathematical discussion is known to be challenging for novice teachers. Coaching within student teacher rehearsals of teaching has been shown to develop mathematics teaching practice, but can be time consuming. To examine how coaching using questions could assist novice teachers to promote mathematical thinking and discussions within time-constrained programmes, videos of rehearsals, reflective debriefs, and student teacher surveys were collected across a range of courses over 4 years. Findings included that student teacher roles in rehearsals were enhanced through coaching with questions and co-construction was enabled. Coaching questions exposed effective practice, particularly in relation to orchestrating mathematical discussion, enabling student teachers to reflect, discuss, make decisions, and immediately trial teaching strategies. Questions appeared to lengthen rehearsals but improved their effectiveness through enhancing participation and enabling co-construction of meaning. Findings indicate that questions used in coaching of rehearsals inform and empower novice teachers, essential factors within initial teacher education for equitable and ambitious mathematics teaching.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3bae0a3c615ab671e333d7ea37365c0de8d2bdda",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4307449505",
+   "doi": "https://doi.org/10.1016/j.stueduc.2022.101213",
+   "title": "Simulation-based learning in higher education and professional training: Approximations of practice through representational scaffolding",
+   "year": 2022,
+   "cited_by": 52,
+   "authors": [
+    "Elisabeth Bauer",
+    "Nicole Heitzmann",
+    "Frank Fischer"
+   ],
+   "venue": "Studies In Educational Evaluation",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/028c69d0d80f8f7016884da3a91f886c6b72f556",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://psyarxiv.com/7nvp4/download"
+  },
+  {
+   "openalex": "https://openalex.org/W2998288646",
+   "doi": "https://doi.org/10.1016/j.tate.2019.103011",
+   "title": "Developing assessment literacy through approximations of practice: Exploring secondary mathematics pre-service teachers developing criteria for a rich quadratics task",
+   "year": 2019,
+   "cited_by": 47,
+   "authors": [
+    "Michal Ayalon",
+    "Karina Joyce Wilkie"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a705a203007d07c6eda5c96ec5a552c1a9e39b7e",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2109578865",
+   "doi": "https://doi.org/10.1026/0049-8637/a000125",
+   "title": "How Preservice Teachers Perform in Teaching Events Regarding Generic Teaching and Learning Components",
+   "year": 2015,
+   "cited_by": 41,
+   "authors": [
+    "Tina Seidel",
+    "Kathleen Stürmer",
+    "Stefanie Schäfer",
+    "Gloria Jahn"
+   ],
+   "venue": "Zeitschrift für Entwicklungspsychologie und Pädagogische Psychologie",
+   "type": "article",
+   "abstract": "This study focuses on the assessment of educational-psychological teacher competencies regarding generic teaching and learning (TL) components in initial university-based teacher education. Based on the approximations-of-practice (AoP) framework, simulated teaching events (M-Teach) with different formats (tutoring, small group) were developed. In a validation study, it was asked to what extent preservice teachers show teaching skills discriminating students in their teaching quality. Furthermore, the relationship between performances in different M-Teach formats was investigated and compared with teaching in real classrooms. Finally, how preservice teachers experience teaching in M-Teach events and how their subjective experience is related to their performance was analyzed. As a sample, a full cohort of preservice teachers in the fifth semester of a Bachelor teacher education program in Germany (N = 89) participated. All participants taught two M-Teach formats of tutoring and small group teaching based on a standardized instruction and research design procedure. Video analysis of M-Teach event performance revealed that preservice teachers show relevant teaching skills with variations in teaching quality. The performance scores show a quite high stability between different formats (tutoring, small group) and are systematically related to performance in classroom teaching. Participants judge self-efficacy as high and the challenge of implementation as medium to low. The findings indicate that M-Teach events show a high fidelity for formative assessment purposes and can be used in further studies as measures for assessing the acquisition of relevant teaching skills in the area of educational-psychological competencies.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ea9017ce4204f71f2127b33e77e795207bb9cec2",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1562630405",
+   "doi": "https://doi.org/10.1177/016146811111300104",
+   "title": "Reflective Practice in an Online Literacy Course: Lessons Learned from Attempts to Fuse Reading and Science Instruction",
+   "year": 2011,
+   "cited_by": 39,
+   "authors": [
+    "Donna E. Alvermann",
+    "Achariya T. Rezak",
+    "Christine A. Mallozzi",
+    "Michael D. Boatright",
+    "David F. Jackson"
+   ],
+   "venue": "Teachers College Record: The Voice of Scholarship in Education",
+   "type": "article",
+   "abstract": "Background/Context One of several challenges to fusing reading and science instruction through the use of reflective practice arises from recent claims that it is questionable whether anyone can “make” preservice teachers into reflective practitioners. This challenge has implications for researchers and teacher educators in general, especially if one assumes that novices are without sufficient resources for reflecting on their own experiences and interactions. Two frequently cited commissioned reviews of reading research conclude that skills-based instruction in graphic organizing, self-questioning, summarizing, and other similar generic reading strategies can improve adolescents’ comprehension of written texts. However, there is a growing consensus about the importance of domain-specific pedagogical knowledge, and preservice teachers who view science instruction as largely concept oriented may not view reading instruction as highly relevant. Little research has been directed toward understanding how preservice science teachers learn to integrate what they know about their subject matter with the generic reading strategies they are taught in content literacy courses. Purpose/Objective/Research Question/Focus of Study The researchers documented a prospective science teacher's struggle to make sense of an online content literacy course that attempted to strengthen her capabilities to combine skills-based instruction (reading) with concept-based instruction (science). Specifically, the researchers were interested in her reflections on the feedback she received from the course instructors and, in turn, how her struggle caused the researchers to reflect on several contradictory discourses in the online course that needed addressing before offering it in subsequent semesters. While looking at the course through the eyes of this student's experiences and interactions, the researchers were also mindful of how her professional identity as a science teacher was being informed by those same contradictory discourses in small but incremental ways throughout the semester. Research Design In the context of an online content literacy course, 11 pairs of prospective and mentor teachers worked as partners in the instruction of middle school students reading one or more grade levels below actual grade placement in one or more content areas. This interpretive case study focused on one of those pairs. The concept of approximations of practice framed this study and led to a foc",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ebc0c23841de572b1b0bb01c7e4f572834dfe97b",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4200464653",
+   "doi": "https://doi.org/10.1080/02619768.2021.2019216",
+   "title": "Opportunities to learn mathematics pedagogy and learning to teach mathematics in Swedish mathematics teacher education: A survey of student experiences",
+   "year": 2021,
+   "cited_by": 37,
+   "authors": [
+    "Iben Maj Christiansen",
+    "Eva-Lena Erixon"
+   ],
+   "venue": "European Journal of Teacher Education",
+   "type": "article",
+   "abstract": "A research-based teacher education rests on research on the practices of teacher education. We undertook a survey of the opportunities to learn mathematics pedagogy and to teach mathematics perceived by students in their last year of teacher education. Questionnaires were distributed to 753 students graduating in June 2020 from 13 Swedish universities, and the response rate was 11.2%. Overall, new graduates perceived good opportunities to learn mathematics pedagogy, but there were substantial variations in opportunities to learn specific competencies of teaching, such as analysing learners’ answers or leading a mathematical discussion. A similar unevenness in perceived opportunities to learn from the practicum experience was found. These results point to less-than-optimal opportunities to learn core practices of mathematics teaching. We recommend that institutions take a more systematic approach to programme coverage, and to create opportunities to use theory/research to deconstruct practice and to inform rehearsing ‘approximations of practice’ in campus-based activities.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/cf090962107b947a3809897a3b55cfb7d862729f",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/02619768.2021.2019216?needAccess=true"
+  },
+  {
+   "openalex": "https://openalex.org/W3150020007",
+   "doi": "https://doi.org/10.70725/033849xcjhvs",
+   "title": "Digital Simulations as Approximations of Practice: Preparing Preservice Teachers to Facilitate Whole-Class Discussions of Controversial Issues",
+   "year": 2021,
+   "cited_by": 37,
+   "authors": [
+    "Sarah Jane Kaka",
+    "Joshua Littenberg‐Tobias",
+    "Taylor M. Kessner",
+    "Anthony Tuf Francis",
+    "Katrina Kennett",
+    "G. R. Marvez",
+    "Justin Reich"
+   ],
+   "venue": "The Journal of Technology and Teacher Education",
+   "type": "article",
+   "abstract": "The public schoolhouse is one of the few remaining public spaces in which citizens may routinely gather to discuss controversial issues. Furthermore, it is social studies classrooms and teachers, in particular, that bear the moral imperative to ensure such civic discourse takes place. Nevertheless, many social studies teachers refrain from centering such discussions in their classrooms, often for fear of reprisal should these discussions go awry. It thus falls to social studies teacher educators to rethink how we prepare future teachers. This paper reports on a study that incorporated digital simulations of controversial issues into three preservice social studies teacher preparation methods courses to help develop high-leverage practices associated with leading whole-group discussions. Case study analysis suggests participants developed greater fluency with the teacher moves they practiced in the simulation. Accordingly, participants’ developed greater confidence with and perceived importance of facilitating discussions of controversial issues in their future classrooms. Implications and directions for future research are discussed.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2970585144",
+   "doi": "https://doi.org/10.1080/0020739x.2019.1656828",
+   "title": "Prospective teachers’ noticing and mathematical decisions to respond: using technology to approximate practice",
+   "year": 2019,
+   "cited_by": 37,
+   "authors": [
+    "Julie M. Amador",
+    "Anne T. Estapa",
+    "Karl Wesley Kosko",
+    "Tracy L. Weston"
+   ],
+   "venue": "International Journal of Mathematical Education in Science and Technology",
+   "type": "article",
+   "abstract": "In recent years, teacher professional noticing has become more prevalent internationally. One common definition to distinguish professional noticing from everyday noticing includes the three interrelated skills of attending, interpreting and deciding to respond. We used qualitative analysis to explore prospective teachers' approximations of practice and decisions to respond. Prospective teachers at four universities (n = 89) utilized one of two technological platforms: GoAnimate and LessonSketch to communicate their pedagogical decision through animations or comic-based depictions in response to watching video of a lesson on fractions. Findings indicate prospective teachers most commonly included teacher moves that: (a) explored what the student(s) had already done or suggested, or (b) ensured that the student(s) understood the problem or had an entry point. Notable differences were found in the teacher decisions based on the different platforms, raising questions about the various modalities that may be used to support prospective teachers to communicate their thinking. Findings provide insight about pedagogical decisions to support students' fractional understanding. We suggest that researchers and practitioners may consider extending the noticing framework to include a fourth skill, enactment, so the professional noticing framework would encompass attending, interpreting, deciding to respond and enacting decisions.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7e9293edd1f34e80d37c4f3dee3c5438ab013ec7",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2132489468",
+   "doi": null,
+   "title": "Approximating the Practice of Mathematics Teaching: What Learning Can Web-based, Multimedia Storyboarding Software Enable?",
+   "year": 2014,
+   "cited_by": 37,
+   "authors": [
+    "Patricio Herbst",
+    "Vu Minh Chieu",
+    "Annick Rougée"
+   ],
+   "venue": "Deep Blue (University of Michigan)",
+   "type": "article",
+   "abstract": "We build on Grossman's notion of approximations of practice as scaled-down representations of practice that enable preservice teachers (PSTs) to learn to teach by doing. We propose the use of media rich, collaborative web-authoring tools for PSTs to create, complete, or edit scenarios in which they practice particular activities of teaching such as explaining a mathematics concept or reviewing students' work. We explain in what way these environments can be used to fit the notion of approximations of practice. We illustrate that contention by describing our experience using the web-based software Depict (in the LessonSketch platform) in the teaching of secondary mathematics methods. This use of multimedia scenarios combines the advantages of visual and video-based approaches to the study of practice with those approaches that ask the PSTs to create scenarios (e.g., lesson plays). We argue the value of integrating this storyboarding web software in a larger environment where scenarios can be created collaboratively, annotated, and commented on in forums.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4220949205",
+   "doi": "https://doi.org/10.1007/s13138-022-00200-2",
+   "title": "Cognitive and Motivational Person Characteristics as Predictors of Diagnostic Performance: Combined Effects on Pre-Service Teachers’ Diagnostic Task Selection and Accuracy",
+   "year": 2022,
+   "cited_by": 34,
+   "authors": [
+    "Stephanie Kron",
+    "Daniel Sommerhoff",
+    "Maike Achtner",
+    "Kathleen Stürmer",
+    "Christof Wecker",
+    "Matthias Siebeck",
+    "Stefan Ufer"
+   ],
+   "venue": "Journal für Mathematik-Didaktik",
+   "type": "article",
+   "abstract": "The acquisition of diagnostic competences is an essential goal of teacher education. Thus, evidence on how learning environments facilitate pre-service teachers’ acquisition of corresponding competences is important. In teacher education, approximations of practice (such as simulations) are discussed as being learning environments that can support learners in activating acquired knowledge in authentic situations. Simulated diagnostic interviews are recommended to foster teachers’ diagnostic competences. The conceptualization of diagnostic competences highlights the importance of cognitive and motivational characteristics. Motivational learning theories predict that the activation of acquired knowledge in learning situations may be influenced by motivational characteristics such as individual interest. Although teachers’ diagnostic competences constitute an increasing research focus, how cognitive and motivational characteristics interact when shaping the diagnostic process and accuracy in authentic learning situations remains an open question. To address this question, we report on data from 126 simulated diagnostic one-on-one interviews conducted by 63 pre-service secondary school mathematics teachers (students simulated by research assistants), studying the combined effects of interest and professional knowledge on the diagnostic process and accuracy. In addition to the main effect of content knowledge, interaction effects indicate that participants’ interest plays the role of a “door-opener” for the activation of knowledge during simulation-based learning. Thus, the results highlight the importance of both, cognitive and motivational characteristics. This implies that simulation-based learning environments should be designed to arouse participants’ interest to support their learning or to support less interested learners in activating relevant knowledge.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/311982c67eed74ec1ec4a6fa42e16b5b4081ee0f",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s13138-022-00200-2.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W1966821158",
+   "doi": "https://doi.org/10.1080/01626620.2011.620523",
+   "title": "Learning to Teach Through a Practicum-Based Microteaching Model",
+   "year": 2011,
+   "cited_by": 30,
+   "authors": [
+    "Shaoan Zhang",
+    "Qiang Cheng"
+   ],
+   "venue": "Action in Teacher Education",
+   "type": "article",
+   "abstract": "A practicum-based microteaching model was developed based on Grossman et al.'s “approximations of practice.” This study introduced the model and examined how it created opportunities for preservice teachers to learn to teach in a meaningful learning context. Sixteen secondary preservice teachers participated in the study in Fall 2009. Results indicated that the model provides preservice teachers with opportunities for interactive learning practices, for rehearsal, revision, and retrial. It offers “manageable chunks” of professional practices and has potential to align the methods courses with preservice teachers' field experiences from a less complete and authentic situation switching to a more complete and authentic situation.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d42b5cb7e63392bd9e423c47a20b20c17b24c3ae",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2054682254",
+   "doi": "https://doi.org/10.1177/0022429409343183",
+   "title": "Effects of Recorded Models on Novice Teachers’ Rehearsal Verbalizations, Evaluations, and Conducting",
+   "year": 2009,
+   "cited_by": 30,
+   "authors": [
+    "Mark Montemayor",
+    "Emily A. Moss"
+   ],
+   "venue": "Journal of Research in Music Education",
+   "type": "article",
+   "abstract": "In this study, the authors investigated effects of aural model—supported rehearsal preparation on selected behavioral and evaluative elements of novice teachers’ rehearsals. Sixteen preservice music teachers conducted high school bands in four 15-minute rehearsals (two rehearsals on two different pieces). To prepare for their rehearsals on one piece, participants were given only the conductor score, while for the other piece, they were given both a score and a recorded model of the piece on an audio compact disc. Video recordings of all 64 rehearsals were systematically observed for teachers’ verbalizations across several musical and teaching variables. Participants also completed post-rehearsal evaluations of their teaching and of the ensemble’s playing. Differences between conditions were small, with teachers’ verbalizations reflecting a proportionally greater concern for accuracy in the model-supported condition. Evaluations of rehearsals were less self-directed and were more critical of the ensemble, a finding consistent with previous research. There was virtually no difference in responses between conditions for conductor expressiveness.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b7641e8423a372a30c13b454315dcadd3070b94a",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4368368799",
+   "doi": "https://doi.org/10.1080/14794802.2023.2207088",
+   "title": "A conceptual synthesis on approximations of practice in mathematics teacher education",
+   "year": 2023,
+   "cited_by": 28,
+   "authors": [
+    "Bima Sapkota",
+    "Brooke Max"
+   ],
+   "venue": "Research in Mathematics Education",
+   "type": "article",
+   "abstract": "Approximations of practice are opportunities for preservice teachers (PSTs) to engage in components of teaching. However, how the varying levels of complexity or authenticity of teaching create different learning opportunities for PSTs is underexplored. Forty-one studies related to approximations of mathematics teaching were reviewed to explore how approximations are embedded in PST education, how authenticity represents itself in approximations, and how mathematics teacher educators report approximations facilitating PSTs’ learning. The review identified eight types of approximations used, indicating that PSTs developed aspects of specific practices such as professional noticing, conducting a meaningful mathematics discussion, as well as generic lesson planning and implementation. We propose teacher education programs consider a continuum of authenticity to capture the complexity of approximations of practice as well as the recomposition of decomposed practices. We discuss how varying levels of authenticity in approximations of practice creates different opportunities for PSTs.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/51bfbc220cd15bcf2e2048a980bde360f87d3e0f",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/14794802.2023.2207088"
+  },
+  {
+   "openalex": "https://openalex.org/W4283069863",
+   "doi": "https://doi.org/10.1080/08878730.2022.2088914",
+   "title": "Professional Development Program Designed to Support Prospective Teachers’ Enactment of Instructional Strategies to Differentiate Instruction for English Learners",
+   "year": 2022,
+   "cited_by": 26,
+   "authors": [
+    "Denisse M. Hinojosa"
+   ],
+   "venue": "The Teacher Educator",
+   "type": "article",
+   "abstract": "The increasing number of English learners (ELs) in U.S. public schools calls for teacher preparation programs to adequately prepare prospective teachers to meet the learning needs of ELs in general education classrooms, and to be culturally responsive to this growing population. This longitudinal study responds to the need to prepare prospective teachers to differentiate instruction for ELs in general education classrooms by sharing prospective teachers’ interactions with representations of practice and approximations of practice throughout their participation in a professional development program. This draws attention on the ways in which prospective teachers reflected on the enactment of instructional strategies used in English as-a-second language settings to differentiate instruction for ELs. Finally, this study describes the ways in which working on cases with detailed descriptions of ELs prompted prospective teachers to develop habits of mind to differentiate instruction for ELs on a one-on-one basis, and to consider ELs’ individual characteristics and learning needs.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a4decb75fd96d20977b207eead0edc110a4591c8",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3180376286",
+   "doi": "https://doi.org/10.1007/s10857-021-09505-4",
+   "title": "Using scripting tasks to reveal mathematics teacher candidates' resources for responding to student errors",
+   "year": 2021,
+   "cited_by": 24,
+   "authors": [
+    "Matthew P. Campbell",
+    "Erin E. Baldinger"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c4c77d72f8a5e5f697146a97ea39d3f026c52251",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3004429018",
+   "doi": "https://doi.org/10.1080/1046560x.2020.1715554",
+   "title": "Preservice Teachers’ Noticing of Instances for Revision during Rehearsals: A Comparison across Three University Contexts",
+   "year": 2020,
+   "cited_by": 24,
+   "authors": [
+    "Amanda Benedict‐Chambers",
+    "Sarah J. Fick",
+    "Anna Maria Arias"
+   ],
+   "venue": "Journal of Science Teacher Education",
+   "type": "article",
+   "abstract": "This study investigated how practice-based science methods courses, at three different institutions, provided opportunities for preservice teachers (PSTs) to develop new ways of enacting and noticing ambitious teaching through analyzing rehearsal lessons. We examined 194 written rehearsal reflections for similarities and differences in the types of evidence the PSTs attended to, how they reasoned about what they noticed, and their revision ideas for improving their instruction. The findings suggest the PSTs at the three institutions (a) attended to aspects of their teacher practice and student actions as evidence to decide how to adapt their teaching; (b) used improvement to learning as a key reason to modify the instruction; and (c) focused on ways to revise how they scaffolded science practices for students and supported student sensemaking of core ideas. These findings offer insights into the unique affordances of rehearsal-based reflections in providing opportunities for PSTs to notice and analyze critical features of science teaching.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/720250488eba0b0a0d0054ad9215ceaac61d293f",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3049496651",
+   "doi": "https://doi.org/10.5951/mte.2020.0005",
+   "title": "Representing Student Voice in an Approximation of Practice: Using Planted Errors in Coached Rehearsals to Support Teacher Candidate Learning",
+   "year": 2020,
+   "cited_by": 19,
+   "authors": [
+    "Matthew P. Campbell",
+    "Erin E. Baldinger",
+    "Foster Graif"
+   ],
+   "venue": "Mathematics Teacher Educator",
+   "type": "article",
+   "abstract": "Approximations of practice provide opportunities for teacher candidates (TCs) to engage in the work of teaching in situations of reduced complexity. A problem of practice for teacher educators relates to how to represent student voice in approximations to engage TCs with interactive practices in meaningful ways. In this article, we share an analysis of our use of “planted errors” in coached rehearsals with secondary mathematics TCs focused on the practice of responding to errors in whole-class discussion. We highlight how different iterations of the planted errors affect the authenticity of how student voice was represented in the rehearsals and the resulting opportunities for TC learning. We offer design considerations for coached rehearsals and other approximations of practice.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8b85485a390b5c94006b5286fa14f142d341a7df",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3128394482",
+   "doi": "https://doi.org/10.1108/etpc-10-2019-0125",
+   "title": "Experimenting with game-based learning in preservice teacher education",
+   "year": 2021,
+   "cited_by": 18,
+   "authors": [
+    "Lindy L. Johnson",
+    "Grace MyHyun Kim"
+   ],
+   "venue": "English Teaching: Practice & Critique",
+   "type": "article",
+   "abstract": "Purpose The purpose of this study is to examine the use of game-based learning for approximations of practice within a critical, project-based (CPB) clinical experience for preservice teachers (PSTs). Within the clinical experience, secondary English Language Arts PSTs practiced modeling argumentative thinking through playing a board game,Race to the White House, with ninth-grade students. Design/methodology/approach Data collection took place at a public high school in the mid-Atlantic region of the USA. A variety of data was collected including written reflections by PSTs about their experiences leading the game play, audio recordings of the small group game play and a transcript of a whole-class 30-min post-game discussion with the PSTs and classroom teacher. To analyze the data, patterns of discourse were identified. Findings The game-based learning activity provided an accessible structure for PSTs to model their own argumentative thinking, presented opportunities for PSTs to elicit and interpret students’ thinking to support students’ practice in constructing an argument and created a playful context for PSTs to encourage students to produce arguments and critique the argumentation work of others. Research limitations/implications Game-based learning within CPB clinical experiences has the potential to bring students, PSTs, inservice teachers and teacher educators together to experiment with how to help PSTs practice engaging with students in different ways than a traditional teacher-to-student dynamic. Originality/value Game design and game play within CPB clinical experiences has the potential to bring students, PSTs, inservice teachers and teacher educators together to experiment with how to make teaching and learning a more social and collaborative process.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d84c251450c27db6b965ac12fe3d76c71a8565f2",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4404835277",
+   "doi": "https://doi.org/10.1016/j.tate.2024.104858",
+   "title": "Promoting preservice teachers’ facilitation of argumentation in mathematics and science through digital simulations",
+   "year": 2024,
+   "cited_by": 15,
+   "authors": [
+    "Jamie N. Mikeska",
+    "Dionne Cross Francis",
+    "Pamela S. Lottero-Perdue",
+    "Meredith Park Rogers",
+    "Calli Shekell",
+    "Pavneet Kaur Bharaj",
+    "Heather Howell",
+    "Adam Vincent Maltese",
+    "Meredith Thompson",
+    "Justin Reich"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f5d404a907198c7e5b7f2039fe858b1d61eaf641",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4392039031",
+   "doi": "https://doi.org/10.1111/ssm.12644",
+   "title": "Preservice teachers' mathematical knowledge for teaching: Focus on lesson planning and reflection",
+   "year": 2024,
+   "cited_by": 13,
+   "authors": [
+    "Bima Sapkota",
+    "Amanda Huffman Hayes"
+   ],
+   "venue": "School Science and Mathematics",
+   "type": "article",
+   "abstract": "Mathematics teacher educators have suggested preservice mathematics teachers' (PMTs') practices provide evidence of their mathematical knowledge for teaching (MKT). PMTs engage in approximations of practice to rehearse teaching. To explore connections between MKT and PMTs’ practices, we operationalized six MKT subdomains in terms of approximations of practice. We used that operationalization to investigate, which subdomains were evidenced in PMTs’ lesson plans and their lesson plan reflections. Eleven secondary PMTs participated in our study. Using a qualitative content analysis method, we found Knowledge of Content and Teaching most evidenced, suggesting that the PMTs demonstrated MKT when they described mathematical tasks and associated instructional activities. Also, the PMTs demonstrated Knowledge of Content and Students when they described how their students would engage with proposed mathematical tasks. However, the PMTs struggled to plan for activities by building on students’ potential mathematical thinking and reasoning. Only limited instances of Horizon Content Knowledge suggest that the PMTs had limited opportunities to demonstrate how their advanced mathematical knowledge connected with their mathematics teaching in the approximations of practice provided. We propose alternative forms of approximations of practice to optimize PMTs’ opportunities to demonstrate and develop MKT.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/babe27ed49693ad31cf41cb9c29d4d6274f09263",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4387164374",
+   "doi": "https://doi.org/10.1007/s10857-023-09600-8",
+   "title": "Enacting multilingual learner core practices: a PST’s approximations of practice of mathematics language routines",
+   "year": 2023,
+   "cited_by": 13,
+   "authors": [
+    "Sarah A. Roberts",
+    "T. Royce Olarte"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "This study considered a preservice teacher’s (PST’s) attention to multilingual learner core practices within her approximations of practice of mathematics language routines during a secondary mathematics methods course. We used a framework of approximations of practice to understand how a PST enacted and developed an understanding of multilingual learner core practices. To provide a vision for what multilingual learner core practices can look like in nontraditional instructional contexts, we qualitatively analyzed four approximations of practice of mathematics language routines from a single PST during a single semester of a methods course. We share how she navigated the remote teaching context and engaged sample students in all of the multilingual learner core practices despite the challenges of the COVID-19 pandemic, providing an example of what these practices may look like in remote instruction. We also discuss how these multilingual learner core practices interact and complement one another. We consider possible implications, limitations, and future research directions.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/67a66ba3e64eb50915c64c811b8b17a5d41e4f26",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10857-023-09600-8.pdf"
+  }
+ ]
+}

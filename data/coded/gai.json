@@ -1,0 +1,58 @@
+{
+  "id": "gai",
+  "name": "Growing Awareness Inventory",
+  "short": "GAIn",
+  "kind": "measure",
+  "category": "Noticing / video-based assessment",
+  "subject": "STEM",
+  "grades": "K–12 (used by secondary math and science PSTs in field placements)",
+  "developer": "Julie C. Brown and Kent J. Crippen",
+  "summary": "The Growing Awareness Inventory (GAIn) is a structured observation protocol that PSTs complete while observing mathematics or science classrooms. Rather than rating a teacher, it guides PSTs to notice resources for culturally responsive pedagogy: how students use language, how teacher questioning relates to who participates, what the classroom environment communicates, and how students' interests could shape lesson plans. It was developed through design-based research in a teacher education course with a field placement.",
+  "dimensions": [
+    "Students' use of language in the classroom",
+    "Teacher questioning patterns and student participation",
+    "Messages conveyed by the classroom environment",
+    "Incorporating students' interests into lesson plans"
+  ],
+  "format": "A structured observation guide that PSTs complete during field observations; responses are written and then used in lesson planning. It is a learning scaffold, not a scored rating scale.",
+  "practice_domains": [
+    "Equity & participation",
+    "Classroom environment & management",
+    "Planning",
+    "Orchestrating discussion & discourse"
+  ],
+  "tq_layer": [
+    "Situated perception & decision-making",
+    "Classroom interactions & climate"
+  ],
+  "pbte_uses": [
+    "Representation (making practice visible)",
+    "Decomposition (naming components of practice)",
+    "Field observation (practicum/student teaching)"
+  ],
+  "preservice_status": "Designed for PSTs",
+  "preservice_notes": "The GAIn was designed for PSTs. In its first design iteration, 14 mathematics PSTs and 5 science PSTs used it during field observations, and their responses and lesson plans were analyzed. It scaffolded their awareness of their students, their own attitudes and several elements of culturally responsive pedagogy, but some key areas were neither prompted by the GAIn nor raised by the PSTs.",
+  "evidence_notes": "Evidence comes from a single design-based multiple case study. It describes how PSTs used the tool and what they noticed; it does not report reliability or validity statistics. The authors present a framework for revising the GAIn and a theory of action for placing it in a course with a field placement.",
+  "access": "Varies/unclear",
+  "access_note": "The protocol is described in the 2016 School Science and Mathematics article; check the article for the instrument itself.",
+  "considerations": [
+    "Best treated as a guided noticing activity for early field experiences, not as an evaluation of PSTs.",
+    "Gives PSTs a concrete focus (language, questioning and participation, environment, student interests) when observing a mentor's class.",
+    "The developers found gaps in the culturally responsive pedagogy it prompts; add prompts for any areas you care about.",
+    "Pairs naturally with a planning assignment in which PSTs use what they noticed.",
+    "Evidence is limited to one early design study."
+  ],
+  "key_papers": [
+    {"openalex": "https://openalex.org/W2292599487", "why": "Design and first-iteration study of the GAIn with mathematics and science PSTs"}
+  ],
+  "pst_papers": [
+    {"openalex": "https://openalex.org/W2292599487", "why": "14 mathematics and 5 science PSTs used the GAIn in field observations"}
+  ],
+  "related": ["equip", "noticing", "crmt"],
+  "verify": [
+    "Whether a revised version of the GAIn was published after the 2016 study",
+    "Where the instrument can be obtained",
+    "Choice of category: it is an observation protocol completed by PSTs, coded here as a noticing tool",
+    "Grade range of the placement classrooms (assumed K–12)"
+  ]
+}

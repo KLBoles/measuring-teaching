@@ -1,0 +1,118 @@
+{
+  "id": "noticing",
+  "name": "Professional noticing of children's mathematical thinking",
+  "short": "Professional noticing",
+  "kind": "measure",
+  "category": "Noticing / video-based assessment",
+  "subject": "Mathematics",
+  "grades": "K–8 (later extended to secondary)",
+  "developer": "Victoria Jacobs, Lisa Lamb and Randolph Philipp",
+  "summary": "Professional noticing of children's mathematical thinking is a set of three linked skills: attending to children's strategies, interpreting their understandings, and deciding how to respond based on those understandings. Jacobs, Lamb and Philipp introduced the construct with an assessment in which teachers responded in writing to video and student work. It is now a widely used framework, and many teacher educators adapt its prompts to assess and develop PSTs' noticing.",
+  "dimensions": [
+    "Attending to children's strategies",
+    "Interpreting children's understandings",
+    "Deciding how to respond on the basis of children's understandings"
+  ],
+  "format": "Participants view a video clip or written student work and answer prompts about what the child did, what it shows about the child's understanding, and how they would respond. Written responses are coded into levels of evidence for each skill. Prompts, artifacts and coding schemes vary across studies.",
+  "practice_domains": [
+    "Eliciting & interpreting student thinking",
+    "Formative assessment & feedback",
+    "Student sense-making & agency"
+  ],
+  "tq_layer": [
+    "Situated perception & decision-making"
+  ],
+  "pbte_uses": [
+    "Representation (making practice visible)",
+    "Decomposition (naming components of practice)",
+    "Feedback & coaching",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Used or adapted with PSTs",
+  "preservice_notes": "The original study included prospective teachers and found noticing expertise can be learned (W23678119). PST studies use the framework with early-numeracy interview videos (W2065701108, W2770506604), 360-degree video (W3041210380), rehearsals (W2198471416), lesson study (W1983942930) and secondary content (W2615451535, W2517478973). A Turkish study found the largest growth during teacher education in interpreting and the smallest in attending (W3201300804).",
+  "evidence_notes": "Jacobs and colleagues found expertise differed with experience with children's thinking and later described profiles of noticing expertise (W23678119, W4309896373). Reviews note a wide range of methods for supporting and analyzing noticing, which makes results hard to compare across studies (W3113886116, W4407957328). Researchers have proposed links between noticing and MKT and examined them with PSTs (W2758093401, W3124136357). Most studies code written responses qualitatively; standardized scored instruments with published reliability are less common in this strand than in the German video-based work (see pid).",
+  "access": "Open",
+  "access_note": "The framework and example prompts are published; specific videos and coding guides belong to individual projects.",
+  "considerations": [
+    "Choose artifacts (video or student work) with rich, visible student strategies.",
+    "Use the three prompts consistently so you can compare responses over time.",
+    "Agree on level descriptors and double-code a sample to check consistency.",
+    "Attending is often the slowest skill to grow; plan explicit work on describing details of strategies.",
+    "Pairs naturally with rehearsals and clinical interviews as low-stakes assessments of student-centered practice."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W23678119",
+      "why": "Introduces the construct and its assessment with 131 prospective and practicing teachers"
+    },
+    {
+      "openalex": "https://openalex.org/W4309896373",
+      "why": "Profiles of teachers' noticing expertise (no abstract harvested)"
+    },
+    {
+      "openalex": "https://openalex.org/W3113886116",
+      "why": "Review of methods to support and analyze prospective teachers' noticing (no abstract harvested)"
+    },
+    {
+      "openalex": "https://openalex.org/W4407957328",
+      "why": "Systematic review of noticing and responsive teaching in early childhood and primary teacher education"
+    },
+    {
+      "openalex": "https://openalex.org/W2065701108",
+      "why": "PSTs' noticing of early numeracy (no abstract harvested)"
+    },
+    {
+      "openalex": "https://openalex.org/W2758093401",
+      "why": "Theoretical links between noticing and MKT"
+    },
+    {
+      "openalex": "https://openalex.org/W2014750576",
+      "why": "Learning to notice through online discussions (no abstract harvested)"
+    }
+  ],
+  "pst_papers": [
+    {
+      "openalex": "https://openalex.org/W23678119",
+      "why": "Prospective teachers were among the 131 participants"
+    },
+    {
+      "openalex": "https://openalex.org/W2065701108",
+      "why": "Prospective elementary teachers noticing early numeracy (no abstract harvested)"
+    },
+    {
+      "openalex": "https://openalex.org/W2770506604",
+      "why": "Changes in PSTs' noticing, knowledge and attitudes (no abstract harvested)"
+    },
+    {
+      "openalex": "https://openalex.org/W3041210380",
+      "why": "PSTs' noticing with standard versus 360 video"
+    },
+    {
+      "openalex": "https://openalex.org/W2198471416",
+      "why": "Prospective teachers learning to notice through rehearsals"
+    },
+    {
+      "openalex": "https://openalex.org/W3201300804",
+      "why": "Development of 22 prospective middle school teachers' noticing during their program"
+    },
+    {
+      "openalex": "https://openalex.org/W2615451535",
+      "why": "Secondary PSTs' noticing of student thinking (no abstract harvested)"
+    },
+    {
+      "openalex": "https://openalex.org/W1982826340",
+      "why": "Video analysis to support prospective K–8 teachers' noticing (no abstract harvested)"
+    }
+  ],
+  "related": [
+    "pid",
+    "cva",
+    "mkt",
+    "rehearsal"
+  ],
+  "verify": [
+    "The level codes used in the original study (e.g., robust, limited, lack of evidence)",
+    "Whether a standard set of prompts and videos from Jacobs et al. is shared for program use",
+    "Several key PST papers lack harvested abstracts; their 'why' notes are based on titles"
+  ]
+}

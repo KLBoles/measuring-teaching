@@ -1,0 +1,63 @@
+{
+  "id": "mcop2",
+  "name": "Mathematics Classroom Observation Protocol for Practices",
+  "short": "MCOP²",
+  "kind": "measure",
+  "category": "Observation protocol (math-specific)",
+  "subject": "Mathematics",
+  "grades": "K–16",
+  "developer": "Jim Gleason, Stefanie D. Livers and Jeremy Zelkowski",
+  "summary": "The MCOP² is a 16-item observation protocol that measures how far the actions of teachers and students in a mathematics lesson align with practices recommended by national organizations, such as the Standards for Mathematical Practice and NCTM's teaching practices. It was designed to cover both direct and dialogic instruction aimed at conceptual understanding. Scores are reported on two subscales, Teacher Facilitation and Student Engagement.",
+  "dimensions": [
+    "Teacher Facilitation",
+    "Student Engagement"
+  ],
+  "format": "16 items rated by an observer during a live or video-recorded lesson; items load on two subscales.",
+  "practice_domains": [
+    "Task selection & cognitive demand",
+    "Orchestrating discussion & discourse",
+    "Student sense-making & agency",
+    "Eliciting & interpreting student thinking",
+    "Explanation & representation of content"
+  ],
+  "tq_layer": [
+    "Enacted instructional practice",
+    "Classroom interactions & climate"
+  ],
+  "pbte_uses": [
+    "Decomposition (naming components of practice)",
+    "Field observation (practicum/student teaching)",
+    "Feedback & coaching",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Used or adapted with PSTs",
+  "preservice_notes": "Teacher preparation programs have used the MCOP² to track secondary teacher candidates' use of effective mathematics teaching practices in field placements, including within a networked improvement community of candidates, mentors and supervisors. One study scored PSTs' teaching videos with the MCOP² to see how they enacted the Standards for Mathematical Practice. A 2026 calibration study was motivated by teacher education programs' need to compare ratings across raters, cohorts and sites.",
+  "evidence_notes": "The validation study drew on 164 external experts for content validity and reported interrater and internal reliability and a two-factor structure. Many-facet Rasch analyses of 237 observations by 12 raters found both subscales unidimensional and reliable, but also found rater-by-item bias, with some raters harsher on some items and more lenient on others. A later Rasch study offered provisional anchor values for linking ratings across sites and flagged Student Engagement items as a target for rater training.",
+  "access": "Open",
+  "access_note": "The protocol and user guide have been distributed freely by the developers; confirm the current source.",
+  "considerations": [
+    "Short enough (16 items) for supervisors and mentors to use during regular field visits.",
+    "The two subscales separate what the teacher does from what students do, which suits feedback conversations.",
+    "Rater-item bias has been documented, so norm raters on Student Engagement items before comparing scores.",
+    "Cross-site or cross-cohort comparisons need a calibration step; raw scores are mostly locally interpretable.",
+    "Aligned with the Standards for Mathematical Practice, which makes it easy to connect to methods-course content."
+  ],
+  "key_papers": [
+    {"openalex": "https://openalex.org/W2663355466", "why": "Validation study (content validity, reliability, two-factor structure)"},
+    {"openalex": "https://openalex.org/W3182362487", "why": "Many-facet Rasch re-evaluation; rater effects"},
+    {"openalex": "https://openalex.org/W7223119673", "why": "Rasch calibration framework for comparing ratings across sites"},
+    {"openalex": "https://openalex.org/W2992515651", "why": "GSIOP, an adaptation of MCOP² for graduate student instructors"},
+    {"openalex": "https://openalex.org/W4296495621", "why": "MCOP² compared with RTOP and MQI on lessons from three countries"}
+  ],
+  "pst_papers": [
+    {"openalex": "https://openalex.org/W4213360643", "why": "MCOP² tracked teacher candidates' effective teaching practices across four programs"},
+    {"openalex": "https://openalex.org/W4296874611", "why": "PSTs' teaching videos scored with MCOP² for the Standards for Mathematical Practice"},
+    {"openalex": "https://openalex.org/W7223119673", "why": "Calibration framework motivated by teacher education program needs"}
+  ],
+  "related": ["rtop", "mqi", "nctm", "utop"],
+  "verify": [
+    "Item scale (commonly 0–3) and whether a user guide with item descriptors is freely available",
+    "Current access point for the protocol",
+    "Developers' recommended grade range (K–16 is assumed from undergraduate adaptations)"
+  ]
+}

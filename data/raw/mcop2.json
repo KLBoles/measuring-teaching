@@ -1,0 +1,415 @@
+{
+ "id": "mcop2",
+ "name": "Mathematics Classroom Observation Protocol for Practices (MCOP²)",
+ "query": "\"Mathematics Classroom Observation Protocol for Practices\" OR MCOP2",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 18,
+  "preservice": 5,
+  "preservice_math": 5
+ },
+ "by_year": {
+  "2017": 3,
+  "2022": 3,
+  "2018": 2,
+  "2019": 2,
+  "2020": 2,
+  "2024": 2,
+  "2025": 2,
+  "2021": 1,
+  "2026": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W4213360643",
+   "doi": "https://doi.org/10.3390/educsci12020133",
+   "title": "Teaching Mathematics with Technology: TPACK and Effective Teaching Practices",
+   "year": 2022,
+   "cited_by": 117,
+   "authors": [
+    "Christopher R. Rakes",
+    "Michele Lee Stites",
+    "Robert N. Ronau",
+    "Sarah B. Bush",
+    "Molly H. Fisher",
+    "Farshid Safi",
+    "Siddhi Desai",
+    "Ashley Schmidt",
+    "Janet B. Andreasen",
+    "Jon C. Saderholm",
+    "Lisa Amick",
+    "Margaret J. Mohr‐Schroeder",
+    "Julian Viera"
+   ],
+   "venue": "Education Sciences",
+   "type": "article",
+   "abstract": "This paper examines how 17 secondary mathematics teacher candidates (TCs) in four university teacher preparation programs implemented technology in their classrooms to teach for conceptual understanding in online, hybrid, and face to face classes during COVID-19. Using the Professional Development: Research, Implementation, and Evaluation (PrimeD) framework, TCs, classroom mentor teachers, field experience supervisors, and university faculty formed a Networked Improvement Community (NIC) to discuss a commonly agreed upon problem of practice and a change idea to implement in the classroom. Through Plan-Do-Study-Act cycles, participants documented their improvement efforts and refinements to the change idea and then reported back to the NIC at the subsequent monthly meeting. The Technology Pedagogical Content Knowledge framework (TPACK) and the TPACK levels rubric were used to examine how teacher candidates implemented technology for Mathematics conceptual understanding. The Mathematics Classroom Observation Protocol for Practices (MCOP2) was used to further examine how effective mathematics teaching practices (e.g., student engagement) were implemented by TCs. MCOP2 results indicated that TCs increased their use of effective mathematics teaching practices. However, growth in TPACK was not significant. A relationship between TPACK and MCOP2 was not evident, indicating a potential need for explicit focus on using technology for mathematics conceptual understanding.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/aa7d592543a01f70dd8a8cdb3f0f9e87cf72a024",
+   "tldr": "Examination of secondary mathematics teacher candidates in four university teacher preparation programs implemented technology in their classrooms to teach for conceptual understanding in online, hybrid, and face to face classes during COVID-19 indicated that TCs increased their use of effective mathematics teaching practices, but growth in TPACK was not significant.",
+   "influential": 6,
+   "oa_pdf": "https://www.mdpi.com/2227-7102/12/2/133/pdf?version=1645169855"
+  },
+  {
+   "openalex": "https://openalex.org/W2663355466",
+   "doi": "https://doi.org/10.1080/19477503.2017.1308697",
+   "title": "Mathematics Classroom Observation Protocol for Practices (MCOP 2): A validation study",
+   "year": 2017,
+   "cited_by": 92,
+   "authors": [
+    "Jim Gleason",
+    "Stefanie D. Livers",
+    "Jeremy Zelkowski"
+   ],
+   "venue": "Investigations in Mathematics Learning",
+   "type": "article",
+   "abstract": "This article reports the robust validation process of the Mathematics Classroom Observation Protocol for Practices (MCOP2). The development of the instrument took into consideration both direct and dialogic instruction encompassing classroom interactions for the development of conceptual understanding, specifically examining teacher facilitation and student engagement. Instrument validation involved feedback from 164 external experts for content validity, interrater and internal reliability analyses, and structure analyses via scree plot analysis and exploratory factor analysis. Taken collectively, these results indicate that the MCOP2 measures the degree to which actions of teachers and students in mathematics classrooms align with practices recommended by national organizations and initiatives using a two-factor structure of teacher facilitation and student engagement.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f8a10a06a4fe00ce5a67f2abac204aa0e22520f9",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2573537466",
+   "doi": "https://doi.org/10.1038/ejhg.2016.201",
+   "title": "Clinical utility gene card for: Non-Syndromic Microphthalmia Including Next-Generation Sequencing-Based Approaches",
+   "year": 2017,
+   "cited_by": 23,
+   "authors": [
+    "Rose Richardson",
+    "Jane C. Sowden",
+    "Christina Gerth‐Kahlert",
+    "Anthony T. Moore",
+    "Mariya Moosajee"
+   ],
+   "venue": "European Journal of Human Genetics",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5f057d141d670c88b31f17e1e5944245b403d31e",
+   "tldr": "Review of the analytical and clinical validity as well as of the clinical utility of DNA-based testing for mutations in the VSX2, RAX, GDF6, MFRP, PRSS56, G DF3, ALDH1A3, SHH, Gdf6, ABCB6, STRA6, TENM3, RBP4, M FRP and TMEM98 genes in diagnostic, predictive and prenatal settings, and for risk assessment in relatives.",
+   "influential": 1,
+   "oa_pdf": "https://www.nature.com/articles/ejhg2016201.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2992515651",
+   "doi": "https://doi.org/10.1007/s40753-019-00106-4",
+   "title": "Mathematics Graduate Student Instructor Observation Protocol (GSIOP): Development and Validation Study",
+   "year": 2019,
+   "cited_by": 14,
+   "authors": [
+    "Kimberly Cervello Rogers",
+    "Robert Petrulis",
+    "Sean P. Yee",
+    "Jessica M. Deshler"
+   ],
+   "venue": "International Journal of Research in Undergraduate Mathematics Education",
+   "type": "article",
+   "abstract": "This paper presents the development and validation of the 17-item mathematics Graduate Student Instructor Observation Protocol (GSIOP) at two universities. The development of this instrument attended to some unique needs of novice undergraduate mathematics instructors while building on an existing instrument that focused on classroom interactions particularly relevant for students’ development of conceptual understanding, called the Mathematical Classroom Observation Protocol for Practices (MCOP2). Instrument validation involved content input from mathematics education researchers and upper-level mathematics graduate student instructors at two universities, internal consistency analysis, interrater reliability analysis, and structure analyses via scree plot analysis and exploratory factor analysis. A Cronbach-Alpha level of 0.868 illustrated a viable level for internal consistency. Crosstabulation and correlations illustrate high level of interrater reliability for all but one item, and high levels across all subsections. Collaborating a scree plot with the exploratory factor analysis illustrated three critical groupings aligning with the factors from the MCOP2(student engagement and teacher facilitation) while adding a third factor, lesson design practices. Taken collectively, these results indicate that the GSIOP measures the degree to which instructors’ and students’ actions in undergraduate mathematics classrooms align with practices recommended by the Mathematical Association of America (MAA) using a three-factor structure of teacher facilitation, student engagement, and design practices.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5e8580b28681cc72d73b7796199696f1edd31eac",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s40753-019-00106-4.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4404549319",
+   "doi": "https://doi.org/10.1016/j.eap.2024.11.015",
+   "title": "Optimal portfolio selection of China's green bond and stock markets: Evidence from the multi-frequency extreme risk connectedness",
+   "year": 2024,
+   "cited_by": 4,
+   "authors": [
+    "Wei-Qiang Huang",
+    "Jing Dai"
+   ],
+   "venue": "Economic Analysis and Policy",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/61d35da5254a9e16a86387f065754f1ff70c30fd",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4411467882",
+   "doi": "https://doi.org/10.3390/educsci15070788",
+   "title": "Developing Secondary Mathematics Teacher Leaders: A Multi-Year Curriculum for Inservice Teacher Excellence",
+   "year": 2025,
+   "cited_by": 3,
+   "authors": [
+    "Jeremy Zelkowski",
+    "Bill Bergeron",
+    "Jim Gleason",
+    "Martha B. Makowski",
+    "Robert Petrulis"
+   ],
+   "venue": "Education Sciences",
+   "type": "article",
+   "abstract": "In response to systemic inequities in mathematics education, we developed and evaluated a five-year, multi-phase curriculum model to cultivate effective secondary mathematics teacher leaders. Supported by NSF Noyce Master Teacher Fellowships, the APLUS in MATH (APLUS in Math: Alabama Practitioner Leaders for Underserved Schools in Mathematics) program engaged 22 inservice teachers through graduate coursework, National Board Certification preparation, and leadership project development. Using a mixed-methods design, we analyzed data from classroom observations (MCOP2), National Board Certification assessments, course performance ratings, and teacher leadership project proposals. Results indicate significant improvements in instructional practices, content knowledge, and leadership readiness. Findings underscore the importance for sustained, structured professional development to prepare teachers as instructional experts and change agents in high-need educational contexts.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b917ce38e11923f60c378ee987c03671fb71df1a",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.mdpi.com/2227-7102/15/7/788/pdf?version=1750406842"
+  },
+  {
+   "openalex": "https://openalex.org/W3182362487",
+   "doi": "https://doi.org/10.13023/etd.2021.158",
+   "title": "RATE TO MEASURE MATHEMATICS TEACHING: USING THE MANY-FACET RASCH MODELING TO REEVALUATE THE MATHEMATICS CLASSROOM OBSERVATION PROTOCOL FOR PRACTICES (MCOP2)",
+   "year": 2021,
+   "cited_by": 1,
+   "authors": [
+    "Chunling Niu"
+   ],
+   "venue": "UKnowledge (University of Kentucky)",
+   "type": "dissertation",
+   "abstract": "Rater-mediated classroom observation protocols are increasingly being used for teaching performance assessments, which makes identifying and controlling for various rater effects a central issue to ensure the rating quality. A series of validation studies under the classical test theory framework, including content validity, interrater reliability, and structure analysis, have been completed for the 16-item Mathematics Classroom Observation Protocol for Practices (MCOP2). However, the MCOP2 data have never been investigated under the Rasch framework. Due to the methodological limitations of the CTT approach for rater-mediated assessments, it is imperative to examine the MCOP2 validity and reliability using the MFRM modeling technique to implement dimensionality analysis, item-level analysis, rater effects control, and ratee and rater ability level calibration. To that end, two existing samples of the MCOP2 data were obtained and analyzed, where twelve raters were asked to rate 237 math classroom observations, using the MCOP2 classroom observation protocol. The data were analyzed under the MFRM framework, using Facets 3.83.3. Results of the Facets analysis showed that both the MCOP2 subscales (i.e., Student Engagement & Teacher Facilitation) were valid, unidimensional, and highly reliable rater-mediated performance measures across raters, ratees, and study samples. However, rater-item bias analyses revealed a type of intra-rater inconsistency, where some raters tended to rate more severely than other raters on certain items while more leniently on some other items. The overall findings are promising in that they provide systematic preliminary psychometric evidence for the viability of the MCOP2 protocol to be used for math teachers’ self-assessment and/or peer-assessment along with other designated raters in the future studies.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/aca207b491049e1cfb3999a24ee8a5e4774dcd28",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4296495621",
+   "doi": "https://doi.org/10.3102/1572764",
+   "title": "Exploring the Use of Mathematics Observation Tools Across the Contexts of the United States, Norway, and Finland",
+   "year": 2020,
+   "cited_by": 1,
+   "authors": [
+    "Christie Sullivan Martin",
+    "Jeléna Radišić",
+    "Roar Bakken Stovner",
+    "Kirsti Klette",
+    "Marte Blikstad‐Balas"
+   ],
+   "venue": "American Educational Research Association Annual Meeting (AERA)",
+   "type": "conference-paper",
+   "abstract": "Research on effective mathematics instruction forms the basis of teacher preparation programs, providing professional development for teachers, student assessments, instructional materials, and observation instruments. The latter were developed as a tool to capture instructional quality and the extent research-based practices are embedded in classrooms. Using a mixed-methods design, this study uses the Reformed Teaching Observation Protocol, Mathematics Quality of Instruction, and the Mathematics Classroom Observation Protocol for Practices to analyze one lower secondary mathematics lesson on video from the United States, Norway, and Finland. Although the three tools were created in the United States reflecting the reforms and objectives specific to that context, the researchers were interested in how applicable these tools are in diverse school settings.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/90260063e0e396c570f1c0dbc9b5a934487c4815",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W7223119673",
+   "doi": "https://doi.org/10.1080/19477503.2026.2744854",
+   "title": "Toward a Common Metric for Mathematics Teaching Quality: A Many-Facet Rasch Calibration Framework for Scalable MCOP 2 Use",
+   "year": 2026,
+   "cited_by": 0,
+   "authors": [
+    "Chunling Niu",
+    "Kelly D. Bradley",
+    "Margaret J. Mohr‐Schroeder"
+   ],
+   "venue": "Investigations in Mathematics Learning",
+   "type": "article",
+   "abstract": "Mathematics teacher education programs increasingly need to compare teaching quality across raters, cohorts, programs, and sites for evaluation, accreditation, and professional development; yet classroom observation ratings cannot be meaningfully compared across contexts without a calibration framework. The Mathematics Classroom Observation Protocol for Practices (MCOP2), validated using Classical Test Theory, is widely adopted but lacks the psychometric infrastructure for comparable assessment at scale. This study employs Many-Facet Rasch Modeling (MFRM) to develop a provisional calibration framework placing rater severity, item difficulty, and rating scale thresholds on a common metric. Using 159 classroom observations across two disconnected sites with 11 raters, we demonstrate that (a) both MCOP2 subscales meet unidimensionality and model-fit requirements, (b) calibrated item and threshold parameters provide candidate anchor values that future raters can test, refine, and use for linking, and (c) rater-item bias patterns, particularly for Student Engagement items, identify targets for enhanced rater training. Sensitivity analyses indicate the central Teacher Facilitation findings are robust to alternative anchoring specifications. This framework represents a step toward transforming MCOP2 from a locally interpreted rubric into a common metric supporting more comparable cross-site evaluation and personalized professional development, conditional on the anchoring assumptions made explicit herein.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7947c4c39ae6d4dc3993478d29f8175ec33d4b67",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W7117723442",
+   "doi": "https://doi.org/10.57760/sciencedb.34173",
+   "title": "Mathematics Classroom Observation Protocol for Practices (MCOP2) Data - Two Sites",
+   "year": 2025,
+   "cited_by": 0,
+   "authors": [
+    "Chunling Niu"
+   ],
+   "venue": "ScienceDB",
+   "type": "dataset",
+   "abstract": "Two samples (from two sites) of the MCOP2 rating data were combined for analysis using the Many-Facet Rasch Modeling (MFRM), where twelve raters rated 237 mathematics classroom observations.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W7106547545",
+   "doi": "https://doi.org/10.1108/979-8-88730-597-420251006",
+   "title": "Elementary Mathematics Digital Curricula and the Future of Teacher Education",
+   "year": 2024,
+   "cited_by": 0,
+   "authors": [
+    "Steve Rhine",
+    "Shannon O. S. Driskell",
+    "Rachel A. Harrington",
+    "Ann Wheeler"
+   ],
+   "venue": "Emerald Group Publishing Limited eBooks",
+   "type": "book-chapter",
+   "abstract": "In the past decade many elementary classrooms in the United States have dramatically transformed mathematics instruction because of digital curricula (DC). The promise of DC is that they will optimize individual students’ pace of learning and standardize instruction. There are numerous features of DC that are different from traditional curricula. These include computer adaptive instruction and activities that automate differentiation, instructional videos, language translation, and massive amounts of data on students’ progress. There is a wide range in how teachers implement digital curricula in the classroom. At one extreme, digital curricula removes the teacher from the equation as the teacher simply pushes ‘play’ on a computer and a video ‘teaches’ students and then students work on laptops for 30 minutes. In other classrooms, teachers are more active in their interaction with the technology and students. The purpose of this chapter is to examine different ways teachers are engaging with digital curricula and consider implications for the future of teacher education. The chapter presents six case studies including observations using the MCOP2 protocol, interviews, and surveys.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4296872427",
+   "doi": "https://doi.org/10.3102/1891746",
+   "title": "Examine the Mathematics Classroom Observation Protocol for Practices (MCOP2) Dimensionality Using the Many-Facet Rasch Modeling (Poster 4)",
+   "year": 2022,
+   "cited_by": 0,
+   "authors": [
+    "Chunling Niu"
+   ],
+   "venue": "American Educational Research Association Annual Meeting (AERA)",
+   "type": "conference-paper",
+   "abstract": "Rater-mediated classroom observation protocols are increasingly being used for teaching performance assessments. Due to the methodological limitations of the Classical Test Theory (CTT) approach for rater-mediated assessments, it is imperative to examine the 16-item Mathematics Classroom Observation Protocol for Practices (MCOP2) internal factor structure using the Many-Facet Rasch Modeling (MFRM) technique to implement dimensionality analysis with ratee and rater ability level calibration. To that end, a combined, multiple-site sample of the MCOP2 classroom observation rating data were analyzed using MFRM. Results showed that both the MCOP2 subscales (i.e., Student Engagement & Teacher Facilitation) were valid, unidimensional, and highly reliable rater-mediated performance measures across raters, ratees, and study samples. However, rater-item bias analyses revealed a type of intra-rater inconsistency.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c29d9158c9b405806b6f2a81c3b31cd438d36ce2",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4296874611",
+   "doi": "https://doi.org/10.3102/1881628",
+   "title": "Preparing Preservice Mathematics Teachers to Teach the Standards for Mathematical Practice",
+   "year": 2022,
+   "cited_by": 0,
+   "authors": [
+    "Alexis D. Spina",
+    "Meghan Macias",
+    "M.D. Bennett",
+    "Krista L. Lucas",
+    "Stacey L. Carpenter",
+    "Julie Bianchini"
+   ],
+   "venue": "American Educational Research Association Annual Meeting (AERA)",
+   "type": "conference-paper",
+   "abstract": "In this study, we analyzed interview data and edTPA video clips of preservice secondary mathematics teachers to understand how well they conceptualize and implement the Standards for Mathematical Practice. We focused on which practices preservice teachers felt were the most important and the most challenging to teach. In addition, we looked at how well preservice teachers implemented and engaged their students in the practices by watching their edTPA video clips and scoring them using the MCOP2 (Mathematics Classroom Observation Protocol for Practices). Our findings indicate areas where mathematics teacher educators can better support preservice teachers, such as focusing on the more challenging practices in their methods courses and using cognitively demanding tasks to engage students in all of the practices.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b1146ce597f0175255049af5f4b87bbfa63c96c6",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4296495534",
+   "doi": "https://doi.org/10.3102/1569688",
+   "title": "Reading, Writing, and Discourse: How Are These Practices Represented and Defined in Mathematics Observation Instruments?",
+   "year": 2020,
+   "cited_by": 0,
+   "authors": [
+    "Christie Sullivan Martin"
+   ],
+   "venue": "American Educational Research Association Annual Meeting (AERA)",
+   "type": "conference-paper",
+   "abstract": "Integrated literacy instruction is emphasized in teacher preparation programs. This study uses a comprehensive literature review to generate a list of suggested research-based practices for effectively integrating literacy instruction in mathematics. In mathematics education the ability to communicate ideas, share and explain your thinking is expected. The collaborative analysis of the literature is used to examine mathematics observation instruments. This study focuses on the Reformed Teaching Observation Protocol (RTOP), Mathematics Quality of Instruction (MQI), and the Mathematics Classroom Observation Protocol for Practices (MCOP2). The findings indicate that literacy practices related to discourse are represented to a similar degree across all instruments, writing is represented minimally, and reading instruction was not included. Implications for practice and research are provided.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/06ba4fffe5b21b882b050bb2f9477ed9a153c79a",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3087237315",
+   "doi": null,
+   "title": "Enactment of Digital Curricula in Elementary Classrooms and Impact on Mathematical Practices",
+   "year": 2019,
+   "cited_by": 0,
+   "authors": [
+    "Shannon O. S. Driskell",
+    "Steve Rhine",
+    "Ann Wheeler",
+    "Rachel A. Harrington"
+   ],
+   "venue": "Proceedings of the ... PME Conference",
+   "type": "conference-paper",
+   "abstract": "Our consortium of four universities conducted case studies with five teachers in Grades 1 through 4 to explore how elementary teachers are implementing digital curricula, particularly whether they are developing the Mathematical Practices with digital curricula. Through observations with the Mathematics Classroom Observation Protocol for Practices (MCOP[superscript 2]), a survey, and interviews, we found evidence that there is a broad range of implementation strategies for digital curricula--from occasional use to daily use and from supplemental curricula to full curricula. This study indicates that best practices can be identified and developed for implementing digital curricula effectively in elementary mathematics classrooms. The research has implications for teacher educators and for professional development of inservice teachers teaching with digital curricula. [For the complete proceedings, see ED606556.]",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2952662581",
+   "doi": null,
+   "title": "Interactive Whiteboard Impact on Algebra Teachers' Implementation of Selected Mathematics Teaching Practices",
+   "year": 2018,
+   "cited_by": 0,
+   "authors": [
+    "Hartman",
+    "James Dry"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "dissertation",
+   "abstract": "This study investigated the use of the interactive white board (IWB) and the impact the technology had on mathematics teaching practices for algebra teachers. The study used the Technological Pedagogical Content Knowledge (TPACK) model as the conceptual framework for the investigation, collection, and analysis of data. Teachers were interviewed to obtain teacher level of IWB use, and the Mathematics Classroom Observation Protocol for Practices (MCOP2) was used to obtain data for effective mathematics teaching practices. Observations of teachers were analyzed in order to answer the research question: \"How does the use of an Interactive White Board impact an algebra teachers' implementation of selected mathematics teaching practices?\" Findings from the study indicate the teachers most often used the IWB at the interactive level, followed by the enhanced interactive level, and least at the support didactic level. Posing purposeful questions and Using and Connecting Mathematical Representation were the most frequently used selected Mathematics Teaching Practices. [The dissertation citations contained here are published with the permission of ProQuest LLC. Further reproduction is prohibited without permission. Copies of dissertations may be obtained by Telephone (800) 1-800-521-0600. Web page: http://www.proquest.com/en-US/products/dissertations/individuals.shtml.]",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2971288483",
+   "doi": null,
+   "title": "Interactive Whiteboard Impact on Algebra Teachers’ Implementation of Selected Mathematics Teaching Practices",
+   "year": 2018,
+   "cited_by": 0,
+   "authors": [
+    "Laura Kurzban"
+   ],
+   "venue": "Scholar Commons (University of South Carolina)",
+   "type": "article",
+   "abstract": "This study investigated the use of the interactive white board (IWB) and the impact the technology had on mathematics teaching practices for algebra teachers. The study used the Technological Pedagogical Content Knowledge (TPACK) model as the conceptual framework for the investigation, collection, and analysis of data. Teachers were interviewed to obtain teacher level of IWB use, and the Mathematics Classroom Observation Protocol for Practices (MCOP2) was used to obtain data for effective mathematics teaching practices. Observations of teachers were analyzed in order to answer the research question: How does the use of an Interactive White Board impact an algebra teachers’ implementation of selected mathematics teaching practices? Findings from the study indicate the teachers most often used the IWB at the interactive level, followed by the enhanced interactive level, and least at the support didactic level. Posing purposeful questions and Using and Connecting Mathematical Representation were the most frequently used selected Mathematics Teaching Practices.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W7237390674",
+   "doi": null,
+   "title": "How Interns and Mentors are Using Co-planning in Clinical Experiences",
+   "year": 2017,
+   "cited_by": 0,
+   "authors": [
+    "Maureen Grady",
+    "Charity Cayton",
+    "Renea Baker"
+   ],
+   "venue": "Lincoln (University of Nebraska)",
+   "type": "article",
+   "abstract": "This research report describes an ongoing study of co-planning in the clinical experiences of preservice secondary mathematics teachers. We are in our second year of collecting data about co-planning from our interns, mentors, and university supervisors. All of the interns are in co-teaching settings and all of the participants in the study have received training in both co-teaching and co-planning. Interns and mentors are providing feedback about their use of co-planning strategies and about their perceptions of the effectiveness of co-planning at the beginning, end, and throughout the clinical experience. Interns are including reflections about co-planning in their weekly journals and each intern/mentor pair is recording a co-planning session. University supervisors are using both the Co-Teaching Observation Protocol and the MCOP2 as tools to record the classroom results of co-planning. In this session, we will share the instruments that we are using for data collection and some preliminary results from our study about the use of and the perceived usefulness of co-planning with secondary mathematics interns.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ]
+  }
+ ]
+}

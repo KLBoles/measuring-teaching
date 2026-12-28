@@ -1,0 +1,1211 @@
+{
+ "id": "spt",
+ "name": "Standardized performance tasks / simulations of teaching",
+ "query": "(\"simulated teaching\" OR \"teaching simulation\" OR \"standardized student\" OR \"simulated student\" OR \"performance task\") AND (eliciting OR discussion OR mathematics)",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 1169,
+  "preservice": 141,
+  "preservice_math": 85
+ },
+ "by_year": {
+  "2026": 182,
+  "2019": 104,
+  "2025": 90,
+  "2024": 75,
+  "2023": 50,
+  "2017": 49,
+  "2022": 47,
+  "2021": 46,
+  "2016": 44,
+  "2020": 42,
+  "2015": 37,
+  "2018": 33,
+  "2014": 32,
+  "2010": 24,
+  "2013": 24,
+  "2008": 22,
+  "2011": 20,
+  "2012": 20,
+  "2005": 17,
+  "2004": 16,
+  "2007": 15,
+  "2009": 15,
+  "1997": 14,
+  "1999": 14,
+  "2006": 13,
+  "1996": 10,
+  "2001": 9,
+  "2002": 9,
+  "1993": 8,
+  "1998": 8,
+  "2000": 8,
+  "2003": 8,
+  "1981": 5,
+  "1988": 5,
+  "1992": 5,
+  "1994": 5,
+  "1984": 4,
+  "1989": 4,
+  "1991": 4,
+  "1968": 3,
+  "1983": 3,
+  "1986": 3,
+  "1987": 3,
+  "1990": 3,
+  "1971": 2,
+  "1977": 2,
+  "1982": 2,
+  "1985": 2,
+  "1995": 2,
+  "1972": 1,
+  "1974": 1,
+  "1975": 1,
+  "1976": 1,
+  "1980": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W2091413411",
+   "doi": "https://doi.org/10.1037/0033-2909.130.3.355",
+   "title": "Acute Stressors and Cortisol Responses: A Theoretical Integration and Synthesis of Laboratory Research.",
+   "year": 2004,
+   "cited_by": 7171,
+   "authors": [
+    "Sally S. Dickerson",
+    "Margaret E. Kemeny"
+   ],
+   "venue": "Psychological Bulletin",
+   "type": "review",
+   "abstract": "This meta-analysis reviews 208 laboratory studies of acute psychological stressors and tests a theoretical model delineating conditions capable of eliciting cortisol responses. Psychological stressors increased cortisol levels; however, effects varied widely across tasks. Consistent with the theoretical model, motivated performance tasks elicited cortisol responses if they were uncontrollable or characterized by social-evaluative threat (task performance could be negatively judged by others), when methodological factors and other stressor characteristics were controlled for. Tasks containing both uncontrollable and social-evaluative elements were associated with the largest cortisol and adrenocorticotropin hormone changes and the longest times to recovery. These findings are consistent with the animal literature on the physiological effects of uncontrollable social threat and contradict the belief that cortisol is responsive to all types of stressors.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/06c34ed878f059ce891417855190fcb86d3a0dac",
+   "tldr": "Motivated performance tasks elicited cortisol responses if they were uncontrollable or characterized by social-evaluative threat (task performance could be negatively judged by others), when methodological factors and other stressor characteristics were controlled for.",
+   "influential": 510,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2078673653",
+   "doi": "https://doi.org/10.1097/00002508-200409000-00007",
+   "title": "A Randomized Controlled Trial of Intensive Neurophysiology Education in Chronic Low Back Pain",
+   "year": 2004,
+   "cited_by": 624,
+   "authors": [
+    "G. Lorimer Moseley",
+    "Michael K. Nicholas",
+    "Paul William Hodges"
+   ],
+   "venue": "Clinical Journal of Pain",
+   "type": "article",
+   "abstract": "OBJECTIVES: Cognitive-behavioral pain management programs typically achieve improvements in pain cognitions, disability, and physical performance. However, it is not known whether the neurophysiology education component of such programs contributes to these outcomes. In chronic low back pain patients, we investigated the effect of neurophysiology education on cognitions, disability, and physical performance. METHODS: This study was a blinded randomized controlled trial. Individual education sessions on neurophysiology of pain (experimental group) and back anatomy and physiology (control group) were conducted by trained physical therapist educators. Cognitions were evaluated using the Survey of Pain Attitudes (revised) (SOPA(R)), and the Pain Catastrophizing Scale (PCS). Behavioral measures included the Roland Morris Disability Questionnaire (RMDQ), and 3 physical performance tasks; (1) straight leg raise (SLR), (2) forward bending range, and (3) an abdominal \"drawing-in\" task, which provides a measure of voluntary activation of the deep abdominal muscles. Methodological checks evaluated non-specific effects of intervention. RESULTS: There was a significant treatment effect on the SOPA(R), PCS, SLR, and forward bending. There was a statistically significant effect on RMDQ; however, the size of this effect was small and probably not clinically meaningful. DISCUSSION: Education about pain neurophysiology changes pain cognitions and physical performance but is insufficient by itself to obtain a change in perceived disability. The results suggest that pain neurophysiology education, but not back school type education, should be included in a wider pain management approach.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e4f69c2fc9f5778d88ef05055464ca772cf31afd",
+   "tldr": "The results suggest that pain neurophysiology education, but not back school type education, should be included in a wider pain management approach.",
+   "influential": 29,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2107619947",
+   "doi": "https://doi.org/10.1016/j.psyneuen.2010.08.004",
+   "title": "The Trier Social Stress Test for Groups (TSST-G): A new research tool for controlled simultaneous social stress exposure in a group format",
+   "year": 2010,
+   "cited_by": 459,
+   "authors": [
+    "Bernadette von Dawans",
+    "Clemens Kirschbaum",
+    "Markus Heinrichs"
+   ],
+   "venue": "Psychoneuroendocrinology",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bcc71b9fe931ba8547bc6a8ba011a26963ec7252",
+   "tldr": "The TSST-G provides a novel, effective, and economical protocol for experimental paradigms requiring simultaneous stress induction in multiple participants and induced significant increases in cortisol, heart rate, and psychological stress responses.",
+   "influential": 36,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2137870832",
+   "doi": null,
+   "title": "Motion sickness symptoms in a ship motion simulator: effects of inside, outside, and no view.",
+   "year": 2005,
+   "cited_by": 441,
+   "authors": [
+    "Jelte E. Bos",
+    "Scott Netson MacKinnon",
+    "Anthony Patterson"
+   ],
+   "venue": "PubMed",
+   "type": "article",
+   "abstract": "INTRODUCTION: Vehicle motion characteristics differ between air, road, and sea environments, both vestibularly and visually. Effects of vision on motion sickness have been studied before, though less systematically in a naval setting. It is hypothesized that appropriate visual information on self-motion is beneficial in a naval setting and that task performance is likely reduced as sickness increases. METHODS: Using a within-subjects design, 24 subjects were exposed to 30 min of motion in a ship's bridge motion simulator with 3 visual conditions: an Earth-fixed outside view; an inside view that moved with the subjects; and a blindfolded condition. Subjective sickness symptoms and severity were rated repeatedly before, during, and after motion exposure. During the motion, subjects performed a mental task. RESULTS: Though not excessive, sickness was highest in the inside viewing condition, intermediate in the outside viewing condition, and least in the blindfolded condition. The blindfolded condition was equally as bad as the inside viewing condition during the first 5-10 min of motion exposure. The overall temporal increase of sickness during motion was about equal to the decrease during recovery. No effect of sickness on task performance was observed. DISCUSSION: Most sickness in a naval setting is observed when the visual environment moves with the subjects, as has been reported in other environments, such as cars. Only mild sickness, caused by moderate motions, was provoked in this study and was alleviated by the performance task. A non-linear brain mechanism integrating visual and vestibular information may explain why the least sickness was observed when subjects were blindfolded.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2009510398",
+   "doi": "https://doi.org/10.1016/j.csm.2004.12.007",
+   "title": "Sleep, Circadian Rhythms, and Psychomotor Vigilance",
+   "year": 2005,
+   "cited_by": 400,
+   "authors": [
+    "Hans P. A. Van Dongen",
+    "David F. Dinges"
+   ],
+   "venue": "Clinics in Sports Medicine",
+   "type": "review",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3db812a4c33311ce99d8bc2fe2a3e0c7f3dcb02a",
+   "tldr": "Sleep restriction practiced on a chronic basis induces cumulative performance deficits of the same order of magnitude as observed during total sleep deprivation, and there are also considerable individual differences in the degree of vulnerability to performance impairment from sleep loss.",
+   "influential": 24,
+   "oa_pdf": "http://www.sportsmed.theclinics.com/article/S0278591904001437/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2071255461",
+   "doi": "https://doi.org/10.1016/s0165-1781(97)00050-4",
+   "title": "Affect recognition in schizophrenia: a function of global impairment or a specific cognitive deficit",
+   "year": 1997,
+   "cited_by": 369,
+   "authors": [
+    "Gary J. Bryson",
+    "Morris David Bell",
+    "Paul Henry Lysaker"
+   ],
+   "venue": "Psychiatry Research",
+   "type": "article",
+   "abstract": "To investigate cognitive variables related to affect recognition in schizophrenia, 63 subjects with DSM-III-R diagnoses of schizophrenia or schizoaffective disorder were administered a test battery which included the Bell-Lysaker Emotion Recognition Task (BLERT), Wisconsin Card Sorting Test (WCST), Wechsler Memory (WMS-R) and Adult Intelligence Scales (WAIS-R), Hopkins Verbal Learning Test, Gorham's Proverbs, and Continuous Performance Task (CPT). Coefficients revealed a moderate relationship between emotion recognition and WCST and CPT but no significant relationship with other test variables. Multiple regression analysis demonstrated that approximately one-third of the variance in BLERT scores could be explained by cognitive variables including the Digit Symbol Subtest, CPT, and Hopkins Verbal Learning Test. Other analyses demonstrated that subjects with moderate to severe affect recognition impairment had more perseverative errors, had fewer complete categories on the WCST and had more errors on the CPT. However, there were no significant differences on global measures of impairment such as WAIS-R IQs and Digit Symbol Substitution Test. The discussion focuses on deficits in affect recognition as a distinct feature which contributes to the heterogeneity of the disorder.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W1584103078",
+   "doi": "https://doi.org/10.1111/tct.12300",
+   "title": "‘The Diamond’: a structure for simulation debrief",
+   "year": 2015,
+   "cited_by": 345,
+   "authors": [
+    "Peter Jaye",
+    "Libby Thomas",
+    "Gabriel B. Reedy"
+   ],
+   "venue": "The Clinical Teacher",
+   "type": "article",
+   "abstract": "BACKGROUND: Despite debriefing being found to be the most important element in providing effective learning in simulation-based medical education reviews, there are only a few examples in the literature to help guide a debriefer. The diamond debriefing method is based on the technique of description, analysis and application, along with aspects of the advocacy-inquiry approach and of debriefing with good judgement. It is specifically designed to allow an exploration of the non-technical aspects of a simulated scenario. CONTEXT: The debrief diamond, a structured visual reminder of the debrief process, was developed through teaching simulation debriefing to hundreds of faculty members over several years. The diamond shape visually represents the idealised process of a debrief: opening out a facilitated discussion about the scenario, before bringing the learning back into sharp focus with specific learning points. Debriefing is the most important element in providing effective learning in simulation-based medical education reviews INNOVATION: The Diamond is a two-sided prompt sheet: the first contains the scaffolding, with a series of specifically constructed questions for each phase of the debrief; the second lays out the theory behind the questions and the process. IMPLICATION: The Diamond encourages a standardised approach to high-quality debriefing on non-technical skills. Feedback from learners and from debriefing faculty members has indicated that the Diamond is useful and valuable as a debriefing tool, benefiting both participants and faculty members. It can be used by junior and senior faculty members debriefing in pairs, allowing the junior faculty member to conduct the description phase, while the more experienced faculty member leads the later and more challenging phases. The Diamond gives an easy but pedagogically sound structure to follow and specific prompts to use in the moment.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/be159b223c7f4609a10280eaecbef6e65e71269e",
+   "tldr": "The diamond debriefing method is specifically designed to allow an exploration of the non‐technical aspects of a simulated scenario.",
+   "influential": 5,
+   "oa_pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/tct.12300"
+  },
+  {
+   "openalex": "https://openalex.org/W2028007028",
+   "doi": "https://doi.org/10.1177/002221949102400206",
+   "title": "Attention Deficit Disorder and Specific Reading Disability: Separate but Often Overlapping Disorders",
+   "year": 1991,
+   "cited_by": 318,
+   "authors": [
+    "Roscoe A. Dykman",
+    "Peggy T. Ackerman"
+   ],
+   "venue": "Journal of Learning Disabilities",
+   "type": "article",
+   "abstract": "Within a large (N = 182) heterogeneous sample of clinic-referred children with DSM-III-diagnosed attention deficit disorder (ADD), three behavioral subgroups were identified via cluster analysis of teacher ratings: 40% of the children had ADD with hyperactivity (ADDH), 30% had ADD with hyperactivity and aggressivity (ADDHA), and 31% had ADD without hyperactivity or aggressivity. Proportionally more girls were in the ADD-only subgroup. Over half the sample (n = 94) were poor readers, with 82 meeting discrepancy criteria for specific reading disability (RD). Proportionately more boys than girls met the RD criteria (9.2:1.0), whereas the sex ratio of males to females for the whole sample was 5.1 to 1.0. Focusing just on white males, the three behavioral subgroups were significantly different on convergent validity measures, such as other teacher ratings, parent ratings, and interview-elicited ratings of externalizing behavior, but were not different on such divergent validity measures as IQ and achievement scores, self-ratings, and laboratory performance tasks. Boys in the ADD sample who did not meet criteria for RD had significantly higher IQs than those who did, but subgroups with and without RD still differed significantly on WRAT-R reading and spelling scores with IQ covaried out. Both groups with and without RD could be differentiated from a control group on laboratory measures of sustained attention and impulse control. Methylphenidate benefited all subgroups equally, whether RD or not, and whether given a low (0.3 mg/kg) or high (0.6 mg/kg) dose.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/56f8a38cb3e3c659a3867b8f6b4a0ffcb4f3eacb",
+   "tldr": "Within a large (N = 182) heterogeneous sample of clinic-referred children with DSM-III-diagnosed attention deficit disorder (ADD), three behavioral subgroups were identified via cluster analysis of teacher ratings: 40% of the children had ADD with hyperactivity, 30% had ADDWith hyperactivity and aggressivity, and 31% hadADD without hyperactivity or aggressivity.",
+   "influential": 8,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2034921045",
+   "doi": "https://doi.org/10.1007/s10459-006-9039-x",
+   "title": "Understanding the influence of emotions and reflection upon multi-source feedback acceptance and use",
+   "year": 2006,
+   "cited_by": 316,
+   "authors": [
+    "Joan M. Sargeant",
+    "Karen V. Mann",
+    "Douglas E. Sinclair",
+    "Cees P. M. van der Vleuten",
+    "Job F. M. Metsemakers"
+   ],
+   "venue": "Advances in Health Sciences Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/79b1a32a52aa45386afcb1e42b26e9411c8b5332",
+   "tldr": "Negative feedback can evoke negative feelings and interfere with its acceptance, and helpful interventions may include raising awareness of the influence of emotions, assisting recipients to focus their feedback on performance tasks, and providing facilitated reflection on feedback.",
+   "influential": 10,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2152624502",
+   "doi": "https://doi.org/10.1348/000709905x51608",
+   "title": "Developmental dynamics between mathematical performance, task motivation, and teachers' goals during the transition to primary school",
+   "year": 2006,
+   "cited_by": 312,
+   "authors": [
+    "Kaisa Aunola",
+    "Esko Leskinen",
+    "Jari‐Erik Nurmi"
+   ],
+   "venue": "British Journal of Educational Psychology",
+   "type": "article",
+   "abstract": "BACKGROUND: It has been suggested that children's learning motivation and interest in a particular subject play an important role in their school performance, particularly in mathematics. However, few cross-lagged longitudinal studies have been carried out to investigate the prospective relationships between academic achievement and task motivation. Moreover, the role that the classroom context plays in this development is largely unknown. AIMS: The aim of the study was to investigate the developmental dynamics of maths-related motivation and mathematical performance during children's transition to primary school. The role of teachers' pedagogical goals and classroom characteristics on this development was also investigated. SAMPLE: A total of 196 Finnish children were examined four times: (0) in October during their preschool year; (1) in October and (2) April during their first grade of primary school; and (3) in October during their second grade. METHOD: Children's mathematical performance was tested at each measurement point. Task motivation was examined at measurement points 2, 3, and 4 using the Task-value scale for children. First-grade teachers were interviewed in November about their pedagogical goals and classroom characteristics. RESULTS AND CONCLUSIONS: The results showed that children's mathematical performance and related task motivation formed a cumulative developmental cycle: a high level of maths performance at the beginning of the first grade increased subsequent task motivation towards mathematics, which further predicted a high level of maths performance at the beginning of the second grade. The level of maths-related task motivation increased in those classrooms where the teachers emphasized motivation or self-concept development as their most important pedagogical goal.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f50323faab403d6f302382e0e8a854ff2e9ac3d4",
+   "tldr": "Investigation of the developmental dynamics of maths-related motivation and mathematical performance during children's transition to primary school in Finland showed that children's mathematical performance and related task motivation formed a cumulative developmental cycle.",
+   "influential": 8,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1988900908",
+   "doi": "https://doi.org/10.1016/j.cogbrainres.2004.08.011",
+   "title": "Source analysis of the N2 in a cued Go/NoGo task",
+   "year": 2004,
+   "cited_by": 312,
+   "authors": [
+    "Evelijne M. Bekker",
+    "J. Leon Kenemans",
+    "Marinus N. Verbaten"
+   ],
+   "venue": "Cognitive Brain Research",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1142314fe2ecc5352941d02df640d898a802fae0",
+   "tldr": "The source models of the NoGo-N2 consistently indicated bilateral dipole pairs in medial frontal regions in accordance with a generator in the anterior cingulate cortex.",
+   "influential": 23,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4384659608",
+   "doi": "https://doi.org/10.1145/3573051.3593393",
+   "title": "GPTeach: Interactive TA Training with GPT-based Students",
+   "year": 2023,
+   "cited_by": 308,
+   "authors": [
+    "Julia M. Markel",
+    "Steven G. Opferman",
+    "James A. Landay",
+    "Chris Piech"
+   ],
+   "venue": "ACM Conference on Learning @ Scale (L@S)",
+   "type": "conference-paper",
+   "abstract": "Interactive and realistic teacher training is hard to scale. This is a key issue for learning at scale, as inadequate preparation can negatively impact both students and teachers. What if we could make the teacher training experience more engaging and, as a downstream effect, reduce the potential for harm that teachers-in-training could inflict on students? We present GPTeach, an interactive chat-based teacher training tool that allows novice teachers to practice with simulated students. We performed two studies to evaluate GPTeach: one think-aloud study and one A/B test between our tool and a baseline. Participants took the role of a teaching assistant conducting office hours with two GPT-simulated students. We found that our tool provides the opportunity for teachers to get valuable teaching practice without the pressures of affecting real students, allowing them to iterate their responses both during and across sessions. Additionally, participants enjoyed flexibility in tailoring their responses according to the varied personas, needs, and learning goals. In this paper, we provide quantitative results and qualitative observations to inform future work in this area. We conclude with a discussion of actionable design ideas for such systems, as well as other ways to use this tool for evaluating teachers and students. GPTeach has recently been deployed into the teacher training component of an online course with over 800 novice teachers.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f601650f7bb23037cf8ef1d1568dcbb3a288c459",
+   "tldr": "This paper presents GPTeach, an interactive chat-based teacher training tool that allows novice teachers to practice with simulated students and finds that the tool provides the opportunity for teachers to get valuable teaching practice without the pressures of affecting real students.",
+   "influential": 12,
+   "oa_pdf": "https://dl.acm.org/doi/pdf/10.1145/3573051.3593393"
+  },
+  {
+   "openalex": "https://openalex.org/W2011512932",
+   "doi": "https://doi.org/10.1016/j.learninstruc.2004.06.014",
+   "title": "Extending the conceptual change approach to mathematics learning and teaching",
+   "year": 2004,
+   "cited_by": 302,
+   "authors": [
+    "Stella Vosniadou",
+    "Lieven Verschaffel"
+   ],
+   "venue": "Learning and Instruction",
+   "type": "editorial",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2d30f97c358d00c7c30d619946c8ea734dc921e1",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2074106908",
+   "doi": "https://doi.org/10.1111/j.1460-9568.1997.tb01376.x",
+   "title": "Bilateral Lesions of the Subthalamic Nucleus Induce Multiple Deficits in an Attentional Task in Rats",
+   "year": 1997,
+   "cited_by": 301,
+   "authors": [
+    "Christelle Baunez",
+    "Trevor William Robbins"
+   ],
+   "venue": "European Journal of Neuroscience",
+   "type": "article",
+   "abstract": "Lesioning the subthalamic nucleus (STN) has been suggested as possible therapy for the treatment of parkinsonism. Previous experiments investigating this hypothesis in rats confirmed that excitotoxic STN lesions alleviate the motor impairment induced by striatal dopamine depletion, which reproduced the degeneration observed in parkinsonism, but elicited presumed non-motor deficits such as premature responding, suggesting that the STN could be involved in other aspects of response control. The aim of the present study was to extend this analysis to choice paradigms. We thus investigated the behavioural effects of bilateral excitotoxic lesions of the STN in rats performing a five-choice test of divided and sustained visual attention, modelled on the human continuous performance task. This task required the animals to detect a brief visual stimulus presented in one of five possible locations and respond by a nose-poke in this illuminated hole within a fixed delay, for food reinforcement. Bilateral lesions of the STN severely impaired several aspects of performance, including discriminative accuracy, but also increased premature, anticipatory responding as well as perseverative panel pushes and nose-poke responses. While increasing the stimulus duration and reducing the waiting period for the stimulus partially alleviated the accuracy deficit and the premature responding deficit respectively, other deficits, such as perseverative panel pushes and nose-poke responses, were sustained under these conditions. Systemic injection of the mixed dopaminergic D1/D2 receptor antagonist, alpha-flupenthixol (0.03-0.18 mg/kg), reduced premature responses and perseverative panel pushing without affecting the perseverative nose-poke responses, suggesting that some of the deficits were independent of striatal dopaminergic transmission. These results suggest that STN lesions have multiple, dissociable effects on attentional performance, including discriminative deficits, impulsivity and perseverative behaviour. They are consistent in part with a hypothesized role of the STN in recent models of basal ganglia function in action selection and inhibition. The results also show that other aspects of behaviour should be monitored when examining the capacity of STN lesions to reverse the parkinsonian deficit induced by striatal dopamine depletion.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/67bdb3f2c3a0e7f4308580c7df971017f8ee115d",
+   "tldr": "The results suggest that STN lesions have multiple, dissociable effects on attentional performance, including discriminative deficits, impulsivity and perseverative behaviour, which is consistent with a hypothesized role of the STN in recent models of basal ganglia function in areaction selection and inhibition.",
+   "influential": 7,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2088196015",
+   "doi": "https://doi.org/10.1016/0742-051x(87)90015-1",
+   "title": "Processing and using information about students: A study of expert, novice, and postulant teachers",
+   "year": 1987,
+   "cited_by": 298,
+   "authors": [
+    "Kathy Carter",
+    "Donna S. Sabers",
+    "Katherine S. Cushing",
+    "Stefinee E. Pinnegar",
+    "David C. Berliner"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f19c3754925df37037925c23671d82724ac356a3",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2011533070",
+   "doi": "https://doi.org/10.1080/00220973.1997.9943455",
+   "title": "Mathematics Self-Efficacy and Mathematical Problem Solving: Implications of Using Different Forms of Assessment",
+   "year": 1997,
+   "cited_by": 277,
+   "authors": [
+    "Frank Pajares",
+    "M. David Miller"
+   ],
+   "venue": "The Journal of Experimental Education",
+   "type": "article",
+   "abstract": "The mathematics self-efficacy and problem-solving performance of 327 middle-school students were assessed using two forms of assessment (traditional multiple-choice vs. open-ended fill-in-the-blank). The purpose was to determine whether varying the assessment format would influence students' self-efficacy judgments or alter the relationship between self-efficacy and performance. No differences in self-efficacy resulted from the different forms of assessment Students who took the multiple-choice performance test obtained higher scores than did students who took the open-ended test The latter group had poorer calibration, that is, the degree to which students' judgments of their capability reflect their actual competence. This finding suggests that students' self-perceptions of their mathematics capability may be less accurate than has previously been reported or that students' familiarity with traditional assessment formats creates an expectancy of a performance task that is multiple choice in nature; this expectancy influences self-efficacy judgments regardless of the format used to assess confidence. Differences in the format for assessing self-efficacy and performance altered the predictive utility of self-efficacy judgments. These differences must be accounted for in subsequent studies before researchers can make sound generalizations about the strength of the self-efficacy/performance relationship or the accuracy of students' self-perceptions.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5f27dd048cb8d2e274c85991fa23d7826bd32169",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2024692051",
+   "doi": "https://doi.org/10.1016/s0005-7894(75)80056-6",
+   "title": "The behavioral assessment of social competence in males",
+   "year": 1975,
+   "cited_by": 240,
+   "authors": [
+    "Hal S. Arkowitz",
+    "Edward H. Lichtenstein",
+    "Kevin McGovern",
+    "Patricia A. Hines"
+   ],
+   "venue": "Behavior Therapy",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f9c362625d7f40df986fd47c4d5b62cf932bba11",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2991269005",
+   "doi": "https://doi.org/10.1080/15434303.2019.1692347",
+   "title": "Assessment Literacy or Language Assessment Literacy: Learning from the Teachers",
+   "year": 2019,
+   "cited_by": 233,
+   "authors": [
+    "Tziona Levi",
+    "Ofra Inbar‐Lourie"
+   ],
+   "venue": "Language Assessment Quarterly",
+   "type": "article",
+   "abstract": "The conceptualization of language assessment literacy (LAL) is currently a subject of debate in the language testing community, especially with regard to the role language components play in this construct. This is part of a broader discussion of generic and discipline-specific assessment literacy. Previous research on language teachers’ LAL aimed to uncover whether self-reported assessment knowledge complies with pre-established definitions. What transpired in the current study is a move in the opposite direction: following a generic course on assessment literacy, language teachers were asked to apply the course contents to their language-teaching objectives in designing a test and a performance task. Content analysis of the assessment artifacts created by 16 English and Hebrew teachers, points at partial employment of the generic assessment features acquired, with a more scant application and consideration of language-related construct components required as part of LAL for language assessment. LAL emerged as a process-oriented phenomenon, requiring an amalgamation of AL with language-related components but also with context-relevant variables.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/fd605c9a8f44565d6739883cd515bd7ba27300b9",
+   "tldr": null,
+   "influential": 7,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2070842225",
+   "doi": "https://doi.org/10.5665/sleep.2010",
+   "title": "Trait-Like Vulnerability to Total and Partial Sleep Loss",
+   "year": 2012,
+   "cited_by": 223,
+   "authors": [
+    "Tracy L. Rupp",
+    "Nancy Jo Wesensten",
+    "Thomas J. Balkin"
+   ],
+   "venue": "SLEEP",
+   "type": "article",
+   "abstract": "OBJECTIVE: To determine the extent to which individual differences in vulnerability to total sleep deprivation also reflect individual differences in vulnerability to multiple nights of sleep restriction. DESIGN: Two sleep loss conditions (order counterbalanced) separated by 2 to 4 weeks: (a) total sleep deprivation (TSD) of 2 nights (63 h continuous wakefulness); (b) sleep restriction (SR) of 7 nights of 3 h nightly time in bed (TIB). Both conditions were preceded by 7 in-laboratory nights with 10 h nightly TIB; and followed by 3 recovery nights with 8 h nightly TIB. Measures of cognitive performance (psychomotor vigilance, working memory [1-Back], and mathematical processing), objective alertness, subjective sleepiness, and mood were obtained at regular intervals under both conditions. Intra-class correlation coefficients (ICC) were computed using outcome metrics averaged over the last day (08:00-20:00) of TSD and SR. SETTING: Residential sleep/performance testing facility. PARTICIPANTS: Nineteen healthy adults (ages 18-39; 11 males, 8 females). INTERVENTIONS: 2 nights of TSD and 7 nights SR (3 h nightly TIB). RESULTS: volunteers who displayed greater vulnerability to TSD displayed greater vulnerability to SR on cognitive performance tasks (ICC: PVT lapses = 0.89; PVT speed = 0.86; 1-Back = 0.88; mathematical processing = 0.68, Ps < 0.05). In addition, trait-like responsivity to TSD/SR was found for mood variables vigor (ICC = 0.91), fatigue (ICC = 0.73), and happiness (ICC = 0.85) (all Ps < 0.05). CONCLUSION: Resilience to sleep loss is a trait-like characteristic that reflects an individual's ability to maintain performance during both types of sleep loss (SR and TSD). Whether the findings extend to sleep schedules other than those investigated here (63 h of TSD and 7 nights of 3 h nightly TIB) will be the focus of future studies.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/139ee913284a9e17abc89525b3a1945f865ad332",
+   "tldr": "Resilience to sleep loss is a trait-like characteristic that reflects an individual's ability to maintain performance during both types of sleep loss (SR and TSD) whether the findings extend to sleep schedules other than those investigated here.",
+   "influential": 11,
+   "oa_pdf": "http://europepmc.org/articles/PMC3397820"
+  },
+  {
+   "openalex": "https://openalex.org/W4415796713",
+   "doi": "https://doi.org/10.52202/079017-2721",
+   "title": "SocraticLM: Exploring Socratic Personalized Teaching with Large Language Models",
+   "year": 2024,
+   "cited_by": 222,
+   "authors": [
+    "Jiayu Liu",
+    "Zhenya Huang",
+    "Tong Xiao",
+    "Jing Jie Sha",
+    "Jinze Wu",
+    "Qi Liu",
+    "Shijin Wang",
+    "Enhong Chen"
+   ],
+   "venue": "neural information processing systems",
+   "type": "conference-paper",
+   "abstract": "Large language models (LLMs) are considered a crucial technology for advancing intelligent education since they exhibit the potential for an in-depth understanding of teaching scenarios and providing students with personalized guidance. Nonetheless, current LLM-based application in personalized teaching predominantly follows a \"Question-Answering\" paradigm, where students are passively provided with answers and explanations. In this paper, we propose SocraticLM, which achieves a Socratic \"Thought-Provoking\" teaching paradigm that fulfills the role of a real classroom teacher in actively engaging students in the thought process required for genuine problem-solving mastery. To build SocraticLM, we first propose a novel \"Dean-Teacher-Student\" multi-agent pipeline to construct a new dataset, SocraTeach, which contains $35$K meticulously crafted Socratic-style multi-round (equivalent to $208$K single-round) teaching dialogues grounded in fundamental mathematical problems. Our dataset simulates authentic teaching scenarios, interacting with six representative types of simulated students with different cognitive states, and strengthening four crucial teaching abilities. SocraticLM is then fine-tuned on SocraTeach with three strategies balancing its teaching and reasoning abilities. Moreover, we contribute a comprehensive evaluation system encompassing five pedagogical dimensions for assessing the teaching quality of LLMs. Extensive experiments verify that SocraticLM achieves significant improvements in the teaching performance, outperforming GPT4 by more than 12\\%. Our dataset and code is available at https://github.com/Ljyustc/SocraticLM.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e35e2ec365efcf6b901968041ab20316a75430d0",
+   "tldr": "This paper proposes SocraticLM, which achieves a Socratic “Thought-Provoking” teaching paradigm that fulfills the role of a real classroom teacher in actively engaging students in the thought process required for genuine problem-solving mastery.",
+   "influential": 4,
+   "oa_pdf": "https://proceedings.neurips.cc/paper_files/paper/2024/file/9bae399d1f34b8650351c1bd3692aeae-Paper-Conference.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2163635758",
+   "doi": "https://doi.org/10.1016/j.neuropsychologia.2014.11.014",
+   "title": "Bilingualism modulates dual mechanisms of cognitive control: Evidence from ERPs",
+   "year": 2014,
+   "cited_by": 191,
+   "authors": [
+    "Julia Morales",
+    "Carolina Yudes",
+    "Carlos J. Gómez‐Ariza",
+    "M. Teresa Bajo"
+   ],
+   "venue": "Neuropsychologia",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e5f6fa0d79a96e3d911326f0922127312ea64ada",
+   "tldr": "The results strongly indicate that bilingualism facilitates an effective adjustment between both components of cognitive control, and join others in suggesting that a better understanding of the cognitive benefits of bilingualism may require consideration of a multi-component perspective.",
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2111998656",
+   "doi": "https://doi.org/10.1111/j.1528-1167.2010.02652.x",
+   "title": "Simultaneous EEG, fMRI, and behavior in typical childhood absence seizures",
+   "year": 2010,
+   "cited_by": 180,
+   "authors": [
+    "Rachel Berman",
+    "Michiro Negishi",
+    "Matthew L. Vestal",
+    "Marisa N. Spann",
+    "Mi Hae Chung",
+    "Xiaoxiao Bai",
+    "Michael J. Purcaro",
+    "Joshua E. Motelow",
+    "Nathan B. Danielson",
+    "Linda Dix‐Cooper",
+    "Miro Enev",
+    "Edward John Novotny",
+    "Robert Todd Constable",
+    "Hal Blumenfeld"
+   ],
+   "venue": "Epilepsia",
+   "type": "article",
+   "abstract": "PURPOSE: Absence seizures cause transient impairment of consciousness. Typical absence seizures occur in children, and are accompanied by 3-4-Hz spike-wave discharges (SWDs) on electroencephalography (EEG). Prior EEG-functional magnetic resonance imaging (fMRI) studies of SWDs have shown a network of cortical and subcortical changes during these electrical events. However, fMRI during typical childhood absence seizures with confirmed impaired consciousness has not been previously investigated. METHODS: We performed EEG-fMRI with simultaneous behavioral testing in 37 children with typical childhood absence epilepsy (CAE). Attentional vigilance was evaluated by a continuous performance task (CPT), and simpler motor performance was evaluated by a repetitive tapping task (RTT). RESULTS: SWD episodes were obtained during fMRI scanning from 9 patients among the 37 studied. fMRI signal increases during SWDs were observed in the thalamus, frontal cortex, primary visual, auditory, somatosensory, and motor cortex, and fMRI decreases were seen in the lateral and medial parietal cortex, cingulate gyrus, and basal ganglia. Omission error rate (missed targets) with SWDs during fMRI was 81% on CPT and 39% on RTT. For those seizure epochs during which CPT performance was impaired, fMRI changes were seen in cortical and subcortical structures typically involved in SWDs, whereas minimal changes were observed for the few epochs during which performance was spared. DISCUSSION: These findings suggest that typical absence seizures involve a network of cortical-subcortical areas necessary for normal attention and primary information processing. Identification of this network may improve understanding of cognitive impairments in CAE, and may help guide development of new therapies for this disorder.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/235439ec0556de254f54f25a60f6508da635215e",
+   "tldr": "FMRI is performed during typical childhood absence seizures with confirmed impaired consciousness with a network of cortical and subcortical changes shown during these electrical events.",
+   "influential": 4,
+   "oa_pdf": "http://europepmc.org/articles/PMC2953613"
+  },
+  {
+   "openalex": "https://openalex.org/W2059968384",
+   "doi": "https://doi.org/10.3200/ctch.52.3.87-92",
+   "title": "Using the Case Method to Facilitate Learning",
+   "year": 2004,
+   "cited_by": 178,
+   "authors": [
+    "Julie C. Kunselman",
+    "Kathrine A. Johnson"
+   ],
+   "venue": "College Teaching",
+   "type": "article",
+   "abstract": "Case studies were applied in six courses to help students (1) understand complex and complicated issues and describe interrelated processes; (2) discuss policy- and decision-making ideologies that either are politically or socially charged; and (3) engage in informative and focused classroom discussion. Students' written comments and scaled responses suggest that the case method was an effective way to enhance student learning. Standardized student evaluations also suggest benefits in applying case studies specifically in criminal justice courses and more generally in other areas of social sciences and professional studies.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7bbc2fb520b6877d3b615111af9939ad4adf6d9c",
+   "tldr": null,
+   "influential": 12,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2775475677",
+   "doi": "https://doi.org/10.1016/j.arr.2017.12.004",
+   "title": "Poor cognitive ageing: Vulnerabilities, mechanisms and the impact of nutritional interventions",
+   "year": 2017,
+   "cited_by": 175,
+   "authors": [
+    "Sophie Miquel",
+    "Claire Champ",
+    "Jon E.L. Day",
+    "Esther Aarts",
+    "Ben A. Bahr",
+    "Martijntje J. Bakker",
+    "Diána Bánáti",
+    "Vittorio Calabrese",
+    "Tommy Cederholm",
+    "John F. Cryan",
+    "Louise Dye",
+    "Jonathan A. Farrimond",
+    "Anikó Kőrösi",
+    "Sophie Layé",
+    "Stuart R. Maudsley",
+    "Dragan Milenković",
+    "M. Hasan Mohajeri",
+    "John Sijben",
+    "Alina Solomon",
+    "Jeremy P. E. Spencer",
+    "Sandrine Thuret",
+    "Wim Vanden Berghe",
+    "David Vauzour",
+    "Bruno J. Vellas",
+    "Keith Andrew Wesnes",
+    "Peter Willatts",
+    "Raphael Wittenberg",
+    "Lucie Geurts"
+   ],
+   "venue": "Ageing Research Reviews",
+   "type": "review",
+   "abstract": "BACKGROUND: Ageing is a highly complex process marked by a temporal cascade of events, which promote alterations in the normal functioning of an individual organism. The triggers of normal brain ageing are not well understood, even less so the factors which initiate and steer the neuronal degeneration, which underpin disorders such as dementia. A wealth of data on how nutrients and diets may support cognitive function and preserve brain health are available, yet the molecular mechanisms underlying their biological action in both normal ageing, age-related cognitive decline, and in the development of neurodegenerative disorders have not been clearly elucidated. OBJECTIVES: This review aims to summarise the current state of knowledge of vulnerabilities that predispose towards dysfunctional brain ageing, highlight potential protective mechanisms, and discuss dietary interventions that may be used as therapies. A special focus of this paper is on the impact of nutrition on neuroprotection and the underlying molecular mechanisms, and this focus reflects the discussions held during the 2nd workshop 'Nutrition for the Ageing Brain: Functional Aspects and Mechanisms' in Copenhagen in June 2016. The present review is the most recent in a series produced by the Nutrition and Mental Performance Task Force under the auspice of the International Life Sciences Institute Europe (ILSI Europe). CONCLUSION: Coupling studies of cognitive ageing with studies investigating the effect of nutrition and dietary interventions as strategies targeting specific mechanisms, such as neurogenesis, protein clearance, inflammation, and non-coding and microRNAs is of high value. Future research on the impact of nutrition on cognitive ageing will need to adopt a longitudinal approach and multimodal nutritional interventions will likely need to be imposed in early-life to observe significant impact in older age.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/fcba05cf64b5c40dfda897dc64023960f3833c8e",
+   "tldr": "Coupling studies of cognitive ageing with studies investigating the effect of nutrition and dietary interventions as strategies targeting specific mechanisms, such as neurogenesis, protein clearance, inflammation, and non-coding and microRNAs is of high value.",
+   "influential": 4,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S1568163717302064/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2123494653",
+   "doi": "https://doi.org/10.1093/schbul/sbl044",
+   "title": "The Consortium on the Genetics of Endophenotypes in Schizophrenia: Model Recruitment, Assessment, and Endophenotyping Methods for a Multisite Collaboration",
+   "year": 2006,
+   "cited_by": 171,
+   "authors": [
+    "Monica E. Calkins",
+    "Dorcas J. Dobie",
+    "Kristin S. Cadenhead",
+    "Ann Olincy",
+    "Robert Freedman",
+    "Michael Foster Green",
+    "Tiffany A. Greenwood",
+    "Raquel E. Gur",
+    "Ruben C Gur",
+    "Gregory A. Light",
+    "Jim Mintz",
+    "Keith H. Nuechterlein",
+    "Allen D. Radant",
+    "Nicholas J. Schork",
+    "Larry J. Seidman",
+    "Larry J. Siever",
+    "Jeremy M. Silverman",
+    "William S. Stone",
+    "Neal R. Swerdlow",
+    "Debby W. Tsuang",
+    "Ming T. Tsuang",
+    "Bruce I. Turetsky",
+    "David L. Braff"
+   ],
+   "venue": "Schizophrenia Bulletin",
+   "type": "article",
+   "abstract": "BACKGROUND: The Consortium on the Genetics of Schizophrenia (COGS) is an ongoing, National Institute of Mental Health-funded, 7-site collaboration investigating the occurrence and genetic architecture of quantitative endophenotypes related to schizophrenia. The purpose of this article is to provide a description of the COGS structure and methods, including participant recruitment and assessment. METHODS: The hypothesis-driven recruitment strategy ascertains families that include a proband with a Diagnostic and Statistical Manual of Mental Disorders, Fourth Edition diagnosis of schizophrenia, and at least one unaffected full sibling available for genotyping and endophenotyping, along with parents available for genotyping and (optional depending on age) endophenotyping. The family structure is selected to provide contrast in quantitative endophenotypic traits and thus to maximize the power of the planned genetic analyses. Probands are recruited from many sources including clinician referrals, local National Alliance for the Mentally Ill chapters, and advertising via the media. All participants undergo a standardized protocol that includes clinical characterization, a blood draw for genotyping, and endophenotype assessments (P50 suppression, prepulse inhibition, antisaccade performance, continuous performance tasks, letter-number span, verbal memory, and a computerized neurocognitive battery). Investigators participate in weekly teleconferences to coordinate and evaluate recruitment, clinical assessment, endophenotyping, and continuous quality control of data gathering and analyses. Data integrity is maintained through use of a highly quality-assured, centralized web-based database. RESULTS: As of February 2006, 355 families have been enrolled and 688 participants have been endophenotyped, including schizophrenia probands (n = 154, M:F = 110:44), first-degree biological relatives (n = 343, M:F = 151:192), and community comparison subjects (n = 191, M:F = 81:110). DISCUSSION: Successful multisite genetics collaborations must institute standardized methodological criteria for assessment and recruitment that are clearly defined, well communicated, and uniformly applied. In parallel, studies utilizing endophenotypes require strict adherence to criteria for cross-site data acquisition, equipment calibration and testing and software equivalence, and continuous quality assurance for many measures obtained across sites. This report describes methods and presents the ",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3abadc851f1da61e945a476dd157642312b4bc4c",
+   "tldr": "The structure of the COGS is presented as a model of multisite endophenotypes genetic studies and demographic information after the first 2 years of data collection is provided on a sample for whom the behavioral data and genetics of endophenotype performance will be fully characterized in future articles.",
+   "influential": 5,
+   "oa_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2632302/pdf/sbl044.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2724863856",
+   "doi": "https://doi.org/10.1177/0022487117702574",
+   "title": "Uncovering the Skills That Preservice Teachers Bring to Teacher Education: The Practice of Eliciting a Student’s Thinking",
+   "year": 2017,
+   "cited_by": 145,
+   "authors": [
+    "Meghan M. Shaughnessy",
+    "Timothy A. Boerst"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "Although teacher education is the formal means by which novices are prepared for teaching, they come having already had significant experience in schools. Preservice teachers have formed habits of “teaching” which influence their learning to teach. This article reports a study of the specific knowledge of and skills with teaching practice that novices bring to teacher education with respect to one teaching practice, eliciting student thinking in elementary mathematics, and describes the use of a standardized teaching simulation to learn about novices’ skills. The findings reveal details about preservice teachers’ skills and habits of practice at the point that they enter formal teacher preparation. Preservice teachers’ ways of carrying out this particular practice are categorized into three distinct categories: (a) skills that need to be learned, (b) skills that can be built on, and (c) approaches that need to be unlearned.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/fbb6d71e153dec5c22729718a9cf8bbd89bec4cb",
+   "tldr": null,
+   "influential": 7,
+   "oa_pdf": "https://journals.sagepub.com/doi/pdf/10.1177/0022487117702574"
+  },
+  {
+   "openalex": "https://openalex.org/W1659949061",
+   "doi": "https://doi.org/10.1007/s10857-015-9318-7",
+   "title": "Working at the intersection of teacher knowledge, teacher beliefs, and teaching practice: a multiple-case study",
+   "year": 2015,
+   "cited_by": 91,
+   "authors": [
+    "Charalambos Y. Charalambous"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b04d3dabac0162a2c36ffe6ac0749df21704f677",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3080615502",
+   "doi": "https://doi.org/10.1002/tea.21659",
+   "title": "Simulations as practice‐based spaces to support elementary teachers in learning how to facilitate argumentation‐focused science discussions",
+   "year": 2020,
+   "cited_by": 80,
+   "authors": [
+    "Jamie N. Mikeska",
+    "Heather Howell"
+   ],
+   "venue": "Journal of Research in Science Teaching",
+   "type": "article",
+   "abstract": "In order to deepen students' understanding of natural phenomenon and how scientific knowledge is constructed, it is critical that science teachers learn how to engage students in productive scientific argumentation. Simulations for teachers are one possible solution to providing practice‐based spaces where novices can approximate the work of facilitating argumentation‐focused science discussions. This study's purpose is to examine how preservice elementary teachers (PSETs) engage in this ambitious teaching practice within an online simulated classroom composed of five upper elementary student avatars. In this study, which is part of a larger research project, we developed and used four performance tasks to provide opportunities for PSETs to practice facilitating argumentation‐focused science discussions within a simulated classroom. The student avatars were controlled on the backend by a human‐in‐the‐loop who was trained to respond to the teachers' prompts in real time using predesigned student thinking profiles and specific technology, such as voice modulation software. We used analysis of transcripts from the PSETs' video‐recorded discussions to examine how the PSETs engaged the student avatars in scientific argumentation, with particular attention to the teaching moves that supported argument construction and argument critique. We also used survey and interview data to examine how the PSETs viewed the usefulness of these simulation‐based tools to support their learning. Findings show that there was variability in the extent to which the PSETs engaged the student avatars in argument construction and argument critique and the teaching moves that the PSETs used to do so. Results also indicated that PSETs strongly perceive the value of using such tools within teacher education. Implications for the potential of simulations to provide insights into novices' ability to engage students in scientific argumentation and to support them in learning in and from their practice, including how to productively integrate these tools in teacher education, are discussed.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2dbfc57c8ba11731883578ae83fd557fb20c2b13",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3023394394",
+   "doi": "https://doi.org/10.1007/s10857-020-09461-5",
+   "title": "I think I made a mistake: How do prospective teachers elicit the thinking of a student who has made a mistake?",
+   "year": 2020,
+   "cited_by": 68,
+   "authors": [
+    "Meghan M. Shaughnessy",
+    "Rosalie A. DeFino",
+    "Erin Pfaff",
+    "Merrie L. Blunk"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "Interactions around unexpected, incorrect, or dis-preferred responses can be powerful sites of learning for both teachers and students. The information that teachers uncover through probing student thinking can then guide their pedagogical response. We report on a study of prospective teachers’ skills and capabilities around a particular problem of practice: eliciting student thinking when a student has an incorrect answer. In this case, if the student’s thinking is sufficiently probed, the student is able to recognize the mistake and revise their work. Focusing on prospective teachers at the beginning of a teacher preparation program, we illustrate how knowledge of this kind of eliciting skill can be gathered through the use of a live teaching simulation. Our findings reveal that these prospective teachers were more fluent with eliciting the student’s process than the student’s conceptual understanding. Further, they focused more on eliciting the revised method and/or solution than asking about why the mistake was made. We consider the findings in terms of the skills brought by prospective teachers that could be built upon in teacher education, skills that need to be learned, and skills that need to be unlearned.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f8d6dd6ae5f671d859790d9788bc042caebec09e",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10857-020-09461-5.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4313364577",
+   "doi": "https://doi.org/10.1177/00224871221142842",
+   "title": "Do Simulated Teaching Experiences Impact Elementary Preservice Teachers’ Ability to Facilitate Argumentation-Focused Discussions in Mathematics and Science?",
+   "year": 2022,
+   "cited_by": 65,
+   "authors": [
+    "Jamie N. Mikeska",
+    "Heather Howell",
+    "Devon Kinsey"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "Recently scholars have advocated for using teachers’ practice as a site for teacher learning. The recent proliferation of online, digital spaces, including simulated classrooms, has paved the way for novel approaches within practice-based teacher education. Yet, limited research has investigated the extent to which and how the use of online, simulated teaching experiences promote teacher learning of core teaching practices. The purpose of this study was to examine whether and how integrating simulated teaching experiences into teacher education coursework impacts preservice teacher (PST) learning. Findings showed that the use of simulated teaching experiences within elementary teacher education methods courses resulted in evidence of statistically significant growth in PSTs’ ability to engage in one core teaching practice: facilitating argumentation-focused discussions.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b837d4aca83c17b21d86a3dcc5649f0e069a007c",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4405023229",
+   "doi": "https://doi.org/10.1016/j.learninstruc.2024.102070",
+   "title": "Using design thinking for developing pre-service teachers’ creativity in designing teaching plans to promote interactive learning in mathematics",
+   "year": 2024,
+   "cited_by": 52,
+   "authors": [
+    "Eduard M. Albay",
+    "Delia V. Eisma"
+   ],
+   "venue": "Learning and Instruction",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ec1afb486164869066d2b465326592874a8494af",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3135163038",
+   "doi": "https://doi.org/10.3389/feduc.2021.604568",
+   "title": "Selecting Mathematical Tasks for Assessing Student’s Understanding: Pre-Service Teachers’ Sensitivity to and Adaptive Use of Diagnostic Task Potential in Simulated Diagnostic One-To-One Interviews",
+   "year": 2021,
+   "cited_by": 48,
+   "authors": [
+    "Stephanie Kron",
+    "Daniel Sommerhoff",
+    "Maike Achtner",
+    "Stefan Ufer"
+   ],
+   "venue": "Frontiers in Education",
+   "type": "article",
+   "abstract": "Teachers’ diagnostic competences are regarded as highly important for classroom assessment and teacher decision making. Prior conceptualizations of diagnostic competences as judgement accuracy have been extended to include a wider understanding of what constitutes a diagnosis; novel models of teachers’ diagnostic competences explicitly include the diagnostic process as the core of diagnosing. In this context, domain-general and mathematics-specific research emphasizes the importance of tasks used to elicit student cognition. However, the role of (mathematical) tasks in diagnostic processes has not yet attracted much systematic empirical research interest. In particular, it is currently unclear whether teachers consider diagnostic task potential when selecting tasks for diagnostic interviews and how this relationship is shaped by their professional knowledge. This study focuses on pre-service mathematics teachers’ selection of tasks during one-to-one diagnostic interviews in live simulations. Each participant worked on two 30 mins interviews in the role of a teacher, diagnosing a student’s mathematical understanding of decimal fractions. The participants’ professional knowledge was measured afterward. Trained assistants played simulated students, who portrayed one of four student case profiles, each having different mathematical (mis-)conceptions of decimal fractions. For the interview, participants could select tasks from a set of 45 tasks with different diagnostic task potentials. Two aspects of task selection during the diagnostic processes were analyzed: participants’ sensitivity to the diagnostic potential, which was reflected in higher odds for selecting tasks with high potential than tasks with low potential, and the adaptive use of diagnostic task potential, which was reflected in task selection influenced by a task’s diagnostic potential in combination with previously collected information about the student’s understanding. The results show that participants vary in their sensitivity to diagnostic task potential, but not in their adaptive use. Moreover, participants’ content knowledge had a significant effect on their sensitivity. However, the effects of pedagogical content and pedagogical knowledge did not reach significance. The results highlight that pre-service teachers require further support to effectively attend to diagnostic task potential. Simulations were used for assessment purposes in this study, and they appear promising for this purpo",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ab80acdd4fca17a4e99dcfd8dbdd7ae7f4896a16",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://www.frontiersin.org/articles/10.3389/feduc.2021.604568/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4412765522",
+   "doi": "https://doi.org/10.3389/feduc.2025.1621269",
+   "title": "Using scaffolds to support preservice teachers’ reflective practice",
+   "year": 2025,
+   "cited_by": 40,
+   "authors": [
+    "Tina L. Chaseley",
+    "Sara Abercrombie"
+   ],
+   "venue": "Frontiers in Education",
+   "type": "article",
+   "abstract": "Introduction The primary purpose of this study was to examine the impact of various types of reflection prompt scaffolds on preservice teachers’ metacognitive and problem-solving abilities. Methods Participants were preservice teachers in an educational technology course within an accredited teacher education program. Mixed-methods data were collected using a cycle of reflection beginning with concrete and authentic situations encountered during a simulated teaching activity and resulting in reflective observation through blogs. Two rounds of teaching and reflection occurred, with blog reflections scaffolded by two types of prompts: traditional descriptive and critical incident. Qualitative and quantitative data were analyzed separately and findings were integrated across phases and data type. Results Results indicated that the type of scaffold impacted ill-structured problem-solving, pedagogical reasoning processes, metacognition, and reflective thinking in various ways. Discussion Implications for teacher education are discussed.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3b259f4f5c12477b9146113fd0b24ab8430e6acd",
+   "tldr": "Examination of the impact of various types of reflection prompt scaffolds on preservice teachers’ metacognitive and problem-solving abilities indicated that the type of scaffold impacted ill-structured problem-solving, pedagogical reasoning processes, metacognition, and reflective thinking in various ways.",
+   "influential": 0,
+   "oa_pdf": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2025.1621269/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3159595624",
+   "doi": "https://doi.org/10.3389/feduc.2021.626666",
+   "title": "Exploring the Process of Preservice Teachers’ Diagnostic Activities in a Video-Based Simulation",
+   "year": 2021,
+   "cited_by": 39,
+   "authors": [
+    "Elias Codreanu",
+    "Daniel Sommerhoff",
+    "Sina A. Huber",
+    "Stefan Ufer",
+    "Tina Seidel"
+   ],
+   "venue": "Frontiers in Education",
+   "type": "article",
+   "abstract": "Formative assessment of student learning is a challenging task in the teaching profession. Both teachers’ professional vision and their pedagogical content knowledge of specific subjects such as mathematics play an important role in assessment processes. This study investigated mathematics preservice teachers’ diagnostic activities during a formative assessment task in a video-based simulation. It examined which mathematical content was important for the successful assessment of the simulated students’ mathematical argumentation skills. Beyond that, the preservice teachers’ use of different diagnostic activities was assessed and used as an indicator of their knowledge-based reasoning during the assessment situation. The results showed that during the assessment, the mathematical content focused on varied according to the level of the simulated students’ mathematical argumentation skills. In addition, explaining what had been noticed was found to be the most difficult activity for the participants. The results suggest that the examined diagnostic activities are helpful in detecting potential challenges in the assessment process of preservice teachers that need to be further addressed in teacher education. In addition, the findings illustrate that a video-based simulation may have the potential to train specific diagnostic activities by means of additional instructional support.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/baa8b017e8a621ce7dd340d638a7c6e44c4fe3e1",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://www.frontiersin.org/articles/10.3389/feduc.2021.626666/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2913067588",
+   "doi": "https://doi.org/10.1016/j.tate.2019.02.002",
+   "title": "Learning to facilitate discussions: Collaborations in practice-based teacher education",
+   "year": 2019,
+   "cited_by": 36,
+   "authors": [
+    "Pam Grossman",
+    "Elham Kazemi",
+    "Sarah Schneider Kavanagh",
+    "Megan Loef Franke",
+    "Elizabeth Dutro"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "editorial",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c0ffae37670855af809e80938ab99f6fe249d4aa",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2139999854",
+   "doi": "https://doi.org/10.1037/0022-0663.88.3.572",
+   "title": "Conceptual maps and simulated teaching episodes as indicators of competence in teaching elementary mathematics.",
+   "year": 1996,
+   "cited_by": 35,
+   "authors": [
+    "Rebecca L. Gómez",
+    "Oakley D. Hadfield",
+    "Lynn Dale Housner"
+   ],
+   "venue": "Journal of Educational Psychology",
+   "type": "article",
+   "abstract": "Network representation was used to assess knowledge obtained during a teaching methodology course in elementary mathematics. Participants were the course instructor, 4 teacher educators, and 53 prospective teachers. Relatedness ratings on key terms were used to construct associative networks. Teacher educator networks shared significant similarities to the course instructor's network, and similarities between the teacher educator and prospective teacher networks were as predictive of course grades as similarity to the course instructor. Fourteen of the prospective teachers participated in a simulated teaching task. Network similarity predicted teaching for conceptual understanding, as did final course grade, and was more predictive than were either exams or lab scores. The advantage of associative networks may be in representing patterns of concept relations underlying mental models of teaching. Teaching for conceptual understanding has become one of the fundamental components of reform movements in mathematics education. Educational researchers and professional associations alike are advocating a greater emphasis",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f46281bc48bc1ed61670060827af96c5ba5232f6",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2753452968",
+   "doi": "https://doi.org/10.5951/mathteaceduc.6.1.0009",
+   "title": "Using Simulated Teaching Experiences to Perturb Preservice Teachers' Mathematics Questioning Practices",
+   "year": 2017,
+   "cited_by": 34,
+   "authors": [
+    "Corey Webel",
+    "Kimberly A. Conner"
+   ],
+   "venue": "Mathematics Teacher Educator",
+   "type": "article",
+   "abstract": "In this article, we report on efforts to develop a set of Web-based teaching simulations within the Lesson Sketch platform to support shifts in how preservice elementary teachers (PSTs) enact and evaluate their questioning practices in response to specific examples of students' mathematical thinking. The simulations included storyboard depictions of classroom situations, along with prompts for the PSTs to first analyze mathematical thinking and then construct, select, and analyze the effects of possible teacher questions. Participants included 54 PSTs across 5 sections of a mathematics content/methods class. Data were analyzed to document how PSTs enacted and reflected on their questioning practices in the context of these Lesson Sketch simulations. In this article, we focus on 2 storyboard depictions of classroom situations and describe how each appeared to provide different opportunities for PSTs to revise their ideas about questioning.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5d29ba6302653772be1ebf453b037512d1c443f6",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2973996549",
+   "doi": "https://doi.org/10.1007/s11858-019-01089-x",
+   "title": "Reflecting on the troubling relationship between teacher knowledge and instructional quality and making a case for using an animated teaching simulation to disentangle this relationship",
+   "year": 2019,
+   "cited_by": 31,
+   "authors": [
+    "Charalambos Y. Charalambous"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/69abd74754bf574eec05951eea61b41a56572422",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2750609467",
+   "doi": "https://doi.org/10.46743/2160-3715/2017.2893",
+   "title": "Successful with STEM? A Qualitative Case Study of Pre-Service Teacher Perceptions",
+   "year": 2017,
+   "cited_by": 30,
+   "authors": [
+    "Stacie Hoffer Nowikowski"
+   ],
+   "venue": "The Qualitative Report",
+   "type": "article",
+   "abstract": "This research is a qualitative case study of pre-service teachers’ experiences with a Science, Technology, Engineering, and Mathematics (STEM) module during a middle level interdisciplinary course in the teaching of mathematics and science. Data were collected through document analysis of participant reflection journals (during six distinct stem tasks) and college curriculum as well as an analysis of researcher observations of the STEM activities. While the first and last tasks were reflective and designed to identify pre-existing STEM experiences and post-module knowledge, respectively, the other four STEM tasks simulated student-centered STEM activities common to the middle level classroom. The data were analyzed for patterns and significant experiences among participants. Findings indicated that participants perceived little to no experiences with STEM in K-12 education and other college courses despite contradicting data from required college coursework. As the module progressed, participants developed improved self-efficacy and expanded definitions for the teaching of STEM at the middle level. Future recommendations include more purposeful connection of teaching methodology and STEM content courses taught in isolation. Additional research is needed in more consistent and authentic STEM field placements for the continued growth and support of STEM in middle level teacher preparation.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3122916721",
+   "doi": "https://doi.org/10.29333/ejmste/9574",
+   "title": "Preservice Teachers’ Use of Computational Thinking to Facilitate Inquiry-based Practical Work in Multiple-deprived Classrooms",
+   "year": 2021,
+   "cited_by": 29,
+   "authors": [
+    "Maria Tsakeni"
+   ],
+   "venue": "Eurasia Journal of Mathematics, Science and Technology Education",
+   "type": "article",
+   "abstract": "Inquiry-based practical work (IBPW) is one of the innovative instructional strategies in science education. Science teacher preparation programmes play a role in preparing preservice teachers to facilitate IBPW in classrooms located in different school settings, including multiple-deprived classrooms. The adverse conditions against the successful implementation of IBPW found in multiple-deprived classrooms provide problems that preservice teachers will have to solve in their future classrooms. It is against this background that this study explored how preservice science teachers used computational thinking as a problem-solving strategy when facilitating IBPW in multiple-deprived classrooms. Using a single-case exploratory study, the experiences of 16 preservice physical sciences teachers were elicited through lesson planning, simulated teaching, and reflection. The data collected were analysed through thematic-content-analysis techniques. Findings indicate how through the use of computational thinking, participants were able to solve problems that had the potential to inhibit the implementation of IBPW.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/dbfb3aedefe24ff715437b9d21e1e05207b6452f",
+   "tldr": "This study explored how preservice science teachers used computational thinking as a problem-solving strategy when facilitating IBPW in multiple-deprived classrooms, and indicated how through the use of computational thinking, participants were able to solve problems that had the potential to inhibit the implementation of I BPW.",
+   "influential": 1,
+   "oa_pdf": "https://www.ejmste.com/download/preservice-teachers-use-of-computational-thinking-to-facilitate-inquiry-based-practical-work-in-9574.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W1540961284",
+   "doi": "https://doi.org/10.7275/d4yd-kn59",
+   "title": "A Study of Pre-Service Teachers: Is it Really Mathematics Anxiety?",
+   "year": 2009,
+   "cited_by": 29,
+   "authors": [
+    "Guillory Bryant"
+   ],
+   "venue": "ScholarWorks@UMassAmherst (University of Massachusetts Amherst)",
+   "type": "dissertation",
+   "abstract": "This research study was motivated by a hypothesis, generated on the basis of formal and informal observations, personal and professional experiences, discussions with prospective teachers and a pilot study conducted by this author; that pre-service teachers have a high level of mathematics anxiety and negative attitudes about mathematics. The primary purpose of this research was to examine the relationship between mathematics anxiety and pre-service teachers. The secondary purposes of this study were to examine the relationship between anxiety and performance and to examine the relationship between math anxiety, test anxiety, and stereotype threat. A quantitative experimental research design was used to investigate the research questions. The population consisted of prospective teachers at colleges and universities in Louisiana. The sets of data are mathematics anxiety of prospective teachers, a test anxiety inventory and a mathematics performance task. A personal data questionnaire was used to gather demographic information and attitudinal information about the participants. The implications of this study for elementary teacher education programs point to increased attention on the mathematics anxiety of pre-service teachers. This process is two-fold. One, it is recommended that pre-service teachers be made aware of their mathematics anxiety level and their attitudes about mathematics and two, it is recommended that teacher education programs acknowledge and address the importance of these affective variables and their role in pedagogy.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ccb7c98b03ed55ed4ed75de57b6dd746324ba644",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3176898793",
+   "doi": "https://doi.org/10.1108/ils-10-2020-0234",
+   "title": "Authenticity perceptions in virtual environments",
+   "year": 2021,
+   "cited_by": 25,
+   "authors": [
+    "Jamie N. Mikeska",
+    "Heather Howell"
+   ],
+   "venue": "Information and Learning Sciences",
+   "type": "article",
+   "abstract": "Purpose This paper aims to examine three distinct aspects of authenticity that pre-service teachers (PSTs) experience when they engage with virtual classroom environments to develop their content-intensive instructional practice – task authenticity, student avatar authenticity and performance authenticity – and their perceptions about the usefulness of the simulated teaching experience to support their learning. Design/methodology/approach This paper explored these conceptions of authenticity and usefulness within a larger research study whose goal was to develop virtual environment tools to help elementary PSTs learn how to engage in one ambitious teaching practice: facilitating discussions that engage students in argumentation. To examine these aspects of authenticity and usefulness, this paper used a general qualitative deductive analysis approach to examine data from 104 interviews with 26 case study teachers and examined patterns in PSTs’ perceptions within and across interviews and authenticity aspects. Findings While these PSTs strongly value the utility of these tools to support their learning, findings point to variation in their perceptions of authenticity. Findings showed that most PSTs perceived the tasks as an authentic representation of the work of teaching. However, their perceptions of task authenticity did not always align with their perceptions of avatar or performance authenticity. Originality/value This paper argues that these three aspects of authenticity relate to, but expand upon, the broader notions of presence and plausibility noted in the literature on virtual environments and should be taken up more directly in future studies of users’ perceptions of virtual environments both within and outside of educational contexts.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/26b08f573ecbe832bad75d362436b00cd68c7fde",
+   "tldr": "It is argued that these three aspects of authenticity relate to, but expand upon, the broader notions of presence and plausibility noted in the literature on virtual environments and should be taken up more directly in future studies of users’ perceptions of virtual environments both within and outside of educational contexts.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1965935039",
+   "doi": "https://doi.org/10.1177/0042085914542658",
+   "title": "Constructing and Role-Playing Student Avatars in a Simulation of Teaching Algebra for Diverse Learners",
+   "year": 2014,
+   "cited_by": 25,
+   "authors": [
+    "Tingting Ma",
+    "Irving A. Brown",
+    "Gerald Kulm",
+    "Trina J. Davis",
+    "Chance W. Lewis",
+    "G. Donald Allen"
+   ],
+   "venue": "Urban Education",
+   "type": "article",
+   "abstract": "From the perspectives of Graduate Research Assistants (GRAs), this study examines the design and implementation of a simulated teaching environment in Second Life ( SL) for prospective teachers to teach algebra for diverse learners. Drawing upon the Learning-for-Use framework, the analyses provide evidence on the development of student avatars in construction and role-playing activities. The study reveals challenges, procedures, and suggestions for future simulations. This study also calls for research efforts toward preparing mathematics teachers for cultural diversity.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/45595f6241b60ae89e22f1731bd2f86add962c30",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W7117108821",
+   "doi": "https://doi.org/10.1016/j.tate.2025.105355",
+   "title": "AI versus teacher feedback in developing pre-service teachers’ teaching self-efficacy: A Quasi-experimental study in simulated teaching",
+   "year": 2025,
+   "cited_by": 24,
+   "authors": [
+    "Chengming Zhang",
+    "Min Hu",
+    "Weidong Wu",
+    "Yanfen Chen",
+    "Kai Wang",
+    "Tianhang Gao",
+    "Qiong Fu"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/de110eaa54f420311083740c4f9ee299a7647b96",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4384828443",
+   "doi": "https://doi.org/10.3389/feduc.2023.1141063",
+   "title": "Promoting adaptive intervention competence for teaching simulations and mathematical modelling with digital tools: theoretical background and empirical analysis of a university course in teacher education",
+   "year": 2023,
+   "cited_by": 24,
+   "authors": [
+    "Sebastian Gerber",
+    "Jascha Quarder",
+    "Gilbert Greefrath",
+    "Hans-Stefan Siller"
+   ],
+   "venue": "Frontiers in Education",
+   "type": "article",
+   "abstract": "Providing adaptive, independence-preserving and theory-guided support to students in dealing with real-world problems in mathematics lessons is a major challenge for teachers in their professional practice. This paper examines this challenge in the context of simulations and mathematical modelling with digital tools: in addition to mathematical difficulties when autonomously working out individual solutions, students may also experience challenges when using digital tools. These challenges need to be closely examined and diagnosed, and might – if necessary – have to be overcome by intervention in such a way that the students can subsequently continue working independently. Thus, if a difficulty arises in the working process, two knowledge dimensions are necessary in order to provide adapted support to students. For teaching simulations and mathematical modelling with digital tools, more specifically, these knowledge dimensions are: pedagogical content knowledge about simulation and modelling processes supported by digital tools (this includes knowledge about phases and difficulties in the working process) and pedagogical content knowledge about interventions during the mentioned processes (focussing on characteristics of suitable interventions as well as their implementation and effects on the students’ working process). The two knowledge dimensions represent cognitive dispositions as the basis for the conceptualisation and operationalisation of a so-called adaptive intervention competence for teaching simulations and mathematical modelling with digital tools. In our article, we present a domain-specific process model and distinguish different types of teacher interventions. Then we describe the design and content of a university course at two German universities aiming to promote this domain-specific professional adaptive intervention competence, among others. In a study using a quasi-experimental pre-post design (N = 146), we confirm that the structure of cognitive dispositions of adaptive intervention competence for teaching simulations and mathematical modelling with digital tools can be described empirically by a two-dimensional model. In addition, the effectiveness of the course is examined and confirmed quantitatively. Finally, the results are discussed, especially against the background of the sample and the research design, and conclusions are derived for possibilities of promoting professional adaptive intervention competence in university course",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6a7eee92de9a370e7adba9af77cf5b3fd74ab6d4",
+   "tldr": "The design and content of a university course at two German universities aiming to promote this domain-specific professional adaptive intervention competence for teaching simulations and mathematical modelling with digital tools are described and the effectiveness of the course is examined and confirmed quantitatively.",
+   "influential": 1,
+   "oa_pdf": "https://www.frontiersin.org/articles/10.3389/feduc.2023.1141063/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4313418767",
+   "doi": "https://doi.org/10.1016/j.tate.2022.103979",
+   "title": "Inside the black box: How elementary teacher educators support preservice teachers in preparing for and learning from online simulated teaching experiences",
+   "year": 2022,
+   "cited_by": 24,
+   "authors": [
+    "Jamie N. Mikeska",
+    "Heather Howell",
+    "Devon Kinsey"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/21efe8832c8fdb1ac6e781c4c5f917e4a5c36b44",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/am/pii/S0742051X22003547"
+  },
+  {
+   "openalex": "https://openalex.org/W4322485696",
+   "doi": "https://doi.org/10.1007/s10857-023-09570-x",
+   "title": "The use of a scriptwriting task as a window into how prospective teachers envision teacher moves for supporting student reasoning",
+   "year": 2023,
+   "cited_by": 21,
+   "authors": [
+    "Victoria Shure",
+    "Peter Liljedahl"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "The development of mathematical reasoning skills has increasingly been of focus for the teaching and learning of mathematics. This research utilizes a teaching simulation using the methodology of scriptwriting, in which prospective teachers are asked to complete a script of a dialogue from a classroom simulation involving fraction multiplication and division with justification, assisting fictional students to work through their difficulties and helping them to justify their reasoning. Such tasks allow for the examination of the prospective teacher moves to support student reasoning through their imagined action and choice of words. Scripts from forty-one prospective primary teachers were examined for the study, and five clusters based on the type of teacher move for supporting student reasoning were found. Overall, the prospective teachers emphasized the elicitation and facilitation of students’ ideas. The cluster analysis, however, provided a nuanced examination of the cohort’s teacher moves. While cluster one saw the highest incident of eliciting teacher moves, albeit only in the low potential category, clusters two and three mostly used facilitating teacher moves, but varied in their use of high and low potential moves. Cluster four concentrated moves on facilitating, eliciting, and responding to student reasoning. Cluster five employed teacher moves from all main categories, with some instances of high potential moves in all categories except extending student reasoning, which can better support reasoning. The prospective mathematics teachers’ scripts and the five clusters that were found during analysis are discussed with implications for future teacher education and the support of building mathematical reasoning.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f2557e05043120786c3b46b6f88cfa2b93f16fcf",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10857-023-09570-x.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4379468419",
+   "doi": "https://doi.org/10.28945/5121",
+   "title": "Playable Experiences Through Technologies: Opportunities and Challenges for Teaching Simulation Learning and Extended Reality Solution Creation",
+   "year": 2023,
+   "cited_by": 21,
+   "authors": [
+    "Zi Siang See",
+    "Susan Ledger",
+    "Lizbeth Goodman",
+    "Benjamin Matthews",
+    "Donovan Jones",
+    "Shanna M. Fealy",
+    "Wooi Har Ooi",
+    "Manisha Amin"
+   ],
+   "venue": "Journal of Information Technology Education: Innovations in Practice",
+   "type": "article",
+   "abstract": "Aim/Purpose: This paper describes a technologies education model for introducing Simulation Learning and Extended Reality (XR) solution creation skills and knowledge to students at the tertiary education level, which is broadly applicable to higher education-based contexts of teaching and learning. Background: This work is made possible via the model’s focus on advancing knowledge and understanding of a range of digital resources, and the processes and production skills to teach and produce playable educational digital content, including classroom practice and applications. Methodology: Through practice-based learning and technology as an enabler, to inform the development of this model, we proposed a mixed-mode project-based approach of study within a transdisciplinary course for Higher Education students from the first year through to the post-graduate level. Contribution: An argument is also presented for the utility of this model for upskilling Pre-service Teachers’ (PSTs) pedagogical content knowledge in Technologies, which is especially relevant to the Australian curriculum context and will be broadly applicable to various educative and non-Australian settings. Findings: Supported by practice-based research, work samples and digital projects of Simulation Learning and XR developed by the authors are demonstrated to ground the discussion in examples; the discussion that is based around some of the challenges and the technical considerations, and the scope of teaching digital solutions creation is provided. Recommendations for Practitioners: We provide a flexible technologies teaching and learning model for determining content for inclusion in a course designed to provide introductory Simulation Learning and XR solution creation skills and knowledge. Recommendation for Researchers: The goal was to provide key criteria and an outline that can be adapted by academic researchers and learning designers in various higher education-based contexts of teaching and inclusive learning design focused on XR. Impact on Society: We explore how educators work with entities in various settings and contexts with different priorities, and how we recognise expertise beyond the institutional interests, beyond discipline, and explore ‘what is possible’ through digital technologies for social good and inclusivity. Future Research: The next step for this research is to investigate and explore how XR and Simulation Learning could be utilised to accelerate student learning in ",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/53b14ddf0cca4ce764de956339cd02043c4e5b9b",
+   "tldr": "A technologies education model for introducing Simulation Learning and Extended Reality solution creation skills and knowledge to students at the tertiary education level is described, which is broadly applicable to higher education-based contexts of teaching and learning.",
+   "influential": 0,
+   "oa_pdf": "https://www.jite.org/documents/Vol22/JITE-IIPv22p067-090See9061.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4398781721",
+   "doi": "https://doi.org/10.1080/08878730.2024.2357090",
+   "title": "Using Simulations or Rehearsals in Teacher Preparation Coursework: Learning from Preservice Social Studies Teacher Experiences to Inform Future Practice",
+   "year": 2024,
+   "cited_by": 20,
+   "authors": [
+    "William Waychunas"
+   ],
+   "venue": "The Teacher Educator",
+   "type": "article",
+   "abstract": "Research on practice-based teacher education [PBTE], such as rehearsals or teaching simulations, assumes that preservice teachers [PSTs] prefer such practical approaches in comparison to more theoretical work. Few studies test this assumption or incorporate PSTs voices and perspectives on PBTE approaches. This study draws on survey data and interviews from secondary history/social studies PSTs to investigate the benefits and challenges they experienced with practice-based coursework. PSTs found more authentic and active aspects of preparation (e.g., clinical work, teaching simulations, and instructional feedback) as more important for developing their practice than passive and theoretical activities (e.g., readings, discussion, and essays). Teaching simulations also cultivated communities of practice where PSTs engaged in productive struggle and surfaced equity considerations. Participants reported that rehearsals can serve as representations of practice that supplement, and in some cases supplant, experiences in clinical placements. Considerations for effectively enacting rehearsals or simulations within preparation coursework are also discussed.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/70f43eb2170738a2bf168df12f5dd00303945bb3",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  }
+ ]
+}

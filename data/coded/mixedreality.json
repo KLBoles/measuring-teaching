@@ -1,0 +1,111 @@
+{
+  "id": "mixedreality",
+  "name": "Mixed-reality simulations (e.g., Mursion, TeachLivE)",
+  "short": "Mixed-reality simulation",
+  "kind": "measure",
+  "category": "Approximation of practice / performance task",
+  "subject": "Content-general",
+  "grades": "K–12",
+  "developer": "TLE TeachLivE was developed at the University of Central Florida (Dieker, Hughes, Hynes and colleagues); Mursion is a commercial platform that grew out of TeachLivE",
+  "summary": "In a mixed-reality simulation a candidate teaches a small class of student avatars on a screen. A trained human 'interactor' voices and moves the avatars in real time, so the avatars respond to what the teacher actually says and does. Programs use the simulations as a low-risk place to practice and receive coaching, and some researchers use them as a standardized setting for assessing specific teaching skills.",
+  "dimensions": [],
+  "format": "Short live sessions (studies report sessions of about 10 minutes, often repeated) with avatars controlled by a trained interactor using digital puppetry. Scenarios target specific skills; candidate performance is usually rated by observers on the targeted behaviors. Scoring tools are project-specific, not part of the platform.",
+  "practice_domains": [
+    "Classroom environment & management",
+    "Relational & emotional support",
+    "Orchestrating discussion & discourse"
+  ],
+  "tq_layer": [
+    "Enacted instructional practice"
+  ],
+  "pbte_uses": [
+    "Approximation (scoring rehearsals/simulations)",
+    "Feedback & coaching",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Used or adapted with PSTs",
+  "preservice_notes": "Most PST studies use the simulator for classroom management, behavior-specific praise and error correction, special education practices, parent or co-teacher conversations, and building confidence before practicum (W2517199833, W2934620737, W3154807745, W3201465414). Cohen and colleagues used it as a 'practice space and standardized assessment platform' and found that brief directive coaching between sessions produced large gains in candidates' skills (W3008309614, W3203016949). Mathematics-specific uses are uncommon in this harvest; a review found preservice teachers were the most studied group but that research was mostly qualitative or single-subject (W2911946673).",
+  "evidence_notes": "Experimental work shows skills practiced in the simulator can improve with coaching, though coaching effects were smaller for participants not enrolled in a preparation program (W3203016949). Some studies report transfer of targeted behaviors to real classrooms with varying proficiency (W2517199833, W3013030117). Critiques and cautions in the abstracts include candidate stress and performance anxiety (W2934620737), an initial drop in self-efficacy after the first 30 minutes (W2952982076), a research base that is largely qualitative and self-report (W2911946673), and AI-generated feedback that was less nuanced than expert feedback (W4411015105). Critiques about how avatars represent students (for example racial or behavioral stereotyping) did not appear in the harvested abstracts and should be checked in the wider literature.",
+  "access": "Licensed or certification required",
+  "access_note": "Mursion and TeachLivE-based labs are subscription or institutional services that include trained interactors.",
+  "considerations": [
+    "Decide what you will score before the session; the platform supplies the practice setting, not a validated rubric.",
+    "Pair sessions with targeted coaching; the strongest effects in the harvest come from coaching between sessions.",
+    "Review how avatars are portrayed (race, language, behavior) before use, since scripted student 'misbehavior' can reinforce stereotypes.",
+    "Plan for candidate anxiety: short repeated sessions and low-stakes framing help.",
+    "Check whether scenarios involve real mathematical thinking; many available scenarios center on behavior management."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W2156943463",
+      "why": "Overview of TeachLivE and simulated environments in teacher education"
+    },
+    {
+      "openalex": "https://openalex.org/W2911946673",
+      "why": "Review of TeachLivE research: topics, participants, methods and gaps"
+    },
+    {
+      "openalex": "https://openalex.org/W4387904293",
+      "why": "Developers' review of past, present and future mixed-reality research"
+    },
+    {
+      "openalex": "https://openalex.org/W3008309614",
+      "why": "Randomized study using the simulator as a practice space and standardized assessment platform for coaching"
+    },
+    {
+      "openalex": "https://openalex.org/W3203016949",
+      "why": "Five replications on robustness of coaching effects in simulated sessions"
+    },
+    {
+      "openalex": "https://openalex.org/W4214837604",
+      "why": "Systematic scoping review of physical and mixed-reality simulation in preservice training"
+    },
+    {
+      "openalex": "https://openalex.org/W2934620737",
+      "why": "Feasibility and acceptability study noting stress and performance anxiety"
+    }
+  ],
+  "pst_papers": [
+    {
+      "openalex": "https://openalex.org/W3008309614",
+      "why": "105 prospective teachers randomly assigned to coaching conditions between simulation sessions"
+    },
+    {
+      "openalex": "https://openalex.org/W3203016949",
+      "why": "Teacher candidates and undergraduates coached in simulated classroom sessions"
+    },
+    {
+      "openalex": "https://openalex.org/W2517199833",
+      "why": "Preservice special educators practiced praise and error correction, with generalization measured in classrooms"
+    },
+    {
+      "openalex": "https://openalex.org/W2934620737",
+      "why": "62 preservice teachers used TeachLivE for classroom management practice"
+    },
+    {
+      "openalex": "https://openalex.org/W3154807745",
+      "why": "Randomized comparison of simulation plus coaching versus traditional practice"
+    },
+    {
+      "openalex": "https://openalex.org/W2952982076",
+      "why": "PST self-efficacy across 30, 60 or 90 minutes of exposure"
+    },
+    {
+      "openalex": "https://openalex.org/W2973591215",
+      "why": "Case study of 13 PSTs' Mursion session alongside field experience (TLDR only)"
+    },
+    {
+      "openalex": "https://openalex.org/W4411015105",
+      "why": "Compared LLM and expert feedback to PSTs after simulations on controversial issues"
+    }
+  ],
+  "related": [
+    "spt",
+    "rehearsal"
+  ],
+  "verify": [
+    "Published critiques of avatar stereotyping (e.g., racialized or behavior-problem avatars) were not in the harvested abstracts and should be sourced separately",
+    "Current pricing and access terms for Mursion and TeachLivE",
+    "Session lengths vary by study; the 10-minute figure comes from Dieker et al. (W3013030117)"
+  ]
+}

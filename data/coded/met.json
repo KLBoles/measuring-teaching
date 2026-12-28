@@ -1,0 +1,69 @@
+{
+  "id": "met",
+  "name": "Measures of Effective Teaching (MET) Project",
+  "short": "MET",
+  "kind": "evidence",
+  "category": "Evidence base",
+  "subject": "Content-general",
+  "grades": "Upper elementary through high school (mathematics and English language arts, plus some high school courses)",
+  "developer": "Research partnership led by Thomas Kane, Douglas Staiger and colleagues, funded by the Bill & Melinda Gates Foundation",
+  "summary": "MET was a large US study of nearly 3,000 volunteer teachers. It tested how well classroom observations, student perception surveys and student achievement gains identify effective teaching. It scored video-recorded lessons with five observation instruments: FFT, CLASS, PLATO, MQI and UTOP. In a second year teachers were randomly assigned to classes, which allowed a stronger test of the measures. Its findings, and the many secondary analyses of its public data, are the main evidence base on how reliable observation protocols are and how they behave in practice.",
+  "dimensions": [
+    "Classroom observation (FFT, CLASS, PLATO, MQI, UTOP)",
+    "Student perception survey (Tripod)",
+    "Student achievement gains (state and supplemental tests)"
+  ],
+  "format": "Lessons were video-recorded and scored by trained raters using five observation instruments. Students completed Tripod surveys, and value-added was estimated on state tests and on more demanding supplemental tests. In 2010–11, teachers were randomly assigned to classrooms to test whether the 2009–10 measures predicted later student achievement.",
+  "practice_domains": [
+    "Classroom environment & management",
+    "Relational & emotional support",
+    "Task selection & cognitive demand",
+    "Mathematical precision & richness",
+    "Orchestrating discussion & discourse"
+  ],
+  "tq_layer": [
+    "Enacted instructional practice",
+    "Classroom interactions & climate",
+    "Student experience"
+  ],
+  "pbte_uses": [
+    "Field observation (practicum/student teaching)",
+    "Feedback & coaching",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Little PST evidence found",
+  "preservice_notes": "MET studied practicing teachers, but its lessons transfer directly to observing pre-service teachers. A single observation by one supervisor is a weak basis for judgment. Ratings are affected by the placement classroom. Generic and math-specific protocols see different things. Observation is most trustworthy when observers are trained and calibrated (W3088852397). MET's public video library has also been used to study practices that its instruments did not capture, such as culturally responsive teaching (W4309756588). One harvested chapter examines the instructional quality of mathematics student teachers in the US and Japan (W2594763387), but its abstract is not available.",
+  "evidence_notes": "Composites of observations, student surveys and value-added from 2009–10 predicted which teachers produced higher achievement after random assignment, and the gains were about the size expected (W2724539252). All five observation instruments were tested as sources of feedback (W1862185716). Observation and survey scores were somewhat more stable from year to year than value-added, but reclassification rates were high (W1973660751). FFT scores had only a modest year-to-year correlation (W2143685597). Observation ratings were lower for teachers of classes with more low-achieving, Black, Hispanic or male students, and random assignment indicates this was not due to real differences in teacher quality (W2556979109, W2276065988). How measures are weighted, and where cut-scores fall, strongly changes teachers' ratings (W13051759, W2521115177, W2749611138).",
+  "access": "Varies/unclear",
+  "access_note": "Reports and briefs are freely available; the MET longitudinal database and videos are available to researchers through ICPSR under restricted-use agreements.",
+  "considerations": [
+    "Observe more than once and with more than one observer. A single lesson scored by a single rater is unreliable, and adding lessons and observers raises reliability more than lengthening one observation. For candidates, combine supervisor and mentor observations across several lessons before making any high-stakes judgment.",
+    "The instruments differed less than expected. All five were positively but modestly related to achievement gains, and math-specific tools (MQI, UTOP) highlight mathematical quality that generic tools (FFT, CLASS) do not. Pick a protocol for what you want candidates to learn, and pair a generic tool with a math-specific one.",
+    "Expect low scores on ambitious practice. Across instruments, ratings were highest for classroom management and climate and lowest for practices such as questioning, discussion and cognitive challenge, which is also where candidates need most support.",
+    "Student surveys add a reliable, inexpensive view. In MET, Tripod scores were stable and predictive, which supports gathering student feedback on candidates' teaching as formative evidence (W2548512122).",
+    "Combine measures thoughtfully, and read scores in context. Equal-weight composites capture what the measures have in common, while composites built to predict test scores are less reliable (W13051759, W2521115177). Observation scores also reflect the classroom a candidate is placed in (W2556979109). Rater training, certification and calibration matter as much as the choice of rubric (W3088852397)."
+  ],
+  "key_papers": [
+    {"openalex": "https://openalex.org/W1862185716", "why": "Main MET report on the five observation instruments, combined with surveys and achievement gains"},
+    {"openalex": "https://openalex.org/W2724539252", "why": "Random-assignment validation of the composite measure"},
+    {"openalex": "https://openalex.org/W13051759", "why": "Technical paper on weighting multiple measures into a composite"},
+    {"openalex": "https://openalex.org/W2521115177", "why": "Reliability and accuracy of different ways of combining measures"},
+    {"openalex": "https://openalex.org/W1973660751", "why": "Year-to-year stability of observation and student survey measures"},
+    {"openalex": "https://openalex.org/W2556979109", "why": "Observation ratings influenced by classroom composition and teacher gender"},
+    {"openalex": "https://openalex.org/W2888698557", "why": "Cross-subject consistency of CLASS and Tripod in elementary classrooms"},
+    {"openalex": "https://openalex.org/W3088852397", "why": "Practical guide to building trustworthy observation systems, based on MET"}
+  ],
+  "pst_papers": [
+    {"openalex": "https://openalex.org/W2594763387", "why": "Instructional quality of mathematics student teachers in the US and Japan (abstract not available; check how MET is used)"}
+  ],
+  "related": ["class", "fft", "mqi", "utop", "tripod"],
+  "verify": [
+    "Reliability finding: one observation by one rater has low reliability, and reliability rises more with additional lessons and different observers than with longer observations (MET brief 'Ensuring Fair and Reliable Measures' and Ho & Kane's school-personnel study; not in the harvest).",
+    "Instrument comparison: all five instruments were positively but modestly associated with value-added, and differences among them were small (from general knowledge of Gathering Feedback for Teaching; the harvested abstract lists the instruments but not the results).",
+    "Score patterns: ratings were highest for classroom management and climate and lowest for questioning, discussion and cognitive challenge.",
+    "Student surveys: Tripod scores were more reliable than single observations and predicted achievement gains in other classes.",
+    "Composite weights: MET recommended giving value-added roughly 33–50% of a composite, balancing predictive power and reliability.",
+    "Grades covered (commonly given as 4–9 plus selected high school courses) and the number of districts.",
+    "How W2594763387 relates to MET (its abstract is missing)."
+  ]
+}

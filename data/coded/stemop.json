@@ -1,0 +1,63 @@
+{
+  "id": "stemop",
+  "name": "STEM Observation Protocol",
+  "short": "STEM-OP",
+  "kind": "measure",
+  "category": "Observation protocol (content-general)",
+  "subject": "STEM",
+  "grades": "K–12",
+  "developer": "Emily A. Dare and colleagues",
+  "summary": "STEM-OP is a 10-item observation protocol for measuring the degree of integrated STEM teaching in K–12 science and engineering classrooms. It was designed for both research and practice, including coaching, professional learning and the preparation of pre-service teachers. It is STEM-specific rather than mathematics-specific.",
+  "dimensions": [
+    "Relating content to students' lives",
+    "Contextualizing student learning",
+    "Developing multiple solutions",
+    "Cognitive engagement in STEM",
+    "Integrating STEM content",
+    "Student agency",
+    "Student collaboration",
+    "Evidence-based reasoning",
+    "Technology practices in STEM",
+    "STEM career awareness"
+  ],
+  "format": "Each of the 10 items has four descriptive levels, scored 0 to 3. It was developed over about 18 months from a 79-item draft, using more than 2,000 classroom videos of integrated STEM lessons. It has been used with video and live observation, and one study found no significant difference between observing live and from audio recordings.",
+  "practice_domains": [
+    "Task selection & cognitive demand",
+    "Student sense-making & agency",
+    "Orchestrating discussion & discourse",
+    "Planning"
+  ],
+  "tq_layer": ["Enacted instructional practice"],
+  "pbte_uses": [
+    "Decomposition (naming components of practice)",
+    "Field observation (practicum/student teaching)",
+    "Feedback & coaching",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Little PST evidence found",
+  "preservice_notes": "The developers say STEM-OP could be useful in preparing pre-service teachers (W3190000074). However, no harvested study used it with them. Secondary science teachers found it useful for reflecting on and planning their integrated STEM teaching, and the authors suggest starting professional learning by assessing what teachers already do (W4410084810).",
+  "evidence_notes": "The development papers describe the instrument's construction from a large video corpus (W3190000074). Applied to 2,030 lessons, STEM-OP showed that teachers often missed chances to relate content to students' lives, develop multiple solutions and use evidence-based reasoning (W4391562350). Scores vary across days of a unit, and reaching top scores on all items in one lesson is rare (W4401547187). Lessons that included mathematics scored higher on nearly all items, yet the mathematical tasks were mostly of low cognitive demand (W4318687074).",
+  "access": "Varies/unclear",
+  "access_note": "Published by the developers in conference and journal papers; check with them for the full rubric and any training materials.",
+  "considerations": [
+    "It was built for science and engineering classrooms. In those classrooms mathematics is usually present but low in demand (W4318687074), so it is a weak lens on mathematics teaching itself.",
+    "It may be useful for programs that prepare teachers for integrated STEM courses, or for elementary candidates who teach across subjects.",
+    "Do not expect one lesson to show all 10 items; score across a unit or treat items as planning goals (W4401547187).",
+    "Teachers found it useful for reflection and planning, which suggests using it formatively with candidates rather than for evaluation (W4410084810)."
+  ],
+  "key_papers": [
+    {"openalex": "https://openalex.org/W3190000074", "why": "Design and development of the protocol"},
+    {"openalex": "https://openalex.org/W4391562350", "why": "Item list and use with 2,030 lessons across content areas and grade levels"},
+    {"openalex": "https://openalex.org/W4401547187", "why": "Variation in scores across daily lessons and full curriculum units"},
+    {"openalex": "https://openalex.org/W4318687074", "why": "Mathematics presence and cognitive demand in integrated STEM lessons"},
+    {"openalex": "https://openalex.org/W4410084810", "why": "Teachers' use of STEM-OP for reflection"},
+    {"openalex": "https://openalex.org/W4408211009", "why": "Use in museum field trips; live vs. audio observation modes"}
+  ],
+  "pst_papers": [],
+  "related": ["rtop", "utop", "taskanalysis"],
+  "verify": [
+    "Developer institutional affiliation.",
+    "Whether reliability statistics (e.g., interrater agreement) have been published.",
+    "Many harvest hits were Dutch-language noise matching 'stem op'; only the Dare et al. line of work concerns this instrument."
+  ]
+}

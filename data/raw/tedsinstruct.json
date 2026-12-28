@@ -1,0 +1,162 @@
+{
+ "id": "tedsinstruct",
+ "name": "TEDS-Instruct observation instrument",
+ "query": "\"TEDS-Instruct\" OR (TEDS AND observation AND \"teaching quality\")",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 6,
+  "preservice": 2,
+  "preservice_math": 2
+ },
+ "by_year": {
+  "2025": 3,
+  "2017": 1,
+  "2020": 1,
+  "2022": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W3002372465",
+   "doi": "https://doi.org/10.1007/s11858-020-01128-y",
+   "title": "Profiles of mathematics teachers’ competence and their relation to instructional quality",
+   "year": 2020,
+   "cited_by": 165,
+   "authors": [
+    "Sigrid Blömeke",
+    "Gabriele Kaiser",
+    "Johannes König",
+    "Armin Jentsch"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "Most of the research examining the relation between instructional quality (INQUA) and mathematics teachers’ competence was restricted to a limited set of competence facets. Furthermore, mostly variable-oriented approaches were applied that assume homogeneity of teacher competence. In our study, teacher competence is conceptualized as a comprehensive multi-dimensional construct including a broad range of subject-specific and generic facets regarding mathematics teachers’ knowledge, skills and beliefs, all assessed in a standardized way with well-established instruments. In our person-oriented approach, applying latent profile analysis, we examined whether it was possible to identify subgroups of teachers with different competence profiles. These profiles were then related to the generic and subject-specific INQUA implemented. The exploratory study was carried out with 77 secondary mathematics teachers from Germany as part of the projects TEDS Instruct and TEDS Validate. The data revealed four competence profiles that differed quantitatively and qualitatively. The profiles were related to different types of INQUA, and the relations indicate a need of strong levels of knowledge and skills for high INQUA but a lesser relevance of learning beliefs related to the dynamic nature of mathematics. In addition, our results indicate a need of a stronger subject-specific operationalization of INQUA in contrast to previously dominating generic conceptualizations.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/95131d01e9d5bce0767ec1bbc09b257bce60ae9d",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s11858-020-01128-y.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4412754093",
+   "doi": "https://doi.org/10.1007/s11858-025-01722-y",
+   "title": "Mathematics teaching quality in classrooms of different compositions in Norway",
+   "year": 2025,
+   "cited_by": 11,
+   "authors": [
+    "Trude Nilsen",
+    "Bas Senden",
+    "Wangqiong Ye",
+    "Armin Jentsch",
+    "Nani Teig",
+    "Johannes König"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "Educational inequalities are increasing globally, including in Norway. Many studies have highlighted the importance of teaching quality (TQ) in reducing these inequalities. However, it remains unclear how different classroom compositions shape TQ and how TQ is distributed between advantaged and disadvantaged classrooms in Norway. This knowledge is crucial for teacher education and educational policy, especially given that substantial compensatory funding is allocated to schools with high proportions of disadvantaged students. The present study examined the association between classroom composition and TQ in mathematics. We also examined the distribution of TQ and the number of teachers per classroom across classrooms of diverse compositions (in terms of socio-economic status (SES) and immigrant background). Two-level structural equation modelling was used to analyze data from a representative sample of 5th-graders from Norway (N = 3951) and Oslo (N = 922). To contextualize the results in terms of segregation and educational inequality across classrooms, the study also estimated the compositional effects of SES and immigration backgrounds on mathematics achievement across these classrooms. To examine the characteristics of TQ more deeply, we also analyzed video observations from a subsample of 15 Oslo classrooms (121 twenty-minute segments) using the TEDS-Instruct observational instrument. Findings from student questionnaires and the video study were consistent. Low-SES classrooms and those with many immigrants showed higher cognitive activation, a more supportive climate, and more teachers per classroom. In contrast, high-SES classrooms and those with few immigrants exhibited higher levels of classroom management. Implications for teacher education and further research are discussed.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6adb76a9f6f2cb470ee6e1c8854d8e6c2a521d39",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s11858-025-01722-y.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4413353701",
+   "doi": "https://doi.org/10.1080/09243453.2025.2527727",
+   "title": "Hybrid frameworks to capture teaching quality in secondary classrooms: the case of the TEDS-Instruct observation system",
+   "year": 2025,
+   "cited_by": 9,
+   "authors": [
+    "Armin Jentsch",
+    "Bas Senden"
+   ],
+   "venue": "School Effectiveness and School Improvement",
+   "type": "article",
+   "abstract": "Observation systems are frequently used to capture and improve teaching quality. The standardized observation system that we present in this paper captures four dimensions of teaching quality: classroom management, student support, cognitive activation, and educational structuring. Through the analysis of two videotaped lessons from Norwegian mathematics and language arts classrooms, we demonstrate the strengths and limitations of the observation system in detecting patterns of teaching quality across subjects at different levels of analysis (e.g., segment, item, and dimension level). The results show that, while important aspects of teaching quality are captured across subjects, some adaptations might be necessary to capture the characteristics of language arts classrooms in more detail. We discuss implications for educational research and practice.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5a3d006b1471662b7b5076d5df2b62f250f307cc",
+   "tldr": "The results show that, while important aspects of teaching quality are captured across subjects, some adaptations might be necessary to capture the characteristics of language arts classrooms in more detail.",
+   "influential": 0,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/09243453.2025.2527727?needAccess=true"
+  },
+  {
+   "openalex": "https://openalex.org/W4298281796",
+   "doi": null,
+   "title": "Measuring instructional quality in mathematics education",
+   "year": 2017,
+   "cited_by": 8,
+   "authors": [
+    "Armin Jentsch",
+    "Lena Schlesinger"
+   ],
+   "venue": "HAL",
+   "type": "conference-paper",
+   "abstract": "Instructional research has recently become more important within the framework of teaching effectiveness research. Various instruments have been developed within this research discipline in order to gain a better insight of what is really happening in the classroom. Most of these instruments mainly focus on generic aspects of instructional quality. In this paper we first describe a subject-specific dimension of instructional quality. Second, we show how these subject-specific aspects could be measured empirically with a standardized observational instrument. The results point out both good interrater agreement and satisfying reliability measures. The presented observational instrument has been developed within the study TEDS-instruct in which relations to teachers' competencies and students' achievement are analyzed.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4407542532",
+   "doi": "https://doi.org/10.3389/feduc.2025.1483092",
+   "title": "Context matters: adapting and validating the TEDS-instruct observation instrument assessing teaching quality for its use in Norwegian primary education",
+   "year": 2025,
+   "cited_by": 5,
+   "authors": [
+    "Bas Senden",
+    "Armin Jentsch",
+    "Nani Teig",
+    "Trude Nilsen",
+    "Janne Fauskanger",
+    "Thomas Frågåt",
+    "Marianne Maugesten",
+    "Sonja Merethe Mork",
+    "Reidar Mosvold",
+    "Guri Anne Nortvedt",
+    "Magne Olufsen",
+    "Mari Heum Sjøberg",
+    "Ragnhild Lyngved Staberg",
+    "Alexander Jonas Viktor Selling",
+    "Roar Bakken Stovner",
+    "Marianne Ødegaard"
+   ],
+   "venue": "Frontiers in Education",
+   "type": "article",
+   "abstract": "The current investigation aims to adapt and validate the Teacher Education and Development Study-Instruct observation instrument for assessing teaching quality in new contexts: Norwegian Grade 6 mathematics and science lessons. More specifically, the article examines content validity and reliability in the new contexts using a multi-methods approach, involving the Delphi technique and generalizability theory. Findings suggest that while the core components of the instrument are relevant in the new contexts, specific adaptations are necessary to capture teaching quality in a more nuanced and meaningful way. Based on the findings, specific adaptions are made to the instrument. Finally, recommendations for developing and using the instrument in the new contexts are provided. The current investigation underscores the importance of contextual sensitivity in the assessment of teaching quality.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1830e8a61c9b3a80c14983d7e164c3e43b59dcd3",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2025.1483092/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4285269763",
+   "doi": "https://doi.org/10.1007/978-3-658-36766-4_22",
+   "title": "Grundzüge einer Validierungsstrategie zur Erfassung von Unterrichtsqualität im Mathematikunterricht",
+   "year": 2022,
+   "cited_by": 1,
+   "authors": [
+    "Armin Jentsch",
+    "Lena Schlesinger",
+    "Sigrid Blömeke"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "top"
+   ]
+  }
+ ]
+}

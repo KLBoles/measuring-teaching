@@ -1,0 +1,559 @@
+{
+ "id": "stemop",
+ "name": "STEM Observation Protocol (STEM-OP)",
+ "query": "\"STEM-OP\" OR \"STEM observation protocol\"",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 78,
+  "preservice": 3,
+  "preservice_math": 2
+ },
+ "by_year": {
+  "2020": 7,
+  "2025": 7,
+  "2008": 6,
+  "2011": 5,
+  "2004": 4,
+  "2023": 4,
+  "2003": 3,
+  "2006": 3,
+  "2007": 3,
+  "2009": 3,
+  "2010": 3,
+  "2012": 3,
+  "2015": 3,
+  "2017": 3,
+  "2000": 2,
+  "2005": 2,
+  "2021": 2,
+  "2022": 2,
+  "2024": 2,
+  "2026": 2,
+  "1895": 1,
+  "1947": 1,
+  "1962": 1,
+  "1981": 1,
+  "1992": 1,
+  "1998": 1,
+  "2013": 1,
+  "2014": 1,
+  "2019": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W4318687074",
+   "doi": "https://doi.org/10.1186/s43031-022-00070-1",
+   "title": "Investigating the presence of mathematics and the levels of cognitively demanding mathematical tasks in integrated STEM units",
+   "year": 2023,
+   "cited_by": 50,
+   "authors": [
+    "Elizabeth Forde",
+    "Latanya Robinson",
+    "Joshua A. Ellis",
+    "Emily A. Dare"
+   ],
+   "venue": "Disciplinary and Interdisciplinary Science Education Research",
+   "type": "article",
+   "abstract": "Effective K-12 integrated STEM education should reflect an intentional effort to adequately represent and facilitate each of its component disciplines in a meaningful way. However, most research in this space has been conducted within the context of science classrooms, ignoring mathematics. Also missing from the literature is research that examines the level of cognitive demand required from mathematical tasks present within integrated STEM lessons. In order to seek insight pertaining to this gap in the literature, we sought to better understand how science teachers use mathematics within K-12 integrated STEM instruction. We used an explanatory sequential mixed methods research design to explore the enactment of mathematics in integrated STEM lessons that focus on physical, earth, and life science content. We first examined 2030 sets of video-recorded classroom observation scores generated from the 10-item STEM Observation Protocol (STEM-OP) designed for observing integrated STEM education in K-12 classrooms. We compared the STEM-OP scores of classroom observations that included mathematics with those that did not. This quantitative analysis was followed by a closer, more in-depth qualitative examination of how mathematics was employed, focusing on the degree of cognitive demand. To do this, we coded and analyzed transcripts from video-recorded classroom observations in which mathematical content was present. Our study yielded two main findings about mathematics in integrated STEM lessons: (1) the presence of mathematical content resulted in higher STEM-OP scores on nearly all items, and (2) mathematical tasks within these lessons were categorized as requiring mainly low levels of cognitive demand from students. This study highlights the need for the increased inclusion of mathematical tasks in integrated STEM teaching. Implications for including higher-order mathematical thinking within integrated STEM teaching are discussed.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/34a67fd2351c32221a246a1425f56a934ac51fa4",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://diser.springeropen.com/counter/pdf/10.1186/s43031-022-00070-1"
+  },
+  {
+   "openalex": "https://openalex.org/W3190000074",
+   "doi": "https://doi.org/10.18260/1-2--37307",
+   "title": "Improving Integrated STEM Education: The Design and Development of a K-12 STEM Observation Protocol (STEM-OP) (RTP)",
+   "year": 2021,
+   "cited_by": 19,
+   "authors": [
+    "Emily A. Dare",
+    "Benny Mart Hiwatig",
+    "Khomson Keratithamkul",
+    "Joshua A. Ellis",
+    "Gillian Roehrig",
+    "Elizabeth A. Ring‐Whalen",
+    "Mark D. Rouleau",
+    "Farah Faruqi",
+    "Corbin Rice",
+    "Preethi Titu",
+    "Feng Li",
+    "Jeanna R. Wieselmann",
+    "Elizabeth A. Crotty"
+   ],
+   "venue": "ASEE Annual Conference & Exposition",
+   "type": "conference-paper",
+   "abstract": "Integrated approaches to teaching science, technology, engineering, and mathematics (commonly referred to as STEM education) in K-12 classrooms have resulted in a growing number of teachers incorporating engineering in their science classrooms. Such changes are a result of shifts in science standards to include engineering as evidenced by the Next Generation Science Standards. To date, 20 states and the District of Columbia have adopted the NGSS and another 24 have adopted standards based on the Framework for K-12 Science Education. Despite the increased presence of engineering and integrated STEM education in K-12 education, there are several concerns to consider. One concern is the limited availability of observation instruments appropriate for instruction where multiple STEM disciplines are present and integrated with one another. Addressing this concern requires the development of a new observation instrument, designed with integrated STEM instruction in mind. An instrument such as this has implications for both research and practice. For example, research using this instrument could help educators compare integrated STEM instruction across grade bands. Additionally, this tool could be useful in the preparation of pre-service teachers and professional development of in-service teachers new to integrated STEM education and formative learning through professional learning communities or classroom coaching. The work presented here describes in detail the development of an integrated STEM observation instrument - the STEM Observation Protocol (STEM-OP) - that can be used for both research and practice. Over a period of approximately 18-months, a team of STEM educators and educational researchers developed a 10-item integrated STEM observation instrument for use in K-12 science and engineering classrooms. The process of developing the STEM-OP began with establishing a conceptual framework, drawing on the integrated STEM research literature, national standards documents, and frameworks for both K-12 engineering education and integrated STEM education. As part of the instrument development process, the project team had access to over 2000 classroom videos where integrated STEM education took place. Initial analysis of a selection of these videos helped the project team write a preliminary draft instrument consisting of 79 items. Through several rounds of revisions, including the construction of detailed scoring levels of the items and collapsing of items that",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a0841353e22336cdea207fd0c13da39047e9585b",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://peer.asee.org/37307.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4391562350",
+   "doi": "https://doi.org/10.18260/1-2--40701",
+   "title": "Current Practices in K-12 Integrated STEM Education: A Comparison Across Science Content Areas and Grade-Levels (Fundamental)",
+   "year": 2022,
+   "cited_by": 6,
+   "authors": [
+    "Emily A. Dare",
+    "Joshua A. Ellis",
+    "Mark D. Rouleau",
+    "Gillian Roehrig",
+    "Elizabeth A. Ring‐Whalen"
+   ],
+   "venue": "ASEE Annual Conference & Exposition",
+   "type": "conference-paper",
+   "abstract": "Despite the popularization of integrated approaches to teaching science, technology, engineering, and mathematics (STEM) in policy documents, standards, and classrooms over the past several years, research related to the teaching of K-12 integrated STEM education continues to be impeded by the lack of observational tools available to education researchers. The work presented here uses a new observation protocol – the STEM Observation Protocol (STEM-OP) – designed for measuring the degree of integrated STEM teaching in K-12 science and engineering classrooms. The STEM-OP includes 10 items with four descriptive levels for each item (scored 0-3): 1) Relating content to students’ lives, 2) Contextualizing student learning, 3) Developing multiple solutions, 3) Cognitive engagement in STEM, 5) Integrating STEM content, 6) Student agency, 7) Student collaboration, 8) Evidence-based reasoning, 9) Technology practices in STEM, and 10) STEM career awareness. In this study, we used the STEM-OP to explore current practices in integrated STEM education, including comparisons across science content areas (Physical, Earth, and Life Science) and grade levels (elementary, middle, and high school). Our data set included a total of 2,030 video-recorded classroom observations from K-12 science classrooms where integrated STEM teaching was enacted through the use of an engineering design challenge to learn and apply science and mathematics content. Our results suggest that current K-12 science teachers miss opportunities in their lessons to relate content to students’ lives, develop multiple solutions, use evidence-based reasoning, engage students in technology practices, and promote STEM career awareness. However, results from crosstab and non-parametric analyses reveal that various components of integrated STEM education occur more frequently and at higher levels in Physical Science and elementary classrooms compared to Life/Earth Science and middle/high school classrooms, respectively. Our work illustrates various places where integrated STEM education could be focused, including a better representation of engineering through developing multiple solutions and using evidence-based reasoning. Our work also highlights the importance of providing K-12 teachers with more opportunities to engage in professional development related to integrated STEM education. Implications for this work include those for K-12 teachers, teacher educators, classroom coaches, and administrators.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/873550a2124bbeedae175eadd6e4b8700be53cb4",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2560938105",
+   "doi": "https://doi.org/10.21825/sociologos.86870",
+   "title": "Maatschappelijk onbehagen en etnopopulisme",
+   "year": 2015,
+   "cited_by": 5,
+   "authors": [
+    "Koenraad Abts"
+   ],
+   "venue": "Sociologos",
+   "type": "article",
+   "abstract": "In West-Europa is een centrale vraag hoe de aantrekkingskracht van het populisme in de huidige samenleving sociologisch te begrijpen en te verklaren is. Vaak wordt gesteld dat populisten het onbehagen van de moderniseringsverliezers hebben weten te kapitaliseren. Wat in deze analyses echter opvalt is dat gebruikte concepten nogal vaag blijven en dat de verklaringen onvoldoende antwoord geven op de vraag wat nu juist de maatschappelijke voedingsbodem van het populisme is; wie dan wel die verliezers zijn; wat dit onbehagen nu juist inhoudt; en hoe dit onbehagen omgezet wordt in een afkeer van vreemdelingen en politiek dan wel in een stem op populistische partijen. In deze bijdrage worden kort drie stellingen geformuleerd. Ten eerste vormen het maatschappelijke onbehagen en het hedendaagse populisme geen kortstondig intermezzo, maar zijn ze beide structureel verbonden met de overgang van een georganiseerde moderniteit naar een vloeibare moderniteit. Ten tweede kan het maatschappelijke onbehagen best begrepen worden als een combinatie van gevoelens van onzekerheid, relatieve deprivatie en machteloosheid en beperkt dit onbehagen zich niet tot de verliezers van de modernisering. Ten derde ligt het succes van het populisme net in het feit dat het heel diverse vormen van onbehagen kan kapitaliseren en heel verschillende subgroepen van kiezers kan aanspreken door een appel te doen op \"wij, het homogene volk\" als mobiliserende identiteit. Ofschoon populisme als politiek fenomeen in deze bijdrage grotendeels buiten beschouwing gelaten wordt, is er toch een korte inleidende begripsdefiniëring nodig.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b57112e3d7884723ee8b8c58c6ba1bfa2be65ffd",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://openjournals.ugent.be/sociologos/article/id/86870/download/pdf/"
+  },
+  {
+   "openalex": "https://openalex.org/W4412825162",
+   "doi": "https://doi.org/10.1016/j.compag.2025.110796",
+   "title": "Large-scale single tree information extraction of oil palm in Malaysia based on sub-meter visible light satellite images",
+   "year": 2025,
+   "cited_by": 4,
+   "authors": [
+    "Sen Zhang",
+    "Nan Li",
+    "Yaoping Cui",
+    "Jinwei Dong",
+    "Le Yu",
+    "Lishan Ran",
+    "Ziyue Chen",
+    "Jiqiang Niu",
+    "Wei Yan",
+    "Kasturi Devi Kanniah",
+    "Xiangming Xiao"
+   ],
+   "venue": "Computers and Electronics in Agriculture",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1d0adfd6fcff42343f1e1c1191a153f8515e732d",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "http://dx.doi.org/10.2139/ssrn.4914492"
+  },
+  {
+   "openalex": "https://openalex.org/W4401547187",
+   "doi": "https://doi.org/10.1163/27726673-bja00023",
+   "title": "Understanding Variation in Integrated STEM Practice as Measured by the STEM Observation Protocol (STEM-OP): Comparing Daily Practice and Curriculum Unit Implementation",
+   "year": 2024,
+   "cited_by": 4,
+   "authors": [
+    "Emily A. Dare",
+    "Elizabeth A. Ring‐Whalen"
+   ],
+   "venue": "Research in Integrated STEM Education",
+   "type": "article",
+   "abstract": "To better understand integrated STEM education, this work explored scores on the STEM Observation Protocol (STEM-OP), a newly developed observation protocol for use in K-12 science and engineering classrooms. The goals of this work were to better understand how integrated STEM might look throughout an integrated STEM unit and identify limitations of the instrument when examining daily scores and full unit implementation scores. The work takes a mixed methods approach to first examine what scores may be typically seen with daily and unit implementations. After identifying an exemplar integrated curriculum unit with consistently high daily scores, the authors qualitatively explore the fluctuations in protocol scores over the course of a curriculum unit implementation. Our work reveals that some items on the protocol may vary throughout implementation, while also demonstrating that achieving the highest scores on all items during one lesson or even throughout a full curriculum unit is challenging.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c20247db0ce167fce315deeaa53c3d15e964a197",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3217163071",
+   "doi": null,
+   "title": "Improving STEM education: The design and development of a K-12 STEM observation protocol (STEM-OP).",
+   "year": 2021,
+   "cited_by": 4,
+   "authors": [
+    "Emily A. Dare",
+    "Benny Mart Hiwatig",
+    "K. Karatithamkul",
+    "Jason A. Ellis",
+    "Gillian Roehrig",
+    "Elizabeth A. Ring‐Whalen",
+    "Faisal Faruqi",
+    "Charles Rice",
+    "Preethi Titu",
+    "Feng Li",
+    "Jeanna R. Wieselmann",
+    "Elizabeth A. Crotty"
+   ],
+   "venue": null,
+   "type": "article",
+   "abstract": "Integrated approaches to teaching science, technology, engineering, and mathematics (commonly referred to as STEM education) in K-12 classrooms have resulted in a growing number of teachers incorporating engineering in their science classrooms. Such changes are a result of shifts in science standards to include engineering as evidenced by the Next Generation Science Standards. To date, 20 states and the District of Columbia have adopted the NGSS and another 24 have adopted standards based on the Framework for K-12 Science Education. Despite the increased presence of engineering and integrated STEM education in K-12 education, there are several concerns to consider. One concern is the limited availability of observation instruments appropriate for instruction where multiple STEM disciplines are present and integrated with one another. Addressing this concern requires the development of a new observation instrument, designed with integrated STEM instruction in mind. An instrument such as this has implications for both research and practice. For example, research using this instrument could help educators compare integrated STEM instruction across grade bands. Additionally, this tool could be useful in the preparation of pre-service teachers and professional development of in-service teachers new to integrated STEM education and formative learning through professional learning communities or classroom coaching. The work presented here describes in detail the development of an integrated STEM observation instrument that can be used for both research and practice. Over a period of approximately 18-months, a team of STEM educators and educational researchers developed a 10-item integrated STEM observation instrument for use in K-12 science and engineering classrooms. The process of developing the instrument began with establishing a conceptual framework, drawing on the integrated STEM research literature, national standards documents, and frameworks for both K-12 engineering education and integrated STEM education. As part of the instrument development process, the project team had access to over 2000 classroom videos where integrated STEM education took place. Initial analysis of a selection of these videos helped the project team write a preliminary draft instrument consisting of 52 items. Through several rounds of revisions, including the construction of detailed scoring levels of the items and collapsing of items that significantly overlapped, and piloting o",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W1541572317",
+   "doi": null,
+   "title": "Stemgedrag en de partij-politieke context",
+   "year": 2000,
+   "cited_by": 3,
+   "authors": [
+    "Pieter van Wijnen"
+   ],
+   "venue": "University of Twente Research Information",
+   "type": "book-chapter",
+   "abstract": "De hoofdstukken 8 en 9 hebben duidelijk gemaakt dat het belang van beleidspreferenties voor stemgedrag maar ten dele is te verklaren door het informatieniveau van de kiezers. Een proces van cognitieve mobilisatie in de afgelopen dertig jaar is niet gepaard gegaan met een alsmaar toenemend belang van beleidsgeoriënteerd stemgedrag. Na 1986 is het verklarend vermogen van beleidspreferenties substantieel afgenomen, zowel onder kiezers met een lager als een hoger informatieniveau. Deze trend valt niet te verklaren als we alleen naar de kiezers kijken. Daarom besteden we in dit hoofdstuk aandacht aan ontwikkelingen die hebben plaatsgevonden in de zogenaamde aanbodkant van de politiek. Een minstens zo belangrijke factor bij stemgedrag als het informatieniveau van de kiezer, is de partij-politieke context waarbinnen verkiezingen plaats vinden. Kiezers kunnen nog zo geïnteresseerd zijn in politiek en geschoold zijn om het politieke proces te begrijpen, bij verkiezingen moet er voor hen wel iets te kiezen zijn. Als partijen tijdens campagnes nauwelijks ingaan op beleidsinhoudelijke kwesties, kan moeilijk worden verwacht dat beleidspreferenties van kiezers een grote rol spelen bij het bepalen van de stemkeuze. Dit geldt evenzeer als partijen onduidelijke standpunten innemen of standpunten hebben die nauwelijks verschillen van die van andere partijen. De verwachting is kortom dat strijdpunten en de links-rechts dimensie een grotere invloed op stemgedrag zullen hebben naarmate partijen deze beleidsdimensies in hun campagnes sterker benadrukken, duidelijker standpunten innemen op beleidskwesties en meer gepolariseerd zijn op beleidsdimensies. De vraag die men vervolgens kan stellen, is welke van de twee factoren belangrijker is voor de verklaring van veranderingen in beleidsgeoriënteerd stemgedrag: het toegenomen informatieniveau van de kiezers of ontwikkelingen in de profilering van partijen op strijdpunten en de links-rechts dimensie.ming van een louter uit progressieve partijen bestaand kabinet. Met deze strategie verdwijnt de noodzaak van een pragmatische en op compromissen gerichte houding ten opzichte van de christen-democraten. De polarisatiestrategie van de PvdA wordt op succesvolle wijze overgenomen door de VVD onder leiding van de jonge lijsttrekker Hans Wiegel. Met een stem op de VVD kan de burger bij wijze van spreken worden bevrijd uit de klauwen van een om zich heen grijpend staatssocialisme. De ideologische tegenstellingen tussen Pv-dA enerzijds en CDA e",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2090199363",
+   "doi": "https://doi.org/10.1163/22134360-90000345",
+   "title": "Kiesvereenigingen in Suriname",
+   "year": 1947,
+   "cited_by": 3,
+   "authors": [
+    "Ph. A. Samson"
+   ],
+   "venue": "New West Indian Guide / Nieuwe West-Indische Gids",
+   "type": "article",
+   "abstract": "Suriname heeft thans drie politieke partijen. In Mei 1946 werd de Moes/z'w Par^y SwnMame gesticht. Daarna volgde op 25 Augustus 1946 de officieele oprichting van de Progress/ew SMrmartwscfo Fo/&s/>artjy, gevolgd door de in de vergadering van 29 September 1946 gestichte Door de oprichting dezer politieke partijen behooren de kiesvereenigingen tot het verleden. Het heeft dan ook zijn nut om de geschiedenis van de in Suriname bestaan hebbende kiesvereenigingen vast te leggen, temeer nu in de vraagbaak over Suriname, de Encyclopaedic van Nederlandsch West-Indië, over dit onderwerp niets te vinden is. Van een volledige weergave van die geschiedenis kan geen sprake zijn; de bronnen, waaruit moet worden geput liggen verspreid en zijn niet gemakkelijk te raadplegen. Vooraf moge het volgende worden opgemerkt. De verkiezing voor leden van de Koloniale Staten geschiedde vóór 1906 zonder voorafgaande candidaatstelling. De candidaatstelling werd ingevoerd bij de wijziging van het Kiesreglement bij verordening van 9 November 1905van 9 November (G.B. 1906 No. 4) i). Tevoren begaf zich de kiezer naar de stembus en kon zijn stem op eiken persoon, die de vereischten om gekozen te worden bezat, uitbrengen.') Opgemerkt moge worden, dat tot 1937 de toestemming van den candidaat voor de candidaatstelling niet vereischt werd. In 1929 werd een candidaat gesteld, die tevoren verklaard had geen verkiezing te willen aanvaarden; gekozen zijnde liet hij op herhaald aandringen van vele kiezers zich de keuze welgevallen. Artikel 22 van het vigeerend Kiesreglement (G.B. 1937 no.153) eischt de overlegging van een schriftelijke verklaring van iederen candidaat, dat hij bewilligt in zijn candidaatstelling.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/22c069ba53b2bb4a845de090499e9fa485dadc21",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://brill.com/downloadpdf/journals/nwig/28/1/article-p161_25.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2080806252",
+   "doi": "https://doi.org/10.1007/bf02331754",
+   "title": "Wie Zijn de Groote Zondaars?",
+   "year": 1895,
+   "cited_by": 3,
+   "authors": [
+    "J. J. Reesse"
+   ],
+   "venue": "De Economist",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/de709b7b5871602c5e78c2e27c77753625c6648f",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://archive.org/download/crossref-pre-1909-scholarly-works/10.1007%252Fbf02323770.zip/10.1007%252Fbf02331754.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2123494744",
+   "doi": null,
+   "title": "Lokale partijen en hun inhoud.Waar onderscheiden lokale onafhankelijke politieke partijen zich in",
+   "year": 2011,
+   "cited_by": 2,
+   "authors": [
+    "Marije Kalis"
+   ],
+   "venue": "Utrecht University Repository (Utrecht University)",
+   "type": "dissertation",
+   "abstract": "Onafhankelijke lokale politieke partijen (OLP’s) zijn populair en hebben bij de laatste gemeenteraadsverkiezingen van maart 2010 winst behaald. De vraag is of deze populariteit ondermeer te danken valt aan een onderscheidende inhoud ten opzichte van lokale afdelingen van landelijke partijen. In dit onderzoek staat de vraag: ‘Wat zijn de inhoudelijke verschillen en overeenkomsten tussen de onafhankelijke lokale partijen (OLP’s) en de lokale afdelingen van de landelijk gevestigde partijen (LALP’s)?’ centraal. Deze vraag geeft inzicht in de manier waarop OLP’s zich representeren en waarom stemmers op de OLP’s zich gerepresenteerd voelen door de OLP’s. In drie gemeenten in de Drechtsteden (Dordrecht, Sliedrecht en Papendrecht) zijn de verkiezingsprogramma’s van de partijen uit de gemeenteraad geanalyseerd. Deze verkiezingsprogramma's zijn geanalyseerd op de thema’s ‘bestuur en participatie’, ‘veiligheid’, ‘verkeer, vervoer en mobiliteit’, ‘milieu en natuur’, ‘ruimtelijke ordening, wonen en leefbaarheid’, ‘economie, sociaal beleid en werkgelegenheid’, ‘onderwijs, cultuur en sport’ en overige concrete punten. Aan de hand van de literatuur zijn verschillende verwachtingen omschreven. Deze verwachtingen pasten bij verschillende typen OLP’s: lokalistische partijen, protestpartijen en belangenpartijen. De drie OLP’s uit dit onderzoek zijn alle drie te omschrijven als lokalistische partijen. De verwachting was dat dit type partij zich zou onderscheiden van de LALP’s op de volgende punten: - kwaliteit van het gemeente bestuur en sociale democratie/burgerparticipatie - behoud van karakteristieke eigenschappen van de gemeente - a-politieke en pragmatische benadering Uit de analyse blijkt dat OLP´s verschillen van LALP´s op het gebied van participatie: OLP’s besteden meer aandacht aan burgerparticipatie in hun verkiezingsprogramma. Eén OLP (Beter voor Dordt) besteedde ook meer aandacht aan de kwaliteit van het gemeentebestuur. De andere twee OLP’s (Pro Sliedrecht en PAB) deden dit echter niet. Er kan dan ook niet worden gezegd dat OLP’s altijd veel aandacht besteden aan de kwaliteit van het gemeentebestuur. Alle drie de OLP’s besteden meer aandacht aan het behoud van cultuurhistorische en karakteristieke eigenschappen van de gemeente dan de LALP’s. De drie OLP’s claimen ook een pragmatisch en a-politiek te zijn, ze kennen geen binding met andere partijen, terwijl LALP’s dit wel doen. De OLP’s verschillen daarnaast in mindere mate op de gebieden milieu en ruimtelijke orde",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W154323211",
+   "doi": null,
+   "title": "De stem op de negende etage. Een onderzoek naar de tentoonstellingen in 'N9', seizoen 1971-1972 bij de Utrechtse Kring, georganiseerd door een werkgroep van het Kunsthistorisch Instituut onder leiding van Frans Haks en Carel Blotkamp",
+   "year": 2008,
+   "cited_by": 2,
+   "authors": [
+    "Nadine Orth"
+   ],
+   "venue": "Utrecht University Repository (Utrecht University)",
+   "type": "dissertation",
+   "abstract": "De stem op de negende etage. Een onderzoek naar de tentoonstellingen in 'N9', seizoen 1971-1972 bij de Utrechtse Kring, georganiseerd door een werkgroep van het Kunsthistorisch Instituut onder leiding van Frans Haks en Carel Blotkamp.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4408211009",
+   "doi": "https://doi.org/10.1080/10598650.2025.2465160",
+   "title": "Evaluating the STEM Integrated Teaching Practices Used during Field Trip Experiences at a Science Museum",
+   "year": 2025,
+   "cited_by": 1,
+   "authors": [
+    "Analisa Duran",
+    "Mikaela Arena",
+    "Jamie Maingot",
+    "Michelle Martinez-Bonilla",
+    "Marina Teuber",
+    "Cathryn A. Freund"
+   ],
+   "venue": "Journal of Museum Education",
+   "type": "article",
+   "abstract": "Integrated STEM teaching combines concepts from STEM disciplines, focuses on real-world problems, and provides strategies to support goals that are aligned to the missions of science museums. Field trips to science museums, which may include an educator-led activity, are an important part of science learning for students in K-12. The K-12 STEM Observation Protocol (STEM-OP) outlines 10 connected characteristics of integrated STEM teaching and may be an important tool for educators developing and evaluating educator-led field trip experiences. Here, we tested STEM-OP in the informal science education ecosystem. The purpose of this study is threefold – to explore the level at which integrated STEM is implemented during 45-minute field trip experiences, to identify the differences in observers and observer modes when using STEM-OP, and to provide recommendations for other institutions who wish to evaluate their field trip experiences with STEM-OP. Our findings suggest that there are characteristics of integrated STEM which are strongly, moderately, and weakly integrated in the context of field trip experiences at our science museum, there is no significant difference between modes of observation enabling practitioners to utilize audio recording as observations, and that STEM-OP has proven to be a valuable tool for integrated STEM evaluation.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a5eb22c08db51ca89a893c0f24cdad6e7af5272a",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2149060822",
+   "doi": "https://doi.org/10.5117/2013.041.002.184",
+   "title": "De invloeden van waarschuwingen voor advergames en stemming op merkherkenning en merkattitude",
+   "year": 2013,
+   "cited_by": 1,
+   "authors": [
+    "N.M. Lammers",
+    "Eva A. van Reijmersdal"
+   ],
+   "venue": "Tijdschrift voor Communicatiewetenschappen",
+   "type": "article",
+   "abstract": "The influence of a warning for advergames on persuasion The influence of a warning for advergames on persuasion In an experiment (N= 127) the influences of brand placement warnings in advergames on brand recognition and brand attitude are examined. In addition, the moderating role of gamers’ mood is explored. As expected based on persuasion knowledge theory, the results showed that brand placement warnings mitigate persuasion: gamers exposed to the warning held more negative attitudes toward the brand in the advergame than gamers who were not confronted with a warning. However, these influences only held for gamers in a positive mood. Gamers in a negative mood, were more negative toward the brand, regardless of the presence of a warning. As predicted based on priming theory, the results also showed that warnings increased brand recognition. These influences were stronger for gamers in a positive mood.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2562045434",
+   "doi": null,
+   "title": "Het onderhandelingsakkoord: reacties van de provincies toegelicht",
+   "year": 2012,
+   "cited_by": 1,
+   "authors": [
+    "Irene M. Bouwma",
+    "C.Y. Weebers"
+   ],
+   "venue": "Vakblad Natuur Bos Landschap",
+   "type": "article",
+   "abstract": "De laatste paar weken van 2011 waren spannend voor natuur geïnteresseerd Nederland. Tot 24 december konden de Provinciale Staten van de twaalf provincies aangeven of zij instemden met het onderhandelingsakkoord 'decentralisatie natuur'. Zeven provincies stemden voor, vier tegen en één schortte de stemming op.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2576983207",
+   "doi": null,
+   "title": "Positieve prijsuitschieters in consumptieaardappelteelt verleden tijd",
+   "year": 2005,
+   "cited_by": 1,
+   "authors": [
+    "Johan J. Bolhuis",
+    "J.H. Jager"
+   ],
+   "venue": "Agri-monitor",
+   "type": "article",
+   "abstract": "De aardappelprijs staat weer in de belangstelling: de prijs is onder de 3 euro per 100 kg gezakt. De stemming op de markt wordt voor een groot deel beïnvloed door de omvang van de Europese oogst. Daarnaast spelen ook veranderde afzetvormen een rol bij de prijsontwikkelingen op de aardappelenmarkt.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2575965200",
+   "doi": null,
+   "title": "Contxtuele factoren en sociale vergelijking: Het effect van positieve en negatieve zelfactivatie en stemming op sociale vergelijkingsoriëntatie.",
+   "year": 2004,
+   "cited_by": 1,
+   "authors": [
+    "Saskia A. Schwinghammer",
+    "Diederik A. Stapel"
+   ],
+   "venue": "University of Groningen research database (University of Groningen / Centre for Information Technology)",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2773663714",
+   "doi": null,
+   "title": "Onderkennen kinderen met autisme de invloed van stemming op gedrag",
+   "year": 2004,
+   "cited_by": 1,
+   "authors": [
+    "Sander Begeer",
+    "Carolien J. Rieffe",
+    "Mark Meerum Terwogt"
+   ],
+   "venue": "VU Research Portal",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W7235045675",
+   "doi": "https://doi.org/10.5117/tcw2026.4.007.ruyt",
+   "title": "Catherine de Vries (2026). De symfonie van onvrede: De opmars van radicaal-rechts in Europa. Querido.",
+   "year": 2026,
+   "cited_by": 0,
+   "authors": [
+    "Wies Ruyters"
+   ],
+   "venue": "Tijdschrift voor Communicatiewetenschappen",
+   "type": "article",
+   "abstract": "Veel burgers zijn ontevreden over het migratiebeleid en voelen zich niet gehoord door gevestigde politici die ver van de samenleving af staanlogisch dus, hun stem op radicaal-rechtse partijen. Of zit er meer achter -dwarsverbanden? In haar nieuwe boek vangt professor Catherine de Vries wetenschappelijk onderzoek naar de relatie van overheidsbeleid met de opmars van radicaal-rechts in Europa in een muzikale metafoor die zich in de titel laat lezen. Ze maakt deze zoektocht persoonlijk via de politieke kleurverschuiving van haar vader; een boer die na het verliezen van 'zijn bedrijf, maar ook zijn gevoel van thuis' (p. 16), van het CDA naar de PVV stapte. Waar De Vries als voornamelijk kwantitatieve onderzoeker precies zulke electorale verschuivingen op macroniveau analyseert, probeert ze middels dit boek een beter begrip te krijgen voor de mens áchter die verschuiving. Als iemand die in meerdere landen gewoond heeft, wordt beschreven hoe ze haar onderzoek laat inspireren door de veranderende politieke realiteit om haar heen (e.g., een wandeling met de hond in Oxford na de Brexit (p. 52), of de bureaucratie van het verzorgingstehuis van haar vader (p. 146)). Die openheid wijkt af van strakke wetenschappelijke verslagvormen, en maakt nieuwsgierig naar hoe zij de rol van strategische communicatie, als politicologisch onderzoeker én als medeburger, meeneemt in haar duiding. Die empathische benadering en nieuwgevonden metafoor zijn verfrissend. Naast de bekendere 'gevaarlijke cocktail' (Van Heck, 2025) of 'perfecte storm' (Bradlow & Gold, 2025) die het debat over de opmars van radicaal-rechts reeds rijk is, voegt het elkaar versterkende karakter van de elementen van een 'symfonie ' (noten, componisten, etc. (p. 35)) wel degelijk iets toe. Toch blijft het als lezer te volgen noch te vatten waar die specifieke elementen nou precies symbool voor staan, en roept bijvoorbeeld het beschrijven van maatschappelijke onvrede als 'orkest' met 'collectieve stemming van",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/50dd1f222852ff62d5e4734b80e6d99f2ee1fa94",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.aup-online.com/content/journals/10.5117/TCW2026.4.007.RUYT?crawler=true&mimetype=application/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W7125627497",
+   "doi": "https://doi.org/10.47348/tsar/2026/i1a2",
+   "title": "Lessons from the New South Wales Strata Schemes Legislation Amendment Act 14 of 2025",
+   "year": 2026,
+   "cited_by": 0,
+   "authors": [
+    "CG Van der Merwe"
+   ],
+   "venue": "Tydskrif vir die suid-afrikaanse reg",
+   "type": "article",
+   "abstract": "Die Suid-Afrikaanse deeltitelwet en regulasies is gebaseer op ’n vorige weergawe van die Nieu-Suid-Wallis wetgewing en regulasies wat ’n ingrypende transformasie ondergaan het in 2025 met die inwerkingtreding van die Strata Scheme Legislation Amendment Act, waaruit Suid-Afrika die volgende lesse kan leer. (1) Die wysigingswet werk met die innoverende begrippe toeganklikheids – (accessibility) infrastruktuur en volhoubaarheids – (sustainability) infrastruktuur. Toeganklikheidsinfrastruktuur dui op die aanleg, verwydering, of aanpassing van bepaalde gedeeltes van die gemeenskaplike eiendom ten gunste van ’n deeleienaar of om ’n gestremde persoon se toegang tot die gemeenskaplike eiendom of sy of haar strata-eenheid te vergemaklik. Vir ’n toeganklikheidsinfrastruktuurbesluit om sodanige struktuur te befonds, by die gemeenskaplike eiendom te voeg, die gemeenskaplike eiendom te verander of ’n nuwe struktuur op die gemeenskaplike eiendom op te rig sowel as om die voorgeskrewe bestuursreëls te wysig, vereis die wysigingswet nou ’n gewone besluit in plaas van ‘n spesiale besluit. Vir sodanige besluit moet die algemene vergadering onder andere die kostes en finansiering van die infrastruktuur, voortdurende onderhoudsverpligtinge, en, belangrik, die nadeel wat die persoon wat die installasie aanvra sou ly as dit geweier word, oorweeg. Hierdie gebalanseerde benadering fasiliteer nodige veranderinge terwyl die praktiese aspekte behoorlik in ag geneem word. Die wysigingswet stipuleer duideliker regulasies vir die goedkeuring en onderhoud van volhoubare (sustainability) infrastruktuur in die vorm van sonpanele, elektriese voertuiglaaistasies en ander omgewingsinisiatiewe. Voorgeskrewe bestuursreëls mag nie die aanleg van volhoubare infrastruktuur uitsluit net om die eksterne voorkoms van ’n gebou te behou nie, behalwe in geboue wat as erfenis geboue gelys is. Regspersone moet beramings vir die aanleg, vervanging of herstel van volhoubare infrastruktuur in hul kapitaalwerke (reserwe) fonds beramings insluit en die agenda van elke algemene jaarvergadering moet spesifieke items insluit oor die skema se omgewingsvolhoubaarheid, insluitend sy jaarlikse energie- en waterverbruik en uitgawes. (2) Die wysigingswet verbied ontwikkelaars om onrealistiese lae aanvanklike heffings te vereis om deeltiteleenhede meer aantreklik vir kopers te maak. Dit veroorsaak dat nuwe eienaars met ernstig ondergefinansierde administratiewe- en kapitaalwerke fondse gelaat word. Die ontwikkelaar wor",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/46dcfe210d0ef657aedf9aa8526be4ee5c8fcb60",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W7120866192",
+   "doi": null,
+   "title": "Meer dan schattige kalfjes kijken: Scholieren krijgen STEM-les op de boerderij",
+   "year": 2025,
+   "cited_by": 0,
+   "authors": [
+    "Ruben De Keyser"
+   ],
+   "venue": "Lirias",
+   "type": "article",
+   "abstract": "Het artikel, verschenen in VILT vzw, kadert het project 'STEM op de boerderij'. Dit project vertrekt vanuit de visie dat de boerderij een rijke en concrete context biedt voor STEM-onderwijs. Er werd een lespakket ontwikkeld waarin het klasbezoek aan een boerderij de rode draad vormt. Leerlingen worden via STEM-lessen geconfronteerd met de uitdagingen waarmee landbouwers in hun praktijk te maken hebben en onderzoeken vervolgens op de boerderij hoe de landbouwer deze uitdagingen aanpakt. Op deze manier wordt theoretische STEM-kennis verbonden met praktijkervaring en leert de leerling STEM in een realistische context.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4410084810",
+   "doi": "https://doi.org/10.1080/1046560x.2025.2497154",
+   "title": "Expanding Uses of the STEM Observation Protocol (STEM-OP): Secondary Science Teachers’ Reflections on Integrated STEM Practice",
+   "year": 2025,
+   "cited_by": 0,
+   "authors": [
+    "Emily A. Dare",
+    "Joshua A. Ellis",
+    "Christopher Irwin"
+   ],
+   "venue": "Journal of Science Teacher Education",
+   "type": "article",
+   "abstract": "There are few guidelines related to how to implement integrated STEM education in the K-12 science classroom. It is important that teachers have opportunities to reflect on integrated STEM instruction when implemented so that they may further develop their practice. This research aimed to understand how the STEM Observation Protocol (STEM-OP) may be used as a way for teachers to reflect on their integrated STEM practice. This exploratory case study was designed to better understand secondary science teachers’ reflections on the STEM-OP by addressing the following research questions: 1) What are secondary science teachers’ reflections on integrated STEM practices as measured by the STEM-OP? and 2) In what ways do secondary science teachers envision using the STEM-OP as a tool in their practice? A thematic analysis of four teacher participants’ interview responses revealed three main themes related to how they used the protocol to reflect their integrated STEM teaching: already doing, not yet including intentionally, and facing barriers. Participants noted the benefits of the STEM-OP as a whole, as they considered how they might use it in their practice and with others. Our results shed light on how to support teachers using the protocol as a tool for formative evaluation, improvement, and planning. When considering professional learning opportunities for pre-service and in-service science teachers, it is important to first assess what teachers are already doing, what they want to be doing, and what they believe is superfluous. This may help support teachers in their integrated STEM efforts.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5818cab84e18bd5cbab466f4ad76073e632feb72",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W7120480845",
+   "doi": null,
+   "title": "STEM op de boerderij",
+   "year": 2025,
+   "cited_by": 0,
+   "authors": [
+    "Joke Lippens"
+   ],
+   "venue": "Lirias (KU Leuven)",
+   "type": "article",
+   "abstract": "Dit praktijkgericht onderzoek vertrekt vanuit de visie dat de boerderij een rijke en concrete context biedt voor STEM-onderwijs. Er werd een lespakket ontwikkeld waarin het klasbezoek aan een boerderij de rode draad vormt. Leerlingen worden via STEM-lessen geconfronteerd met de uitdagingen waarmee landbouwers in hun praktijk te maken hebben en onderzoeken vervolgens op de boerderij hoe de landbouwer deze uitdagingen aanpakt. Op deze manier wordt theoretische STEM-kennis verbonden met praktijkervaring en leert de leerling STEM in een realistische context. Tijdens deze navorming worden leerkrachten het lespakket en de bijhorende STEM didactiek eigen.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W7112620659",
+   "doi": null,
+   "title": "Effect van chondrolaryngoplastie op de stem bij transgender vrouwen",
+   "year": 2025,
+   "cited_by": 0,
+   "authors": [
+    "Tine Papeleu",
+    "Storme, Sarah",
+    "Clara Leyns",
+    "Peter Tomassen",
+    "Evelien D’haeseleer"
+   ],
+   "venue": "Ghent University Academic Bibliography (Ghent University)",
+   "type": "article",
+   "abstract": "Achtergrond: Chondrolaryngoplastie is een fonochirurgische esthetische ingreep waarbij de prominentia laryngea (adamsappel) wordt verkleind om een meer vrouwelijke halslijn te creëren. Deze procedure maakt deel uit van genderbevestigende chirurgie voor transgender (trans) vrouwen en kan bijdragen aan het verlichten van genderdysforie. Hoewel chondrolaryngoplastie de tevredenheid over het uiterlijk van de hals vergroot, is er weinig bekend over de effecten op de stem. Doelstelling: Deze studie onderzocht de korte- en langetermijneffecten van chondrolaryngoplastie op akoestische stemkenmerken, zelfbeoordeling van stem (genderperceptie en kwaliteit) en evaluaties door naïeve luisteraars. Methode: Vier trans vrouwen werden gevolgd voor en 1 en 6 maanden na de ingreep. Metingen betroffen onder meer fundamentele frequentie (f₀), intensiteit (SPL), Voice Range Profile, Dysphonia Severity Index (DSI), Acoustic Voice Quality Index (AVQI), Trans Woman Voice Questionnaire (TWVQ) en Voice Handicap Index (VHI). Deelnemers beoordeelden hun stem op visueel analoge schalen. Twintig naïeve luisteraars evalueerden genderperceptie en stemkwaliteit op opnames van vóór en na de ingreep. Resultaten en conclusie: De resultaten tonen kleine, niet-significante verschillen in akoestische kenmerken, zelfperceptie en luisteraarsbeoordelingen. Sommige deelnemers rapporteerden tijdelijke stemklachten zoals heesheid of moeite met zingen. Deze klachten verdwenen doorgaans binnen enkele maanden.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W7134098301",
+   "doi": null,
+   "title": "De ‘ruime’ meerderheid en rechterlijke toetsing van WHOA-akkoorden",
+   "year": 2025,
+   "cited_by": 0,
+   "authors": [
+    "J.N. Lozeman",
+    "J.M.G.J. Boon",
+    "J.M.W. Pool",
+    "J.C.M. Verboom"
+   ],
+   "venue": "Leiden Repository (Leiden University)",
+   "type": "book-chapter",
+   "abstract": "Regelmatig komt in onze (promotie)gesprekken met Reinout de rechterlijke toetsing van akkoorden onder de Wet homologatie onderhands akkoord (WHOA) aan bod. Bijvoorbeeld wanneer wij ons tijdens de gesprekken afvragen of de rechtbank bepaalde afwijzingsgronden niet indringender zou moeten toetsen. Denk aan de levensvatbaarheid van ondernemingen of het vereiste dat de nakoming van het akkoord voldoende is gewaarborgd. Reinout verzucht dan en zegt steeds: 'Uiteindelijk gaan de schuldeisers hierover, de WHOA is een overeenkomst en het stemgedrag van de schuldeisers is bepalend'.In algemene zin valt hier natuurlijk weinig tegen in te brengen. In tegendeel, meerderheidsbesluitvorming vormt een centraal element in de WHOA-procedure. 2 Reinouts opvatting lijkt weerklank te vinden in de WHOA-rechtspraak. Zo merkt de rechtbank Rotterdam in de homologatiebeschikking inzake IHC op dat er een 'ruime' meerderheid voor het akkoord bestaat en dat dit 'gevolgen' heeft voor de rechterlijke toetsing.3 Een dergelijke overweging roept wel vragen op, want wanneer is een meerderheid bij de stemming op een akkoord 'ruim' te noemen? En welke gevolgen heeft zo'n constatering voor de rechterlijke toetsing? Deze vragen geven aanleiding voor onze bijdrage aan dit Liber.",
+   "groups": [
+    "top"
+   ]
+  }
+ ]
+}

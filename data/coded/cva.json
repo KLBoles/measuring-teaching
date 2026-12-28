@@ -1,0 +1,98 @@
+{
+  "id": "cva",
+  "name": "Classroom Video Analysis (CVA)",
+  "short": "CVA",
+  "kind": "measure",
+  "category": "Noticing / video-based assessment",
+  "subject": "Mathematics",
+  "grades": "Upper elementary and middle grades",
+  "developer": "Nicole Kersting and colleagues",
+  "summary": "The Classroom Video Analysis assessment shows teachers short clips of real mathematics lessons and asks them to write an analysis of what happened and how the teaching could be improved. Kersting treats the quality of this analysis as a measure of 'usable knowledge' for teaching mathematics, meaning knowledge a teacher can apply to a specific classroom moment. It sits between paper-and-pencil knowledge tests and observation of practice.",
+  "dimensions": [
+    "Mathematical content",
+    "Student thinking",
+    "Alternative teaching strategies",
+    "Overall quality of interpretation"
+  ],
+  "format": "Short video clips of classroom instruction serve as item prompts; respondents write open-ended analyses that trained raters score with a rubric. Scales are organized by mathematical topic. Machine scoring of responses has been piloted.",
+  "practice_domains": [
+    "Eliciting & interpreting student thinking",
+    "Explanation & representation of content",
+    "Formative assessment & feedback"
+  ],
+  "tq_layer": [
+    "Knowledge for teaching",
+    "Situated perception & decision-making"
+  ],
+  "pbte_uses": [
+    "Representation (making practice visible)",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Used or adapted with PSTs",
+  "preservice_notes": "Santagata and Sandholtz gave the CVA and a licensure performance assessment to 89 preservice teachers and found only weak overall correlations; some low PACT scorers did well on the CVA and the reverse (W2789344625). Santagata's work uses CVA-style video analysis to study how beginning teachers perceive, interpret and decide (W1645618161), and a longitudinal study follows novice primary teachers' knowledge and instruction (W2997525599).",
+  "evidence_notes": "Machine-learning scores correlated above .85 with trained raters' total scores and related to another knowledge measure about as strongly as human scores did (W1997014191). Kersting and colleagues frame CVA scores as reflecting a connected system of knowledge pieces and have modeled that system with Bayesian networks (W2190196884, W3008353658). The weak link with PACT among PSTs suggests CVA captures something different from a portfolio-based licensure assessment (W2789344625). The original development and student-achievement validity studies were not in this harvest.",
+  "access": "Varies/unclear",
+  "access_note": "Video clips and scoring rubrics are held by the developers; contact them about research or program use.",
+  "considerations": [
+    "Rater training is needed for reliable hand scoring; automated scoring is promising but not a ready-made tool.",
+    "Clips are topic-specific, so choose scales that match your course content.",
+    "Use it as a pre/post measure of whether PSTs can analyze teaching, not as a measure of their own enactment.",
+    "Works well alongside noticing tasks; both rely on written responses to video.",
+    "Consider equity of the prompts: clip contexts and student populations shape what respondents notice."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W2043750942",
+      "why": "Founding CVA study: video clips as item prompts to measure knowledge of teaching mathematics (Kersting, 2008)"
+    },
+    {
+      "openalex": "https://openalex.org/W2190196884",
+      "why": "Further exploration of CVA as a measure of usable knowledge (no abstract harvested)"
+    },
+    {
+      "openalex": "https://openalex.org/W1997014191",
+      "why": "Automated scoring of CVA responses; convergent validity with rater scores"
+    },
+    {
+      "openalex": "https://openalex.org/W2789344625",
+      "why": "CVA compared with PACT among preservice teachers"
+    },
+    {
+      "openalex": "https://openalex.org/W3008353658",
+      "why": "Bayesian-network modeling of usable knowledge measured by CVA"
+    },
+    {
+      "openalex": "https://openalex.org/W2908891471",
+      "why": "Learning analytics account of automating part of CVA scoring"
+    },
+    {
+      "openalex": "https://openalex.org/W1645618161",
+      "why": "Perception, interpretation and decision making in beginning teachers' competence (no abstract harvested)"
+    },
+    {
+      "openalex": "https://openalex.org/W2997525599",
+      "why": "Longitudinal study of novice primary teachers' knowledge and instruction (no abstract harvested)"
+    }
+  ],
+  "pst_papers": [
+    {
+      "openalex": "https://openalex.org/W2789344625",
+      "why": "89 preservice teachers completed both the CVA and PACT"
+    },
+    {
+      "openalex": "https://openalex.org/W1645618161",
+      "why": "Beginning teachers' video-based perception, interpretation and decision making (no abstract harvested)"
+    }
+  ],
+  "related": [
+    "pid",
+    "noticing",
+    "mkt"
+  ],
+  "verify": [
+    "The four scoring dimensions come from Kersting (2008), which was harvested under ckt rather than cva",
+    "Topic scales (e.g., fractions, ratio and proportion, variables and equations) and clip counts",
+    "Whether W1645618161 and W2997525599 used the CVA instrument itself or adapted video-analysis tasks",
+    "Current availability of CVA materials"
+  ]
+}

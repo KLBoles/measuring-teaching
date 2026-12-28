@@ -1,0 +1,648 @@
+{
+ "id": "cva",
+ "name": "Classroom Video Analysis (CVA)",
+ "query": "\"Classroom Video Analysis\" AND (knowledge OR teachers)",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 38,
+  "preservice": 9,
+  "preservice_math": 2
+ },
+ "by_year": {
+  "2026": 6,
+  "2019": 5,
+  "2020": 4,
+  "2025": 4,
+  "2013": 3,
+  "2015": 3,
+  "2018": 3,
+  "2016": 2,
+  "2009": 1,
+  "2010": 1,
+  "2011": 1,
+  "2014": 1,
+  "2017": 1,
+  "2021": 1,
+  "2022": 1,
+  "2024": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W1645618161",
+   "doi": "https://doi.org/10.1007/s11858-015-0737-9",
+   "title": "The role of perception, interpretation, and decision making in the development of beginning teachers’ competence",
+   "year": 2015,
+   "cited_by": 361,
+   "authors": [
+    "Rossella Santagata",
+    "Cathery Yeh"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0869888ce9bdb423ac63d0d11163d868353c55f6",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://digitalcommons.chapman.edu/cgi/viewcontent.cgi?article=1100&context=education_articles"
+  },
+  {
+   "openalex": "https://openalex.org/W1970250744",
+   "doi": "https://doi.org/10.1080/13670050.2013.777384",
+   "title": "Listening to learners: an investigation into ‘successful learning’ across CLIL contexts",
+   "year": 2013,
+   "cited_by": 250,
+   "authors": [
+    "Do Coyle"
+   ],
+   "venue": "International Journal of Bilingual Education and Bilingualism",
+   "type": "article",
+   "abstract": "This study is part of longitudinal research undertaken in 11 secondary schools across two countries, based in Content and Language Integrated Learning (CLIL) classrooms with 12–15 year olds. The aim was to listen to learners, provide them with a ‘voice’ to analyse their perceptions of ‘successful learning’ and to undertake participatory research not only to find evidence of successful learning but also to encourage greater ownership of CLIL classroom events. We believe that this study due to the innovative ways of involving learners has a unique contribution to make to our understanding of ‘successful learning’ using French, German and Spanish in CLIL classrooms where English is the usual medium for learning. For the purposes of this study, ‘successful learning’ was considered to have two components: motivation and achievement or pupil gains. Three distinct data-gathering methods were used: questionnaires, ‘respectful discussions’ and classroom video analysis using the LOCIT (Learning-Oriented Critical Incident Technique) process. The findings reveal that whilst discussing successful CLIL generates useful data to trigger further research by learners and teachers, classroom evidence selected by the learners is less aligned. This study suggests that these data could not only be used to support learners' understanding of ‘successful learning’ more deeply but also to create their own class-based research agendas and to be part of changing classroom practice.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1eb6b5733b59827121fe32ace63e1a3fd4b5a5b1",
+   "tldr": null,
+   "influential": 20,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2953590473",
+   "doi": "https://doi.org/10.1016/j.compedu.2019.103619",
+   "title": "Using blended synchronous classroom approach to promote learning performance in rural area",
+   "year": 2019,
+   "cited_by": 128,
+   "authors": [
+    "Junfeng Yang",
+    "Huiju Yu",
+    "Nian‐Shing Chen"
+   ],
+   "venue": "Computers & Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b79f2f0246c7c5b379b53afe29eebf7b021561aa",
+   "tldr": "Students' learning performance in rural school was improved significantly after the two-year practice of Blended Synchronous Classroom (BSC), and there are no significant differences in the perceptions of the efficiency of BSC between students in local class and remote class.",
+   "influential": 18,
+   "oa_pdf": "http://hdl.handle.net/10072/405649"
+  },
+  {
+   "openalex": "https://openalex.org/W2190196884",
+   "doi": "https://doi.org/10.1007/s11858-015-0733-0",
+   "title": "Further exploration of the classroom video analysis (CVA) instrument as a measure of usable knowledge for teaching mathematics: taking a knowledge system perspective",
+   "year": 2015,
+   "cited_by": 60,
+   "authors": [
+    "Nicole B. Kersting",
+    "Taliesin Sutton",
+    "Crystal Anne Kalinec-Craig",
+    "Kathleen Jablon Stoehr",
+    "Saeideh Heshmati",
+    "Guadalupe I. Lozano",
+    "James W. Stigler"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5fcc48363cee0688b5f3251a02235245a9472be6",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://scholarcommons.scu.edu/cgi/viewcontent.cgi?article=1062&context=tepas"
+  },
+  {
+   "openalex": "https://openalex.org/W2988863047",
+   "doi": "https://doi.org/10.1016/j.patrec.2019.11.023",
+   "title": "In-classroom learning analytics based on student behavior, topic and teaching characteristic mining",
+   "year": 2019,
+   "cited_by": 55,
+   "authors": [
+    "Bohong Yang",
+    "Zeping Yao",
+    "Hong Lu",
+    "Yaqian Zhou",
+    "Jinkai Xu"
+   ],
+   "venue": "Pattern Recognition Letters",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8793cdd31044876ef0ff35ed20d680bdedc16540",
+   "tldr": "Students’ faces, track faces, and analyze the students’ behavior can help teachers find the effective teaching characteristic to better improve Students’ concentration degree.",
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2066592658",
+   "doi": "https://doi.org/10.1177/1558689811421174",
+   "title": "Using Mixed Methods to Analyze Video Data: A Mathematics Teacher Professional Development Example",
+   "year": 2011,
+   "cited_by": 50,
+   "authors": [
+    "Jessica T. DeCuir‐Gunby",
+    "Patricia L. Marshall",
+    "Allison W. McCulloch"
+   ],
+   "venue": "Journal of Mixed Methods Research",
+   "type": "article",
+   "abstract": "This article uses data from 65 teachers participating in a K-2 mathematics professional development research project as an example of how to analyze video recordings of teachers’ classroom lessons using mixed methods. Through their discussion, the authors demonstrate how using a mixed methods approach to classroom video analysis allows researchers to draw more comprehensive conclusions about participants both collectively and individually. Implications for using a mixed methods approach to analyze classroom video research are provided.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/af184b68669dd3b57eb82638ed758350ad605cb6",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1997014191",
+   "doi": "https://doi.org/10.1177/0013164414521634",
+   "title": "Automated Scoring of Teachers’ Open-Ended Responses to Video Prompts: Bringing the Classroom-Video-Analysis Assessment to Scale",
+   "year": 2014,
+   "cited_by": 39,
+   "authors": [
+    "Nicole B. Kersting",
+    "Bruce L. Sherin",
+    "James W. Stigler"
+   ],
+   "venue": "Educational and Psychological Measurement",
+   "type": "article",
+   "abstract": "In this study, we explored the potential for machine scoring of short written responses to the Classroom-Video-Analysis (CVA) assessment, which is designed to measure teachers’ usable mathematics teaching knowledge. We created naïve Bayes classifiers for CVA scales assessing three different topic areas and compared computer-generated scores to those assigned by trained raters. Using cross-validation techniques, average correlations between rater- and computer-generated total scores exceeded .85 for each assessment, providing some evidence for convergent validity of machine scores. These correlations remained moderate to large when we controlled for length of response. Machine scores exhibited internal consistency, which we view as a measure of reliability. Finally, correlations between machine scores and another measure of teacher knowledge were close in size to those observed for human scores, providing further evidence for the validity of machine scores. Findings from this study suggest that machine learning techniques hold promise for automating scoring of the CVA.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/67967692fa7901483058d52e7a4dac3f00800770",
+   "tldr": "It is suggested that machine learning techniques hold promise for automating scoring of the CVA, and correlations between machine scores and another measure of teacher knowledge were close in size to those observed for human scores, providing further evidence for the validity of machine scores.",
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2997525599",
+   "doi": "https://doi.org/10.1007/s11858-019-01123-y",
+   "title": "A longitudinal study of novice primary school teachers’ knowledge and quality of mathematics instruction",
+   "year": 2020,
+   "cited_by": 38,
+   "authors": [
+    "Jiwon Lee",
+    "Rossella Santagata"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ce6841c95cda1e1217e934689aa82c2caae92d07",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1509188314",
+   "doi": "https://doi.org/10.19173/irrodl.v10i4.628",
+   "title": "Teaching and Learning Against all Odds: A Video-Based Study of Learner-to-Instructor Interaction in International Distance Education",
+   "year": 2009,
+   "cited_by": 37,
+   "authors": [
+    "Jean-Marie Muhirwa"
+   ],
+   "venue": "The International Review of Research in Open and Distributed Learning",
+   "type": "article",
+   "abstract": "Distance education and information and communication technologies (ICTs) have been marketed as cost-effective ways to rescue struggling educational institutions in developing countries, particularly in sub-Saharan Africa (SSA). This study uses classroom video analysis and follow-up interviews with teachers, students, and local tutors to analyse the interaction at a distance between learners in Mali and Burkina Faso and their French and Canadian instructors. Findings reveal multiple obstacles to quality interaction: frequent Internet disconnections, limited student access to computers, lack of instructor presence, ill-prepared local tutors, student unfamiliarity with typing and computer technology, ineffective technical support, poor social dynamics, learner-learner conflict, learner-instructor conflict, and student withdrawal and resignation. In light of the near death of the costly World Bank-initiated African Virtual University (AVU), this paper concludes by re-visiting the educational potential of traditional technologies, such as radio and video, to foster development in poor countries.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0d01e94d46e6f8d50004d1328db1ddc6881fcea8",
+   "tldr": "Teachers, students, and local tutors are interviewed to analyse the interaction at a distance between learners in Mali and Burkina Faso and their French and Canadian instructors to reveal multiple obstacles to quality interaction.",
+   "influential": 4,
+   "oa_pdf": "https://www.irrodl.org/index.php/irrodl/article/download/628/1336"
+  },
+  {
+   "openalex": "https://openalex.org/W2789344625",
+   "doi": "https://doi.org/10.1177/0022487117753575",
+   "title": "Preservice Teachers’ Mathematics Teaching Competence: Comparing Performance on Two Measures",
+   "year": 2018,
+   "cited_by": 36,
+   "authors": [
+    "Rossella Santagata",
+    "Judith Haymore Sandholtz"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "This exploratory study examines the relationship between preservice teachers’ performance on a teaching performance assessment for licensure in elementary mathematics and a measure of knowledge that, in studies of practicing teachers, was found to predict effective mathematics teaching. A sample of 89 preservice teachers completed the Performance Assessment for California Teachers (PACT) and the classroom video analysis (CVA) instrument. Correlation analyses found overall weak associations between measures for the whole group. For groups of high, medium, and low performers on PACT, average scores on the CVA measure and its subscales varied in the predicted direction. However, individuals within the PACT performing groups had a relatively broad range of scores on the CVA, and several preservice teachers who performed poorly on PACT had average or better than average performance on the CVA. Similarly, several of the PACT high performers scored below the whole group CVA average. In addition to suggesting areas for future research, the findings raise questions about assessing preservice teachers’ readiness to teach mathematics and the use of a single measure to make licensing decisions.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/94a21250f187df89304a9e24c7b7c3240f1f590a",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2908891471",
+   "doi": "https://doi.org/10.22318/cscl2018.464",
+   "title": "Learning analytics in support of qualitative analysis",
+   "year": 2018,
+   "cited_by": 24,
+   "authors": [
+    "Bruce L. Sherin",
+    "Nicole B. Kersting",
+    "Matthew Berland"
+   ],
+   "venue": "Proceedings of the International Conference of the Learning Sciences",
+   "type": "conference-paper",
+   "abstract": "The purpose of this manuscript is to describe a style of learning analytics research that makes closer contact with the qualitative methods of the learning sciences. We do so by drawing on two examples of existing research. The first is our prior work attempting to automate part of the Classroom Video Analysis assessment, which seeks to measure knowledge of teachers that is predictive of their performance. The second is from work which looks at how middle school students explain the Earth's seasons. In that work, we attempted to use unsupervised methods to capture elements of what was previously a fully qualitative analysis. Our goal is to provide the reader with a sense for this style of research that brings qualitative analysis and analytic methods into closer contact. To accomplish this, we make use of a new system called Tactic, designed specifically to support this mode of research.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/815fc081919418a3e6a1b82e8d2845bcdbedd4e9",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://repository.isls.org/bitstream/1/890/1/57.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2952514371",
+   "doi": "https://doi.org/10.70725/334325ctosub",
+   "title": "Deepening Teachers’ Understanding of Students’ Thinking: The Interplay of Teachers’ Classroom Video, Analysis Tools and Coaching",
+   "year": 2019,
+   "cited_by": 5,
+   "authors": [
+    "Anushree Bopardikar",
+    "Katrina Borowiec",
+    "Courtney Castle",
+    "Susan J. Doubler",
+    "Dewi Win",
+    "Sally Crissman"
+   ],
+   "venue": "The Journal of Technology and Teacher Education",
+   "type": "article",
+   "abstract": "This explanatory sequential mixed methods study investigated how a professional learning system involving an interplay of teachers’ own classroom video, analysis tools and coaching helped teachers notice students’ thinking. The system comprised teachers scrutinizing video evidence of their students’ ideas, using software tools to analyze the particulars of student thinking, and engaging in video studies with a coach to sharpen their emerging insights. Thirteen elementary grade science teachers participated in a professional learning program. They videotaped their science discussions and used a video analysis software to study their videos with a program coach. Transcripts of teachers’ baseline and post-program video studies were analyzed quantitatively. For three of those teachers, transcripts of their video studies during the program were analyzed qualitatively. All teachers increasingly attended to and interpreted students’ thinking and focused on specific student ideas. They studied noteworthy events from the video and adopted a particular “lens” to scrutinize their students’ thinking. Teachers drew on their knowledge of the curriculum and students and feedback from their coach. The paper elaborates key findings and implications in light of the relevant literature.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/00391a0b11c2090c928dbf88f0d5f09655b6424c",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2910024002",
+   "doi": "https://doi.org/10.1109/icime.2018.00059",
+   "title": "Video Analysis of the Influence of Intelligent Media Application on Teachers' Knowledge Structure: A Case Study of Physics Lesson at Middle School",
+   "year": 2018,
+   "cited_by": 5,
+   "authors": [
+    "Bo Li",
+    "Yang Zhao",
+    "Zhang Hai"
+   ],
+   "venue": "International Joint Conference on Information, Media and Engineering (IJCIME)",
+   "type": "conference-paper",
+   "abstract": "There has been a lot of researches and discussions on the application of smart class teaching media for the deep integration of information technology into teaching structure. But due to the lack of research framework, there is still a lack of qualitative and quantitative research on teaching structure. This study is based on the traditional classroom behavior analysis method, classroom video analysis method and teaching media classification, which presents a framework of research methods based on classroom video analysis method. This paper makes an empirical study on the effect of smart class teaching media application on teachers' TPACK and teaching structure. At the same time, we give a case study based on this framework, which make a research possibilitiy for the intelligent media application of teaching.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ac75406e7babc0c684427c138abeab0c19df07dc",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W7130516008",
+   "doi": "https://doi.org/10.1016/j.tate.2026.105441",
+   "title": "Preparing for peer-led productive professional discourse around classroom videos: In- and pre-service teachers",
+   "year": 2026,
+   "cited_by": 4,
+   "authors": [
+    "Roni Jutkowitz",
+    "Christa S. C. Asterhan",
+    "Yaron Lehavi",
+    "Avraham Merzel"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "A large body of literature supports the view that collaborative classroom video analysis offers unique benefits for teacher learning if teachers engage in collaborative inquiry, exploring the unfolding of teaching and learning, and focusing on students' thinking and engagement. Yet, the feasibility of this approach within peer-led professional learning environments remains underexplored. We investigate how secondary school mathematics and physics teachers in Israel prepare to lead collaborative analyses of a peer's videotaped lesson. Quantitative content analysis revealed that in-service teachers (N = 44) were better prepared than pre-service teachers (N = 50) to facilitate video-based discussions. Following a targeted intervention, pre-service teachers demonstrated marked improvement, underscoring the potential of focused preparation to strengthen facilitation competencies in peer-led video analysis.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/03fcb837a2c68f55cb3cd7a52ff5fc7737933a85",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S0742051X26000612/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3008353658",
+   "doi": "https://doi.org/10.1007/s11858-020-01135-z",
+   "title": "Exploring the affordances of Bayesian networks for modeling usable knowledge and knowledge use in teaching",
+   "year": 2020,
+   "cited_by": 4,
+   "authors": [
+    "Nicole B. Kersting",
+    "James E. Smith",
+    "Beau Vezino",
+    "Mei‐Kuang Chen",
+    "Marcy B. Wood",
+    "James W. Stigler"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/48fcfa044680d8dbe457137efabddc5d84e56eb4",
+   "tldr": "This article explored the affordances of Bayesian networks to functionally model usable knowledge as an interconnected dynamic knowledge system consisting of different knowledge pieces and connected pathways weighted by situation-specific relevance and applicability.",
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2794425724",
+   "doi": "https://doi.org/10.1109/eitt.2017.10",
+   "title": "A Study on Characteristics of TPACK Structure for MOOC Teachers",
+   "year": 2017,
+   "cited_by": 3,
+   "authors": [
+    "Licheng Luo",
+    "Zhang Hai",
+    "Yanan Tao",
+    "Yang Xu",
+    "Baoshan Yan",
+    "Yining Wang"
+   ],
+   "venue": "International Conference of Educational Innovation through Technology (EITT)",
+   "type": "conference-paper",
+   "abstract": "This study takes Peking university' MOOC Foundation of Epidemiology as the object, and adopts classroom video analysis, content analysis and case study method to analyze MOOC teachers' knowledge structure characteristics in the TPACK framework with combination of quantitative and qualitative analysis. The characteristics indicate that MOOC teachers need to pay more attention to the integration of technological knowledge and pedagogical knowledge or content knowledge so as to implement effective teaching, based on which strategies are put forward for the TPACK development of MOOC teachers so as to provide reference for MOOC teachers' cultivation and improve teaching efficiency.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/976706b4a557ab9e4cac664b8c8ccc2146b33a9d",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4413096729",
+   "doi": "https://doi.org/10.1109/cste64638.2025.11092023",
+   "title": "Confucius: A Knowledge Graph-Enhanced LLM Agent for Intelligent Teaching Video Supervision",
+   "year": 2025,
+   "cited_by": 2,
+   "authors": [
+    "Yuzhong Cao",
+    "Runqi Chen",
+    "Xin Bo Xiong",
+    "Xiufeng Shao",
+    "Debin Ren",
+    "Yuqiao Gao",
+    "Zihui Zhang",
+    "Shuo Liu"
+   ],
+   "venue": "International Conference on Computer Science and Technologies in Education (CSTE)",
+   "type": "conference-paper",
+   "abstract": "With the deepening of educational reform and the widespread adoption of online learning, classroom video analysis has become crucial for improving teaching quality. However, significant challenges remain in multimodal data fusion and semantic understanding. To address this, we propose an off-campus educational monitoring platform based on large language models (LLMs) and knowledge graphs. By incorporating structured educational knowledge, our platform effectively mitigates LLM hallucinations while enhancing accuracy in instructional context analysis and sensitive content detection. Experimental results demonstrate its strong performance in violation identification and scenario comprehension. Pilot applications further validate its practical value in improving education supervision efficiency, offering a viable solution for intelligent education management.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7b2ce0e28e6f8621fbb01ca6264acfabea5b83cd",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4407213624",
+   "doi": "https://doi.org/10.1109/icet62460.2024.10869109",
+   "title": "Intelligent Analysis of Teacher Classroom Management Features Based on Video Stream Data",
+   "year": 2024,
+   "cited_by": 2,
+   "authors": [
+    "Chi Zhou",
+    "Wen Cai",
+    "Fenghua Shao",
+    "Mingyi Li"
+   ],
+   "venue": "International Conference on Educational Technology (ICET)",
+   "type": "conference-paper",
+   "abstract": "Classroom management is crucial for ensuring classroom teaching quality. Effective classroom management involves maintaining the classroom order, creating a positive classroom climate, and addressing student misbehaviors. With intelligent technology integration into classroom video analysis, intelligent video analysis has been widely used in teachers’ behavior analysis. Adopting natural language process technology and computer vision, collecting and analyzing multimodal data related to teachers' classroom management behavior is possible. This paper proposed a novel method for analyzing teachers’ classroom management behavior based on video stream data and conducted practical applications. The practical results showed that intelligent analysis of classroom management based on video streaming technology can accurately detect the management behavior of teachers. The findings provided valuable insights for exploring classroom teaching patterns and proposing strategies for improving classroom management.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/530e52d932c2313c8d0a85d7cbf476450cb2a858",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4411268787",
+   "doi": "https://doi.org/10.22318/icls2025.108028",
+   "title": "Engaging with natural language processing: An exploratory study across multiple middle school grades",
+   "year": 2025,
+   "cited_by": 1,
+   "authors": [
+    "Srijita Chakraburty",
+    "Daria Smyslova",
+    "Cindy E. Hmelo‐Silver",
+    "Krista D. Glazewski",
+    "Oluwatomisin Obajemu",
+    "Christine Fry Wise",
+    "Toni V. Earle-Randell",
+    "Tom McKlin",
+    "Kristy Elizabeth Boyer"
+   ],
+   "venue": "Proceedings of the International Conference of the Learning Sciences",
+   "type": "conference-paper",
+   "abstract": "This study examines how an NLP-focused AI curriculum was adapted for 5th and 8th graders with different prior experiences. Classroom video analysis revealed that the 5th-grade teacher used structured, hands-on activities, while the 8th-grade teacher fostered autonomous, peer-supported exploration. Both groups showed significant learning gains. Using activity system analysis, we explored how tools, guidance, and collaboration shaped curriculum enactment within students’ Zone of Proximal Development (ZPD). Findings underscore the need for flexible AI curricula, showing that scaffolding and inquiry-driven methods effectively engage students across grade levels.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/81c621a2a91a78ba7683b0f62f1e17f512feba4c",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://repository.isls.org//bitstream/1/11276/1/ICLS2025_1369-1373.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3000993616",
+   "doi": "https://doi.org/10.3968/11512",
+   "title": "Mining Classroom Observation Data for Understanding Teachers’ Technological Pedagogical Content Knowledge Structure",
+   "year": 2019,
+   "cited_by": 1,
+   "authors": [
+    "Yuyuan Zhang",
+    "Yixian Wang"
+   ],
+   "venue": null,
+   "type": "conference-paper",
+   "abstract": "On the basis of teachers’ pedagogical content knowledge proposed by Shulman, Koehler and Mishra explicitly put forward technological pedagogical content knowledge (TPACK) framework. The study shows that TPACK is a necessary knowledge for teachers to use technology for carrying effective teaching (Koehler & Mishra, 2005). It has been found that technological pedagogical knowledge (TPK) has a significant influence on TPACK structure of pre-service teachers (Zhang, 2015). This paper mainly explores the teaching structure of classroom and the TPK structure presented by teachers. Based on the existing video analysis and coding system, this study adapted and revised a curriculum teaching code table. Methods of quantitative and qualitative combination and comparative analysis are used to explore four aspects: teaching links, students’ expected cognitive level, teaching media and TPK. This study uses the classroom video analysis method to make a comparative analysis of short teaching video of award-winninged teachers and non award-winninged teachers in a competition and explores the influence of teaching activities and TPK structure of teachers on teaching effect. The statistical analysis of the results showed that the teaching link, the teaching media, and the student’s expected cognitive level have no significant effect on the teaching effect, and TPK has a significant impact on the teaching effect.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/aec97e9fcf29400293ed885ae37088f0b8dd20cc",
+   "tldr": "The statistical analysis of the results showed that the teaching link, the teaching media, and the student’s expected cognitive level have no significant effect on the teaching effect, and TPK has a significant impact on the Teaching effect.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2485143345",
+   "doi": "https://doi.org/10.1108/s2048-045820150000006015",
+   "title": "Examining Bilingual Classroom Video Analysis: A Teacher Education Framework for Curriculum Integration",
+   "year": 2015,
+   "cited_by": 1,
+   "authors": [
+    "Beverly Troiano",
+    "Joseph C. Rumenapp"
+   ],
+   "venue": "Emerald Group Publishing Limited eBooks",
+   "type": "book-chapter",
+   "abstract": "Purpose To provide an understanding of how video recording can be used to mediate university level teacher development for language learning in diverse classrooms. Methodology/approach This study draws on cultural historical activity theory (Engeström, 1999) and the subsequent professional development literature to conceptualize video as a tool for self-reflection and critique to further learning. This chapter outlines how video analysis can be used in inservice teacher education to investigate the micro- and macro-interactions with English learners. Findings We found that utilizing various forms of analysis on a single video from the classroom can help teachers build connections between the micro and macro processes and implications of language in classrooms with English learners. Additionally, by studying videos of classroom activities, teachers learn how linguistic theories and particular instructional and assessment tools can be implemented in their own classrooms. Practical implications Videos can be a powerful tool for teacher educators and professional development experts because they allow for the analysis and reflection of a variety of analytic levels. Additionally, this study provides evidence that videos can be used to anchor otherwise discrete university coursework and bring cohesion and collaboration throughout the curriculum.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/be4b2e8392e78fe471ddf58e812b5244cf7b1bcb",
+   "tldr": "It is found that utilizing various forms of analysis on a single video from the classroom can help teachers build connections between the micro and macro processes and implications of language in classrooms with English learners.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W7225888200",
+   "doi": "https://doi.org/10.1145/3767308.3839020",
+   "title": "Shidao: An Interactive Multimodal Platform for Lesson Preparation, Classroom Video Review, and Instructional Revision",
+   "year": 2026,
+   "cited_by": 0,
+   "authors": [
+    "Jingjiang Liu",
+    "Jia Zhu",
+    "Changping Ke",
+    "Xiaokang Jin",
+    "Chen Fang",
+    "Ying Fang"
+   ],
+   "venue": "ACM International Conference on Multimedia (ACM MM)",
+   "type": "conference-paper",
+   "abstract": "Teachers increasingly rely on separate tools for lesson preparation, classroom observation, and post-class reflection, yet these tools rarely support a closed-loop workflow from planning to evidence-based revision. We present Shidao, an interactive multimodal platform that unifies three connected components—a Resource Hub for instructional material organization, a Lesson Prep Hub for AI-assisted lesson design, and a Lesson Review Hub for classroom video analysis—within a single revision-oriented system. Given a classroom recording, Shidao analyzes vocal expression, discourse progression, instructional events, and teaching gestures, and presents the results through visual summaries and evidence-linked review reports that can directly inform subsequent lesson refinement. The demo allows attendees to inspect how planning resources, multimodal classroom evidence, and revision actions are connected in one interactive workflow, illustrating the broader value of interactive multimedia systems for real-world educational practice.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ceee22f49047a1542c51021a99aac33a034ac3cf",
+   "tldr": "Shidao is an interactive multimodal platform that unifies three connected components—a Resource Hub for instructional material organization, a Lesson Prep Hub for AI-assisted lesson design, and a Lesson Review Hub for classroom video analysis—within a single revision-oriented system.",
+   "influential": 0,
+   "oa_pdf": "https://dl.acm.org/doi/pdf/10.1145/3767308.3839020?download=true"
+  },
+  {
+   "openalex": "https://openalex.org/W7207732454",
+   "doi": "https://doi.org/10.11648/j.tecs.20261103.13",
+   "title": "AI-Empowered Cloud Mentoring for Cross-Institutional Teacher Development: A Triadic Synergy Model and Its Effectiveness",
+   "year": 2026,
+   "cited_by": 0,
+   "authors": [
+    "Kaidan Deng",
+    "Yantian Xu"
+   ],
+   "venue": "Teacher Education and Curriculum Studies",
+   "type": "article",
+   "abstract": "The Collaborative Quality Improvement Program for Teacher Education in China, launched by the Ministry of Education in 2022, relies primarily on cross-institutional mentoring, a mechanism that is often constrained by geographical distance and insufficient individualized guidance, as well as a lack of systematic effectiveness evaluation. Focusing on AI-empowered “cloud mentoring”, this paper constructs a triadic synergy paradigm (expert teacher, AI system, and novice teacher) that reengineers cross-institutional mentoring into four data-driven phases: diagnosis, matching, mentoring, and reflection. To evaluate the effectiveness of this model, a quasi-experimental mixed-methods design with 23 mentoring pairs (12 in the experimental group and 11 in the control group, supported by 10 expert mentors) was employed over an 18-week intervention period. Data were collected through multimodal classroom video analysis, TPACK scale assessments, and coding of mentoring dialogue transcripts. The results demonstrate that the AI-enhanced model significantly improved novice teachers’ classroom effectiveness overall (F = 5.43, p = 0.029, η 2 p = 0.21) and deepened mentoring discourse quality, with higher-order cognitive engagement rising from 41.3% in the control group to 62.4% in the experimental group. Technological knowledge (TK) also showed significant improvement (F = 5.89, p = 0.023), teachers perceived the AI tools as useful (PUM = 4.31) but raised legitimate concerns regarding data privacy and algorithmic transparency. The study contributes a triadic synergy theoretical model that extends teacher professional development research and provides a scalable, empirically grounded blueprint for high-quality cross-institutional mentoring, while also discussing critical tensions between technological empowerment and humanistic care that must be managed for ethical implementation.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/324931c8d63f4c26a3dfabae6cdb1f6b2b642213",
+   "tldr": "A triadic synergy theoretical model is constructed that reengineers cross-institutional mentoring into four data-driven phases: diagnosis, matching, mentoring, and reflection and provides a scalable, empirically grounded blueprint for high-quality cross-institutional mentoring.",
+   "influential": 0,
+   "oa_pdf": "https://article.sciencepg.com/pdf/j.tecs.20261103.13"
+  },
+  {
+   "openalex": "https://openalex.org/W7213976375",
+   "doi": "https://doi.org/10.37547/pedagogics-crjp-07-09-03",
+   "title": "Developing Teamwork Competencies Through Collaborative Technologies in Uzbekistan’s 4+2 Dual Teacher-Education Model",
+   "year": 2026,
+   "cited_by": 0,
+   "authors": [
+    "M.Sh. Tokhirova"
+   ],
+   "venue": "CURRENT RESEARCH JOURNAL OF PEDAGOGICS",
+   "type": "article",
+   "abstract": "The increasing integration of university education and workplace-based learning has created new demands for teacher education systems, particularly in relation to students’ ability to collaborate, communicate, assume responsibility, and respond flexibly to authentic professional situations. This article examines the development of teamwork competencies through collaborative technologies within Uzbekistan’s emerging 4+2 dual teacher-education model. The study conceptualizes dual teacher education not simply as a redistribution of time between university and school, but as a collaborative learning environment in which teacher educators, school mentors, student teachers, and pupils participate in interconnected professional-learning processes. Drawing on an experimental methodological framework involving students enrolled in pedagogy and primary education programs, the study identifies four core dimensions of teamwork competence: active participation, communication, responsibility, and conflict management and cooperation. A combination of observation, peer assessment, reflective journals, role-based tasks, scenario-based activities, interviews, and classroom video analysis was employed. The formative intervention incorporated collaborative learning, peer teaching, project-based learning, flipped classroom, gamification, authentic school-based instruction, and two locally developed methods, “Knowledge Collection” and “Power of the Team.” Two digital tools, the proposed “HamkorTa’lim” mobile application and “GeoEducationBot” Telegram bot, were conceptualized as mechanisms for communication, assignment management, monitoring, feedback, and coordination between universities and schools. The analysis suggests that collaborative technologies are most effective when they are embedded within structured pedagogical relationships rather than introduced as technological tools alone. The study argues that the principal contribution of the 4+2 model lies in creating a “third space” between university and school in which theoretical knowledge, professional practice, peer collaboration, and digital communication are continuously connected. The article concludes with implications for teacher education reform in Uzbekistan and other Asian contexts where dual and work-integrated models are increasingly being explored.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/081e75210de9b7435e66293dfb29b704cacfd329",
+   "tldr": "The study argues that the principal contribution of the 4+2 model lies in creating a “third space” between university and school in which theoretical knowledge, professional practice, peer collaboration, and digital communication are continuously connected.",
+   "influential": 0,
+   "oa_pdf": "https://masterjournals.com/index.php/crjp/article/download/2568/2266/5128"
+  },
+  {
+   "openalex": "https://openalex.org/W7167460173",
+   "doi": "https://doi.org/10.1108/mgrj-11-2025-0006",
+   "title": "Understanding how burnout shapes teachers' behavioral responses through a scenario-based approach: insights from Thai middle school teachers",
+   "year": 2026,
+   "cited_by": 0,
+   "authors": [
+    "Supamongkol Kasemjitwat"
+   ],
+   "venue": "Middle Grades Research Journal",
+   "type": "article",
+   "abstract": "Purpose By integrating scenario-based interviews with measures of teacher burnout, this study aims to provide a nuanced understanding of how teachers respond to students exhibiting challenging behaviors both during and after instructional periods. Consequently, this study sought to address the following research questions: RQ1: How do middle-school teachers with varying levels of burnout describe their approaches to managing student misbehavior and maintaining classroom discipline? RQ2: How does burnout influence middle-school teachers' willingness or ability to adapt pedagogical strategies in response to student disengagement or behavioral challenges? Design/methodology/approach Methodology Research Design Although this study was primarily qualitative, quantitative data were also collected, specifically measures of teacher burnout levels, to complement the qualitative exploration of teachers' responses in the scenario-based interviews. The quantitative component assessed burnout levels using a standardized questionnaire, while the qualitative component involved semi-structured interviews in which teachers were presented with a hypothetical student scenario. This design allowed for a nuanced understanding of how burnout may have influenced teachers' decision-making processes in real classroom situations. To enhance trustworthiness, attention was given to researcher positionality and analytic verification. The researcher maintained a reflexive stance throughout the study by acknowledging personal perspectives and potential biases related to teaching and education, ensuring that interpretations were grounded in the data rather than prior assumptions. In addition, the developed categories. Findings Results revealed that teachers with high or moderate burnout tended to adopt avoidant or punitive strategies, focusing on maintaining classroom order and limiting emotional involvement. Conversely, low-burnout teachers employed supportive and adaptive approaches, emphasizing dialogue, reflection, and flexible instructional strategies. Differences in practical decisions were observed both during classroom incidents and in post-class engagement, highlighting the impact of burnout on relational and pedagogical practices. Research limitations/implications While this study provides valuable insights into how burnout influences the behavioral responses of middle school teachers, several limitations must be acknowledged. First, the data collection relied on a scenario-bas",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bb980ddcc970970dc7d85cdfd9088f38bf93cf2c",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4292842423",
+   "doi": "https://doi.org/10.3102/1430909",
+   "title": "Dynamic Assessment of General Pedagogical Knowledge: Combination of Classroom Video Analysis and Social Network Analysis of Discourse",
+   "year": 2019,
+   "cited_by": 0,
+   "authors": [
+    "Ikuo Endo",
+    "Miho Kawasaki",
+    "Ritsuko Oshima",
+    "Jun Oshima"
+   ],
+   "venue": "American Educational Research Association Annual Meeting (AERA)",
+   "type": "conference-paper",
+   "abstract": "This study was aimed at proposing a new assessment approach to evaluate pre-service teachers’ general pedagogical knowledge (GPK) as declarative and situation-specific in the classroom context. We designed a course for second-year university students to develop their GPK, and we evaluated their GPK by our proposed assessments. We used the video-based evaluation approach for examining situation-specific GPK in the pre- and post-test paradigm. Besides, we implemented social network analysis (SNA) of students’ discourse for examining how they constructed their declarative GPK and how different their knowledge was depending on the learning outcomes. Results revealed that our course successfully facilitated students’ GPK and that the high learning-outcome students were more engaged in integrating different pieces of knowledge.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/58b8769e488cb3cfa2bacda6604454e496ed2d44",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.aera.net/DesktopModules/NOAH_Common/Dialogs/DownloadRepFile.aspx?docID=1430909&Version=1&fileExtension=.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2584808082",
+   "doi": null,
+   "title": "Critical Exploration: The Creation of an Exploratory Learning Environment in Teacher Education",
+   "year": 2010,
+   "cited_by": 0,
+   "authors": [
+    "Sabine Hoidn"
+   ],
+   "venue": "Alexandria (UniSG) (University of St.Gallen)",
+   "type": "conference-paper",
+   "abstract": "The empirical study presented investigates learning and teaching as they happen in a higher education classroom (video-analysis) and outlines how an exploratory learning environment can look like based on a teaching/research approach called \"critical exploration\" which is applied in the university classroom to educate prospective teachers. The study briefly introduces the course schedule (organization, technology, goals, activities, time frame, feedback loops, assessment), points out types of assignments going on within and outside of the classroom and shows how learning takes place individually and in groups (activities and interaction). The study focuses on the role of the instructor and draws implications for the creation of an exploratory learning environment as well as for teacher education/support",
+   "groups": [
+    "top_preservice"
+   ]
+  }
+ ]
+}

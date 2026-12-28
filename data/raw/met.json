@@ -1,0 +1,833 @@
+{
+ "id": "met",
+ "name": "Measures of Effective Teaching (MET) Project",
+ "query": "\"Measures of Effective Teaching\"",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 159,
+  "preservice": 15,
+  "preservice_math": 11
+ },
+ "by_year": {
+  "2015": 19,
+  "2016": 16,
+  "2020": 15,
+  "2013": 13,
+  "2017": 13,
+  "2014": 11,
+  "2019": 11,
+  "2018": 10,
+  "2012": 8,
+  "2011": 7,
+  "2021": 7,
+  "2023": 6,
+  "2024": 6,
+  "2022": 5,
+  "2026": 4,
+  "2003": 2,
+  "1982": 1,
+  "1995": 1,
+  "2004": 1,
+  "2006": 1,
+  "2010": 1,
+  "2025": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W1862185716",
+   "doi": null,
+   "title": "Gathering Feedback for Teaching: Combining High-Quality Observations with Student Surveys and Achievement Gains. Research Paper. MET Project",
+   "year": 2012,
+   "cited_by": 454,
+   "authors": [
+    "Thomas J. Kane",
+    "Douglas O. Staiger"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "report",
+   "abstract": "There is a growing consensus that teacher evaluation in the United States is fundamentally broken. Few would argue that a system that tells 98 percent of teachers they are \"satisfactory\" benefits anyone--including teachers. The nation's collective failure to invest in high-quality professional feedback to teachers is inconsistent with decades of research reporting large disparities in student learning gains in different teachers' classrooms (even within the same schools). Many states and school districts are looking to reinvent the way they do teacher evaluation and feedback, and they want better tools. With the help of nearly 3,000 teacher-volunteers, the Measures of Effective Teaching (MET) project is evaluating alternative ways to provide valid and reliable feedback to teachers for professional development and improvement. In this report, the authors focus on the value of classroom observations. They test five different approaches to classroom observations. Each observation instrument is designed to do two things: (1) focus an observer's attention on specific aspects of teaching practice and (2) establish common evidentiary standards for each level of practice. In this report, the authors investigate the properties of the following five instruments: (1) Framework for Teaching (or FFT, developed by Charlotte Danielson of the Danielson Group); (2) Classroom Assessment Scoring System (or CLASS, developed by Robert Pianta, Karen La Paro, and Bridget Hamre at the University of Virginia); (3) Protocol for Language Arts Teaching Observations (or PLATO, developed by Pam Grossman at Stanford University); (4) Mathematical Quality of Instruction (or MQI, developed by Heather Hill of Harvard University); and (5) UTeach Teacher Observation Protocol (or UTOP, developed by Michael Marder and Candace Walkington at the University of Texas-Austin). Appended are: (1) Sample Restrictions Leading to Video Sample; and (2) Regression Coefficients Used for Criterion-Based Weighting. (This report was written with the assistance of Steve Cantrell, Jeff Archer, Sarah Buhayar, Kerri Kerr, Todd Kawakita, and David Parker. Contains 10 figures, 20 tables, and 45 footnotes.) [For related reports, see \"Gathering Feedback for Teaching: Combining High-Quality Observations with Student Surveys and Achievement Gains. Policy and Practice Summary. MET Project\" (ED540961) and \"Gathering Feedback for Teaching: Combining High-Quality Observations with Student Surveys and Achievement Gains. Poli",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3038127753",
+   "doi": null,
+   "title": "Have We Identified Effective Teachers?: Validating Measures of Effective Teaching Using Random Assignment",
+   "year": 2013,
+   "cited_by": 369,
+   "authors": [
+    "Thomas J. Kane",
+    "Daniel F. McCaffrey",
+    "Trey Miller",
+    "Douglas O. Staiger"
+   ],
+   "venue": null,
+   "type": "article",
+   "abstract": "Douglas O. StaigerABOUT THis report: This report presents an in-depth discussion of the technical methods, findings, and implications of the Measures of Effective Teaching (MET) project’s random assignment study of teaching effectiveness measures. A non-technical summary of the analysis is in the policy and practitioner brief, Ensuring Fair and Reliable Measures of Effective Teaching. All MET project papers and briefs may be found at www.metproject.org. ABOUT THe met project: The MET project is a research partnership of academics, teachers, and education organizations committed to investigating better ways to identify and develop effective teaching. Funding is provided by the Bill & Melinda Gates Foundation. Partners include representatives of the following institutions and organizations: American Institutes",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4237455564",
+   "doi": "https://doi.org/10.1002/9781119210856",
+   "title": "Designing Teacher Evaluation Systems: New Guidance from the Measures of Effective Teaching Project",
+   "year": 2015,
+   "cited_by": 230,
+   "authors": [
+    "Thomas J. Kane",
+    "Kerri A. Kerr",
+    "Robert C. Pianta"
+   ],
+   "venue": "Wiley eBooks",
+   "type": "book",
+   "abstract": "Definitive research for meaningful teacher evaluations All across America, in urban, suburban, and rural schools, teacher evaluation procedures are much-debated. Evaluation processes for teachers have varied over the years, and the usefulness of those processes to improve and assess the quality of a teacher's instruction has been questionable and often non-existent. Designing Teacher Evaluation Systems, New Guidance from the Measures of Effective Teaching Project provides you with original research from an extensive study that will help you rethink and redesign teacher evaluati",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2169075607",
+   "doi": "https://doi.org/10.3102/0162373714531851",
+   "title": "Instructional Alignment as a Measure of Teaching Quality",
+   "year": 2014,
+   "cited_by": 213,
+   "authors": [
+    "Morgan S. Polikoff",
+    "Andrew C. Porter"
+   ],
+   "venue": "Educational Evaluation and Policy Analysis",
+   "type": "article",
+   "abstract": "Recent years have seen the convergence of two major policy streams in U.S. K–12 education: standards/accountability and teacher quality reforms. Work in these areas has led to the creation of multiple measures of teacher quality, including measures of their instructional alignment to standards/assessments, observational and student survey measures of pedagogical quality, and measures of teachers’ contributions to student test scores. This article is the first to explore the extent to which teachers’ instructional alignment is associated with their contributions to student learning and their effectiveness on new composite evaluation measures using data from the Bill & Melinda Gates Foundation’s Measures of Effective Teaching study. Finding surprisingly weak associations, we discuss potential research and policy implications for both streams of policy.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9a07022b5edfbb3c744f584bfa57b3c3081b840e",
+   "tldr": null,
+   "influential": 12,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2276065988",
+   "doi": "https://doi.org/10.3102/0162373715616249",
+   "title": "Classroom Composition and Measured Teacher Performance: What Do Teacher Observation Scores Really Measure?",
+   "year": 2016,
+   "cited_by": 212,
+   "authors": [
+    "Matthew P. Steinberg",
+    "Rachel Garrett"
+   ],
+   "venue": "Educational Evaluation and Policy Analysis",
+   "type": "article",
+   "abstract": "As states and districts implement more rigorous teacher evaluation systems, measures of teacher performance are increasingly being used to support instruction and inform retention decisions. Classroom observations take a central role in these systems, accounting for the majority of teacher ratings upon which accountability decisions are based. Using data from the Measures of Effective Teaching study, we explore the extent to which classroom composition influences measured teacher performance based on classroom observation scores. The context in which teachers work—most notably, the incoming academic performance of their students—plays a critical role in determining teachers’ measured performance. Furthermore, the intentional sorting of teachers to students has a significant influence on measured performance. Implications for high-stakes teacher accountability policies are discussed.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2a3e4849f58644c5430aaa9f564ab056cbf8d5f9",
+   "tldr": null,
+   "influential": 11,
+   "oa_pdf": "https://journals.sagepub.com/doi/pdf/10.3102/0162373715616249"
+  },
+  {
+   "openalex": "https://openalex.org/W2133352432",
+   "doi": "https://doi.org/10.3102/0013189x14544542",
+   "title": "The Test Matters: The Relationship Between Classroom Observation Scores and Teacher Value Added on Multiple Types of Assessment",
+   "year": 2014,
+   "cited_by": 196,
+   "authors": [
+    "Pam Grossman",
+    "Julie Cohen",
+    "Matthew Ronfeldt",
+    "Lindsay Brown"
+   ],
+   "venue": "Educational Researcher",
+   "type": "article",
+   "abstract": "In this study, we examined how the relationships between one observation protocol, the Protocol for Language Arts Teaching Observation (PLATO), and value-added measures shift when different tests are used to assess student achievement. Using data from the Measures of Effective Teaching Project, we found that PLATO was more strongly related to the Stanford Achievement Test (SAT-9), the alternative assessment used by MET to assess more ambitious outcomes. We also found that the SAT-9 is more instructionally sensitive to the PLATO factor of Cognitive and Disciplinary Demand than the state tests used in MET study. This difference suggests that PLATO factors designed specifically to identify ambitious instructional practices are especially sensitive to which test is used to construct value-added scores.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1806483ba5e8fa427b63a93bf9064d50bc2851cf",
+   "tldr": null,
+   "influential": 7,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2548512122",
+   "doi": "https://doi.org/10.3102/0002831216671864",
+   "title": "What Can Student Perception Surveys Tell Us About Teaching? Empirically Testing the Underlying Structure of the Tripod Student Perception Survey",
+   "year": 2016,
+   "cited_by": 188,
+   "authors": [
+    "Tanner LeBaron Wallace",
+    "Benjamin M. Kelcey",
+    "Erik A. Ruzek"
+   ],
+   "venue": "American Educational Research Journal",
+   "type": "article",
+   "abstract": "We conducted a theory-based analysis of the underlying structure of the Tripod student perception survey instrument using the Measures of Effective Teaching (MET) database ( N = 1,049 middle school math class sections; N = 25,423 students). Multilevel item factor analyses suggested that an alternative bifactor structure best fit the Tripod items, and preliminary evidence suggests that both the general responsivity and the classroom management–specific dimensions are positively associated with teacher value-added scores. In our discussion, we consider the distinct characterizing features of adolescents as raters of teaching, the implications for teacher professional learning opportunities, and key areas for future research.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e82d5f17f3b77871672b05c4c6f525972c900ccb",
+   "tldr": null,
+   "influential": 15,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2724539252",
+   "doi": null,
+   "title": "Have We Identified Effective Teachers? Validating Measures of Effective Teaching Using Random Assignment. Research Paper. MET Project",
+   "year": 2013,
+   "cited_by": 167,
+   "authors": [
+    "Thomas J. Kane",
+    "Daniel F. McCaffrey",
+    "Trey Miller",
+    "Douglas O. Staiger"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "report",
+   "abstract": "To develop, reward, and retain great teachers, school systems first must know how to identify them. The authors designed the Measures of Effective Teaching (MET) project to test replicable methods for identifying effective teachers. In past reports, the authors described three approaches to measuring different aspects of teaching: student surveys, classroom observations, and a teacher's track record of student achievement gains on state tests. In those analyses, they could only test each measure's ability to predict student achievement gains non-experimentally, using statistical methods to control for student background differences. For this report, they put the measures to a more definitive and final test. First, they used the data collected during 2009-10 to build a composite measure of teaching effectiveness, combining all three measures to predict a teacher's impact on another group of students. Then, during 2010-11, they randomly assigned a classroom of students to each teacher and tracked his or her students' achievement. They compared the predicted student outcomes to the actual differences that emerged by the end of the 2010-11 academic year. Here's what the authors found: First, the measures of effectiveness from the 2009-10 school year did identify teachers who produced higher average student achievement following random assignment. Second, the magnitude of the achievement gains they generated was consistent with their expectations. Appended are: (1) Description of the Randomization Process; and (2) Treatment of Outliers. (Contains 4 figures, 17 tables, and 42 footnotes.)",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2143685597",
+   "doi": "https://doi.org/10.3102/0162373714537551",
+   "title": "Examining Teacher Effectiveness Using Classroom Observation Scores: Evidence From the Randomization of Teachers to Students",
+   "year": 2015,
+   "cited_by": 156,
+   "authors": [
+    "Rachel Garrett",
+    "Matthew P. Steinberg"
+   ],
+   "venue": "Educational Evaluation and Policy Analysis",
+   "type": "article",
+   "abstract": "Despite policy efforts to encourage multiple measures of performance in newly developing teacher evaluation systems, practical constraints often result in evaluations based predominantly on formal classroom observations. Yet there is limited knowledge of how these observational measures relate to student achievement. This article leverages the random assignment of teachers to classrooms from the Measures of Effective Teaching (MET) study to identify teacher effectiveness using scores from the Framework for Teaching (FFT) instrument, one of the most widely used classroom observation protocols. While our evidence suggests that teacher performance, as measured by the FFT, is correlated with student achievement, noncompliance with randomization and the modest year-to-year correlation of a teacher’s FFT scores constrain our ability to causally identify effective teachers. Implications for policy and practice are discussed.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/242d4a54398b93267bc1efe274e1b87b3c2c65f1",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2556979109",
+   "doi": "https://doi.org/10.3102/0002831218776216",
+   "title": "Observational Evaluation of Teachers: Measuring More Than We Bargained for?",
+   "year": 2018,
+   "cited_by": 155,
+   "authors": [
+    "Shanyce L. Campbell",
+    "Matthew Ronfeldt"
+   ],
+   "venue": "American Educational Research Journal",
+   "type": "article",
+   "abstract": "Our secondary analysis of Measures of Effective Teaching data contributes to growing evidence that observation ratings, used as part of comprehensive teacher evaluation systems across the nation, may measure factors outside of a teacher’s performance or control. Specifically, men and teachers in classrooms with high concentrations of Black, Hispanic, male, and low-performing students receive significantly lower observation ratings. By using various methodological approaches and a subsample of teachers randomly assigned to classrooms, we demonstrate that these differences are unlikely due to actual differences in teacher quality. These results suggest that policymakers consider the unintended consequences of using observational ratings to evaluate teachers and consider ways to adjust ratings to ensure they are fair.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c69e313bef205849a371602969e07228ed64c747",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2108639563",
+   "doi": "https://doi.org/10.1002/9781119210856.ch4",
+   "title": "How Framework for Teaching and Tripod 7Cs Evidence Distinguish Key Components of Effective Teaching",
+   "year": 2015,
+   "cited_by": 154,
+   "authors": [
+    "Ronald F. Ferguson",
+    "Charlotte Danielson"
+   ],
+   "venue": "Wiley eBooks",
+   "type": "book-chapter",
+   "abstract": "This chapter distinguishes multiple aspects of teaching that together predict student engagement and learning. Using data from the Measures of Effective Teaching (MET) project, it applies two popular frameworks and associated assessment tools for measuring what teachers actually do in their classrooms. These are the Framework for Teaching (FfT) and 7Cs framework from the Tripod Project survey assessments. The chapter first demonstrates that specific domains and components of the FfT and Tripod 7Cs frameworks are compatible, not only conceptually, but also empirically. It also considers ways that combining and comparing data generated can contribute to quality control by helping to uncover dishonesty or other problems with implementation. The chapter proposes that paying attention to the components of the FfT and Tripod 7Cs frameworks can enrich the quality of reflection, discourse, and support that teachers experience in collaboration with supervisors and peers concerning their teaching.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4ec7c76d00cb004fe769a8c81071004e6773680a",
+   "tldr": null,
+   "influential": 12,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W13051759",
+   "doi": null,
+   "title": "A Composite Estimator of Effective Teaching",
+   "year": 2013,
+   "cited_by": 121,
+   "authors": [
+    "Kata Mihály",
+    "Daniel F. McCaffrey",
+    "Douglas O. Staiger",
+    "J. R. Lockwood"
+   ],
+   "venue": null,
+   "type": "article",
+   "abstract": "States and districts are collecting multiple measures of teaching to evaluate teacher effectiveness, but there is limited information about how indicators can be combined to improve inferences about a teacher’s impact on student achievement and about teaching. We derive a statistical model and estimate the parameters of an optimal combined measure of teacher effectiveness using data from the Measures of Effective Teaching (MET) project. We contrast the optimal composites to composites created using equal weighting of indicators and to weights based on existing state policies. Our explorations consider multiple scenarios for data collection to determine tradeoffs between collecting more data and combining multiple indicators to improve the accuracy of inferences. We find evidence that there is a common component of effective teaching shared by all indicators, but there are also substantial differences in the stable component across measurement modes and across some indicators within a mode. The implication from our model is that composites that place relatively equal weight on all indicators will tend to capture the component of effective teaching that is common across indicators. We also find that optimal weights strongly depend on the target criterion and the optimal predictor tends to put most of the weight on the indicator corresponding to the target criterion. Composites formed based on state policies are moderately to highly correlated with optimal predictor of teacher contributions to achievement on the state test. Due to the relatively high reliability of the indicators in the MET project dataset, there are small differences in composites created under different data collection scenarios. Note: This paper details the technical methods and analyses for the MET project’s study of composite measures of teaching. A non-technical summary is in the MET project brief, “Ensuring Fair and Reliable Measures of Effective Teaching, ” available at www.metproject.org. 2 1",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3088852397",
+   "doi": null,
+   "title": "Better Feedback for Better Teaching: A Practical Guide to Improving Classroom Observations",
+   "year": 2016,
+   "cited_by": 86,
+   "authors": [
+    "Jeff Archer",
+    "Steve Cantrell",
+    "Steven L. Holtzman",
+    "Jilliam N. Joe",
+    "Cynthia M. Tocci",
+    "Jess Wood"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "book",
+   "abstract": "In this book the authors explain how to build, and over time improve, the elements of an observation system that equips all observers to identify and develop effective teaching. It is based on the collective knowledge of key partners in the Measures of Effective Teaching (MET) project--which carried out one of the largest-ever studies of classroom observations--and of a community of practitioners at the leading edge of implementing high-quality observations in the field. From this experience, the authors have unpacked how to build the necessary skills, how to build the capacity to provide quality training, and how to collect and use data to ensure that observations are trustworthy. This book is for anyone whose work affects the quality of observation and feedback. Each chapter includes several features to support readers in turning ideas into action. These are to help practitioners answer for themselves how they can build and improve the elements of a quality observation system, by considering what such a system needs to accomplish and how others have developed a set of practices that does so. [This eBook was published by Jossey-Bass, a Wiley Brand.]",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W1923835681",
+   "doi": "https://doi.org/10.3102/0013189x15590804",
+   "title": "Describing Profiles of Instructional Practice: A New Approach to Analyzing Classroom Observation Data",
+   "year": 2015,
+   "cited_by": 82,
+   "authors": [
+    "Peter F. Halpin",
+    "Michael J. Kieffer"
+   ],
+   "venue": "Educational Researcher",
+   "type": "article",
+   "abstract": "The authors outline the application of latent class analysis (LCA) to classroom observational instruments. LCA offers diagnostic information about teachers’ instructional strengths and weaknesses, along with estimates of measurement error for individual teachers, while remaining relatively straightforward to implement and interpret. It is discussed how the methodology can support formative feedback to educators and facilitate research into the associations between instructional practices and student outcomes. The approach is illustrated with a secondary analysis of data from the Measures of Effective Teaching study, focusing on middle school literacy instruction.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/28065ac286dcd1751128997262fd5baccc75ff10",
+   "tldr": "The authors outline the application of latent class analysis (LCA) to classroom observational instruments and discusses how the methodology can support formative feedback to educators and facilitate research into the associations between instructional practices and student outcomes.",
+   "influential": 5,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2521115177",
+   "doi": "https://doi.org/10.3102/0162373716666166",
+   "title": "Approaches for Combining Multiple Measures of Teacher Performance: Reliability, Validity, and Implications for Evaluation Policy",
+   "year": 2016,
+   "cited_by": 81,
+   "authors": [
+    "José Felipe Martínez",
+    "Jonathan David Schweig",
+    "Pete Goldschmidt"
+   ],
+   "venue": "Educational Evaluation and Policy Analysis",
+   "type": "article",
+   "abstract": "A key question facing teacher evaluation systems is how to combine multiple measures of complex constructs into composite indicators of performance. We use data from the Measures of Effective Teaching (MET) study to investigate the measurement properties of composite indicators obtained under various conjunctive, disjunctive (or complementary), and weighted (or compensatory) models. We find that accuracy varies across models and cut-scores and that models with similar accuracy may yield different teacher classifications. Accuracy and consistency are greatest if composites are constructed to maximize reliability and lowest if they seek to optimally predict student test scores. We discuss the implications of the results for the validity of inferences about the performance of individual teachers, and more generally for the design of teacher evaluation systems.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a64c488dc3ae5b07af3b49701a39d23b4e441995",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1973660751",
+   "doi": "https://doi.org/10.1086/679390",
+   "title": "The Stability of Observational and Student Survey Measures of Teaching Effectiveness",
+   "year": 2014,
+   "cited_by": 75,
+   "authors": [
+    "Morgan S. Polikoff"
+   ],
+   "venue": "American Journal of Education",
+   "type": "article",
+   "abstract": "Responding to federal policy and recent research, states and districts have developed and begun implementing multiple-measure teacher evaluation systems. These systems generally include observational and/or student survey measures of instructional quality alongside measures of teachers’ contributions to student learning (e.g., value-added models [VAMs]). While the research base on VAMs is large and growing, less is known about the measures of instructional quality. This study focuses on the year-to-year stability of observational and student survey measures, drawing on data from the Bill and Melinda Gates Foundation’s Measures of Effective Teaching (MET) study. Results suggest that the observational and student survey measures used in MET are somewhat more stable than measures of teachers’ contributions to student learning, but the stability is lower than that found in comparable measures in higher education. Nevertheless, reclassification rates based on these measures are high, particularly when based on criterion-referenced cut scores.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5a0732f721af3c1e60293dc3b954feb4ff7174b9",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2749611138",
+   "doi": "https://doi.org/10.3102/0013189x17726752",
+   "title": "The Sensitivity of Teacher Performance Ratings to the Design of Teacher Evaluation Systems",
+   "year": 2017,
+   "cited_by": 69,
+   "authors": [
+    "Matthew P. Steinberg",
+    "Matthew A. Kraft"
+   ],
+   "venue": "Educational Researcher",
+   "type": "article",
+   "abstract": "In recent years, states and districts have responded to federal incentives and pressure to institute major reforms to their teacher evaluation systems. The passage of the Every Student Succeeds Act in 2015 now provides state policymakers with even greater autonomy to redesign existing evaluation systems. Yet, little evidence exists to inform decisions about two key system design features: teacher performance measure weights and performance ratings thresholds. Using data from the Measures of Effective Teaching study, we conduct simulation-based analyses that illustrate the critical role that performance measure weights and ratings thresholds play in determining teachers’ summative evaluation ratings and the distribution of teacher proficiency rates. These findings offer insights to policymakers and administrators as they refine and possibly remake teacher evaluation systems.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c5f2cf060dc694c4acf9c1bab51f021e421bd9b9",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2767094318",
+   "doi": "https://doi.org/10.1080/10627197.2017.1381555",
+   "title": "When Students Grade Their Teachers: A Validity Analysis of the Tripod Student Survey",
+   "year": 2017,
+   "cited_by": 67,
+   "authors": [
+    "Megan R. Kuhfeld"
+   ],
+   "venue": "Educational Assessment",
+   "type": "article",
+   "abstract": "This article develops a validity argument for the use of the Tripod student survey of instructional practices to assess teacher effectiveness in summative teacher evaluations and professional development decisions. This paper expands upon previous research in three ways: (a) it draws from current validity thinking to examine the evidence for separate summative and formative purposes of the Tripod survey, (b) it takes advantage of a large, multiple measure data set collected by the Measures of Effective Teaching Project, and (c) it accounts for both the multilevel nature of school data and contextual classroom features. Preliminary evidence was found for a two-dimensional structure, representing classroom management (Control) and academic support (Support). The Control and Support Tripod scores are fairly reliable and correlated with classroom observation ratings and teacher value-added scores. However, caution is suggested in interpreting these results as an endorsement for use in high-stakes teacher evaluations.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a17be524c610a983980287b7d3ae3407d2868bb3",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2888698557",
+   "doi": "https://doi.org/10.1177/2332858418794492",
+   "title": "Does Teaching Quality Cross Subjects? Exploring Consistency in Elementary Teacher Practice Across Subjects",
+   "year": 2018,
+   "cited_by": 62,
+   "authors": [
+    "Julie Cohen",
+    "Erik A. Ruzek",
+    "Lia E. Sandilos"
+   ],
+   "venue": "AERA Open",
+   "type": "article",
+   "abstract": "Teacher evaluation systems treat instructional quality as generic. Principals often observe elementary teachers in one subject and generalize assessments to all subjects. However, there is little empirical work to justify these decisions. This study provides needed evidence about whether elementary teachers engage in comparable instruction across the school day. We draw on data from the Measures of Effective Teaching (MET) project, including student survey and classroom observational data from more than 500 elementary teachers. Findings indicate that there is moderate within-teacher, cross-subject consistency on the Tripod and Classroom Observation Scoring System (CLASS). Cross-subject correlations are higher on the Tripod scales (r values from 0.55 to 0.73) than the CLASS dimensions and domains (r values from 0.25 to 0.55). These findings suggest that teaching quality is not a uniform construct across subjects, even though current teaching evaluation systems largely treat it as such. Implications for elementary teacher preparation, professional development, and evaluation are discussed.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/192b0f566d6acf9420c8594c700948dfe50252fc",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://journals.sagepub.com/doi/pdf/10.1177/2332858418794492"
+  },
+  {
+   "openalex": "https://openalex.org/W2162188658",
+   "doi": "https://doi.org/10.1002/j.2168-9830.2003.tb00777.x",
+   "title": "Developing an Observation System to Capture Instructional Differences in Engineering Classrooms",
+   "year": 2003,
+   "cited_by": 61,
+   "authors": [
+    "Alene Harris",
+    "Monica Cox"
+   ],
+   "venue": "Journal of Engineering Education",
+   "type": "article",
+   "abstract": "In 1999, bioengineering and learning science faculties at four research universities began collaboration on a National Science Foundation‐supported Engineering Research Center. The Vanderbilt‐Northwestern‐Texas‐Harvard/MIT Engineering Research Center for Bioengineering Education and Technology is the first such Center to have a specific focus on postsecondary education. Within this project, educators, learning scientists, and bioengineers collaborated to develop the VaNTH Observation System, an assessment tool to capture quantitatively teaching and learning experiences of the bioengineering classroom. The four components of the instrument address the professor's interaction with students, students' lesson engagement, narrative notes, and research‐based measures of effective teaching. As professors redesigned lessons to incorporate current learning theory as a guide, observers measured differences in bioengineering classroom experiences resulting from these innovations. Results indicate that the observation instrument captures differences in classroom experiences, and these differences relate to a lesson's incorporation of current learning theory.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9d42b74bca139342ded05637851fb59fb79b9dfa",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2792647118",
+   "doi": "https://doi.org/10.1177/0022487118761860",
+   "title": "An Empirical Study of the Dimensionality of the Mathematical Knowledge for Teaching Construct",
+   "year": 2018,
+   "cited_by": 57,
+   "authors": [
+    "Yasemin Copur‐Gencturk",
+    "Tammy D. Tolar",
+    "Erik D. Jacobson",
+    "Weihua Fan"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "This study explores the dimensionality of mathematical knowledge needed by elementary school teachers. Specifically, we focus on the construct of Mathematical Knowledge for Teaching to investigate whether common mathematical content knowledge (the generic mathematical knowledge that is held by an educated adult), specialized content knowledge (the content knowledge that is unique to teaching), and pedagogical content knowledge (knowledge of the content, students, and teaching) can be distinguished empirically. Findings from a secondary analysis of data collected from upper elementary teachers in the Measures of Effective Teaching project ( N = 397) suggest the most parsimonious explanation of Mathematical Knowledge for Teaching construct is that it is unidimensional. We argue, based on the findings and limitations we identified, that researchers should reconsider both the structure of the components that make up the content knowledge for teaching and the effects of item design on the dimensionality of the construct.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/892523d1f3ffe1c4fd89e29c232e1db5c0848cf3",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3123985559",
+   "doi": "https://doi.org/10.1016/j.econedurev.2018.03.001",
+   "title": "Measuring teacher non-cognitive skills and its impact on students: Insight from the Measures of Effective Teaching Longitudinal Database",
+   "year": 2018,
+   "cited_by": 55,
+   "authors": [
+    "Albert A. Cheng",
+    "Gema Zamarro"
+   ],
+   "venue": "Economics of Education Review",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2824f71474b1ce579bc0b59a5fbf3596eaf9bdd3",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://scholarworks.uark.edu/context/edrepub/article/1034/viewcontent/EDRE_2016_05.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3016049873",
+   "doi": "https://doi.org/10.14507/epaa.28.5012",
+   "title": "Using global observation protocols to inform research on teaching effectiveness and school improvement: Strengths and emerging limitations",
+   "year": 2020,
+   "cited_by": 54,
+   "authors": [
+    "Sean Kelly",
+    "Robert Bringe",
+    "Esteban M. Aucejo",
+    "Jane Cooley Fruehwirth"
+   ],
+   "venue": "Education Policy Analysis Archives",
+   "type": "article",
+   "abstract": "An essential feature of many modern teacher observation protocols is their “global” approach to measuring instruction. Global protocols provide a summary evaluation of multiple domains of instruction from observers’ overall review of classroom processes. Although these protocols have demonstrated strengths, including their comprehensiveness and advanced state of development, in this analysis we argue that global protocols also have inherent limitations affecting both research use and applied school improvement efforts. Analyzing the Measures of Effective Teaching study data, we interrogate a set of five potential limitations of global protocols. We conclude by discussing fine-grained measures of instruction, including tools that rely on automated methods of observation, as an alternative with the potential to overcome many of the fundamental limitations of global protocols.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/515a9e327413a32d6324b02d935526bcfa3c49d9",
+   "tldr": "It is argued that global protocols also have inherent limitations affecting both research use and applied school improvement efforts, and fine-grained measures of instruction are discussed as an alternative with the potential to overcome many of the fundamental limitations of global protocols.",
+   "influential": 4,
+   "oa_pdf": "https://epaa.asu.edu/ojs/article/download/5012/2427"
+  },
+  {
+   "openalex": "https://openalex.org/W2008195060",
+   "doi": "https://doi.org/10.1080/01619569509538827",
+   "title": "Assessing effective teaching",
+   "year": 1995,
+   "cited_by": 54,
+   "authors": [
+    "Bruce W. Tuckman"
+   ],
+   "venue": "Peabody Journal of Education",
+   "type": "article",
+   "abstract": "Effective teaching is defined as either that which (a) causes students to learn and grow, or (b) is accepted by teachers and other educational professionals. Both definitions yield lists of teaching behaviors that can be assessed by trained classroom observers using performance‐based evaluation. Such observation systems are not necessarily either valid or reliable measures of effective teaching, due to problems of both specification of behaviors and quality of observations. To a certain extent, both types of problems can be lessened using student judges. An alternative approach is to have teachers construct portfolios, but this also raises issues of validity and reliability. If the purpose of assessment is not to force accountability on teachers, but to help them improve, a self‐improvement system using the Tuckman Teacher Feedback Form is described and recommended.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/420fa8b91e32396b662a57cfeb5f8fc214e398e6",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2789920215",
+   "doi": "https://doi.org/10.1080/00220671.2017.1389682",
+   "title": "Supportive classrooms for Latino English language learners: Grit, ELL status, and the classroom context",
+   "year": 2018,
+   "cited_by": 53,
+   "authors": [
+    "Holland W. Banse",
+    "Natalia A. Palacios"
+   ],
+   "venue": "The Journal of Educational Research",
+   "type": "article",
+   "abstract": "Students' academic achievement is the result of the interplay between person-level and contextual factors (R. R: Greene, 2014; D. E. Hunt, 1975). Students perform better when classroom characteristics support their characteristics. The authors examine whether student perceptions of two classroom characteristics (care and control) fit with two Latino student characteristics (English language learner status and grit) in relation to their academic achievement. Using a sample of fourth- and fifth-grade Latino students from the Measures of Effective Teaching dataset (n = 3,272), the authors conducted a series of nested regression models with two- and three-way interactions between student characteristics and student perceptions of classroom characteristics. Findings revealed that grit is most strongly associated with Latino English language learners’ English/language arts achievement when students perceived that teachers used high levels of care and control. We conclude with implications for practitioners.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0f68081256a7ef651b094ffde51db8664621e1e4",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2472953932",
+   "doi": null,
+   "title": "The Effect of Working Conditions on Teacher Effectiveness: Value-added Scores and Student Perception of Teaching",
+   "year": 2016,
+   "cited_by": 21,
+   "authors": [
+    "Yincheng Ye"
+   ],
+   "venue": "VTechWorks (Virginia Tech)",
+   "type": "dissertation",
+   "abstract": "This dissertation presents a quantitative study of the effects of multiple aspects of working conditions on teacher effectiveness as measured by value-added scores and student perceptions of teaching. The data were derived from the 2009-2010 Teacher Working Condition Survey and Student Perception Survey in Measures of Effective Teaching (MET) Project. Using the structural equation modeling and other related methods, several models of teacher effectiveness were estimated. The results supported that instruction and classroom related working conditions at school played important role in effective teaching and student achievement gains in English language arts and mathematics. It was found that, after controlling for teachers' education degree and experience, instructional practice support had significant effect on teachers' value-added scores. Moreover, Classroom autonomy and support for student conduct management were found to have indirect effect on teacher value-added score mediated through the students' perceptions of teaching. In addition, student perceptions of teaching was found to be significantly worse in high-need schools than schools serving fewer minority students or students from low-incoming families, but teacher value-added score was not significantly different between the high versus low needs schools. The findings of the study significantly contributed to a better understanding of the effects of working environment and how these are related to teacher performance. The study has both theoretical and practical significance; it provided critical evidence that can be used by policy makers to promote teachers' performance, especially in high-needs schools.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W7132920232",
+   "doi": null,
+   "title": "Teacher and school variables associated with the academic and social outcomes of students with special needs in general education classrooms",
+   "year": 2004,
+   "cited_by": 16,
+   "authors": [
+    "Melissa McGee"
+   ],
+   "venue": "TSpace (University of Toronto)",
+   "type": "dissertation",
+   "abstract": "Participants were 31 teachers, 584 students, and six principals from four schools in one large suburban Canadian school board. Student outcomes of academic self-concept and peer acceptance were measured with pencil-and-paper tasks, and teachers' ratings of students' academic progress were used as a proxy measure of academic achievement. Classroom observations were conducted as measures of effective teaching behaviors and teacher interviews were conducted as measures of teachers' attitudes and beliefs about their roles and responsibilities in meeting the educational needs of students who are designated as having special needs. Teachers' and principals' attitudes and beliefs about inclusion, as well as classroom teachers' sense of personal teaching efficacy, were also surveyed with questionnaires. The purpose of this study was to evaluate the relationships among a set of student, teacher, and school variables that have been shown to influence the effectiveness of including students with special needs in general education classrooms. The present study extends on the work of P.J. Stanovich and Jordan (2000; 2002) who have developed a feedback model for describing how such variables interact with each other to facilitate positive academic and social outcomes for students in inclusive classrooms. Therefore, P.J. Stanovich and Jordan's feedback model of effective inclusion was used as a framework for exploring the relations among the student, teacher, and school variables in the present study. Significant positive relationships were demonstrated among students' levels of academic self-concept, peer-acceptance, and academic progress. Students with special needs had significantly lower levels of academic self-concept and were socially accepted significantly less than their peers who were typically achieving. Effective teaching behaviors were a significant predictor of students' academic progress. Teachers' attitudes and beliefs about inclusion were a significant predictor of students' academic self-concept. Personal teaching efficacy was a significant predictor of teachers' attitudes and beliefs about inclusion. Implications focus on the influence that teachers have on student outcomes, particularly as teachers who demonstrated more effective teaching practices tended to have students who made more academic progress through the course of a school year than their less effective counterparts.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4255103603",
+   "doi": "https://doi.org/10.3886/icpsr34771.v2",
+   "title": "Measures of Effective Teaching: 1 - Study Information",
+   "year": 2013,
+   "cited_by": 15,
+   "authors": [
+    "Bill And Melinda Gates Foundation"
+   ],
+   "venue": "ICPSR Data Holdings",
+   "type": "dataset",
+   "abstract": "The Measures of Effective Teaching Project (MET) The MET project is based on two premises: First, a teacher's evaluation should depend to a significant extent on his/her students' achievement gains; second, any additional components of the evaluation (e.g., classroom observations) should be valid predictors of student achievement gain. Student achievement was measured in two ways -- through existing state assessments, designed to assess student progress on the state curriculum for accountability purposes, and supplemental assessments, designed to assess higher-order conceptual understanding. The supplemental assessments used were Stanford 9 Open-Ended Reading Assessment in grades 4 through 8, Balanced Assessment in Mathematics (BAM) in grades 4 through 8, and the ACT QualityCore series for Algebra I, English 9, and Biology. Panoramic digital video of classroom sessions were taken of participating teachers and students, teachers submitted commentary on their lessons (e.g., specifying the learning objective) and then trained raters scored the lesson based on classroom observation protocols using the following five observation protocols: Classroom Assessment Scoring System (CLASS), developed by Robert Pianta, University of Virginia Framework for Teaching, developed by Charlotte Danielson Mathematical Quality of Instruction (MQI), developed by Heather Hill, Harvard University, and Deborah Loewenberg Ball, University of Michigan Protocol for Language Arts Teaching Observations (PLATO), developed by Pam Grossman, Stanford University Quality Science Teaching (QST) Instrument, developed by Raymond Pecheone, Stanford University A subset of the videos also are being scored using an observational protocol developed by the National Board for Professional Teaching Standards (NBPTS) and using the UTeach Observational Protocol (UTOP), developed by the UTeach Preparation Program. Close to 3,000 teacher volunteers from across the following six, predominantly urban, school districts participated in the MET project: Charlotte-Mecklenburg Schools, Dallas Independent School District, Denver Public Schools, Hillsborough County Public Schools, Memphis City Schools, and the New York City Department of Education. Participants teach math and English language arts (ELA) in grades 4-8, Algebra I, grade 9 English, and high school biology. The Study Information Release Contained in this release are a comprehensive user guide, an observation measures report, a randomization file, a vide",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2166918297",
+   "doi": "https://doi.org/10.22329/jtl.v4i1.87",
+   "title": "The Scholarship of College Teaching: Research Opportunities in the New Millennium",
+   "year": 2006,
+   "cited_by": 12,
+   "authors": [
+    "Roger Fisher"
+   ],
+   "venue": "Journal of Teaching and Learning",
+   "type": "article",
+   "abstract": "This paper examines some of the challenges facing contemporary Canadian community colleges and explores research opportunities related to (a) measuring the effectiveness of college teaching, (b) preparing beginning college teachers, and (c) re-conceptualizing professional development programs. First, the criteria for measuring teaching effectiveness at colleges are often derived from those used in elementary and secondary schools; questions remain as to whether, or to what degree, these criteria are appropriate measures of effective teaching in the college setting. Second, unprecedented retirements are creating an influx of beginning faculty with extensive subject expertise but often with little or no training as professional teachers; while traditional mentorship models often function as in-house induction programs, innovative pre-service training programs are being developed to more fully prepare aspirants to the profession of college teaching. Finally, some colleges are re-conceptualizing their professional development programs, employing innovative models such as Teaching Circles which are designed to build communities of scholars focused on institutional excellence in teaching. Numerous opportunities exist for research into teaching effectiveness, faculty induction, and professional development amid the changes and challenges that currently face the community colleges.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/49ccacb3e9e63a1b11923c0d590afc7f6f92dbad",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://jtl.uwindsor.ca/index.php/jtl/article/download/87/121"
+  },
+  {
+   "openalex": "https://openalex.org/W4256359889",
+   "doi": "https://doi.org/10.3886/icpsr34414.v3",
+   "title": "Measures of Effective Teaching: 2 - Core Files, 2009-2011",
+   "year": 2012,
+   "cited_by": 7,
+   "authors": [
+    "Bill And Melinda Gates Foundation"
+   ],
+   "venue": "ICPSR Data Holdings",
+   "type": "dataset",
+   "abstract": "The Measures of Effective Teaching (MET) ProjectThe MET project is based on two premises: First, a teacher's evaluation should depend to a significant extent on his/her students' achievement gains; second, any additional components of the evaluation (e.g., classroom observations) should be valid predictors of student achievement gain. Student achievement was measured in two ways -- through existing state assessments, designed to assess student progress on the state curriculum for accountability purposes, and supplemental assessments, designed to assess higher-order conceptual understanding. The supplemental assessments used were: Stanford 9 (SAT-9) Open-Ended Reading Assessment in grades 4 through 8Balanced Assessment in Mathematics (BAM) in grades 4 through 8ACT QualityCore series for Algebra I, English 9, and Biology Panoramic digital video of classroom sessions were taken of participating teachers and students, teachers submitted commentary on their lessons (e.g., specifying the learning objective) and then trained raters scored the lesson based on classroom observation protocols using the following five observation protocols: Classroom Assessment Scoring System (CLASS), developed by Robert Pianta, University of Virginia Framework for Teaching (FFT), developed by Charlotte Danielson Mathematical Quality of Instruction (MQI), developed by Heather Hill, Harvard University, and Deborah Loewenberg Ball, University of Michigan Protocol for Language Arts Teaching Observations (PLATO), developed by Pam Grossman, Stanford University Quality Science Teaching (QST) Instrument, developed by Raymond Pecheone, Stanford University A subset of the videos are also being scored using an observational protocol developed by the National Board for Professional Teaching Standards (NBPTS). Close to 3,000 teacher volunteers from across the following 6, predominantly urban, school districts participated in the MET project: Charlotte-Mecklenburg Schools, Dallas Independent School District, Denver Public Schools, Hillsborough County Public Schools, Memphis City Schools, and the New York City Department of Education. Participants teach math and English language arts (ELA) in grades 4-8, Algebra I, grade 9 English, and high school biology. Data File Description District/School File - This data file contains an ID for the district where MET teachers taught and data on the schools where they taught. All data are from year one of the study. The data included for schools include limit",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/01005ca3036f1f51d10c5934a3422247eaa11fba",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.3886/icpsr34414"
+  },
+  {
+   "openalex": "https://openalex.org/W4408513497",
+   "doi": "https://doi.org/10.63311/mathedu.2020.59.3.237",
+   "title": "Relationship of mathematical knowledge for teaching and mathematical quality in instruction: Focus on high schools",
+   "year": 2020,
+   "cited_by": 6,
+   "authors": [
+    "Yeon Jeong Kim"
+   ],
+   "venue": "The Mathematical Education",
+   "type": "article",
+   "abstract": "The current study investigated the relationships between mathematical knowledge for teaching and the mathematical quality in instruction in order to gain insight about teacher education for secondary teachers in South Korea. We collected and analyzed twelve high school teachers' scores of the multiple-choice assessment for mathematical knowledge for teaching developed by the Measures of Effective Teaching project. Their instruction was video recorded and analyzed with the mathematical quality in instruction developed by the Learning Mathematics for Teaching project. We also interviewed the teachers about how they planned and assessed their instruction by themselves in order to gain information about their intention and interpretation about instruction. There was a statistically significant and positive association between the levels of mathematical knowledge for teaching and the mathematical quality in instruction. Among three dimensions of the mathematical quality in instruction, mathematical richness seemed most relevant to mathematical knowledge for teaching because subject matter knowledge plays an important role in mathematical knowledge for teaching. Furthermore, working with students and mathematics as well as students participation were critical to decide the quality of instruction. Based on these findings, the current study discussed offering opportunities to learn mathematical knowledge for teaching and philosophy about how teachers need to consider students in high schools particularly in terms of constructivism.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4f4db9a8211405d266bfd9dec8e77c8b0b334c43",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.jksmea.org/journal/download_pdf.php?doi=10.7468/mathedu.2020.59.3.237"
+  },
+  {
+   "openalex": "https://openalex.org/W4309756588",
+   "doi": "https://doi.org/10.1177/00420859221139832",
+   "title": "Using an Iterative Approach to Systematically Observe Culturally Responsive Practices Across Classrooms",
+   "year": 2022,
+   "cited_by": 4,
+   "authors": [
+    "Rosalinda J. Larios",
+    "Juliana Karras-Jean Gilles",
+    "Carola Suárez‐Orozco",
+    "Inayah S.J. Bashir-Baaqee"
+   ],
+   "venue": "Urban Education",
+   "type": "article",
+   "abstract": "Though culturally responsive practices (CRP) are widely lauded as important for educational practice, the field to date does not have a systematic video-based strategy to observe CRP across classrooms. Through a qualitative review of 68 classroom videos from the Measures of Effective Teaching dataset, we examined the presence, absence, and antithesis of CRP. Strikingly, our analyses revealed that CRP were largely absent from the observations. Building upon our meticulous and reflective iterative process, we discuss measurement challenges and link findings with practice-focused recommendations that can serve to bolster teacher education in a crucial domain for an increasingly complex, multicultural society.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c60ce62d200caf0a1595949f657a31361229a276",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4294234219",
+   "doi": "https://doi.org/10.29275/jerm.2022.32.3.287",
+   "title": "Interview study on preservice teachers’ knowledge for teaching early algebra",
+   "year": 2022,
+   "cited_by": 4,
+   "authors": [
+    "The Korea Society Of Educational Studies In Mathematics",
+    "Dong-Won Kim",
+    "Yeon Kim"
+   ],
+   "venue": null,
+   "type": "article",
+   "abstract": "This study aims to identify features of knowledge about teaching early algebra that preservice teachers have, and to suggest what preservice teacher education needs to improve teachers’ knowledge for teaching early algebra. We measured the knowledge of 109 preservice teachers using the assessment of mathematical knowledge for teaching elementary students as part of the measures of effective teaching project, and conducted in-depth interviews with 18 of them. We report the findings from the interviews in terms of big ideas of algebra. Based on the results, we discuss teacher education programs with regard to the connections between the mathematical content, operation laws as the strand of algebraic thinking, and mathematical and didactical decisions from the teacher’s perspective.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0953c6ff09c35052f711eea4f7b5c09366064ff5",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://pdf.medrang.co.kr/JERM/2022/032/JERM032-03-287.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4229821587",
+   "doi": "https://doi.org/10.3886/icpsr34345.v2",
+   "title": "Measures of Effective Teaching: 3d - Base Data: Item-Level Surveys and Assessment Teacher Files, 2009-2011",
+   "year": 2012,
+   "cited_by": 4,
+   "authors": [
+    "Bill And Melinda Gates Foundation"
+   ],
+   "venue": "ICPSR Data Holdings",
+   "type": "dataset",
+   "abstract": "The MET project is based on two premises: First, a teacher's evaluation should depend to a significant extent on his/her students' achievement gains; second, any additional components of the evaluation (e.g., classroom observations) should be valid predictors of student achievement gain. Student achievement was measured in two ways -- through existing state assessments, designed to assess student progress on the state curriculum for accountability purposes, and supplemental assessments, designed to assess higher-order conceptual understanding. The supplemental assessments used were Stanford 9 Open-Ended Reading Assessment in grades 4 through 8, Balanced Assessment in Mathematics (BAM) in grades 4 through 8, and the ACT QualityCore series for Algebra I, English 9, and Biology. Panoramic digital video of classroom sessions were taken of participating teachers and students, teachers submitted commentary on their lessons (e.g., specifying the learning objective) and then trained raters scored the lesson based on classroom observation protocols using the following five observation protocols: Classroom Assessment Scoring System (CLASS), developed by Robert Pianta, University of Virginia; Framework for Teaching (FFT), developed by Charlotte Danielson; Mathematical Quality of Instruction (MQI), developed by Heather Hill, Harvard University, and Deborah Loewenberg Ball, University of Michigan; Protocol for Language Arts Teaching Observations (PLATO), developed by Pam Grossman, Stanford University; Quality Science Teaching (QST) Instrument, developed by Raymond Pecheone, Stanford University; A subset of the videos also are being scored using an observational protocol developed by the National Board for Professional Teaching Standards (NBPTS) and using the UTeach Observational Protocol (UTOP), developed by the UTeach Preparation Program. Close to 3,000 teacher volunteers from across the following six, predominantly urban, school districts participated in the MET project: Charlotte-Mecklenburg Schools, Dallas Independent School District, Denver Public Schools, Hillsborough County Public Schools, Memphis City Schools, and the New York City Department of Education. Participants teach math and English language arts (ELA) in grades 4-8, Algebra I, grade 9 English, and high school biology. The Item-Level Survey Instruments and Assessment Files release consists of data files created from the six collection instruments described below: The Principal Survey focuses on whether",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/099a9dae48e2557d28688d5a970e595fc586942b",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.3886/icpsr34345"
+  },
+  {
+   "openalex": "https://openalex.org/W2605963627",
+   "doi": null,
+   "title": "Associations Between Teacher Interactional Quality and Student Achievement: a Classroom-Level Analysis of Randomized and Non-Randomized Teacher Assignments in the Measure of Effective Teaching Project",
+   "year": 2017,
+   "cited_by": 1,
+   "authors": [
+    "Chelsie A. Hess"
+   ],
+   "venue": "Scholarship & Creative Works - Digital UNC a service of University Libraries (University of Northern Colorado)",
+   "type": "dissertation",
+   "abstract": "The powerful role teachers have on students’ learning and academic performance has been well established in the empirical literature. However, researchers have not been successful in explaining what exactly it is about teachers that foster students’ academic success in the classroom. The premise of this dissertation was that teachers who provide affirming, supportive, and organized interactions, also known as teacher interactional quality, have beneficial effects on students’ academic achievement. This dissertation used the largest education dataset of United States students, known as the Measures of Effective Teaching (MET), to examine the association of teacher interactional quality on classroom achievement. The MET dataset incorporated random assignment in the placement of teachers to classrooms of students and collected multiple measures of teacher quality. This investigation contributed to the existing body of research on teacher quality by examining the associations between teacher interactional quality in fourth and fifth grade classrooms and achievement outcomes. In addition, the distribution of teacher interactional quality across classrooms with different percentages of free or reduced lunch receipt was examined. Findings indicated that teacher interactional quality and free or reduced lunch percentage were associated with English/language art classroom achievement outcomes when teachers went about their everyday practices in the classroom and when teachers were randomized to classrooms of students. Teacher interactional quality was associated with math classroom achievement outcomes only during the business-as-usual year when teachers went about their usual teaching practices in the classroom. Furthermore, teacher interactional quality impact on English/language art classroom achievement outcomes changed based on the proportion of free or reduced lunch in the classroom during the business-as-usual year but not during the year when teachers were randomly assigned to classrooms of students. Recommendations are derived for conducting longitudinal follow-ups with students who have been exposed to certain levels of interactional quality, examining the experiences of students from different socioeconomic backgrounds and ethnicities, and pursuing the distinction between classrooms with and without typical random assignment of teachers. Teacher preparation programs have the ability to identify desirable teacher dispositions and positive interactional st",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4242305372",
+   "doi": "https://doi.org/10.3886/icpsr34346.v4",
+   "title": "Measures of Effective Teaching: 3c - Base Data: Item-Level Observational Scores, 2009-2011",
+   "year": 2012,
+   "cited_by": 1,
+   "authors": [
+    "Bill And Melinda Gates Foundation"
+   ],
+   "venue": "ICPSR Data Holdings",
+   "type": "dataset",
+   "abstract": "The MET project is based on two premises: First, a teacher's evaluation should depend to a significant extent on his/her students' achievement gains; second, any additional components of the evaluation (e.g., classroom observations) should be valid predictors of student achievement gain. Student achievement was measured in two ways -- through existing state assessments, designed to assess student progress on the state curriculum for accountability purposes, and supplemental assessments, designed to assess higher-order conceptual understanding. Panoramic digital video of classroom sessions were taken of participating teachers and students, teachers submitted commentary on their lessons (e.g., specifying the learning objective) and then trained raters scored the lesson based on classroom observation protocols using the following five observation protocols: Classroom Assessment Scoring System (CLASS), developed by Robert Pianta, University of Virginia; Framework for Teaching (FFT), developed by Charlotte Danielson; Mathematical Quality of Instruction (MQI), developed by Heather Hill, Harvard University, and Deborah Loewenberg Ball, University of Michigan; Protocol for Language Arts Teaching Observations (PLATO), developed by Pam Grossman, Stanford University; Quality Science Teaching (QST) Instrument, developed by Raymond Pecheone, Stanford University; A subset of the videos also are being scored using an observational protocol developed by the National Board for Professional Teaching Standards (NBPTS) and using the UTeach Observational Protocol (UTOP), developed by the UTeach Preparation Program. Close to 3,000 teacher volunteers from across the following 6, predominantly urban, school districts participated in the MET project: Charlotte-Mecklenburg Schools, Dallas Independent School District, Denver Public Schools, Hillsborough County Public Schools, Memphis City Schools, and the New York City Department of Education. Participants teach math and English language arts (ELA) in grades 4-8, Algebra I, grade 9 English, and high school biology. The Item-Level Observational Scores Release This release consists of data files for the five observational protocols listed (CLASS, FFT, MQI, PLATO, and QST) and the UTOP subset. Also included are rater comment files explaining rater scores on the CLASS instrument and master coded scores for the CLASS, FFT, PLATO, MQI and QST observational measures.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3134601663",
+   "doi": null,
+   "title": "Prioritizing Relationships: Practices that Build Relationships and Knownness and the Relational Philosophies and Influential Life Experiences of Relationally Adept Teachers",
+   "year": 2019,
+   "cited_by": 0,
+   "authors": [
+    "Hillary Greene Nolan"
+   ],
+   "venue": "Deep Blue (University of Michigan)",
+   "type": "dissertation",
+   "abstract": "This dissertation includes three manuscripts about teachers’ relationships with students. The first explores the relational philosophies of three relationally adept teachers—their guiding beliefs, principles, and attitudes toward relationships in their teaching. This study relies on 12 interviews with teachers plus observations of the teachers discussing their students, the latter of which helped reveal their relational philosophies. This study shows that for many students, teachers moved fluidly between roles of academic coach and emotional confidante, but that for some vulnerable students, they prioritized emotional over academic support. Also, in connecting teachers’ philosophies to their life experiences, this study finds teachers’ commitment to relationships stemmed in part from memories of their own teachers, models of relationally adept mentors or colleagues, personal experiences seeing a loved one buoyed (or not) by a relationship with a teacher, and keen observations of other people’s lives and challenges. The second manuscript builds a detailed description of the relational teaching practices of those three teachers. This part draws on three months of classroom and meeting observations, the same 12 teacher interviews, and 20 student interviews and identifies two sets of relational practices: five that built relationships (e.g., forming a picture of who students are, sharing about oneself) and three that “built students up” in some way (e.g., intentionally noticing students, responding to issues with tolerance). The third manuscript draws on 32 videos of lessons from the Gates Foundation’s Measures of Effective Teaching project. The videos of sixteen 6th-9th grade teachers were selected as high or low (top/bottom 4%) in terms of their students’ average feelings of “knownness,” or how well they thought their teacher understood them per their Student Perception Survey responses. This study finds that high-knownness teachers had personal connections with students (e.g., asked about students’ lives outside of school), put students at ease (e.g., encouraged them on difficult work), and shared in positive emotions (e.g., laughed together) whereas low-knownness teachers spent more time addressing perceived misbehavior and embarrassing or mocking students in front of the class. As a whole, this dissertation portrays the complexity of the relational and emotional work teachers do to build meaningful and significant relationships with students and to make t",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2594763387",
+   "doi": "https://doi.org/10.1007/978-3-319-51187-0_12",
+   "title": "The Instructional Quality of Mathematics Student Teachers in the United States and Japan: The Possible Impact of the Structure of Student Teaching",
+   "year": 2017,
+   "cited_by": 0,
+   "authors": [
+    "Douglas Lyman Corey",
+    "Keith R. Leatham",
+    "Blake E. Peterson"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/340ea1d353e4a77f9841a1ac9d9af42f38060ce7",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4246388574",
+   "doi": "https://doi.org/10.3886/icpsr34798",
+   "title": "Measures of Effective Teaching: 4 - District-Wide Files, 2008-2010",
+   "year": 2013,
+   "cited_by": 0,
+   "authors": [
+    "Bill And Melinda Gates Foundation"
+   ],
+   "venue": "ICPSR Data Holdings",
+   "type": "dataset",
+   "abstract": "The Measures of Effective Teaching Project (MET) The MET project is based on two premises: First, to a significant extent a teacher's evaluation should depend on his/her students' achievement gains; second, any additional components of the evaluation (e.g., classroom observations) should be valid predictors of student achievement gain. Student achievement was measured in two ways -- through existing state assessments, designed to assess student progress on the state curriculum for accountability purposes, and supplemental assessments, designed to assess higher-order conceptual understanding. The supplemental assessments used were Stanford 9 Open-Ended Reading Assessment in grades 4 through 8, Balanced Assessment in Mathematics (BAM) in grades 4 through 8, and the ACT QualityCore series for Algebra I, English 9, and Biology. Panoramic digital video of classroom sessions were taken of participating teachers and students, teachers submitted commentary on their lessons (e.g., specifying the learning objective) and then trained raters scored the lesson based on classroom observation protocols using the following five observation protocols: Classroom Assessment Scoring System (CLASS), developed by Robert Pianta, University of Virginia; Framework for Teaching, developed by Charlotte Danielson; Mathematical Quality of Instruction (MQI), developed by Heather Hill, Harvard University, and Deborah Loewenberg Ball, University of Michigan; Protocol for Language Arts Teaching Observations (PLATO), developed by Pam Grossman, Stanford University; Quality Science Teaching (QST) Instrument, developed by Raymond Pecheone, Stanford University; A subset of the videos also are being scored using an observational protocol developed by the National Board for Professional Teaching Standards (NBPTS). Close to 3,000 teacher volunteers from across the following six, predominantly urban, school districts participated in the MET project: Charlotte-Mecklenburg Schools, Dallas Independent School District, Denver Public Schools, Hillsborough County Public Schools, Memphis City Schools, and the New York City Department of Education. Participants teach math and English language arts (ELA) in grades 4-8, Algebra I, grade 9 English, and high school biology. The District-Wide Files The district wide files are comprised of one data file per district for each of the 2008-2009, 2009-2010, 2010-2011, 2011-2012, 2012-2013, and 2013-2014 school years, for a total of thirty-six data files. Each file ",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4248902213",
+   "doi": "https://doi.org/10.3886/icpsr34309",
+   "title": "Measures of Effective Teaching: 3a - Base Data: Section-Level Analytical Files, 2009-2011",
+   "year": 2012,
+   "cited_by": 0,
+   "authors": [
+    "Bill And Melinda Gates Foundation"
+   ],
+   "venue": "ICPSR Data Holdings",
+   "type": "dataset",
+   "abstract": "The MET project is based on two premises: First, a teacher's evaluation should depend to a significant extent on his/her students' achievement gains; second, any additional components of the evaluation (e.g., classroom observations) should be valid predictors of student achievement gain. Student achievement was measured in two ways--through existing state assessments, designed to assess student progress on the state curriculum for accountability purposes, and supplemental assessments, designed to assess higher-order conceptual understanding. The supplemental assessments used were Stanford 9 Open-Ended Reading Assessment in grades 4 through 8, Balanced Assessment in Mathematics (BAM) in grades 4 through 8, and the ACT QualityCore series for Algebra I, English 9, and Biology. Panoramic digital video of classroom sessions were taken of participating teachers and students, teachers submitted commentary on their lessons (e.g., specifying the learning objective) and then trained raters scored the lesson based on classroom observation protocols using the following five observation protocols: Classroom Assessment Scoring System (CLASS), developed by Robert Pianta, University of Virginia; Framework for Teaching, developed by Charlotte Danielson; Mathematical Quality of Instruction (MQI), developed by Heather Hill, Harvard University, and Deborah Loewenberg Ball, University of Michigan; Protocol for Language Arts Teaching Observations (PLATO), developed by Pam Grossman, Stanford University; Quality Science Teaching (QST) Instrument, developed by Raymond Pecheone, Stanford University; A subset of the videos also are being scored using an observational protocol developed by the National Board for Professional Teaching Standards (NBPTS) Close to 3,000 teacher volunteers from across the following six, predominantly urban, school districts participated in the MET project: Charlotte-Mecklenburg Schools, Dallas Independent School District, Denver Public Schools, Hillsborough County Public Schools, Memphis City Schools, and the New York City Department of Education. Participants teach math and English language arts (ELA) in grades 4-8, Algebra I, grade 9 English, and high school biology.",
+   "groups": [
+    "top_preservice"
+   ]
+  }
+ ]
+}

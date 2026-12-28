@@ -1,0 +1,69 @@
+{
+  "id": "mscan",
+  "name": "Mathematics Scan",
+  "short": "M-Scan",
+  "kind": "measure",
+  "category": "Observation protocol (math-specific)",
+  "subject": "Mathematics",
+  "grades": "Elementary (also used in secondary)",
+  "developer": "Robert Q. Berry III, Sara Rimm-Kaufman, Erin Ottmar, Temple Walkowiak and Eileen Merritt",
+  "summary": "The M-Scan is a multidimensional observation measure of standards-based mathematics teaching practices, built on NCTM's vision of high-quality mathematics instruction. It rates features such as the lesson's structure, cognitive depth, representations, tools, discourse, explanation and justification, problem solving and connections. It has been used to study elementary teachers' instruction, beginning teachers' ambitious instruction and pre-service teachers' growth.",
+  "dimensions": [
+    "Structure of the Lesson",
+    "Multiple Representations",
+    "Students' Use of Mathematical Tools",
+    "Cognitive Depth",
+    "Mathematical Discourse Community",
+    "Explanation and Justification",
+    "Problem Solving",
+    "Connections and Applications"
+  ],
+  "format": "Trained observers rate video-recorded or live lessons on each dimension using a rubric with descriptive anchors.",
+  "practice_domains": [
+    "Task selection & cognitive demand",
+    "Explanation & representation of content",
+    "Orchestrating discussion & discourse",
+    "Student sense-making & agency",
+    "Mathematical precision & richness"
+  ],
+  "tq_layer": [
+    "Enacted instructional practice"
+  ],
+  "pbte_uses": [
+    "Decomposition (naming components of practice)",
+    "Field observation (practicum/student teaching)",
+    "Feedback & coaching",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Used or adapted with PSTs",
+  "preservice_notes": "A dissertation used the M-Scan to document gains in eight pre-service secondary teachers' instruction across a two-semester pedagogy course and then followed one into student teaching, pairing scores with supervisor feedback and her reflections. Studies of beginning elementary teachers use the M-Scan to judge how ambitious their lessons are, for example linking number talks in which students engage with each other's strategies to more ambitious lessons. These uses suggest it can track PST growth over a program, though direct PST evidence is limited.",
+  "evidence_notes": "Walkowiak, Berry and colleagues reported validity and score-reliability evidence for the M-Scan and later discussed its affordances and limitations. The developers compared validity arguments for the M-Scan and an instructional log using Kane's argument-based approach. An analysis of elementary lessons found the M-Scan captures some parts of culturally relevant pedagogy but misses linguistic support, high expectations and critical consciousness. M-Scan scores have been studied alongside CLASS and MKT, and as a predictor of achievement for low-income third graders.",
+  "access": "Varies/unclear",
+  "access_note": "Check with the developers for the rubric and training materials.",
+  "considerations": [
+    "Its dimensions map closely onto NCTM-style ambitious instruction and are easy to connect to methods-course goals.",
+    "Has been used to show PST growth over a year, which makes it a candidate for program-level tracking.",
+    "Does not capture key elements of culturally relevant pedagogy; pair it with an equity-focused tool if that matters.",
+    "Rater training is needed for dependable scores; check with the developers on materials.",
+    "Most validation work is in elementary classrooms."
+  ],
+  "key_papers": [
+    {"openalex": "https://openalex.org/W2080472970", "why": "Introduces the M-Scan with validity and score-reliability evidence"},
+    {"openalex": "https://openalex.org/W2795763997", "why": "Affordances and limitations of the M-Scan"},
+    {"openalex": "https://openalex.org/W2958912424", "why": "Validity arguments for the M-Scan compared with an instructional log"},
+    {"openalex": "https://openalex.org/W4399363008", "why": "What the M-Scan captures and misses about culturally relevant pedagogy"},
+    {"openalex": "https://openalex.org/W1559821202", "why": "M-Scan quality and achievement for low-income third graders"},
+    {"openalex": "https://openalex.org/W2768444262", "why": "M-Scan scores, MKT and potential misconceptions in third-grade lessons"}
+  ],
+  "pst_papers": [
+    {"openalex": "https://openalex.org/W2465104287", "why": "Tracked eight pre-service secondary teachers' growth and one student teacher with the M-Scan"},
+    {"openalex": "https://openalex.org/W4387672382", "why": "Beginning teachers' number talks scored for ambitious instruction"}
+  ],
+  "related": ["class", "mqi", "iqa", "nctm", "crmt"],
+  "verify": [
+    "The list of eight dimensions (from general knowledge, not stated in the harvested abstracts)",
+    "Rating scale (often described as a 7-point scale)",
+    "Full developer list and whether materials are publicly available",
+    "Whether the beginning-teacher samples (W4387672382) included any pre-service teachers"
+  ]
+}

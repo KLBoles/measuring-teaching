@@ -1,0 +1,297 @@
+{
+ "id": "mscan",
+ "name": "M-Scan (Mathematics Scan)",
+ "query": "(\"M-Scan\" OR \"Mathematics Scan\") AND (mathematics AND (classroom OR instruction OR observation))",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 12,
+  "preservice": 4,
+  "preservice_math": 4
+ },
+ "by_year": {
+  "2013": 3,
+  "2023": 2,
+  "2024": 2,
+  "2011": 1,
+  "2017": 1,
+  "2018": 1,
+  "2019": 1,
+  "2026": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W2080472970",
+   "doi": "https://doi.org/10.1007/s10649-013-9499-x",
+   "title": "Introducing an observational measure of standards-based mathematics teaching practices: Evidence of validity and score reliability",
+   "year": 2013,
+   "cited_by": 80,
+   "authors": [
+    "Temple A. Walkowiak",
+    "Robert Quinlyn Berry",
+    "Joseph P. Meyer",
+    "Sara E. Rimm‐Kaufman",
+    "Erin R. Ottmar"
+   ],
+   "venue": "Educational Studies in Mathematics",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/cb131ba83073b31a4fd26ab32d05fc3804b161ed",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4399363008",
+   "doi": "https://doi.org/10.1007/s11858-024-01595-7",
+   "title": "Examining the elements of culturally relevant pedagogy captured and missed in a measure of high-quality mathematics instruction",
+   "year": 2024,
+   "cited_by": 29,
+   "authors": [
+    "Casedy Ann Thomas",
+    "Robert Quinlyn Berry",
+    "Rose Sebastian"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "Mathematics instruction is not race or culture neutral. For students who have been historically marginalized in mathematics classrooms, high-quality mathematics instruction, instruction that helps students build conceptual understanding, on its own might not be enough to disrupt inequities. These students might also need instruction that is culturally relevant, with teachers who demonstrate cultural competence, build critical consciousness, and support student learning. Our goal in this study was to understand which components of culturally relevant pedagogy (CRP) are captured and which are missed in a typical U.S. framework of high-quality mathematics instruction. To find the overlaps and gaps, we analyzed the mathematics lessons of three elementary teachers through both the lens of CRP and the Mathematics-Scan, a mathematics observation tool. We found the strongest overlap between the two frameworks in the patterns of strengths and weaknesses in the teachers’ lessons. When the teachers were delivering high-quality instruction, they were also often supporting students’ learning or showing cultural competence. When the teachers were delivering lower quality instruction, they were also often missing opportunities to enact CRP. At the same time, key elements of CRP including linguistic support for students, high expectations, critical consciousness, and nuances within cultural competence, were missed by the high-quality instruction framework. High-quality instruction was the foundation for CRP in the teachers’ classrooms, but CRP was more than just high-quality instruction. We conclude with recommendations for increasing the alignment between the frameworks and implications for international educators also grappling with equity in their own frameworks of mathematics instruction.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3558c5e45905bbfb04785baa4f38697bd816963d",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s11858-024-01595-7.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2795763997",
+   "doi": "https://doi.org/10.1007/s11858-018-0931-7",
+   "title": "Utilizing the M-Scan to measure standards-based mathematics teaching practices: affordances and limitations",
+   "year": 2018,
+   "cited_by": 25,
+   "authors": [
+    "Temple A. Walkowiak",
+    "Robert Quinlyn Berry",
+    "Holly Henderson Pinter",
+    "Erik D. Jacobson"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d4f90c31a578bc690481b9fcc146990a81338811",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2768444262",
+   "doi": "https://doi.org/10.1080/19477503.2017.1375354",
+   "title": "The importance of structure, clarity, representation, and language in elementary mathematics instruction",
+   "year": 2017,
+   "cited_by": 22,
+   "authors": [
+    "Holly Henderson Pinter",
+    "Eileen G. Merritt",
+    "Robert Quinlyn Berry",
+    "Sara E. Rimm‐Kaufman"
+   ],
+   "venue": "Investigations in Mathematics Learning",
+   "type": "article",
+   "abstract": "This article presents a study that investigated potential misconceptions presented in third grade mathematics classrooms and the association of these potential misconceptions with Mathematical Knowledge for Teaching (MKT) and standards-based teaching practices (as measured by the Mathematics Scan). A sequential explanatory mixed methods model was used to analyze the frequency of potential misconceptions presented via instances of lack in teacher clarity or misuse of representations as well as the association to MKT and M-Scan scores. A qualitative multiple case study design was then used to identify patterns in lessons where potential misconceptions were often present as opposed to lessons where no potential misconceptions were presented. The results document the prevalence of potential misconceptions related to representations and language use. These potential misconceptions were most frequently conveyed through a lack of clarity or overgeneralization. Teachers who had higher frequencies of potential misconceptions were found to relate to lower MKT and M-Scan composites. This supports professional development and policy initiatives in mathematics education of the importance of teachers’ content knowledge for mathematics teaching.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e21d4e1359b7697d016d4fc5004fe11d4e2852fc",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4387672382",
+   "doi": "https://doi.org/10.1080/10986065.2023.2267720",
+   "title": "The relationship between number talks and ambitious instruction: learning from beginning teachers",
+   "year": 2023,
+   "cited_by": 14,
+   "authors": [
+    "Byungeun Pak",
+    "Jillian M. Cavanna",
+    "Brent Jackson"
+   ],
+   "venue": "Mathematical Thinking and Learning",
+   "type": "article",
+   "abstract": "Number talks offer one way for beginning teachers to engage in ambitious instruction (Lampert et al., 2010) that fosters students’ conceptual understanding. This paper explores: (1) features of the number talk routine and (2) how beginning teachers’ enactment of number talks are aligned with ambitious instruction. The authors utilized Cazdan’s (2001) sequential and selectional dimensions to systematically analyze videos of 17 number talks enacted by seven beginning teachers. Findings indicate that the number talk routine consisted of introducing, collecting, idea sharing, and closing phases. Additionally, using the M-Scan instrument (Berry et al., 2013) to measure whether lessons were ambitious, the authors found that more ambitious lessons included number talks where teachers supported multiple students to engage in another student’s strategy rathter than simply shaing individual strategies. We discuss several important implications for mathematics teacher education and research on ambitious mathematics instruction.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5e1015e9a787b5a41c8ab172146b2830c699146f",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1559821202",
+   "doi": null,
+   "title": "The Contribution of Mathematics Instructional Quality and Class Size to Student Achievement for Third Grade Students from Low Income Families",
+   "year": 2011,
+   "cited_by": 12,
+   "authors": [
+    "Eileen G. Merritt",
+    "Sara E. Rimm‐Kaufman",
+    "Robert Quinlyn Berry",
+    "Temple A. Walkowiak",
+    "Ross Larsen"
+   ],
+   "venue": "Society for Research on Educational Effectiveness",
+   "type": "report",
+   "abstract": "Classroom observational measures can provide information about high quality student-teacher interactions, allowing researchers to consider the impacts of these practices on student outcomes. Such measures can take a \"process-oriented approach\" that considers the nature of interactions between teachers and students, such as the sensitivity of teachers' interactions with students, teachers' effective management of the classroom, and the depth of instruction and quality of feedback given to students--all processes that have been linked to achievement gains (Pianta, Belsky, Houts & Morrison, 2007; Pianta & Hamre, 2009; Ponitz, Rimm-Kaufman, Brock & Nathanson, 2009). Alternatively, observational measures can take a \"domain-specific approach\" that considers teachers' practices that support information processing in specific subject-areas, such as mathematical problem solving. Seidel and Shavelson conducted a recent meta-analysis that examined the effects of teaching on student learning, considering both domain-specific and process-oriented approaches to teaching in K-12 classrooms. They found that domain-specific processes had larger effects (d = 0.41) on cognitive outcomes in elementary classrooms than all other factors (Seidel & Shavelson, 2007). The present study combines process-oriented and domain specific approaches, using a newly developed measure: the Mathematics Scan (M-Scan) Measure of Mathematics Instructional Quality (Berry, Rimm-Kaufman, Ottmar, Walkowiak & Merritt, 2011). Three primary research questions guided the authors' analyses: (1) What is the contribution of mathematics instructional quality to achievement for low-income students? The authors hypothesized that mathematics instructional quality is a strong predictor of mathematics instructional quality for low-income students, even after controlling for prior achievement, class-size, peer ability level, teachers' experience, and teachers' content knowledge, (2) What is the relative contribution of classroom ability level beyond classroom quality and class size in predicting achievement for low-income third grade students? The authors hypothesized that classroom ability level would contribute to achievement above and beyond mathematical instructional quality and other classroom factors, and (3) Does class size make a difference above and beyond instructional quality and classroom ability level in predicting achievement for low-income third grade students? Their hypothesis was that class size w",
+   "groups": [
+    "top",
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2958912424",
+   "doi": "https://doi.org/10.4324/9780429486159-5",
+   "title": "Validity Arguments for Instruments That Measure Mathematics Teaching Practices",
+   "year": 2019,
+   "cited_by": 6,
+   "authors": [
+    "Temple A. Walkowiak",
+    "Elizabeth L. Adams",
+    "Robert Quinlyn Berry"
+   ],
+   "venue": "Routledge eBooks",
+   "type": "book-chapter",
+   "abstract": "This chapter focuses on constructing validity arguments for instruments that measure mathematics teaching practices by comparing the process for two different measurement types, an observational protocol and an instructional log. We overlay two primary frameworks: Kane’s argument-based approach to validation ( 2013 ) and the sources of validity evidence from the Standards ( AERA, APA, & NCME, 2014 ). Specifically, we highlight the similarities and differences in the proposed interpretations/uses of resulting data from the Mathematics Scan (M-Scan) versus the Instructional Practices Log in Mathematics (IPL-M). We also compare and contrast the types of validity evidence for the two instruments to test propositions for data interpretation/use.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b3598f8ec2d8c134b8f5cfe845500a0cad1033c1",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W7169496548",
+   "doi": "https://doi.org/10.1111/ssm.70050",
+   "title": "How Beginning Teachers' Enactment of Ambitious Mathematics Instruction Seems to Be Influenced by Mathematics Teaching Self‐Efficacy, Perceived Collective Responsibility, and Feedback on Instruction",
+   "year": 2026,
+   "cited_by": 0,
+   "authors": [
+    "Peter A. Youngs",
+    "Tutita M. Casa",
+    "Spyros Konstantopoulos",
+    "Dorothea Anagnostopoulos",
+    "Jillian M. Cavanna",
+    "Corey Drake",
+    "Holly Henderson Pinter"
+   ],
+   "venue": "School Science and Mathematics",
+   "type": "article",
+   "abstract": "In this mixed methods study, we carried out quantitative analyses in order to examine how 80 beginning elementary teachers' enactment of ambitious mathematics instruction seems to be affected by their levels of mathematics teaching self‐efficacy, their perceptions of collective responsibility among teachers at their schools, and feedback they received from principals, instructional coaches, and mentor teachers. We observed each teacher teach up to three mathematics lessons during their first year of teaching. We used the Mathematics Scan (M‐Scan) classroom observation instrument to analyze observations of teachers' implementation of ambitious mathematics instruction. We found that when novice teachers perceived high levels of collective responsibility, they were more likely to receive higher M‐Scan scores for lesson coherence and representations and higher overall M‐Scan scores. In addition, when beginning teachers had higher levels of mathematics teaching self‐efficacy, they were more likely to receive higher M‐Scan scores for lesson coherence. At the same time, we found that feedback from principals, instructional coaches, and mentor teachers was negatively associated with novices' M‐Scan scores for representations and overall M‐Scan scores. The qualitative portion of this study explored reasons for the significant negative association that we found between feedback and beginning teachers' enactment of ambitious mathematics instruction.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7765f1bbb66df171f6f0f67b4374175d43010f20",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4400817919",
+   "doi": "https://doi.org/10.3102/2101315",
+   "title": "How Self-Efficacy, Perceived Collective Responsibility, and Feedback Predict Beginning Teachers’ Enactment of Ambitious Mathematics Instruction",
+   "year": 2024,
+   "cited_by": 0,
+   "authors": [
+    "Peter A. Youngs",
+    "Spyros Konstantopoulos",
+    "Dorothea M. Anagnostopoulos",
+    "Jillian M. Cavanna",
+    "Tutita M. Casa",
+    "Holly Henderson Pinter",
+    "Corey Drake"
+   ],
+   "venue": "American Educational Research Association Annual Meeting (AERA)",
+   "type": "conference-paper",
+   "abstract": "This mixed-methods study examined associations between 80 beginning teachers’ mathematics teaching self-efficacy and perceived collective responsibility and their enactment of ambitious mathematics instruction. We also investigated associations between feedback that novices received on mathematics instruction from coaches, mentors, and principals, and the same outcome. We used the Mathematics Scan classroom observation instrument to assess novices’ mathematics instruction. We found a significant positive association between mathematics teaching self-efficacy and collective responsibility, on the one hand, and novices’ enactment of ambitious mathematics instruction. However, feedback had a significant negative association with this outcome. Analysis of interview data with 18 of the 80 beginning teachers suggested that novices who struggled to enact ambitious mathematics instruction received feedback focused on addressing classroom management challenges.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a110dcc4766d5ea9f9b62b84d14f3ebad5012479",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4391601839",
+   "doi": "https://doi.org/10.18260/1-2--42768",
+   "title": "Board 425: Using Neural Networks to Provide Automated Feedback on Elementary Mathematics Instruction",
+   "year": 2023,
+   "cited_by": 0,
+   "authors": [
+    "Peter A. Youngs",
+    "Scout Crimmins",
+    "Jonathan K. Foster",
+    "Matthew Korban",
+    "Ginger S. Watson",
+    "Scott T. Acton"
+   ],
+   "venue": "ASEE Annual Conference & Exposition",
+   "type": "conference-paper",
+   "abstract": "In recent years, several researchers have begun to use neural networks (i.e., a form of artificial intelligence) to provide automated classification of instructional activities in early childhood, elementary, and secondary classrooms (e.g., Author, 2022; Dale et al., 2022; Jacobs et al., 2022; Kelly et al., 2018; Ramakrishnan et al., 2019) in order to provide feedback to teachers on their instruction. For instance, neural networks can be trained to determine the percentage of time that teachers engage in whole group instruction, small group instruction, and individual seatwork during individual lessons in elementary classrooms (Author, 2022). Another promising research development involves efforts to train neural networks to summatively evaluate different aspects of instruction in ways that are consistent with those of trained human raters. For example, Ramakrishnan et al. (2019) provide evidence regarding the promise of neural networks to engage in summative evaluation of videos of early childhood classrooms. But there has been little attention to applying neural networks to summative classroom observation measures aligned to elementary mathematics instruction. In addition, there has been little systematic research on how features of mathematics instruction may be associated with ratings of ambitious instruction by trained humans. This study is designed to address these shortcomings in the research literature. We utilized 125 hours of videos of elementary mathematics lessons that had previously been rated by individuals trained in the use of the Mathematics-Scan (M-Scan) instrument (Berry et al., 2013). In particular, we examined correlations between the four M-Scan domains (i.e., mathematical tasks, discourse, representations, and coherence and (a) human annotations and (b) neural network classifications of individual features of instruction and combinations of aspects of instruction in the observed lessons. In addition, we have developed a teacher dashboard for use in providing automated feedback to teachers on their mathematics instruction. In this study, we report on qualitative data collected from six experienced elementary teachers on their perceptions of and experiences with teacher dashboard data (based on neural network analyses of videos of their own mathematics instruction).",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f01f10024b5d6b363607c7ec12fdd50f436a10f5",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://peer.asee.org/42768.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2465104287",
+   "doi": "https://doi.org/10.18130/v3nr7f",
+   "title": "Documenting Improvements in Pre-Service Secondary Mathematics Teachers' Instructional Quality: Does a University-based Teacher Education Program Make a Difference?",
+   "year": 2013,
+   "cited_by": 0,
+   "authors": [
+    "Barbara Ann Swartz"
+   ],
+   "venue": null,
+   "type": "dissertation",
+   "abstract": "This dissertation is comprised of three studies investigating the teaching practices of a cohort of pre-service teachers in a university-based teacher education program. The first manuscript characterizes the improvements of a cohort of eight pre-service secondary mathematics teachers (PSMTs) over the course of an academic year in the year prior to their student teaching. The purpose of this study was to document changes in PSMTs' teaching quality over a two-semester mathematics pedagogy course through the use of Mathematics Scan (M-Scan), a multidimensional instructional observational tool based on the NCTM's vision of quality mathematics instruction. The second paper focuses on two of the PSMTs from the aforementioned cohort of pre-service teachers to highlight their different growth trajectories and improvements in instructional practices. The third paper seeks to answer this question by following one of the PSMTs into her student teaching. It characterizes her teaching practices throughout her semester of student teaching at a local public high school using M-Scan to score a subset of lessons during that time, feedback comments given to her after her lessons, and her own reflections on her teaching practices. Collectively, these studies suggest that university based teacher preparation programs can help pre-service mathematics teachers improve in developing standards-based instructional practices. Note: Abstract extracted from PDF text",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c2c2f591012011f78c7d735725c360aa816ce0fe",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.18130/v3nr7f"
+  },
+  {
+   "openalex": "https://openalex.org/W2311141944",
+   "doi": null,
+   "title": "Patterns of Teacher's Instructional Moves: What Makes Mathematical Instructional Practices Unique?",
+   "year": 2013,
+   "cited_by": 0,
+   "authors": [
+    "Holly Henderson Pinter"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "dissertation",
+   "abstract": "The purpose of this study was to examine patterns in fourth-grade teachers' use of instructional moves in the implementation of standards-based mathematical teaching practices. Using a mixed methods sequential explanatory design, the study consisted of two phases: quantitative selection and qualitative analysis. The first phase of the study utilized quantitative analyses of CLASS (Classroom Assessment Scoring System; Pianta et al., 2008) scores and Mathematics Scan (M-Scan, Berry et al., 2010) scores to select participants who exhibit strengths in general teaching quality as measured by CLASS, and a range in strengths of the implementation of standards based mathematical teaching practices. Ten teachers were selected from a sample of 84 fourth grade teachers from the Responsive Classroom Efficacy Study (RCES) (Rimm-Kaufman, Fan, & Berry, 2007). Five of these teachers rated in the top quartile on both CLASS and M-Scan, while the other five rated in the top quartile of CLASS, but the lowest quartile of M-Scan scores. Based on this selection of participants, teachers' videotaped mathematics lessons (3 per teacher) were analyzed to determine similarities and differences in the instructional moves used within each subgroup. These similarities and differences were then compared between the two groups to compare and contrast the use of instructional moves. Several key differences in instructional practices were found: the use of assessments for feedback (real-time versus a time lapsed feedback loop), the focus on procedural versus conceptual processes, and skills based teaching versus teaching for understanding. Several other instructional moves were named in this study, including but not limited to: student directed discourse, sequencing and timing of the lesson, and purposeful error use. The findings of this study help to further delineate a clearer picture of facets of instruction related to the implementation of standards-based mathematical teaching practices. This can be influential for pre-service teachers as well as in-service teachers and leaders of professional development in highlighting specific instructional moves to utilize in fostering high quality standards-based mathematical teaching practices. [The dissertation citations contained here are published with the permission of ProQuest LLC. Further reproduction is prohibited without permission. Copies of dissertations may be obtained by Telephone (800) 1-800-521-0600. Web page: http://www.proquest.com",
+   "groups": [
+    "top",
+    "top_preservice"
+   ]
+  }
+ ]
+}

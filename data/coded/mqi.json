@@ -1,0 +1,73 @@
+{
+  "id": "mqi",
+  "name": "Mathematical Quality of Instruction",
+  "short": "MQI",
+  "kind": "measure",
+  "category": "Observation protocol (math-specific)",
+  "subject": "Mathematics",
+  "grades": "K–8 (mostly upper elementary and middle school)",
+  "developer": "Learning Mathematics for Teaching Project (Heather Hill, Deborah Loewenberg Ball and colleagues)",
+  "summary": "The MQI is a content-specific observation instrument that rates the mathematical substance of a lesson rather than general pedagogy. It grew out of research on mathematical knowledge for teaching (MKT) and was built to capture how the mathematics is presented, how teachers work with students' mathematical ideas, whether errors and imprecision occur, and how much students take part in reasoning and meaning-making. It is widely used in research and was one of the instruments studied in the Measures of Effective Teaching (MET) project.",
+  "dimensions": [
+    "Richness of the Mathematics",
+    "Working with Students and Mathematics",
+    "Errors and Imprecision",
+    "Student Participation in Meaning-Making and Reasoning"
+  ],
+  "format": "Raters score video-recorded (or live) lessons in short segments, giving codes within each dimension plus whole-lesson ratings. Raters are trained and calibrated against master scores before scoring.",
+  "practice_domains": [
+    "Mathematical precision & richness",
+    "Explanation & representation of content",
+    "Eliciting & interpreting student thinking",
+    "Student sense-making & agency",
+    "Orchestrating discussion & discourse"
+  ],
+  "tq_layer": [
+    "Enacted instructional practice",
+    "Knowledge for teaching"
+  ],
+  "pbte_uses": [
+    "Representation (making practice visible)",
+    "Decomposition (naming components of practice)",
+    "Field observation (practicum/student teaching)",
+    "Feedback & coaching",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Used or adapted with PSTs",
+  "preservice_notes": "Several methods-course studies use parts of the MQI, especially the Richness of the Mathematics codes, as a lens for PSTs to analyze video of a clinical faculty member, their peers and their own teaching. In these studies PSTs attended mostly to mathematical language and explanations, and less to linking representations and generalization. Other studies score student teachers' or novices' lessons with the MQI, and a Turkish adaptation was framed explicitly as a feedback tool for PSTs during training.",
+  "evidence_notes": "Early case studies tied higher MKT to higher MQI scores, though other factors mediated the link. Hill and colleagues showed that parts of the validity argument (rater agreement and score meaning) shift with the rater pool, observation procedure and district context, so local use needs its own checks. Factor analyses of more than 2,000 lessons scored with both CLASS and MQI found that general and math-specific dimensions are partly distinct, and MQI scores relate to student outcomes differently across districts. Analyses of MET data compare MQI with other widely used instruments.",
+  "access": "Varies/unclear",
+  "access_note": "Rubric materials and rater training have been offered through Harvard's Center for Education Policy Research; check current terms.",
+  "considerations": [
+    "Full MQI scoring is demanding; many teacher educators use one dimension (often Richness of the Mathematics) as a shared vocabulary for video analysis.",
+    "Its focus on mathematical substance pairs well with a general instrument (e.g., CLASS) if classroom climate also matters to you.",
+    "Rater pool and procedure affect score quality, so calibrate supervisors and do not treat single-lesson scores as stable.",
+    "PSTs tend to notice language and explanations first; plan explicit work on connections, generalization and student reasoning.",
+    "Scoring needs video, which raises consent and logistics questions in field placements."
+  ],
+  "key_papers": [
+    {"openalex": "https://openalex.org/W2115565953", "why": "Foundational study linking MKT to the mathematical quality of instruction"},
+    {"openalex": "https://openalex.org/W4254999541", "why": "Instrument description by the Learning Mathematics for Teaching Project"},
+    {"openalex": "https://openalex.org/W2027375110", "why": "Validity argument; effects of rater pool, procedure and district context"},
+    {"openalex": "https://openalex.org/W2600654447", "why": "Factor analysis of MQI alongside CLASS (general vs. math-specific dimensions)"},
+    {"openalex": "https://openalex.org/W2782930828", "why": "Overview of MQI as a content-specific lens on instructional quality"},
+    {"openalex": "https://openalex.org/W2755553157", "why": "Comparison of RTOP, IQA and MQI written for mathematics teacher educators"},
+    {"openalex": "https://openalex.org/W2637726946", "why": "MQI scores and student achievement across five districts"},
+    {"openalex": "https://openalex.org/W2567017912", "why": "MET-based comparison of five observation instruments including MQI"}
+  ],
+  "pst_papers": [
+    {"openalex": "https://openalex.org/W2973303809", "why": "Teacher candidates used MQI richness codes to reflect on video of faculty, peers and themselves"},
+    {"openalex": "https://openalex.org/W4232840216", "why": "PSTs used MQI in structured video observation in a clinically embedded methods course"},
+    {"openalex": "https://openalex.org/W2602923306", "why": "MQI scores compared for pre-service and in-service teachers"},
+    {"openalex": "https://openalex.org/W2616025061", "why": "PSTs' MKT and the MQI of their practicum lessons"},
+    {"openalex": "https://openalex.org/W3217154576", "why": "Turkish adaptation framed as a feedback tool for PSTs"},
+    {"openalex": "https://openalex.org/W4417005338", "why": "MQI richness codes used to analyze a senior pre-service teacher's lesson"}
+  ],
+  "related": ["mkt", "class", "iqa", "rtop", "utop", "met", "mcop2"],
+  "verify": [
+    "Current access terms and cost of MQI rater training and certification",
+    "Exact segment length and score scale for the current MQI version (commonly described as 7.5-minute segments)",
+    "Whether the four dimensions listed match the current version (later versions added Common Core-aligned practices)",
+    "Grade range the developers recommend"
+  ]
+}

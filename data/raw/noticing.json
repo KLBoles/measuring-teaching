@@ -1,0 +1,1060 @@
+{
+ "id": "noticing",
+ "name": "Professional noticing of children's mathematical thinking",
+ "query": "\"professional noticing\" OR (noticing AND \"children's mathematical thinking\")",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 469,
+  "preservice": 212,
+  "preservice_math": 174
+ },
+ "by_year": {
+  "2026": 84,
+  "2025": 41,
+  "2021": 33,
+  "2017": 32,
+  "2019": 31,
+  "2018": 29,
+  "2024": 29,
+  "2020": 28,
+  "2023": 25,
+  "2022": 22,
+  "2015": 15,
+  "2016": 15,
+  "2013": 11,
+  "1998": 10,
+  "2014": 10,
+  "2010": 8,
+  "2011": 8,
+  "1997": 7,
+  "2012": 6,
+  "2007": 5,
+  "1995": 3,
+  "2004": 3,
+  "2005": 3,
+  "2008": 3,
+  "2009": 2,
+  "1960": 1,
+  "1961": 1,
+  "1973": 1,
+  "1999": 1,
+  "2000": 1,
+  "2003": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W23678119",
+   "doi": "https://doi.org/10.5951/jresematheduc.41.2.0169",
+   "title": "Professional Noticing of Children's Mathematical Thinking",
+   "year": 2010,
+   "cited_by": 2126,
+   "authors": [
+    "Victoria R. Jacobs",
+    "Lisa L. C. Lamb",
+    "Randolph A. Philipp"
+   ],
+   "venue": "Journal for Research in Mathematics Education",
+   "type": "article",
+   "abstract": "The construct professional noticing of children's mathematical thinking is introduced as a way to begin to unpack the in-the-moment decision making that is foundational to the complex view of teaching endorsed in national reform documents. We define this expertise as a set of interrelated skills including (a) attending to children's strategies, (b) interpreting children's understandings, and (c) deciding how to respond on the basis of children's understandings. This construct was assessed in a cross-sectional study of 131 prospective and practicing teachers, differing in the amount of experience they had with children's mathematical thinking. The findings help to characterize what this expertise entails; provide snapshots of those with varied levels of expertise; and document that, given time, this expertise can be learned.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ba4ffba18d0afb083104281823edcffa42875ed4",
+   "tldr": null,
+   "influential": 252,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2065701108",
+   "doi": "https://doi.org/10.1007/s10857-013-9240-9",
+   "title": "Prospective elementary school teachers’ professional noticing of children’s early numeracy",
+   "year": 2013,
+   "cited_by": 260,
+   "authors": [
+    "Edna O. Schack",
+    "Molly H. Fisher",
+    "Jonathan Norris Thomas",
+    "Sara Eisenhardt",
+    "Janet Lynne Tassell",
+    "Margaret Yoder"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/fa6151a44d1fc0aeb436be557e5651e9fcaf57ac",
+   "tldr": null,
+   "influential": 16,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1982826340",
+   "doi": "https://doi.org/10.1007/s10857-013-9257-0",
+   "title": "Using video analysis to support prospective K-8 teachers’ noticing of students’ multiple mathematical knowledge bases",
+   "year": 2013,
+   "cited_by": 246,
+   "authors": [
+    "Amy Roth McDuffie",
+    "Mary Q. Foote",
+    "Catherine Bolson",
+    "Erin E. Turner",
+    "Julia Orlenda Robinson Aguirre",
+    "Tonya Gau Bartell",
+    "Corey Drake",
+    "Tonia J. Land"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/663f6f70383582abc7ced84d67bea17dadfb7700",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2936431390",
+   "doi": "https://doi.org/10.1057/s41307-019-00139-z",
+   "title": "Competence Measurement in (Mathematics) Teacher Education and Beyond: Implications for Policy",
+   "year": 2019,
+   "cited_by": 224,
+   "authors": [
+    "Gabriele Kaiser",
+    "Johannes König"
+   ],
+   "venue": "Higher Education Policy",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e1669f9154f80de6c17b5e19ac3564e551e4eedd",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2014750576",
+   "doi": "https://doi.org/10.1007/s11858-012-0425-y",
+   "title": "Learning to notice students’ mathematical thinking through on-line discussions",
+   "year": 2012,
+   "cited_by": 195,
+   "authors": [
+    "Ceneıda Fernández",
+    "Salvador Llinares",
+    "Julia Valls González"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2dd1d07257fb56dc3bc302b81631dd49d04db4de",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2119399158",
+   "doi": "https://doi.org/10.1016/j.ajodo.2011.03.023",
+   "title": "Associations between sleep-disordered breathing symptoms and facial and dental morphometry, assessed with screening examinations",
+   "year": 2011,
+   "cited_by": 182,
+   "authors": [
+    "Nelly T Huynh",
+    "Paul D. Morton",
+    "Pierre H Rompre",
+    "Athena Papadakis",
+    "Claude Remise"
+   ],
+   "venue": "American Journal of Orthodontics and Dentofacial Orthopedics",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/012ce51070ea2a645a68f4d976e6bbc3d26d7397",
+   "tldr": "Sleep-disordered breathing symptoms in this pediatric cohort were primarily associated with adenotonsillar hypertrophy, morphologic features related to a long and narrow face, allergies, frequent colds, and habitual mouth breathing.",
+   "influential": 5,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3113886116",
+   "doi": "https://doi.org/10.1016/j.tate.2020.103256",
+   "title": "Prospective teachers’ noticing: A literature review of methodological approaches to support and analyze noticing",
+   "year": 2020,
+   "cited_by": 176,
+   "authors": [
+    "Julie M. Amador",
+    "John Bragelman",
+    "Alison Castro Superfine"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6ab2b42386c6b52da2ccc1374cb3d6392ef0b098",
+   "tldr": null,
+   "influential": 10,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2767704795",
+   "doi": "https://doi.org/10.1108/ijlls-06-2017-0030",
+   "title": "A literature review of lesson study in initial teacher education: Perspectives about learning and observation",
+   "year": 2017,
+   "cited_by": 158,
+   "authors": [
+    "Deborah Lynn Sorton Larssen",
+    "Wasyl Cajkler",
+    "Reidar Mosvold",
+    "Raymond Bjuland",
+    "Nina Helgevold",
+    "Janne Fauskanger",
+    "Phil Wood",
+    "Fay Baldry",
+    "Arne Jakobsen",
+    "Hans Erik Bugge",
+    "Gro Næsheim-Bjørkvik",
+    "Julie Norton"
+   ],
+   "venue": "International Journal for Lesson and Learning Studies",
+   "type": "article",
+   "abstract": "Purpose The purpose of this paper is to conduct a structured review of literature on lesson study (LS) in initial teacher education (ITE). The focus was on how learning and observation were discussed in studies of LS in ITE. Design/methodology/approach Each national team (in Norway and Britain) undertook independent searches of published peer-reviewed articles. The resulting articles were then combined, screened and collaboratively reviewed, the focus being on two areas of enquiry: how learning is represented and discussed; and the extent to which observation is described and used to capture evidence of learning. Findings The literature review indicated that there was no universally held understanding of, or explanation for, the process of observation, how it should be conducted, and who or what should be the principal focus of attention. There was also a lack of clarity in the definition of learning and the use of learning theory to support these observations. Research limitations/implications This study was limited to a review of a selection of peer-reviewed journal articles, published in English. It arrives at some tentative conclusions, but its scope could have been broadened to include more articles and other types of published material, e.g. theses and book chapters. Practical implications Research that investigates the use of LS in ITE needs to be more explicit about how learning is defined and observed. Furthermore, LS research papers need to assure greater clarity and transparency about how observations are conducted in their studies. Originality/value This literature review suggests that discussion of both learning and observation in ITE LS research papers should be strengthened. The review highlights three principal challenges that ITE LS researchers should consider: how to prepare student-teachers to observe (professional noticing being a promising option), the wide variation in the focus of classroom observation in ITE lesson studies, and discussion of what is understood by learning needs to stand at the heart of preparation for lesson studies in ITE.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/26f41c490db8a7f56ebdf6c15a096d8626dac1ce",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": "http://www.emeraldinsight.com/doi/full/10.1108/IJLLS-06-2017-0030"
+  },
+  {
+   "openalex": "https://openalex.org/W201743501",
+   "doi": "https://doi.org/10.54870/1551-3440.1274",
+   "title": "Primary school teacher’s noticing of students’ mathematical thinking in problem solving",
+   "year": 2013,
+   "cited_by": 157,
+   "authors": [
+    "Ceneıda Fernández",
+    "Salvador Llinares",
+    "Julia Valls González"
+   ],
+   "venue": "The Mathematics Enthusiast",
+   "type": "article",
+   "abstract": "Professional noticing of students’ mathematical thinking in problem solving involves the identification of noteworthy mathematical ideas of students’ mathematical thinking and its interpretation to make decisions in the teaching of mathematics. The goal of this study is to begin to characterize pre-service primary school teachers’ noticing of students’ mathematical thinking when students solve tasks that involve proportional and non-proportional reasoning. From the analysis of how pre-service primary school teachers notice students’ mathematical thinking, we have identified an initial framework with four levels of development. This framework indicates a possible trajectory in the development of primary teachers’ professional noticing.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/daf1decff03deb7575b20c5c54188b2d9d5c6152",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": "https://scholarworks.umt.edu/cgi/viewcontent.cgi?article=1274&context=tme"
+  },
+  {
+   "openalex": "https://openalex.org/W2720539071",
+   "doi": "https://doi.org/10.1007/s13158-017-0189-1",
+   "title": "Preschool Teachers’ Pedagogical Content Knowledge in Mathematics",
+   "year": 2017,
+   "cited_by": 148,
+   "authors": [
+    "Jae Eun Lee"
+   ],
+   "venue": "International Journal of Early Childhood",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/31143108a4eadfad1c56f363f123f5347e257187",
+   "tldr": null,
+   "influential": 12,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4200393199",
+   "doi": "https://doi.org/10.1007/s10649-021-10128-y",
+   "title": "Teacher noticing and its growth toward expertise: an expert–novice comparison with pre-service and in-service secondary mathematics teachers",
+   "year": 2021,
+   "cited_by": 145,
+   "authors": [
+    "Anton Bastian",
+    "Gabriele Kaiser",
+    "Dennis K. Meyer",
+    "Björn Schwarz",
+    "Johannes König"
+   ],
+   "venue": "Educational Studies in Mathematics",
+   "type": "article",
+   "abstract": "Although strong references to expertise in different theoretical approaches to teacher noticing have been made in the last decades, empirical knowledge about the development of teacher noticing from novice to expert level is scarce. The present study aims to close this research gap by comparing three different groups of mathematics teachers with different degrees of professional teaching experience—pre-service teachers at the master’s level, early career teachers, and experienced teachers—using data sampled in the frame of the research program from the Teacher Education and Development Study in Mathematics (TEDS-M). Furthermore, the construct of teacher noticing is assessed in a differentiated way by analyzing different noticing facets. Findings confirm that three facets of teacher noticing can be empirically distinguished—perception of important classroom events, their interpretation, and decisions regarding further developments. The results reveal a considerable increase in professional noticing between master’s students and practicing teachers. However, in contrast to other studies, among examples from East Asia, a stagnation or decrease in professional noticing between early career teachers and experienced teachers could be observed. Overall, the study highlights the cultural dependency of expertise development regarding teachers’ noticing.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5c644ad9ffb240682f0f454f5de3cf5238e0ae9a",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10649-021-10128-y.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3041210380",
+   "doi": "https://doi.org/10.1177/0022487120939544",
+   "title": "Preservice Teachers’ Professional Noticing When Viewing Standard and 360 Video",
+   "year": 2020,
+   "cited_by": 131,
+   "authors": [
+    "Karl Wesley Kosko",
+    "Richard E. Ferdig",
+    "Maryam Zolfaghari"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "Use of video as a representation of practice in teacher education is commonplace. The current study explored the use of a new format (360 video) in the context of preservice teachers’ professional noticing. Findings suggest that preservice teachers viewing 360 videos attended to more student actions than their peers viewing standard video. In addition, using a virtual reality headset to view the 360 videos led to different patterns in where preservice teachers looked in the recorded classroom, and to increased specificity of mathematics content from the scenario. Thus, findings and results support the use of 360 video in teacher education to facilitate teacher noticing. However, future research is needed to further explore this novel technology.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2d6ec1b74eea54182b975a8f5000ffd08ec1f8a3",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2898830188",
+   "doi": "https://doi.org/10.5951/jresematheduc.49.5.0521",
+   "title": "Research Commentary: Curricular Noticing: A Framework to Describe Teachers' Interactions With Curriculum Materials",
+   "year": 2018,
+   "cited_by": 130,
+   "authors": [
+    "Leslie C. Dietiker",
+    "Lorraine M. Males",
+    "Julie M. Amador",
+    "Darrell Earnest"
+   ],
+   "venue": "Journal for Research in Mathematics Education",
+   "type": "editorial",
+   "abstract": "Building on the work of Professional Noticing of Children's Mathematical Thinking, we introduce the Curricular Noticing Framework to describe how teachers recognize opportunities within curriculum materials, understand their affordances and limitations, and use strategies to act on them. This framework builds on Remillard's (2005) notion of participation with curriculum materials, connects with and broadens existing research on the relationship between teachers and written curriculum, and highlights new areas for research. We argue that once mathematics educators better understand the strategic curricular practices that support ambitious teaching, which we refer to as professional curricular noticing, such knowledge could lead to recommendations for how to support the curricular work of teachers and novice teachers in particular.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/976a6e72ce4d6fd19b0a4309cb82cdf71c45d07d",
+   "tldr": null,
+   "influential": 13,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1995228301",
+   "doi": "https://doi.org/10.1007/s10763-013-9402-3",
+   "title": "PRESERVICE FORMATIVE ASSESSMENT INTERVIEWS: THE DEVELOPMENT OF COMPETENT QUESTIONING",
+   "year": 2013,
+   "cited_by": 127,
+   "authors": [
+    "Ingrid S. Weiland",
+    "Rick A. Hudson",
+    "Julie M. Amador"
+   ],
+   "venue": "International Journal of Science and Mathematics Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8a9b3e3eedf01f8c29f33a2a15da784c7b6cdea3",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1983942930",
+   "doi": "https://doi.org/10.1080/08878730.2015.1009221",
+   "title": "What Preservice Teachers and Knowledgeable Others Professionally Notice During Lesson Study",
+   "year": 2015,
+   "cited_by": 114,
+   "authors": [
+    "Julie M. Amador",
+    "Ingrid S. Weiland"
+   ],
+   "venue": "The Teacher Educator",
+   "type": "article",
+   "abstract": "The purpose of this study was to understand what preservice teachers and knowledgeable others professionally notice as they engaged in repeated cycles of a modified version of lesson study, as a component of a field experience in a teacher education program. The study also centered on comparing the professional noticing practices of preservice teachers with other lesson study participants, including classroom teachers and university facilitators. Data analyzed included videos of weekly lesson study analysis meetings for seven weeks for each of four teams. Each team included six preservice teachers, a classroom teacher, and a university facilitator. Findings indicate that preservice teachers primarily noticed elements about the classroom environment and teacher pedagogy, but included instances of noticing centered on students' mathematical thinking. In contrast, classroom teachers and university facilitators, as knowledgeable others, typically noticed general events and were less focused on students' mathematical thinking. Analysis of noticing trends over the seven weeks indicated that noticing levels remained steady initially, dropped in the fourth and fifth week, and resumed original status in the final weeks. Results that the preservice teachers' noticing comments were at higher levels than the knowledgeable others are contrary to other research studies and indicate that incorporating lesson study with appropriate scaffolds into a field experience for preservice teachers may be a viable option for encouraging noticing of students' mathematical thinking.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6ac3e32a39bf45d75250c2ab1b8af924932d3f3f",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2080978303",
+   "doi": "https://doi.org/10.1080/10986065.2010.495049",
+   "title": "The Impact of Professional Noticing on Teachers' Adaptations of Challenging Tasks",
+   "year": 2011,
+   "cited_by": 105,
+   "authors": [
+    "Jeffrey Choppin"
+   ],
+   "venue": "Mathematical Thinking and Learning",
+   "type": "article",
+   "abstract": "This study investigates how teacher attention to student thinking informs adaptations of challenging tasks. Five teachers who had implemented challenging mathematics curriculum materials for three or more years were videotaped enacting instructional sequences and were subsequently interviewed about those enactments. The results indicate that the two teachers who attended closely to student thinking developed conjectures about how that thinking developed across instructional sequences and used those conjectures to inform their adaptations. These teachers connected their conjectures to the details of student strategies, leading to adaptations that enhanced task complexity and students' opportunity to engage with mathematical concepts. By contrast, the three teachers who evaluated students' thinking primarily as right or wrong regularly adapted tasks in ways that were poorly informed by their observations and that reduced the complexity of the tasks. The results suggest that forming communities of inquiry around the use of challenging curriculum materials is important for providing opportunities for students to learn with understanding.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a586b1bcc9af46059c593161a142f7c1644ba02c",
+   "tldr": null,
+   "influential": 10,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1647297765",
+   "doi": "https://doi.org/10.25749/sis.3707",
+   "title": "Professional Noticing: A Component of the Mathematics Teacher’s Professional Practice",
+   "year": 2013,
+   "cited_by": 102,
+   "authors": [
+    "Salvador Llinares"
+   ],
+   "venue": "Scientific Repository of Open Access of Portugal (RCAAP)",
+   "type": "article",
+   "abstract": "In this paper, I characterize the notion of «teaching competency» as being able to use knowledge in a pertinent way to carry out mathematics teaching tasks. One aspect of teaching competency is the teacher’s «professional noticing» of students’ mathematical thinking. This feature of teacher competency involves the cognitive ability to identify and interpret the salient features of the students’ output in order to make informed decisions. This construct is illustrated using a context in which the prospective teachers are learning to interpret the students’ answers to linear and nonlinear problems (in order to recognize the students’ development of proportional reasoning). In this context, when prospective teachers use increasingly more explicit mathematics elements and features of the development of mathematical understanding to describe and interpret the students’ mathematical thinking is considered as evidence of the development of professional awareness.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7e0cf5913de068ed64093f685b3774bed8a505bd",
+   "tldr": "The notion of «teaching competency» is characterized as being able to use knowledge in a pertinent way to carry out mathematics teaching tasks as well as the teacher’s «professional noticing» of students’ mathematical thinking.",
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2808958781",
+   "doi": "https://doi.org/10.1007/s10763-018-9907-x",
+   "title": "Professional Noticing of Mathematics Teachers: a Comparative Study Between Germany and China",
+   "year": 2018,
+   "cited_by": 101,
+   "authors": [
+    "Xinrong Yang",
+    "Gabriele Kaiser",
+    "Johannes König",
+    "Sigrid Blömeke"
+   ],
+   "venue": "International Journal of Science and Mathematics Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3b311abd6858bbe6d8f0fa06dba8334cae51efd1",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://hdl.handle.net/10852/71127"
+  },
+  {
+   "openalex": "https://openalex.org/W2138804790",
+   "doi": "https://doi.org/10.1109/tbme.2009.2037607",
+   "title": "Forecasting ICP Elevation Based on Prescient Changes of Intracranial Pressure Waveform Morphology",
+   "year": 2010,
+   "cited_by": 99,
+   "authors": [
+    "Xiao Hu",
+    "Peng Fei Xu",
+    "Shadnaz Asgari",
+    "Paul M Vespa",
+    "Marvin Bergsneider"
+   ],
+   "venue": "IEEE Transactions on Biomedical Engineering",
+   "type": "article",
+   "abstract": "Interventions of intracranial pressure (ICP) elevation in neurocritical care is currently delivered only after healthcare professionals notice sustained and significant mean ICP elevation. This paper uses the morphological clustering and analysis of ICP (MOCAIP) algorithm to derive 24 metrics characterizing morphology of ICP pulses and test the hypothesis that preintracranial hypertension (Pre-IH) segments of ICP can be differentiated, using these morphological metrics, from control segments that were not associated with any ICP elevation or at least 1 h prior to ICP elevation. Furthermore, we investigate whether a global optimization algorithm could effectively find the optimal subset of these morphological metrics to achieve better classification performance as compared to using full set of MOCAIP metrics. The results showed that Pre-IH segments, using the optimal subset of metrics found by the differential evolution algorithm, can be differentiated from control segments at a specificity of 99% and sensitivity of 37% for these Pre-IH segments 5 min prior to the ICP elevation. While the sensitivity decreased to 21% for Pre-IH segments, 20 min prior to ICP elevation, the high specificity of 99% was retained. The performance using the full set of MOCAIP metrics was shown inferior to results achieved using the optimal subset of metrics. This paper demonstrated that advanced ICP pulse analysis combined with machine learning could potentially leads to the forecasting of ICP elevation so that a proactive ICP management could be realized based on these accurate forecasts.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7d3dd6eef9b7f59dc4fa446776e51653441400d8",
+   "tldr": "It is demonstrated that advanced ICP pulse analysis combined with machine learning could potentially leads to the forecasting of ICP elevation so that a proactive ICP management could be realized based on these accurate forecasts.",
+   "influential": 7,
+   "oa_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2911990/pdf/nihms-168444.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3124297506",
+   "doi": "https://doi.org/10.1007/s11858-020-01217-y",
+   "title": "Growth of professional noticing of mathematics teachers: a comparative study of Chinese teachers noticing with different teaching experiences",
+   "year": 2021,
+   "cited_by": 97,
+   "authors": [
+    "Xinrong Yang",
+    "Johannes König",
+    "Gabriele Kaiser"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "The last decade has witnessed increasing interest in the study of teacher noticing in mathematics education research; however, little is known about the growth of teacher noticing and how it is influenced by teaching practice. Departing from the expert-novice-paradigm, in this paper we address this research gap by a cross-sectional study that investigates how Chinese mathematics teachers’ noticing is affected by their developmental stage, measured by the length of their teaching experience. The study included 152 pre-service teachers at the end of their initial teacher education, 162 early career teachers with one to five years’ teaching experience, and 123 experienced mathematics teachers with more than 15 years’ teaching experience, who participated in a video-based assessment of their noticing competency conceptualized by the sub-facets of perception, interpretation, and decision-making. Our findings indicate a nearly linear growth in teacher noticing among Chinese mathematics teachers, with significant differences identified between pre-service and experienced teachers and only small differences between pre-service and early career teachers. Analyses using the method of Differential Item Functioning (DIF) further suggest that pre-service and early career teachers demonstrated strengths in aspects more related to reform-oriented or Westernized approaches to mathematics teaching, such as working with open-ended tasks, identifying characteristics of cooperative learning, and mathematical modeling tasks. By contrast, experienced teachers demonstrated strengths in perceiving students’ thinking, evaluating teachers’ behavior, and analyzing students’ mathematical thinking. Our findings further highlight that the three sub-facets of teacher noticing develop differently within the three participating groups of teachers. These findings suggest that teaching experience acts as one influential factor in the development of teacher noticing in the Chinese context.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/21d309222c68495d222611f78212df46aa4f0009",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s11858-020-01217-y.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2802129655",
+   "doi": "https://doi.org/10.35763/aiem.v0i13.229",
+   "title": "Noticing students’ mathematical thinking: characterization, development and contexts",
+   "year": 2018,
+   "cited_by": 94,
+   "authors": [
+    "Ceneıda Fernández",
+    "Gloria Sánchez-Matamoros",
+    "Julia Valls González",
+    "Mari Luz Callejo"
+   ],
+   "venue": "Avances de Investigación en Educación Matemática",
+   "type": "article",
+   "abstract": "We summarize results obtained by the Didactics of Mathematics research group at the University of Alicante on the competence of professional noticing. The research focused on three issues over the last years: (i) characterizing how the skills that make up professional noticing interrelate; (ii) characterizing different degrees of competence development; and (iii) identifying contexts that support this competence development. Main results are described along with future challenges.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/aa0711f373cca110842ae8d105a892defcfb4954",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://www.aiem.es/index.php/aiem/article/view/229/136"
+  },
+  {
+   "openalex": "https://openalex.org/W2615451535",
+   "doi": "https://doi.org/10.1007/978-3-319-46753-5_4",
+   "title": "Investigating Secondary Preservice Teacher Noticing of Students’ Mathematical Thinking",
+   "year": 2017,
+   "cited_by": 94,
+   "authors": [
+    "Erin E. Krupa",
+    "Maryann E. Huey",
+    "Kristin Lesseig",
+    "Stephanie A. Casey",
+    "Debra S. Monson"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/76943fd12cd96f7ce503500f45880bb1b8de69f3",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3023312138",
+   "doi": "https://doi.org/10.1007/s10763-020-10089-3",
+   "title": "Relationship Between Chinese Mathematics Teachers’ Knowledge and Their Professional Noticing",
+   "year": 2020,
+   "cited_by": 81,
+   "authors": [
+    "Xinrong Yang",
+    "Gabriele Kaiser",
+    "Johannes König",
+    "Sigrid Blömeke"
+   ],
+   "venue": "International Journal of Science and Mathematics Education",
+   "type": "article",
+   "abstract": "Although research on teachers’ noticing in mathematics education has significantly increased over the last decade, little is known about the relationship between teachers’ noticing and teachers’ knowledge as an influential basis of their professional noticing. This paper examines this relationship based on a study involving 203 in-service Chinese mathematics teachers. The results suggest that the different components of teacher knowledge influence teacher noticing differently. Among others, the sub-facets of teachers’ noticing, “interpretation and decision-making,” have a stronger correlation with teachers’ knowledge than the sub-facet “perception.” However, due to social and cultural differences between Eastern and Western countries, the study did not identify strong connections, as expected from the results of studies carried out in Western countries. Instead, rather weak overall connections between mathematics teachers’ knowledge and their noticing could be identified reflecting specific features of Chinese culture.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0771e697d44745f058e1916fcbda702eea4833a3",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10763-020-10089-3.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2758093401",
+   "doi": "https://doi.org/10.63301/tme.v26i2.2030",
+   "title": "Noticing and Knowledge: Exploring Theoretical Connections between Professional Noticing and Mathematical Knowledge for Teaching",
+   "year": 2017,
+   "cited_by": 80,
+   "authors": [
+    "Jonathan Norris Thomas",
+    "Cindy Jong",
+    "Molly H. Fisher",
+    "Edna O. Schack"
+   ],
+   "venue": "THE MATHEMATICS EDUCATOR",
+   "type": "article",
+   "abstract": "For the past two decades, the development of preservice elementary teachers’ mathematical knowledge and skills has been central to mathematics education research. Two frameworks that researchers have drawn upon to examine such development are mathematical knowledge for teaching and professional noticing (of children’s mathematical thinking). We have identified shared theoretical space between these two frameworks, and we hypothesize that effective professional noticing occurs at the intersection of developed mathematical knowledge for teaching and a high level of responsiveness with respect to the mathematical activities of students.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/570e5acfad61575d89116b723c51da69303b51f3",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://openjournals.libs.uga.edu/tme/article/download/2030/1935"
+  },
+  {
+   "openalex": "https://openalex.org/W4309896373",
+   "doi": "https://doi.org/10.1007/s10857-022-09558-z",
+   "title": "Profiles of teachers’ expertise in professional noticing of children’s mathematical thinking",
+   "year": 2022,
+   "cited_by": 78,
+   "authors": [
+    "Victoria R. Jacobs",
+    "Susan B. Empson",
+    "Naomi Jessup",
+    "Amy Dunning",
+    "D’Anna Pynes",
+    "Gladys Helena Krause",
+    "Todd Michael Franke"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/35e6a6e93cb0ae94c8a10948af00d12fd806828f",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2338186990",
+   "doi": "https://doi.org/10.1007/s10857-016-9347-x",
+   "title": "Audible conversational affordances and constraints of verbalizing professional noticing during prospective teacher lesson study",
+   "year": 2016,
+   "cited_by": 77,
+   "authors": [
+    "Julie M. Amador",
+    "Ingrid S. Carter"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/880314939b051590367703a0b2784b27b4931e09",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2517478973",
+   "doi": "https://doi.org/10.1007/s10857-016-9352-0",
+   "title": "“This is the First Time I’ve Done This”: Exploring secondary prospective mathematics teachers’ noticing of students’ mathematical thinking",
+   "year": 2016,
+   "cited_by": 74,
+   "authors": [
+    "Amber M. Simpson",
+    "Leigh Haltiwanger"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/89d76873e857b6e264b26a32b2ce5bfa1da2d65d",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2198471416",
+   "doi": null,
+   "title": "Learning to professionally notice students’ mathematical thinking through rehearsal activities",
+   "year": 2015,
+   "cited_by": 68,
+   "authors": [
+    "Glenda J. Anthony",
+    "Jodie Hunter",
+    "Roberta Hunter"
+   ],
+   "venue": "Mathematics teacher education and development",
+   "type": "article",
+   "abstract": "Inrecent years there have been calls for ambitious mathematics teaching whichplaces student thinking and reasoning at the centre of instruction. This studyfocuses on how mathematics teacher educators (MTE) cansupport prospective teachers (PT) to learn the work of ambitious teachingthrough rehearsal activities. We analyse a series of rehearsals during amathematics methods course to illustrate how the rehearsal process can affordopportunities for PTs to learn to professionally notice students’ mathematicalthinking. The findings highlight three areas of importance related toprofessional noticing: making students’ thinking visible; eliciting andresponding to student thinking; and encountering dilemmas.  Our analysis links the PTs development ofprofessional noticing to the role of community, the challenging of priorexperiences and the trajectory of learning, and our role as coach.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2605629454",
+   "doi": "https://doi.org/10.1007/s10857-017-9367-1",
+   "title": "Preservice teachers’ articulated noticing through pedagogies of practice",
+   "year": 2017,
+   "cited_by": 66,
+   "authors": [
+    "Anne T. Estapa",
+    "Julie M. Amador",
+    "Karl Wesley Kosko",
+    "Tracy L. Weston",
+    "Zandra de Araujo",
+    "Rachael Aming-Attai"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bf97fb164770dfbd1c7fc7aa62cc485dcd903b73",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2770506604",
+   "doi": "https://doi.org/10.1007/s13394-017-0228-0",
+   "title": "Noticing numeracy now! Examining changes in preservice teachers’ noticing, knowledge, and attitudes",
+   "year": 2017,
+   "cited_by": 62,
+   "authors": [
+    "Molly H. Fisher",
+    "Jonathan Norris Thomas",
+    "Edna O. Schack",
+    "Cindy Jong",
+    "Janet Lynne Tassell"
+   ],
+   "venue": "Mathematics Education Research Journal",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b589e4d33ebbb527efb0c98d0c23a258d3e9bad5",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2614680925",
+   "doi": "https://doi.org/10.1007/978-3-319-46753-5_3",
+   "title": "From a Framework to a Lens: Learning to Notice Student Mathematical Thinking",
+   "year": 2017,
+   "cited_by": 59,
+   "authors": [
+    "Dawn Teuscher",
+    "Keith R. Leatham",
+    "Blake E. Peterson"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/34e29a73aa634caeeeb1c3029cb185662a73ac3e",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2014918692",
+   "doi": "https://doi.org/10.1007/s10763-014-9570-9",
+   "title": "PROFESSIONAL NOTICING PRACTICES OF NOVICE MATHEMATICS TEACHER EDUCATORS",
+   "year": 2014,
+   "cited_by": 59,
+   "authors": [
+    "Julie M. Amador"
+   ],
+   "venue": "International Journal of Science and Mathematics Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5f3b848fea64ae9eeaf87b55537b2b5b6be152ed",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3011536636",
+   "doi": "https://doi.org/10.1007/s10857-020-09457-1",
+   "title": "Exploring prospective teachers’ noticing of students' understanding through micro-case videos",
+   "year": 2020,
+   "cited_by": 58,
+   "authors": [
+    "Fadime Ulusoy",
+    "Erdinç Çakıroğlu"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/53c4e552ffbb7fb391d8521f3d9479557f9d02c8",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://hdl.handle.net/11511/43024"
+  },
+  {
+   "openalex": "https://openalex.org/W2944964660",
+   "doi": "https://doi.org/10.1080/1359866x.2019.1607253",
+   "title": "The development of elementary pre-service teachers’ professional noticing of students’ thinking through adapted Lesson Study",
+   "year": 2019,
+   "cited_by": 56,
+   "authors": [
+    "Mi Yeon Lee"
+   ],
+   "venue": "Asia-Pacific Journal of Teacher Education",
+   "type": "article",
+   "abstract": "The purpose of the study was to investigate how Lesson Study influences pre-service teachers’ learning to professionally notice students’ mathematical thinking. The initial and last video-recorded discussions were analysed using a qualitative method. Findings suggest that Lesson Study can be useful means to improve pre-service teachers’ noticing expertise in reviewing and planning lessons. However, to maximise the effect of Lesson Study on developing pre-service teachers’ noticing expertise, several modifications need to be made to the Lesson Study protocol, which are discussed.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/86f53eaa2daab220974d2cb183f92903e634d849",
+   "tldr": null,
+   "influential": 7,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3133419763",
+   "doi": "https://doi.org/10.1007/s11858-021-01234-5",
+   "title": "How prospective kindergarten teachers develop their noticing skills: the instrumentation of a learning trajectory",
+   "year": 2021,
+   "cited_by": 47,
+   "authors": [
+    "Mar Moreno",
+    "Gloria Sánchez-Matamoros",
+    "María Luz Callejo de la Vega",
+    "Patricia Pérez-Tyteca",
+    "Salvador Llinares"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ff6aa7f98906e93548098da806fd9d79ca6e9570",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://hdl.handle.net/11441/147568"
+  },
+  {
+   "openalex": "https://openalex.org/W4206744312",
+   "doi": "https://doi.org/10.1016/j.compedu.2022.104443",
+   "title": "Using 360-degree video to explore teachers' professional noticing",
+   "year": 2022,
+   "cited_by": 45,
+   "authors": [
+    "Karl Wesley Kosko",
+    "Jennifer L. Heisler",
+    "Enrico Gandolfi"
+   ],
+   "venue": "Computers & Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/918abccc3c7a184c4da31b17a84900955dd7df08",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/am/pii/S0360131522000148"
+  },
+  {
+   "openalex": "https://openalex.org/W3201300804",
+   "doi": "https://doi.org/10.1007/s10763-021-10211-z",
+   "title": "Development of Prospective Teachers’ Noticing Skills Within Initial Teacher Education",
+   "year": 2021,
+   "cited_by": 45,
+   "authors": [
+    "Reyhan Tekin-Sitrava",
+    "Gabriele Kaiser",
+    "Mine Işıksal-Bostan"
+   ],
+   "venue": "International Journal of Science and Mathematics Education",
+   "type": "article",
+   "abstract": "Although the effects of professional development programs on teachers’ noticing skills have attracted considerable interest among mathematics education researchers, little is known about the developmental process of prospective teachers’ noticing skills within initial teacher education. This paper examines the extent to which prospective teachers’ noticing skills are developed through the mathematics education courses taken within the mathematics teachers’ education program using exemplarily the topic division of fractions. The study is grounded on the framework of Professional Noticing of Children’s Mathematical Thinking which specifies three facets of noticing, that are attending, interpreting, and deciding how to respond. Twenty-two prospective mathematics teachers (PSTs), who were enrolled in the Middle School Mathematics Teacher Education Program at a Turkish university, participated in this study. The results revealed that most PSTs gained expertise in all three kinds of noticing skills during their teacher education. The highest progression could be identified in the interpretation skills and the lowest in attending skills. These results are important for initial teacher education programs, highlighting that general, non-specialized mathematics education courses within initial teacher education have the potential to provide an efficient professional development program to develop PST’s noticing skills. The study points out that further research is needed in order to provide additional details about how teacher education programs could be redesigned and implemented to ensure opportunities for PSTs to develop noticing skills within all three facets leading to robust or at least substantial evidence of all three noticing skills.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b5f94efa5d16a69d4732a03fd3864cd4755048bc",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10763-021-10211-z.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3084578340",
+   "doi": "https://doi.org/10.1007/s11858-020-01189-z",
+   "title": "Using a technology tool to help pre-service teachers notice students’ reasoning and errors on a mathematics problem",
+   "year": 2020,
+   "cited_by": 42,
+   "authors": [
+    "Mi Yeon Lee"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/627481216a8fc0242275fecc1c4ff5abad9b7f20",
+   "tldr": "The findings show that LessonSketch helped pre-service teachers’ (PSTs) focus on how to ask questions, predict students’ answers, and respond in ways that supportedStudents’ learning, and supports the critical role of technology in providing preliminary rehearsal of teaching practices and improving PSTs’ noticing skills.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4394890319",
+   "doi": "https://doi.org/10.3389/feduc.2024.1360315",
+   "title": "Effects of teaching internships on preservice teachers’ noticing in secondary mathematics education",
+   "year": 2024,
+   "cited_by": 40,
+   "authors": [
+    "Anton Bastian",
+    "Johannes König",
+    "Jonas Weyers",
+    "Hans-Stefan Siller",
+    "Gabriele Kaiser"
+   ],
+   "venue": "Frontiers in Education",
+   "type": "article",
+   "abstract": "In this study, we examined the effects of teaching internships and related opportunities to learn, such as conducting lessons or reflecting on teaching practice, on the three facets of teacher noticing, perception, interpretation, and decision-making. Cross-lagged effects of these facets were examined to include reciprocal influences of the facets on each other and to facilitate insights into the development of teacher noticing and how its three facets can predict this development. In detail, this study addressed the research questions of whether and to what extent teacher noticing changes over the course of a teaching internship and how teaching internship process variables influence changes in teacher noticing skills. Based on a sample of 175 preservice teachers from six German universities, we studied professional noticing using a video-based pre- and posttest approach. The results indicated a significant improvement in all three facets of teacher noticing over the course of the internship with small effect sizes, and interpretation was a key facet in this development, having an autoregressive impact as well as influencing the development of perception and decision-making. Only some opportunities to learn within the teacher internship showed a significant impact on teacher noticing skills. For instance, connecting theory and practice and reflecting on practice seemed to foster teacher noticing skills, while the sole process of teaching had no effects on interpretation or decision-making, and even had a negative effect on perception. Overall, the study demonstrated the potential of teaching internships for the development of preservice teachers’ noticing skills and highlighted areas for improvement.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f8e8e782b911e1db27374517ce7100dd39845130",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://www.frontiersin.org/articles/10.3389/feduc.2024.1360315/pdf?isPublishedV2=False"
+  },
+  {
+   "openalex": "https://openalex.org/W4210753476",
+   "doi": "https://doi.org/10.1007/s10857-021-09525-0",
+   "title": "Providing a video-case-based professional development environment for prospective mathematics teachers to notice students’ misconceptions in measurement",
+   "year": 2022,
+   "cited_by": 40,
+   "authors": [
+    "Dilek GİRİT YILDIZ",
+    "Aslıhan Osmanoğlu",
+    "Funda Gündoğdu Alaylı"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a0f93ba7c68296d97c5cd4deb995d6d6b8bc6883",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3124136357",
+   "doi": "https://doi.org/10.1007/s11858-020-01210-5",
+   "title": "What role does professional noticing play? Examining connections with affect and mathematical knowledge for teaching among preservice teachers",
+   "year": 2021,
+   "cited_by": 37,
+   "authors": [
+    "Cindy Jong",
+    "Edna O. Schack",
+    "Molly H. Fisher",
+    "Jonathan Norris Thomas",
+    "David M. Dueber"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ef4aa0af6872ea4136900159497dcce169f5a314",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3129238448",
+   "doi": "https://doi.org/10.1007/s10763-021-10163-4",
+   "title": "The Use of a Length and Measurement HLT by Pre-Service Kindergarten Teachers’ to Notice Children’s Mathematical Thinking",
+   "year": 2021,
+   "cited_by": 32,
+   "authors": [
+    "María Luz Callejo de la Vega",
+    "Patricia Pérez-Tyteca",
+    "Mar Moreno",
+    "Gloria Sánchez-Matamoros"
+   ],
+   "venue": "International Journal of Science and Mathematics Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b1482094cb5ed1f7e5090baa421a6b957ef8dcea",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://rua.ua.es/server/api/core/bitstreams/cce0e764-af27-46b4-844d-9afeb31bb656/content"
+  },
+  {
+   "openalex": "https://openalex.org/W4405547841",
+   "doi": "https://doi.org/10.1080/19415257.2024.2441837",
+   "title": "Mentoring in practicum: supporting student teachers’ learning to notice with collaborative observational tools",
+   "year": 2024,
+   "cited_by": 31,
+   "authors": [
+    "Beverley Goldshaft"
+   ],
+   "venue": "Professional Development in Education",
+   "type": "article",
+   "abstract": "This paper contributes to the knowledge on supportive mentoring practices in student teachers’ practicum by exploring the ways that mentoring conversations structured around a specific observational tool built on the theoretical concepts of professional noticing and collaborative reflection might support professional learning in student teachers’ practicum. An observation-grounded mentoring framework (OMF) was designed and examined in an intervention study conducted in Norway. The study used Van Es and Sherins’ framework of learning to notice (2002) in the analysis of the intervention. School-based mentor teachers and student teachers in eight practicum groups participated in the study. Data was collected from interviews, worksheets and reflective texts. The findings show that structuring mentoring conversations around observation descriptions can support student teachers’ learning to notice by helping them identify noteworthy classroom interactions and reason about what is noteworthy with peers and mentors. Moreover, findings suggest that observation-grounded mentoring conversations can nurture deeper understandings of teaching and learning and boost awareness of the purpose of teaching. The paper underscores the importance of supporting noticing development in initial teacher education and recognises the potential contribution observational tools can make.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b3de863f352db78150ff9f09c4ef10f56ce3696f",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/19415257.2024.2441837?needAccess=true"
+  },
+  {
+   "openalex": "https://openalex.org/W4407957328",
+   "doi": "https://doi.org/10.1007/s13394-025-00519-2",
+   "title": "Responsive mathematics teaching and mathematics teacher noticing: a systematic review in early childhood and primary education",
+   "year": 2025,
+   "cited_by": 29,
+   "authors": [
+    "́Àngel Alsina",
+    "Nataly Pincheira",
+    "Berta Barquero",
+    "Isabel Sellas Ayats",
+    "Marta Marimón"
+   ],
+   "venue": "Mathematics Education Research Journal",
+   "type": "review",
+   "abstract": "At a time when more student-centred teaching methodologies are being introduced, it is essential to investigate how educational research in teacher professional development has progressed. In this study, we focus especially on mathematics teaching to promote responsive teaching and noticing since both practices place students in the foreground in the teaching and learning processes. To this end, we carried out a systematic review of research articles published between 2010 and 2023 in the Web of Science and Scopus databases on responsive teaching and noticing in mathematics teacher education programmes of early childhood and primary school levels. Using the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) statement, 40 articles were identified. The general results show that the most productive countries were the United States, Spain and Australia; that the most addressed mathematical contents were those related to the teaching of numbers, operations and their properties; that there are more studies focused on primary school than on preschool; and that most studies used qualitative methodologies. The specific results show that the research topics focus on three aspects: teachers’ decision-making in relation to culturally responsive mathematics teaching; the identification of general characteristics of the noticing competence in mathematics teaching; and the specific development of professional noticing skills.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/521798fc4d955ebc1beceb4325dc5b24e5e87505",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s13394-025-00519-2.pdf"
+  }
+ ]
+}
