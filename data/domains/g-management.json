@@ -84,15 +84,6 @@
     },
     {
       "tool": null,
-      "name": "Professional vision of classroom management measures",
-      "how": "Video-based measures of what PSTs notice and how they reason about management events, used as outcomes in German intervention studies (W3092845031, W3120046631).",
-      "cites": [
-        "W3092845031",
-        "W3120046631"
-      ]
-    },
-    {
-      "tool": null,
       "name": "Eye-tracking indices of classroom monitoring",
       "how": "Mobile eye tracking produced a low-inference indicator of how evenly teachers spread their gaze across students; student teachers showed weaker classroom monitoring than experienced teachers in mathematics lessons, converging with CLASS ratings (W1981869448).",
       "cites": [
@@ -125,7 +116,7 @@
     },
     {
       "tool": "profvision",
-      "how": "Video tests of professional vision of classroom management ask candidates to notice and reason about management events in classroom clips; they have been used as outcomes of classroom management courses for student teachers.",
+      "how": "Video tests of professional vision of classroom management ask candidates to notice and reason about management events in classroom clips. They have been used as outcomes of classroom management courses for student teachers, mostly in German intervention studies (W3092845031, W3120046631).",
       "cites": [
         "W2565522908",
         "W3092845031",

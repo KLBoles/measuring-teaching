@@ -325,10 +325,13 @@ def measured_table(items, by_id, how_label, depth=1):
             m = by_id[x["tool"]]
             name, cls = mchip(m, depth), "r-math" if is_math(m) else "r-gen"
         else:
-            name, cls = f'<span class="extool">{e(x.get("name", ""))}</span><div class="note">not in catalog</div>', "r-other"
+            name, cls = f'<span class="extool">{e(x.get("name", ""))}</span><div class="note">study instrument · no catalog page</div>', "r-other"
         srcs = ", ".join(icite_one(cid) for cid in x.get("cites", []))
         rows.append(f'<tr class="{cls}"><td class="tname">{name}</td><td>{inline_cites(x["how"])}</td><td class="srcs">{srcs}</td></tr>')
-    return (f'<div class="xwrap"><table class="mtable"><thead><tr><th>Tool or approach</th><th>{e(how_label)}</th><th>Sources</th></tr></thead>'
+    note = ('<p class="note">Tools with a chip have a full entry in the <a href="' + "../" * depth + 'catalog.html">tool catalog</a>. '
+            'Rows marked “study instrument” are rubrics, tests or coding schemes developed in particular studies; they have no catalog page, so follow the source links for details.</p>'
+            if any(not (x.get("tool") and x["tool"] in by_id) for x in items) else "")
+    return note + (f'<div class="xwrap"><table class="mtable"><thead><tr><th>Tool or approach</th><th>{e(how_label)}</th><th>Sources</th></tr></thead>'
             f'<tbody>{"".join(rows)}</tbody></table></div>')
 
 

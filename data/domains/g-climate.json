@@ -61,22 +61,6 @@
     },
     {
       "tool": null,
-      "name": "TRUST situational judgment test of teachers' social-emotional competence",
-      "how": "Teachers choose strategies for emotion regulation and relationship management in challenging classroom situations. It was validated with in-service and 107 pre-service teachers, and its two subtests were supported by factor analysis (W3032409938).",
-      "cites": [
-        "W3032409938"
-      ]
-    },
-    {
-      "tool": null,
-      "name": "Student questionnaires on teacher interpersonal behavior (influence and affiliation)",
-      "how": "Students rate the teacher–student relationship on influence and affiliation. With 120 pre-service secondary teachers, discipline strategies, not personality or self-efficacy, predicted students' relationship ratings (W2140315572).",
-      "cites": [
-        "W2140315572"
-      ]
-    },
-    {
-      "tool": null,
       "name": "Teacher and student reports of relationship quality",
       "how": "Teacher and student reports of support and conflict correspond weakly and predict different outcomes, so a single informant gives a partial picture (W2112396146).",
       "cites": [
@@ -85,11 +69,12 @@
     },
     {
       "tool": "qti",
-      "how": "The QTI's Proximity dimension (Helping/Friendly, Understanding versus Dissatisfied, Admonishing) records students' view of the warmth of the teacher–student relationship. Teacher self-ratings can be set against students' ratings.",
+      "how": "Students rate the teacher–student relationship on two dimensions, influence and affiliation; the Proximity side records how warm students find the relationship, and teacher self-ratings can be set against students' ratings. With 120 pre-service secondary teachers, discipline strategies, not personality or self-efficacy, predicted students' relationship ratings (W2140315572).",
       "cites": [
         "W2051863737",
         "W2144766820",
-        "W4323041599"
+        "W4323041599",
+        "W2140315572"
       ]
     },
     {
@@ -109,7 +94,7 @@
     },
     {
       "tool": "sjt",
-      "how": "The TRUST situational judgment test measures teachers' knowledge of relationship management and emotion regulation in socially and emotionally challenging situations with students.",
+      "how": "The TRUST situational judgment test asks teachers to choose strategies for emotion regulation and relationship management in socially and emotionally challenging classroom situations. It was validated with in-service and 107 pre-service teachers, and its two subtests were supported by factor analysis (W3032409938).",
       "cites": [
         "W3032409938"
       ]

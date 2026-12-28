@@ -59,14 +59,6 @@
     },
     {
       "tool": null,
-      "name": "Video-based professional vision test (Seidel and Stürmer)",
-      "how": "PSTs watch classroom video and answer items that separate describing, explaining and predicting classroom events. The test distinguished these three aspects and is proposed for formative assessment of PSTs (W2055795362).",
-      "cites": [
-        "W2055795362"
-      ]
-    },
-    {
-      "tool": null,
       "name": "Simulation-based diagnostic accuracy and justification scores",
       "how": "In case-based or video simulations, PSTs judge a student's understanding and justify the judgment; scores compare judgments with a criterion. Adaptive AI feedback improved justification quality but not judgment accuracy in a field experiment with 332 PSTs (W4406482657), and prompts in a video simulation of mathematical argumentation improved judgment accuracy (W4297998694).",
       "cites": [
@@ -108,9 +100,10 @@
     },
     {
       "tool": "profvision",
-      "how": "Video-based diagnostic tasks ask teachers to infer students' underlying learning profiles from their observed engagement, measuring judgment accuracy and the cues teachers use.",
+      "how": "Video-based diagnostic tasks ask teachers to infer students' underlying learning profiles from their observed engagement, measuring judgment accuracy and the cues teachers use. A related video test, in which PSTs describe, explain and predict classroom events, distinguished those three aspects and is proposed for formative assessment of PSTs (W2055795362).",
       "cites": [
-        "W3024343498"
+        "W3024343498",
+        "W2055795362"
       ]
     },
     {
