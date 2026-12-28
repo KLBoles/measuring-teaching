@@ -81,7 +81,7 @@ def load():
 
 def page(title, body, depth=0, active=""):
     up = "../" * depth
-    nav = [("index.html", "Catalog"), ("crosswalk.html", "Crosswalk"), ("danielson.html", "Building on Danielson"), ("gaps.html", "Gaps"), ("lenses.html", "Two lenses"), ("methods.html", "Methods")]
+    nav = [("index.html", "Catalog"), ("crosswalk.html", "Crosswalk"), ("anchor.html", ANCHOR["page_title"]), ("gaps.html", "Gaps"), ("lenses.html", "Two lenses"), ("methods.html", "Methods")]
     links = "".join(f'<a href="{up}{h}"{" class=on" if h == active else ""}>{t}</a>' for h, t in nav)
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -167,15 +167,16 @@ def build_index(ms):
     (OUT / "index.html").write_text(page(SITE["title"], body, active="index.html"))
 
 
-FFT_BY_MEASURE = {}
+ANCHOR = json.loads((D / "anchor_team.json").read_text())
+ANCHOR_BY_MEASURE = {}
 
 
-def fft_html(m):
-    comps = FFT_BY_MEASURE.get(m["id"], [])
-    if not comps or m["id"] == "fft":
+def anchor_html(m):
+    comps = ANCHOR_BY_MEASURE.get(m["id"], [])
+    if not comps or m["id"] == ANCHOR["anchor_measure"]:
         return ""
-    links = "".join(f'<a class="tag tag-fft" href="../danielson.html#c{c}" title="{e(n)}">{c}</a>' for c, n in comps)
-    return f'<h3>Danielson 2022 components it informs</h3><div class="tags">{links}</div>'
+    links = "".join(f'<a class="tag tag-fft" href="../anchor.html#c{c}" title="{e(n)}">{e(n)}</a>' for c, n in comps)
+    return f'<h3>{e(ANCHOR["name"])} indicators it informs</h3><div class="tags">{links}</div>'
 
 
 def inline_cites(text, papers):
@@ -217,7 +218,7 @@ def build_measure(m, by_id, prev, nxt):
 </div>
 <aside class="lens-box"><h3>Teacher-quality layer</h3><div class="tags">{taglist(m.get('tq_layer', []), 'lenses.html')}</div>
 <h3>PBTE uses</h3><div class="tags">{taglist(m.get('pbte_uses', []), 'lenses.html')}</div>
-{fft_html(m)}<h3>Practice domains</h3><div class="tags">{taglist(m.get('practice_domains', []), 'crosswalk.html')}</div>
+{anchor_html(m)}<h3>Practice domains</h3><div class="tags">{taglist(m.get('practice_domains', []), 'crosswalk.html')}</div>
 {spark(m['_raw'].get('by_year', {}))}
 <p class="note">{c['all']} papers match in OpenAlex; {c['preservice']} also use pre-service terms; {c['preservice_math']} pre-service + mathematics.</p></aside>
 </div>
@@ -276,7 +277,7 @@ def build_crosswalk(ms):
 <div class="xtoggle" role="group" aria-label="Show"><button data-show="all" class="on">Both</button><button data-show="math">Mathematics-specific only</button><button data-show="gen">Content-general only</button></div>
 {table(*blocks[0])}
 {table(*blocks[1])}
-<p class="note">Domains were coded from each instrument's published dimensions and descriptions. A dot means the measure addresses the domain; it does not say how well. STEM-wide protocols (such as RTOP and UTOP) have science and mathematics versions or items, but are not mathematics-specific. For how these line up with Danielson's components, see <a href="danielson.html">Building on Danielson</a>.</p>"""
+<p class="note">Domains were coded from each instrument's published dimensions and descriptions. A dot means the measure addresses the domain; it does not say how well. STEM-wide protocols (such as RTOP and UTOP) have science and mathematics versions or items, but are not mathematics-specific. For how these line up with the TEAM rubric's indicators, see <a href="anchor.html">Building on TEAM</a>.</p>"""
     (OUT / "crosswalk.html").write_text(page("Crosswalk", body, active="crosswalk.html"))
 
 
@@ -286,35 +287,35 @@ def mchip(m, depth=0):
     return f'<a class="mchip {"mc-math" if is_math(m) else "mc-gen"}" href="{href}">{e(m.get("short") or m["name"])}</a>'
 
 
-def build_danielson(ms, by_id, fftmap):
+def build_anchor(ms, by_id, fftmap):
     rows = []
     for dom in fftmap["domains"]:
-        rows.append(f'<tr class="cat-row"><th colspan="4">Domain {e(dom["id"])}: {e(dom["name"])}</th></tr>')
+        rows.append(f'<tr class="cat-row"><th colspan="4">{e(dom["name"])}</th></tr>')
         for c in dom["components"]:
             gen = " ".join(mchip(by_id[i]) for i in c["generic"] if i in by_id) or '<span class="muted">—</span>'
             mat = " ".join(mchip(by_id[i]) for i in c["math"] if i in by_id) or '<span class="muted">—</span>'
-            rows.append(f'<tr id="c{e(c["id"])}"><td class="comp"><b>{e(c["id"])}</b> {e(c["name"])}<div class="gloss">{e(c["gloss"])}</div></td>'
+            rows.append(f'<tr id="c{e(c["id"])}"><td class="comp"><b>{e(c["name"])}</b><div class="gloss">{e(c["gloss"])}</div></td>'
                         f'<td class="gen-col">{gen}</td><td class="math-col">{mat}</td><td class="gap">{e(c["gap"])}</td></tr>')
-    body = f"""<h1>Building on Danielson</h1>
+    body = f"""<h1>{e(fftmap["page_title"])}</h1>
 <p class="lede">{e(fftmap['intro'])}</p>
-<p><a href="measures/fft.html">About the Framework for Teaching as a measure</a> (use with pre-service teachers, rater agreement, MET findings) · <a href="gaps.html">Gap analysis for mathematics</a></p>
-<div class="xwrap"><table class="fftmap"><thead><tr><th>Component (2022)</th><th><span class="sw sw-gen"></span>Content-general tools that address it</th><th><span class="sw sw-math"></span>Mathematics-specific tools that add depth</th><th>What a Danielson observation of a math PST may miss</th></tr></thead>
+<p><a href="measures/{fftmap['anchor_measure']}.html">About {e(fftmap['name'])} as a measure</a> (research on its ratings, use with candidates) · <a href="gaps.html">Gap analysis for mathematics</a> · <a href="measures/fft.html">Danielson's Framework for Teaching</a></p>
+<div class="xwrap"><table class="fftmap"><thead><tr><th>Indicator</th><th><span class="sw sw-gen"></span>Content-general tools that address it</th><th><span class="sw sw-math"></span>Mathematics-specific tools that add depth</th><th>What a {e(fftmap["name"])} observation of a math PST may miss</th></tr></thead>
 <tbody>{''.join(rows)}</tbody></table></div>
 <p class="note">{e(fftmap['source_note'])}</p>"""
-    (OUT / "danielson.html").write_text(page("Building on Danielson", body, active="danielson.html"))
+    (OUT / "anchor.html").write_text(page(fftmap["page_title"], body, active="anchor.html"))
 
 
 def build_gaps(ms, by_id, gaps, fftmap):
     comp = {c["id"]: c["name"] for d in fftmap["domains"] for c in d["components"]}
     cards = []
     for g in gaps["gaps"]:
-        f = ", ".join(f'<a href="danielson.html#c{c}">{c} {e(comp[c])}</a>' for c in g["fft"])
-        cards.append(f"""<section class="gapcard"><h2>{e(g['title'])}</h2><p class="fftref">Danielson components: {f}</p>
+        f = ", ".join(f'<a href="anchor.html#c{c}">{e(comp[c])}</a>' for c in g["anchor"])
+        cards.append(f"""<section class="gapcard"><h2>{e(g['title'])}</h2><p class="fftref">{e(fftmap["name"])} indicators: {f}</p>
 <p>{e(g['why'])}</p><p class="mlist"><b>Measures that fill the gap:</b> {' '.join(mchip(by_id[i]) for i in g['measures'] if i in by_id)}</p>
 <p class="where"><b>Where in the program:</b> {e(g['where'])}</p></section>""")
     mn = gaps["measurement_note"]
     stages = "".join(f'<div class="stage"><h3>{e(s["stage"])}</h3><p>{" ".join(mchip(by_id[i]) for i in s["measures"] if i in by_id)}</p></div>' for s in gaps["stages"])
-    body = f"""<h1>Gap analysis: a Danielson-based program and mathematics</h1>
+    body = f"""<h1>Gap analysis: a {e(fftmap["name"])}-based program and mathematics</h1>
 <p class="lede">{e(gaps['intro'])}</p>
 {''.join(cards)}
 <section class="notes"><h2>{e(mn['title'])}</h2><ul>{''.join(f'<li>{e(x)}</li>' for x in mn['points'])}</ul>
@@ -370,20 +371,20 @@ def main():
     (OUT / "measures").mkdir(parents=True)
     shutil.copytree(ROOT / "assets", OUT / "assets")
     build_index(ms)
-    for dom in json.loads((D / "danielson.json").read_text())["domains"]:
+    for dom in ANCHOR["domains"]:
         for c in dom["components"]:
             for i in c["generic"] + c["math"]:
-                FFT_BY_MEASURE.setdefault(i, []).append((c["id"], c["name"]))
+                ANCHOR_BY_MEASURE.setdefault(i, []).append((c["id"], c["name"]))
     for i, m in enumerate(ms):
         build_measure(m, by_id, ms[i - 1] if i else None, ms[i + 1] if i + 1 < len(ms) else None)
     build_crosswalk(ms)
-    fftmap = json.loads((D / "danielson.json").read_text())
+    fftmap = ANCHOR
     gaps = json.loads((D / "gaps.json").read_text())
     for dom in fftmap["domains"]:
         for c in dom["components"]:
             for i in c["generic"] + c["math"]:
-                assert i in by_id, f"danielson.json: unknown measure {i}"
-    build_danielson(ms, by_id, fftmap)
+                assert i in by_id, f"anchor: unknown measure {i}"
+    build_anchor(ms, by_id, fftmap)
     build_gaps(ms, by_id, gaps, fftmap)
     build_lenses(ms)
     build_methods(ms)

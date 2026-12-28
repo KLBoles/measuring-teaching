@@ -1,0 +1,68 @@
+{
+  "id": "team",
+  "name": "TEAM General Educator Rubric (Tennessee Educator Acceleration Model)",
+  "short": "TEAM",
+  "kind": "measure",
+  "category": "Observation protocol",
+  "subject": "Content-general",
+  "grades": "K–12",
+  "developer": "Tennessee Department of Education (adapted from the TAP rubric of the National Institute for Excellence in Teaching)",
+  "summary": "TEAM is Tennessee's statewide teacher evaluation model. Its General Educator Rubric rates 19 indicators in three domains (Instruction, Planning and Environment) on a 1–5 scale, and a separate Professionalism rubric covers the rest. Observation ratings are the largest part of a Tennessee teacher's evaluation, and teacher preparation programs in the state often use the rubric with candidates so that they enter schools already familiar with it.",
+  "dimensions": [
+    "Instruction (12 indicators): Standards and Objectives; Motivating Students; Presenting Instructional Content; Lesson Structure and Pacing; Activities and Materials; Questioning; Academic Feedback; Grouping Students; Teacher Content Knowledge; Teacher Knowledge of Students; Thinking; Problem-Solving",
+    "Planning (3 indicators): Instructional Plans; Student Work; Assessment",
+    "Environment (4 indicators): Expectations; Managing Student Behavior; Environment; Respectful Culture",
+    "Professionalism (separate rubric, not covered on this site)"
+  ],
+  "format": "Administrators or other trained observers rate each indicator on a 1–5 scale. The rubric describes three levels: Significantly Above Expectations (5), At Expectations (3) and Significantly Below Expectations (1). Instruction and Environment are rated from observed lessons. Planning is rated from lesson plans and student assignments. Many descriptors are checklists of features, such as question types, kinds of thinking and problem-solving types.",
+  "practice_domains": [
+    "Task selection & cognitive demand",
+    "Orchestrating discussion & discourse",
+    "Explanation & representation of content",
+    "Equity & participation",
+    "Classroom environment & management",
+    "Relational & emotional support",
+    "Formative assessment & feedback",
+    "Planning",
+    "Student sense-making & agency"
+  ],
+  "tq_layer": ["Enacted instructional practice", "Classroom interactions & climate"],
+  "pbte_uses": [
+    "Decomposition (naming components of practice)",
+    "Field observation (practicum/student teaching)",
+    "Feedback & coaching",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Used or adapted with PSTs",
+  "preservice_notes": "Tennessee has used completers' TEAM observation ratings to evaluate preparation programs: across about 9,500 completers from 44 providers, programs differed meaningfully, and program rankings by observation ratings were related to rankings by student achievement gains (W2430101341). Within programs, TEAM is used to rate candidates during residency. One case study of 27 Residency II candidates looked at their TEAM scores on providing feedback and adjusting instruction (W2957717179). Studies of the parent TAP rubric in a preparation program examined its reliability and validity with candidates and how their scores changed during placements (W3200816961, W4296864532).",
+  "evidence_notes": "Most evidence comes from Tennessee's statewide data on practising teachers. Observation ratings show race and gender gaps: White and female teachers score higher, and the gaps persist after controlling for other effectiveness measures, which is consistent with possible rater bias (W4200031854). Implementation varies across administrators and observations (W4308951724, W3143810817), and observation loads strain administrators (W3198813017). When observers name a single 'area of refinement' for novices, they most often choose classroom management and presenting content (W4406244212). Ratings rise with experience, and analyses of Tennessee and DC data tested for leniency and other threats (W4318570874).",
+  "considerations": [
+    "Aligning candidate feedback with TEAM prepares candidates for how they will be evaluated in Tennessee schools. It also means they absorb TEAM's picture of good teaching, which is content-general and partly a checklist.",
+    "Several indicators reward features that can be at odds with ambitious mathematics teaching if applied literally. Examples are teacher modeling under Presenting Instructional Content, brisk pacing, and counting question types. A mathematics addendum can show observers what each indicator looks like in a strong mathematics lesson (see Building on TEAM).",
+    "Evidence of race and gender gaps in Tennessee observation ratings (W4200031854) is a reason to calibrate supervisors and to look at rating patterns across candidates.",
+    "Novices are most often flagged on classroom management and presenting content (W4406244212). For mathematics candidates, pair TEAM with tools that make the mathematical side of those indicators visible.",
+    "The rubric's 1–5 scale has descriptors only at 5, 3 and 1, so 2 and 4 rest on rater judgment. Calibrate on shared video before the semester."
+  ],
+  "key_papers": [
+    {"openalex": "https://openalex.org/W2430101341", "why": "Uses Tennessee completers' observation ratings to evaluate teacher preparation programs"},
+    {"openalex": "https://openalex.org/W4200031854", "why": "Race and gender gaps in Tennessee observation ratings that are consistent with potential bias"},
+    {"openalex": "https://openalex.org/W4406244212", "why": "What administrators flag for novice teachers: classroom management and presenting content"},
+    {"openalex": "https://openalex.org/W4318570874", "why": "Returns to experience in observation ratings; tests for leniency and other threats"},
+    {"openalex": "https://openalex.org/W4308951724", "why": "Variation in how observation processes are implemented across teachers and schools"},
+    {"openalex": "https://openalex.org/W3143810817", "why": "Administrator discretion in observations, linked to student outcomes"},
+    {"openalex": "https://openalex.org/W1592236958", "why": "Lessons from the TAP system, the source of the TEAM rubric"},
+    {"openalex": "https://openalex.org/W2946860813", "why": "Tennessee teachers' critiques of high-stakes observation"}
+  ],
+  "pst_papers": [
+    {"openalex": "https://openalex.org/W2430101341", "why": "Program completers' TEAM ratings used to compare preparation programs"},
+    {"openalex": "https://openalex.org/W2957717179", "why": "Residency II candidates' TEAM scores on feedback and adjusting instruction"},
+    {"openalex": "https://openalex.org/W3200816961", "why": "Reliability and validity of the TAP rubric with teacher candidates"},
+    {"openalex": "https://openalex.org/W4296864532", "why": "Candidates' beliefs and TAP ratings across a placement"}
+  ],
+  "related": ["fft", "class", "met", "cpast"],
+  "verify": [
+    "That the TEAM General Educator Rubric was adapted from NIET's TAP rubric, and how both relate to Danielson's Framework for Teaching.",
+    "The current version of the rubric and the Professionalism rubric, from the Tennessee Department of Education.",
+    "Whether Ronfeldt & Campbell's observational ratings were all TEAM ratings, or included districts using alternative approved models."
+  ]
+}

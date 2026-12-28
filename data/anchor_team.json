@@ -1,0 +1,348 @@
+{
+  "name": "TEAM",
+  "page_title": "Building on TEAM",
+  "anchor_measure": "team",
+  "source_note": "Indicator names are from the TEAM General Educator Rubric (Tennessee Department of Education): the Instruction, Planning and Environment domains. The Professionalism rubric is not included. The one-line descriptions and all notes are this site's own summaries and analysis; refer to the official rubric for its descriptors.",
+  "intro": "Tennessee's TEAM General Educator Rubric is content-general. The same 19 indicators are used to observe a kindergarten reading lesson and a calculus lesson, and judgments about the mathematics are left to the observer. For each indicator, this page lists the catalog measures that cover similar ground, with content-general tools kept separate from mathematics-specific tools that add depth TEAM does not provide. The last column says what a TEAM observation of a mathematics pre-service teacher may miss, and where a literal reading of the indicator could work against strong mathematics teaching.",
+  "domains": [
+    {
+      "id": "I",
+      "name": "Instruction",
+      "components": [
+        {
+          "id": "I1",
+          "name": "Standards and Objectives",
+          "gloss": "Objectives are communicated, standards-aligned, connected to prior learning, with high expectations and evidence of mastery.",
+          "generic": [
+            "icalt",
+            "tripod",
+            "cpast"
+          ],
+          "math": [
+            "taskanalysis",
+            "fivepractices",
+            "tru",
+            "lessonplan"
+          ],
+          "gap": "TEAM checks that objectives are stated, standards-aligned and mostly mastered. It does not judge whether the mathematical goal targets conceptual understanding and reasoning or only a procedure, or whether 'mastery' evidence shows understanding. The Task Analysis Guide and the 5 Practices' goal-setting step make that judgment explicit."
+        },
+        {
+          "id": "I2",
+          "name": "Motivating Students",
+          "gloss": "Content is made meaningful and relevant; inquiry and curiosity are valued; effort is reinforced.",
+          "generic": [
+            "tripod",
+            "stemop",
+            "basicdims",
+            "class"
+          ],
+          "math": [
+            "crmt",
+            "tru",
+            "practical"
+          ],
+          "gap": "In mathematics, 'relevance' can shrink to a real-world wrapper on a routine exercise. The CRMT tool asks whether students' cultural and community knowledge shapes the mathematics, and TRU's agency, ownership and identity dimension asks whether students are positioned as mathematical thinkers, which goes deeper than reinforcing effort."
+        },
+        {
+          "id": "I3",
+          "name": "Presenting Instructional Content",
+          "gloss": "Clear presentation with visuals, examples, modeling, concise communication and logical sequencing.",
+          "generic": [
+            "icalt",
+            "hlp",
+            "class",
+            "utop"
+          ],
+          "math": [
+            "mqi",
+            "mscan",
+            "tedsinstruct",
+            "mkt"
+          ],
+          "gap": "TEAM rewards clear, well-sequenced teacher presentation and modeling. MQI tells a clear explanation apart from a mathematically rich and precise one, attending to connections among representations, generalization and errors. Read literally, this indicator can favour teacher modeling over students working on a task first. A mathematics addendum can show that a well-launched task followed by student explanation also meets the indicator's intent. In Tennessee data, presenting content was one of the two skills administrators most often named as a novice's area for improvement (Bartanen, Bell and James, 2025)."
+        },
+        {
+          "id": "I4",
+          "name": "Lesson Structure and Pacing",
+          "gloss": "Prompt start, coherent beginning–middle–end, appropriate pacing, efficient routines and transitions.",
+          "generic": [
+            "class",
+            "icalt",
+            "basicdims"
+          ],
+          "math": [
+            "fivepractices",
+            "mscan"
+          ],
+          "gap": "Brisk pacing is rewarded. A lesson built on a high-demand task often has long stretches of student work and a deliberately sequenced discussion that can look slow. The 5 Practices (launch, explore, then a discussion sequenced from student work) gives observers a mathematics-sensible model of a coherent beginning, middle and end."
+        },
+        {
+          "id": "I5",
+          "name": "Activities and Materials",
+          "gloss": "Activities are challenging, varied, relevant, interactive, use resources beyond the text, and are appropriately complex.",
+          "generic": [
+            "rtop",
+            "stemop",
+            "basicdims",
+            "class"
+          ],
+          "math": [
+            "taskanalysis",
+            "iqa",
+            "tru",
+            "mcop2",
+            "mscan"
+          ],
+          "gap": "TEAM's descriptor works largely as a feature checklist: games, technology, manipulatives, choice. A task can tick many of these boxes and still be low-demand, or start high-demand and be reduced in enactment. The Task Analysis Guide and IQA's task-potential and implementation rubrics judge the mathematical demand and whether it holds up."
+        },
+        {
+          "id": "I6",
+          "name": "Questioning",
+          "gloss": "Varied, purposeful, sequenced questions across cognitive levels; wait time; active responses; balanced calling-on; student-generated questions.",
+          "generic": [
+            "class",
+            "rtop",
+            "hlp",
+            "corepractices"
+          ],
+          "math": [
+            "iqa",
+            "mcop2",
+            "mqi",
+            "fivepractices",
+            "talkmoves",
+            "equip",
+            "spt",
+            "rehearsal",
+            "practical"
+          ],
+          "gap": "This is the biggest gap and the best-measured one. TEAM counts question types and frequency. A lesson can score well on both while staying in a question–answer–evaluate pattern. Mathematics discourse measures ask whether questions press for justification, build on what students said (uptake), and connect strategies toward a mathematical idea. TEAM also asks for a balance of students called on, and EQUIP turns that into data on whose ideas are heard."
+        },
+        {
+          "id": "I7",
+          "name": "Academic Feedback",
+          "gloss": "Frequent, focused feedback; circulating to prompt thinking; using student responses to adjust; peer feedback.",
+          "generic": [
+            "class",
+            "icalt",
+            "hlp",
+            "cpast"
+          ],
+          "math": [
+            "noticing",
+            "pid",
+            "cva",
+            "spt",
+            "tru",
+            "talkmoves"
+          ],
+          "gap": "TEAM rates feedback behavior: circulating, frequency, adjusting. Mathematics-specific measures assess the reasoning underneath. Did the candidate notice the mathematically important detail in a student's work, interpret it accurately and respond in a way that advances that student's thinking? Noticing and PID measures assess this before candidates have their own class."
+        },
+        {
+          "id": "I8",
+          "name": "Grouping Students",
+          "gloss": "Grouping arrangements fit the lesson goals; students know roles; individual and group accountability.",
+          "generic": [
+            "hlp",
+            "stemop",
+            "class"
+          ],
+          "math": [
+            "equip",
+            "tru",
+            "mcop2",
+            "practical"
+          ],
+          "gap": "TEAM looks at arrangement, roles and accountability. Mathematics tools ask whether group work involves genuine mathematical collaboration and whether every student has access to the mathematics and status within the group. EQUIP, TRU's equitable-access dimension and practical measures of small-group discussion address this."
+        },
+        {
+          "id": "I9",
+          "name": "Teacher Content Knowledge",
+          "gloss": "Accurate and deep content knowledge; subject-specific strategies; key concepts used to connect ideas.",
+          "generic": [
+            "cpast"
+          ],
+          "math": [
+            "mkt",
+            "ckt",
+            "cva",
+            "mqi"
+          ],
+          "gap": "This is TEAM's one explicitly subject-specific indicator, but the rubric does not say what it looks like in mathematics. A generalist observer may not catch imprecise language or a weak connection between ideas. MKT/LMT and CKT items measure the knowledge directly, and MQI's errors-and-imprecision and richness codes show it in action."
+        },
+        {
+          "id": "I10",
+          "name": "Teacher Knowledge of Students",
+          "gloss": "Anticipates learning difficulties; incorporates interests and cultural heritage; differentiates.",
+          "generic": [
+            "gai",
+            "hlp",
+            "icalt",
+            "cpast"
+          ],
+          "math": [
+            "noticing",
+            "fivepractices",
+            "spt",
+            "mkt",
+            "crmt"
+          ],
+          "gap": "In mathematics, 'anticipated learning difficulties' means anticipating specific student strategies and conceptions for a task. That is the first of the 5 Practices and the knowledge of content and students that MKT items target. The CRMT tool asks whether lessons draw on students' cultural and community knowledge as mathematical resources."
+        },
+        {
+          "id": "I11",
+          "name": "Thinking",
+          "gloss": "Teaches analytical, practical, creative and research-based thinking; multiple ideas and perspectives; metacognition.",
+          "generic": [
+            "basicdims",
+            "class",
+            "rtop",
+            "stemop"
+          ],
+          "math": [
+            "tru",
+            "mscan",
+            "mqi",
+            "iqa",
+            "fivepractices"
+          ],
+          "gap": "TEAM's types of thinking are generic. In mathematics, 'multiple perspectives' means students producing different solution strategies that are then compared and connected, and 'analytical thinking' means explaining and justifying. The 5 Practices, M-Scan's cognitive depth and MQI's student reasoning codes capture these."
+        },
+        {
+          "id": "I12",
+          "name": "Problem-Solving",
+          "gloss": "Activities teach problem-solving types such as abstraction, justifying solutions, predicting and generating ideas.",
+          "generic": [
+            "stemop",
+            "rtop"
+          ],
+          "math": [
+            "taskanalysis",
+            "mscan",
+            "nctm",
+            "tru",
+            "mqi"
+          ],
+          "gap": "TEAM counts how many problem-solving types appear. Mathematics measures ask who does the reasoning. A teacher can 'teach' justification by demonstrating it while students copy. M-Scan's problem-solving and justification dimensions, and the Task Analysis Guide's 'doing mathematics' level, judge whether students do the mathematical work themselves."
+        }
+      ]
+    },
+    {
+      "id": "P",
+      "name": "Planning",
+      "components": [
+        {
+          "id": "P1",
+          "name": "Instructional Plans",
+          "gloss": "Measurable, standards-aligned goals; activities sequenced basic to complex; builds on prior knowledge; accommodates individual needs.",
+          "generic": [
+            "cpast",
+            "rtop"
+          ],
+          "math": [
+            "lessonplan",
+            "fivepractices",
+            "taskanalysis",
+            "crmt",
+            "artzt"
+          ],
+          "gap": "TEAM asks for activities sequenced from basic to complex. Strong mathematics plans also anticipate how students will approach the task and plan how to sequence and connect their strategies. That is the 5 Practices' planning work, and few generic plan rubrics capture it."
+        },
+        {
+          "id": "P2",
+          "name": "Student Work",
+          "gloss": "Assignments ask students to interpret, analyze and draw conclusions, supported through writing, connected to their lives.",
+          "generic": [
+            "cpast"
+          ],
+          "math": [
+            "taskanalysis",
+            "iqa",
+            "lessonplan"
+          ],
+          "gap": "TEAM emphasizes extended writing. In mathematics, the equivalent is written explanation and justification of reasoning. The Task Analysis Guide and IQA's assignment rubrics judge the demand of mathematics assignments directly."
+        },
+        {
+          "id": "P3",
+          "name": "Assessment",
+          "gloss": "Aligned assessment plans with clear criteria, multiple formats, and plans to use results.",
+          "generic": [
+            "cpast"
+          ],
+          "math": [
+            "lessonplan",
+            "noticing"
+          ],
+          "gap": "TEAM looks at assessment formats and criteria. Using results in mathematics depends on interpreting what student work shows about understanding, not just correctness. Noticing measures, built around analysing children's strategies, assess that skill."
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "name": "Environment",
+      "components": [
+        {
+          "id": "E1",
+          "name": "Expectations",
+          "gloss": "High expectations for every student; mistakes treated as learning; all students can succeed; student initiative.",
+          "generic": [
+            "class",
+            "basicdims",
+            "tripod"
+          ],
+          "math": [
+            "tru",
+            "equip",
+            "mqi",
+            "practical"
+          ],
+          "gap": "In mathematics, high expectations show up in who is asked to explain and whose ideas are taken up, and in whether errors become material for discussion. TRU's agency and identity dimension, EQUIP participation data and MQI's student-participation codes make this visible."
+        },
+        {
+          "id": "E2",
+          "name": "Managing Student Behavior",
+          "gloss": "Clear rules, students on task, disruptions handled efficiently.",
+          "generic": [
+            "class",
+            "icalt",
+            "basicdims",
+            "mixedreality",
+            "cpast"
+          ],
+          "math": [],
+          "gap": "Content-general tools are the right instruments here; mathematics-specific protocols do not address behavior. Mixed-reality simulations offer low-stakes practice. Bartanen, Bell and James (2025) found that administrators often flag classroom management for novices, and that struggling with it predicts early attrition."
+        },
+        {
+          "id": "E3",
+          "name": "Environment",
+          "gloss": "Welcoming, organized room; accessible resources; student work displayed; arranged for individual and group learning.",
+          "generic": [
+            "gai"
+          ],
+          "math": [
+            "mscan"
+          ],
+          "gap": "Few measures address the physical space. For mathematics, the relevant question is whether tools and representations are available and actually used by students (M-Scan's dimension on students' use of mathematical tools)."
+        },
+        {
+          "id": "E4",
+          "name": "Respectful Culture",
+          "gloss": "Caring, respectful teacher–student and student–student relationships; receptiveness to students' interests and opinions.",
+          "generic": [
+            "class",
+            "icalt",
+            "basicdims",
+            "tripod",
+            "gai"
+          ],
+          "math": [
+            "equip",
+            "tru",
+            "crmt"
+          ],
+          "gap": "Generic tools capture warmth and respect well. Mathematics-specific tools ask who gets to do mathematics publicly, and whether students are positioned as mathematically capable. A classroom can be warm while a few students do most of the reasoning."
+        }
+      ]
+    }
+  ]
+}

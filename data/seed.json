@@ -182,6 +182,11 @@
    "name": "Measures of Effective Teaching (MET) Project",
    "q": "\"Measures of Effective Teaching\"",
    "kind": "evidence"
+  },
+  {
+   "id": "team",
+   "name": "TEAM General Educator Rubric (Tennessee)",
+   "q": "\"Tennessee Educator Acceleration Model\" OR (TEAM AND Tennessee AND (\"teacher evaluation\" OR observation OR rubric)) OR (Tennessee AND \"teacher evaluation\" AND (observation OR \"observation scores\")) OR (\"TAP\" AND \"Teacher Advancement Program\" AND (rubric OR observation OR evaluation))"
   }
  ],
  "excluded": [
