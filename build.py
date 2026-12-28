@@ -84,6 +84,11 @@ def load_pool():
 
 
 POOL = load_pool()
+# Broken DOI landing pages: send readers to a working link instead (data/link_overrides.json)
+for _wid, _url in json.loads((D / "link_overrides.json").read_text()).items():
+    if _wid.startswith("W"):
+        assert "https://openalex.org/" + _wid in POOL, f"link_overrides: unknown id {_wid}"
+        POOL["https://openalex.org/" + _wid]["doi"] = _url
 
 
 def check_ids(obj, where):
