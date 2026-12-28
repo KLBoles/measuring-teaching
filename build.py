@@ -139,6 +139,21 @@ NAV = [("index.html", "Home"), ("program.html", "Program design"), ("general.htm
        ("evidence.html", "Evidence"), ("catalog.html", "Tool catalog"), ("anchor.html", "TEAM alignment"), ("methods.html", "Methods")]
 
 
+LEGEND_ITEMS = {
+    "math-dom": ('<span class="lg-dom lg-dom-math">Domain</span>', "Mathematics-specific domain"),
+    "gen-dom": ('<span class="lg-dom lg-dom-gen">Domain</span>', "General (content-general) domain"),
+    "math-tool": ('<span class="lg-chip lg-chip-math">Tool</span>', "Mathematics-specific tool"),
+    "gen-tool": ('<span class="lg-chip lg-chip-gen">Tool</span>', "Content-general or STEM-wide tool"),
+    "align": ('<span class="lg-al">Shaded column</span>', "Evaluation rubric (TEAM, FFT): mapped afterward for alignment, not used to derive the domains"),
+    "dot": ('<span class="lg-dot">●</span>', "The tool gives evidence on the domain"),
+}
+
+
+def legend(*keys):
+    return '<div class="legend"><span class="lg-title">Key</span>' + "".join(
+        f'<span class="lg-item">{LEGEND_ITEMS[k][0]}{e(LEGEND_ITEMS[k][1])}</span>' for k in keys) + "</div>"
+
+
 def page(title, body, depth=0, active=""):
     up = "../" * depth
     links = "".join(f'<a href="{up}{h}"{" class=on" if h == active else ""}>{t}</a>' for h, t in NAV)
@@ -305,13 +320,13 @@ def build_track(t, by_id, writeups):
         rows.append(f'<tr class="{"r-math" if is_math(m) else "r-gen"}"><th class="mname">{mchip(m)}</th>{cells}</tr>')
     cards = "".join(
         f'<a class="dcard dcard-{t["id"]}" href="domains/{d["id"]}.html"><h3>{e(d["name"])}</h3><p>{e(d["def"])}</p>'
-        f'<p class="fw">{e(" · ".join(k for k in d["frameworks"] if k != "TEAM"))}</p></a>' for d in t["domains"])
+        f'<p class="fw">{e(" · ".join(k for k in d["frameworks"] if k not in ("TEAM", "FFT")))}</p></a>' for d in t["domains"])
     other = [x for x in DOMS["tracks"] if x["id"] != t["id"]][0]
     body = f"""<h1><span class="sw sw-{t['id']}"></span>{e(t['name'])}</h1>
 <p class="lede">{e(t['intro'])}</p>
 <p class="note">See also: <a href="{TRACK_PAGE[other['id']]}">{e(other['name'])}</a> · <a href="methods.html#domains">How these domains were chosen</a></p>
 <div class="dgrid">{cards}</div>
-<h2>Tools × domains</h2>
+<h2>Tools × domains</h2>{legend("math-tool", "gen-tool", "dot")}
 <p class="note">Rows are tools in the catalog; a dot means the tool gives evidence on the domain. Mathematics-specific tools are orange; content-general and STEM-wide tools are grey.</p>
 <div class="xwrap"><table class="xwalk x-{t['id']}"><thead><tr><th></th>{head}</tr></thead><tbody>{''.join(rows)}</tbody></table></div>"""
     (OUT / TRACK_PAGE[t["id"]]).write_text(page(t["name"], body, active=TRACK_PAGE[t["id"]]))
@@ -482,9 +497,9 @@ def build_anchor(by_id):
 <p class="lede">{e(a['intro'])}</p>
 <p><a href="measures/team.html">About TEAM as a measure</a> (research on Tennessee observation ratings, use with candidates) · <a href="measures/fft.html">Danielson's Framework for Teaching</a></p>
 <h2>Coverage of the practice domains</h2><p>{e(a['coverage_intro'])}</p>
-<div class="xwrap"><table class="covtable"><thead><tr><th>Practice domain</th><th>TEAM coverage and indicators</th><th>What TEAM captures and misses</th></tr></thead><tbody>{''.join(cov_rows)}</tbody></table></div>
+{legend("gen-dom", "math-dom")}<div class="xwrap"><table class="covtable"><thead><tr><th>Practice domain</th><th>TEAM coverage and indicators</th><th>What TEAM captures and misses</th></tr></thead><tbody>{''.join(cov_rows)}</tbody></table></div>
 <h2>Indicator by indicator</h2>
-<div class="xwrap"><table class="fftmap"><thead><tr><th>Indicator</th><th><span class="sw sw-gen"></span>Content-general tools that address it</th><th><span class="sw sw-math"></span>Mathematics-specific tools that add depth</th><th>What a TEAM observation of a math PST may miss</th></tr></thead>
+{legend("gen-tool", "math-tool")}<div class="xwrap"><table class="fftmap"><thead><tr><th>Indicator</th><th><span class="sw sw-gen"></span>Content-general tools that address it</th><th><span class="sw sw-math"></span>Mathematics-specific tools that add depth</th><th>What a TEAM observation of a math PST may miss</th></tr></thead>
 <tbody>{''.join(rows)}</tbody></table></div>
 <p class="note">{e(a['source_note'])} Coverage levels are this site's judgment.</p>"""
     (OUT / "anchor.html").write_text(page("TEAM alignment", body, active="anchor.html"))
@@ -577,8 +592,8 @@ def build_crosswalk(by_id):
             items.append(f'<li>{e(c)}: {" ".join(dchip(h) for h in hits) if hits else "<span class=\"unmapped\">not mapped to a domain</span>"}</li>')
         blocks.append(f'<div class="xw-fw al"><h3>{e(DOMS["frameworks"][k])} <span class="altag">alignment</span></h3><ul>{"".join(items)}</ul></div>')
     return (f"<h3>Crosswalk: which framework categories feed each domain</h3>"
-            f'<p class="note">The six research frameworks on the left were used to derive the domains. The shaded columns show two evaluation rubrics, Tennessee\'s TEAM and Danielson\'s Framework for Teaching (2022), mapped onto the domains afterward. The domains line up with them, and could largely be reached from them together with the research frameworks, but neither rubric was used as the backbone. FFT is shown by component name only.</p>{table1}'
-            f'<h3>Every framework category, and the domains it feeds</h3><p class="note">Categories marked "not mapped" are not represented in any domain.</p><div class="xw-grid">{"".join(blocks)}</div>')
+            f'<p class="note">The six research frameworks on the left were used to derive the domains. The shaded columns show two evaluation rubrics, Tennessee\'s TEAM and Danielson\'s Framework for Teaching (2022), mapped onto the domains afterward. The domains line up with them, and could largely be reached from them together with the research frameworks, but neither rubric was used as the backbone. FFT is shown by component name only.</p>{legend('gen-dom', 'math-dom', 'align')}{table1}'
+            f'<h3>Every framework category, and the domains it feeds</h3><p class="note">Categories marked "not mapped" are not represented in any domain.</p>{legend('gen-dom', 'math-dom', 'align')}<div class="xw-grid">{"".join(blocks)}</div>')
 
 
 def build_methods(ms):
