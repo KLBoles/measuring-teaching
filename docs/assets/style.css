@@ -202,3 +202,13 @@ nav.toc{background:#fff;border:1px solid #e3e3df;border-radius:6px;padding:.6rem
 nav.toc h3{font-size:.8rem;text-transform:uppercase;letter-spacing:.05em;color:#555;margin:.3rem 0}
 nav.toc ol{margin:.2rem 0 .4rem;columns:2;font-size:.93rem}
 .dcard-prog{border-top-color:#0f766e!important;background:#f1faf8}
+table.fwalk{width:100%;table-layout:fixed;border-collapse:collapse;font-size:.82rem;background:#fff}
+table.fwalk th,table.fwalk td{border-bottom:1px solid #e6e6e2;padding:.45rem .5rem;vertical-align:top;text-align:left}
+table.fwalk thead th{font-size:.72rem;letter-spacing:.04em;color:#555;background:#f3f3f0}
+table.fwalk tr.grp th{background:#fafaf7;font-size:.75rem;text-transform:uppercase;letter-spacing:.05em;color:#555}
+.xw-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:1rem}
+.xw-fw{background:#fff;border:1px solid #e3e3df;border-radius:6px;padding:.4rem 1rem}
+.xw-fw h3{font-size:.95rem}.xw-fw ul{padding-left:1.1rem;font-size:.88rem}.xw-fw li{margin:.3rem 0}
+.unmapped{color:#a16207;font-style:italic}
+table.fwalk th:first-child{width:22%}
+table.fwalk tbody th .dchip{white-space:normal}

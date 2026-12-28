@@ -309,7 +309,7 @@ def build_track(t, by_id, writeups):
     other = [x for x in DOMS["tracks"] if x["id"] != t["id"]][0]
     body = f"""<h1><span class="sw sw-{t['id']}"></span>{e(t['name'])}</h1>
 <p class="lede">{e(t['intro'])}</p>
-<p class="note">See also: <a href="{TRACK_PAGE[other['id']]}">{e(other['name'])}</a></p>
+<p class="note">See also: <a href="{TRACK_PAGE[other['id']]}">{e(other['name'])}</a> · <a href="methods.html#domains">How these domains were chosen</a></p>
 <div class="dgrid">{cards}</div>
 <h2>Tools × domains</h2>
 <p class="note">Rows are tools in the catalog; a dot means the tool gives evidence on the domain. Mathematics-specific tools are orange; content-general and STEM-wide tools are grey.</p>
@@ -545,7 +545,32 @@ def build_program(by_id):
     (OUT / "program.html").write_text(page(P["title"], body, active="program.html"))
 
 
+def build_crosswalk(by_id):
+    """Domain-by-framework table, plus every framework category and the domains it feeds (unmapped ones flagged)."""
+    order = [("BASIC", "basicdims"), ("CLASS", "class"), ("HLP", "hlp"), ("NCTM", "nctm"), ("TRU", "tru"), ("MQI", "mqi")]
+    norm = lambda x: re.sub(r"\s*\(.*\)$", "", x).strip().lower()
+    rows = []
+    for t in DOMS["tracks"]:
+        rows.append(f'<tr class="grp"><th colspan="{len(order) + 1}">{e(t["name"])}</th></tr>')
+        for d in t["domains"]:
+            cells = "".join("<td>" + "<br>".join(e(c) for c in d["frameworks"].get(k, [])) + "</td>" for k, _ in order)
+            rows.append(f'<tr><th>{dchip(d["id"])}</th>{cells}</tr>')
+    head = "".join(f"<th>{e(k)}</th>" for k, _ in order)
+    table1 = f'<div class="xwrap"><table class="fwalk"><thead><tr><th>Domain</th>{head}</tr></thead><tbody>{"".join(rows)}</tbody></table></div>'
+    blocks = []
+    for k, mid in order:
+        cats = by_id[mid].get("dimensions") or [] if mid in by_id else []
+        items = []
+        for c in cats:
+            hits = [d["id"] for t in DOMS["tracks"] for d in t["domains"] if any(norm(x) == norm(c) for x in d["frameworks"].get(k, []))]
+            items.append(f'<li>{e(c)}: {" ".join(dchip(h) for h in hits) if hits else "<span class=\"unmapped\">not mapped to a domain</span>"}</li>')
+        blocks.append(f'<div class="xw-fw"><h3>{e(DOMS["frameworks"][k] if isinstance(DOMS["frameworks"][k], str) else DOMS["frameworks"][k].get("name", k))}</h3><ul>{"".join(items)}</ul></div>')
+    return (f"<h3>Crosswalk: which framework categories feed each domain</h3>{table1}"
+            f'<h3>Every framework category, and the domains it feeds</h3><p class="note">Categories marked "not mapped" are not represented in any domain.</p><div class="xw-grid">{"".join(blocks)}</div>')
+
+
 def build_methods(ms):
+    crosswalk = build_crosswalk({m['id']: m for m in ms})
     rows = "".join(f'<tr><td>{mchip(m)}</td><td><code>{e(m["_query"])}</code></td>'
                    f'<td class="n">{m["_raw"]["counts"]["all"]}</td><td class="n">{m["_raw"]["counts"]["preservice"]}</td><td class="n">{m["_raw"]["counts"]["preservice_math"]}</td></tr>' for m in ms)
     drows = []
@@ -555,8 +580,16 @@ def build_methods(ms):
         drows.append(f'<tr><td>{dchip(d["id"])}</td><td><code>{e(r["query"])}</code></td><td class="n">{c["pst"]}</td><td class="n">{c["pst_measure"]}</td><td class="n">{c["outcomes"]}</td></tr>')
     excl = "".join(f"<li>{e(x['name'])}</li>" for x in SEED.get("excluded", []))
     body = f"""<h1>Methods</h1>
-<h2>Practice domains</h2>
-<p>The domains were chosen because they recur across research-based frameworks of teaching. The general domains draw on the three basic dimensions of teaching quality, CLASS and TeachingWorks' high-leverage practices (the 2026 list). The mathematics domains also draw on NCTM's Mathematics Teaching Practices, the TRU framework and the MQI. Each domain page lists where it appears. TEAM is shown for alignment, not used to define the domains.</p>
+<h2 id="domains">How the practice domains were chosen</h2>
+<p>The domains are a reasoned synthesis, not the output of a formal method such as a systematic review, an expert panel or a factor analysis. They were proposed while building this site by cross-walking the frameworks that recur most in research on teaching quality and teacher preparation, and grouping categories that overlap. Another careful reader could group them differently, and a program should adapt them to its own commitments.</p>
+<ul>
+<li><b>Three general domains come from the three basic dimensions of teaching quality</b> (classroom management, student support, cognitive activation), which line up closely with the three CLASS domains.</li>
+<li><b>Five general domains group TeachingWorks' high-leverage practices</b> (2026 list): explaining; leading discussion; eliciting, assessment and feedback; planning; and learning about students and families.</li>
+<li><b>The mathematics domains follow NCTM's eight Mathematics Teaching Practices</b>, checked against the TRU dimensions and the MQI. Mathematical knowledge for teaching was added as a domain, and NCTM's three task-related practices were merged into one.</li>
+<li><b>TEAM was mapped onto the domains afterward</b>, for the alignment page. It did not shape them.</li>
+</ul>
+<p>The domains mix two kinds of category. The first three general domains are qualities of a lesson that observers rate; the others are practices a teacher carries out. That is one reason some domains overlap, such as cognitive activation and leading discussion. Some areas are not yet represented as domains: teaching students with disabilities and inclusive practice, supporting multilingual learners' language development, social-emotional learning, collaborating with colleagues, and reflecting on one's own teaching.</p>
+{crosswalk}
 <p>For each domain, OpenAlex titles and abstracts were searched in four ways:</p>
 <ul>
 <li>with pre-service terms (40 most-cited)</li>
