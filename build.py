@@ -42,7 +42,7 @@ PBTE = list(SITE["pbte_uses"])
 PST = ["Designed for PSTs", "Used or adapted with PSTs", "Little PST evidence found"]
 TRACK_PAGE = {"math": "math.html", "gen": "general.html"}
 TRACK_LABEL = {"math": "Mathematics", "gen": "General"}
-EVIDENCE = ["mkt", "met", "clinical"]
+EVIDENCE = ["mkt", "met", "clinical", "coaching"]
 
 DOM_BY_ID = {}
 TOOL_DOMS = {}
@@ -186,8 +186,23 @@ def inline_cites(text):
     return re.sub(r"(?<=[(;,\s])(W\d{5,})(?=[);,\s])", lambda mt: icite_one(mt.group(1)), e(text))
 
 
+def para(t):
+    """A paragraph; lines beginning '- ' become a bullet list."""
+    out, items = [], []
+    for line in [l.strip() for l in t.split("\n") if l.strip()]:
+        if line.startswith("- "):
+            items.append(f"<li>{inline_cites(line[2:])}</li>")
+            continue
+        if items:
+            out.append(f'<ul class="plist">{"".join(items)}</ul>'); items = []
+        out.append(f"<p>{inline_cites(line)}</p>")
+    if items:
+        out.append(f'<ul class="plist">{"".join(items)}</ul>')
+    return "".join(out)
+
+
 def paras(items):
-    return "".join(f"<p>{inline_cites(t)}</p>" for t in items)
+    return "".join(para(t) for t in items)
 
 
 def lst(items):
@@ -290,6 +305,20 @@ def build_track(t, by_id, writeups):
     (OUT / TRACK_PAGE[t["id"]]).write_text(page(t["name"], body, active=TRACK_PAGE[t["id"]]))
 
 
+def measured_table(items, by_id, how_label, depth=1):
+    rows = []
+    for x in items:
+        if x.get("tool") and x["tool"] in by_id:
+            m = by_id[x["tool"]]
+            name, cls = mchip(m, depth), "r-math" if is_math(m) else "r-gen"
+        else:
+            name, cls = f'<span class="extool">{e(x.get("name", ""))}</span><div class="note">not in catalog</div>', "r-other"
+        srcs = ", ".join(icite_one(cid) for cid in x.get("cites", []))
+        rows.append(f'<tr class="{cls}"><td class="tname">{name}</td><td>{inline_cites(x["how"])}</td><td class="srcs">{srcs}</td></tr>')
+    return (f'<div class="xwrap"><table class="mtable"><thead><tr><th>Tool or approach</th><th>{e(how_label)}</th><th>Sources</th></tr></thead>'
+            f'<tbody>{"".join(rows)}</tbody></table></div>')
+
+
 def build_domain(d, w, by_id):
     t = d["track"]
     fw = "".join(f'<dt>{e(k)}</dt><dd>{"; ".join(e(x) for x in v)}</dd>' for k, v in d["frameworks"].items() if k != "TEAM")
@@ -304,17 +333,7 @@ def build_domain(d, w, by_id):
 {f'<p class="cov"><b>TEAM coverage: {e(cov[0])}.</b> {e(cov[1])}</p>' if cov else ''}
 <h3>Literature found (OpenAlex)</h3><p class="note">{c['pst']} papers with pre-service terms; {c['pst_measure']} of these also use measurement terms; {c['outcomes']} with student-outcome terms.</p></aside>"""
     if w:
-        rows = []
-        for x in w.get("measured", []):
-            if x.get("tool") and x["tool"] in by_id:
-                m = by_id[x["tool"]]
-                name, cls = mchip(m, 1), "r-math" if is_math(m) else "r-gen"
-            else:
-                name, cls = f'<span class="extool">{e(x.get("name", ""))}</span><div class="note">not in catalog</div>', "r-other"
-            srcs = ", ".join(icite_one(cid) for cid in x.get("cites", []))
-            rows.append(f'<tr class="{cls}"><td class="tname">{name}</td><td>{inline_cites(x["how"])}</td><td class="srcs">{srcs}</td></tr>')
-        measured = (f'<div class="xwrap"><table class="mtable"><thead><tr><th>Tool</th><th>How it captures this domain</th><th>Sources</th></tr></thead>'
-                    f'<tbody>{"".join(rows)}</tbody></table></div>')
+        measured = measured_table(w.get("measured", []), by_id, "How it captures this domain")
         pst = "".join(f'<h3>{e(s["heading"])}</h3>{paras(s["paragraphs"])}' for s in w.get("pst_research", []))
         main = f"""{paras(w.get('overview', []))}</div>{aside}</div>
 <h2>How it has been measured</h2>{measured}
@@ -343,7 +362,7 @@ def build_evidence(evid, by_id):
         v = evid[i]
         secs = "".join(f'<h2>{e(s["heading"])}</h2>{paras(s["paragraphs"])}' for s in v["sections"])
         body = f"""<p class="crumbs"><a href="../evidence.html">Evidence</a></p><h1>{e(v['title'])}</h1><p class="lede">{e(v['lede'])}</p>
-{secs}<div class="implications"><h2>What this means for pre-service teacher education</h2>{lst(v.get('implications', []))}</div>
+{secs}{('<h2>Measures at a glance</h2>' + measured_table(v['measured'], by_id, 'What it measures and how')) if v.get('measured') else ''}<div class="implications"><h2>What this means for pre-service teacher education</h2>{lst(v.get('implications', []))}</div>
 <h2>Key papers</h2>{refs(v.get('key_papers', []))}{verify_box(v.get('verify', []))}"""
         (OUT / "evidence" / f"{i}.html").write_text(page(v["title"], body, depth=1, active="evidence.html"))
 
@@ -520,6 +539,9 @@ def main():
         for x in w.get("measured", []):
             assert not x.get("tool") or x["tool"] in by_id, f"domains/{did}: unknown tool {x['tool']}"
     evid = load_json_dir("evidence", EVIDENCE)
+    for vid, v in evid.items():
+        for x in v.get("measured", []):
+            assert not x.get("tool") or x["tool"] in by_id, f"evidence/{vid}: unknown tool {x['tool']}"
     if OUT.exists():
         shutil.rmtree(OUT)
     for sub in ("measures", "domains", "evidence"):

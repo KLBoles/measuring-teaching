@@ -178,3 +178,6 @@ table.covtable { border-collapse: collapse; width: 100%; font-size: .88rem; }
 .lvl-strong { background: #2f7d4f; } .lvl-partial { background: #b7791f; } .lvl-weak { background: #b91c1c; }
 .inds { font-size: .8rem; margin-top: 4px; }
 .idoms { margin-top: 6px; } .idoms .dchip { font-size: .72rem; }
+
+ul.plist{margin:-.4em 0 1em 1.2em;padding-left:1em}
+ul.plist li{margin:.25em 0}
