@@ -1,0 +1,118 @@
+{
+  "id": "lessonplays",
+  "name": "Lesson plays (scripted imagined classroom dialogues)",
+  "short": "Lesson plays",
+  "kind": "measure",
+  "category": "Approximation of practice / performance task",
+  "subject": "Mathematics",
+  "grades": "Any; most studies involve elementary and middle school mathematics",
+  "developer": "Rina Zazkis, Nathalie Sinclair and Peter Liljedahl",
+  "summary": "A lesson play is a short piece of a lesson written as a verbatim script of an imagined conversation between a teacher and students. The candidate writes both parts. Zazkis and colleagues proposed it as an alternative to template lesson plans, which they argue do not reflect how good teachers prepare. Writing the dialogue makes candidates decide what students might say and how the teacher would respond. Teacher educators use the scripts as an assignment, as a window on candidates' knowledge, and as a low-stakes approximation of interactive teaching.",
+  "dimensions": [],
+  "format": "Candidates write a dialogue, usually from a prompt such as a task or a student's error on a specific topic. Studies give them time to draft and revise. There is no standard rubric. Researchers have coded scripts with the Knowledge Quartet, categories of teacher talk moves, a creativity framework and the TMSSR framework for teacher moves that support student reasoning. A pilot AI system gave line-by-line feedback on scripts.",
+  "practice_domains": [
+    "Planning",
+    "Orchestrating discussion & discourse",
+    "Eliciting & interpreting student thinking",
+    "Explanation & representation of content"
+  ],
+  "tq_layer": [
+    "Knowledge for teaching",
+    "Situated perception & decision-making"
+  ],
+  "pbte_uses": [
+    "Approximation (scoring rehearsals/simulations)",
+    "Feedback & coaching",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Designed for PSTs",
+  "preservice_notes": "Lesson plays were designed as a teacher-education task (W177223955, W2467992617), and almost all harvested studies involve prospective teachers. Examples include 23 Norwegian candidates scripting whole-class discussions (W2937671807), 32 U.S. PSTs writing 95 scripts to elicit and respond to fraction thinking (W3214278383), 78 Turkish candidates addressing algebra misconceptions (W4387664491), and novice teachers scripting proof by generic example (W4389568869). Recent work treats lesson plays as an approximation of practice for teaching programming (W7238918960) and pairs them with AI feedback grounded in TMSSR for preservice and inservice teachers (W7214019989). One chapter reports lesson play as a routine in preservice literacy coursework (W4248372756), and Zazkis and Sinclair say the task can be adapted to other content areas (W2467992617). However, the evidence is overwhelmingly from mathematics.",
+  "evidence_notes": "The evidence is mostly qualitative and descriptive. Researchers report that scripts give 'thick information' about how candidates transform and connect mathematics for students (W2937671807, W4289813442). Scripts exposed gaps in content knowledge, rule-based explanations and difficulty anticipating realistic student responses (W7117459779). Script length (number of turns) was barely related to how well PSTs elicited and responded to student thinking, and unproductive talk moves persisted even with time to craft the script (W3214278383). The only reliability figures found were for an AI classifier of teacher utterances in scripts, which agreed with experts at kappa .92 for category and .89 for level (W7214019989). No harvested study tests whether lesson-play quality predicts what candidates do with real students.",
+  "access": "Open",
+  "access_note": "The task format is free to use. Zazkis, Sinclair and Liljedahl's book on lesson play is commercially published.",
+  "considerations": [
+    "Lesson plays are a cheap, asynchronous approximation that can come before rehearsal (rehearsal) or a standardized simulation (spt). Candidates rehearse the talk on paper before facing peers, actors or students.",
+    "Candidates write the students' lines themselves, so a script shows their image of student thinking, not how they respond to a real or unexpected student. Pair it with a live approximation to see responsiveness.",
+    "Pick a framework to give feedback with, such as the Knowledge Quartet, talk moves or TMSSR, and share it with candidates. There is no validated scoring rubric.",
+    "Use a sharp prompt, such as a specific student error or an unusual strategy. Studies show candidates' content gaps surface quickly when the prompt targets known misconceptions.",
+    "It can replace or supplement template lesson plans (lessonplan) for discussion-based lessons, especially when paired with anticipating work from the five practices."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W177223955",
+      "why": "Original proposal: lesson plays as an alternative to traditional lesson planning"
+    },
+    {
+      "openalex": "https://openalex.org/W2498493700",
+      "why": "Book: lesson play as a tool for research and professional development (no abstract harvested)"
+    },
+    {
+      "openalex": "https://openalex.org/W2467992617",
+      "why": "Design history of the task and its adaptation to other content areas"
+    },
+    {
+      "openalex": "https://openalex.org/W2507288483",
+      "why": "Lesson play tasks as a creative venture for teachers and teacher educators (no abstract harvested)"
+    },
+    {
+      "openalex": "https://openalex.org/W2132489468",
+      "why": "Positions scenario-writing such as lesson plays as approximations of practice (LessonSketch storyboarding)"
+    },
+    {
+      "openalex": "https://openalex.org/W2937671807",
+      "why": "Knowledge Quartet analysis of 23 candidates' lesson plays for whole-class discussions"
+    },
+    {
+      "openalex": "https://openalex.org/W7214019989",
+      "why": "AI feedback system for lesson plays grounded in TMSSR, with agreement statistics"
+    }
+  ],
+  "pst_papers": [
+    {
+      "openalex": "https://openalex.org/W3214278383",
+      "why": "95 scripts by 32 PSTs coded for eliciting and responding to student thinking"
+    },
+    {
+      "openalex": "https://openalex.org/W2937671807",
+      "why": "Prospective teachers' scripted whole-class discussions analyzed for professional knowledge"
+    },
+    {
+      "openalex": "https://openalex.org/W4289813442",
+      "why": "Prospective teachers' imagined discussions on fraction comparison"
+    },
+    {
+      "openalex": "https://openalex.org/W4387664491",
+      "why": "78 PSTs' creative responses to algebra misconceptions in lesson plays"
+    },
+    {
+      "openalex": "https://openalex.org/W7117459779",
+      "why": "23 prospective teachers' lesson plays on multiplication of fractions"
+    },
+    {
+      "openalex": "https://openalex.org/W4389568869",
+      "why": "Novice teachers learning to teach proving through lesson plays"
+    },
+    {
+      "openalex": "https://openalex.org/W7238918960",
+      "why": "Lesson plays as an approximation of practice for teaching programming in mathematics"
+    },
+    {
+      "openalex": "https://openalex.org/W4248372756",
+      "why": "Lesson play as one of five routines in preservice literacy coursework"
+    }
+  ],
+  "related": [
+    "rehearsal",
+    "spt",
+    "lessonplan",
+    "unpacking",
+    "fivepractices"
+  ],
+  "verify": [
+    "The developers' affiliation (Simon Fraser University) is not in the abstracts and was left out",
+    "Whether Zazkis's standard prompt format begins from a given student error or partial dialogue. The format text says only 'usually from a prompt'.",
+    "Several Zazkis-group chapters have no harvested abstract (W2498493700, W2507288483, W2988414842, W2213982996). Claims about 'shifts of attention' and multiple uses were not made for this reason.",
+    "W3180376286 (Campbell and Baldinger, scripting tasks on student errors) and W3120987950 (lesson-play feedback) have no abstract. W3180376286 is in the rehearsal raw file.",
+    "The harvest of 217 records is mostly noise from other uses of 'play' (for example games, music, physical education). Only about 30 records concern lesson plays."
+  ]
+}

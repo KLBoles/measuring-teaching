@@ -1,0 +1,100 @@
+{
+  "id": "esru",
+  "name": "ESRU coding of assessment conversations (informal formative assessment)",
+  "short": "ESRU",
+  "kind": "measure",
+  "category": "Observation protocol",
+  "subject": "STEM",
+  "grades": "Mostly middle and high school science; also used in mathematics and Grade 12 physical sciences",
+  "developer": "Maria Araceli Ruiz-Primo and Erin Marie Furtak, building on Duschl and Gitomer's idea of the assessment conversation.",
+  "summary": "ESRU is a coding scheme for the informal formative assessment that happens in classroom talk. A complete cycle has four steps: the teacher Elicits student thinking, the Student responds, the teacher Recognizes the response, and the teacher Uses the information to support learning. Coders trace these cycles in transcripts or video of whole-class discussion and count how often cycles are complete or stop after the teacher recognizes an answer. It was developed in middle school science inquiry, but the cycle itself describes how any teacher checks and acts on understanding during a discussion. Unlike formative assessment observation rubrics such as FARROP, which rate a lesson on broad criteria, ESRU works turn by turn.",
+  "dimensions": [
+    "Elicit",
+    "Student response",
+    "Recognize",
+    "Use"
+  ],
+  "format": "Researchers code transcripts or video of whole-class discussions turn by turn for ESRU cycles; the original studies also classified the talk by three domains of scientific inquiry (epistemic frameworks, conceptual structures and social processes) (W2030029871). Later work coded teacher statements and the quality of student ideas and applied sequential analysis to the sequences (W2598014731). A classroom observation tool for the Philippines began from ESRU and was reduced to the Elicit and Use components for live use (W3027702501). Coding from transcripts is labor-intensive.",
+  "practice_domains": [
+    "Formative assessment & feedback",
+    "Eliciting & interpreting student thinking",
+    "Orchestrating discussion & discourse"
+  ],
+  "tq_layer": [
+    "Enacted instructional practice",
+    "Classroom interactions & climate"
+  ],
+  "pbte_uses": [
+    "Decomposition (naming components of practice)",
+    "Feedback & coaching",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Little PST evidence found",
+  "preservice_notes": "No harvested abstract reports ESRU coding of PSTs' own lessons. Close relatives have been used with candidates: four elementary PSTs' mathematics lessons were coded for initiation–response–follow-up sequences in informal formative assessment conversations, and showed mostly closed follow-up questions and affirming feedback rather than exploration of student reasoning (W3046080198); mathematics student teachers' video-stimulated reflections were analysed for informal formative assessment moves such as recognizing and using learners' ideas (W4309446731); and a video-based interview study examined pre-service secondary science teachers' situation-specific skills for informal formative assessment (W3003429602, title only). The four-step cycle is simple enough to use as a decomposition in methods courses and as a lens for coding rehearsals or recorded lessons, but programs doing so would be extending the tool.",
+  "evidence_notes": "In the original studies, the teacher whose discussions had more complete ESRU cycles had students who did better on embedded assessments, a pattern also seen in posttest scores (W2030029871, W2151558538). Those studies involved three or four middle school science teachers, so the evidence is descriptive rather than a validation. In a randomized study of embedded formative assessment with 12 middle school teachers, teachers' use of informal formative assessment varied and was suggested as one reason the treatment had no overall effect (W2136982529). The Philippine adaptation captured basic practices reliably after being reduced to Elicit and Use (W3027702501). Even supported teachers enact formative assessment in a piecemeal way and struggle most with using students' ideas (W2791121077).",
+  "access": "Open",
+  "access_note": "The coding categories are described in published articles; there is no packaged instrument or training.",
+  "considerations": [
+    "The cycle is a clear decomposition for teaching candidates to go beyond eliciting: the step most often missing is Use (W2030029871, W2791121077).",
+    "Full transcript coding is too slow for routine program assessment; a reduced live version focused on Elicit and Use is one model (W3027702501).",
+    "Use it with rehearsals or short recorded discussions, where a few minutes of talk can be coded and discussed with the candidate (W3046080198).",
+    "The original coding was tied to science inquiry content; programs in other subjects will need to define what a strong Recognize and Use look like in their discipline.",
+    "Pair it with a formative assessment rubric such as FARROP for whole-lesson judgments; ESRU shows the moment-to-moment interaction."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W2030029871",
+      "why": "Introduces ESRU cycles and links complete cycles to student performance"
+    },
+    {
+      "openalex": "https://openalex.org/W2151558538",
+      "why": "Assessment conversations as four-step cycles; levels of informal formative assessment and student learning"
+    },
+    {
+      "openalex": "https://openalex.org/W1965290108",
+      "why": "Origin of the assessment conversation as a pedagogical strategy (Duschl and Gitomer, 1997)"
+    },
+    {
+      "openalex": "https://openalex.org/W1973301683",
+      "why": "Informal formative assessment and instructional dialogues (title only)"
+    },
+    {
+      "openalex": "https://openalex.org/W2598014731",
+      "why": "Sequential analysis of coded informal formative assessment talk"
+    },
+    {
+      "openalex": "https://openalex.org/W3027702501",
+      "why": "Observation protocol adapted from ESRU for Philippine classrooms"
+    },
+    {
+      "openalex": "https://openalex.org/W2072653842",
+      "why": "Teachers' assessment conversations around a learning progression"
+    }
+  ],
+  "pst_papers": [
+    {
+      "openalex": "https://openalex.org/W3046080198",
+      "why": "Four elementary PSTs' mathematics lessons coded for informal formative assessment conversation sequences"
+    },
+    {
+      "openalex": "https://openalex.org/W4309446731",
+      "why": "Mathematics student teachers' reflections analysed for informal formative assessment moves"
+    },
+    {
+      "openalex": "https://openalex.org/W3003429602",
+      "why": "Video-based interviews on pre-service secondary science teachers' informal formative assessment skills (title only)"
+    }
+  ],
+  "related": [
+    "farrop",
+    "talkmoves",
+    "tseda",
+    "noticing"
+  ],
+  "verify": [
+    "Whether ESRU has been applied directly to PSTs' lessons or rehearsals in studies outside the harvest.",
+    "Inter-rater agreement for ESRU coding is not reported in the harvested abstracts.",
+    "W1973301683 (Ruiz-Primo 2011) has no abstract in the harvest; check what it adds about the model.",
+    "Subject is set to STEM because all harvested ESRU uses are in science or mathematics; the cycle itself is content-general."
+  ]
+}

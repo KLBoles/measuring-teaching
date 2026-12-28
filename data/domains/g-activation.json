@@ -81,8 +81,7 @@
       ]
     },
     {
-      "tool": null,
-      "name": "ICAP-based coding of lesson plans and student behaviour",
+      "tool": "lessonplan",
       "how": "Teachers' lesson plans and students' enacted behaviors are coded as Passive, Active, Constructive or Interactive (W2810423422).",
       "cites": [
         "W2810423422"

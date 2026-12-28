@@ -1,0 +1,1300 @@
+{
+ "id": "mentorsurvey",
+ "name": "Mentoring-practice surveys (candidates' reports of mentoring)",
+ "query": "\"mentoring practices\" OR \"mentoring scale\" OR \"mentoring survey\" OR \"mentoring questionnaire\" OR \"Cooperating Teacher Mentoring Scale\" OR \"Mentoring for Effective Primary Science Teaching\"",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 2714,
+  "preservice": 428,
+  "preservice_math": 32
+ },
+ "by_year": {
+  "2026": 492,
+  "2025": 287,
+  "2024": 202,
+  "2023": 147,
+  "2019": 140,
+  "2020": 140,
+  "2022": 139,
+  "2021": 119,
+  "2016": 105,
+  "2018": 100,
+  "2015": 96,
+  "2017": 87,
+  "2012": 72,
+  "2014": 68,
+  "2010": 61,
+  "2013": 60,
+  "2011": 59,
+  "2009": 44,
+  "2007": 39,
+  "2008": 37,
+  "2006": 31,
+  "2003": 27,
+  "2004": 24,
+  "2005": 18,
+  "2000": 15,
+  "2002": 15,
+  "2001": 12,
+  "1997": 11,
+  "1999": 10,
+  "1995": 9,
+  "1998": 7,
+  "1992": 6,
+  "1996": 6,
+  "1989": 4,
+  "1994": 4,
+  "1990": 3,
+  "1993": 3,
+  "1984": 2,
+  "1991": 2,
+  "1975": 1,
+  "1982": 1,
+  "1985": 1,
+  "1988": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W2160034424",
+   "doi": "https://doi.org/10.1177/1529100611414806",
+   "title": "How Effective Are Mentoring Programs for Youth? A Systematic Assessment of the Evidence",
+   "year": 2011,
+   "cited_by": 1287,
+   "authors": [
+    "David Lane DuBois",
+    "Nelson Portillo",
+    "Jean E. Rhodes",
+    "Naida Silverthorn",
+    "Jeffrey C. Valentine"
+   ],
+   "venue": "Gothic.net",
+   "type": "article",
+   "abstract": "The current popularity of mentoring programs notwithstanding, questions remain about their typical effectiveness as well as the conditions required for them to achieve optimal positive outcomes for participating youth. In this report, we use the technique of meta-analysis (i.e., aggregating findings across multiple studies) to address these questions. As backdrop for our analysis, we begin with an overview of recent trends in youth mentoring practice, findings from prior research, and a developmental model of mentoring relationships and their potential effects on young people. Language: en",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f1e17a926cc573a1f1d3380155a28b3b9c09be3c",
+   "tldr": "The technique of meta-analysis (i.e., aggregating findings across multiple studies) is used to address questions about mentoring effectiveness as well as the conditions required for them to achieve optimal positive outcomes for participating youth.",
+   "influential": 104,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1998875226",
+   "doi": "https://doi.org/10.1177/0022487101052001003",
+   "title": "Helping Novices Learn to Teach: Lessons from an Exemplary Support Teacher",
+   "year": 2001,
+   "cited_by": 1083,
+   "authors": [
+    "Sharon Feiman‐Nemser"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "There is growing interest in the problem of teacher induction and widespread support for the idea of assigning experienced teachers to work with beginning teachers. Still, we know relatively little about what thoughtful mentor teachers do, how they think about their work, and what novices learn from their interactions with them. This article describes how one exemplary support teacher defines and enacts his role with beginning teachers. On the basis of 10 hours of interview data and 20 hours of observational data, the article illustrates specific principles and strategies that shape Pete Frazer’s mentoring practice and discusses how he learned to do this kind of work. As a close study of thoughtful practice, the article offers a vision of “educative” mentoring and some ideas about the conditions needed to sustain it.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/27f706f6c703cdc90986c0ba5f9c892729526499",
+   "tldr": null,
+   "influential": 76,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2096636430",
+   "doi": "https://doi.org/10.3102/00346543072003481",
+   "title": "Mentored Learning to Teach According to Standards-Based Reform: A Critical Review",
+   "year": 2002,
+   "cited_by": 897,
+   "authors": [
+    "Jian Wang",
+    "Sandra J. Odell"
+   ],
+   "venue": "Review of Educational Research",
+   "type": "article",
+   "abstract": "This article analyzes literature on mentored learning to teach in ways consistent with the standards reform movement. It suggests that although reformers encourage mentoring for standards-based teaching, the assumptions underlying mentoring programs are often focused not on standards but on emotional and technical support. Mentoring practices are consistent with program assumptions rather than with the assumptions underlying standards-based teaching. Mentoring practices promote novices’ retention but may not support their learning to teach. Although mentoring practices alone cannot be expected to reform teaching, case studies can illustrate practices for novices learning to teach in reform-minded ways. We argue that policymakers need to find effective ways to educate mentoring program developers and that mentors and researchers need to explore the content and process of reform-minded mentoring.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f92c2986cfbbe339a518d141271fa59aff025413",
+   "tldr": null,
+   "influential": 59,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2015912463",
+   "doi": "https://doi.org/10.1186/1472-6920-10-32",
+   "title": "Mentoring programs for medical students - a review of the PubMed literature 2000 - 2008",
+   "year": 2010,
+   "cited_by": 580,
+   "authors": [
+    "Esther Frei",
+    "Martina Stamm",
+    "Barbara Buddeberg‐Fischer"
+   ],
+   "venue": "BMC Medical Education",
+   "type": "review",
+   "abstract": "BACKGROUND: Although mentoring is acknowledged as a key to successful and satisfying careers in medicine, formal mentoring programs for medical students are lacking in most countries. Within the framework of planning a mentoring program for medical students at Zurich University, an investigation was carried out into what types of programs exist, what the objectives pursued by such programs are, and what effects are reported. METHODS: A PubMed literature search was conducted for 2000 - 2008 using the following keywords or their combinations: mentoring, mentoring program, medical student, mentor, mentee, protégé, mentorship. Although a total of 438 publications were identified, only 25 papers met the selection criteria for structured programs and student mentoring surveys. RESULTS: The mentoring programs reported in 14 papers aim to provide career counseling, develop professionalism, increase students' interest in research, and support them in their personal growth. There are both one-to-one and group mentorships, established in the first two years of medical school and continuing through graduation. The personal student-faculty relationship is important in that it helps students to feel that they are benefiting from individual advice and encourages them to give more thought to their career choices. Other benefits are an increase in research productivity and improved medical school performance in general. Mentored students also rate their overall well-being as higher. - The 11 surveys address the requirements for being an effective mentor as well as a successful mentee. A mentor should empower and encourage the mentee, be a role model, build a professional network, and assist in the mentee's personal development. A mentee should set agendas, follow through, accept criticism, and be able to assess performance and the benefits derived from the mentoring relationship. CONCLUSION: Mentoring is obviously an important career advancement tool for medical students. In Europe, more mentoring programs should be developed, but would need to be rigorously assessed based on evidence of their value in terms of both their impact on the career paths of juniors and their benefit for the mentors. Medical schools could then be monitored with respect to the provision of mentorships as a quality characteristic.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2249ce4634dbd8d5bc56fa819999ba8490ee9db1",
+   "tldr": "In Europe, more mentoring programs should be developed, but would need to be rigorously assessed based on evidence of their value in terms of both their impact on the career paths of juniors and their benefit for the mentors.",
+   "influential": 5,
+   "oa_pdf": "https://bmcmededuc.biomedcentral.com/counter/pdf/10.1186/1472-6920-10-32"
+  },
+  {
+   "openalex": "https://openalex.org/W1968845160",
+   "doi": "https://doi.org/10.1016/j.jvb.2004.08.002",
+   "title": "Protégés’ and mentors’ reactions to participating in formal mentoring programs: A qualitative investigation",
+   "year": 2004,
+   "cited_by": 562,
+   "authors": [
+    "Lillian Turner de Tormes Eby",
+    "Angie L. Lockwood"
+   ],
+   "venue": "Journal of Vocational Behavior",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a8f35a0865e3efd323ea2fa1289f4a2fca26222c",
+   "tldr": null,
+   "influential": 30,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2910504629",
+   "doi": "https://doi.org/10.1007/s10964-019-00982-8",
+   "title": "The Effects of Youth Mentoring Programs: A Meta-analysis of Outcome Studies",
+   "year": 2019,
+   "cited_by": 536,
+   "authors": [
+    "Elizabeth B. Raposa",
+    "Jean E. Rhodes",
+    "Geert Jan J. M. Stams",
+    "Noel A. Card",
+    "Samantha Burton",
+    "Sarah E. O. Schwartz",
+    "Laura Yoviene Sykes",
+    "Stella S. Kanchewa",
+    "Janis Beth Kupersmidt",
+    "Saida B. Hussain"
+   ],
+   "venue": "Journal of Youth and Adolescence",
+   "type": "review",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4914e46fb82c019833eb2c119fb2ab2582454bca",
+   "tldr": "A comprehensive meta-analysis of all outcome studies of intergenerational, one-on-one youth mentoring programs written in the English language between 1975 and 2017 provides some support for the efficacy of mentoring interventions, while also emphasizing the need to remain realistic about the modest impact of these programs.",
+   "influential": 23,
+   "oa_pdf": "https://pure.uva.nl/ws/files/52287310/Raposa2019_Article_TheEffectsOfYouthMentoringProg.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2155318088",
+   "doi": "https://doi.org/10.1080/19415257.2012.749415",
+   "title": "Mentoring as professional development: ‘growth for both’ mentor and mentee",
+   "year": 2013,
+   "cited_by": 493,
+   "authors": [
+    "Peter Hudson"
+   ],
+   "venue": "Professional Development in Education",
+   "type": "article",
+   "abstract": "Teachers need professional development to keep current with teaching practices, although costs for extensive professional development can be prohibitive across an education system. Mentoring provides one way for embedding cost-effective professional development. This mixed-method study includes surveying mentor teachers (n = 101) on a five-part Likert scale and interviews with experienced mentors (n = 10) to investigate professional development for mentors as a result of the mentoring process. Quantitative data were analysed through a pedagogical knowledge framework and qualitative data were collated into themes. Survey data showed that although mentoring of pedagogical knowledge was variable, mentoring pedagogical knowledge practices occurs with the majority of mentors, which requires mentors to evaluate and articulate teaching practices. Qualitative data showed that mentoring acted as professional development and led towards enhancing communication skills, developing leadership roles (problem-solving and building capacity) and advancing pedagogical knowledge. Providing professional development to teachers on mentoring can help to build capacity in two ways: quality mentoring of preservice teachers through explicit mentoring practices, and reflecting and deconstructing teaching practices for mentors’ own pedagogical advancements.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/cca56f288affeb5b8cc3744439433de395615a11",
+   "tldr": "Survey data and interviews with experienced mentors showed that mentoring acted as professional development and led towards enhancing communication skills, developing leadership roles (problem-solving and building capacity) and advancing pedagogical knowledge.",
+   "influential": 29,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1967309343",
+   "doi": "https://doi.org/10.1080/00220670009598721",
+   "title": "Mentoring Effects on Protégés' Classroom Practice: An Experimental Field Study",
+   "year": 2000,
+   "cited_by": 469,
+   "authors": [
+    "Carolyn M. Evertson",
+    "Margaret W. Smithey"
+   ],
+   "venue": "The Journal of Educational Research",
+   "type": "article",
+   "abstract": "The classroom practices of protégés assisted by mentors who participated in a formal mentoring program were compared with protégés mentored by experienced teachers with no formalized mentoring preparation. Forty-six protégé-mentor pairs (23 treatment; 23 comparison) participated in this study conducted in 2 large school consortia in a mid-western state. Data include ratings and narrative records from classroom observations, weekly summaries of mentoring activities, and ratings of students' classroom behavior. Results indicate that protégés of mentors participating in the mentoring program could more effectively organize and manage instruction at the beginning of the year and establish more workable classroom routines. Also, their students had better behavior and engagement. Findings are discussed in light of the possible relationships between particular mentoring practices and protégés' learning to teach.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3654672dbd7aeb5bd41b814a36a1c6a1560fe742",
+   "tldr": null,
+   "influential": 26,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1992382329",
+   "doi": "https://doi.org/10.1097/acm.0000000000000218",
+   "title": "Training Mentors of Clinical and Translational Research Scholars: A Randomized Controlled Trial",
+   "year": 2014,
+   "cited_by": 308,
+   "authors": [
+    "Christine Pfund",
+    "Stephanie C. House",
+    "Pamela Asquith",
+    "Michael Francis Fleming",
+    "Kevin A. Buhr",
+    "Ellen Lyda Burnham",
+    "Julie M. Eichenberger Gilmore",
+    "W. Charles Huskins",
+    "Richard McGee",
+    "Kathryn Schurr",
+    "Eugene D. Shapiro",
+    "Kimberly C. Spencer",
+    "Christine A. Sorkness"
+   ],
+   "venue": "Academic Medicine",
+   "type": "article",
+   "abstract": "PURPOSE: To determine whether a structured mentoring curriculum improves research mentoring skills. METHOD: The authors conducted a randomized controlled trial (RCT) at 16 academic health centers (June 2010 to July 2011). Faculty mentors of trainees who were conducting clinical/translational research ≥50% of the time were eligible. The intervention was an eight-hour, case-based curriculum focused on six mentoring competencies. The primary outcome was the change in mentors' self-reported pretest to posttest composite scores on the Mentoring Competency Assessment (MCA). Secondary outcomes included changes in the following: mentors' awareness as measured by their self-reported retrospective change in MCA scores, mentees' ratings of their mentors' competency as measured by MCA scores, and mentoring behaviors as reported by mentors and their mentees. RESULTS: A total of 283 mentor-mentee pairs were enrolled: 144 mentors were randomized to the intervention; 139 to the control condition. Self-reported pre-/posttest change in MCA composite scores was higher for mentors in the intervention group compared with controls (P < .001). Retrospective changes in MCA composite scores between the two groups were even greater, and extended to all six subscale scores (P < .001). More intervention-group mentors reported changes in their mentoring practices than control mentors (P < .001). Mentees working with intervention-group mentors reported larger changes in retrospective MCA pre-/posttest scores (P = .003) and more changes in their mentors' behavior (P = .002) than those paired with control mentors. CONCLUSIONS: This RCT demonstrates that a competency-based research mentor training program can improve mentors' skills.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5ccba1f1b2d8b415276ab74707fb9a73255286c2",
+   "tldr": "This RCT demonstrates that a competency-based research mentor training program can improve mentors’ skills.",
+   "influential": 15,
+   "oa_pdf": "https://links.lww.com/ACADMED/A192"
+  },
+  {
+   "openalex": "https://openalex.org/W2005630048",
+   "doi": "https://doi.org/10.1016/s0742-051x(00)00038-x",
+   "title": "Contexts of mentoring and opportunities for learning to teach: a comparative study of mentoring practice",
+   "year": 2001,
+   "cited_by": 294,
+   "authors": [
+    "Jian Wang"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e4cb281bfed9462ff9af91cbb25d969d027c1a74",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2109191015",
+   "doi": "https://doi.org/10.1086/590678",
+   "title": "The Professional Practice of Mentoring",
+   "year": 2008,
+   "cited_by": 293,
+   "authors": [
+    "Sharon A. Schwille"
+   ],
+   "venue": "American Journal of Education",
+   "type": "article",
+   "abstract": "Mentoring of novice teachers has become a prevalent component of programs that help beginning teachers. A conceptualization of mentoring practice that rests on a shared vision of good mentoring, however, needs to be developed so that novice teachers receive more than emotional support or professional socialization. Knowing how to be a good mentor is not necessarily inherent in being a good teacher. How should good mentoring be conceptualized, and what images help shape that conceptualization? This article draws on data from a cross‐national study of preservice and beginning teachers and their mentors to examine these questions. It concludes that, much like teaching, mentoring that is aimed at helping novices learn to teach is a professional practice with a repertoire of skill sets that must be learned over time.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e59484e8bca23d2da3b620f849273ca6a149484d",
+   "tldr": null,
+   "influential": 48,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2105878506",
+   "doi": "https://doi.org/10.1186/1476-7120-6-49",
+   "title": "Echocardiography practice, training and accreditation in the intensive care: document for the World Interactive Network Focused on Critical Ultrasound (WINFOCUS)",
+   "year": 2008,
+   "cited_by": 270,
+   "authors": [
+    "World Interactive Network Focused On Critical UltraSound ECHO-ICU Group",
+    "Susanna Price",
+    "Gabriele Via",
+    "Erik Sloth",
+    "Fabio Guarracino",
+    "Raoul Breitkreutz",
+    "Emanuele Catena",
+    "Daniel S. Talmor"
+   ],
+   "venue": "Cardiovascular Ultrasound",
+   "type": "article",
+   "abstract": "Echocardiography is increasingly used in the management of the critically ill patient as a non-invasive diagnostic and monitoring tool. Whilst in few countries specialized national training schemes for intensive care unit (ICU) echocardiography have been developed, specific guidelines for ICU physicians wishing to incorporate echocardiography into their clinical practice are lacking. Further, existing echocardiography accreditation does not reflect the requirements of the ICU practitioner. The WINFOCUS (World Interactive Network Focused On Critical UltraSound) ECHO-ICU Group drew up a document aimed at providing guidance to individual physicians, trainers and the relevant societies of the requirements for the development of skills in echocardiography in the ICU setting. The document is based on recommendations published by the Royal College of Radiologists, British Society of Echocardiography, European Association of Echocardiography and American Society of Echocardiography, together with international input from established practitioners of ICU echocardiography. The recommendations contained in this document are concerned with theoretical basis of ultrasonography, the practical aspects of building an ICU-based echocardiography service as well as the key components of standard adult TTE and TEE studies to be performed on the ICU. Specific issues regarding echocardiography in different ICU clinical scenarios are then described. Obtaining competence in ICU echocardiography may be achieved in different ways - either through completion of an appropriate fellowship/training scheme, or, where not available, via a staged approach designed to train the practitioner to a level at which they can achieve accreditation. Here, peri-resuscitation focused echocardiography represents the entry level--obtainable through established courses followed by mentored practice. Next, a competence-based modular training programme is proposed: theoretical elements delivered through blended-learning and practical elements acquired in parallel through proctored practice. These all linked with existing national/international echocardiography courses. When completed, it is anticipated that the practitioner will have performed the prerequisite number of studies, and achieved the competency to undertake accreditation (leading to Level 2 competence) via a recognized National or European examination and provide the appropriate required evidence of competency (logbook). Thus, even where appr",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/65a4773ddfc32912b705b2c2febf0ccd150fa2b7",
+   "tldr": "The WINFOCUS (World Interactive Network Focused On Critical UltraSound) ECHO-ICU Group drew up a document aimed at providing guidance to individual physicians, trainers and the relevant societies of the requirements for the development of skills in echocardiography in the ICU setting.",
+   "influential": 6,
+   "oa_pdf": "https://cardiovascularultrasound.biomedcentral.com/counter/pdf/10.1186/1476-7120-6-49"
+  },
+  {
+   "openalex": "https://openalex.org/W2082741065",
+   "doi": "https://doi.org/10.1177/016146810410600909",
+   "title": "Examining Features of Tasks and Their Potential to Promote Self-Regulated Learning",
+   "year": 2004,
+   "cited_by": 246,
+   "authors": [
+    "Nancy E. Perry",
+    "Lynda Phillips",
+    "Judy Dowler"
+   ],
+   "venue": "Teachers College Record: The Voice of Scholarship in Education",
+   "type": "article",
+   "abstract": "The term “self-regulated” is used to describe learners who have highly effective learning and work habits. They are successful in and beyond school. This investigation examines whether and how teachers, who are masters at supporting young students’ development of self-regulated learning (SRL), can mentor student teachers to design tasks and develop practices that promote elementary school students’ SRL. Nineteen student teachers were paired with 19 mentor teachers in a cohort that emphasized SRL theory and practice. In general, student teachers remained with the same mentors throughout their teacher education program and were supported by faculty associates and researchers who also had expertise in promoting SRL. Researchers observed mentor and student teachers teaching, videotaped professional seminars, and collected samples of student teachers’ reflections, lesson plans and unit plans. Data indicate some student teachers designed tasks and implemented practices that promote SRL and that mentors’ practices accounted for 20% of the variance observed in the student teachers’ practices. Finally, the complexity of the tasks that mentors and student teachers designed was strongly predictive of opportunities for students to develop and engage in SRL.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/cc3f4294a9cb69b0778a586f657b6285b6ca342f",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2088947901",
+   "doi": "https://doi.org/10.1177/0022487110377507",
+   "title": "Using Wenger’s Communities of Practice to Explore a New Teacher Cohort",
+   "year": 2011,
+   "cited_by": 238,
+   "authors": [
+    "Jennifer Locraft Cuddapah",
+    "Christine D. Clayton"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "This qualitative study explores a cohort professional development experience that brought new teachers together every few weeks from across an urban school district. Observation data were analyzed through Wenger’s (1998) Communities of Practice social learning framework. The purpose was to examine how a cohort can be a valuable resource of new teacher support, particularly in areas where novices, who are being prepared largely through alternative routes, start their careers in some of the most challenging teaching assignments. Key theoretical insights resulting from the analysis include (a) the importance of interactivity of the Wenger elements, (b) the centrality of the community component, and (c) the implications of what legitimate peripheral participation looks like for a solely novice community of practice. Implications of these theoretical considerations are discussed and then linked to possibilities for practice and research to supplement current, traditional induction and mentoring practices.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a79597bc9fddec765c659ac46627428935df83d2",
+   "tldr": null,
+   "influential": 20,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2062844932",
+   "doi": "https://doi.org/10.1080/713685510",
+   "title": "Learning to Teach or Learning to Manage Mentors? Experiences of school-based teacher training",
+   "year": 2000,
+   "cited_by": 238,
+   "authors": [
+    "Trisha Maynard"
+   ],
+   "venue": "Mentoring & Tutoring: Partnership in Learning",
+   "type": "article",
+   "abstract": "In the late 1990s teachers acting as mentors play a key role in initial teacher training (ITT). This article reports the findings of a study which examined student teachers' perceptions of 'good' practice in mentoring. Given that certain parallels have been drawn between the nineteenth-century pupil-teacher scheme and school-based ITT, the work of Lave and Wenger (1991) who see apprenticeship as central to learning was used as a framework for analysing the data. The study highlighted the significance of the affective in student teachers' school-based learning. But it also highlighted the significance of the affective in mentors' practice: e.g. mentors' feelings of vulnerability. The way in which students responded to mentors in this respect - how far they were able to 'manage' their mentors - ultimately contributed to the success of students' placements. The article concludes that the possession of mentoring skills alone will not guarantee that students receive appropriate support.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/cb9f8cf82afd48133660c51803e91984124b0a44",
+   "tldr": null,
+   "influential": 21,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1562342638",
+   "doi": "https://doi.org/10.1023/a:1024289000849",
+   "title": "Enhancement of Mentor Selection Using the Ideal Mentor Scale",
+   "year": 2003,
+   "cited_by": 228,
+   "authors": [
+    "Gail L. Rose"
+   ],
+   "venue": "Research in Higher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a4d1db3f15b1161676ab60a9ec813ef0a0a05357",
+   "tldr": null,
+   "influential": 28,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2167166142",
+   "doi": "https://doi.org/10.14221/ajte.2014v39n6.2",
+   "title": "Are You Ready to be a Mentor? Preparing Teachers for Mentoring Pre-service Teachers",
+   "year": 2014,
+   "cited_by": 220,
+   "authors": [
+    "Angelina Ambrosetti"
+   ],
+   "venue": "The Australian journal of teacher education",
+   "type": "article",
+   "abstract": "The use of mentoring has nowadays become a predominant practice for the professional placement component of pre-service teacher education programs. Research however has identified that being an effective teacher doe not make you an effective mentor. The present research investigated the role of professional development in the preparation of mentor teachers for their mentoring roles. Specifically, this paper presents the findings of a pilot mentoring preparation course that engaged mentor teachers in developing their knowledge about the nature and process of mentoring, and the roles of mentors and mentees. Data about changed understandings of mentoring and changed mentoring practices of the mentor teachers who participated were gathered. The findings presented here are intended to inform the development of future professional development courses for mentor teachers who intend to mentor pre-service teachers.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1c9efff65068fd4ed70bc3fb8985cc8ab00c0281",
+   "tldr": "The role of professional development in the preparation of mentor teachers for their mentoring roles is investigated and the effectiveness of preparation for mentoring is investigated in relation to the understandings that mentors have of the nature of mentoring in the pre-service teacher education context.",
+   "influential": 42,
+   "oa_pdf": "https://ro.ecu.edu.au/cgi/viewcontent.cgi?article=2333&context=ajte"
+  },
+  {
+   "openalex": "https://openalex.org/W2024078336",
+   "doi": "https://doi.org/10.1007/s11162-004-6289-4",
+   "title": "Group Differences in Graduate Students? Cconcepts of The Ideal Mentor",
+   "year": 2005,
+   "cited_by": 209,
+   "authors": [
+    "Gail L. Rose"
+   ],
+   "venue": "Research in Higher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8319010c776224290d0aff66f86ba034442476d4",
+   "tldr": null,
+   "influential": 21,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2994083704",
+   "doi": "https://doi.org/10.1098/rspb.2019.2047",
+   "title": "Games academics play and their consequences: how authorship, h -index and journal impact factors are shaping the future of academia",
+   "year": 2019,
+   "cited_by": 194,
+   "authors": [
+    "Colin A. Chapman",
+    "Júlio César Bicca‐Marques",
+    "Sébastien Calvignac‐Spencer",
+    "Pengfei Fan",
+    "Peter J. Fashing",
+    "Jan F. Gogarten",
+    "Songtao Guo",
+    "Claire A. Hemingway",
+    "Fabian Hubertus Leendertz",
+    "Baoguo Li",
+    "Ikki Matsuda",
+    "Rong Hou",
+    "Juan Carlos Serio‐Silva",
+    "Nils Chr. Stenseth"
+   ],
+   "venue": "Proceedings of the Royal Society B: Biological Sciences",
+   "type": "article",
+   "abstract": "Research is a highly competitive profession where evaluation plays a central role; journals are ranked and individuals are evaluated based on their publication number, the number of times they are cited and their h-index. Yet such evaluations are often done in inappropriate ways that are damaging to individual careers, particularly for young scholars, and to the profession. Furthermore, as with all indices, people can play games to better their scores. This has resulted in the incentive structure of science increasingly mimicking economic principles, but rather than a monetary gain, the incentive is a higher score. To ensure a diversity of cultural perspectives and individual experiences, we gathered a team of academics in the fields of ecology and evolution from around the world and at different career stages. We first examine how authorship, h-index of individuals and journal impact factors are being used and abused. Second, we speculate on the consequences of the continued use of these metrics with the hope of sparking discussions that will help our fields move in a positive direction. We would like to see changes in the incentive systems, rewarding quality research and guaranteeing transparency. Senior faculty should establish the ethical standards, mentoring practices and institutional evaluation criteria to create the needed changes.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0fe78c13329aad40628fb4c3fb735d055287a567",
+   "tldr": "A team of academics in the fields of ecology and evolution from around the world and at different career stages are gathered to examine how authorship, h-index of individuals and journal impact factors are being used and abused.",
+   "influential": 8,
+   "oa_pdf": "https://royalsocietypublishing.org/doi/pdf/10.1098/rspb.2019.2047"
+  },
+  {
+   "openalex": "https://openalex.org/W2076964568",
+   "doi": "https://doi.org/10.1080/02619760500269392",
+   "title": "Facilitating the professional learning of new teachers through critical reflection on practice during mentoring meetings",
+   "year": 2005,
+   "cited_by": 184,
+   "authors": [
+    "Jennifer Kirsty Harrison",
+    "Tony Lawson",
+    "Angela Wortley"
+   ],
+   "venue": "European Journal of Teacher Education",
+   "type": "article",
+   "abstract": "The focus of this paper is the analysis of data from case studies of mentor meetings derived from an action research project on ‘The professional development of subject induction tutors’. Developing practice as a reflective teacher involves both reflection and action and a reflective teacher compares a teaching and learning situation with his or her own experiences and knowledge of educational theory that predict what might happen. This experiential learning cycle underpins a set of reflective practice strategies which were developed by the project team. These were offered as part of a set of interventions to the target induction tutors who were mentoring new teachers for their induction year in secondary schools in England. Analyses of transcripts of a series of recorded formal review meetings are presented and considered in terms of the evidence of changes in mentoring practice and in the practice of the new teachers to become more self‐evaluative and critically reflective. The implications of the observed changes are discussed in terms of how tailored mentor training can assist in developing critical reflective practice and a new teacher's increasing professional autonomy. Le thème de cet article est l'analyse de données provenant d'études portant sur des réunions de conseillers. Ces études sont issues d'un ‘Action Research Project’ (programme de recherche d'action) ayant pour sujet ‘The Professional Development of Subject Induction Tutors’ (‘L'épanouissement professionnel des ‘Educateurs Chargés d’Admission’)). Le développement de l'enseignement réfléchi nécessite aussi bien de la réflexion que de l'action. Un professeur réfléchi compare une situation d'enseignement et d'apprentissage à ses propres expériences et à sa connaissance de la théorie pédagogique qui prédit ce que peut se passer. Ce cycle d'apprentissage expérimental est à la base d'une série de ‘Reflective Practice strategies’ (‘stratégies de la Pratique Réfléchie’) qui ont été développées par l'Equipe du Projet. Celles‐ci proposaient entre autre une série d'interventions des Educateurs Chargés des Admissions qui conseillaient des nouveaux professeurs pour leur première année dans des écoles secondaires en Angleterre. Les analyses des transcriptions de la série de réunions officielles, revues et enregistrées sont présentées et considérées comme des preuves de changements de la pratique du conseil et de la pratique des nouveaux professeurs pour devenir plus critiques à l'égard de eux‐mêmes et",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/88ce445beb8f830f3afc0a576b4ecedae6fbb9d1",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1984393690",
+   "doi": "https://doi.org/10.1002/sce.20025",
+   "title": "Development of an instrument: Mentoring for effective primary science teaching",
+   "year": 2005,
+   "cited_by": 173,
+   "authors": [
+    "Peter Hudson",
+    "Keith R. Skamp",
+    "Lyndon Owen Brooks"
+   ],
+   "venue": "Science Education",
+   "type": "article",
+   "abstract": "Perceptions of mentors' practices related to primary science teaching from nine Australian universities (N = 331 final-year preservice teachers) were gathered through a literature-based instrument. Five factors that characterize effective mentoring practices in primary science teaching were supported by confirmatory factory analysis. These factors, namely, personal attributes, system requirements, pedagogical knowledge, modeling, and feedback, had Cronbach alpha coefficients of internal consistency reliability of .93, .76, .94, .95, and .92, respectively. Final model fit indexes were χ2 = 1335, df = 513, CMIDF = 2.60, IFI = .922, CFI = .921, RMR = .066, RMSEA = .070 (p<.001). Specific mentoring interventions for improving primary science teaching practices may be implemented by measuring preservice teachers' perceptions of their mentoring with a valid and reliable instrument. © 2005 Wiley Periodicals, Inc. Sci Ed 89:657–674, 2005",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0bcc1c7e2381d07f7fafbfe7afdb6309c0c46a8d",
+   "tldr": "Specific mentoring interventions for improving primary science teaching practices may be implemented by measuring preservice teachers’ perceptions of their mentoring with a valid and reliable instrument.",
+   "influential": 12,
+   "oa_pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/sce.20025"
+  },
+  {
+   "openalex": "https://openalex.org/W2621380922",
+   "doi": "https://doi.org/10.1177/2158244017710288",
+   "title": "Mapping a Mentoring Roadmap and Developing a Supportive Network for Strategic Career Advancement",
+   "year": 2017,
+   "cited_by": 171,
+   "authors": [
+    "Beronda L. Montgomery"
+   ],
+   "venue": "SAGE Open",
+   "type": "article",
+   "abstract": "This article presents a proactive, individual-centered mentoring model which meets a recognized need for defined, practical methods for supporting comprehensive career planning and strategic development grounded in personal career aspirations. The developed model consists of a mentoring roadmap charting process and construction of a developmental mentoring network based on an integrative literature review of successful mentoring practices and adaptation of tested methods for retrospective analyses of effective mentoring. The mentoring roadmap concept encompasses the following steps: (a) self-reflection, (b) establishment of mentor–mentee relationship(s), (c) maintenance of mentoring relationships, and (d) advancing in mentoring relationship(s). To support strategic advancement along a defined mentoring roadmap and toward attainment of individual goals, the identification and cultivation of a broad collection of mentoring resources or mentors (i.e., nodes) and the relationships (i.e., edges) which connect these nodes in an effective mentoring network topology are discussed. The mentoring roadmap and network model is proposed as complementary to top-down or formal organizational mentoring interventions and as effective for short- and long-term career development planning as a self-guided assessment or mentor-engaged tool to support individuals seeking mentoring.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5b8be5e26fa3df4e264a63d688a80da0f410bfda",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": "https://journals.sagepub.com/doi/pdf/10.1177/2158244017710288"
+  },
+  {
+   "openalex": "https://openalex.org/W2082282608",
+   "doi": "https://doi.org/10.1108/ijmce-03-2013-0014",
+   "title": "Mentoring frameworks: synthesis and critique",
+   "year": 2013,
+   "cited_by": 170,
+   "authors": [
+    "Nora Dominguez",
+    "Mark J. Hager"
+   ],
+   "venue": "International Journal of Mentoring and Coaching in Education",
+   "type": "article",
+   "abstract": "Purpose – The purpose of this paper is to present a synthesis of the origins and theoretical frameworks of adult mentoring practices in educational and workplace settings along with an analysis and critique of their application to mentoring processes. Design/methodology/approach – The authors systematically analyzed books and articles published in peer-reviewed journals from 1978 to 2012 using qualitative meta-summary and qualitative meta-synthesis methodological approaches. Findings – This systematic review of the literature resulted first, in an organized, historical framework of theories of adult mentoring in academic and workplace and educational contexts from 1978 to 2012. Second, it provided information regarding the recognized challenges in traditional mentoring endeavors that led to the more expansive concept of developmental networks and participation in communities of practice. Third, it served as a foundation for a critique of the theories as applied to mentoring relationships and programs. Practical implications – The paper provides the theoretical foundation for future empirical work in the field of adult mentoring in educational and workplace settings. Originality/value – This paper is the first to condense the vast theoretical frameworks that inform the field of adult mentoring in the twenty-first century.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/20ec2af2d00b905a4f9df31330626180740f2405",
+   "tldr": null,
+   "influential": 12,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2884767819",
+   "doi": "https://doi.org/10.1007/s11423-018-9615-9",
+   "title": "Technology functions for personalized learning in learner-centered schools",
+   "year": 2018,
+   "cited_by": 164,
+   "authors": [
+    "Dabae Lee",
+    "Yeol Huh",
+    "Chun‐Yi Lin",
+    "Charles M. Reigeluth"
+   ],
+   "venue": "Educational Technology Research and Development",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d95068c2895a52b4d756c0c3ef4ea1062c0e59b5",
+   "tldr": "A national survey study aimed at systematically investigating technology usage and needs of teachers in learner-centered schools in the U.S found that only 12% of teachers responded that they had a technology system that integrated the four major functions of PIES.",
+   "influential": 8,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2081610494",
+   "doi": "https://doi.org/10.3928/01484834-20120509-03",
+   "title": "Job Stress, Mentoring, Psychological Empowerment, and Job Satisfaction Among Nursing Faculty",
+   "year": 2012,
+   "cited_by": 163,
+   "authors": [
+    "Catherine E. Chung",
+    "Susan D. Kowalski"
+   ],
+   "venue": "Journal of Nursing Education",
+   "type": "article",
+   "abstract": "The National League for Nursing endorses mentoring throughout nursing faculty's careers as the method to recruit nurses into academia and improve retention of nursing faculty within the academy. A nationwide sample of 959 full-time nursing faculty completed a descriptive survey comprising a researcher-created demographic questionnaire plus Dreher's mentoring scale, Gmelch's faculty stress index, Spreitzer's psychological empowerment scale, and the National Survey for Postsecondary Faculty's job satisfaction scale. Results showed that 40% of the sample had a current work mentor. Variables showed significant relationships to job satisfaction (p < 0.01): mentoring quality (0.229), job stress (-0.568), and psychological empowerment (0.482). Multiple regression results indicated job satisfaction was significantly influenced (p < 0.01) by the presence of a mentoring relationship, salary, tenure status, psychological empowerment, and job stress. The regression model explained 47% of the variance in job satisfaction for the sample.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3b8c0089d23a9c56ef2a8c41a7129d1447918cc6",
+   "tldr": "Job satisfaction was significantly influenced by the presence of a mentoring relationship, salary, tenure status, psychological empowerment, and job stress in a nationwide sample of full-time nursing faculty.",
+   "influential": 13,
+   "oa_pdf": "https://digitalscholarship.unlv.edu/cgi/viewcontent.cgi?article=2258&context=thesesdissertations"
+  },
+  {
+   "openalex": "https://openalex.org/W2045576796",
+   "doi": "https://doi.org/10.1080/0261976042000223015",
+   "title": "Specific mentoring: a theory and model for developing primary science teaching practices",
+   "year": 2004,
+   "cited_by": 162,
+   "authors": [
+    "Peter Hudson"
+   ],
+   "venue": "European Journal of Teacher Education",
+   "type": "article",
+   "abstract": "The transition from generic mentoring to specific mentoring practices can provide a stronger focus for developing preservice primary teachers (mentees) in subject‐specific areas. Constructivist theory and a five‐factor model towards specific subject mentoring are proposed as ways to develop mentees' teaching practices. Firstly, constructivist theory complements mentoring within field experiences (practicum/internship), as it can be used to build upon prior understandings towards developing the mentee's knowledge and skills for teaching. Secondly, the picture that emerges from the literature shows five factors for mentoring, namely: (i) personal attributes that the mentor needs to exhibit for constructive dialogue; (ii) system requirements that focus on curriculum directives and policies; (iii) pedagogical knowledge for articulating effective teaching practices; (iv) modelling of efficient and effective practice; and (v) feedback for the purposes of reflection for improving practice. It is argued that ‘generalist’ primary teachers in their roles as mentors will require specific mentoring strategies linked to these five factors to enable effective mentoring in specific subject areas.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/85cb2641bc7c39b3c2fd90156e7a86f124335c71",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2735879529",
+   "doi": "https://doi.org/10.1108/ijmce-04-2017-0032",
+   "title": "Teacher mentoring and the reflective practitioner approach",
+   "year": 2017,
+   "cited_by": 152,
+   "authors": [
+    "Michelle Attard Tonna",
+    "Eva Bjerkholt",
+    "Eimear Holland"
+   ],
+   "venue": "International Journal of Mentoring and Coaching in Education",
+   "type": "article",
+   "abstract": "Purpose The purpose of this paper is to focus on reflective mentoring practices. Teacher mentors are widely known to be an important catalyst for reflection. Through dialogue and professional conversations, teacher mentors can help their mentees to improve their teaching performance by facilitating their discussion of the praxis from different perspectives. Design/methodology/approach This qualitative mixed methods study is based on three separate studies from the Republic of Ireland, Malta and Norway involving: mentors of undergraduate student-teachers (U-M, n: 37); mentors of newly qualified teachers (NQT-M, n: 4); student-teachers (ST, n: 16); NQT, n: 8; and university tutors (UT, n: 8). In each study, mentors were provided with varying degrees of education on facilitating critical reflection for mentees. This study sought to draw out what reflective practices were being employed in mentoring across European contexts and what perceived impact they had. A cross-case analysis of data across the three countries was conducted using coding and constant comparison. Triangulation of data was employed across not only cases, but also across multiple methods data sets and across participant types. Findings All three studies reveal that mentoring approaches aiming to promote critical reflection have to be based on a developmental approach towards mentoring. They also have to challenge traditional hierarchical relationships and involve a commitment to collaborative, inquiry-oriented approaches towards mentoring. Research limitations/implications By bringing different studies of reflection in mentoring practices together, it is possible to gain new knowledge on mentoring in teacher education. However, being a cross-country, cross-context and cross-cultural approach in itself contains certain restrictions. Originality/value The authors of this paper propose that professional forms of inquiry depend on the type of relationship and collaboration forged between the teacher mentor and mentee. A cross-case analysis approach provided evidence of reflective practice, which is common across three European countries and offers a snapshot of trends.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8c6978e8bf6db0236ed15c1868d1a365d3ec05f4",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1564831860",
+   "doi": "https://doi.org/10.1080/13611260601086394",
+   "title": "Examining mentors' practices for enhancing preservice teachers' pedagogical development in mathematics and science",
+   "year": 2007,
+   "cited_by": 148,
+   "authors": [
+    "Peter Hudson"
+   ],
+   "venue": "Mentoring & Tutoring: Partnership in Learning",
+   "type": "article",
+   "abstract": "Mentoring is too important to be left to chance (Ganser, Citation1996), yet mentoring expertise of teachers varies widely, which may present inequities for developing preservice teachers' practices. Five factors for mentoring have been identified herein: personal attributes, system requirements, pedagogical knowledge, modelling, and feedback, and items associated with each factor have also been justified in context of the literature. An original, literature‐based survey instrument gathered 446 preservice teachers' perceptions of their mentoring for primary teaching. Data were analysed within the above‐mentioned five factors with 331 final‐year preservice teachers from nine Australian universities responding to their mentoring for science teaching and 115 final‐year preservice teachers from an urban university responding to their mentoring for mathematics teaching. Results indicated similar Cronbach alpha scores on each of the five factors for primary science and mathematics teaching; however percentages and mean scores on attributes and practices aligned with each factor were considerably higher for mentoring mathematics teaching compared with science teaching.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/92b7f3ed684bad8c2d3848293066e025f9ddfbe0",
+   "tldr": null,
+   "influential": 20,
+   "oa_pdf": "https://eprints.qut.edu.au/5335/1/5335.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W1563784699",
+   "doi": "https://doi.org/10.14221/ajte.2010v35n7.3",
+   "title": "Mentors Report on Their Own Mentoring Practices",
+   "year": 2010,
+   "cited_by": 146,
+   "authors": [
+    "Peter Hudson"
+   ],
+   "venue": "The Australian journal of teacher education",
+   "type": "article",
+   "abstract": "Implementing an Australian National Curriculum will require targeting both teachers and preservice teachers. Classroom teachers in their roles as mentors are well situated for developing preservice teachers. This mixed-method study presents mentors’ reports on their mentoring of primary preservice teachers (mentees) in mathematics (n=43) and science (n=29). Mentors claimed they mentored the teaching of mathematics more than the teaching of science; 20% or more indicated they did not provide mentoring practices for 25 out of 34 survey items in the science and 9 out of 34 items in the mathematics. Mentors also claimed that professional development on effective mentoring can enhance their skills. Implementing an Australian National Curriculum necessitates professional development for mentors on effective mentoring practices in order to increase the quality and quantity of mentoring for enhancing preservice teachers’ practices.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/78edd8eac5617b7750ad8abd03658f19f6df66d1",
+   "tldr": "To ensure the greatest success for an Australian Curriculum, targeting mentors for professional development in order to assist mentees’ development into the profession will require targeting both teachers and preservice teachers.",
+   "influential": 14,
+   "oa_pdf": "https://ro.ecu.edu.au/cgi/viewcontent.cgi?article=1473&context=ajte"
+  },
+  {
+   "openalex": "https://openalex.org/W2802440495",
+   "doi": "https://doi.org/10.1177/0022487118773996",
+   "title": "Mentoring as More Than “Cheerleading”: Looking at Educative Mentoring Practices Through Mentors’ Eyes",
+   "year": 2018,
+   "cited_by": 134,
+   "authors": [
+    "Randi Nevins Stanulis",
+    "Lindsay Joseph Wexler",
+    "Stacey Pylman",
+    "Amy R. Guenther",
+    "Scott D. Farver",
+    "Amy Greenberg",
+    "Amy Croel-Perrien",
+    "Kristen L. White"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "Traditionally, classroom teachers have been asked to “cooperate” during student teaching, providing advice to imitate and emotional support to meet immediate needs. Based on theories of educative experience, educative mentoring focuses on growth, continuity, and inquiry. The purpose of this study was to understand what educative practices look like through the eyes of 10 mentor teachers who participated in six mentor study groups across a school year. We report on mentor’s talk about and enactment of three practices: coplanning, observing and debriefing, and analyzing student work. Although we introduced and gave name to particular mentoring practices, the mentors’ interpretations of what these look like when done in educative ways helped us craft the definitions we present in our findings. The findings of this study highlight that mentors benefit from professional learning that is focused on concrete practices with opportunities to develop over time in educative ways.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a23b23150a1c44d6d63aee361a749cfbef6192ad",
+   "tldr": null,
+   "influential": 11,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2030562877",
+   "doi": "https://doi.org/10.1016/j.tate.2007.01.011",
+   "title": "Teachers “in the making”: Building accounts of teaching",
+   "year": 2007,
+   "cited_by": 126,
+   "authors": [
+    "Eli Ottesen"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2b3880eb3111012eebbdc41a3cacb16cce298459",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1996319514",
+   "doi": "https://doi.org/10.1080/01626620.2007.10463424",
+   "title": "The First Years of Teaching: Disparities in Perceptions of Support",
+   "year": 2007,
+   "cited_by": 125,
+   "authors": [
+    "Shirley P. Andrews",
+    "Linda S. Gilbert",
+    "Ellice P. Martin"
+   ],
+   "venue": "Action in Teacher Education",
+   "type": "article",
+   "abstract": "With an inadequate supply of qualified teachers, education stakeholders continue to investigate teacher attrition issues and induction/mentoring practices to improve retention rates, especially in the critical first years of teaching. What types of support do beginning teachers value, and what do they actually receive? What types of support do administrators believe are provided for the beginning teachers in their schools? Answers to these questions were sought in an investigation of the induction and mentoring practices of the partner school districts of 2 universities. This article reports findings from that study. The findings indicate discrepancies between the strategies provided for new teachers and those they valued, as well as disparities between administrator and teacher reports.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2ce00dbc7ff67f8951e0db794f0294524af2b8b0",
+   "tldr": null,
+   "influential": 15,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1576408333",
+   "doi": "https://doi.org/10.1080/15391523.2004.10782427",
+   "title": "Mentoring Toward Technology Use: Cooperating Teacher Practice in Supporting Student Teachers",
+   "year": 2004,
+   "cited_by": 117,
+   "authors": [
+    "Karen Grove",
+    "Neal Strudler",
+    "Sandra J. Odell"
+   ],
+   "venue": "Journal of Research on Technology in Education",
+   "type": "article",
+   "abstract": "This paper investigates the mentoring practices of 16 cooperating teachers as they prepared student teachers to integrate technology into teaching and learning activities. Data were gathered from multiple sources during a semester of student teaching. A complex variety of contextual and conceptual factors influencing the integration of technology into student teaching experiences are presented, including access to technology, on-site support, and beliefs about mentoring. Findings describe the practices of cooperating teachers in mentoring student teachers toward technology use. In order for student teachers to learn how to support student-centered lessons with technology, they need knowledgeable mentor teachers and adequate access to technology to practice and develop those lessons. Recommendations for other school district/university partnerships attempting to integrate technology in field experiences include the implementation of frequent professional development sessions for mentors that help them build knowledge about how to teach in reform-minded ways with technology and how to mentor student teachers to teach in ways consistent with reform standards. Mentors should be introduced to new practices integrating technology with curriculum-based, student-centered activities that expose them to new models for teaching and learning and learn to encourage novices to teach in similar ways through modeling, practicing, and analyzing teaching together.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/312a70a0ecf8b3ff39b211ecbb7b4f05b59e1482",
+   "tldr": "The mentoring practices of 16 cooperating teachers as they prepared student teachers to integrate technology into teaching and learning activities are investigated, revealing a complex variety of contextual and conceptual factors influencing the integration of technology into student teaching experiences.",
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2034589610",
+   "doi": "https://doi.org/10.1111/j.1944-9720.2011.01185.x",
+   "title": "Research on Mentoring Language Teachers: Its Role in Language Education",
+   "year": 2012,
+   "cited_by": 113,
+   "authors": [
+    "Yuly Asención‐Delaney"
+   ],
+   "venue": "Foreign Language Annals",
+   "type": "article",
+   "abstract": "Mentoring has been considered a key component in teacher education and professional development. This literature review considers publications on language mentoring from the last 10 years that have described programs and mentoring practices in pre‐service (i.e., student teaching) and in‐service contexts (i.e., graduate teaching assistants and beginning language teachers) in the United States and abroad. The main goal of this review is to document the effects that some variables have on the mentor‐mentee relationship, to describe the impact of mentoring on language teachers’ professional development, and to identify areas of further research that can help improve mentoring practices in language teaching.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/566ffe68ab137c7572a25faff2f55ac386a37d5c",
+   "tldr": null,
+   "influential": 12,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2059262776",
+   "doi": "https://doi.org/10.1080/19415250903457166",
+   "title": "Developing a research profile: mentoring and support for teacher educators",
+   "year": 2010,
+   "cited_by": 109,
+   "authors": [
+    "Vivienne Griffiths",
+    "Simon Thompson",
+    "Liz Hryniewicz"
+   ],
+   "venue": "Professional Development in Education",
+   "type": "article",
+   "abstract": "With ongoing research assessment in higher education and the introduction of master’s‐level work in initial teacher education, the growing need for teacher educators to develop research identities is discussed in relation to mentoring and support in two universities. Twelve interviews—with three teacher educators and three research mentors from each university—were carried out, in order to identify effective mentoring practices and other forms of support, as well as any barriers or problems encountered in developing a research profile. An innovative aspect of the methodological approach is that beginning researchers from the teacher education faculty in both universities undertook the interviewing and co‐authored the article. The need for an entitlement to and protection of research time is stressed, as well as a range of supportive practices within an active research culture. It is argued that this aspect of teacher educators’ professional development requires as much attention as the pedagogical aspects of their role.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/56032e22a11ee9c08dfab1c48e171ae650d4b529",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2190561793",
+   "doi": "https://doi.org/10.1007/s10972-015-9442-3",
+   "title": "Educative Mentoring: How a Mentor Supported a Preservice Biology Teacher’s Pedagogical Content Knowledge Development",
+   "year": 2015,
+   "cited_by": 105,
+   "authors": [
+    "Ellen Barnett",
+    "Patricia Meis Friedrichsen"
+   ],
+   "venue": "Journal of Science Teacher Education",
+   "type": "article",
+   "abstract": "Research suggests discipline-specific, educative mentoring can help preservice teachers develop more sophisticated pedagogical content knowledge (PCK). However, there are few studies examining the nature of mentors’ practice and how mentors influence preservice teacher’s (PST) PCK. The purpose of this case study was to describe the strategies used by a secondary biology mentor teacher to support the development of a PST’s PCK. The primary data sources were the transcripts of audio-recorded, daily meetings between the mentor and the PST during two curriculum units: DNA/Protein Synthesis and Evolution. The mentor influenced the PST’s teaching orientation by repeatedly comparing teacher- and student-centered approaches, asking him to consider how students learn, and asking him to self-assess whether his instruction aligned with his teaching beliefs. The mentor helped the PST develop topic-specific knowledge of instructional strategies by sharing strategies she used previously, modeling critical reflection, and inviting him to critically reflect on his own instructional strategies. Topic-specific knowledge of students’ understanding of science was developed by discussing common student misconceptions revealed in students’ conversations and by sharing the results of test-item analysis from previous unit tests. The mentor helped develop the PST’s topic-specific knowledge of assessment by helping him critically analyze and revise previous examinations to better align with the current curriculum units. Topic-specific knowledge of curricula was developed by jointly grappling with decisions about concept sequencing within units. The study includes implications for research, science teacher education, and professional development for mentors.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e2ad07989e1c68f7abba1a8f781eea2175a95ba4",
+   "tldr": "The strategies used by a secondary biology mentor teacher to support the development of a PST’s PCK are described, including implications for research, science teacher education, and professional development for mentors.",
+   "influential": 5,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2008756298",
+   "doi": "https://doi.org/10.1177/003172170808900613",
+   "title": "Building Bridges: Strengthening the Principal Induction Process through Intentional Mentoring",
+   "year": 2008,
+   "cited_by": 99,
+   "authors": [
+    "Pete Hall"
+   ],
+   "venue": "Phi Delta Kappan",
+   "type": "article",
+   "abstract": "DURING the 12th and 13th centuries, various associations began to form with the express purpose of building bridges. Similar to guilds, these Bridge-Building Brotherhoods were composed of master artisans who piously labored to aid pilgrims as they traveled. As master artisans, well respected for the quality of their work, they had advanced through the stages of unpaid apprentice and paid journeyman before earning master status. Throughout history, this system has been used with great frequency and reliability in many professions and trades. Craftsmen train and learn under the watchful tutelage of a master until they meet the standards of high-quality work. In the field of education, the concept of apprenticeship and working under a master craftsman is not foreign. Nearly every employed teacher worked through a university-sanctioned, unpaid student-teaching experience in the home classroom of a master teacher. The continuation of this learning process as the teacher then ventures into school administration, however, has been erratic and inconsistent. Now, in the 21st century, in the midst of the Era of Accountability, the need to develop principals as master artisans is as dire as it is immediate. Unfortunately, we have often asked aspiring and new principals to go it alone. Most administrative certification programs include an internship, which may or may not be beneficial to the candidate, depending on how much actual handson experience is gained. Classes in research, theory, and discussion can prepare a candidate only so much. But a viable solution has taken root in the administrative realm. Recent research indicates a rise in the frequency and depth of mentoring programs for school administrators, in particular building principals. Many school districts provide mentors for new principals to learn the ropes when entering the job. Unfortunately, says research analyst Robert Malone, these mentorships are often ad hoc relationships, lacking any type of systematic implementation. (1) In 2002, realizing the need for high-quality administrators, the National Association of Elementary School Principals (NAESP) identified six key standards for what principals should know and be able to do. (2) The following year NAESP introduced the Principals Advisory Leadership Services (PALS) Corps, designed to meet the needs of aspiring, new, and experienced school principals. One component of this innovative framework is the National Principals Mentoring Certification Progr",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9e6eca203e78c6c2092af12e0df2479939b5b8a6",
+   "tldr": null,
+   "influential": 21,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2912195666",
+   "doi": "https://doi.org/10.1080/19415257.2019.1573375",
+   "title": "‘I would be a completely different teacher if I had been with a different mentor’: Ways in which educative mentoring matters as novices learn to teach",
+   "year": 2019,
+   "cited_by": 94,
+   "authors": [
+    "Lindsay Joseph Wexler"
+   ],
+   "venue": "Professional Development in Education",
+   "type": "article",
+   "abstract": "This study investigates the role of educative mentors as two novices learn to teach, following them from their yearlong student teaching (2015–2016) through their first-year teaching (2016–2017). During student teaching, each novice was paired with a mentor teacher who received preparation and support to engage in educative mentoring practices. This study analyzes evidence from multiple data sources collected over 2 years to understand what novices take up from their student-teaching mentors and take with them into their first-year teaching. Findings illustrate that the activities of mentoring matter in the learning to teach process of novices, particularly related to the way novices are able to focus their planning, instruction, and reflection around pupil thinking and understanding.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/532519bbd8ebe73bdb0b64b6e96d5cc5a8e6b6e0",
+   "tldr": null,
+   "influential": 7,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1553305603",
+   "doi": "https://doi.org/10.1080/09500690500206457",
+   "title": "Identifying Mentoring Practices for Developing Effective Primary Science Teaching",
+   "year": 2005,
+   "cited_by": 88,
+   "authors": [
+    "Peter Hudson"
+   ],
+   "venue": "International Journal of Science Education",
+   "type": "article",
+   "abstract": "A literature‐based survey gathered 331 final‐year preservice teachers' perceptions of their mentoring in primary science education from nine Australian universities. Data were analysed within five factors proposed for mentoring (i.e., Personal Attributes, System Requirements, Pedagogical Knowledge, Modelling, and Feedback). Results indicated that the majority of mentors (primary teachers) did not provide specific mentoring in primary science, particularly in the science teaching practices associated with the factors System Requirements, Pedagogical Knowledge, and Modelling. This study argues that mentors may require further education to learn how to mentor specifically in primary science, and proposes a specific mentoring intervention as a way forward for developing the mentor's mentoring and teaching of primary science.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f8fcbbf4851bd845351da74e99a28c0ea118b3c5",
+   "tldr": "It is argued that mentors may require further education to learn how to mentor specifically in primary science, and a specific mentoring intervention is proposed as a way forward for developing the mentor's mentoring and teaching of primary science.",
+   "influential": 11,
+   "oa_pdf": "https://eprints.qut.edu.au/8821/1/8821.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4404034150",
+   "doi": "https://doi.org/10.1016/j.tate.2024.104822",
+   "title": "What makes a good mentor of in-service teacher education? —A systematic review of mentoring competence from a transformative learning perspective",
+   "year": 2024,
+   "cited_by": 84,
+   "authors": [
+    "Xuewei Wang",
+    "Jukka Husu",
+    "Auli Toom"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "review",
+   "abstract": "Previous research has explored what competence qualified mentors need to possess. However, with the increasing advocacy that mentoring can be a professional learning experience for mentors, no studies have synthesized mentoring competence reflected in their mentoring practice. By using the framework of transformative learning theory, this study systematically synthesized 56 empirical studies on in-service teacher mentoring published between 2015 and 2022. The findings provide a conceptual framework for mentoring competence in three dimensions (cognitive, social, and emotional) with eight categories and summarize mentor- and context-related influencing factors. These findings suggest theoretical and practical implications for advancing the research of teacher mentoring.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5727d1b8d8f05463bab075863f6c04aa718515fa",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://doi.org/10.1016/j.tate.2024.104822"
+  },
+  {
+   "openalex": "https://openalex.org/W2154367107",
+   "doi": "https://doi.org/10.18848/1447-9494/cgp/v17i02/46894",
+   "title": "Mentor Educators’ Understandings of Mentoring Preservice Primary Teachers",
+   "year": 2010,
+   "cited_by": 79,
+   "authors": [
+    "Peter Hudson",
+    "Suzanne Hudson"
+   ],
+   "venue": "The International Journal of Learning: Annual Review",
+   "type": "article",
+   "abstract": "Mentors are significant in shaping a preservice teacher’s practices. Developing common understandings about effective mentoring practices can assist the mentoring process. What are mentor educators’ practical ideas towards implementing a mentoring program? This mixed-method study involves surveys, questionnaires, and audio-taped focus group meetings on 14 mentor educators’ views on mentoring preservice primary teachers. This research aims to understand mentor educators’ motivations for mentoring, their views about what makes a good mentor, benefits for mentors, and issues or concerns for mentors and the mentoring process. It also focuses on determining professional development for mentors and troubleshooting potential problems. Findings revealed that these mentor educators were motivated into developing mentoring programs as a way to: (1) influence the quality of preservice teacher education (2) provide personal and professional development in mentoring, and (3) support mentors and the mentoring process within school settings. Outlining what makes a good mentor and benefits for mentors were consistent with the literature. However, these expert mentors also provided potential solutions (e.g., university support and professional development ideas) on issues such as knowing the mentee’s level of development and expectations, building a professional relationship prior to placement and the mentor’s dual role as confidant and assessor.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/494734a9d7bc4633041e870a089f35f7c91db2f2",
+   "tldr": null,
+   "influential": 7,
+   "oa_pdf": "https://researchportal.scu.edu.au/view/delivery/61SCU_INST/1267169370002368/1367456470002368"
+  },
+  {
+   "openalex": "https://openalex.org/W2886114523",
+   "doi": "https://doi.org/10.1108/ijmce-04-2017-0033",
+   "title": "Re-imagining mentoring as a dynamic hub in the transformation of initial teacher education: The role of mentors and teacher educators",
+   "year": 2018,
+   "cited_by": 76,
+   "authors": [
+    "Rachel M. Lofthouse"
+   ],
+   "venue": "International Journal of Mentoring and Coaching in Education",
+   "type": "article",
+   "abstract": "Purpose Teacher education in many countries is under reform with growing differences in its form and function. This is indicative of the ongoing negotiations around the place of theory, research and practice in teachers’ professional learning. However, the demand for mentoring of trainee teachers during often extended and multiple school-based placements is a relative constant. Indeed, with the trend towards greater school-based professional experience mentoring practices become ever more critical. The paper aims to discuss this issue. Design/methodology/approach This is a conceptual paper written from the perspective of an experienced teacher educator in England, drawing on both practical experience and a body of associated research. It can be conceptualised as related to cases of practice, linked to episodes of practitioner research grounded in the ethics of the improvability of practice, the desire to meet the needs of the professional communities and a deep understanding of the demands and cultures of their workplaces. Findings Mentoring can be re-imagined as a dynamic hub within a practice development-led model for individual professional learning and institutional growth. Acting on this conceptualisation would allow mentors, trainees and other supporting teacher educators to contribute to the transformation of professional learning practices and educational contexts. Originality/value This paper goes beyond offering merely helpful guidance to participants and stakeholders in mentoring, or stipulating standards to be achieved, to considering what might be described as a hopeful or transformational stance in relation to mentoring. Teacher educators can continue to bring value to the transformation of teacher education through a focus on mentoring as an educative process.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1901f27e00e2caa77786bc226adf365d2eacaca6",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://eprints.leedsbeckett.ac.uk/id/eprint/5262/1/ReImaginingMentoringasaDynamicHubAM-LOFTHOUSE.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4387213333",
+   "doi": "https://doi.org/10.3389/feduc.2023.1240658",
+   "title": "Performance of beginning teachers in the licensure examination for teachers: a national study",
+   "year": 2023,
+   "cited_by": 75,
+   "authors": [
+    "Ethel L. Abao",
+    "Jo Ann M. Petancio",
+    "Joje Mar P. Sanchez",
+    "Gino Gasang Sumalinog"
+   ],
+   "venue": "Frontiers in Education",
+   "type": "article",
+   "abstract": "The study explored the performances of teacher education graduates in the licensure examination for teachers (LET). The descriptive-comparative research was conducted through a survey questionnaire administered online to 2,780 beginning teachers across the 16 regions in the Philippines. The findings of this study revealed that the graduates in Elementary Education (BEEd) and Secondary Education (BSEd) had satisfactory LET performances from 2017 to 2019. The comparative analysis found that these LET performances significantly vary in their examination year, degree program, specializations, examination components, locale, and type of higher education institution. Furthermore, the performance of graduates in the LET examination could be attributed to their test-taking time, college preparation, and grade point average. Hence, the graduates’ satisfactory performances and significant impact on college preparation show that teacher education institutions have aligned their offerings to the standards set by the country’s higher education and licensure system. Strengthening curricular enhancement programs, reinforcing constructive alignment, and intensifying retention policy and mentoring practices were recommended.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5df07895b34439fb464bfe37e6640a5c3819a0e0",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": "https://www.frontiersin.org/articles/10.3389/feduc.2023.1240658/pdf?isPublishedV2=False"
+  },
+  {
+   "openalex": "https://openalex.org/W2007347667",
+   "doi": "https://doi.org/10.1023/b:jost.0000031260.27725.da",
+   "title": "Toward Identifying Pedagogical Knowledge for Mentoring in Primary Science Teaching",
+   "year": 2004,
+   "cited_by": 73,
+   "authors": [
+    "Peter Hudson"
+   ],
+   "venue": "Journal of Science Education and Technology",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e7b362280a6ba81fdef1e093fb159257a61f5779",
+   "tldr": null,
+   "influential": 7,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4399117652",
+   "doi": "https://doi.org/10.1080/13611267.2024.2360605",
+   "title": "Finding the joy: effective mentoring in Teacher Education",
+   "year": 2024,
+   "cited_by": 47,
+   "authors": [
+    "Alison Glover",
+    "Mark H. Jones",
+    "A. Thomas",
+    "Leigh Worrall"
+   ],
+   "venue": "Mentoring & Tutoring: Partnership in Learning",
+   "type": "article",
+   "abstract": "Effective support of student teachers is critical to the teaching profession. This research involved student teachers and those who support student teachers on a new two-year Postgraduate teaching course. Using a range of data collection, including creative methods such as the use of artefacts, participants’ interpretations of effective mentoring were explored. It is reported that it is important that mentors volunteer for, and proactively engage in their mentoring role. Also, that sufficient time is allocated to undertake mentoring responsibilities, which include frequent mentor meetings and professional learning. Key aspects identified for effective mentoring include the importance of a trusting relationship between the student teacher and mentor; nurturing student teacher self-reflection and ensuring that student teachers observe a range of teaching styles. The implications of the findings include the improvement and development of support materials for the programme’s mentors along with sharing effective mentoring practice case studies, that showcase effective approaches in different school contexts.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/708c09424f8a70d835c0e984b500c2139cfc027e",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/13611267.2024.2360605?needAccess=true"
+  },
+  {
+   "openalex": "https://openalex.org/W3047855895",
+   "doi": "https://doi.org/10.1016/j.tate.2020.103179",
+   "title": "“Becoming” a mentor between reflective and evaluative discourses: A case study of identity development",
+   "year": 2020,
+   "cited_by": 46,
+   "authors": [
+    "Catherine Lammert",
+    "Lora DeWalt",
+    "Melissa Mosley Wetzel"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9e03ee1762917c0828ae46a3aa6d15c545149f42",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2900465452",
+   "doi": "https://doi.org/10.1080/13611267.2020.1749348",
+   "title": "I know how it feels: how online mentors help pre-service teachers negotiate practicum tensions in the third space",
+   "year": 2020,
+   "cited_by": 42,
+   "authors": [
+    "Cheri Chan"
+   ],
+   "venue": "Mentoring & Tutoring: Partnership in Learning",
+   "type": "article",
+   "abstract": "Researchers have shown that mentoring has a positive impact on student teachers’ professional learning during their practicum, but it can also be highly problematic due to the inherent power roles in mentor-mentee relationships. Via this study, I offer new insights by examining how we can leverage information technology to address the tensions associated with face-to-face mentoring. Using third space theory as a conceptual framework, I examined how group mentoring played out when it was enacted in a digital social semiotic space. Transcripts of online mentoring conversations and semi-structured interviews were analysed using genre and discourse analysis to understand how mentors helped student teachers negotiate tensions of practicum teaching, and how language is used to build ties in online learning environments. The findings suggest that when mentoring is enacted in a third space, mentors and mentees have more opportunities to contest the norms and identities that are associated with traditional mentoring practices operating in schools.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/200904ca2d810905b08efbaad1865199cd68561d",
+   "tldr": "The findings suggest that when mentoring is enacted in a third space, mentors and mentees have more opportunities to contest the norms and identities that are associated with traditional mentoring practices operating in schools.",
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4405547841",
+   "doi": "https://doi.org/10.1080/19415257.2024.2441837",
+   "title": "Mentoring in practicum: supporting student teachers’ learning to notice with collaborative observational tools",
+   "year": 2024,
+   "cited_by": 31,
+   "authors": [
+    "Beverley Goldshaft"
+   ],
+   "venue": "Professional Development in Education",
+   "type": "article",
+   "abstract": "This paper contributes to the knowledge on supportive mentoring practices in student teachers’ practicum by exploring the ways that mentoring conversations structured around a specific observational tool built on the theoretical concepts of professional noticing and collaborative reflection might support professional learning in student teachers’ practicum. An observation-grounded mentoring framework (OMF) was designed and examined in an intervention study conducted in Norway. The study used Van Es and Sherins’ framework of learning to notice (2002) in the analysis of the intervention. School-based mentor teachers and student teachers in eight practicum groups participated in the study. Data was collected from interviews, worksheets and reflective texts. The findings show that structuring mentoring conversations around observation descriptions can support student teachers’ learning to notice by helping them identify noteworthy classroom interactions and reason about what is noteworthy with peers and mentors. Moreover, findings suggest that observation-grounded mentoring conversations can nurture deeper understandings of teaching and learning and boost awareness of the purpose of teaching. The paper underscores the importance of supporting noticing development in initial teacher education and recognises the potential contribution observational tools can make.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b3de863f352db78150ff9f09c4ef10f56ce3696f",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/19415257.2024.2441837?needAccess=true"
+  },
+  {
+   "openalex": "https://openalex.org/W3025653415",
+   "doi": "https://doi.org/10.58837/chula.pasaa.59.1.3",
+   "title": "\"I would like her to…:\" ELT Student-Teachers' Reflections on Mentoring Practices",
+   "year": 2020,
+   "cited_by": 31,
+   "authors": [
+    "Esra Örsdemir"
+   ],
+   "venue": "PASAA",
+   "type": "article",
+   "abstract": "Attention to the crucial role of mentors in preparing student-teachers for their future profession has significantly increased in the past few years. However, most teacher education programmes tend to assign mentors from the present pool of teachers in schools without any special preparation (Okan & Yıldırım, 2004). This leads to mentoring practices with mentors being unaware of what is actually expected of them. Drawing on this, this study explores mentoring practices and mentor growth areas as perceived by three student-teachers in a 12-week practicum period in a Turkish English Language Teaching (ELT) context. Data was acquired through interviews and student-teacher journals in which they wrote about their experiences with their mentor. The findings revealed that while modelling of teaching and the personal attributes of the mentor were reported as the most common mentoring practices, practices related to feedback, pedagogical knowledge and system requirements were found to be employed rarely. The student-teachers reported the rarely employed mentoring practices as the mentor's possible growth areas. The study offers invaluable implications for designing and implementing mentor training programmes.",
+   "groups": [
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3037405717",
+   "doi": "https://doi.org/10.1080/13611267.2020.1783499",
+   "title": "Operationalizing the mentoring processes as perceived by teacher mentors",
+   "year": 2020,
+   "cited_by": 30,
+   "authors": [
+    "Lynn Sheridan",
+    "Hoa Thi Mai Nguyen"
+   ],
+   "venue": "Mentoring & Tutoring: Partnership in Learning",
+   "type": "article",
+   "abstract": "Mentoring plays a critical role in providing a quality professional experience for pre-service teachers in their initial teacher education. There have been numerous studies about pre-service teacher mentoring, yet actual mentoring practice still remains varied and poorly understood. Consequently, there is a need for mentoring processes that can enhance graduate teacher quality. In response to this call, this study aims to elucidate an understanding of how mentoring is operationalized, as perceived by the teacher mentor. Semi-structure interviews, with experienced teacher mentors, provided understanding on mentoring practices used within differing school contexts. These findings increase our understanding of actual mentoring processes that are used during the different phases of support for the preservice teachers. Understanding how the mentor–mentee relationship is operationalized has implications for supporting and enhancing quality mentoring experiences.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2a406530a36fd2ba1c00a9b671991862fe544bc5",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3086708552",
+   "doi": "https://doi.org/10.1080/1475939x.2020.1819397",
+   "title": "Teacher educator experiences of iPad integration in pre-service teacher education: successes and challenges",
+   "year": 2020,
+   "cited_by": 28,
+   "authors": [
+    "Gerald J. Galway",
+    "Beth Maddigan",
+    "Mary M. Stordy"
+   ],
+   "venue": "Technology Pedagogy and Education",
+   "type": "article",
+   "abstract": "In this yearlong qualitative study, situated within cognitive and social constructivist theory, the authors investigate the adoption of tablets (iPads) by a group of nine teacher educators for use in pre-service teacher instruction. Using data gathered from focus groups following each of three teaching terms, the authors examined how teacher educators represent their experiences in using tablet technology and the ways they integrate tablets into their teaching and mentoring practices. Participants were generally positive in their appraisal of tablets, citing promising applications for inquiry-based and collaborative learning, reflective teaching, exploratory pedagogy and authentic student assessment, among others. Several challenges to tablet use were identified, including technical infrastructure issues, a requirement for instructor support, concerns about equity in student access, cross-platform compatibility and the general pedagogical shift to iPads as a teaching platform. Recommendations and implications for practice are discussed.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/345b446bde04e02d048976da91a3c3c42a4884da",
+   "tldr": "This yearlong qualitative study investigates the adoption of tablets by a group of nine teacher educators for use in pre-service teacher instruction and examines how teacher educators represent their experiences in using tablet technology and the ways they integrate tablets into their teaching and mentoring practices.",
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4393981891",
+   "doi": "https://doi.org/10.1080/19415257.2024.2337772",
+   "title": "Creating communicative learning spaces in initial teacher education (ITE) with observation-grounded co-mentoring practices",
+   "year": 2024,
+   "cited_by": 27,
+   "authors": [
+    "Beverley Goldshaft",
+    "Ela Sjølie"
+   ],
+   "venue": "Professional Development in Education",
+   "type": "article",
+   "abstract": "ITE has been criticised for being disconnected, with different languages being spoken in the two learning arenas of campus and schools. Bringing people together, such as through formal university-school partnerships, is not enough to open up communicative learning spaces – sites of collaborative learning that are democratic, safe and supportive. Practicum is recognised as a capstone experience in teacher education in which the mentor’s role is crucial. However, there are significant variations in the types and quality of mentoring and only some supportive frameworks. This paper investigates what arrangements are needed to enable mentoring practices as communicative learning spaces. An intervention was designed that structured conversations between student teachers, school-based mentor teachers and university-based teacher educators around an observation-grounded mentoring framework (OMF). Data was gathered from completed worksheets, reflection logs, and interviews and analysed through the lens of practice architectures. We explore issues of knowledge and power in the facilitation of learning when university-based teacher educators visit the school, and classroom observations frame the mentoring conversations. Findings show that the OMF offered a shared language for tripartite mentoring conversations as communicative learning spaces. The paper contributes to knowledge about supportive mentoring practices in ITE.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ba95d91a2a758b93992975747ebce8a7e9b5f692",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.1080/19415257.2024.2337772"
+  },
+  {
+   "openalex": "https://openalex.org/W3141839475",
+   "doi": "https://doi.org/10.1007/s40841-021-00198-0",
+   "title": "Challenges for Mentors in Working with Secondary School Pre-service Teachers",
+   "year": 2021,
+   "cited_by": 26,
+   "authors": [
+    "Ngaire Hoben"
+   ],
+   "venue": "New Zealand Journal of Educational Studies",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/fe2e0ece9a7b58c83e465c18823c616ace1afbf6",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4389281884",
+   "doi": "https://doi.org/10.1016/j.tate.2023.104410",
+   "title": "Host or teacher of teaching? Examining mentors’ tacit theories of student teacher learning",
+   "year": 2023,
+   "cited_by": 25,
+   "authors": [
+    "Kavita Kapadia Matsko",
+    "Jamie Wallace",
+    "Sharon Feiman‐Nemser",
+    "Karen Moore Hammerness",
+    "Sarah Schneider Kavanagh"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9127b0bc2cfcdec7730c3dc9fd8c62fe5c6ec6ef",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4402356685",
+   "doi": "https://doi.org/10.1007/s13384-024-00770-9",
+   "title": "Addressing the hidden labour of mentoring preservice teachers",
+   "year": 2024,
+   "cited_by": 24,
+   "authors": [
+    "Allison Byth"
+   ],
+   "venue": "The Australian Educational Researcher",
+   "type": "article",
+   "abstract": "This study responds to an imperative for increased support and recognition of mentor teachers within Australian initial teacher education (ITE) programs in response to recent reviews highlighting mentor teachers’ critical role in preparing classroom-ready graduate teachers. By addressing the recurrent challenges faced by mentor teachers, such as hidden labour, this research aims to bridge the discrepancy between the crucial nature of the mentor role and the inadequate resourcing of this work. Through participatory action research (PAR), the paper reports how eight school-based coaches, as participants, instigated support mechanisms to address the recurrent challenges faced by 78 mentor teachers in one ITE–school partnership. Using qualitative methods, the research underscores the significance of dedicating time to enhance effective mentoring practices within ITE.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/08132ad1f58093fcf21a0cad84120428598bad56",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.1007/s13384-024-00770-9"
+  },
+  {
+   "openalex": "https://openalex.org/W4313247571",
+   "doi": "https://doi.org/10.29333/iji.2023.16126a",
+   "title": "Exploring the Contribution of the Five-Factor Mentoring Model in Advancing the Pre-Service Teachers’ Personal and Professional Growth",
+   "year": 2023,
+   "cited_by": 24,
+   "authors": [
+    "Elmedina Nikoçeviq-Kurti"
+   ],
+   "venue": "International Journal of Instruction",
+   "type": "article",
+   "abstract": "The five-factor mentoring model is shown as a valid framework for measuring the impact of the mentoring received by pre-service teachers in the teaching practicum, but also for the mentor training. This mentoring model involves mentors' personal attributes, system requirements, pedagogical knowledge, modelling and feedback. This study examined the perceived mentoring experiences of fourth-year preservice teachers (n=100) during their 8-week school-based teaching practicum. This mixed-method study combined quantitative and qualitative data collection and analysis. The METP (Mentoring for Effective Teaching Practice) instrument developed by Hudson et al. (2005) was used for data collection. Descriptive statistics and non-parametric tests were used in the data analysis. The semistructured interviews were conducted with 5 fourth-year pre-service teachers. The thematic analysis method was used for analyzing the interview data. Findings indicated that pre-service teachers were adequately mentored on personal attributes, while less reported was the provision of feedback by the mentors. Results indicate that pre-service teachers who taught more teaching lessons had a more positive experience with pedagogical knowledge provided by the mentors, but also received more feedback. Qualitative outcomes indicate that pre-service teachers believe they advanced their personal and professional growth when mentors shared their responsibilities with university supervisors to offer mentoring practices focused on belongingness, reflection, teacher attributes, and professionalism in teaching. This study has implications for pre-service teacher professional development during initial teacher preparation and mentor training.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1c61fee51b612072cfa732fd4b6fca98185a94fa",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://doi.org/10.29333/iji.2023.16126a"
+  },
+  {
+   "openalex": "https://openalex.org/W4302009386",
+   "doi": "https://doi.org/10.1080/13611267.2022.2127259",
+   "title": "‘Is there anything more to professionalism than knowledge?’—relating theory and practice in a university-based institutionalisation of a third space for preservice teachers",
+   "year": 2022,
+   "cited_by": 24,
+   "authors": [
+    "Eli Lejonberg",
+    "Ida Katrine Riksaasen Hatlevik"
+   ],
+   "venue": "Mentoring & Tutoring: Partnership in Learning",
+   "type": "article",
+   "abstract": "This article investigates practices that engage preservice teachers’ ideas of professionalism within the context of a university-based mentoring programme. The case is explored by observation of mentoring sessions, analysis of documents grounding the mentoring sessions, and mentor and mentee interviews. Practices are investigated through the theory of practice architectures and made the subject of a thematic analysis. The purpose of the investigation is to highlight how practices can contribute to enhancing preservice teachers’ understanding of different aspects of professionalism, particularly those related to expectations of teachers’ professional competence. The findings show how mentoring practices can contribute to widening preservice teachers’ understanding and how contextual factors, like power relations, can come into play in mentoring practices. The analyses illuminate how professionalism is being negotiated in a third space institutionalised in a campus-based mentor programme in teacher education.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bed44142a21a60b5c9d37254c33c1cdc7084f16d",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.tandfonline.com/doi/epdf/10.1080/13611267.2022.2127259?needAccess=true&role=button"
+  }
+ ]
+}

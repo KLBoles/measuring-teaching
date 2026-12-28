@@ -1,0 +1,838 @@
+{
+ "id": "esru",
+ "name": "ESRU coding of assessment conversations",
+ "query": "\"assessment conversations\" OR \"informal formative assessment\" OR ESRU",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 359,
+  "preservice": 12,
+  "preservice_math": 4
+ },
+ "by_year": {
+  "2024": 35,
+  "2026": 35,
+  "2017": 27,
+  "2023": 22,
+  "2025": 22,
+  "2019": 21,
+  "2018": 20,
+  "2022": 20,
+  "2016": 16,
+  "2020": 14,
+  "2021": 14,
+  "2012": 10,
+  "2015": 10,
+  "2014": 9,
+  "2002": 8,
+  "2009": 8,
+  "2008": 7,
+  "2005": 6,
+  "2011": 6,
+  "1992": 5,
+  "2006": 5,
+  "1998": 4,
+  "2001": 4,
+  "2013": 4,
+  "1996": 3,
+  "2004": 3,
+  "2007": 3,
+  "1994": 2,
+  "1995": 2,
+  "1997": 2,
+  "2000": 2,
+  "2003": 2,
+  "2010": 2,
+  "1937": 1,
+  "1977": 1,
+  "1988": 1,
+  "1990": 1,
+  "2027": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W2030029871",
+   "doi": "https://doi.org/10.1002/tea.20163",
+   "title": "Exploring teachers' informal formative assessment practices and students' understanding in the context of scientific inquiry",
+   "year": 2006,
+   "cited_by": 652,
+   "authors": [
+    "Maria Araceli Ruiz‐Primo",
+    "Erin Marie Furtak"
+   ],
+   "venue": "Journal of Research in Science Teaching",
+   "type": "article",
+   "abstract": "This study explores teachers' informal formative assessment practices in three middle school science classrooms. We present a model for examining these practices based on three components of formative assessment (e liciting, r ecognizing, and u sing information) and the three domains linked to scientific inquiry (epistemic frameworks, conceptual structures, and social processes). We describe the informal assessment practices as ESRU cycles—the teacher E licits a question; the S tudent responds; the teacher R ecognizes the student's response; and then U ses the information collected to support student learning. By tracking the strategies teachers used in terms of ESRU cycles, we were able to capture differences in assessment practices across the three teachers during the implementation of four investigations of a physical science unit on buoyancy. Furthermore, based on information collected in a three‐question embedded assessment administered to assess students' learning, we linked students' level of performance to the teachers' informal assessment practices. We found that the teacher who more frequently used complete ESRU cycles had students with higher performance on the embedded assessment as compared with the other two teachers. We conclude that the ESRU model is a useful way of capturing differences in teachers' informal assessment practices. Furthermore, the study suggests that effective informal formative assessment practices may be associated with student learning in scientific inquiry classrooms. © 2006 Wiley Periodicals, Inc. J Res Sci Teach",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8939cd488bfc5a0562f977f2cda003e9ef46bb26",
+   "tldr": null,
+   "influential": 39,
+   "oa_pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/tea.20163"
+  },
+  {
+   "openalex": "https://openalex.org/W1973301683",
+   "doi": "https://doi.org/10.1016/j.stueduc.2011.04.003",
+   "title": "Informal formative assessment: The role of instructional dialogues in assessing students’ learning",
+   "year": 2011,
+   "cited_by": 396,
+   "authors": [
+    "Maria Araceli Ruiz‐Primo"
+   ],
+   "venue": "Studies In Educational Evaluation",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d5b74b22a2f126445b0f5d63e0769d8b4b73d802",
+   "tldr": null,
+   "influential": 18,
+   "oa_pdf": "https://doi.org/10.1016/j.stueduc.2011.04.003"
+  },
+  {
+   "openalex": "https://openalex.org/W2151558538",
+   "doi": "https://doi.org/10.1080/10627197.2006.9652991",
+   "title": "Informal Formative Assessment and Scientific Inquiry: Exploring Teachers' Practices and Student Learning",
+   "year": 2006,
+   "cited_by": 311,
+   "authors": [
+    "Maria Araceli Ruiz‐Primo",
+    "Erin Marie Furtak"
+   ],
+   "venue": "Educational Assessment",
+   "type": "article",
+   "abstract": "What does informal formative assessment look like in the context of scientific inquiry teaching? Is it possible to identify different levels of informal assessment practices? Can different levels of informal assessment practices be related to levels of student learning? This study addresses these issues by exploring how 4 middle school science teachers used questions as a method of informal formative assessment, and compares those practices to measures of student learning. The approach to exploring each teacher's questioning practices is based on viewing whole-class discussions as assessment conversations in which the teacher has the opportunity to draw out and act on students' evolving understanding. Assessment conversations are described as consisting of four-step cycles, where the teacher elicits a question, the student responds, the teacher recognizes the student's response, and then uses the information collected to student learning. Our results indicate that the teachers whose enactment of informal formative assessment was more consistent with this model had students with higher performance on embedded assessments. This trend was also reflected in the posttest scores. In addition, we found that teachers focused more on epistemic, rather than conceptual, features of scientific inquiry in their discussions. The study underlines the importance of informal formative assessment during scientific inquiry discussions for teacher training and professional development as a way to increase student learning.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9e594ae8a99be85a277913df2bec94fd0f0d32cd",
+   "tldr": null,
+   "influential": 20,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1965290108",
+   "doi": "https://doi.org/10.1207/s15326977ea0401_2",
+   "title": "Strategies and Challenges to Changing the Focus of Assessment and Instruction in Science Classrooms",
+   "year": 1997,
+   "cited_by": 304,
+   "authors": [
+    "Richard A. Duschl",
+    "Drew H. Gitomer"
+   ],
+   "venue": "Educational Assessment",
+   "type": "article",
+   "abstract": "The improvement of science education in accord with the current science reform agenda requires the development of sophisticated instructional strategies that are grounded in a clear recognition of student understanding. We describe a pedagogical strategy, the assessment conversation, that helps teachers elicit student understanding and then use elicited and diverse student understanding as the instructional basis for achieving conceptual and reasoning goals in the classroom. We then illustrate the potential and challenges of using the assessment conversation through examples that have emerged from Science Education through Portfolio Instruction and Assessment (SEPIA), a project attempting to reform practices of assessment and instruction in middle school science classrooms. We conclude with a discussion of issues facing any substantial reform of science education.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0bb0aad8431d165b7e97d5ad1a57f0859f376927",
+   "tldr": null,
+   "influential": 15,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2072653842",
+   "doi": "https://doi.org/10.1002/tea.21054",
+   "title": "Linking a learning progression for natural selection to teachers' enactment of formative assessment",
+   "year": 2012,
+   "cited_by": 231,
+   "authors": [
+    "Erin Marie Furtak"
+   ],
+   "venue": "Journal of Research in Science Teaching",
+   "type": "article",
+   "abstract": "Learning progressions, or representations of how student ideas develop in a domain, hold promise as tools to support teachers' formative assessment practices. The ideas represented in a learning progression might help teachers to identify and make inferences about evidence collected of student thinking, necessary precursors to modifying instruction to help students advance in their learning. The study reported in this article took the novel approach of using a learning progression for natural selection to support teachers' enactment of formative assessment. Sources of data include interviews and videotapes of six high school biology teachers leading assessment conversations around the same formative assessment questions. Results indicate that while teachers picked out and made inferences about student ideas related to the learning progression during assessment conversations, they did not use all parts of the learning progression in the same way. Furthermore, several of the teachers seemed to use the learning progressions simply as catalogs of misconceptions to be “squashed” rather than drawing upon the developmental affordances offered by a learning progression. Results are framed in terms of the utility of learning progressions as supports for classroom practice. © 2012 Wiley Periodicals, Inc. J Res Sci Teach 49: 1181–1210, 2012",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/edb30393f66f8f9c2b6762e1ff1946788de15d57",
+   "tldr": "The study took the novel approach of using a learning progression for natural selection to support teachers' enactment of formative assessment, and found that while teachers picked out and made inferences about student ideas related to the learning progression during assessment conversations, they did not use all parts of the learning progressions in the same way.",
+   "influential": 23,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2136982529",
+   "doi": "https://doi.org/10.1080/08957340802347845",
+   "title": "On the Impact of Formative Assessment on Student Motivation, Achievement, and Conceptual Change",
+   "year": 2008,
+   "cited_by": 225,
+   "authors": [
+    "Yue Melody Yin",
+    "Richard J. Shavelson",
+    "Carlos Cuauhtémoc Ayala",
+    "Maria Araceli Ruiz‐Primo",
+    "Paul R. Brandon",
+    "Erin Marie Furtak",
+    "Miki K. Tomita",
+    "Donald B. Young"
+   ],
+   "venue": "Applied Measurement in Education",
+   "type": "article",
+   "abstract": "Formative assessment was hypothesized to have a beneficial impact on students' science achievement and conceptual change, either directly or indirectly by enhancing motivation. We designed and embedded formatives assessments within an inquiry science unit. Twelve middle-school science teachers with their students were randomly assigned either to an experimental group (N = 6), provided with embedded formative assessment, or control group (N = 6). Teachers varied significantly as to their impact on student motivation, achievement, and conceptual change. But the impact of the formative assessment treatment on these outcomes was not statistically significant. Variation in both teachers' classroom management and the degree to which they used informal formative assessment, regardless of group, were conjectured as possible reasons for the absence of an overall formative assessment effect.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/609bfe8027583dd779c1b7d2d16a0acc7365a23f",
+   "tldr": null,
+   "influential": 10,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2068626200",
+   "doi": "https://doi.org/10.1080/09500690801953179",
+   "title": "Using Concept Cartoons in Formative Assessment: Scaffolding students’ argumentation",
+   "year": 2009,
+   "cited_by": 201,
+   "authors": [
+    "Christine Chin",
+    "Lay‐Yen Teou"
+   ],
+   "venue": "International Journal of Science Education",
+   "type": "article",
+   "abstract": "The purpose of this study was to investigate how concept cartoons, together with other diagnostic and scaffolding tools, could be used in formative assessment, to stimulate talk and argumentation among students in small groups, as part of peer‐assessment and self‐assessment; and to provide diagnostic feedback about students’ misconceptions to the teacher for teaching towards conceptual change. Two classes of Primary 5 and 6 students worked in small groups to discuss the opposing viewpoints posed by the cartoon characters, using scaffolding tools to guide their discussions and to evaluate, challenge, and document each others’ ideas. Students also used drawings to depict their ideas. The conversation from one group was audio‐taped. These tools provided a record of students’ thinking in a form that was accessible to the teacher for monitoring and feedback purposes. Findings showed dialogic talk and interactive argumentation among students where they made their reasoning visible. Students’ assertions and questions had formative potential as they encouraged exploratory and reflective discourse by drawing upon each others’ ideas. The teacher’s discursive practices, as well as her role in designing scaffolding structures for supporting ‘assessment conversations’ when using concept cartoons and in devising strategies that take into account students’ conceptual and epistemic thinking, are emphasised.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/152b07e9cf3b73c1172e0b72c483c5494a7b7d5e",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2949137804",
+   "doi": "https://doi.org/10.1080/02635143.2019.1634040",
+   "title": "Teachers’ beliefs about inquiry-based learning and its impact on formative assessment practice",
+   "year": 2019,
+   "cited_by": 128,
+   "authors": [
+    "Catarina F. Correia",
+    "Christine A. Harrison"
+   ],
+   "venue": "Research in Science & Technological Education",
+   "type": "article",
+   "abstract": "Background Inquiry pedagogy has been advocated as means to engage and motivate students to learn science. The development of teacher formative assessment practice in inquiry is key for a successful implementation of student-centred inquiry pedagogy in the classroom. Purpose This study explores secondary science teachers’ espoused beliefs about inquiry-based learning and the impact this has on their actual formative assessment practice in the classroom. Sample The study involved two experienced science teachers. Design and methods This study provides two case studies of developing practice as teachers attempt to move towards student-centred inquiry approaches. The study combines teacher semi-structured interviews, recordings of teacher–student(s) conversations in inquiry lessons, and field notes of classroom observations. Following a qualitative approach, we did a thematic analysis of teacher interviews to infer teachers’ espoused beliefs about inquiry-based learning and about their perceptions of their role as teachers in inquiry lessons. We used a combination of the ESRU model and the Convergent/Divergent assessment framework to characterise teachers’ formative assessment conversations with their students in inquiry lessons. Results Our findings show that teachers’ beliefs about inquiry are consistent with how they teach and assess inquiry, and that the promotion of student autonomy is influenced by teacher beliefs. Teachers who position themselves as facilitators adopt more open guided inquiry approaches, while teachers who position themselves as ‘shepherds’ adopt more directed approaches to inquiry. This has important implications for students’ autonomy and self-regulation in inquiry lessons.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/dd8c8671af18dc5c5dd2722ad4e413bbba11952d",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://discovery.ucl.ac.uk/id/eprint/10077664/1/CFCorreia%202019_RSTE_accepted._docx.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2939855033",
+   "doi": "https://doi.org/10.1007/s00345-019-02763-1",
+   "title": "Current status of urology surgical training in Europe: an ESRU–ESU–ESUT collaborative study",
+   "year": 2019,
+   "cited_by": 86,
+   "authors": [
+    "Diego M. Carrión",
+    "Moises Elias Rodríguez Socarrás",
+    "Guglielmo Mantica",
+    "Francesco Esperto",
+    "Angelika Cebulla",
+    "Diederick Duijvesz",
+    "Giulio Patruno",
+    "Juan Luis Vásquez",
+    "Domenico Veneziano",
+    "Jesús Díez‐Sebastián",
+    "Ali Serdar Gözen",
+    "Joan Palou",
+    "Juan Gómez Rivas"
+   ],
+   "venue": "World Journal of Urology",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/07707699d8e3601530f04c34ae18a4149780fba0",
+   "tldr": "Surgical exposure of European Urology residents for major/minimally invasive procedures, confidence in performing these procedures, and overall satisfaction with training is low, and a higher volume of cases, as well as resources for training are associated with higher individual confidence and satisfaction withTraining.",
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2113582965",
+   "doi": "https://doi.org/10.1016/j.urology.2012.07.097",
+   "title": "Knowledge and Attitude of European Urology Residents About Ionizing Radiation",
+   "year": 2012,
+   "cited_by": 83,
+   "authors": [
+    "Haluk Söylemez",
+    "Ahmet Ali Sancaktutar",
+    "Mesrur Selçuk Sılay",
+    "Necmettin Penbegül",
+    "Yaşar Bozkurt",
+    "Murat Atar",
+    "Bülent Altunoluk",
+    "Mehmet Nuri Bodakçı",
+    "Namık Kemal Hatipoğlu"
+   ],
+   "venue": "Urology",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ba5d6b4b0168945e2937e400618f4d313e93d66b",
+   "tldr": "The results of this study showed the lack of knowledge and awareness about the importance of ionizing radiation protection among urology residents in Europe, and suggest radiation safety courses in every step of medical life for doctors, especially for endourologists.",
+   "influential": 5,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W178311199",
+   "doi": "https://doi.org/10.1016/s0021-9924(97)00092-0",
+   "title": "Phonological assessment: A systematic comparison of conversation and picture naming",
+   "year": 1998,
+   "cited_by": 80,
+   "authors": [
+    "Lesley Wolk",
+    "Andrew W. Meisler"
+   ],
+   "venue": "Journal of Communication Disorders",
+   "type": "article",
+   "abstract": "The purpose of the present study was to systematically compare two methods of speech elicitation for phonological assessment: conversation and picture naming. Subjects were 13 male, phonologically impaired children (aged 4.2 to 5.11 years). All were English speaking and had received no prior speech-language therapy. The children's performance was assessed on a conversational speech task (CST) and a 162-item picture naming task (PNT) using three levels of phonological analysis. The CST and PNT generally yielded similar sound error patterns, and severity measures on the two tasks were highly correlated. However, the PNT yielded more phonological errors. It is suggested that both methods of speech elicitation are useful clinical tools for assessment. However, to obtain a thorough sample of a child's speech output, an extensive, well-designed PNT may tap the child's phonological system more deeply, may be more efficient in some cases, and may represent a good index of phonological ability.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2c7e10ae964ffe3c73e2a2a22c2c6a935da11432",
+   "tldr": "It is suggested that both methods of speech elicitation are useful clinical tools for assessment, but to obtain a thorough sample of a child's speech output, an extensive, well-designed PNT may tap the child's phonological system more deeply.",
+   "influential": 3,
+   "oa_pdf": "https://doi.org/10.1016/s0021-9924(97)00092-0"
+  },
+  {
+   "openalex": "https://openalex.org/W2791121077",
+   "doi": "https://doi.org/10.1080/1046560x.2018.1432227",
+   "title": "Enactment of Ongoing Formative Assessment: Challenges and Opportunities for Professional Development and Practice",
+   "year": 2018,
+   "cited_by": 73,
+   "authors": [
+    "Dante Cisterna",
+    "Amelia Wenk Gotwals"
+   ],
+   "venue": "Journal of Science Teacher Education",
+   "type": "article",
+   "abstract": "Formative assessment practices have been shown to improve science instruction. However, examples of teachers’ moment-to-moment informal formative assessment practices are still sparse. This multiple-case study explores the ongoing formative assessment practices of 4 in-service science teachers who participated in a statewide professional development program. We examined what teachers (can) do when enacting formative assessment with specific science content. Our findings suggest that these teachers were able to enact some components of formative assessment in a piecemeal fashion, but they tended to struggle with integrating formative assessment practices to enact seamless science instruction that was both rigorous and responsive to their students’ ideas. This was especially true as they attempted to explore and use students’ scientific ideas to push for deeper understanding. The analysis of formative assessment critical moments, however, suggests that these teachers could effectively enact aspects of formative assessment in ways that may have supported student learning of science and may have acted as stepping-stones to improve teachers’ formative assessment practices. We discuss how teachers’ current practices currently align (or do not align) with the Next Generation Science Standards and the implications of this nonalignment for the design of professional development in formative assessment in science.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7308815ae5d6d8211109104a88f5559e63e53504",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=1994&context=natrespapers"
+  },
+  {
+   "openalex": "https://openalex.org/W3027702501",
+   "doi": "https://doi.org/10.1080/10627197.2020.1766960",
+   "title": "Developing a Formative Assessment Protocol to Examine Formative Assessment Practices in the Philippines",
+   "year": 2020,
+   "cited_by": 69,
+   "authors": [
+    "Louie Cagasan",
+    "Esther Care",
+    "Pamela Robertson",
+    "Rebekah Luo"
+   ],
+   "venue": "Educational Assessment",
+   "type": "article",
+   "abstract": "This paper explores ways of capturing teachers’ formative assessment behaviors in Philippine classrooms through an observation tool. Early versions of the tool were structured using the ‘Elicit-Student response-Recognize-Use’ ESRU model. To account for the practices observed in the classroom, the observation tool was resituated to focus on Elicit (E) and Use (U) components. Both cultural and physical factors that characterize the Philippine classroom were considered to help ensure that the observation tool would reflect current practices in classrooms. Data from the tool are envisioned to inform the Philippines’ Department of Education as they embark on the development of teacher competencies in formative assessment. The final version of the tool captures the basic practices in a reliable way. The tool provides a model of increasing competency in formative assessment implementation that can be used to design teacher training modules and for professional development.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4f8137506a374de922f4ac8757c627a2f2937e73",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2163859437",
+   "doi": "https://doi.org/10.1111/1468-5949.00205",
+   "title": "It's a Nice Idea, but it's not actually Real: Assessing the Objects and Activities of Design",
+   "year": 2000,
+   "cited_by": 63,
+   "authors": [
+    "Arlene Oak"
+   ],
+   "venue": "Journal of Art & Design Education",
+   "type": "article",
+   "abstract": "This paper begins with an overview of the debate between the ideas of ‘art’ and ‘industry’ in design education, and the relationship of this debate to liberal and vocational pedagogic approaches in the education of designers. These debates are investigated with supporting examples drawn from tertiary level design education assessment conversations (known as critiques, or ‘crits’) using techniques drawn from Conversation Analysis. The analysis reveals how expectations and perceptions of design activity are articulated and reproduced within design and design education. In addition, the role of interaction in design education is briefly considered in relationship to ethical issues in design and design education.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8d821e0e8155c44a7ef5354bf9d225b1760a3dd4",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4213350614",
+   "doi": "https://doi.org/10.46743/2160-3715/2022.5145",
+   "title": "A Review of Formative Assessment Techniques in Higher Education During COVID-19",
+   "year": 2022,
+   "cited_by": 61,
+   "authors": [
+    "Daniel Asamoah",
+    "Masitah Shahrıll",
+    "Siti Norhedayah Abdul Latif"
+   ],
+   "venue": "The Qualitative Report",
+   "type": "article",
+   "abstract": "To meaningfully determine how well students have achieved learning targets, instructors must adopt specific formative assessment techniques. During the COVID-19 pandemic, existing studies have discovered the techniques instructors in higher education use in their formative assessment practices. However, there has not been any consensus on the prevalent formative assessment techniques used. In this study, we examined empirical documents to determine to what extent formative assessment has supported formal or informal techniques, or both. A total of 15 samples of published documents on the formative assessment techniques used by instructors in higher education were purposively selected and subjected to summative content analysis. The findings revealed that instructors have used more formal than informal formative assessment techniques. The most predominant techniques were paper and pencil tests. The findings imply that formative assessment in higher education amid COVID-19 has followed responsive evaluation/feedback techniques compared to assessment conversations and dialogues. This calls for the need to refocus formative assessment to include both informal and formal techniques by embracing and adapting to technologically enhanced assessment and learning.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6ac569bd2d7b1d89e422587556bf7cd771f5b567",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://nsuworks.nova.edu/cgi/viewcontent.cgi?article=5145&context=tqr"
+  },
+  {
+   "openalex": "https://openalex.org/W2982812282",
+   "doi": "https://doi.org/10.1007/s10956-019-09796-6",
+   "title": "Practicing Formative Assessment for Computational Thinking in Making Environments",
+   "year": 2019,
+   "cited_by": 59,
+   "authors": [
+    "Roxana Hadad",
+    "Kate Thomas",
+    "Mila Kachovska",
+    "Yue Yin"
+   ],
+   "venue": "Journal of Science Education and Technology",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4a12a6fd6c7c55dd32894956a1387491c80ede4f",
+   "tldr": "This study aims to provide a qualitative analysis of one lesson in the unit implementation of an informal makerspace environment that strived to be culturally responsive and found elements in the establishment of a classroom culture that can generate a continual use of informal formative assessment between instructors and students.",
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2102995841",
+   "doi": "https://doi.org/10.1046/j.1365-2214.2002.00243.x",
+   "title": "Communicating a diagnosis of developmental disability to parents: multiprofessional negotiation frameworks",
+   "year": 2002,
+   "cited_by": 58,
+   "authors": [
+    "Paul A. Bartolo"
+   ],
+   "venue": "Child: Care, Health and Development",
+   "type": "article",
+   "abstract": "It is a hard task for professionals to give and parents to receive the bad news about a child's developmental disability. This study describes how findings about four preschool children, with difficulties suspected to lie within the autistic spectrum, were negotiated with parents by two multiprofessional groups, one in a Medical (Site M) and one in an Education setting (Site E). Each assessment was undertaken over half a day, the professionals jointly interacting with the child and family. All assessment discussions were audiotaped and each participant was interviewed after the assessment. Conversation analysis showed the activation of three major social-interaction frameworks: professionals at both sites applied a parent-friendly frame, but this was complemented by a hopeful-diagnostic-formulation frame at Site M, and a defocusing-of-bad-news frame at Site E.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d7dcb400b3a644f6356f7fec51c8015a9f2dde49",
+   "tldr": "This study describes how findings about four preschool children, with difficulties suspected to lie within the autistic spectrum, were negotiated with parents by two multiprofessional groups, one in a Medical (Site M) and one in an Education setting (Site E).",
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4220864675",
+   "doi": "https://doi.org/10.1016/j.ijedudev.2022.102581",
+   "title": "The potential effects of the COVID-19 pandemic on learnings",
+   "year": 2022,
+   "cited_by": 52,
+   "authors": [
+    "Luis Ángel Monroy-Gómez-Franco",
+    "Roberto Vélez-Grajales",
+    "Luis Felipe López-Calva"
+   ],
+   "venue": "International Journal of Educational Development",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6e43e1b2301119307a5454323171ec559c77e0ff",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8920787/pdf/"
+  },
+  {
+   "openalex": "https://openalex.org/W3157257824",
+   "doi": "https://doi.org/10.1080/09500693.2021.1903617",
+   "title": "Exploring assessment in STEM inquiry learning classrooms",
+   "year": 2021,
+   "cited_by": 51,
+   "authors": [
+    "Michel Grangeat",
+    "Christine A. Harrison",
+    "Jens Dolin"
+   ],
+   "venue": "International Journal of Science Education",
+   "type": "article",
+   "abstract": "This article introduces this special issue by addressing the types of assessment practices that are possible within STEM inquiry classrooms, where the focus is on noticing, developing, and improving inquiry competencies. Three domains are explored: informal formative assessment occurring in classroom interactions; structured formative assessment when teachers or peers collect information at a planned time; ongoing evolution of teachers’ knowledge and practices. We analyse how classroom formative assessment practices develop alongside and support inquiry learning. We report on how STEM teachers might be supported in transforming their teaching practices and assessment methods in tandem. We focus on the role of classroom discussion to challenge students’ ideas and make explicit their reasoning. We highlight how interactions between teachers and students support students in being more active in the assessment process. Combining inquiry learning with adapted assessment practices requires teachers to make significant changes to their practices. They need to be aware of how students develop their learning. Such professional moves are complex because implementing formative and summative assessments in a complementary manner remains a challenge for teachers and researchers. We emphasise how the collaboration between researchers and teachers support teachers in making changes to their professional knowledge, beliefs, and classroom practices.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/834cca93abf0d0fc3481df7b7a3cff0f98be5b5b",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2953865555",
+   "doi": "https://doi.org/10.1177/0265532219857066",
+   "title": "Reference to a past learning event as a practice of informal formative assessment in L2 classroom interaction",
+   "year": 2019,
+   "cited_by": 51,
+   "authors": [
+    "Nilüfer Can Daşkın",
+    "Çiler Hatipoğlu"
+   ],
+   "venue": "Language Testing",
+   "type": "article",
+   "abstract": "In this study we are concerned with the informal dimension of formative assessment (FA) in an L2 classroom. We examine those instances that are embedded into everyday learning activities and that emerge in and through classroom interaction contingently, continuously and flexibly. Drawing on the methodological underpinnings of Conversation Analysis (CA), we uncover the emergence of instances of reference to a past learning event (RPLE) in L2 classroom interaction and highlights its relevance to informal FA. Data from a corpus of video-recordings of an EFL classroom in a preparatory school at tertiary level are presented. It is seen that RPLEs occur when the teacher contingently extends the main instructional activity to focus on what was presented interactionally earlier. In this way, the teacher seeks evidence of student knowledge and understanding and/or acts on the negative evidence already elicited in order to enhance learning and shape instruction. The analysis of RPLE instances also brings evidence for the relation between learning and assessment together with the tracking of language learning behaviour in subsequent learning events from the perspective of CA-SLA. As a result, this study bridges a gap between language assessment and classroom research by suggesting that teachers’ ability to informally assess for formative purposes is an integral part of their classroom interactional competence.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/19b73ba6ff86c78a82cfe48448735af4f99976d0",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://hdl.handle.net/11511/35143"
+  },
+  {
+   "openalex": "https://openalex.org/W2578003853",
+   "doi": "https://doi.org/10.1080/09500693.2016.1274921",
+   "title": "From the teacher’s eyes: facilitating teachers noticings on informal formative assessments (IFAs) and exploring the challenges to effective implementation",
+   "year": 2017,
+   "cited_by": 50,
+   "authors": [
+    "Asli Sezen‐Barrie",
+    "Gregory J. Kelly"
+   ],
+   "venue": "International Journal of Science Education",
+   "type": "article",
+   "abstract": "This study focuses on teachers’ use of informal formative assessments (IFAs) aimed at improving students’ learning and teachers’ recognition of students’ learning processes. The study was designed as an explorative case study of four middle school teachers and their students at a charter school in the northeastern U.S.A. The data collected for the study included a history of teaching questionnaire, video records of the teachers’ IFA practices, ethnographic interviews with teachers, and field notes from classroom observations. These data were analysed from a sociolinguistic perspective focusing on the ways that classroom discourse and reflective interview conversations constructed ways of viewing assessment. The findings from the analysis of the classroom discourse showed that teachers use three different types of IFA cycles, labelled as connected, non-connected, and repeating. Teachers’ reflections on video cases show that teachers can learn to view in-the-moment interactions in new ways that can guide IFAs. We concluded that teachers’ perspectives on the effectiveness of IFAs are an important, but often neglected, part of building a robust, interactive classroom assessment portfolio.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c424fa1e4126454c54daacdea0e1b893b3403f93",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2598014731",
+   "doi": "https://doi.org/10.1111/emip.12143",
+   "title": "Exploring the Utility of Sequential Analysis in Studying Informal Formative Assessment Practices",
+   "year": 2017,
+   "cited_by": 42,
+   "authors": [
+    "Erin Marie Furtak",
+    "Maria Araceli Ruiz‐Primo",
+    "Roger A. Bakeman"
+   ],
+   "venue": "Educational Measurement: Issues and Practice",
+   "type": "article",
+   "abstract": "Formative assessment is a classroom practice that has received much attention in recent years for its established potential at increasing student learning. A frequent analytic approach for determining the quality of formative assessment practices is to develop a coding scheme and determine frequencies with which the codes are observed; however, these frequencies do not necessarily reflect the temporal and sequential nature of teacher–student interactions. In this article, we explore the utility of sequential analysis as an alternative strategy to capture the nature of informal formative assessment interactions that take place in whole‐classroom conversations as compared to frequencies alone. We coded transcriptions of video recordings of four middle school science teachers' whole‐class discussions about density for different types of teacher statements associated with effective approaches to formative assessment, as well as the quality of the ideas students shared. Using sequential analysis, we then calculated transitional probabilities and odds ratios for those sequences. Results indicate that sequential analysis revealed differences across the four classrooms analyzed, particularly with respect to the way teachers responded to different kinds of student ideas. Recommendations are framed for the future use of sequential analysis in studying formative assessment classroom practice.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/73ef840b9bb1c1b72e152fb5725bfbeb37e81a09",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1523697338",
+   "doi": null,
+   "title": "Informal Formative Assessment of Students' Understanding of Scientific Inquiry. CSE Report 639.",
+   "year": 2004,
+   "cited_by": 42,
+   "authors": [
+    "Maria Araceli Ruiz‐Primo",
+    "Erin Marie Furtak"
+   ],
+   "venue": null,
+   "type": "report",
+   "abstract": "findings and opinions expressed in this report do not reflect the positions or policies of the National",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2045641239",
+   "doi": "https://doi.org/10.1029/98tc02762",
+   "title": "Crustal structure of the Middle Urals: Results from the (ESRU) Europrobe seismic reflection profiling in the Urals experiments",
+   "year": 1998,
+   "cited_by": 42,
+   "authors": [
+    "Christopher Juhlin",
+    "M. Friberg",
+    "Helmut Echtler",
+    "T. Hismatulin",
+    "Alexander V. Rybalka",
+    "Alan G. Green",
+    "J. Ansorge"
+   ],
+   "venue": "Tectonics",
+   "type": "article",
+   "abstract": "As a contribution to Europrobe's seismic reflection profiling in the Urals (ESRU) project, three overlapping seismic reflection data sets were acquired in the Middle Urals. A 56 km long profile was registered over the Europe‐Asia suture, two 25 km long intersecting profiles were collected over the Urals superdeep borehole (SG4), and an 80 km long profile was recorded eastward extending east toward the West Siberian Basin. Reflections on the seismic sections delineate several major middle to late Paleozoic thrust zones in the upper crust. These thrust zones have a bivergent geometry with westerly vergence west of the Uralian orogenic axis and easterly vergence to the east. The principal terrane boundaries are the Main Uralian Thrust Fault in the west and the Trans‐Uralian Thrust Zone in the east. Normal faults are spatially associated with former thrust faults, or they crosscut them. The thrust and normal faults can be confidently correlated with surface geological features. Near‐vertical and wide‐angle seismic reflection profiling reveals thickening of the crust from about 45 km to approximately 53 km below the central axis of the Urals. East and west of the root zone, the lower crust is reflective, particularly toward the West Siberian Basin. We interpret the reflectivity of the crust below the East European Craton as pre‐Uralian, whereas that toward the West Siberian Basin is interpreted as late orogenic. Although the principal tectonic features imaged by the seismic sections are probably of Paleozoic age, a post‐Paleozoic origin for the lower crustal reflectivity in the east cannot be ruled out.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6dac46be2e5bc562e0e0a886be774f50d2ccebbd",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1975913204",
+   "doi": "https://doi.org/10.1016/s0040-1951(97)00288-6",
+   "title": "Seismic reflection fabrics of continental collision and post-orogenic extension in the Middle Urals, central Russia",
+   "year": 1998,
+   "cited_by": 39,
+   "authors": [
+    "James H. Knapp",
+    "C.C. Diaconescu",
+    "M.A. Bader",
+    "Vadim B. Sokolov",
+    "Sergey N. Kashubin",
+    "Alexander V. Rybalka"
+   ],
+   "venue": "Tectonophysics",
+   "type": "article",
+   "abstract": "Deep seismic reflection surveys in the Middle Urals, central Russia, provide the basis for a revised structural and tectonic interpretation of late Paleozoic continental collision and early Mesozoic post-orogenic extension in this orogen. These profiles (ESRU '93 and ESRU '95) form a transect from the former East European platform margin in the west to accreted island-arc and oceanic terranes in the east, crossing the Main Uralian fault (MUF), the principal suture zone in the Urals. The foreland of the Middle Urals is characterized by a fold-and-thrust belt developed above a gently E-dipping detachment at ∼10 km depth, and a deeper, presumably older, and previously unrecognized detachment system of probable Late Proterozoic (Baikalian) age. A large (∼5 km) frontal ramp marks the axis of the regional Kvarkush anticlinorium which dominates the foreland structure. Reflectivity in the middle and lower crust of the East European platform is inferred to be primarily a Precambrian fabric. Based on correlation of the seismic data with surface geology, the MUF is redefined spatially, seismically and structurally as the top of an ∼40°E-dipping reflective package, placing it (1) at the boundary between upper greenschist to amphibolite facies rocks of continental affinity to the west and unmetamorphosed to lower greenschist facies rocks of the Tagil island arc to the east, (2) at the primary topographic break in the Middle Urals, and (3) ∼10 km further east at this latitude than recent interpretations, but consistent with previous Russian maps. At depth, the MUF appears to merge in a listric fashion with a zone of subhorizontal mid-crustal reflectivity (∼15–20 km depth) that truncates a series of large-scale antiforms and associated W-dipping (E-vergent?) shear zones of inferred Paleozoic age across the Uralian hinterland. These relationships suggest that the MUF was reactivated as a normal fault during late- to post-orogenic evolution of the orogen. Based on interpretation of the Moho as the base of lower-crustal reflectivity, crustal thickness varies from ∼48 to 51 km (∼14–15 s) across the ESRU '93 profile, in concert with existing Russian studies showing a thickened crust beneath the Urals. To the east, on the ESRU '95 profile (beneath the Tagil island arc), a strongly W-dipping reflective package in the lower crust suggests abrupt thinning of the crust to ∼45 km (∼13 s), consistent with nearby wide-angle reflection data. At the surface, this crustal thinning coinc",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3d756bd2ff59ed255f90dad6eaa16253f6f4f0bb",
+   "tldr": "A time lock-out system including an operator circuit having a normally open lock- out switch therein and a control circuit that includes a holding switch that is responsive to the absence of an electrical signal to assume a first position and responsive toThe presence of such electrical signalto assume a second position.",
+   "influential": 1,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S0040195197002886/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3046080198",
+   "doi": "https://doi.org/10.29333/ejmste/8436",
+   "title": "Informal Formative Assessment Conversations in Mathematics: Focusing on Preservice Teachers’ Initiation, Response and Follow-up Sequences in the Classroom",
+   "year": 2020,
+   "cited_by": 28,
+   "authors": [
+    "Mihwa Park",
+    "Minju Yi",
+    "Raymond Flores",
+    "Bangtam Nguyen"
+   ],
+   "venue": "Eurasia Journal of Mathematics, Science and Technology Education",
+   "type": "article",
+   "abstract": "This study highlighted the characteristics and patterns of preservice teachers’ informal formative assessment conversations woven into mathematics classrooms. Participants were four preservice teachers from an elementary mathematics methods course whose videotaped lessons were analyzed using an analytic framework based on Initiation, Response and Follow-up (IRF) sequences. Findings indicated that the patterns of IRF sequence were varied across the preservice teachers, although they taught the same topic. We also found common patterns in their IRF sequences in that preservice teachers mainly initiated and drove classroom conversations of mathematics, while students’ roles were passive. In addition, they used frequent follow-up questions; however, most of them were closed questions intended to guide students to quickly give correct responses. Regarding feedback, their feedback were mostly made to affirm or elaborate on what students said or to clarify meanings of statements, not to explore students’ initial ideas or reasoning processes.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c41607be831afa9b1c82dde64483e9ef87284671",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.ejmste.com/download/informal-formative-assessment-conversations-in-mathematics-focusing-on-preservice-teachers-8436.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3003429602",
+   "doi": "https://doi.org/10.1007/s10763-020-10056-y",
+   "title": "Using Video-Based Interviews to Investigate Pre-service Secondary Science Teachers’ Situation-Specific Skills for Informal Formative Assessment",
+   "year": 2020,
+   "cited_by": 28,
+   "authors": [
+    "Kennedy Kam Ho Chan",
+    "King Woon Yau"
+   ],
+   "venue": "International Journal of Science and Mathematics Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/dcf0196ef68d8e4e66ece914c7d81447c7f8bfc1",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4309446731",
+   "doi": "https://doi.org/10.5817/sp2022-2-3",
+   "title": "Utilizing Informal Formative Assessment and Dialogicity During Reflections on Educational Dialogue in Mathematics",
+   "year": 2022,
+   "cited_by": 12,
+   "authors": [
+    "Sami Lehesvuori",
+    "Laura Ketonen",
+    "Markus Hähkiöniemi"
+   ],
+   "venue": "Studia paedagogica",
+   "type": "article",
+   "abstract": "In this study, educational dialogue is explored through informal formative assessment and dialogicity. We enhance the understanding of informal formative assessment and dialogicity by considering their relationship. Even though the interconnection of informal formative assessment and dialogicity is acknowledged, it has not been explicitly examined in research on educational dialogue. The data consists of video-stimulated joint reflections between mathematics student teachers and a teacher educator. The reflections were part of a teacher education program integrated in a mathematics pedagogic course. Conversational analysis was conducted to detect interactional patterns and indicators that emerged from the data. The findings show how the presence and absence of single informal formative assessment moves, such as recognizing and using learners’ ideas, contribute differently to dialogicity and educational dialogue.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/162d28e67e8769518bcf1a1499cc54926980c913",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://journals.phil.muni.cz/studia-paedagogica/article/download/33060/28316"
+  },
+  {
+   "openalex": "https://openalex.org/W7110505912",
+   "doi": null,
+   "title": "A conversation analytic study of reference to a past learning event in L2 classroom interaction: Implications for informal formative assessment",
+   "year": 2017,
+   "cited_by": 11,
+   "authors": [
+    "NİLÜFER CAN DAŞKIN"
+   ],
+   "venue": "Middle East Technical University - AVESIS",
+   "type": "dissertation",
+   "abstract": "This study sets out to investigate an unexplored phenomenon named “Reference to a Past Learning Event” (RPLE) in different L2 classroom contexts from the perspective of Conversation Analysis (CA) and CA-SLA. In doing so, it involves the analysis of a data-set that comes from a corpus of video-recordings of an EFL class (55 classroom hours) in a preparatory school at a state university in Turkey. Using CA, it investigated how teachers and students make RPLE by contingently diverging from the main activity to what was presented in past learning events in and through interaction. The micro-analysis generated models for the different sequential positioning of RPLE in teacher follow-up, response and initiation turns and in student turns. Regardless of the sequential position, RPLE confirms what is shared and establishes common ground, continuity and temporality in an instructional setting. However, it is also found that the motivation for employing RPLE varies with different sequential positions and L2 classroom contexts. Besides, the analysis demonstrated that RPLE creates learning opportunities and results in socially displayed and situated recollection of what was studied earlier not only within single learning events but also across subsequent learning events. As supplementary to the analysis of the interactional data, introspective data was gathered from stimulated recall sessions with the teachers and its analysis confirmed the conversation analytic findings but also generated additional findings. Lastly, the findings have implications for informal Formative Assessment, the description of L2 Classroom Interactional Competence and L2 teacher education.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4414681770",
+   "doi": "https://doi.org/10.1007/s10734-025-01519-8",
+   "title": "International Chinese students’ language choice as a display of assessment anxiety in a higher education context in the Anglosphere",
+   "year": 2025,
+   "cited_by": 2,
+   "authors": [
+    "Anna Filipi"
+   ],
+   "venue": "Higher Education",
+   "type": "article",
+   "abstract": "While studies of the language practices of bi/multilingual students in university English Medium Instruction in non-Anglospheric countries are well established, less attention has been paid to these practices in non-language learning university courses in the Anglosphere where the language of instruction is English. This study reports the language practices of three international Chinese students at an Australian university. The data is derived from a first-year tutorial in a teacher education course. During group tasks, the students interacted in Mandarin with each other and in English with an English-speaking local student. The focus of analysis was on the assigned discussion about assessment during which students displayed their stances to assessment. Conversation Analysis was used to analyse the data. It was revealed that students fished for information about a quiz with the local student in English so that student anxiety about assessment was a shared experience. In choosing Mandarin, the students discussed the appropriateness of fishing for further information about the local student’s performance in the quiz. The multimodal features of whispering and lowering the head when speaking Mandarin captured students’ orientations to norm breaching which treated the topic as taboo. The study has implications for practices in tutor self-reflection about their instructions and explanations, and for pedagogies that give attention to how students’ multilingualism can be used to leverage understanding.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/912bd0845445073f8e289bf79485caac4805f05b",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10734-025-01519-8.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4391449214",
+   "doi": "https://doi.org/10.4324/9781032693798-21",
+   "title": "Using authentic practice videos in formative assessment in teacher education",
+   "year": 2024,
+   "cited_by": 2,
+   "authors": [
+    "Katrine Nesje",
+    "Torunn Aanesland Strømme"
+   ],
+   "venue": "Routledge eBooks",
+   "type": "book-chapter",
+   "abstract": "In this chapter, we present insights from an innovation using digital video assessment conducted in a teacher education (TE) program at the University of Oslo. In this project, student teachers’ own practice videos are used in formative assessment conversations between student teachers and campus- and school-based teacher educators, as well as in peer assessment seminars with other student teachers. The chapter reports on a study examining how a video-based peer assessment design to promote student teachers’ reflection on and learning about teaching. Using Neil Mercer’s analytical framework to analyze the quality of various types of talk, we examine the quality of peer assessment dialogue based on authentic practice videos. The analyses show that peer assessment dialogues can take the form of accumulating talk and exploratory talk. We argue that peer assessment dialogues that take the form of exploratory talk can also be characterized by reflection and that authentic practice videos strengthen the coherence of fieldwork and coursework for student teachers. Practice videos are a new and flexible representation of the TE knowledge domain, and authentic practice videos provide new spaces for collaboration between campus-based and school-based teacher educators, fostering a common language for teaching.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2304302695",
+   "doi": null,
+   "title": "Preparing Preservice Teachers to Engage Parents through Assessment.",
+   "year": 2013,
+   "cited_by": 2,
+   "authors": [
+    "Lisa M. Mehlig"
+   ],
+   "venue": "ProQuest LLC eBooks",
+   "type": "book-chapter",
+   "abstract": "The purpose of this study is to determine the degree to which activities within an undergraduate teacher education course in classroom assessment prepared preservice teachers for engaging parents in their children's education. Research indicates that few preservice teachers enter their first classrooms prepared, specifically in the areas of complex tasks such as assessment and parent engagement. Moreover, sound practices in assessment and parent engagement have been demonstrated to have positive impact on student achievement. If designed appropriately, professional development activities for preservice teachers can develop their knowledge, skills, and professional efficacy to enhance student achievement. To address this, preservice teachers enrolled in a classroom assessment course in an elementary teacher education program in a Midwestern U.S. university were given a set of role-playing activities requiring them to consider and respond to typical assessment conversations teachers often have with parents. These role playing activities included (a) explaining to parents the instructional and assessment frameworks used to address the learning needs of students in a class, (b) discussing a recent change in performance with two parents (one whose child improved and one whose child declined), (c) resolving a complaint from a parent about a child's grade, and (d) explaining and interpreting a child's standardized achievement results with a parent. Through a secondary analysis of data, the degree to which these activities did, indeed, prepare the preservice teachers for engaging parents through assessment was studied. As such, a pre-post measure design was used to test whether the experimental group improved as compared to another section (control group) of the assessment class that did not participate in the role-playing activities. Results indicated that participants in the experimental group gained more knowledge about parent engagement and communicating with parents than the control group but did not change in efficacy as compared to the control. Coding and analysis of the preservice teachers' role-playing assignments demonstrated that most of them gained valuable skills in working with parents on assessment issues, and the preservice teachers in the experimental group endorsed the role-playing activities as being valuable for their education as teachers. Results are discussed in terms of possible implications for teacher education.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W7248770035",
+   "doi": "https://doi.org/10.1039/d6rp00195e",
+   "title": "The enactment of planned pedagogical content knowledge through formative assessment in chemical equilibrium",
+   "year": 2027,
+   "cited_by": 0,
+   "authors": [
+    "Itumeleng Francinah Mokgabudi",
+    "Ernest Nkosingiphile Mazibe"
+   ],
+   "venue": "Chemistry Education Research and Practice",
+   "type": "article",
+   "abstract": "This study explores the enactment of planned pedagogical content knowledge (plPCK) about chemical equilibrium through formative assessment (FA) in two South African Grade 12 Physical Sciences classrooms. Using a qualitative case study design, data on plPCK were collected through Content Representation (CoRe) tools and semi-structured interviews, while classroom observations were used to examine FA interactions. The study was framed by the Refined Consensus Model (RCM) of PCK using PCK components described in the Grand Rubric, while FA was examined through the Elicit–Student response–Recognise–Use (ESRU) model. The findings show that while both teachers demonstrated well-developed plPCK, differences emerged in its enactment. A teacher who effectively elicited learner thinking created opportunities to recognise and use responses to adjust instruction, address misconceptions, and support conceptual understanding. In contrast, limited elicitation constrained opportunities to recognise and respond to learner thinking, thereby reducing the effectiveness of FA interactions. This study recommends that teacher education and professional development should prioritise strengthening teachers’ FA practices, as these practices uncover evidence of understanding or lack thereof to inform subsequent instructional moves, especially in conceptually demanding topics.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3bd269f25bb6e023ba62d31894621b82e641a47d",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://pubs.rsc.org/rp/article-pdf/doi/10.1039/d6rp00195e/15231578/d6rp00195e.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W7239550630",
+   "doi": null,
+   "title": "THE IMPACT OF EXPLORATORY PRACTICE WORKSHOPS ABOUT INFORMAL FORMATIVE ASSESSMENT AND LANGUAGE-RELATED EPISODES ON PRE-SERVICE TEACHERS' PROFESSIONAL DEVELOPMENT",
+   "year": 2024,
+   "cited_by": 0,
+   "authors": [
+    "Fatma KAFA"
+   ],
+   "venue": "Erciyes University - AVESIS",
+   "type": "dissertation",
+   "abstract": "Bu çalışmada, Resmi Olmayan Biçimlendirici Değerlendirme ve Dil Odaklı Kesitleri derinlemesine inceleyen Keşif Uygulamalarının öğretmen adaylarının mesleki gelişimi üzerindeki etkisi incelenmiştir. Uygulamalar, Keşif Uygulaması, Resmi Olmayan Biçimlendirici Değerlendirme ve Dil Odaklı Kesitler üzerine Keşif Uygulamaları üzerine çalıştaylar ve Dil Odaklı Kesit dağıtımı ve sıklıkları üzerine işbirlikçi yazma etkinliğini içermiştir. Bu çalıştayların etkililiğini analiz etmek için katılımcılara ön testler ve son testler uygulanmıştır ve düşünceleri tamamlayıcı veri toplama aracı olarak dahil edilmiştir. Veriler için yorumlayıcı fenomenolojik analizin yanı sıra tematik analiz ve betimleyici istatistik yöntemi kullanılmıştır. Analiz öğretmen adaylarının mesleki gelişimindeki çeşitli gelişmeleri ortaya çıkarmıştır ve kavramsal anlayış, analiz becerileri ve bağlamsal farkındalığı kapsayan kapsamlı bir çerçeve sağlamıştır. Sonuçlar, öğretmen adaylarının pedagojik becerilerinin arttığını göstermiştir ve etkili dil öğretimi sunma yeterliliklerine katkıda bulunmuştur. Ayrıca, çalışma öğretmen adaylarına sürekli ve zamanında geri bildirim sağlama ve bilgiye dayalı ders planlama kararları alma konusunda güç kazandırmıştır, böylece öğretmen adaylarını gerçek dünyadaki sınıfların zorluklarına hazırlamıştır.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W1599029145",
+   "doi": null,
+   "title": "Prospective mathematics teachers' conceptions of informal formative assessment",
+   "year": 2014,
+   "cited_by": 0,
+   "authors": [
+    "Adrijana Mastnak"
+   ],
+   "venue": "Repository of the University of Ljubljana (University of Ljubljana)",
+   "type": "dissertation",
+   "abstract": "In theoretical part of master's thesis is presented the understanding of concepts related to the assessment and its purpose, conceptualising the concept of informal formative assessment, methods of informal assessement and review of the research about understanding and implementation of assessment (mostly informal). In empirical part of master's thesis we want to find out the prospective mathematics teachers' conception of informal assessment and if there are any differences in their conception based on study program (two-subject teachers: mathematics and ..., primary student teachers) and the year of their studies (2nd and 4th year). On the basis of the findings of the research in this paper, we propose more systematic discussions of different methods of informal assessment, mainly the suitability of using the different methods related to different factors and to evaluate this methods considering the subjectivity. Primary student teachers have more deficits in conception of the informal assessment, that is why we propose more emphasis on this part during the studying process as well as the knowing the different methods and the ways of implementation of this methods for maximize quality teaching. At the same time they would be more aware of the mening of this methods for effective teaching.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2345461989",
+   "doi": null,
+   "title": "การพัฒนาหลักสูตรการสืบเสาะหาความรู้เชิงแนะนำโดยใช้ความเข้าใจก่อนเรียนเป็นฐาน เพื่อเสริมสร้างความเข้าใจเรื่องการสืบเสาะหาความรู้ การนำไปใช้ในชั้นเรียน และแก่นความคิดรวบยอดที่มีต่อการสอนของนิสิตครูวิทยาศาสตร์",
+   "year": 2014,
+   "cited_by": 0,
+   "authors": [
+    "Thanee Junnang"
+   ],
+   "venue": "JOURNAL OF EDUCATION KHON KAEN UNIVERSITY",
+   "type": "article",
+   "abstract": "งานวิจัยนี้ศึกษาผลของการใช้หลักสูตรการสืบเสาะหาความรู้เชิงแนะนำโดยใช้ความเข้าใจก่อนเรียนเป็นฐานเพื่อเสริมสร้างความเข้าใจเรื่องการสืบเสาะหาความรู้ การนำไปใช้ในชั้นเรียนและแก่นความคิดรวบยอดที่มีต่อการสอนของนิสิตครูวิทยาศาสตร์ หลักสูตรประกอบด้วย 1)การตรวจสอบความเข้าใจก่อนเรียนเพื่อใช้เป็นข้อมูลพื้นฐาน2)กิจกรรมการเรียนรู้แบบสืบเสาะหาความรู้เชิงแนะนำ 3)การเขียนสะท้อนความคิดของแก่นความคิดรวบยอดเกี่ยวกับการสอน ทดลองหลักสูตรโดยนิสิตครูวิทยาศาสตร์อาสาเข้าร่วมจำนวน 23 คน ใช้การเก็บข้อมูลก่อนและหลังการใช้หลักสูตร เพื่อประเมินความเปลี่ยนแปลงของความเข้าใจเรื่องการสืบเสาะหาความรู้ ความสามารถในการนำไปใช้ และแก่นความคิดรวบยอดเกี่ยวกับการสอนผลการวิเคราะห์ข้อมูล พบว่า ภายหลังจากเรียนรู้ด้วยหลักสูตร ผู้เข้ารับการอบรมเข้าใจกระบวนการสืบเสาะหาความรู้ว่าเป็นกระบวนการค้นหาความรู้ที่นักวิทยาศาสตร์ใช้ในการทำงาน ในส่วนของการออกแบบการจัดการเรียนรู้แบบสืบเสาะหาความรู้ ผู้เข้ารับการทดลองใช้โครงสร้างของห้าคุณลักษณะสำคัญของการสืบเสาะหาความรู้แทนการใช้โครงสร้าง 5E เพียงอย่างเดียว ในส่วนของแก่นความคิดรวบยอดที่มีต่อการสอนผู้เข้ารับการทดลองเข้าใจว่าผู้เรียนมีศักยภาพในการเรียนรู้ที่ไร้ขีดจำกัด การค้นพบนี้บ่งชี้ว่าเมื่อนิสิตครูวิทยาศาสตร์เข้าใจการสืบเสาะหาความรู้ว่า เป็นกระบวนการที่นักวิทยาศาสตร์ใช้ในการศึกษาค้นคว้าความรู้ใหม่ ๆ ส่งผลให้นิสิตครูวิทยาศาสตร ์มองเห็นผู้เรียนว่ามีศักยภาพในการเรียนรู้และสามารถเรียนรู้ผ่านกระบวนการสืบเสาะหาความรู้ได้This research studied the effects of the ESRU-guided inquiry-based curriculum on pre-service scienceteachers’ understanding inquiry, practicing inquiry and core teaching conceptions. The curriculumconsisted of 1) ESRU cycle, 2) guided inquiry-based learning experience about rice farming crisis, and3) reflective writing about core teaching conceptions. There were twenty-three volunteer pre-service scienceteachers participated in the process of curriculum implementation. Research methodology was one grouppretest- posttest design in order to track the changes in pre-service science teachers’ understanding,practicing and core teaching inquiry toward science before and after the curriculum implementation. The findings indicated that after the curriculum implementation, participants understand inquiry asthe way scientists do science. For practicing inquiry after the implementation, participants used morestructure of five features of inquiry beside 5E model. Finally, core teaching conceptions of the participantschanged after the curriculum implementation, the participants understood that students have theexpandable learning ability. The findings implied that wh",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2521568891",
+   "doi": null,
+   "title": "Highly Effective Instructional Practices in High School Mathematics Classes",
+   "year": 2014,
+   "cited_by": 0,
+   "authors": [
+    "Stratton, Piper I."
+   ],
+   "venue": "ProQuest Demo Repository",
+   "type": "dissertation",
+   "abstract": "Over 40 years of research, three categories of instructional practices are consistently shown to enhance student achievement, including (a) Evidencebased (EB) Strategy Instruction, (b) Feedback, and (c) Formative Assessment. It was the hypothesis of this study that Grade 9 Algebra 1 classrooms do not routinely use these EB practices to enhance their instruction. Data was collected from 12 Algebra 1 classrooms utilizing a researcher developed systematic observation tool featuring highly effective instructional practices from the 2001 Marzano, Pickering, and Pollack and 2009 Hattie meta-analyses. Study results suggested that the frequency of EB instructional practices varied remarkably among teachers. However, the preponderance of teaching time was spent in two forms of practice with little time devoted to other EB strategies and informal formative assessment practices often lacked variety and depth. Last, the frequency or type of EB instructional practices used did not differ between classes designed for students with average math skills compared to classes designed for lower skilled students. Recommended methods for increasing the widespread use of highly effective EB instructional practices included: (a) system-wide improvements in pre-service teacher training in highly effective instructional practices, (b) more effective on-the-job professional development and implementation practices, and (c) the use of structured professional learning communities focused on improving pedagogy.",
+   "groups": [
+    "top_preservice"
+   ]
+  }
+ ]
+}

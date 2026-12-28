@@ -1,0 +1,648 @@
+{
+ "id": "unpacking",
+ "name": "Unpacking-learning-goals tasks",
+ "query": "unpacking AND (\"learning goal\" OR \"learning goals\") AND (teacher OR teachers OR preservice OR \"pre-service\")",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 41,
+  "preservice": 12,
+  "preservice_math": 7
+ },
+ "by_year": {
+  "2026": 7,
+  "2024": 6,
+  "2023": 5,
+  "2025": 5,
+  "2021": 4,
+  "2013": 2,
+  "2016": 2,
+  "2018": 2,
+  "2008": 1,
+  "2009": 1,
+  "2011": 1,
+  "2012": 1,
+  "2014": 1,
+  "2017": 1,
+  "2019": 1,
+  "2022": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W2159901897",
+   "doi": "https://doi.org/10.1007/978-1-4614-2018-7_19",
+   "title": "Understanding Student Engagement with a Contextual Model",
+   "year": 2012,
+   "cited_by": 372,
+   "authors": [
+    "Shui‐fong Lam",
+    "Bernard P. Wong",
+    "Hongfei Yang",
+    "Yi Liu"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/71b0a42b0fb3b2a3b462f5ddd2a8600bb5fa58fe",
+   "tldr": null,
+   "influential": 17,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2167449351",
+   "doi": "https://doi.org/10.5951/jresematheduc.40.5.0491",
+   "title": "Mathematical Knowledge for Teaching in Planning and Evaluating Instruction: What Can Preservice Teachers Learn?",
+   "year": 2009,
+   "cited_by": 306,
+   "authors": [
+    "Anne Morris",
+    "James Hiebert",
+    "Sandy M. Spitzer"
+   ],
+   "venue": "Journal for Research in Mathematics Education",
+   "type": "article",
+   "abstract": "The goal of this study is to uncover the successes and challenges that preservice teachers are likely to experience as they unpack lesson-level mathematical learning goals (i.e., identify the subconcepts and subskills that feed into target learning goals). Unpacking learning goals is a form of specialized mathematical knowledge for teaching, an essential starting point for studying and improving one's teaching. Thirty K–8 preservice teachers completed 4 written tasks. Each task specified a learning goal and then asked the preservice teachers to complete a teaching activity with this goal in mind. For example, preservice teachers were asked to evaluate whether a student's responses to a series of mathematics problems showed understanding of decimal number addition. The results indicate that preservice teachers can identify mathematical subconcepts of learning goals in supportive contexts but do not spontaneously apply a strategy of unpacking learning goals to plan for, or evaluate, teaching and learning. Implications for preservice education are discussed.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/31aaa13d3617fc699e3e63723f7470bb7b7e5898",
+   "tldr": null,
+   "influential": 18,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3163001032",
+   "doi": "https://doi.org/10.1080/13603116.2021.1925361",
+   "title": "Fifty ways to work with students’ diverse abilities? A video study on inclusive teaching practices in secondary mathematics classrooms",
+   "year": 2021,
+   "cited_by": 74,
+   "authors": [
+    "Susanne Prediger",
+    "Raffaele Buró"
+   ],
+   "venue": "International Journal of Inclusive Education",
+   "type": "article",
+   "abstract": "Inclusive teaching practices can be characterized as recurrent ways how teachers work with their students’ diverse abilities, but how exactly are they enacted in subject matter classrooms? The paper proposes a conceptual framework to unpack inclusive practices according to the student ability to which they refer, in five typical jobs for teachers: (a) identifying the demands for the ability, (b) differentiating learning goals, (c) compensating for low abilities, (d) enhancing abilities, and (e) addressing the abilities in joint learning. The proposed job-ability framework for inclusive teaching practices is substantiated in a video study of 25 mathematics lessons on percentages with the same curriculum material. In total, rather than 50, 133 different inclusive teaching practices were identified in 3862 sequences and structured into 20 cells. They address four abilities (from most often to least often): (1) selective attention/working memory, (2) mathematical pre-knowledge, (3) language proficiency, and (4) metacognitive regulation. The large variance of enacted practices identified within and between lessons calls for professional development that elicits, leverages, and extends the repertoire of practices. While the reported frequencies are specific to the chosen teaching unit, the job-ability framework can be transferred to other subject-matter classrooms and used in professional development programs.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5f1ea0dbd4d0781ec37a0acdbf32b862d7965492",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/13603116.2021.1925361?needAccess=true"
+  },
+  {
+   "openalex": "https://openalex.org/W3145281271",
+   "doi": "https://doi.org/10.48550/arxiv.1306.4947",
+   "title": "Machine Teaching for Bayesian Learners in the Exponential Family",
+   "year": 2013,
+   "cited_by": 71,
+   "authors": [
+    "Xiaojin Zhu"
+   ],
+   "venue": "neural information processing systems",
+   "type": "conference-paper",
+   "abstract": "What if there is a teacher who knows the learning goal and wants to design good training data for a machine learner? We propose an optimal teaching framework aimed at learners who employ Bayesian models. Our framework is expressed as an optimization problem over teaching examples that balance the future loss of the learner and the effort of the teacher. This optimization problem is in general hard. In the case where the learner employs conjugate exponential family models, we present an approximate algorithm for finding the optimal teaching set. Our algorithm optimizes the aggregate sufficient statistics, then unpacks them into actual teaching examples. We give several examples to illustrate our framework.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b57ba8da2e28609a112cb89ba0ce7c288af8e208",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "http://arxiv.org/pdf/1306.4947"
+  },
+  {
+   "openalex": "https://openalex.org/W2461608901",
+   "doi": "https://doi.org/10.1177/016146811311500303",
+   "title": "Making Learning the Object: Using Cultural Historical Activity Theory to Analyze and Organize Student Teaching in Urban High-Needs Schools",
+   "year": 2013,
+   "cited_by": 63,
+   "authors": [
+    "Lauren Anderson",
+    "Jamy Stillman"
+   ],
+   "venue": "Teachers College Record: The Voice of Scholarship in Education",
+   "type": "article",
+   "abstract": "Background/Context Student teaching represents a critical component of most teacher education programs. However, there is significant variation both in the contextual factors that preservice teachers (PSTs) encounter in their field placements and in the ways that teacher educators mediate PSTs’ learning in relation to those placements. In this article, Cultural Historical Activity Theory (CHAT) provides the theoretical framework for considering this complex endeavor. Purpose/Objective This article unpacks a salient excerpt from an interview that was conducted as part of a larger qualitative study focused on situating student teaching in urban high-needs schools. The authors use one participant's description of her student teaching experience as a starting point for mapping the contextual factors that appeared to mediate her practice—and her learning about practice—in her placement. The authors then consider how teacher educators might have better supported the student teacher, thereby enhancing her own and her students’ learning. Conclusions/Recommendations The authors conclude that conceptualizing student teaching through an activity system lens affords teacher educators the opportunity to think about student teaching in more contextualized ways, to set clearer, context-specific learning goals, and to strategically re-mediate PSTs’ learning in relation to those goals. Implications include recommendations for deepening collaboration with cooperating teachers and otherwise working to build coherence across university-based and field-based settings in an era of high-stakes accountability.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1b330393330ecb1fbe67c3afba972ace9cffbfd1",
+   "tldr": null,
+   "influential": 7,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3127689532",
+   "doi": "https://doi.org/10.1016/j.lcsi.2021.100500",
+   "title": "Using linguistic ethnography as a tool to analyse dialogic teaching in upper primary classrooms",
+   "year": 2021,
+   "cited_by": 54,
+   "authors": [
+    "Fiona Maine",
+    "Anna Lindroos Cermakova"
+   ],
+   "venue": "Learning, Culture and Social Interaction",
+   "type": "article",
+   "abstract": "The features of dialogic classrooms are well researched and theorised, yet the nuanced actions of dialogic teachers as they enable such a context are less well defined. This study takes a linguistic ethnographic approach to unpack the subtle differences in approach that three teachers take in their primary classrooms. The study is uniquely positioned in that all teachers were part of a larger project where they engaged in a series of lessons promoting dialogic interactions and discussions that aimed to foster tolerance, empathy and inclusion. As such they followed the same lesson plan – though each took the discussion in a different direction. Results find that analysis at macro and micro level, drawing on linguistic ethnographic methodology, in addition to well-established modes of dialogic analysis, highlighted the importance of seemingly minor discourse features that had significant impact on the resulting responses from children. Additionally, in all classes a common ethos of community and shared commitment to learning goals, norms for classroom discussion, and an affective convergence of social cohesion was apparent.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/034b73d989dbf7d1f01780c80970bf28ae4edd67",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S2210656121000118/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2973430696",
+   "doi": null,
+   "title": "The 5 Practices in Practice: Successfully Orchestrating Mathematical Discussion in Your Middle School Classroom",
+   "year": 2019,
+   "cited_by": 34,
+   "authors": [
+    "Margaret Schwan Smith",
+    "Miriam Gamoran Sherin"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "book",
+   "abstract": "Take a deeper dive into understanding the five practices-anticipating, monitoring, selecting, sequencing, and connecting-for facilitating productive mathematical conversations in your middle school classrooms and learn to apply them with confidence. This follow-up to the modern classic, \"The 5 Practices in Practice: Successfully Orchestrating Mathematics Discussions in Your Middle School Classroom,\" shows the five practices \"in action\" in middle school classrooms and empowers teachers to be prepared for and overcome the challenges common to orchestrating math discussions. Authored by Margaret (Peg) Smith and Miriam Gamoran Sherin, with a foreword by Dan Meyer, the chapters unpack the five practices and guide teachers to a deeper understanding of how to use each practice effectively in an inquiry-oriented classroom. This book will help you launch meaningful mathematical discussion through: (1) Key questions to set learning goals, identify high-level tasks, anticipate student responses, and develop targeted assessing and advancing questions that jumpstart productive discussion--\"before\" class begins; (2) Video excerpts from real middle school classrooms that vividly illustrate the five practices in action and include built-in opportunities for you to consider effective ways to monitor students' ideas, and successful approaches for selecting, sequencing, and connecting students' ideas \"during\" instruction; (3) \"Pause and Consider\" prompts that help you reflect on an issue--and, in some cases, draw on your own classroom experience--prior to reading more about it; and (4) \"Linking to Your Own Instruction\" sections help you implement the five practices with confidence in your own instruction. The book, co-published with Corwin, and companion website provide an array of resources including planning templates, sample lesson plans and completed monitoring tools, and mathematical tasks. Enhance your fluency in the five practices to bring powerful discussions of mathematical concepts to life in your classroom.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2494753244",
+   "doi": "https://doi.org/10.1007/s10763-016-9760-8",
+   "title": "The Importance of Multiple Representations of Mathematical Problems: Evidence from Chinese Preservice Elementary Teachers’ Analysis of a Learning Goal",
+   "year": 2016,
+   "cited_by": 34,
+   "authors": [
+    "Rui Kang",
+    "Di Liu"
+   ],
+   "venue": "International Journal of Science and Mathematics Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e446c3a4e8855ea1d97302ccd1f7a2270a3e30ca",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2885719784",
+   "doi": null,
+   "title": "Video in the Middle: Purposeful Design of Video-Based Mathematics Professional Development",
+   "year": 2018,
+   "cited_by": 31,
+   "authors": [
+    "Nanette Seago",
+    "Karen Koellner",
+    "Jennifer K. Jacobs"
+   ],
+   "venue": "CU Scholar (University of Colorado Boulder)",
+   "type": "article",
+   "abstract": "In this article the authors described their exploration of a particular design element they labeled “video in the middle.” As part of the video in the middle design, the viewing of carefully selected video clips from teachers’ classrooms is sandwiched between pre- and postviewing activities that are expected to support teachers’ engagement in and learning from the video. These three elements (prevideo, video, and postvideo), taken together, comprise a videocase. Videocases can then be further sequenced to create a specified professional development (PD) curriculum. Purposeful selection of each video clip allows for coherence between the prevideo, video viewing, and postvideo activities, which in turn, supports the link between a given videocase and identified teacher learning goals. Incorporating a video in the middle design within a video-based mathematics PD environment can promote a detailed and focused examination of complex mathematical content, the relationship between pedagogical decisions and practices, and an unpacking of students’ mathematical thinking. It is essential to underscore the major role that facilitators play in video-based PD, and that the effective application of the video in the middle design is, in large part, dependent on skillful facilitation. The video in the middle design can be useful across different content areas and teacher education settings.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4402355488",
+   "doi": "https://doi.org/10.5334/uproc.160",
+   "title": "AI-Powered Curricula: Unpacking the Potential and Progress of Generative Technologies in Education",
+   "year": 2024,
+   "cited_by": 26,
+   "authors": [
+    "Duygu Bektik",
+    "Thomas Daniel Ullmann",
+    "Chris Edwards",
+    "Christothea Herodotou",
+    "Denise M. Whitelock"
+   ],
+   "venue": "Ubiquity Proceedings",
+   "type": "article",
+   "abstract": "The aim of this narrative review is to understand how Artificial Intelligence (AI), specifically generative AI (e.g. ChatGPT) is thought to be used to support teachers in content authoring and curriculum production. Our findings indicate that Generative AI is envisioned as a co-design partner in enhancing educational content such as rubrics, lesson plans, interactive exercises, analogies, reflective questions, and case studies tailored to learning goals and instructional needs. The literature suggests that the key issues with the use of ChatGPT in education can be summarised mainly around its accuracy, and reliability, and its potential to lead to plagiarism. The analysis of empirical studies on the use of generative AI in higher education revealed first insights into themes such as ChatGPT's role in administrative tasks, varied perceptions of AI, generational differences in attitudes, multifunctional roles of ChatGPT, concerns about academic integrity and need for AI literacy, and the call for teaching philosophy reform, around assessment.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1ab3670f3a20616134018033de70758872d72662",
+   "tldr": "The analysis of empirical studies on the use of generative AI in higher education revealed first insights into themes such as ChatGPT's role in administrative tasks, varied perceptions of AI, generational differences in attitudes, multifunctional roles of ChatGPT, concerns about academic integrity and need for AI literacy, and the call for teaching philosophy reform, around assessment.",
+   "influential": 0,
+   "oa_pdf": "https://ubiquityproceedings.com/articles/160/files/678a092e3b014.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4416247529",
+   "doi": "https://doi.org/10.1007/s10956-025-10275-4",
+   "title": "The Transformative Collaboration of Human Intelligence and Artificial Intelligence in Designing Knowledge-in-Use Science Assessment for Learning",
+   "year": 2025,
+   "cited_by": 23,
+   "authors": [
+    "Tingting Li",
+    "Joseph S. Krajcik",
+    "Rand J. Spiro"
+   ],
+   "venue": "Journal of Science Education and Technology",
+   "type": "article",
+   "abstract": "This study investigates how human and artificial intelligence (AI), specifically GPT-4, can collaborate to design knowledge-in-use science assessments aligned with three-dimensional (3D) learning goals. Using a design-based research approach grounded in Evidence-Centered Design and the NGSA framework, we guided GPT-4 through structured development processes supported by interdisciplinary expert feedback. Focusing on two NGSS performance expectations (3-PS2-1 and 3-LS4-3), we examined how human scaffolding—prompt design, expert evaluation, and iterative refinement—shaped the quality, equity, and classroom usability of AI-generated tasks. Findings indicate that GPT-4, when supported by principled human guidance, can co-produce standards-aligned and instructionally relevant assessments. We identified three key supports for productive human–AI collaboration: unpacked disciplinary goals, structured prompts aligned with learning performances, and expert-informed exemplars. Expert feedback improved linguistic accessibility, cultural relevance, and 3D integration across iterations. Notably, GPT-4 began anticipating feedback categories over time, suggesting emerging responsiveness to design expectations. This work offers practical insights into using generative AI as a collaborative design partner—rather than an automated tool—to support the development of equity-focused, NGSS-aligned classroom assessments. We propose a transferable refinement framework that can guide teachers, designers, and developers in producing high-quality tasks, particularly in under-resourced settings. By making the co-design process visible, this study contributes to the growing field of human–AI collaboration in education and offers actionable design heuristics for integrating AI into formative assessment practice.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c1e77ee4c0260c1d52ed200819029425c84c0508",
+   "tldr": "A transferable refinement framework that can guide teachers, designers, and developers in producing high-quality tasks, particularly in under-resourced settings is proposed that can guide teachers, designers, and developers in producing high-quality tasks.",
+   "influential": 2,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10956-025-10275-4.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4292707461",
+   "doi": "https://doi.org/10.1007/s11191-022-00370-y",
+   "title": "Representations of the Nature of Science in South African Physical Sciences Textbooks on Electricity and Magnetism",
+   "year": 2022,
+   "cited_by": 20,
+   "authors": [
+    "Yi‐Fen Yeh",
+    "Thasmai Dhurumraj",
+    "Umesh Dewnarain Ramnarain"
+   ],
+   "venue": "Science & Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a78e1e2b469c73e0d9712d0ebb8d338d201edfc2",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4200515054",
+   "doi": "https://doi.org/10.1016/j.compedu.2021.104396",
+   "title": "Who's got the power? Unpacking three typologies of teacher practice in one-to-one computing classrooms in Finland",
+   "year": 2021,
+   "cited_by": 18,
+   "authors": [
+    "Peter Bergström",
+    "Annika Wiklund-Engblom"
+   ],
+   "venue": "Computers & Education",
+   "type": "article",
+   "abstract": "This study explores teachers' practice and aims to understand the complexity of and the difference between teacher-centred teaching and student-centred learning in the one-to-one computing classroom. Generally, prior research has examined moving from teacher-centred teaching to student-centred learning. Here, we scrutinise one-to-one computing practices in Grades 1–6 in Finland by analysing how power and control emerge from the way teachers organise the physical classroom and communicate in practice. We target variations in practical classroom orchestration as well as in how teachers reason about their practice. A mixed-method analysis was conducted in two phases, including 15 classroom observations and subsequent teacher interviews. First, a quantitative analysis displayed three clusters of ways teachers distributed power and control in their classroom orchestration. Second, the clusters were integrated in a qualitative analysis of the interviews. The findings show that the variations of teacher practice depended on their beliefs and higher-order learning goals related student autonomy in the use of material resources. It also showed a variation in the way teachers scaffolded students’ individual work and created collaborative learning opportunities. In the one-to-one computing classroom, this emerges from issues that teachers can control inside school regarding the use and organisation of material resources. However, another factor that made teachers adapt their practice was the integration of heterogeneous student groups into their classrooms.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d8159608dddb5e49cc9fb761b89ecceb67a2aa9d",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S0360131521002736/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2883389029",
+   "doi": "https://doi.org/10.1007/978-981-13-1044-7_9",
+   "title": "Unpacking Implicit Disagreements Among Early Childhood Standards for Statistics and Probability",
+   "year": 2018,
+   "cited_by": 14,
+   "authors": [
+    "Randall E. Groth"
+   ],
+   "venue": "Early Mathematics Learning and Development",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5a4d55400af861673ce0e03069b54dfdefe7745f",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4416262614",
+   "doi": "https://doi.org/10.26529/cepsj.2139",
+   "title": "Unpacking Pedagogical Knowledge of Inclusive Learning Design Among Indonesian Pre-Service Science Teachers",
+   "year": 2025,
+   "cited_by": 7,
+   "authors": [
+    "Jamil Suprihatiningrum",
+    "Iva Nandya Atika",
+    "Sumbaji Putranto",
+    "Nurul Hidayati Rofiah"
+   ],
+   "venue": "Center for Educational Policy Studies Journal",
+   "type": "article",
+   "abstract": "As science classrooms grow increasingly diverse, understanding how pre-service science teachers design inclusive learning has become a critical concern, particularly in the Indonesian context, where teacher preparation for inclusivity remains underdeveloped. The present study explores the pedagogical knowledge of 263 Indonesian pre-service science teachers using an integrated framework of Technological Pedagogical Content Knowledge, Backward Design, and Universal Design for Learning. Employing a mixed-methods sequential explanatory design, we collected quantitative data via surveys and qualitative insights from interviews with 16 participants. The results show that while participants report high levels of conceptual knowledge across all three frameworks, challenges persist in translating that knowledge into practice, especially in differentiating assessments, setting inclusive learning goals and integrating technology responsively. Teaching experience significantly influenced knowledge application, whereas gender and prior interaction with students with special education needs and disabilities did not yield significant differences. These findings highlight the need for structured, practice-based coursework and reflection within teacher education programmes in order to close the gap between inclusive ideals and classroom realities.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/29efc6e0f6b3996e35edf1ed67c2b579cb568b5e",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.cepsj.si/index.php/cepsj/article/download/2139/834"
+  },
+  {
+   "openalex": "https://openalex.org/W4400530972",
+   "doi": "https://doi.org/10.1016/j.system.2024.103364",
+   "title": "Unpacking MATESOL students’ self-regulated learning strategy use in an EAP course",
+   "year": 2024,
+   "cited_by": 7,
+   "authors": [
+    "Zhang Hong",
+    "Runyi Li",
+    "Wei Liao"
+   ],
+   "venue": "System",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d8144189da76744ba150afb01c290afc1fcd3c32",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.2139/ssrn.4577802"
+  },
+  {
+   "openalex": "https://openalex.org/W4313444347",
+   "doi": "https://doi.org/10.1007/978-3-031-17816-0_12",
+   "title": "Fostering Integrated STEM and Entrepreneurial Mindsets Through Design Thinking",
+   "year": 2023,
+   "cited_by": 6,
+   "authors": [
+    "Aaron J. Sickel"
+   ],
+   "venue": "Integrated Science",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4399422106",
+   "doi": "https://doi.org/10.34190/ejel.21.7.3529",
+   "title": "Identity Matters: A Framework for Bridging Contemporary e-Learning Theory with Online Practice",
+   "year": 2024,
+   "cited_by": 5,
+   "authors": [
+    "Paula Charbonneau‐Gowdy",
+    "Caroline Galdames"
+   ],
+   "venue": "The Electronic Journal of e-Learning",
+   "type": "article",
+   "abstract": "We are increasingly realizing that technology and its use in learning contexts is not benign. With the advent of more powerful technology tools, including Artificial Intelligence (AI) ones, combined with the historically significant changes that have occurred in education over the last four years, there are more reasons than ever to examine their influence on human beings in the process of “being educated”. The aim of our 3-year longitudinal study was to understand how programs being offered at a fully online technical higher education (HE) institution in Chile influenced the identity development of students from socio-economically and educationally disadvantaged backgrounds. A Participant Action Research (PAR) approach was adopted to the study that involved macro, meso and micro-driven changes being made to programs. These changes involved aligning the instructional design, pedagogical approaches, and technology tools of programs with contemporary e-learning theory and 21st century learning goals. Previously, we provided three in-depth reports of the evolving changes on learners’ identities - in the beginning, mid and end phases of their programs. We also reported on teachers’ perspectives of learners’ evolving identities and the transformation of their own roles and practices during the change period. In this paper, we add to those findings with the results of a recent inquiry into the perspectives of macro-level administrators who were instrumental in the collaborative effort to bring about change to the institution. In this latest study, we employed in-depth focus group and individual interviews to unpack what the change involved on the part of these decision makers in terms of their own epistemological and ontological perspectives, their roles in the institution and their future goals for the organization. The framework we have developed for schematizing the results of these previous inquiries and those of the overall longitudinal study could prove useful in other organizations that are awakening to the need to successfully put e-learning theory to practice in their institutions. The insight to be gained in this framework could add to their efforts to seek pragmatic ways to bring about systemic changes in their online programs and to graduate students with the kinds of identities and skills that will best equip them for the complex world in which they will work and live.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0f8c87e4ef9edc689d1543262864946f366ce4e2",
+   "tldr": "The aim of this 3-year longitudinal study was to understand how programs being offered at a fully online technical higher education institution in Chile influenced the identity development of students from socio-economically and educationally disadvantaged backgrounds and the results of a recent inquiry into the perspectives of macro-level administrators who were instrumental in the collaborative effort to bring about change.",
+   "influential": 0,
+   "oa_pdf": "https://academic-publishing.org/index.php/ejel/article/download/3529/2236"
+  },
+  {
+   "openalex": "https://openalex.org/W4379521109",
+   "doi": "https://doi.org/10.1007/s13394-023-00455-z",
+   "title": "The relationship between prospective teachers’ mathematics knowledge for teaching and their ability to notice student thinking",
+   "year": 2023,
+   "cited_by": 5,
+   "authors": [
+    "Sandy M. Spitzer",
+    "Christine Marie Phelps-Gregory"
+   ],
+   "venue": "Mathematics Education Research Journal",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e0f87cd913e72988b455025776669205ec4a19b5",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W191902517",
+   "doi": null,
+   "title": "Evidence of Learning: A Conversation with Jay McTighe",
+   "year": 2008,
+   "cited_by": 5,
+   "authors": [
+    "Judith Richardson"
+   ],
+   "venue": "Principal leadership",
+   "type": "article",
+   "abstract": "This article presents an interview with Jay McTighe, an educational author and consultant. In his conversation, McTighe discussed best ways to find out how well students are learning and the evidence of understanding that teachers and administrators must see. He also talked about the five steps to support appropriate assessments. These steps include: (1) Unpacking content standards and identifying the most important and enduring ideas and essential skills in each course; (2) Deciding what is acceptable evidence of achievement of learning goals; (3) Evaluating students' performance on assessments; (4) Selecting samples of student work to illustrate performance standards; and (5) Identifying needed improvement actions.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2610184023",
+   "doi": "https://doi.org/10.18260/p.25535",
+   "title": "Learning Engineering and Teaching Engineering: Comparing the Engineering Epistemologies of Two Novice Teachers with Distinct Pedagogies of Design",
+   "year": 2016,
+   "cited_by": 4,
+   "authors": [
+    "Kristen Bethke Wendell",
+    "Jessica E. S. Swenson",
+    "Tejaswini S. Dalvi"
+   ],
+   "venue": "ASEE Annual Conference & Exposition",
+   "type": "conference-paper",
+   "abstract": "This research paper describes the study of novice teachers’ epistemological framing of engineering learning and teaching. The inclusion of engineering design at all grade levels in the Next Generation Science Standards calls for efforts to create learning opportunities for teachers to learn to teach engineering. In our research on the role of engineering in elementary teacher preparation, we ask, what learning goals do new elementary teachers take up when asked to do engineering design themselves, and what learning goals do they establish when setting up engineering design tasks for students? We conducted an interpretive comparative case study with two purposefully selected cases, chosen to unpack contrasting epistemological framing of engineering. Ana and Ben participated in the same science teaching methods course and volunteered for a follow-up engineering professional development institute, which was the context for this study. Data sources included videos of the teachers solving design problems, teachers’ written and oral reflections on engineering teaching experiences, and researcher field notes from the after-school week. We generated thick descriptions of the cases of Ana and Ben and used these to develop conjectures about their engineering epistemologies. Following microethnographic methodology and strategies from discourse analysis, we re-examined transcripts and other data artifacts for confirming and disconfirming evidence of these conjectures. We found that Ana and Ben framed engineering learning as building knowledge versus delivering a product, respectively, and engineering teaching as building knowledge versus delivering knowledge. During her own engineering design, Ana took up the goal of not just meeting the needs of the client but ultimately of scientific sense-making about how something could function to meet those needs. When facilitating students’ engineering, she prioritized their agency and sense-making about design success or failure. She also engaged frequently in her own sense-making about the success or failure of her teaching moves. By contrast, when Ben worked on his own engineering designs, he took up the goal of getting the job done. When facilitating students’ engineering design, he provided particular materials and assigned prototyping tasks to deliver his knowledge about how the prototypes worked. His reflections on teaching emphasized classroom management and how to model design process steps. Our findings have implicati",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e816233286e74f363d6e5267a99fd1fe80caadb7",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://peer.asee.org/25535.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4405756636",
+   "doi": "https://doi.org/10.2991/978-2-38476-333-7_10",
+   "title": "How Do EFL Students Perceive Group Work Activity in EFL Classes? A Survey Study",
+   "year": 2024,
+   "cited_by": 3,
+   "authors": [
+    "Abd. Syakur",
+    "Moh. Hilman Fikri",
+    "Dika Ayu Solihah"
+   ],
+   "venue": "Advances in Social Science, Education and Humanities Research",
+   "type": "conference-paper",
+   "abstract": "Teachers’ interaction and students’ perceptions toward their favorable teaching style may elevate students’ motivation. Thus, the current study aims to investigate senior high school students’ perceptions toward group work in EFL classes, recruiting senior high school students and distinguishing them from the previous studies. The current study plotted a survey design underpinned by class observations (field notes) to witness the authenticity of the survey data. A convenience sampling technique was also schemed, recruiting a hundred students from a state senior high school in Malang, with fifty-one students willing to complete the questionnaire. Moreover, the study unpacked that senior high school students have a positive attitude toward the positive and negative statements about the advantages and disadvantages of students’ interpersonal group work. The students positively perceived all given items. Finally, the students’ perceptions supported their achievements since the participants drew significant scores on both aspects. Knowing the students’ perceptions may minimize misunderstandings between teachers and students and create a conducive situation for achieving learning goals. Since the present study focuses on describing students’ perceptions of the advantages, disadvantages, and the influence of perception on students’ achievement, it provokes the teachers to elaborate on other teaching techniques to elevate the motivated and unmotivated students’ proficiencies.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/de8a6cd90ee9e47cdb1a67a9e3758338ab7181b8",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.atlantis-press.com/article/126007048.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2891148689",
+   "doi": "https://doi.org/10.4324/9781315629841-8",
+   "title": "Unpacking the Climate Change Performance Expectations in the Next Generation Science Standards",
+   "year": 2017,
+   "cited_by": 3,
+   "authors": [
+    "Wendy R. Johnson",
+    "Charles Anderson"
+   ],
+   "venue": "Routledge eBooks",
+   "type": "book-chapter",
+   "abstract": "The three-dimensional structure of the performance expectations (PEs) and the connections to the NRC Framework certainly make the nature of unpacking the Next Generation Science Standards (NGSS) PEs different from previous standards, people argues that teachers and curriculum developers still have much to unpack, especially when considering interdisciplinary topics such as climate change. The NGSS have set forth important learning goals for all students that represent significant intellectual accomplishments. This chapter considers both the scientific knowledge and practices required for meeting the NGSS PEs related to climate change, as well as the learning challenges and pedagogical concerns inherent in helping students to achieve them. It continues the process of unpacking the climate-change-related PEs by moving beyond disciplinary core ideas to consider the other two dimensions of NGSS PEs: science and engineering practices and crosscutting concepts. The scientific concepts underlying global climate change intersect with social, economic, and ideological issues, which further increase their complexity.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W7135223951",
+   "doi": "https://doi.org/10.1080/14794802.2025.2609106",
+   "title": "Perspectives of questioning practice in ambitious mathematics teaching",
+   "year": 2026,
+   "cited_by": 2,
+   "authors": [
+    "Kjersti Wæge",
+    "Reidar Mosvold"
+   ],
+   "venue": "Research in Mathematics Education",
+   "type": "article",
+   "abstract": "This study investigates teachers’ sensemaking around questioning practice in ambitious mathematics teaching. Analysing data from nine co-planning sessions from a group of Norwegian teachers engaged in professional development, we unpack the sensemaking that guided their questioning practices. While aiming to align questions with learning goals and stimulate discussions, the teachers also prioritise eliciting details of students’ thinking, engaging students in mathematical explanations and arguments, giving students opportunities to make connections, generalise, and apply their strategies, and promoting problem solving without reducing cognitive challenge. This underscores the complexity and interrelated nature of questioning practice in ambitious mathematics teaching.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5c6a882d266ac701797c6d83f38cc5c663559843",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/14794802.2025.2609106?needAccess=true"
+  },
+  {
+   "openalex": "https://openalex.org/W7128492946",
+   "doi": "https://doi.org/10.1007/s10639-026-13899-0",
+   "title": "From play to practice: unpacking preschool teachers’ adoption of robotic toys through a multi-framework perspective",
+   "year": 2026,
+   "cited_by": 2,
+   "authors": [
+    "Ayşegül Şakir"
+   ],
+   "venue": "Education and Information Technologies",
+   "type": "article",
+   "abstract": "The incorporation of robotic toys in early childhood education has the potential to enrich learning through play, foster cognitive and social development, and lay the groundwork for foundational STEM skills. Yet, despite increasing recognition of their educational value, the integration of robotic toys by preschool teachers remains limited and inconsistent. This study adopts an integrated approach, combining the Task Technology Fit (TTF) and Theory of Planned Behavior (TPB) frameworks, to systematically investigate the factors influencing preschool teachers’ intentions to adopt robotic toys in classroom practice. Drawing on survey data from 742 preschool teachers across diverse institutional contexts, the study employs structural equation modeling to evaluate both technological and behavioral predictors of teachers’ intention to adopt robotic toys. The results reveal that both task-technology alignment, reflecting the perceived fit of robotic toys with play based and collaborative learning goals, and psychological constructs such as attitude, subjective norm, and perceived behavioral control, significantly shape teachers’ adoption intentions. Task technology fit emerged as a particularly strong driver, highlighting the importance of designing robotic toys that resonate with early childhood pedagogies. In addition, social encouragement and teachers’ confidence in their technological abilities play vital roles in enabling adoption. The study advances theoretical understanding by illustrating the synergistic influence of technological and behavioral determinants on teachers’ intention to adopt robotic toys, and offers practical recommendations for policymakers, curriculum designers, and educational technology developers seeking to promote meaningful and sustainable integration of robotics in preschool education.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ef7513b4db4796f45907e3abc7feb2a98bfd413d",
+   "tldr": "The results reveal that both task-technology alignment and psychological constructs, reflecting the perceived fit of robotic toys with play based and collaborative learning goals, and psychological constructs such as attitude, subjective norm, and perceived behavioral control, significantly shape teachers’ adoption intentions.",
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10639-026-13899-0.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W7236100818",
+   "doi": "https://doi.org/10.3390/educsci16111979",
+   "title": "Unpacking the Cognitive Paradox in the Self-Regulated Learning of Pakistani Pre-Service Teachers: Components, Patterns, and Configurations",
+   "year": 2026,
+   "cited_by": 0,
+   "authors": [
+    "Effat Alvi"
+   ],
+   "venue": "Education Sciences",
+   "type": "article",
+   "abstract": "Self-regulated learning (SRL) is central to teacher preparation, yet how SRL functions under constrained educational and ecological conditions remains underexplored. This study examines how the cognitive paradox manifests in the SRL of pre-service teachers (PSTs) in Pakistan, focusing on its components, the patterns that sustain it, and the configurations in which it appears. The study employed an exploratory qualitative design and conducted semi-structured interviews with 25 female PSTs enrolled in a public-sector teacher-education institution in Pakistan. Data were analyzed through an inductive–deductive approach informed by Winne and Hadwin’s model of SRL and Alvi and Gillies’ contextual account of SRL. The findings suggest that the cognitive paradox was not a single contradiction or a general deficit in regulatory capacity. Rather, it comprised several coexisting components, sustained by five recurring patterns and appearing in different configurations. Co-regulation emerged as the predominant mode of regulation and was differentiated into four forms according to where regulatory control was located. Well-being and ecology served as enabling and constraining conditions for the enactment of regulatory capacity. The findings further distinguish paradox awareness, control, and ownership. Participants could recognize contradictions without changing practice, regulate effectively without attributing success to themselves, or reconstrue their learning goals without sustaining the new approach. The study offers a contextually generated framework for describing the cognitive paradox in SRL, which requires further examination in other samples and settings.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6e0d8fd9cbf45a4412ce6f1b3c944980e880a7d7",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.mdpi.com/2227-7102/16/11/1979/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W7214373505",
+   "doi": "https://doi.org/10.59668/2802.28238",
+   "title": "Mapping an MTE’s Evolving Understanding of Critical Mathematics Teacher Education",
+   "year": 2026,
+   "cited_by": 0,
+   "authors": [
+    "Zareen Aga"
+   ],
+   "venue": "Equity Press eBooks",
+   "type": "book-chapter",
+   "abstract": "This self-study explores the “continuous mapping” of a mathematics teacher educator’s (MTE) practice while developing a Professional Learning Community (PLC) for Critical Mathematics Education (CME). I am an MTE housed inside a college of education in the Mid-Atlantic region of the United States. I teach my students about mathematics pedagogy with a deep connection to CME, emphasizing the development of students' critical consciousness. While I embed Culturally Responsive Mathematics Teaching and Teaching Mathematics for Social Justice into my instruction, I observed that these pedagogies alone are insufficient for my preservice teachers (PSTs). My students frequently experience a contrast in pedagogy as observed in field placements versus university courses. To help expand my PSTs’ understanding of mathematics education, I developed a PLC involving field experience personnel—host teachers and university supervisors—to communicate shared learning goals. Moving beyond a static report, this inquiry examines the evolving nature of an MTE’s identity while negotiating tensions between university-based theory and field-based practice. The study highlights how collaborative unpacking of CME pedagogy with field experience personnel serves as a mechanism for long-term professional sense-making. Findings, presented as evolving perspectives, reveal the emotional and pedagogical shifts required to maintain a critical mathematics stance in a shifting educational landscape.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W7215195950",
+   "doi": null,
+   "title": "When GenAI Becomes a Teaching Assistant: Bridging Foundational Gaps in Teacher Education",
+   "year": 2025,
+   "cited_by": 0,
+   "authors": [
+    "Michelle L. Hock"
+   ],
+   "venue": "The Journal for Research and Practice in College Teaching",
+   "type": "article",
+   "abstract": "This article explores how generative artificial intelligence (GenAI) was integrated into a teacher education course to address students’ disparate levels of lesson-planning readiness. Although the course focused on selecting and implementing effective instructional strategies, many students lacked foundational skills -- such as unpacking standards and writing cognitively rigorous learning goals -- that were essential to course success but not explicitly covered in the syllabus. Faced with limited instructional time and an asynchronous online format, the author leveraged GenAI as a \"teaching assistant,\" designing optional modules that taught students how to use GenAI to build lesson-planning competencies. Through screencasts and guided activities, students learned to “teach” GenAI course-specific expectations and use it to generate quizzes, analyze lesson plans, and receive formative feedback. Student work demonstrated notable improvements in lesson-planning quality, suggesting that GenAI can effectively augment instruction and address persistent problems of practice in teacher preparation.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4405764569",
+   "doi": "https://doi.org/10.47852/bonviewijce42023868",
+   "title": "How Do Non-traditional Grading Practices Promote Student Learning: Perspectives from Two Mathematics Teacher Educators",
+   "year": 2024,
+   "cited_by": 0,
+   "authors": [
+    "Shelli L. Casler-Failing",
+    "Montana Smithey"
+   ],
+   "venue": "International Journal of Changes in Education",
+   "type": "article",
+   "abstract": "This qualitative self-study, conducted as a multiple case study, investigated pre-service teachers (PSTs) experiences with non-traditional grading practices (NTGPs) in two mathematics methods courses taught by the authors – one designed for middle-grade PSTs (grades 4–8) and one designed for elementary PSTs (grades Pk-5). Archival data were analyzed through the lenses of pedagogical content knowledge (PCK), self-efficacy, and growth mindset to investigate how PSTs’ experiences with the process of NTGPs supported their learning. Additionally, the course instructors sought to explore which strategies promoted the successful implementation of NTGPs. Data comprised PSTs’ assignments/artifacts, reflections, and mid-semester and end-of-semester self-reflections as well as instructors’ reflections, data spreadsheets, and notes/debriefs from conversations conducted as part of their critical friendship. Thematic analysis was used to examine data independently by case (each course was identified as an independent case), and then, a cross-case analysis was performed, iteratively repeating for each research question. Throughout each course, feedback on assignments was provided via verbal and written comments to support PSTs’ growth in learning and understanding. Key findings describe the development of PSTs’ PCK through asking questions, unpacking feedback alongside instructors, and applying feedback to initial submissions. The findings show it is necessary to provide clear expectations, timely and detailed feedback, and access to clear rubrics aligned with learning goals and success criteria. PSTs and instructors must be willing to commit to the time required to successfully implement NTGPs. Additional findings show that PSTs can be supported by NTGPs to improve their self-efficacy and growth mindset to develop their PCK due to the reduced stress felt when instructors remove grades. However, more studies investigating NTGPs are required to support these findings. The authors reiterate that NTGPs are a work in progress and reflection is necessary after each implementation to continue to improve one’s practices for future students.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8b4e6799402b45902d6ae42b46db7b8c9a9ba1e0",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://ojs.bonviewpress.com/index.php/IJCE/article/download/3868/1224"
+  },
+  {
+   "openalex": "https://openalex.org/W84302078",
+   "doi": null,
+   "title": "Practicing the Practice: Learning How to Guide Elementary Science Classroom Discussions in a Practice-Oriented Science Methods Course.",
+   "year": 2011,
+   "cited_by": 0,
+   "authors": [
+    "Ashima Mathur Shah"
+   ],
+   "venue": "Deep Blue (University of Michigan)",
+   "type": "dissertation",
+   "abstract": "University methods courses are often criticized for telling pre-service teachers, or interns, about the theories behind teaching instead of preparing them to actually enact teaching. Shifting teacher education to be more “practice-oriented,” or to focus more explicitly on the work of teaching, is a current trend for re-designing the way we prepare teachers. This dissertation addresses the current need for research that unpacks the shift to more practice-oriented approaches by studying the content and pedagogical approaches in a practice-oriented, masters-level elementary science methods course (n=42 interns). The course focused on preparing interns to guide science classroom discussions. Qualitative data, such as video records of course activities and interns’ written reflections, were collected across eight course sessions. Codes were applied at the sentence and paragraph level and then grouped into themes. Five content themes were identified: foregrounding student ideas and questions, steering discussion toward intended learning goals, supporting students to do the cognitive work, enacting teacher role of facilitator, and creating a classroom culture for science discussions. Three pedagogical approach themes were identified. First, the teacher educators created images of science discussions by modeling and showing videos of this practice. They also provided focused teaching experiences by helping interns practice the interactive aspects of teaching both in the methods classroom and with smaller groups of elementary students in schools. Finally, they structured the planning and debriefing phases of teaching so interns could learn from their teaching experiences and prepare well for future experiences. The findings were analyzed through the lens of Grossman and colleagues’ framework for teaching practice (2009) to reveal how the pedagogical approaches decomposed, represented, and approximated practice throughout course activities. Also, the teacher educators’ purposeful use of both pedagogies of investigation (to study teaching) and pedagogies of enactment (to practice enacting teaching) was uncovered. This work provides insights for the design of courses that prepare interns to translate theories about teaching into the interactive work teachers actually do. Also, it contributes to building a common language for talking about the content of practiceoriented courses and for comparing the affordances and limitations of pedagogical approaches across teacher ",
+   "groups": [
+    "top_preservice"
+   ]
+  }
+ ]
+}

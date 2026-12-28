@@ -61,8 +61,7 @@
       ]
     },
     {
-      "tool": null,
-      "name": "Teacher clarity measures (low- and high-inference)",
+      "tool": "clarity",
       "how": "Observer, student and self-ratings of specific clarity behaviors, developed with PSTs teaching a common lesson (W2162837201). Student-report clarity scales are used widely in the meta-analyzed studies (W1927134272).",
       "cites": [
         "W2162837201",

@@ -257,6 +257,41 @@
    "id": "dmee",
    "name": "Dynamic Model of Educational Effectiveness observation instruments",
    "q": "\"dynamic model of educational effectiveness\" OR \"dynamic approach to teacher professional development\""
+  },
+  {
+   "id": "cme",
+   "name": "Video tests of classroom management expertise (CME, CME-Decide)",
+   "q": "\"classroom management expertise\" OR \"CME-Decide\""
+  },
+  {
+   "id": "clarity",
+   "name": "Teacher clarity measures",
+   "q": "\"teacher clarity\" OR \"instructional clarity\""
+  },
+  {
+   "id": "esru",
+   "name": "ESRU coding of assessment conversations",
+   "q": "\"assessment conversations\" OR \"informal formative assessment\" OR ESRU"
+  },
+  {
+   "id": "mentorsurvey",
+   "name": "Mentoring-practice surveys (candidates' reports of mentoring)",
+   "q": "\"mentoring practices\" OR \"mentoring scale\" OR \"mentoring survey\" OR \"mentoring questionnaire\" OR \"Cooperating Teacher Mentoring Scale\" OR \"Mentoring for Effective Primary Science Teaching\""
+  },
+  {
+   "id": "mathk",
+   "name": "Mathematics content and pedagogical content knowledge tests (TEDS-M, COACTIV)",
+   "q": "(\"TEDS-M\" OR COACTIV) AND (\"content knowledge\" OR \"pedagogical content knowledge\")"
+  },
+  {
+   "id": "lessonplays",
+   "name": "Lesson plays",
+   "q": "\"lesson play\" OR \"lesson plays\""
+  },
+  {
+   "id": "unpacking",
+   "name": "Unpacking-learning-goals tasks",
+   "q": "unpacking AND (\"learning goal\" OR \"learning goals\") AND (teacher OR teachers OR preservice OR \"pre-service\")"
   }
  ],
  "excluded": [

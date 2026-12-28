@@ -1,0 +1,97 @@
+{
+  "id": "cme",
+  "name": "Video-based tests of classroom management expertise (CME, CME-Decide)",
+  "short": "CME / CME-Decide",
+  "kind": "measure",
+  "category": "Noticing / video-based assessment",
+  "subject": "Content-general",
+  "grades": "Clips of school classrooms; grade levels of the clips are not stated in the harvested abstracts. The tests have been given to pre-service, induction-phase and practising teachers.",
+  "developer": "Johannes König and colleagues (University of Cologne), with Charlotte Krämer, Kai Kaspar and Jonas Weyers for later work including CME-Decide.",
+  "summary": "These are standardized video tests of how well a teacher perceives, interprets and acts on classroom management situations. In the original CME test, respondents watch short clips of typical management challenges (transitions, use of instructional time, student behavior and instructional feedback) and answer items that ask them to perceive accurately, perceive holistically and justify actions. CME-Decide, built for pre-service teachers, shows 12 short clips and asks after each what the respondent would do. The tests treat classroom management expertise as situated, action-related knowledge that sits between declarative pedagogical knowledge and actual classroom practice. It differs from its neighbours in the catalog. Professional vision tools such as the Observer ask candidates to describe, explain and predict events across several teaching components; CME is confined to classroom management and, in CME-Decide, asks what the candidate would do. General pedagogical knowledge tests ask about management in written, decontextualized items, whereas CME embeds the questions in video. Situational judgment tests ask candidates to rate given response options and are often used for selection; CME-Decide is the closest relative, but it was built to track competence development during a program.",
+  "dimensions": [
+    "Accuracy of perception",
+    "Holistic perception",
+    "Justification of action",
+    "Decision-making: what the respondent would do (CME-Decide)"
+  ],
+  "format": "Respondents watch short classroom video clips and answer test items after each clip. The CME test uses four clips, each tied to one management challenge, with items for three cognitive demands; scores form a general ability with only small clip (testlet) effects (W1987571116). CME-Decide uses 12 short clips, after each of which the respondent says how they would behave (W4389264473). Scoring details and item formats beyond this are not given in the harvested abstracts.",
+  "practice_domains": [
+    "Classroom environment & management"
+  ],
+  "tq_layer": [
+    "Situated perception & decision-making",
+    "Knowledge for teaching"
+  ],
+  "pbte_uses": [
+    "Representation (making practice visible)",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Used or adapted with PSTs",
+  "preservice_notes": "The original CME test was validated with teachers at different career stages, and an early expert–novice comparison of 108 teacher education students, induction-phase trainees and practising teachers found that practising teachers perceived the clips more accurately and holistically than trainees, who in turn outperformed students (W2801207719). CME-Decide was built specifically for pre-service teachers: with 284 PSTs, scores were associated with their perception and interpretation of management situations, general pedagogical knowledge, teaching enthusiasm and school-based learning opportunities, but not with university-based opportunities to learn general pedagogy (W4389264473). The same team has used the situation-specific skills as outcomes when comparing university seminars on classroom management built around classroom videos versus transcripts (W3037287457, W2585104819; titles only in the harvest). Evidence comes almost entirely from one German research group.",
+  "evidence_notes": "The CME test was reliable, its total score behaved as one general ability with small clip effects, its three cognitive demands were highly intercorrelated, and it correlated at a medium size with declarative general pedagogical knowledge but only weakly with non-cognitive teacher variables (W1987571116). With 59 lower-secondary mathematics teachers, GPK and CME both predicted observed instructional quality and were directly related to students' mathematics progress, although no indirect effect through instructional quality was found (W3123109807). Because the three cognitive demands are so highly correlated, treat the test as one overall score rather than three diagnostic subscores.",
+  "access": "Varies/unclear",
+  "access_note": "A research instrument from the König group; the harvested abstracts do not say how programs can obtain the clips, items or scoring keys.",
+  "considerations": [
+    "Use it to check whether candidates can read and respond to management situations before or alongside field experience; it is not an observation of their own management (W4389264473).",
+    "CME-Decide tracked school-based learning opportunities but not university coursework in general pedagogy, which may make it useful for evaluating how placements, rather than courses, build management judgment (W4389264473).",
+    "Report one overall score; the perception, holistic and justification demands were too highly correlated to separate (W1987571116).",
+    "The clips and scoring norms come from German classrooms; programs elsewhere would need to check that the situations and expert responses fit their context.",
+    "Choose among neighbouring tools by purpose: a GPK test for declarative knowledge across management, methods and assessment (W1987571116 reports a medium correlation with CME); a professional vision test for describing, explaining and predicting across teaching components; a classroom management SJT, which rates fixed courses of action (W2163568718); CME when you want management-specific, video-based judgment."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W1987571116",
+      "why": "Development and statistical results of the four-clip CME video test"
+    },
+    {
+      "openalex": "https://openalex.org/W2801207719",
+      "why": "Early CME study with expert–novice comparison of students, trainees and teachers (German)"
+    },
+    {
+      "openalex": "https://openalex.org/W4389264473",
+      "why": "CME-Decide: 12-clip decision-making test validated with 284 PSTs"
+    },
+    {
+      "openalex": "https://openalex.org/W2104261784",
+      "why": "Relation of general pedagogical knowledge and CME (title only)"
+    },
+    {
+      "openalex": "https://openalex.org/W3123109807",
+      "why": "GPK and CME predict instructional quality and student mathematics progress"
+    },
+    {
+      "openalex": "https://openalex.org/W3037287457",
+      "why": "Quasi-experiment on video- vs transcript-based learning and PSTs' situation-specific management skills (title only)"
+    }
+  ],
+  "pst_papers": [
+    {
+      "openalex": "https://openalex.org/W4389264473",
+      "why": "284 pre-service teachers took CME-Decide"
+    },
+    {
+      "openalex": "https://openalex.org/W2801207719",
+      "why": "Teacher education students compared with trainees and teachers (n = 108)"
+    },
+    {
+      "openalex": "https://openalex.org/W3037287457",
+      "why": "PSTs' situation-specific classroom management skills as outcome of video or transcript seminars (title only)"
+    },
+    {
+      "openalex": "https://openalex.org/W2585104819",
+      "why": "University seminars on classroom management with video or transcripts; effects on pedagogical knowledge and situation-specific skills (German; title only)"
+    }
+  ],
+  "related": [
+    "profvision",
+    "gpk",
+    "sjt"
+  ],
+  "verify": [
+    "How CME differs in practice from the Gold and Holodynski professional vision test of classroom management (W2565522908, TLDR only) and the classroom management SJT (W2163568718); the abstracts do not compare them directly.",
+    "Item formats (rating, multiple choice, open response) and how CME-Decide responses are scored against an expert key.",
+    "Whether the clips and items are available to programs outside the research group, and in which languages.",
+    "W2104261784, W2585104819, W3037287457 and W2910447474 have no abstracts or TLDRs in the harvest; check their findings and whether W2910447474 used the CME test.",
+    "W4403613132 appears to be a second publication of the CME-Decide study; confirm."
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": "mathk",
+  "name": "Mathematics content and pedagogical content knowledge tests (TEDS-M, COACTIV)",
+  "short": "TEDS-M / COACTIV knowledge tests",
+  "kind": "measure",
+  "category": "Knowledge assessment",
+  "subject": "Mathematics",
+  "grades": "Primary and lower secondary (TEDS-M); secondary (COACTIV)",
+  "developer": "TEDS-M: the IEA Teacher Education and Development Study in Mathematics, run from international centers at Michigan State University and ACER with national teams, including Blömeke and Kaiser in Germany. COACTIV: Baumert, Kunter, Krauss, Blum and colleagues in Germany.",
+  "summary": "These are standardized tests that measure mathematics teachers' content knowledge (CK, or MCK in TEDS-M) and pedagogical content knowledge (PCK, or MPCK) as two separate scores. TEDS-M gave paper-and-pencil tests to future primary and lower-secondary teachers in their final year of preparation in 17 countries in order to compare programs and systems. COACTIV built CK and PCK tests for secondary teachers whose classes took part in a German PISA follow-up, so that teacher knowledge could be linked to instruction and student progress. Unlike the MKT/LMT measures, which come from a practice-based analysis of U.S. teaching, these tests follow Shulman's CK/PCK distinction and sit inside a wider competence model that also includes general pedagogical knowledge, beliefs and situation-specific skills.",
+  "dimensions": [
+    "Mathematics content knowledge (MCK / CK)",
+    "Mathematics pedagogical content knowledge (MPCK / PCK)"
+  ],
+  "format": "Standardized paper-and-pencil tests with separate content and pedagogical content scales. TEDS-M was given to national samples of future teachers at the end of their programs. COACTIV was given to practicing secondary teachers and to contrast groups that included teacher candidates. Both have been translated and adapted for use elsewhere, for example Turkey and Indonesia.",
+  "practice_domains": [
+    "Mathematical precision & richness",
+    "Explanation & representation of content",
+    "Eliciting & interpreting student thinking",
+    "Planning"
+  ],
+  "tq_layer": [
+    "Knowledge for teaching"
+  ],
+  "pbte_uses": [
+    "Program improvement & research"
+  ],
+  "preservice_status": "Designed for PSTs",
+  "preservice_notes": "TEDS-M is the main large study built to measure what future teachers know at the end of preparation. Its data have been used to compare programs and countries, to relate opportunities to learn to MCK and MPCK, and to examine belief profiles among 1,501 U.S. elementary candidates (W2609799533, W4412548329, W4296494047). The tests have been adapted for national studies of candidates, including 1,367 Turkish candidates in 21 universities and a comparison of 444 German candidates from traditional and alternative pathways, where traditionally prepared candidates scored higher (W4225284511, W7212479287). Smaller studies use TEDS-M-based items to evaluate a single course or describe a cohort, for example a geometry course in Egypt and MPCK in an Indonesian cohort (W4390845840, W4391901496). COACTIV was built for practicing teachers, but its CK and PCK tests were validated partly with candidates and showed the largest differences between the beginning and end of initial teacher education (W2040893130, W1994942604).",
+  "evidence_notes": "In COACTIV, PCK was empirically distinct from CK, and PCK had a substantial effect on students' learning gains that worked through cognitive activation and individual learning support (W2141462352, W1976072050). A later German study found no direct effect of CK and PCK on student progress; the effect ran through teachers' perception, interpretation and decision-making skills and their instructional quality (W4214808482). Measurement was invariant enough to compare groups at different career stages (W1994942604). At the system level, countries with stronger quality-assurance policies had candidates with higher MCK and MPCK (W2623337850), and scores varied with gender and language background in ways that differed by country (W4252479066). In a follow-up study, MCK predicted how quickly teachers identified typical student errors, while constructivist beliefs better predicted how they dealt with errors (W4311612455).",
+  "access": "Varies/unclear",
+  "access_note": "Some TEDS-M items and data have been released through the IEA. COACTIV items are held by the research group. Translated adaptations appear in national studies.",
+  "considerations": [
+    "This is the knowledge tradition built most directly for teacher preparation, so it suits end-of-program or entry/exit comparisons across cohorts and pathways. It is not suited to grading individual candidates.",
+    "It reports CK and PCK as two scores. Use it if your design question is whether coursework builds pedagogical knowledge on top of content knowledge. Use MKT if you want the finer subdomains, such as specialized content knowledge.",
+    "Read the evidence as a chain. Knowledge appears to matter through what teachers notice and how they teach, so pair the test with a situated measure (pid, profvision) or an observation tool (tedsinstruct).",
+    "The TEDS-M framework also measured opportunities to learn and general pedagogical knowledge (gpk). A program can collect these alongside MCK/MPCK to see which parts of its curriculum relate to growth.",
+    "Items were built for cross-national comparison and some behave differently across regions. Check fit and translation before relying on subscores in a local cohort."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W1542013599",
+      "why": "TEDS-M international report: design and purposes of the 17-country study of future teachers"
+    },
+    {
+      "openalex": "https://openalex.org/W2609799533",
+      "why": "TEDS-M policy, practice and readiness report: research questions and uses for teacher educators"
+    },
+    {
+      "openalex": "https://openalex.org/W4255139417",
+      "why": "Conceptualization of the mathematics competencies measured in TEDS-M (no abstract harvested)"
+    },
+    {
+      "openalex": "https://openalex.org/W2040893130",
+      "why": "Validation of the COACTIV CK and PCK constructs with contrast populations"
+    },
+    {
+      "openalex": "https://openalex.org/W1927359947",
+      "why": "COACTIV test construction, dimensionality, scaling and reliability (TLDR only)"
+    },
+    {
+      "openalex": "https://openalex.org/W2141462352",
+      "why": "COACTIV: PCK predicts student progress through cognitive activation and learning support"
+    },
+    {
+      "openalex": "https://openalex.org/W4214808482",
+      "why": "Knowledge affects student progress only through situated skills and instructional quality"
+    },
+    {
+      "openalex": "https://openalex.org/W2623337850",
+      "why": "Country quality-assurance policies and future teachers' MCK and MPCK"
+    }
+  ],
+  "pst_papers": [
+    {
+      "openalex": "https://openalex.org/W1994942604",
+      "why": "CK and PCK compared across candidates and teachers; largest gains during initial teacher education"
+    },
+    {
+      "openalex": "https://openalex.org/W4252479066",
+      "why": "Quality and equity of future primary teachers' MCK and MPCK in 15 countries"
+    },
+    {
+      "openalex": "https://openalex.org/W4296494047",
+      "why": "Belief profiles of 1,501 U.S. elementary candidates and their MCK/MPCK"
+    },
+    {
+      "openalex": "https://openalex.org/W4225284511",
+      "why": "Turkish adaptation given to 1,367 candidates in 21 universities"
+    },
+    {
+      "openalex": "https://openalex.org/W7212479287",
+      "why": "Traditional versus alternative-pathway primary candidates compared on MCK and MPCK"
+    },
+    {
+      "openalex": "https://openalex.org/W4412548329",
+      "why": "Opportunities-to-learn questionnaires related to candidates' MPCK and GPK"
+    },
+    {
+      "openalex": "https://openalex.org/W4390845840",
+      "why": "TEDS-M-adapted geometry knowledge test used pre/post for one course"
+    },
+    {
+      "openalex": "https://openalex.org/W2468168082",
+      "why": "Malaysian primary and secondary candidates' MCK and MPCK from TEDS-M"
+    }
+  ],
+  "related": [
+    "mkt",
+    "ckt",
+    "gpk",
+    "pid",
+    "tedsinstruct"
+  ],
+  "verify": [
+    "TEDS-M content subdomains (number, geometry, algebra, data) and MPCK subdomains (curricular/planning knowledge and knowledge for enacting teaching) are stated from general knowledge. They are not in the harvested abstracts, so they are left out of 'dimensions'.",
+    "COACTIV PCK facets (knowledge of tasks, of students' misconceptions and difficulties, and of explanations and representations) and its open-response item format should be checked against Krauss et al. (2008) and W1927359947.",
+    "The current availability of released TEDS-M items and the IEA database, and the terms for using COACTIV items",
+    "Several core papers have no harvested abstract (W4255139417, W2076036792, W1972319052, W1994960561, W2120950790, W58313533). Claims about differential item functioning and five-country program effects were not made for this reason.",
+    "Item format and scaling details (for example IRT scaling and the international mean of 500) are not in the harvested abstracts",
+    "Whether the Turkish study (W4225284511) labels the TEDS-M tests 'MKT' only as a general term"
+  ]
+}

@@ -75,16 +75,14 @@
       ]
     },
     {
-      "tool": null,
-      "name": "ESRU coding of informal formative assessment",
+      "tool": "esru",
       "how": "Classroom talk is coded for cycles in which the teacher elicits, the student responds, and the teacher recognizes and uses the response. It distinguished teachers' practices and tracked student performance on embedded assessments (W2030029871).",
       "cites": [
         "W2030029871"
       ]
     },
     {
-      "tool": null,
-      "name": "Analysis of assessment in lesson plans",
+      "tool": "lessonplan",
       "how": "Researchers reviewed 309 lesson plans from 65 student teachers against assessment practices taught in a measurement course and found that many recommended practices were not followed (W2037736333).",
       "cites": [
         "W2037736333"

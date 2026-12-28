@@ -1,0 +1,104 @@
+{
+  "id": "mentorsurvey",
+  "name": "Mentoring-practice surveys (candidates' reports of the mentoring they receive)",
+  "short": "Mentoring surveys",
+  "kind": "measure",
+  "category": "Practical measure / formative tool",
+  "subject": "Content-general",
+  "grades": "Student teaching and practicum placements in primary and secondary schools",
+  "developer": "Several teams. Peter Hudson and colleagues developed the five-factor Mentoring for Effective Primary Science Teaching survey, which later studies use in a general form as Mentoring for Effective Teaching Practice (METP); Alia, Magday and Palompon developed the Cooperating Teacher Mentoring Scale (Philippines); other researchers have built mentor-role questionnaires and the Chicago cooperating-teacher and student-teacher surveys.",
+  "summary": "These surveys ask candidates to report what their mentor or cooperating teacher actually did during a placement: for example, whether the mentor discussed planning, modeled teaching, observed and gave feedback, or explained school requirements. They measure the quality of the mentoring a candidate receives, not the candidate's teaching. For a program this is a direct way to see whether placements are delivering the coaching it intends, to find mentors who need support, and to study which mentoring practices relate to candidates' readiness. They complement student-teaching evaluation forms, which rate the candidate, and coaching programs such as MyTeachingPartner, which specify what coaching should look like.",
+  "dimensions": [
+    "Hudson five-factor model: personal attributes",
+    "System requirements",
+    "Pedagogical knowledge",
+    "Modelling",
+    "Feedback"
+  ],
+  "format": "Likert-scale questionnaires completed by candidates near the end of a placement. Hudson's survey for final-year primary PSTs uses items grouped into five factors with internal consistency from .76 to .95 (W1984393690); the mentor-report version has 34 items (W1563784699). The Cooperating Teacher Mentoring Scale began with 110 five-point items and retained 50 items in three factors: instructional support and professional development, supportive teaching and mentorship, and effective mentoring and coaching (W4411178749). Mentor-role questionnaires ask whether mentors fulfilled roles such as feedback provider, role model, assessor or reflector (W7110618931). Some surveys are given in parallel to mentors and candidates.",
+  "practice_domains": [],
+  "tq_layer": [],
+  "pbte_uses": [
+    "Feedback & coaching",
+    "Field observation (practicum/student teaching)",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Designed for PSTs",
+  "preservice_notes": "Most of these surveys were built for and validated with candidates in placements. Hudson's instrument was developed with 331 final-year preservice teachers from nine Australian universities (W1984393690, W1553305603) and applied to mathematics and science mentoring with 446 candidates (W1564831860); the METP version was used with 100 fourth-year PSTs in an eight-week practicum, who reported strong mentoring on personal attributes and less on feedback (W4313247571). The CTMS was validated with 265 student teachers in the Philippines (W4411178749), and a 60-item mentor-role instrument was given to 194 English language teaching student teachers in Turkey (W7110618931). In Chicago, cooperating teachers' and candidates' survey reports of coaching were linked to candidates' feelings of preparedness and to their later observation ratings as first-year teachers (W2885341248, W4252017123), and in Tennessee candidate and mentor reports served as outcomes in an experiment on mentor professional development (W4384522270).",
+  "evidence_notes": "Hudson's five factors were supported by confirmatory factor analysis with acceptable fit (W1984393690); the CTMS's three factors come from exploratory factor analysis only (W4411178749). The surveys reveal large gaps in what mentors provide: most primary mentors gave little science-specific mentoring on system requirements, pedagogical knowledge and modelling (W1553305603), and mentors' own reports showed that 20% or more did not provide 25 of 34 practices in science (W1563784699). Candidate reports carry real information: in Chicago, candidates whose cooperating teachers reported more coaching received stronger first-year observation ratings (W4252017123). But they do not always move with other outcomes: mentor professional development raised the coaching that mentors reported without changing candidates' satisfaction or feelings of preparedness (W4384522270).",
+  "access": "Varies/unclear",
+  "access_note": "Hudson's items and the CTMS factor structure are published in journal articles; the Chicago and Tennessee surveys were built for those research partnerships.",
+  "considerations": [
+    "Survey candidates about the mentoring they receive every placement; the results show which mentors need support and whether coaching such as observation and feedback is actually happening (W1553305603, W4313247571).",
+    "Feedback and modelling are the practices candidates most often report receiving least; track those items specifically (W4313247571, W1553305603).",
+    "Pair candidate reports with mentor self-reports and, where possible, recorded conferences; each gives a partial view (W1563784699).",
+    "Generic surveys may miss subject-specific mentoring; Hudson's science and mathematics versions show it can be added (W1564831860).",
+    "Candidates' ratings are not anonymous in small placements; collect them after evaluations are final to reduce pressure to rate favourably."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W1984393690",
+      "why": "Development and confirmatory factor analysis of Hudson's five-factor mentoring instrument (331 PSTs)"
+    },
+    {
+      "openalex": "https://openalex.org/W2045576796",
+      "why": "Theory behind the five-factor model of specific mentoring"
+    },
+    {
+      "openalex": "https://openalex.org/W1553305603",
+      "why": "Five-factor survey shows gaps in primary science mentoring"
+    },
+    {
+      "openalex": "https://openalex.org/W1564831860",
+      "why": "Five-factor survey applied to mentoring in mathematics and science (446 PSTs)"
+    },
+    {
+      "openalex": "https://openalex.org/W4411178749",
+      "why": "Development and validation of the Cooperating Teacher Mentoring Scale"
+    },
+    {
+      "openalex": "https://openalex.org/W2885341248",
+      "why": "Chicago cooperating teacher and student teacher surveys: modeling and coaching predict preparedness"
+    },
+    {
+      "openalex": "https://openalex.org/W4384522270",
+      "why": "Experiment on mentor professional development using mentor and candidate reports as outcomes"
+    }
+  ],
+  "pst_papers": [
+    {
+      "openalex": "https://openalex.org/W1984393690",
+      "why": "331 final-year PSTs rated their mentoring"
+    },
+    {
+      "openalex": "https://openalex.org/W1564831860",
+      "why": "446 PSTs reported on mentoring for primary mathematics and science"
+    },
+    {
+      "openalex": "https://openalex.org/W4313247571",
+      "why": "100 fourth-year PSTs completed the METP survey after an eight-week practicum"
+    },
+    {
+      "openalex": "https://openalex.org/W4411178749",
+      "why": "265 student teachers in the CTMS validation"
+    },
+    {
+      "openalex": "https://openalex.org/W7110618931",
+      "why": "194 ELT student teachers rated mentors' fulfilment of mentoring roles"
+    },
+    {
+      "openalex": "https://openalex.org/W4252017123",
+      "why": "305 Chicago student teachers followed into first-year observation ratings"
+    }
+  ],
+  "related": [
+    "steval",
+    "mtp"
+  ],
+  "verify": [
+    "How the METP instrument cited in W4313247571 relates to Hudson's original science-specific survey (a general-practice version is assumed here).",
+    "The exact item count of Hudson's preservice survey and whether the METP general version is freely available.",
+    "The advice to collect ratings after evaluations are final is practical judgment, not a finding in the abstracts.",
+    "Much of the harvest (2,714 records) is corporate, nursing, academic and youth mentoring; only teacher-education studies were used here."
+  ]
+}

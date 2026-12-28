@@ -1,0 +1,1020 @@
+{
+ "id": "mathk",
+ "name": "Mathematics content and pedagogical content knowledge tests (TEDS-M, COACTIV)",
+ "query": "(\"TEDS-M\" OR COACTIV) AND (\"content knowledge\" OR \"pedagogical content knowledge\")",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 85,
+  "preservice": 63,
+  "preservice_math": 62
+ },
+ "by_year": {
+  "2013": 19,
+  "2011": 8,
+  "2018": 7,
+  "2012": 6,
+  "2014": 6,
+  "2015": 6,
+  "2017": 5,
+  "2020": 4,
+  "2026": 4,
+  "2008": 3,
+  "2022": 3,
+  "2016": 2,
+  "2019": 2,
+  "2021": 2,
+  "2023": 2,
+  "2025": 2,
+  "2006": 1,
+  "2007": 1,
+  "2009": 1,
+  "2024": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W1542013599",
+   "doi": null,
+   "title": "Policy, Practice, and Readiness to Teach Primary and Secondary Mathematics in 17 Countries: Findings from the IEA Teacher Education and Development Study in Mathematics (TEDS-M-M)",
+   "year": 2012,
+   "cited_by": 535,
+   "authors": [
+    "A Teresa M Tatto",
+    "Ray Peck",
+    "Jack Schwille",
+    "Kiril Bankov",
+    "Sharon L. Senk",
+    "Michael Rodríguez",
+    "Lawrence C Ingvarson",
+    "Mark Reckase",
+    "Glenn L. Rowley"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "report",
+   "abstract": "The Teacher Education Study in Mathematics (TEDS-M) 2008 is the first cross-national study to provide data on the knowledge that future primary and lower-secondary school teachers acquire during their mathematics teacher education. It is also the first major study to examine variations in the nature and influence of teacher education programs within and across countries. The impetus for TEDS-M, conducted in 17 countries under the aegis of the International Association for the Evaluation of Educational Achievement (IEA), was recognition that teaching mathematics in primary and secondary schools has become more challenging worldwide as knowledge demands change and large numbers of teachers reach retirement age. It has also become increasingly clear that effectively responding to demands for teacher preparation reform will remain difficult while there is lack of consensus on what such reform should encompass and while the range of alternatives continues to be poorly understood let alone based on evidence of what works. TEDS-M accordingly focused on collecting, from the varied national and cultural settings represented by the participating countries, empirical data that could inform policy and practice related to recruiting and preparing a new generation of teachers capable of teaching increasingly demanding mathematics curricula. Two particular purposes underpinned this work. The first was to identify how the countries participating in TEDS-M prepare teachers to teach mathematics in primary and lower-secondary schools. The second was to study variation in the nature and impact of teacher education programs on mathematics teaching and learning within and across the participating countries. The key research questions for the study focused on the relationships between teacher education policies, institutional practices, and future-teachers' mathematics content knowledge and mathematics pedagogy knowledge. The 17 countries that participated in TEDS-M were Botswana, Canada (four provinces), Chile, Chinese Taipei, Georgia, Germany, Malaysia, Norway, Oman (lower-secondary teacher education only), the Philippines, Poland, the Russian Federation, Singapore, Spain (primary teacher education only), Switzerland (German-speaking cantons), Thailand, and the United States of America (public institutions only). Appended are: (1) Supplementary Exhibits Relating to Chapters 3, 4, 6, and 7; (2) Sampling, Scaling, and Reporting Procedures; and (3) Organizations and Individuals R",
+   "groups": [
+    "top",
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2039925475",
+   "doi": "https://doi.org/10.1007/s10763-015-9616-7",
+   "title": "About the Complexities of Video-Based Assessments: Theoretical and Methodological Approaches to Overcoming Shortcomings of Research on Teachers’ Competence",
+   "year": 2015,
+   "cited_by": 386,
+   "authors": [
+    "Gabriele Kaiser",
+    "Andreas Busse",
+    "Jessica Hoth",
+    "Johannes König",
+    "Sigrid Blömeke"
+   ],
+   "venue": "International Journal of Science and Mathematics Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9783d82d35b588519994cfafff906cbc24f252ba",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2040893130",
+   "doi": "https://doi.org/10.1007/s11858-008-0141-9",
+   "title": "Secondary mathematics teachers’ pedagogical content knowledge and content knowledge: validation of the COACTIV constructs",
+   "year": 2008,
+   "cited_by": 363,
+   "authors": [
+    "Stefan Krauß",
+    "Jürgen Baumert",
+    "Werner Friedrich Blum"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "Research interest in the professional knowledge of mathematics teachers has grown considerably in recent years. In the COACTIV project, tests of secondary mathematics teachers’ pedagogical content knowledge (PCK) and content knowledge (CK) were developed and implemented in a sample of teachers whose classes participated in the PISA 2003/04 longitudinal assessment in Germany. The present article investigates the validity of the COACTIV constructs of PCK and CK. To this end, the COACTIV tests of PCK and CK were administered to various “contrast populations,” namely, candidate mathematics teachers, mathematics students, teachers of biology and chemistry, and advanced school students. The hypotheses for each population’s performance in the PCK and CK tests were formulated and empirically tested. In addition, the article compares the COACTIV approach with related conceptualizations and findings of two other research groups.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3a40ec16ab4d0276858da21557062e273015cd26",
+   "tldr": null,
+   "influential": 23,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s11858-008-0141-9.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W1988531176",
+   "doi": "https://doi.org/10.1177/0022487110388664",
+   "title": "General Pedagogical Knowledge of Future Middle School Teachers: On the Complex Ecology of Teacher Education in the United States, Germany, and Taiwan",
+   "year": 2011,
+   "cited_by": 338,
+   "authors": [
+    "Johannes König",
+    "Sigrid Blömeke",
+    "Lynn Webster Paine",
+    "William H. Schmidt",
+    "Feng-Jui Hsieh"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "For more than two decades, three components of teacher knowledge have been discussed, namely, content knowledge (CK), pedagogical content knowledge (PCK), and general pedagogical knowledge (GPK). Although there is a growing body of analytic clarification and empirical testing with regard to CK and PCK, especially with a focus on mathematics teachers, hardly any attempt has been made to learn more about teachers’ GPK. In the context of the Teacher Education and Development Study in Mathematics (TEDS-M), Germany, Taiwan, and the United States worked on closing this research gap by conceptualizing a theoretical framework and developing a standardized test of GPK, which was taken by representative samples of future middle school teachers in these countries. Four task-based subdimensions of GPK and three cognitive subdimensions of GPK were distinguished in this test. TEDS-M data are used (a) to test the hypothesis that GPK is not homogenous but multidimensional and (b) to compare the achievement of U.S. future middle school teachers with future middle school teachers from Germany and Taiwan. The data revealed that U.S. future teachers were outperformed by both the other groups. They showed a relative strength in one of the cognitive subdimensions, generating strategies to perform in the classroom, indicating that in particular they had acquired procedural GPK during teacher education.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a8f9b53e3ec41a9f1737ba6de6cea1ebb7110635",
+   "tldr": null,
+   "influential": 12,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2076036792",
+   "doi": "https://doi.org/10.1007/bf03339063",
+   "title": "Die Untersuchung des professionellen Wissens deutscher Mathematik-Lehrerinnen und -Lehrer im Rahmen der COACTIV-Studie",
+   "year": 2008,
+   "cited_by": 334,
+   "authors": [
+    "Stefan Krauß",
+    "Michael Neubrand",
+    "Werner Friedrich Blum",
+    "Jürgen Baumert",
+    "Martin Brunner",
+    "Mareike Kunter",
+    "Alexander Jordan"
+   ],
+   "venue": "Journal für Mathematik-Didaktik",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ee0457c5c4168a20035b4069028e1ad1d4b1fdb1",
+   "tldr": null,
+   "influential": 18,
+   "oa_pdf": "https://doi.org/10.5283/epub.34277"
+  },
+  {
+   "openalex": "https://openalex.org/W2028310235",
+   "doi": "https://doi.org/10.1007/s11618-006-0166-1",
+   "title": "Welche Zusammenhänge bestehen zwischen dem fachspezifischen Professionswissen von Mathematiklehrkräften und ihrer Ausbildung sowie beruflichen Fortbildung?",
+   "year": 2006,
+   "cited_by": 220,
+   "authors": [
+    "Martin Brunner",
+    "Mareike Kunter",
+    "Stefan Krauß",
+    "Jürgen Baumert",
+    "Werner Friedrich Blum",
+    "Thamar Dubberke",
+    "Alexander Jordan",
+    "Uta Klusmann",
+    "Yi‐Miau Tsai",
+    "Michael Neubrand"
+   ],
+   "venue": "Zeitschrift für Erziehungswissenschaft",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/98708b430a0be8617e6857399648fef533a61c15",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://doi.org/10.5283/epub.34318"
+  },
+  {
+   "openalex": "https://openalex.org/W4241680978",
+   "doi": "https://doi.org/10.1016/j.tate.2011.08.006",
+   "title": "Family background, entry selectivity and opportunities to learn: What matters in primary teacher education? An international comparison of fifteen countries",
+   "year": 2011,
+   "cited_by": 199,
+   "authors": [
+    "Sigrid Blömeke",
+    "Ute Suhl",
+    "Gabriele Kaiser",
+    "Martina Döhrmann"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2008206803",
+   "doi": "https://doi.org/10.1007/s11092-013-9157-y",
+   "title": "Development and use of a test instrument to measure biology teachers’ content knowledge (CK) and pedagogical content knowledge (PCK)",
+   "year": 2013,
+   "cited_by": 186,
+   "authors": [
+    "Melanie Jüttner",
+    "William John Boone",
+    "Soonhye Park",
+    "Birgit Jana Neuhaus"
+   ],
+   "venue": "Educational Assessment, Evaluation and Accountability",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4b6847d1fae716d3248299a6c25e4cc9ce302229",
+   "tldr": "The results indicate that the instruments measured teachers’ CK and PCK in an objective, valid, and reliable way, and suggests that the new instruments can be used in combination with classroom observations to examine teaching quality and further its relation to student learning.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4255139417",
+   "doi": "https://doi.org/10.1007/s11858-012-0432-z",
+   "title": "The conceptualisation of mathematics competencies in the international teacher education study TEDS-M",
+   "year": 2012,
+   "cited_by": 160,
+   "authors": [
+    "Martina Döhrmann",
+    "Gabriele Kaiser",
+    "Sigrid Blömeke"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/cdbeacebc967c8e37477a8f754839d69ba68f330",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3016152979",
+   "doi": "https://doi.org/10.1007/s11858-020-01151-z",
+   "title": "Competence as a continuum in the COACTIV study: the “cascade model”",
+   "year": 2020,
+   "cited_by": 159,
+   "authors": [
+    "Stefan Krauß",
+    "Georg Bruckmaier",
+    "Alfred Lindl",
+    "Sven Hilbert",
+    "Karin Binder",
+    "Nicole Steib",
+    "Werner Friedrich Blum"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/563c117953641b09774831f26bde78c163118190",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.5283/epub.50106"
+  },
+  {
+   "openalex": "https://openalex.org/W1898269094",
+   "doi": "https://doi.org/10.1007/s11618-014-0564-8",
+   "title": "Von der Lehrerausbildung in den Beruf – Fachbezogenes Wissen als Voraussetzung für Wahrnehmung, Interpretation und Handeln im Unterricht",
+   "year": 2014,
+   "cited_by": 150,
+   "authors": [
+    "Sigrid Blömeke",
+    "Johannes König",
+    "Andreas Busse",
+    "Ute Suhl",
+    "Jessica Benthien",
+    "Martina Döhrmann",
+    "Gabriele Kaiser"
+   ],
+   "venue": "Zeitschrift für Erziehungswissenschaft",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f6a150485e3d0277df9b34c09d942b0dd11463e7",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2609799533",
+   "doi": null,
+   "title": "The Teacher Education and Development Study in Mathematics (TEDS-M): Policy, Practice, and Readiness to Teach Primary and Secondary Mathematics in 17 Countries. Technical Report",
+   "year": 2013,
+   "cited_by": 97,
+   "authors": [
+    "Кирил Банков",
+    "Alena Becker",
+    "Falk Brese",
+    "Soo‐yong Byun",
+    "Ralph Carstens",
+    "Jean Dumais",
+    "Lawrence C Ingvarson",
+    "Yang Lu",
+    "Yukiko Maeda",
+    "Barbara Malak-Minkiewicz",
+    "Sabine Meinck",
+    "Ray Peck",
+    "Inese Berzina-Pitcher",
+    "Marc Reckase",
+    "Michael C. Rodriguez",
+    "Glenn L. Rowley",
+    "John Schwille",
+    "Sharon L. Senk",
+    "María Teresa Tatto",
+    "Alana Yu"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "report",
+   "abstract": "The Teacher Education and Development Study in Mathematics (TEDS-M), conducted under the aegis of the International Association for the Evaluation of Educational Achievement (IEA), was designed to inform policy and practice in mathematics teacher education. For educational policymakers, TEDS-M contributes data on institutional arrangements that are effective in helping future teachers become sufficiently knowledgeable in mathematics and related teaching knowledge. For the teacher educators who design, implement, and evaluate teacher education curricula, TEDS-M contributes a shared terminology, a shared database, and benchmarks for examining their teacher education provision against what has proved possible and desirable to do in other settings. For mathematics teachers in schools, TEDS-M provides a better understanding of what qualified teachers of mathematics learn about the content and pedagogy of mathematics during their preservice education, as well as about the arrangements and conditions conducive to acquisition of this knowledge. For educators in general and for informed laypersons, TEDS-M provides a better understanding about what and how teachers learn as they prepare to teach. The TEDS-M joint-international research centers at Michigan State University (MSU) and the Australian Council for Educational Research (ACER) worked from 2006 to 2011 with the study's national research coordinators (NRCs) in the 17 participating countries to develop, implement, and report on the findings of this study. TEDS-M asked three key questions: (1) What are the policies that support primary and secondary teachers' achieved level and depth of mathematics and related teaching knowledge? (2) What learning opportunities available to prospective primary and lower- secondary mathematics teachers allow them to attain such knowledge? and (3) What level and depth of mathematics and related teaching knowledge have prospective primary and lower-secondary teachers attained by the end of their preservice teacher education? The first research question was addressed through individual case study country reports, questionnaires, and interviews issued by the TEDS-M international study centers. The second and third research questions were answered via surveys of nationally representative samples of: (1) Teacher education institutions and programs; (2) Teacher educators; (3) Future primary school teachers preparing to teach mathematics; and (4) Future lower-secondary school teachers a",
+   "groups": [
+    "top",
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W58313533",
+   "doi": "https://doi.org/10.1007/978-94-007-6437-8_2",
+   "title": "Theoretical Framework, Study Design and Main Results of TEDS-M",
+   "year": 2013,
+   "cited_by": 92,
+   "authors": [
+    "Sigrid Blömeke",
+    "Gabriele Kaiser"
+   ],
+   "venue": "Advances in mathematics education",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a73d816b2f9024f33b186a8a108885fbce5236f6",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2044816976",
+   "doi": "https://doi.org/10.1007/s11858-012-0400-7",
+   "title": "Knowledge of future primary teachers for teaching mathematics: an international comparative study",
+   "year": 2012,
+   "cited_by": 90,
+   "authors": [
+    "Sharon L. Senk",
+    "María Teresa Tatto",
+    "Mark D. Reckase",
+    "Glenn L. Rowley",
+    "Ray Peck",
+    "Кирил Банков"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5ef63b9eac4afa588b98c60df4ccf11ba66e2958",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4311612455",
+   "doi": "https://doi.org/10.3389/fpsyg.2022.1057730",
+   "title": "Identifying and dealing with student errors in the mathematics classroom: Cognitive and motivational requirements",
+   "year": 2022,
+   "cited_by": 81,
+   "authors": [
+    "Jessica Hoth",
+    "Macarena Larraín",
+    "Gabriele Kaiser"
+   ],
+   "venue": "Frontiers in Psychology",
+   "type": "article",
+   "abstract": "Introduction: Mathematics classrooms are typically characterized by considerable heterogeneity with respect to students' knowledge and skills. Mathematics teachers need to be highly attentive to students' thinking, learning difficulties, and any misconceptions that they may develop. Identification of potential errors and appropriate ways to approach them is crucial for attaining positive learning outcomes. This paper explores which knowledge and affective-motivational skills teachers most require to effectively identify and approach students' errors. Methods: To address this research question within the German follow-up study of the Teacher Education and Development Study in Mathematics (TEDS-M), 131 primary school mathematics teachers' ability to identify students' errors was assessed based on (a) a digitalized speed test showing different students' solutions in a written notation and (b) three video vignettes that showed different scenes from mathematics classes. These scenes dealt, among other things, with children who struggled with the lesson's mathematical content. Teachers were asked to analyze students' thinking and to determine how best to react. In addition, teachers' mathematics pedagogical content knowledge, mathematical content knowledge, and beliefs were assessed in separate tests and served as predictors for teachers' abilities to identify, analyze, and deal with students' errors. Results: The results indicate that all components are interrelated. However, path analysis reveals that teachers' ability to deal with students' errors is mainly predicted by their constructivist beliefs while their ability to quickly identify typical students' errors is largely dependent on their mathematics content knowledge. Discussion: The results show the central filtering function of beliefs. Teachers who believe that students must shape and create their own learning processes are more successful in perceiving and analyzing student errors in classroom situations. They may understand errors as learning opportunities and - thus - pay specific attention to these occurrences.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e33e36daddeb99d51eeda6c20e395efdc96926d6",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://www.frontiersin.org/articles/10.3389/fpsyg.2022.1057730/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W1994960561",
+   "doi": "https://doi.org/10.1007/s10857-014-9297-0",
+   "title": "The effect of teacher education programs on future elementary mathematics teachers’ knowledge: a five-country analysis using TEDS-M data",
+   "year": 2015,
+   "cited_by": 55,
+   "authors": [
+    "Hong Qian",
+    "Peter A. Youngs"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/79b0d375e3a16f07f8f2ac31f144e36cdd3fa3b4",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2468168082",
+   "doi": "https://doi.org/10.12973/eurasia.2015.1346a",
+   "title": "Understanding Malaysian Pre-Service Teachers Mathematical Content Knowledge and Pedagogical Content Knowledge",
+   "year": 2015,
+   "cited_by": 52,
+   "authors": [
+    "Kwan Eu Leong",
+    "Cheng Meng Chew",
+    "Suzieleez Syrene Abdul Rahim"
+   ],
+   "venue": "Eurasia Journal of Mathematics, Science and Technology Education",
+   "type": "article",
+   "abstract": "Background: This article seeks to present findings from the analysis of the TEDS-M reports on the mathematical content knowledge (MCK) and pedagogical content knowledge (PCK) of the pre-service teachers in MalaysiaMaterials and methods:The main objective of this study was to investigate the level of teaching knowledge attained by the Malaysian pre-service primary and secondary teachers. Some 576 primary level pre-service teachers and 389 secondary level pre-service teachers participated in the TEDS-M study. The significance of this study is pertinent as the level of teachers' knowledge influences students’ achievement in schoolsResults:Results of analysis show that Malaysian pre-service teachers at the primary and secondary performed below the international average for both mathematics content knowledge (MCK) and mathematics pedagogical content knowledge (MPCK). Conclusions: The article suggested several steps on how teacher educators could improve the PCK and MCK of pre-service teachers in Malaysia.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4993f270ebf736917b76f239a07142a4bef68f01",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://www.ejmste.com/download/understanding-malaysian-pre-service-teachers-mathematical-content-knowledge-and-pedagogical-4369.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2149625250",
+   "doi": "https://doi.org/10.1007/978-94-007-6437-8_20",
+   "title": "The Conceptualisation of Mathematics Competencies in the International Teacher Education Study TEDS-M",
+   "year": 2013,
+   "cited_by": 51,
+   "authors": [
+    "Martina Döhrmann",
+    "Gabriele Kaiser",
+    "Sigrid Blömeke"
+   ],
+   "venue": "Advances in mathematics education",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ed22a2774d7ba665c9d95b6ca9c5684267d6de49",
+   "tldr": null,
+   "influential": 12,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4250205742",
+   "doi": "https://doi.org/10.1007/s11858-011-0378-6",
+   "title": "Homogeneity or heterogeneity? Profiles of opportunities to learn in primary teacher education and their relationship to cultural context and outcomes",
+   "year": 2011,
+   "cited_by": 50,
+   "authors": [
+    "Sigrid Blömeke",
+    "Gabriele Kaiser"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c32f3a9bbaa76c4a36d426c430340cbf07f32a5d",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1972319052",
+   "doi": "https://doi.org/10.1007/s10763-013-9413-0",
+   "title": "ASSESSING STRENGTHS AND WEAKNESSES OF TEACHER KNOWLEDGE IN ASIA, EASTERN EUROPE, AND WESTERN COUNTRIES: DIFFERENTIAL ITEM FUNCTIONING IN TEDS-M",
+   "year": 2013,
+   "cited_by": 47,
+   "authors": [
+    "Sigrid Blömeke",
+    "Ute Suhl",
+    "Martina Döhrmann"
+   ],
+   "venue": "International Journal of Science and Mathematics Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f241c13b7db1f33a69ce1411e09ee15d8df23094",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1927359947",
+   "doi": "https://doi.org/10.1007/978-1-4614-5149-5_8",
+   "title": "Mathematics Teachers’ Domain-Specific Professional Knowledge: Conceptualization and Test Construction in COACTIV",
+   "year": 2013,
+   "cited_by": 43,
+   "authors": [
+    "Stefan Krauß",
+    "Werner Friedrich Blum",
+    "Martin Brunner",
+    "Michael Neubrand",
+    "Jürgen Baumert",
+    "Mareike Kunter",
+    "Michael Besser",
+    "Jürgen Elsner"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/58a2c442d605a2959ff0981cabe07667d6e29a7a",
+   "tldr": "Findings on the dimensionality of teachers’ domain-specific professional knowledge, the scaling of the tests, evidence for their reliability, and first results on construct validity are presented.",
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3091345880",
+   "doi": "https://doi.org/10.1080/02619768.2020.1827388",
+   "title": "Differences in teacher education programmes and their outcomes across Didaktik and curriculum traditions",
+   "year": 2020,
+   "cited_by": 41,
+   "authors": [
+    "Tobias Christoph Werler",
+    "Armend Tahirsylaj"
+   ],
+   "venue": "European Journal of Teacher Education",
+   "type": "article",
+   "abstract": "Teacher education is of vital importance for what teachers are capable to do for their pupils, but little is known about student teachers’ pedagogical knowledge. The Didaktik and the curriculum traditions are two main education approaches underpinning formal schooling and teacher education programmes (TEPs) in the Western world. The main difference between the two traditions lies in the content and objectives of teacher education, which are either theoretical or action-oriented. Two questions are addressed quantitatively: How do teacher education programmes and their outcomes vary across Didaktik and curriculum traditions? How do opportunities to learn and beliefs about teaching methods affect mathematical content knowledge (MCK) and mathematical pedagogical content knowledge (MPCK) scores? Empirical data from the Teacher Education and Development Study in Mathematics (TEDS-M) are used, with samples from Norway, Germany, Switzerland, and the US. The study offers alternative explanations for variations of TEPs’ outcomes within the Western world.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f6d326d1ef21d0f4818d77398ce53ddebba1be84",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/02619768.2020.1827388?needAccess=true"
+  },
+  {
+   "openalex": "https://openalex.org/W195989250",
+   "doi": "https://doi.org/10.1007/s13138-011-0029-z",
+   "title": "Schnelles Beurteilen von Schülerantworten: Ein Reaktionszeittest für Mathematiklehrer/innen",
+   "year": 2011,
+   "cited_by": 26,
+   "authors": [
+    "Stefan Krauß",
+    "Martin Brunner"
+   ],
+   "venue": "Journal für Mathematik-Didaktik",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b737255f6411c2321a366b913e3991e1293776e2",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://doi.org/10.5283/epub.34258"
+  },
+  {
+   "openalex": "https://openalex.org/W80613704",
+   "doi": "https://doi.org/10.1007/978-1-4614-5149-5_16",
+   "title": "Learning at University",
+   "year": 2013,
+   "cited_by": 25,
+   "authors": [
+    "Thilo Kleickmann",
+    "Yvonne Anders"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6112566f9496a9a265e5025736ba16bfd76fcd40",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2913327607",
+   "doi": "https://doi.org/10.1007/978-981-13-3573-0_6",
+   "title": "Singapore’s Participation in International Benchmark Studies—TIMSS, PISA and TEDS-M",
+   "year": 2019,
+   "cited_by": 21,
+   "authors": [
+    "Berinderjeet Kaur",
+    "Ying Zhu",
+    "Wai Kwong Cheang"
+   ],
+   "venue": "Mathematics Education - An Asian Perspective",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/07e10a5a161f991be5757f62ba3c3cba63e3b0de",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2605060982",
+   "doi": "https://doi.org/10.1007/s11858-017-0849-5",
+   "title": "The acquisition of mathematics pedagogical content knowledge in university mathematics education courses: results of a mixed methods study on the effectiveness of teacher education in Germany",
+   "year": 2017,
+   "cited_by": 20,
+   "authors": [
+    "Nils Frederik Buchholtz"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/738ff62f9bef2cc80aedc00481e4321431e92dd0",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2514673721",
+   "doi": "https://doi.org/10.1007/978-3-319-41713-4_41",
+   "title": "Modeling and Measurement of Teacher Competence: Old Wine in New Skins?",
+   "year": 2016,
+   "cited_by": 20,
+   "authors": [
+    "Eveline Wuttke",
+    "Jürgen Seifried"
+   ],
+   "venue": "Technical and vocational education and training",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/092d2f83e31d426c4f7aece6ac9b8e165272e758",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2025504167",
+   "doi": "https://doi.org/10.1007/s11858-011-0372-z",
+   "title": "Preparing primary teachers in the United States: balancing selection and preparation",
+   "year": 2011,
+   "cited_by": 20,
+   "authors": [
+    "William H. Schmidt",
+    "Richard T. Houang",
+    "Leland S. Cogan"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e843045efb6098c6bb6b3e4b085102e73ac605d1",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2120950790",
+   "doi": "https://doi.org/10.1007/978-94-007-6437-8_5",
+   "title": "Teacher Education Effectiveness: Quality and Equity of Future Primary Teachers’ Mathematics and Mathematics Pedagogical Content Knowledge",
+   "year": 2013,
+   "cited_by": 19,
+   "authors": [
+    "Sigrid Blömeke",
+    "Ute Suhl",
+    "Gabriele Kaiser"
+   ],
+   "venue": "Advances in mathematics education",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2a743b5022edfbaa19ce53118bc7e27ddba4d71e",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2804193757",
+   "doi": "https://doi.org/10.1007/s11858-018-0945-1",
+   "title": "Perception of student errors under time limitation: are teachers faster than mathematicians or students?",
+   "year": 2018,
+   "cited_by": 18,
+   "authors": [
+    "Lena Pankow",
+    "Gabriele Kaiser",
+    "Johannes König",
+    "Sigrid Blömeke"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bbc92d6c80c91a33b883ef114ff6f47874ecafaa",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://hdl.handle.net/10852/71128"
+  },
+  {
+   "openalex": "https://openalex.org/W2082304592",
+   "doi": "https://doi.org/10.1007/978-94-007-6437-8_14",
+   "title": "Homogeneity or Heterogeneity? Profiles of Opportunities to Learn in Primary Teacher Education and Their Relationship to Cultural Context and Outcomes",
+   "year": 2013,
+   "cited_by": 18,
+   "authors": [
+    "Sigrid Blömeke",
+    "Gabriele Kaiser"
+   ],
+   "venue": "Advances in mathematics education",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/70f8faaa5ae1c941426fc940e93206e5761c4b6d",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4205721691",
+   "doi": "https://doi.org/10.1007/978-3-030-38298-8_16-1",
+   "title": "IEA’s Teacher Education and Development Study in Mathematics (TEDS-M): Framework and Findings from 17 Countries",
+   "year": 2021,
+   "cited_by": 6,
+   "authors": [
+    "Sigrid Blömeke"
+   ],
+   "venue": "Springer International Handbooks of Education",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8cfad8330534cda5c00de417f244eff0f9b71c1f",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W7212479287",
+   "doi": "https://doi.org/10.1007/s11858-026-01834-z",
+   "title": "Comparing different pathways to primary mathematics teaching using teacher competence measurement of the TEDS research program",
+   "year": 2026,
+   "cited_by": 2,
+   "authors": [
+    "Anna Gisela Johnen",
+    "Gabriele Kaiser",
+    "Benjamin Rott",
+    "Johannes König"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "Teacher shortages are a major challenge worldwide, especially in mathematics. In response, many countries have implemented measures to recruit graduates from fields other than mathematics teaching for alternative pathways into the teaching profession, offering an alternative fast-track qualification pathway. Such a pathway was implemented in North Rhine-Westphalia (Germany) within the second phase of teacher education—the so-called induction phase—combined with a six-month preparatory phase. As it remains unclear to what extent the teaching proficiency of these out-of-field teachers is comparable to that of teachers from traditional teacher education pathways, a large-scale study was conducted covering alternatively and traditionally educated primary preservice teachers (PSTs) with a focus on mathematics. A sample of 444 alternatively (A-PSTs) and traditionally trained preservice teachers (T-PSTs) was assessed using standardized test instruments developed within the research program stemming from the Teacher Education and Development Study in Mathematics (TEDS-M). The level of mathematical content knowledge (MCK) and mathematics pedagogical content knowledge (MPCK) for primary education differed by qualification pathway; with T-PSTs outperforming A-PSTs (medium/large effect sizes for MCK/MPCK). Analyses of learning opportunities that PSTs were or were not exposed to prior to the induction phase indicated the important role of sufficient opportunities to learn before entering the induction phase. The implications for future teacher recruitment initiatives are discussed, highlighting the need to evaluate teachers’ professional competence.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f480ed4c968f261dd8a2be49a2098684b7caea92",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s11858-026-01834-z.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4390845840",
+   "doi": "https://doi.org/10.21608/armin.2023.335534",
+   "title": "The Effectiveness of Van Hiele-Based Instruction Supported by Geometer’s Sketchpad in Enhancing Student Teachers’ Geometry Content Knowledge and Attitudes Towards Technology Integration",
+   "year": 2023,
+   "cited_by": 2,
+   "authors": [
+    "Samah Gamal Ahmed Elbehary"
+   ],
+   "venue": "مجلة تربويات الرياضيات",
+   "type": "article",
+   "abstract": "Regarding the role of teacher education in preparing student teachers (STs) to teach geometry to future pupils, this study investigated the effectiveness of Van Hiele-based instruction supported by Geometer’s Sketchpad (GSP) to enhance STs’ Geometry Content Knowledge (GCK) and attitudes towards technology integration through the one-group pretest-posttest design. Accordingly, a sample of sixty STs enrolled in the second year of the undergraduate mathematics education program at the Faculty of Education, Tanta University in Egypt, was selected. Then, the course content was arranged and taught to them through an instruction model designed based on Van Hiele’s theory and supported by the GSP over eight weeks during the academic year 2021-2022, while the GCK test adapted from the TEDS-M and the scale of attitudes were applied before and after the intervention. Overall, results of paired-sample t-tests on the differences between STs’ pre- and post-assessment scores indicated a significant enhancement in STs’ GCK, particularly knowledge of 2-D shapes and related concepts of perimeter and area, in addition to a positive change in their attitudes towards technology integration, especially in the affective component; both with large effect size. As a result, implications for mathematics teacher educators to better prepare STs to teach geometry effectively were discussed.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7b8a7bfc32e907213a6516bd1071d7bc871bff47",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://armin.journals.ekb.eg/article_335534_e1d55930bb0830d3e0c79045564ea8bf.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4391901496",
+   "doi": "https://doi.org/10.22460/jpmi.v6i5.18477",
+   "title": "Keyakinan dan mathematics pedagogical content knowledge calon guru matematika: fokus pada domain bilangan",
+   "year": 2023,
+   "cited_by": 2,
+   "authors": [
+    "Farman Farman",
+    "Rooselyna Ekawati",
+    "Masriyah Masriyah"
+   ],
+   "venue": "JPMI (Jurnal Pembelajaran Matematika Inovatif)",
+   "type": "article",
+   "abstract": "The purpose of this study was to identify and describe the beliefs and mathematics pedagogical content knowledge (MPCK) of pre-service mathematics teachers. This research is a type of quantitative research with a descriptive design. This research involved 29 final year mathematics pre-service teacher at a college in Southeast Sulawesi, Indonesia. The instruments used in this study were a confidence questionnaire and the MPCK test based on the TEDS-M indicator. The data analysis technique used in this research is descriptive analysis technique. The results showed that the pre-service teacher's belief in mathematics and teaching mathematics was in the high category. Meanwhile, the MPCK of pre-service teachers is in the less category. This shows that pre-service teachers still have difficulties in planning appropriate activities, appropriate methods, predicting student responses, evaluating student mathematical solutions, identifying student misconceptions and representing mathematical concepts or procedures. Future research may consider expanding the focus on the predictive relationship between belief and MPCK pre-service teachers.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2a32144d46437e8759c0a51fcc65db9b2990ddca",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://journal.ikipsiliwangi.ac.id/index.php/jpmi/article/download/18477/5831"
+  },
+  {
+   "openalex": "https://openalex.org/W4412548329",
+   "doi": "https://doi.org/10.1007/s11858-025-01716-w",
+   "title": "Validating inferences from OTL questionnaires across different response formats. A multi-cohort study with pre-service mathematics teachers",
+   "year": 2025,
+   "cited_by": 1,
+   "authors": [
+    "Armin Jentsch",
+    "Nils Frederik Buchholtz",
+    "Matthias Krepf",
+    "Jörg Doll"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "Exploring opportunities to learn (OTL) has shown great potential in recent years to better understand how pre-service teachers are prepared towards becoming competent teachers. Drawing on the framework of the Teacher Education and Development Study in Mathematics (TEDS-M) and modern validity theory, in this article, we explore inferences from OTL questionnaires across two different response formats. In a multi-cohort study conducted at a large German university, pre-service mathematics teachers provided self-reports on OTL from their respective study programs in a binary response format in the first cohort ($n = 187/190$ n = 187 / 190), and on five-point Likert scales in the second ($n = 186/250$ n = 186 / 250). We apply Item Response Theory (IRT) to estimate item difficulties and analyze the relation of pre-service teachers’ OTL and their Mathematical Pedagogical Content Knowledge (MPCK) as well as their General Pedagogical Knowledge (GPK). However, our results show only marginal differences between response formats. We discuss the implications of our findings in regard to modern validity theory.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b7106e819d7d00bbf9eaf2b0d80ece2b7c5b1105",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s11858-025-01716-w.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3199480603",
+   "doi": "https://doi.org/10.1007/978-3-030-76413-5_2",
+   "title": "Pre-Service Teachers’ MPCK Enhancements Using the Framework of Anthropological Theory of the Didactic",
+   "year": 2021,
+   "cited_by": 1,
+   "authors": [
+    "Rosie C. Lopez-Conde",
+    "Ma. Nympha B. Joaquin",
+    "Catherine P. Vistro-Yu"
+   ],
+   "venue": "Trends in Mathematics",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9e08227ac4e5351506addcd2e10ea691a8b6cdd4",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3021188573",
+   "doi": null,
+   "title": "Schnelle Fehlererkennung als Facette von Lehrerprofessionswissen : Analysen und Validierung ; Eine Detailanalyse im Rahmen der Studie TEDS-Follow-up",
+   "year": 2020,
+   "cited_by": 1,
+   "authors": [
+    "Lena Pankow"
+   ],
+   "venue": null,
+   "type": "article",
+   "abstract": "Die kumulative, publikationsbasierte Dissertation befasst sich mit der Analyse und Validierung des Tests zur schnellen Fehlererkennung, der im Rahmen von TEDS-FU (Teacher Education and Development Study – Follow Up) zum Einsatz gekommen ist. Hierfur werden zunachst das der Arbeit zugrundeliegenden Begriffsverstandnis der Professionellen Kompetenz von Lehrkraften insbesondere bezogen auf Schulerfehler und deren Wahrnehmung erlautert. Weiterhin wird die Studie TEDS-FU als Nachfolger der internationalen Vergleichsstudie TEDS-M vorgestellt und gegenuber anderen relevanten Studien abgegrenzt. Abschliesend wird die Gute des Testinstruments mittels Kontrastgruppenvalidierung ermittelt.\r\nZwei Aspekte des TEDS-FU-Instruments werden genauer analysiert: einerseits die Antizipationszeit der Probandinnen und Probanden und der Zusammenhang der Antizipationszeit mit der Komplexitat der Ankundigung des folgenden Items im Test sowie andererseits die inhaltliche Erklarung der Itemschwierigkeit anhand der Evaluation der Schulerlosung. Die Validierung erfolgt mittels kontrastierender Gruppen bezuglich des mathematischen Wissens (Mathematical Content Knowledge – MCK) und des mathematikdidaktischen Wissens (MPCK – Mathematical Pedagogical Content Knowledge).\r\nIm Rahmen von drei Zeitschriftenbeitragen werden die genannten Inhalte untersucht, wobei die Studie TEDS-FU den Ausgangspunkt der Analysen bildet. Die im Rahmen der Dissertation eingereichten Forschungen wurden im Rahmen von weiteren Studien wie TEDS- Unterricht vertieft. Die Ergebnisse zeigen, dass Berufsanfangerinnen bzw. -anfanger, obwohl sie uber nur vier Jahre Berufserfahrung verfugten, ebenso wie langjahrige Expertinnen und Experten dazu in der Lage waren, einzelne Informationen in komplexen Situationen zu fokussieren. Damit konnten zwei stabile Merkmale identifiziert werden, mit denen die Itemschwierigkeit inhaltlich erklart werden kann: curriculare Relevanz einerseits und strukturelle Komplexitat andererseits.\r\nNach Aussagen zur Testgute werden die Schwachen des Instruments identifiziert, verbunden mit Losungsansatzen als Ausgangspunkt weiterer Forschungen. \nThe publication-based thesis deals with the analysis and validation of a test for rapid student error recognition that was used in the context of TEDS-FU (Teacher Education and Development Study - Follow Up). For this purpose, the underlying conceptual frameworks of professional teacher competence especially concerning student errors and their perception are pr",
+   "groups": [
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W7129247611",
+   "doi": "https://doi.org/10.18848/2327-7963/cgp/a271",
+   "title": "Pre-Service Elementary Teachers’ Mathematical Content Knowledge as Basis for Proposed Action Plans",
+   "year": 2026,
+   "cited_by": 0,
+   "authors": [
+    "Trisha Mae M. Ramos"
+   ],
+   "venue": "The International Journal of Pedagogy and Curriculum",
+   "type": "article",
+   "abstract": "Domain 1 of the Philippine Professional Standards for Teachers (Content Knowledge and Pedagogy) underscores the need for pre-service to possess strong subject matter expertise to ensure quality instruction. This study investigated the mathematical content knowledge (MCK) of sixty-three elementary pre-service teachers to provide a basis for proposing action plans to enhance their proficiency. Using a descriptive research design, a researcher-developed fifty-item proficiency test was administered across five distinct domains: numbers and number sense, measurement, geometry, patterns and algebra, and statistics and probability. Results show an over-all low mean score of 17.2 out of 50, with participants showing a nearing mastery level in geometry and low mastery level on the other domains—reflecting an alarming gap in mathematical understanding among elementary pre-service teachers. These findings align with international evidence, such as the Teacher Education and Development Study in Mathematics (TEDS-M), which identified similar deficiencies among pre-service educators worldwide, particularly in algebraic reasoning and numerical operations. To address these gaps, three action plans were developed using the Plan-Do-Check-Act (PDCA) cycle: (1) integration of key mathematical concepts into related bachelor of elementary education (BEEd) courses, (2) development of Core Mathematics: A Power-Up Guide for Elementary Teachers as a learning resource, and (3) implementation of Project Foundations Forward: Math for Elementary Educators. It is strongly recommended that teacher education institutions review and enhance their course syllabi to include core mathematical topics aligned with the revised K to 12 Curriculum. Future research should explore interventions that strengthen the content knowledge to ensure pre-service teachers’ readiness for classroom instruction. Strengthening MCK among pre-service teachers is vital for improving mathematics instruction and providing better learning outcomes for students.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4195e1f2cb518f2447c8c40a43705e0e8da36af8",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W7112316832",
+   "doi": "https://doi.org/10.25959/33829468",
+   "title": "Exploring the connections between pre-service diploma mathematics teachers’ beliefs and their pedagogical content knowledge conceptualisation in Tanzania : a knowledge quartet perspective",
+   "year": 2024,
+   "cited_by": 0,
+   "authors": [
+    "Monica Mwakifuna"
+   ],
+   "venue": "UTAS Research Repository",
+   "type": "dissertation",
+   "abstract": "The aim of this study was to explore the connections between pedagogical content knowledge (PCK) and beliefs for pre-service diploma mathematics teachers (PSDMTs). Originally pioneered by Shulman (1987), there is now a consensus that mathematics teachers need to know both mathematics content knowledge (CK) and pedagogical knowledge (PK) to be effective in organising and structuring the content of their lessons. Hence, PCK, the amalgamation of both, is seen as a crucial determinant of students’ educational success (e.g., Ball et al., 2008). Whilst the importance of PCK has been acknowledged, less is known about the relationship between PSMTs’ conceptualisation of PCK and their actual PCK. Conceptualisation of PCK is used in this study to mean the way PSDMTs understand and describe PCK, as informed by Shulman. Actual PCK is used in this study to mean the way they use it in actions (planning and intended teaching) and is informed by the Knowledge Quartet (KQ) frameworks’ three dimensions: foundation (teacher knowledge and beliefs); transformation (choices of examples, representation and demonstrations); and connection knowledge (anticipation of complexity, and conceptual appropriateness) (Rowland, et al., 2009). In order to explore actual PCK in this present doctoral study, operations with fractions were used as the content focus. Recently, Shulman (2015) critiqued his original conceptualisation of PCK, emphasising that affective aspects are important, and beliefs have been highlighted as one of affective aspect relevant to PCK (e.g., Beswick, 2012). This study focuses on the connections between PSDMTs’ PCK (conceptual and actual) and their beliefs about teaching and learning mathematics, defined as transmissive or social constructivist, and about the nature of mathematics, defined as static or dynamic. The study’s research questions were: What are the Tanzanian PSDMTs’ beliefs about the teaching and learning, and the nature of mathematics? How do Tanzanian PSDMTs conceptualise PCK? How do Tanzanian PSDMTs demonstrate PCK in relation to Knowledge Quartet (KQ)? What do Tanzanian PSDMTs’ intentions about teaching reveal about their beliefs and their PCK?This doctoral study adopted a multiple case study design (Creswell & Creswell, 2018) with eight PSDMTs from a teacher education college in Tanzania. Data on beliefs were gathered through questionnaire prompts adopted from Tatto et al.’s, (2012) Teacher Education Study in Mathematics (TEDS-M) and included verbal ",
+   "groups": [
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4296960530",
+   "doi": "https://doi.org/10.1007/978-3-030-88178-8_16",
+   "title": "IEA’s Teacher Education and Development Study in Mathematics (TEDS-M): Framework and Findings from 17 Countries",
+   "year": 2022,
+   "cited_by": 0,
+   "authors": [
+    "Sigrid Blömeke"
+   ],
+   "venue": "Springer International Handbooks of Education",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4225284511",
+   "doi": "https://doi.org/10.29333/iejme/12062",
+   "title": "We train, but how well? Assessing mathematical knowledge for teaching of future Turkish teachers",
+   "year": 2022,
+   "cited_by": 0,
+   "authors": [
+    "Mustafa Güler",
+    "Derya Çelik",
+    "Serhat Aydın",
+    "Zeynep Medine Özmen",
+    "Kadir Gürsoy",
+    "Duygu Arabacı",
+    "Gökay Açıkyıldız"
+   ],
+   "venue": "International Electronic Journal of Mathematics Education",
+   "type": "article",
+   "abstract": "This study aims to assess and compare–at the national and regional sizes–mathematical knowledge for teaching of pre-service elementary mathematics teachers (PEMTs). Participants of the study were composed of 1,367 pre-service teachers selected among 21 universities in 12 regions of Turkey. Mathematical knowledge for teaching (MKT) test, which were developed by TEDS-M project were used to collect the data. The instruments were adapted into Turkish by the researchers. According to results, while there wasn’t much differentiation among the regions in terms of the MKT, pre-service teachers in the West Marmara, Mediterranean, and Northeast Anatolia regions are more successful than the other regions. PEMTs’ mathematics pedagogical content knowledge (MPCK) performance was close but somewhat better than their mathematics content knowledge (MCK) performance, in terms of both regions and universities. In the case of the MPCK test, the regions exhibited a more homogeneous picture, while in the case of MCK, the universities did so. Algebra content domain is where the PEMTs’ performance is lowest. When we compared the results obtained from this study with published international averages from TEDS-M study, Turkish PEMTs had appreciably higher performance on both MCK and MPCK components.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/236e3418989095ac02a7deb0ade3269bd2d92751",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.iejme.com/download/we-train-but-how-well-assessing-mathematical-knowledge-for-teaching-of-future-turkish-teachers-12062.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4296494047",
+   "doi": "https://doi.org/10.3102/1576208",
+   "title": "Do Preservice Elementary Mathematics Teachers' Beliefs Matter? An Empirical Study From a Large-Scale Data Set",
+   "year": 2020,
+   "cited_by": 0,
+   "authors": [
+    "Zhanxia Yang",
+    "Raymond Flores",
+    "Guoxiang Wang",
+    "Lu Guo"
+   ],
+   "venue": "American Educational Research Association Annual Meeting (AERA)",
+   "type": "conference-paper",
+   "abstract": "In this study, we conducted a two-part investigation by exploring US elementary pre-service mathematics teachers’ belief cluster profiles based on five dimensions and then examined whether preservice teachers’ mathematics content knowledge, mathematics pedagogical content knowledge, and perceptions about their teacher preparation differed by belief clusters. Drawing on the data of N=1,501 US elementary preservice mathematics teachers extracted from the 2008 TEDS-M data sets, results yielded three distinct belief cluster profiles and found that elementary preservice teachers’ mathematics content knowledge, mathematics pedagogical content knowledge, and perceptions about their preparedness differed among these cluster profiles.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8eccd91100e0bc3ee801126efef0c91e87f422d5",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  }
+ ]
+}

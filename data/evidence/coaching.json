@@ -67,34 +67,180 @@
     "Treat in-service coaching effect sizes as context, not a forecast. They come mostly from literacy coaching of practicing teachers and shrink at scale, so pilot and evaluate any coaching model locally (W2788534938, W2115685721)."
   ],
   "measured": [
-    {"tool": null, "name": "Candidate surveys of mentoring practices (Hudson's mentoring survey; Cooperating Teacher Mentoring Scale; mentor-role questionnaires)", "how": "Candidates rate how often or how well their mentor provided specific practices. Hudson's five factors (personal attributes, system requirements, pedagogical knowledge, modeling, feedback) have confirmatory factor evidence in science and have been applied to mathematics mentoring. The CTMS has a three-factor structure from exploratory factor analysis.", "cites": ["W1984393690", "W1564831860", "W4411178749", "W7110618931", "W2401717895"]},
-    {"tool": null, "name": "Mentor and candidate coaching surveys linked to administrative data (Chicago; Mentors Matter, Tennessee)", "how": "Cooperating teachers and candidates report how often specific coaching activities occurred (instructional support, feedback, collaboration, autonomy). The reports are linked to candidates' preparedness and to later observation ratings, or used as outcomes of mentor professional development.", "cites": ["W2885341248", "W4252017123", "W4384522270"]},
-    {"tool": null, "name": "Mentor self-reports and written accounts of mentoring", "how": "Mentors complete parallel surveys of the practices they provide, or write reports that are content-analyzed into mentoring skills. These show mentors' beliefs and intentions, not observed coaching.", "cites": ["W1563784699", "W2155318088", "W2140881394", "W2113209620", "W4414184258"]},
-    {"tool": null, "name": "Coding of recorded post-observation conferences and coaching talk", "how": "Conferences, debriefs or mentor–candidate meetings are audio- or video-recorded and coded for focus, depth of analysis, tone, share of talk, types of feedback or questions, or the quality of collaborative exchange. Schemes are usually built for a single study.", "cites": ["W2069163696", "W2001642900", "W2190561793", "W4396745495", "W2937752623", "W2313200263"]},
-    {"tool": null, "name": "Mathematics coaching observation and conversation measures (in-service)", "how": "Videotaped coaching conversations are coded for the depth and specificity of prelesson planning talk, and a structured template documents what a mathematics coach does across a day. Interview rubrics for visions of high-quality mathematics instruction have been used with coaches. None has been tested with mentors of candidates.", "cites": ["W3045245434", "W2010659930", "W2418712904"]},
-    {"tool": "mixedreality", "how": "Candidates teach the same standardized avatar scenario before and after coaching, and observers rate the targeted skills. This allows randomized comparisons of coaching conditions and, in some studies, a check of transfer to real classrooms.", "cites": ["W3008309614", "W3203016949", "W3154807745", "W2153985601", "W2517199833"]},
-    {"tool": "rehearsal", "how": "Video of coached rehearsals and their debriefs is analyzed for the teacher educator's coaching moves (such as questions and time-outs) and for candidates' participation and enactment of discussion practices. Most studies are design-based or qualitative, without a standard score.", "cites": ["W2313200263", "W2273393824", "W2198471416", "W3049496651"]},
-    {"tool": null, "name": "Direct observation of target behaviors in single-case designs", "how": "Observers count specific behaviors (such as praise, expansions or prompting steps) across baseline and coaching phases from live or video observation, sometimes with peer-scored scales such as the Scale for Coaching Instructional Effectiveness. This method is sensitive to change but limited to discrete, mostly content-general behaviors.", "cites": ["W2098249415", "W2159843180", "W2138380164", "W1967408471", "W2145349971", "W2167663101"]},
-    {"tool": "iqa", "how": "IQA Academic Rigor and Accountable Talk ratings, with their descriptors, were used both to structure feedback conversations and to track a pre-service elementary teacher's mathematics instruction across three feedback cycles.", "cites": ["W2995749244"]},
-    {"tool": "mscan", "how": "M-Scan ratings of observed lessons track candidates' mathematics instruction over a methods year and into student teaching alongside supervisor feedback. Among beginning teachers, they have been related to the feedback teachers reported receiving from coaches and mentors.", "cites": ["W2465104287", "W4400817919", "W7169496548"]},
-    {"tool": "mcop2", "how": "University supervisors use the MCOP², with a co-teaching observation protocol, to record classroom results of co-planning between secondary mathematics interns and mentors. This is a preliminary report.", "cites": ["W7237390674"]},
-    {"tool": "talkmoves", "how": "Classroom or simulator audio is transcribed and classified automatically into talk moves or question types. The counts serve both as feedback to the teacher or coach and as a measure of change in discourse. Studies are mostly in-service or with tutors, with one science pre-service pilot.", "cites": ["W3164182456", "W4391491233", "W4392484101", "W7214027752"]}
+    {
+      "tool": "mentorsurvey",
+      "how": "Candidates rate how often or how well their mentor provided specific practices. Hudson's five factors (personal attributes, system requirements, pedagogical knowledge, modeling, feedback) have confirmatory factor evidence in science and have been applied to mathematics mentoring; the CTMS has a three-factor structure from exploratory factor analysis. In Chicago and Tennessee, cooperating teachers' and candidates' reports of specific coaching activities (instructional support, feedback, collaboration, autonomy) were linked to candidates' preparedness and later observation ratings, or used as outcomes of mentor professional development (W2885341248, W4252017123, W4384522270).",
+      "cites": [
+        "W1984393690",
+        "W1564831860",
+        "W4411178749",
+        "W7110618931",
+        "W2401717895",
+        "W2885341248",
+        "W4252017123",
+        "W4384522270"
+      ]
+    },
+    {
+      "tool": null,
+      "name": "Mentor self-reports and written accounts of mentoring",
+      "how": "Mentors complete parallel surveys of the practices they provide, or write reports that are content-analyzed into mentoring skills. These show mentors' beliefs and intentions, not observed coaching.",
+      "cites": [
+        "W1563784699",
+        "W2155318088",
+        "W2140881394",
+        "W2113209620",
+        "W4414184258"
+      ]
+    },
+    {
+      "tool": null,
+      "name": "Coding of recorded post-observation conferences and coaching talk",
+      "how": "Conferences, debriefs or mentor–candidate meetings are audio- or video-recorded and coded for focus, depth of analysis, tone, share of talk, types of feedback or questions, or the quality of collaborative exchange. Schemes are usually built for a single study.",
+      "cites": [
+        "W2069163696",
+        "W2001642900",
+        "W2190561793",
+        "W4396745495",
+        "W2937752623",
+        "W2313200263"
+      ]
+    },
+    {
+      "tool": null,
+      "name": "Mathematics coaching observation and conversation measures (in-service)",
+      "how": "Videotaped coaching conversations are coded for the depth and specificity of prelesson planning talk, and a structured template documents what a mathematics coach does across a day. Interview rubrics for visions of high-quality mathematics instruction have been used with coaches. None has been tested with mentors of candidates.",
+      "cites": [
+        "W3045245434",
+        "W2010659930",
+        "W2418712904"
+      ]
+    },
+    {
+      "tool": "mixedreality",
+      "how": "Candidates teach the same standardized avatar scenario before and after coaching, and observers rate the targeted skills. This allows randomized comparisons of coaching conditions and, in some studies, a check of transfer to real classrooms.",
+      "cites": [
+        "W3008309614",
+        "W3203016949",
+        "W3154807745",
+        "W2153985601",
+        "W2517199833"
+      ]
+    },
+    {
+      "tool": "rehearsal",
+      "how": "Video of coached rehearsals and their debriefs is analyzed for the teacher educator's coaching moves (such as questions and time-outs) and for candidates' participation and enactment of discussion practices. Most studies are design-based or qualitative, without a standard score.",
+      "cites": [
+        "W2313200263",
+        "W2273393824",
+        "W2198471416",
+        "W3049496651"
+      ]
+    },
+    {
+      "tool": null,
+      "name": "Direct observation of target behaviors in single-case designs",
+      "how": "Observers count specific behaviors (such as praise, expansions or prompting steps) across baseline and coaching phases from live or video observation, sometimes with peer-scored scales such as the Scale for Coaching Instructional Effectiveness. This method is sensitive to change but limited to discrete, mostly content-general behaviors.",
+      "cites": [
+        "W2098249415",
+        "W2159843180",
+        "W2138380164",
+        "W1967408471",
+        "W2145349971",
+        "W2167663101"
+      ]
+    },
+    {
+      "tool": "iqa",
+      "how": "IQA Academic Rigor and Accountable Talk ratings, with their descriptors, were used both to structure feedback conversations and to track a pre-service elementary teacher's mathematics instruction across three feedback cycles.",
+      "cites": [
+        "W2995749244"
+      ]
+    },
+    {
+      "tool": "mscan",
+      "how": "M-Scan ratings of observed lessons track candidates' mathematics instruction over a methods year and into student teaching alongside supervisor feedback. Among beginning teachers, they have been related to the feedback teachers reported receiving from coaches and mentors.",
+      "cites": [
+        "W2465104287",
+        "W4400817919",
+        "W7169496548"
+      ]
+    },
+    {
+      "tool": "mcop2",
+      "how": "University supervisors use the MCOP², with a co-teaching observation protocol, to record classroom results of co-planning between secondary mathematics interns and mentors. This is a preliminary report.",
+      "cites": [
+        "W7237390674"
+      ]
+    },
+    {
+      "tool": "talkmoves",
+      "how": "Classroom or simulator audio is transcribed and classified automatically into talk moves or question types. The counts serve both as feedback to the teacher or coach and as a measure of change in discourse. Studies are mostly in-service or with tutors, with one science pre-service pilot.",
+      "cites": [
+        "W3164182456",
+        "W4391491233",
+        "W4392484101",
+        "W7214027752"
+      ]
+    }
   ],
   "key_papers": [
-    {"openalex": "https://openalex.org/W3162864521", "why": "Meta-analysis of coaching, mentoring and supervision effects on candidates' planning and clarity; cognitive modeling as moderator"},
-    {"openalex": "https://openalex.org/W3008309614", "why": "Randomized trial of coaching between mixed-reality simulation sessions for prospective teachers"},
-    {"openalex": "https://openalex.org/W3203016949", "why": "Five replications: brief directive coaching is robust; weaker without coursework"},
-    {"openalex": "https://openalex.org/W2885341248", "why": "Cooperating teachers as models and coaches; survey-based coaching measures (Chicago)"},
-    {"openalex": "https://openalex.org/W4384522270", "why": "Experiment on mentor coaching PD: more coaching, no change in candidates' self-reports"},
-    {"openalex": "https://openalex.org/W4252017123", "why": "Cooperating teachers' reported coaching predicts graduates' first-year observation ratings"},
-    {"openalex": "https://openalex.org/W2937752623", "why": "Field experiment training cooperating teachers in Content-Focused Coaching"},
-    {"openalex": "https://openalex.org/W1984393690", "why": "Validated candidate survey of mentoring practices (five factors)"},
-    {"openalex": "https://openalex.org/W2313200263", "why": "Coaching with questions in mathematics rehearsals"},
-    {"openalex": "https://openalex.org/W2995749244", "why": "IQA-structured feedback cycles with a pre-service mathematics teacher"},
-    {"openalex": "https://openalex.org/W3045245434", "why": "Tennessee Math Coaching Model: coding prelesson planning conversations (in-service)"},
-    {"openalex": "https://openalex.org/W4400817919", "why": "Feedback to beginning teachers negatively associated with ambitious mathematics instruction (M-Scan)"},
-    {"openalex": "https://openalex.org/W2098249415", "why": "Bug-in-ear immediate feedback to pre-service teachers"},
-    {"openalex": "https://openalex.org/W2788534938", "why": "In-service context: meta-analysis of causal evidence on teacher coaching"}
+    {
+      "openalex": "https://openalex.org/W3162864521",
+      "why": "Meta-analysis of coaching, mentoring and supervision effects on candidates' planning and clarity; cognitive modeling as moderator"
+    },
+    {
+      "openalex": "https://openalex.org/W3008309614",
+      "why": "Randomized trial of coaching between mixed-reality simulation sessions for prospective teachers"
+    },
+    {
+      "openalex": "https://openalex.org/W3203016949",
+      "why": "Five replications: brief directive coaching is robust; weaker without coursework"
+    },
+    {
+      "openalex": "https://openalex.org/W2885341248",
+      "why": "Cooperating teachers as models and coaches; survey-based coaching measures (Chicago)"
+    },
+    {
+      "openalex": "https://openalex.org/W4384522270",
+      "why": "Experiment on mentor coaching PD: more coaching, no change in candidates' self-reports"
+    },
+    {
+      "openalex": "https://openalex.org/W4252017123",
+      "why": "Cooperating teachers' reported coaching predicts graduates' first-year observation ratings"
+    },
+    {
+      "openalex": "https://openalex.org/W2937752623",
+      "why": "Field experiment training cooperating teachers in Content-Focused Coaching"
+    },
+    {
+      "openalex": "https://openalex.org/W1984393690",
+      "why": "Validated candidate survey of mentoring practices (five factors)"
+    },
+    {
+      "openalex": "https://openalex.org/W2313200263",
+      "why": "Coaching with questions in mathematics rehearsals"
+    },
+    {
+      "openalex": "https://openalex.org/W2995749244",
+      "why": "IQA-structured feedback cycles with a pre-service mathematics teacher"
+    },
+    {
+      "openalex": "https://openalex.org/W3045245434",
+      "why": "Tennessee Math Coaching Model: coding prelesson planning conversations (in-service)"
+    },
+    {
+      "openalex": "https://openalex.org/W4400817919",
+      "why": "Feedback to beginning teachers negatively associated with ambitious mathematics instruction (M-Scan)"
+    },
+    {
+      "openalex": "https://openalex.org/W2098249415",
+      "why": "Bug-in-ear immediate feedback to pre-service teachers"
+    },
+    {
+      "openalex": "https://openalex.org/W2788534938",
+      "why": "In-service context: meta-analysis of causal evidence on teacher coaching"
+    }
   ],
   "verify": [
     "Kraft, Blazar and Hogan (W2788534938) is about in-service coaching. The effect sizes (0.49 SD on instruction, 0.18 SD on achievement) are from the abstract. It is the 'seminal' paper in the harvest; its findings should not be presented as pre-service evidence.",

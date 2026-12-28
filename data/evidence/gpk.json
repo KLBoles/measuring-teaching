@@ -68,64 +68,133 @@
     {
       "tool": "gpk",
       "how": "Standardized paper-and-pencil GPK tests built from the TEDS-M framework. Items cover structuring lessons, motivation and classroom management, adaptivity and assessment, and are crossed with the cognitive demands of recalling, understanding or analyzing, and generating strategies. They have been used with large pre-service cohorts across multiple time points.",
-      "cites": ["W1988531176", "W2605286569", "W4399009392", "W4391360967"]
+      "cites": [
+        "W1988531176",
+        "W2605286569",
+        "W4399009392",
+        "W4391360967"
+      ]
     },
     {
       "tool": null,
       "name": "COACTIV-R / BilWiss pedagogical-psychological knowledge tests",
       "how": "COACTIV-R is a 39-item test with multiple-choice, short-answer and video-based items on classroom management, teaching methods, assessment and student heterogeneity, validated with 746 German teacher candidates. BilWiss is a related test of educational knowledge from an overlapping group, but it does not appear in the harvest with an abstract.",
-      "cites": ["W2004587743", "W2901344120", "W366455754"]
+      "cites": [
+        "W2004587743",
+        "W2901344120",
+        "W366455754"
+      ]
     },
     {
       "tool": null,
       "name": "OECD ITEL Teacher Knowledge Survey (GPK test)",
       "how": "An internationally comparative test of pedagogical knowledge in assessment, instructional processes and learning processes. It was piloted with teachers, teacher candidates and teacher educators in five countries.",
-      "cites": ["W2763967182", "W2979845521", "W4391323680"]
+      "cites": [
+        "W2763967182",
+        "W2979845521",
+        "W4391323680"
+      ]
     },
     {
-      "tool": null,
-      "name": "Classroom management expertise (CME) video tests, including CME-Decide",
+      "tool": "cme",
       "how": "Candidates watch short classroom clips. They answer items on perceiving and interpreting management events (CME) or say how they would act (CME-Decide). These measure situated, action-related GPK and correlate at a medium size with declarative GPK.",
-      "cites": ["W1987571116", "W4389264473", "W3123109807"]
+      "cites": [
+        "W1987571116",
+        "W4389264473",
+        "W3123109807"
+      ]
     },
     {
       "tool": "profvision",
       "how": "The Observer tool and its extended research version present classroom videos. Candidates rate statements that describe, explain or predict events using general knowledge about effective teaching, and their answers are scored against expert ratings. It is used alongside declarative GPK tests to measure the application of knowledge.",
-      "cites": ["W1924466084", "W2055795362", "W1824636678"]
+      "cites": [
+        "W1924466084",
+        "W2055795362",
+        "W1824636678"
+      ]
     },
     {
       "tool": "sjt",
       "how": "Situational judgment tests present classroom scenarios with alternative courses of action to rate. One version measures strategic knowledge of classroom management in elementary schools and was sensitive to differences in expertise.",
-      "cites": ["W2163568718"]
+      "cites": [
+        "W2163568718"
+      ]
     },
     {
-      "tool": null,
-      "name": "Coded lesson plans for pedagogical adaptivity",
+      "tool": "lessonplan",
       "how": "Written plans for candidates' demonstration lessons are coded for how well tasks fit learners' cognitive level, as a situated planning measure. Declarative GPK about adaptivity predicted these scores. A related Lesson Analysis and Plan template looks for links between professional knowledge and planning decisions.",
-      "cites": ["W3017508431", "W3209829506"]
+      "cites": [
+        "W3017508431",
+        "W3209829506"
+      ]
     },
     {
       "tool": null,
       "name": "Self-reports and self-concept of pedagogical knowledge",
       "how": "Candidates rate their own pedagogical/psychological knowledge. Self-concept scales separated from CK and PCK and tracked test scores in one study, but self-reports were the older default and are not interchangeable with tests.",
-      "cites": ["W2299397672", "W4223657164"]
+      "cites": [
+        "W2299397672",
+        "W4223657164"
+      ]
     }
   ],
   "key_papers": [
-    {"openalex": "https://openalex.org/W1988531176", "why": "TEDS-M GPK test: framework, multidimensional structure and U.S.–Germany–Taiwan comparison"},
-    {"openalex": "https://openalex.org/W2004587743", "why": "COACTIV-R pedagogical/psychological knowledge test: construction and validation with 746 candidates"},
-    {"openalex": "https://openalex.org/W2605286569", "why": "Opportunities to learn and GPK gains across 37 programs in Germany and Austria"},
-    {"openalex": "https://openalex.org/W4399009392", "why": "Five-wave growth of pre-service GPK; entry phase matters most"},
-    {"openalex": "https://openalex.org/W4391360967", "why": "GPK growth stops at the transition from university into teaching"},
-    {"openalex": "https://openalex.org/W2995062861", "why": "Meta-analysis: GPK effects on teaching quality (d = .64) and student outcomes (d = .26)"},
-    {"openalex": "https://openalex.org/W3123109807", "why": "GPK and classroom management expertise predict observed instructional quality and math progress"},
-    {"openalex": "https://openalex.org/W2495582704", "why": "GPK predicts student-rated instructional quality after controls"},
-    {"openalex": "https://openalex.org/W1924466084", "why": "Declarative knowledge and professional vision both grow in university courses"},
-    {"openalex": "https://openalex.org/W1987571116", "why": "Video-based classroom management expertise test and its link to declarative GPK"},
-    {"openalex": "https://openalex.org/W3017508431", "why": "Declarative GPK predicts adaptivity in candidates' written lesson plans"},
-    {"openalex": "https://openalex.org/W4291805624", "why": "GPK is empirically separable from PCK in German, English and mathematics"},
-    {"openalex": "https://openalex.org/W4223657164", "why": "Systematic review of how GPK is defined and assessed"},
-    {"openalex": "https://openalex.org/W3216710481", "why": "Classroom management knowledge, professional vision and performance are not tightly linked"}
+    {
+      "openalex": "https://openalex.org/W1988531176",
+      "why": "TEDS-M GPK test: framework, multidimensional structure and U.S.–Germany–Taiwan comparison"
+    },
+    {
+      "openalex": "https://openalex.org/W2004587743",
+      "why": "COACTIV-R pedagogical/psychological knowledge test: construction and validation with 746 candidates"
+    },
+    {
+      "openalex": "https://openalex.org/W2605286569",
+      "why": "Opportunities to learn and GPK gains across 37 programs in Germany and Austria"
+    },
+    {
+      "openalex": "https://openalex.org/W4399009392",
+      "why": "Five-wave growth of pre-service GPK; entry phase matters most"
+    },
+    {
+      "openalex": "https://openalex.org/W4391360967",
+      "why": "GPK growth stops at the transition from university into teaching"
+    },
+    {
+      "openalex": "https://openalex.org/W2995062861",
+      "why": "Meta-analysis: GPK effects on teaching quality (d = .64) and student outcomes (d = .26)"
+    },
+    {
+      "openalex": "https://openalex.org/W3123109807",
+      "why": "GPK and classroom management expertise predict observed instructional quality and math progress"
+    },
+    {
+      "openalex": "https://openalex.org/W2495582704",
+      "why": "GPK predicts student-rated instructional quality after controls"
+    },
+    {
+      "openalex": "https://openalex.org/W1924466084",
+      "why": "Declarative knowledge and professional vision both grow in university courses"
+    },
+    {
+      "openalex": "https://openalex.org/W1987571116",
+      "why": "Video-based classroom management expertise test and its link to declarative GPK"
+    },
+    {
+      "openalex": "https://openalex.org/W3017508431",
+      "why": "Declarative GPK predicts adaptivity in candidates' written lesson plans"
+    },
+    {
+      "openalex": "https://openalex.org/W4291805624",
+      "why": "GPK is empirically separable from PCK in German, English and mathematics"
+    },
+    {
+      "openalex": "https://openalex.org/W4223657164",
+      "why": "Systematic review of how GPK is defined and assessed"
+    },
+    {
+      "openalex": "https://openalex.org/W3216710481",
+      "why": "Classroom management knowledge, professional vision and performance are not tightly linked"
+    }
   ],
   "verify": [
     "The description of TEDS-M GPK item content (structuring lessons, motivation/classroom management, adaptivity, assessment; cognitive demands recall/understand/generate) in the measured entry is from general knowledge; the abstract states only 'four task-based and three cognitive subdimensions' (W1988531176).",

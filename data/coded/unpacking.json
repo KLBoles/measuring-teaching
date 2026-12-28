@@ -1,0 +1,89 @@
+{
+  "id": "unpacking",
+  "name": "Unpacking-learning-goals tasks",
+  "short": "Unpacking goals",
+  "kind": "measure",
+  "category": "Planning & task tool",
+  "subject": "Mathematics",
+  "grades": "K–8",
+  "developer": "Anne Morris and James Hiebert, with Sandy Spitzer",
+  "summary": "Unpacking a learning goal means identifying the subconcepts and subskills that feed into a lesson-level mathematical goal. Morris, Hiebert and Spitzer treat this as a form of specialized mathematical knowledge for teaching and the starting point for planning and evaluating instruction. Their written tasks give a candidate a stated learning goal and ask them to do something with it, such as plan a lesson or judge whether a student's work shows understanding. Responses are scored for how completely they attend to the key mathematical ideas behind the goal.",
+  "dimensions": [],
+  "format": "Short written tasks, each built around one lesson-level learning goal on a specific topic (for example, decimal addition). They have been used as four tasks given to 30 K–8 PSTs, and as a lesson-planning task given to graduates 2–3 years into teaching. Scoring is by researcher coding of how completely responses attend to key concepts.",
+  "practice_domains": [
+    "Planning",
+    "Mathematical precision & richness",
+    "Eliciting & interpreting student thinking"
+  ],
+  "tq_layer": [
+    "Knowledge for teaching",
+    "Situated perception & decision-making"
+  ],
+  "pbte_uses": [
+    "Feedback & coaching",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Designed for PSTs",
+  "preservice_notes": "The tasks were designed for and studied with PSTs. Thirty K–8 candidates could identify the mathematical subconcepts of a goal when the task prompted them, but did not spontaneously unpack goals when they planned or evaluated teaching (W2167449351). In a follow-up, graduates' lesson plans attended more completely to key concepts for topics studied in their elementary mathematics courses 5–6 years earlier, especially the topics most heavily emphasized (W2593962223). The direct evidence comes from essentially one research group and small samples, so it is thin. The idea is promising for program design because it ties content coursework to planning, but there is little evidence beyond these two studies.",
+  "evidence_notes": "The harvested abstracts give no reliability or validity statistics. Evidence is about what the tasks reveal: candidates' unpacking depends on supportive prompts (W2167449351), and the planning task was sensitive to differences in prior coursework years later (W2593962223). A related template from Hiebert's collaborators, the Lesson Analysis and Plan Template, assessed how 18 PSTs connected professional knowledge to their lesson plans. It related planning to a validated professional-vision measure (W3209829506), but it is a different instrument. Spitzer and Phelps-Gregory study prospective teachers' MKT alongside noticing, but no abstract was harvested (W4379521109).",
+  "access": "Varies/unclear",
+  "access_note": "The tasks are described in journal articles. Check whether the full prompts and scoring guides are published or available from the authors.",
+  "considerations": [
+    "This is one of the few tools aimed directly at the 'deciding what students should learn' part of planning. It fills a gap that generic lesson-plan rubrics (lessonplan) usually leave.",
+    "Prompt for unpacking explicitly at first. Candidates do it when asked but not by default, so build the habit into planning templates and fade the prompt over time.",
+    "It works as a bridge between content courses and methods. Unpack goals for the topics taught in the content courses, then use the same goals in planning and in analyzing student work.",
+    "Score with a short list of the key subconcepts for each goal that the faculty agree on. Calibrate raters, because no published reliability was found.",
+    "Pair it with lesson plays (lessonplays) or anticipating work from the five practices. Unpacking says what to aim for, and the script or anticipation shows how candidates would get students there."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W2167449351",
+      "why": "Core study: four unpacking tasks with 30 K–8 PSTs (Morris, Hiebert & Spitzer, JRME 2009)"
+    },
+    {
+      "openalex": "https://openalex.org/W2593962223",
+      "why": "Graduates' lesson-planning task 2–3 years after preparation, related to course content"
+    },
+    {
+      "openalex": "https://openalex.org/W3209829506",
+      "why": "Related Lesson Analysis and Plan Template linking professional knowledge to planning and professional vision"
+    },
+    {
+      "openalex": "https://openalex.org/W4379521109",
+      "why": "Prospective teachers' MKT and noticing of student thinking (Spitzer; no abstract harvested)"
+    },
+    {
+      "openalex": "https://openalex.org/W4367179938",
+      "why": "Systematic review of mathematics lesson-planning competence, for context"
+    }
+  ],
+  "pst_papers": [
+    {
+      "openalex": "https://openalex.org/W2167449351",
+      "why": "30 K–8 PSTs completed four written unpacking tasks"
+    },
+    {
+      "openalex": "https://openalex.org/W2593962223",
+      "why": "Program graduates' planning related to what they studied as PSTs"
+    },
+    {
+      "openalex": "https://openalex.org/W3209829506",
+      "why": "18 PSTs' lesson plans after one year of preparation (related template)"
+    }
+  ],
+  "related": [
+    "lessonplan",
+    "mkt",
+    "lessonplays",
+    "fivepractices",
+    "profvision"
+  ],
+  "verify": [
+    "The developers' affiliation (University of Delaware) is from general knowledge and was left out of 'developer'",
+    "The foundational framework paper (Hiebert, Morris, Berk & Jansen 2007, 'Preparing teachers to learn from teaching') was not in any raw file, so it cannot be cited",
+    "Whether the full task prompts and scoring guides are published (for example, in an appendix of W2167449351)",
+    "Whether W4379521109 (Spitzer & Phelps-Gregory 2023) uses unpacking tasks. Its abstract was not harvested.",
+    "Whether W2593962223's planning task is scored with the same unpacking criteria as the 2009 tasks",
+    "The harvest of 41 records is mostly unrelated uses of 'unpacking'. Only W2167449351 is directly on topic. W2593962223 and W3209829506 come from other raw files."
+  ]
+}

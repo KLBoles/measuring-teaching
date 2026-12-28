@@ -1,0 +1,107 @@
+{
+  "id": "clarity",
+  "name": "Teacher clarity measures (low- and high-inference)",
+  "short": "Teacher clarity",
+  "kind": "measure",
+  "category": "Practical measure / formative tool",
+  "subject": "Content-general",
+  "grades": "Varies: junior high and secondary school, college classrooms, and PSTs' peer-teaching laboratory lessons",
+  "developer": "Donald Cruickshank and colleagues at Ohio State (Bush, Kennedy, Hines, Metcalf) developed the low-inference behavior lists and the observation and post-lesson questionnaires; communication researchers (for example Chesebro and McCroskey's Teacher Clarity Short Inventory) developed student-report scales for college teaching.",
+  "summary": "Teacher clarity measures capture how clearly a teacher presents content: explaining with examples, explaining the work to be done and how to do it, pacing, and structuring. They come in two forms. Low-inference measures count or check specific clarity behaviors, which were identified by asking students what their clearest and least clear teachers did. High-inference measures ask observers, students or the teacher for an overall judgment of clarity. Much of the measure development was done with pre-service teachers teaching short lessons, so the measures fit microteaching and early field work, and they give programs a concrete way to assess explaining, which other catalog tools capture only as one item or scale among many. Student perception surveys such as Tripod include a Clarify scale, and observation protocols such as ICALT rate clear and structured instruction; dedicated clarity measures go further by naming the specific behaviors behind a clear explanation, which makes them more useful for teaching and coaching the practice.",
+  "dimensions": [],
+  "format": "Formats vary by instrument. Low-inference checklists list specific clear-teaching behaviors (for example, a refined list of 61 student-generated statements grouped into four categories, W2018693385, and 17 behaviors used in a training study, W2018111105). The Teacher Clarity Observation Instrument is completed by trained observers, alongside teacher and student post-instruction questionnaires (W2725177657). The Teacher Clarity Short Inventory is a 10-item student-report scale covering clarity of content and of classroom processes (W1978021256). Recent studies code lesson video for indicators such as detail of explanation, variation of explanation and logical inconsistency (W4409605648).",
+  "practice_domains": [
+    "Explanation & representation of content"
+  ],
+  "tq_layer": [
+    "Enacted instructional practice",
+    "Student experience"
+  ],
+  "pbte_uses": [
+    "Decomposition (naming components of practice)",
+    "Approximation (scoring rehearsals/simulations)",
+    "Feedback & coaching",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Used or adapted with PSTs",
+  "preservice_notes": "The core measures were developed with PSTs. Thirty-two pre-service teachers each taught the same lesson to a small group of peers, and their clarity was rated by trained observers, by the students and by the teachers themselves; low- and high-inference measures correlated highly and both predicted student achievement and satisfaction (W2162837201, W2725177657). In a training study, 73 PSTs in a methods course practised 17 student-identified clarity behaviors for eight weeks; their videotaped lessons became clearer and their learners learned more, though learner satisfaction did not change (W2018111105). Cruickshank drew implications for teacher education programming from this work (W1964530686), and the clarity behaviors were also used in a recent microteaching study with EFL candidates (W7202136763). Most of the PST evidence is from the 1980s and early 1990s, and several training studies are dissertations available only as titles (W2019951675, W2804713303, W2883739841).",
+  "evidence_notes": "Early factor analyses of ninth-graders' ratings found a general clarity dimension: explaining understandably, at an appropriate pace, with examples (W1990476286). Two meta-analyses (144 effects, N = 73,281; 46 studies, N = 13,501) found a moderate effect of clarity on learning, larger for affective than cognitive outcomes, with heterogeneity left unexplained; the authors recommend returning to low-inference behavioral measures rather than high-inference perceptions (W1927134272). Much of the modern evidence comes from college students' ratings in communication research (W1978021256, W2028032927), so its transfer to K-12 classrooms is not established by those studies. Student-perceived instructional clarity is also a scale in large-scale studies; in Nordic TIMSS 2019 grade 4 data it related strongly to students' mathematics confidence (W4408411804). In a 2025 video study, coded clarity indicators did not predict university students' overall situational motivation, though detail of explanation predicted expectancies of success (W4409605648).",
+  "access": "Varies/unclear",
+  "access_note": "Behavior lists and short scales are published in journal articles; the Teacher Clarity Observation Instrument and post-instruction questionnaires come from older ERIC and dissertation reports.",
+  "considerations": [
+    "Low-inference behavior checklists are easy to turn into a rehearsal or microteaching feedback form, and the PST training study suggests clarity can be taught in a methods course (W2018111105).",
+    "Peer- or student-completed clarity ratings after a short lesson give candidates quick feedback; the original studies combined observer, student and self-report (W2162837201).",
+    "Prefer behavior-specific items to a global clarity rating, as the meta-analysis authors recommend (W1927134272).",
+    "Clarity is generic; in mathematics and other subjects a clear explanation can still be inaccurate, so pair it with a content-specific lens (see the m-representations domain and MQI).",
+    "Many modern scales were validated with college students; check the reading level and item fit before using them with school students."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W2018693385",
+      "why": "Three studies deriving low-inference clear-teaching behaviors from students"
+    },
+    {
+      "openalex": "https://openalex.org/W1990476286",
+      "why": "Factor analysis of student ratings of clear and unclear teachers' low-inference behaviors"
+    },
+    {
+      "openalex": "https://openalex.org/W2162837201",
+      "why": "Low- and high-inference clarity measures from observers, students and teachers, related to achievement and satisfaction"
+    },
+    {
+      "openalex": "https://openalex.org/W2725177657",
+      "why": "Report on the Teacher Clarity Observation Instrument and post-instruction questionnaires"
+    },
+    {
+      "openalex": "https://openalex.org/W1978021256",
+      "why": "Development of the 10-item Teacher Clarity Short Inventory (college students)"
+    },
+    {
+      "openalex": "https://openalex.org/W1927134272",
+      "why": "Two meta-analyses of clarity and student learning"
+    },
+    {
+      "openalex": "https://openalex.org/W4409605648",
+      "why": "Video coding of instructional clarity linked to experience-sampling motivation data"
+    }
+  ],
+  "pst_papers": [
+    {
+      "openalex": "https://openalex.org/W2162837201",
+      "why": "32 PSTs taught a common lesson to peers; clarity rated by observers, students and self"
+    },
+    {
+      "openalex": "https://openalex.org/W2725177657",
+      "why": "Same 32-PST peer-teaching study, instrument report"
+    },
+    {
+      "openalex": "https://openalex.org/W2018111105",
+      "why": "73 PSTs trained in 17 clarity behaviors in a methods course; videotaped lessons before and after"
+    },
+    {
+      "openalex": "https://openalex.org/W1964530686",
+      "why": "Implications of clarity research for teacher education programs"
+    },
+    {
+      "openalex": "https://openalex.org/W7202136763",
+      "why": "Instructional clarity among skills assessed before and after microteaching (12 EFL candidates)"
+    },
+    {
+      "openalex": "https://openalex.org/W2019951675",
+      "why": "Guided training experience and PSTs' instructional clarity (title only)"
+    }
+  ],
+  "related": [
+    "tripod",
+    "icalt",
+    "basicdims",
+    "utop"
+  ],
+  "verify": [
+    "The exact items and scoring of the Teacher Clarity Observation Instrument and whether it is still obtainable.",
+    "Whether Tripod's Clarify items were derived from or validated against the Cruickshank clarity behaviors.",
+    "Findings of the title-only PST training studies (W2019951675, W2804713303, W2883739841).",
+    "Whether the TCSI or similar scales have been validated with K-12 students.",
+    "Developer affiliations (Ohio State for Cruickshank and colleagues) are not stated in the harvested abstracts."
+  ]
+}

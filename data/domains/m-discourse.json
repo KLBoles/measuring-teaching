@@ -78,10 +78,11 @@
     },
     {
       "tool": "spt",
-      "how": "Standardized performance tasks in an avatar-based simulated classroom ask PSTs to lead an argumentation-focused discussion with student avatars voiced by a trained person following set profiles; performances are scored and compared over time.",
+      "how": "Standardized performance tasks in an avatar-based simulated classroom ask PSTs to lead an argumentation-focused discussion with student avatars voiced by a trained person following set profiles; performances are scored and compared over time. The same group decomposed leading problem-based discussions to design a formative assessment, with tools for making sense of the evidence, and tried it with nine first-year teachers from different programs (W3174297554).",
       "cites": [
         "W3080615502",
-        "W4313364577"
+        "W4313364577",
+        "W3174297554"
       ]
     },
     {
@@ -90,14 +91,6 @@
       "cites": [
         "W2080472970",
         "W4387672382"
-      ]
-    },
-    {
-      "tool": null,
-      "name": "Formative assessment of leading mathematics discussions (Shaughnessy, Garcia and O'Neill)",
-      "how": "A decomposition of leading problem-based discussions was used to design an assessment, with tools for making sense of the evidence; it was tried with nine first-year teachers from different programs.",
-      "cites": [
-        "W3174297554"
       ]
     },
     {
@@ -133,6 +126,15 @@
       "cites": [
         "W1480969899",
         "W2620052421"
+      ]
+    },
+    {
+      "tool": "lessonplays",
+      "how": "Candidates script short whole-class discussions, and the teacher turns are analyzed for how they support reasoning. One system uses the TMSSR teacher-moves framework to give AI feedback on each line.",
+      "cites": [
+        "W2937671807",
+        "W4289813442",
+        "W7214019989"
       ]
     }
   ],

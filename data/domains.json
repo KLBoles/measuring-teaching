@@ -51,7 +51,8 @@
             "mtp",
             "gpk",
             "steval",
-            "dmee"
+            "dmee",
+            "cme"
           ],
           "math_counterpart": [],
           "q": "(\"classroom management\" OR \"classroom organization\" OR \"behavior management\" OR \"behaviour management\")"
@@ -128,7 +129,8 @@
             "fft",
             "istof",
             "qti",
-            "mtp"
+            "mtp",
+            "lessonplan"
           ],
           "math_counterpart": [
             "m-tasks"
@@ -160,7 +162,8 @@
             "cpast",
             "tripod",
             "istof",
-            "dmee"
+            "dmee",
+            "clarity"
           ],
           "math_counterpart": [
             "m-representations"
@@ -195,7 +198,9 @@
             "mixedreality",
             "tseda",
             "rehearsal",
-            "dmee"
+            "dmee",
+            "spt",
+            "esru"
           ],
           "math_counterpart": [
             "m-discourse"
@@ -235,7 +240,9 @@
             "farrop",
             "gpk",
             "steval",
-            "dmee"
+            "dmee",
+            "lessonplan",
+            "esru"
           ],
           "math_counterpart": [
             "m-eliciting"
@@ -266,7 +273,8 @@
             "hlp",
             "lessonplan",
             "gpk",
-            "steval"
+            "steval",
+            "lessonplays"
           ],
           "math_counterpart": [
             "m-goals"
@@ -331,7 +339,10 @@
             "ckt",
             "cva",
             "pid",
-            "mqi"
+            "mqi",
+            "mathk",
+            "unpacking",
+            "lessonplays"
           ],
           "generic_counterpart": [],
           "q": "(\"mathematical knowledge for teaching\" OR \"content knowledge for teaching\" OR \"specialized content knowledge\" OR \"pedagogical content knowledge\")"
@@ -358,7 +369,9 @@
             "lessonplan",
             "taskanalysis",
             "crmt",
-            "artzt"
+            "artzt",
+            "unpacking",
+            "lessonplays"
           ],
           "generic_counterpart": [
             "g-planning"
@@ -434,7 +447,8 @@
             "tru",
             "mqi",
             "talkmoves",
-            "rehearsal"
+            "rehearsal",
+            "lessonplays"
           ],
           "generic_counterpart": [
             "g-assessment"
@@ -472,7 +486,8 @@
             "equip",
             "rehearsal",
             "spt",
-            "mscan"
+            "mscan",
+            "lessonplays"
           ],
           "generic_counterpart": [
             "g-discussion"

@@ -1,0 +1,1107 @@
+{
+ "id": "clarity",
+ "name": "Teacher clarity measures",
+ "query": "\"teacher clarity\" OR \"instructional clarity\"",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 857,
+  "preservice": 89,
+  "preservice_math": 7
+ },
+ "by_year": {
+  "2026": 372,
+  "2025": 175,
+  "2024": 39,
+  "2023": 29,
+  "2021": 23,
+  "2022": 20,
+  "2020": 15,
+  "2016": 14,
+  "2017": 13,
+  "2019": 10,
+  "2018": 9,
+  "1979": 7,
+  "2010": 7,
+  "2013": 7,
+  "1980": 6,
+  "1981": 6,
+  "1985": 6,
+  "2008": 6,
+  "2001": 5,
+  "2009": 5,
+  "2012": 5,
+  "1982": 4,
+  "1983": 4,
+  "1987": 4,
+  "1989": 4,
+  "1997": 4,
+  "2005": 4,
+  "2014": 4,
+  "2015": 4,
+  "1986": 3,
+  "1991": 3,
+  "1994": 3,
+  "1995": 3,
+  "1998": 3,
+  "2000": 3,
+  "2004": 3,
+  "2006": 3,
+  "2007": 3,
+  "2011": 3,
+  "1984": 2,
+  "1996": 2,
+  "1968": 1,
+  "1974": 1,
+  "1976": 1,
+  "1977": 1,
+  "1978": 1,
+  "1988": 1,
+  "1990": 1,
+  "1992": 1,
+  "1993": 1,
+  "1999": 1,
+  "2003": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W2022928985",
+   "doi": "https://doi.org/10.1080/03634520109379232",
+   "title": "The relationship of teacher clarity and immediacy with student state receiver apprehension, affect, and cognitive learning",
+   "year": 2001,
+   "cited_by": 405,
+   "authors": [
+    "Joseph L. Chesebro",
+    "James C. McCroskey"
+   ],
+   "venue": "Communication Education",
+   "type": "article",
+   "abstract": "This study examines the relationships among receiver apprehension, teacher clarity, and teacher immediacy in the instructional context. The relationships between state receiver apprehension and student motivation, affect, and cognitive learning are examined, as are the relationships of teacher clarity and immediacy with receiver apprehension. Analyses reveal that, although state receiver apprehension is significantly related to negative instructional outcomes, clear and immediate teaching may be able to negate this relationship. The importance of being both a clear and immediate teacher are discussed in terms of state receiver apprehension and other instructional outcomes.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4def1064b3780ecf4fe8524d12aad59fae3e50e8",
+   "tldr": null,
+   "influential": 31,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2793243138",
+   "doi": "https://doi.org/10.1016/j.cedpsych.2018.01.004",
+   "title": "Faculty members’ motivation for teaching and best practices: Testing a model based on self-determination theory across institution types",
+   "year": 2018,
+   "cited_by": 282,
+   "authors": [
+    "Robert H. Stupnisky",
+    "Allison BrckaLorenz",
+    "Bridget Yuhas",
+    "Frédéric Guay"
+   ],
+   "venue": "Contemporary Educational Psychology",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e2130cf466d82c410b12b7af4f40cb5621936804",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1927134272",
+   "doi": "https://doi.org/10.1080/03634523.2015.1041998",
+   "title": "Two Meta-analyses Exploring the Relationship between Teacher Clarity and Student Learning",
+   "year": 2015,
+   "cited_by": 263,
+   "authors": [
+    "Scott Titsworth",
+    "Joseph P. Mazer",
+    "Alan K. Goodboy",
+    "San Bolkan",
+    "Scott A. Myers"
+   ],
+   "venue": "Communication Education",
+   "type": "article",
+   "abstract": "This article reports the findings of two meta-analyses that explored the relationship between teacher clarity and student learning. Combined, the results suggest that teacher clarity has a larger effect for student affective learning than for cognitive learning. However, neither the effects for cognitive learning nor affective learning were homogeneous. Heterogeneous effects were observed for several additional subsets of the datasets. The first meta-analysis reviews the findings of 144 reported effects (N = 73,281) examining the relationship between teacher clarity and student learning outcomes. The cumulative evidence indicates that teacher clarity accounts for approximately 13% of the variance in student learning. The second meta-analysis reports a random-effects meta-analysis of 46 studies (N = 13,501). Moderators were examined and revealed that study design (i.e., survey versus experiment) moderated the impact of instructor clarity on affective learning. No significant moderators were found for cognitive learning. The cumulative results confirm that teacher clarity has a moderate effect on student affective and cognitive learning; however, persistent heterogeneity among the samples implies the presence of one or more moderating variables. Theoretical, practical, and methodological implications are discussed. Recommendations are made for future clarity researchers including a shift back to using low-inference behavioral measurements instead of high-inference perceptual measurements.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/31a4f865a07dd7efc88cf2d6f15bdaf445a730ff",
+   "tldr": null,
+   "influential": 16,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2136249572",
+   "doi": "https://doi.org/10.1080/03634520802237383",
+   "title": "The Role of Student Characteristics and Teacher Behaviors in Students’ Learner Empowerment",
+   "year": 2009,
+   "cited_by": 238,
+   "authors": [
+    "Marian L. Houser",
+    "Ann Bainbridge Frymier"
+   ],
+   "venue": "Communication Education",
+   "type": "article",
+   "abstract": "Empowered learners are more motivated to perform classroom tasks, and they feel more competent in the classroom, find the required tasks more meaningful, and feel they have an impact on their learning process. Previous work has concluded that empowerment is primarily influenced by teacher behavior, which is not consistent with contemporary research on achievement motivation. The focus of the present study was to examine the role of student characteristics (temperament and learner orientation) on empowerment along with the impact of instructor communication behavior (nonverbal immediacy and clarity). Interpretation of results via the motivation model revealed teacher clarity to be the primary predictor of student empowerment and learning. Student temperament and learner orientation had little impact On empowerment.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f146fca7d2c0a0fbca916822e913ba23977a2cff",
+   "tldr": null,
+   "influential": 24,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2067251531",
+   "doi": "https://doi.org/10.1080/00336297.1994.10484126",
+   "title": "Task Presentation in Pedagogy",
+   "year": 1994,
+   "cited_by": 235,
+   "authors": [
+    "Judith E. Rink"
+   ],
+   "venue": "Quest",
+   "type": "article",
+   "abstract": "This paper addresses task presentation as an instructional event that is part of a larger, more long-term curricular concern. Task presentation is defined. The research from the classroom literature on teacher clarity and presenting information and from the physical education pedagogy research on task presentation is summarized. The paper concludes with a discussion of some of the issues involved in delivering a task presentation within a physical education setting.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ec240f37a3c7599f5a0af515d48950cfa44fd0ce",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1993437531",
+   "doi": "https://doi.org/10.1080/03634520302471",
+   "title": "Effects of Teacher Clarity and Nonverbal Immediacy on Student Learning, Receiver Apprehension, and Affect",
+   "year": 2003,
+   "cited_by": 222,
+   "authors": [
+    "Joseph L. Chesebro"
+   ],
+   "venue": "Communication Education",
+   "type": "article",
+   "abstract": "This study examined the role that nonverbal immediacy plays in clear teaching, as well as the effects clear and immediate teaching have on student learning, state receiver apprehension, and affect. The results indicate that clarity, as defined in this study, is an important factor in student learning, receiver apprehension, and affect. Students who were taught by a clear teacher learned more than those who were taught by an unclear teacher, experienced less state receiver apprehension, and had more positive affect for the instructor and the course material. Nonverbal immediacy did not have a significant effect on learning, but did increase students' affect for the instructor and the course material.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f52a542ee8724e6bf3d94d12c50ebd9e84271f3f",
+   "tldr": null,
+   "influential": 33,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2495582704",
+   "doi": "https://doi.org/10.1080/02619768.2016.1214128",
+   "title": "Is teacher knowledge associated with performance? On the relationship between teachers’ general pedagogical knowledge and instructional quality",
+   "year": 2016,
+   "cited_by": 221,
+   "authors": [
+    "Johannes König",
+    "Barbara Pflanzl"
+   ],
+   "venue": "European Journal of Teacher Education",
+   "type": "article",
+   "abstract": "Researchers have identified general pedagogical knowledge (GPK) as a relevant category of teacher knowledge. However, hardly any study has examined the relationship between GPK of teachers and the instructional quality delivered to their students. This article therefore investigates the relationship between teachers’ GPK assessed via a standardised paper–pencil test and the quality of their instruction rated by their students. A sample of 246 in-service teachers at vocational schools in Austria is used. Teachers’ GPK positively correlates with students’ perceptions of effective classroom management, generic teaching methods/teacher clarity and teacher–student relationships. Regression analysis shows that GPK is a significant predictor for instructional quality even when controlled for teacher education grades, teacher personality (Big-Five) and teaching experience. Implications of teachers’ GPK as a resource for their teaching, limitations of the study and perspectives for future research are discussed.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4bd951f49139a8ce250c765af6c85bb22e695654",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2047310820",
+   "doi": "https://doi.org/10.1016/j.jsp.2004.12.002",
+   "title": "Effects of variation in teacher organization on classroom functioning",
+   "year": 2005,
+   "cited_by": 207,
+   "authors": [
+    "Claire E. Cameron",
+    "Carol McDonald Connor",
+    "Frederick J. Morrison"
+   ],
+   "venue": "Journal of School Psychology",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d49fd33b5c1c99bda7f6f88b5d37ea99f0d8fda2",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2033924271",
+   "doi": "https://doi.org/10.1080/01463370802241492",
+   "title": "Teacher Self-Disclosure: Amount, Relevance, and Negativity",
+   "year": 2008,
+   "cited_by": 190,
+   "authors": [
+    "Jacob L. Cayanus",
+    "Matthew M. Martin"
+   ],
+   "venue": "Communication Quarterly",
+   "type": "article",
+   "abstract": "This study focused on teacher self-disclosure in the classroom and the introduction of a measure that encompasses three dimensions of teacher self-disclosure: amount, relevance, and valence. Although other measures of self-disclosure exist, including a unidimensional scale for quantity of teacher self-disclosure, past research indicated that teacher self-disclosure entails more than just the amount. Specifically, we determined that relevance and valence are important dimensions of teacher self-disclosure. Additionally, the three dimensions of teacher self-disclosure related to course affect, affect for the instructor, student motivation, teacher clarity, and student interest. The Teacher Self-Disclosure Scale revealed a suitable level of reliability (α = .80 amount; α = .88 relevance; α = .84 negativity) and evidence of criterion validity.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/06463216a9404d4a8fc382ae1c39ef0db0e5aacc",
+   "tldr": null,
+   "influential": 26,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2162837201",
+   "doi": "https://doi.org/10.3102/00028312022001087",
+   "title": "Teacher Clarity and Its Relationship to Student Achievement and Satisfaction",
+   "year": 1985,
+   "cited_by": 185,
+   "authors": [
+    "Constance V. Hines",
+    "Donald R. Cruickshank",
+    "John Kennedy"
+   ],
+   "venue": "American Educational Research Journal",
+   "type": "article",
+   "abstract": "Relationships between the clarity behaviors of teachers and the dual outcome measures of student achievement and satisfaction were examined. Relatively reliable measures of clarity (both of a low-inference and high-inference nature) on 32 preservice teachers who taught the same lesson within a small-group laboratory setting were generated by (a) trained observers, (b) participating students, and (c) the teachers themselves. The high and relatively low-inference measures of teacher clarity correlated highly, and both were significantly and positively related to postinstructional measures of student achievement and student satisfaction. A number of specific clarity behaviors have been identified that appear to be strongly and directly linked to desirable student outcomes.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/96bbfcf2b1eb1b6cf386aca22ad58eab98ce658f",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2082192513",
+   "doi": "https://doi.org/10.1080/08824090701446617",
+   "title": "The Effects of Teacher Clarity, Nonverbal Immediacy, and Caring on Student Motivation, Affective and Cognitive Learning",
+   "year": 2007,
+   "cited_by": 170,
+   "authors": [
+    "Mark E. Comadena",
+    "Stephen K. Hunt",
+    "Cheri J. Simonds"
+   ],
+   "venue": "Communication Research Reports",
+   "type": "article",
+   "abstract": "The present study examined the effects of teacher clarity, teacher immediacy, and teacher caring on student motivation and affective and cognitive learning. Participants (233 undergraduate students enrolled in a freshman-level communication skills course at a large midwestern university) read descriptions of a hypothetical instructor who was described as being either low or high in nonverbal immediacy, teacher clarity, and teacher caring. Results revealed significant main effects for each independent variable and several significant two-way interactions. Data suggest that teacher behaviors, especially teacher immediacy and teacher clarity, play complimentary roles in enhancing student learning.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/13a89edc5d2e055cd7cc7b6a911d4084555f015e",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2044373173",
+   "doi": "https://doi.org/10.1080/03634529009378816",
+   "title": "The effects of teacher immediacy and clarity on instructional outcomes: An intercultural assessment",
+   "year": 1990,
+   "cited_by": 165,
+   "authors": [
+    "Robert G. Powell",
+    "Barbara Ann. Harville"
+   ],
+   "venue": "Communication Education",
+   "type": "article",
+   "abstract": "The present investigation examined: 1) the correlations between teacher verbal and nonverbal immediacy and teacher clarity for ethnically diverse students, and 2) the correlations of verbal and nonverbal immediacy and clarity with four instructional outcomes for ethnically diverse students. A unidimensional measure of teacher clarity was developed for the present investigation. Cultural differences were found in the relationships among verbal and nonverbal immediacy and teacher clarity. The results also indicated that teacher clarity, teacher verbal immediacy and teacher nonverbal immediacy significantly correlated with instructional outcomes for each group in all but one case. The implications of these findings and suggestions for further research are discussed.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ed0b38f7e3cd095c468a1da19852265bad43dc61",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3111339330",
+   "doi": "https://doi.org/10.1016/j.learninstruc.2020.101435",
+   "title": "Teacher self-efficacy and enthusiasm: Relations to changes in student-perceived teaching quality at the beginning of secondary education",
+   "year": 2020,
+   "cited_by": 162,
+   "authors": [
+    "Rebecca Lazarides",
+    "Benjamin Fauth",
+    "Hanna Gaspard",
+    "Richard Göllner"
+   ],
+   "venue": "Learning and Instruction",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ce26dd3319aabcc5bf4d0cd9309c87728ef555f5",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3199250290",
+   "doi": "https://doi.org/10.5038/9781955833042",
+   "title": "Advances in Global Education and Research: Volume 4",
+   "year": 2021,
+   "cited_by": 149,
+   "authors": [
+    "James, Waynne B.",
+    "Cihan Cobanoglu",
+    "Muhittin Çavuşoğlu"
+   ],
+   "venue": "Anahei Publishing eBooks",
+   "type": "book",
+   "abstract": "This is the fourth volume of the Advances in Global Education and Research Book Series. This volume has the following parts: Part 1: Adult Education Part 2: Curriculum and Instruction Development Part 3: Educational Technology Part 4: Education in Other Specialties Part 5: English as a Second Language Part 6: Global Competence Part 7: Higher Education and Educational Leadership Part 8: Inclusive Education Part 9: International Education Part 10: PreK-12 Part 11: Research Methods in Education ISBN: 978-1-955833-04-2 Adult Education Teaching for knowledge transfer: Best practices from a graduate-level educational psychology distance learning program Bobby Hoffman A study on the teachers’ lifelong learning competences and their reading motivation: Sapanca sample Cigdem Ayanoglu and Nese Guler Curriculum and Instruction Development Intercultural competence in teacher preparation programs in the United States and Canada: A meta-synthesis study Sandra Silva-Enos Teacher perspectives on string music for young musicians Maria Robinson-Cseke and Bernard W. Andrews The performance of elementary preservice student teachers based on interdisciplinary curriculum design Ying-Feng Wang The relationships between instructional clarity, classroom management and mathematics achievement: Mediator role of attitudes towards mathematics Saadet Aylin Yagan Educational Technology Power in the cyberspace using online discussions boards Babak Khoshnevisan and Vahideh Alipour Synchronous sessions during the COVID-19 pandemic: The good, the bad, and the ugly Babak Khoshnevisan and Rabea Alfahad Systematic review of artificial intelligence in higher education (2000-2020) and future research directions Rajat Gera and Priyanka Chadha The effect of authentic task-oriented applications on problem-solving skills in robotic programming teaching Yunus Emre Ozenoglu and Sehnaz Baltaci The learner’s engagement and mobile learning environment: A proposal of an integrated model Zakariya Belkhamza When left to their own devices: Exploring teacher preference for digital learning tools Lergia I. Olivo and Kaitlin C. Alexander Determining the effect of student-content interaction, instructor-student interaction and student-student interaction on online education satisfaction level Birgul Aydin Overarching themes of MOOCs: An integrative literature review Gregory Bunn and Doris Lee Analyzing the students' intention to use online learning system in the context of COVID-19 pandemic: A theory of planned ",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/04b5f73162a5952549a837b09b2b7ed778704912",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.5038/9781955833042"
+  },
+  {
+   "openalex": "https://openalex.org/W2028032927",
+   "doi": "https://doi.org/10.1080/08824099709388640",
+   "title": "Communication correlates of teacher clarity in the college classroom",
+   "year": 1997,
+   "cited_by": 124,
+   "authors": [
+    "Robert J. Sidelinger",
+    "James C. McCroskey"
+   ],
+   "venue": "Communication Research Reports",
+   "type": "article",
+   "abstract": "Teacher clarity was found to be positively correlated with perceived nonverbal immediacy and socio‐communicative style of the instructor. It also was found to be associated with enhanced student affect toward the instructor and the course. Students who perceived the verbal and nonverbal communication of their instructors as being clear and understandable also perceived their instructors as being nonverbally immediate, assertive, and responsive.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/086a6498451e933fa82e021a4070e4e0320ad661",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3161855036",
+   "doi": "https://doi.org/10.1080/00131911.2021.1916440",
+   "title": "An examination of the relationship between the perceived instructional behaviours of teacher educators and pre-service teachers’ learning motivation and teaching self-efficacy",
+   "year": 2021,
+   "cited_by": 111,
+   "authors": [
+    "Sokhom Chan",
+    "Sorakrich Maneewan",
+    "Ravinder Koul"
+   ],
+   "venue": "Educational Review",
+   "type": "article",
+   "abstract": "Recent research has reported that prospective teachers fail to acquire sufficient content knowledge and develop strong teaching self-efficacy. According to a large and growing body of literature, instructional behaviours that result in “autonomy support, structure, and involvement” significantly contribute to student outcomes at all levels of education. However, there remains a paucity of evidence on how these instructional behaviours influence pre-service teachers’ learning motivation and teaching self-efficacy, which are robust predictors of their learning and teaching effectiveness. This study examined the relationship between the perceived instructional behaviours of teacher educators (i.e. instructional clarity, instructional support and feedback, instructional support for student autonomy, and instructional support for cooperative learning) and pre-service teachers’ learning motivation and teaching self-efficacy. Data were collected from randomly-selected first-year pre-service secondary teachers (N = 601) at regional teacher training centres in Cambodia using adapted scales on instructional behaviours, learning motivation, and teaching self-efficacy. Structural equation analyses revealed that perceptions of teacher educators’ instructional behaviours were significantly associated with pre-service teachers’ intrinsic learning motivation and teaching self-efficacy. This study extends the understanding of antecedents of learning motivation and teaching self-efficacy among pre-service teachers as well as highlights the need for incorporating these instructional behaviours into pre-service instruction in order to encourage the establishment of effective teachers for the education system.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1be316e3f518f5366466c7a1416717cd38e0d82f",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2752625545",
+   "doi": "https://doi.org/10.15700/saje.v37n3a1362",
+   "title": "Teacher classroom practices and Mathematics performance in South African schools: A reflection on TIMSS 2011",
+   "year": 2017,
+   "cited_by": 111,
+   "authors": [
+    "Fabian Arends",
+    "Lolita Winnaar",
+    "Mogege David Mosimege"
+   ],
+   "venue": "South African Journal of Education",
+   "type": "article",
+   "abstract": "Teachers play an important role in the provision of quality education. The variety of classroom practices they use in interacting with learners play a critical role in the understanding of mathematical concepts and overall performance in Mathematics. Following the work done by Hattie (2009, 2012) in relation to classroom practices this study investigated the association between learner achievement and selected teacher classroom practices. The Mathematics teacher questionnaire, administered as part of the Trends in International Mathematics and Science Study (TIMSS) 2011, comprised questions pertaining to the classroom practices of Teacher Clarity, Classroom Discussion, Feedback, Formative Assessment, Problem Solving and Metacognitive Strategies, and Collaboration. The results showed a positive association between teachers' high endorsement of the selected classroom practices and learner performance. The study also investigated how collaboration between Mathematics teachers affected learner performance. The analysis shows that teachers observing each other's lessons affected the learners' performance positively, although most teachers were not keen on collaboration with their peers. This study showed that various teacher classroom practices affect learner performance in Mathematics significantly and that these practices should be identified and mechanisms put in place to support teachers in terms of these practices.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b7a1767712443de0780def9bf17124b3c52d42d7",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.15700/saje.v37n3a1362"
+  },
+  {
+   "openalex": "https://openalex.org/W2055123058",
+   "doi": "https://doi.org/10.1080/03634523.2013.777752",
+   "title": "Student Emotional and Cognitive Interest as Mediators of Teacher Communication Behaviors and Student Engagement: An Examination of Direct and Interaction Effects",
+   "year": 2013,
+   "cited_by": 111,
+   "authors": [
+    "Joseph P. Mazer"
+   ],
+   "venue": "Communication Education",
+   "type": "article",
+   "abstract": "The purpose of this study was to examine the main and interactive effects of teacher communication behaviors and student interest on engagement. Participants included 518 undergraduate students who were asked to identify the first class they attended in a particular week and then use that class as the reference point for all survey items. The findings suggested that teacher immediacy more strongly predicted student emotional interest than cognitive interest, whereas teacher clarity was a stronger predictor of student cognitive interest. The results indicated a significant interaction effect between teacher immediacy and clarity and student cognitive interest, as well as a significant interaction effect between student emotional and cognitive interest and engagement. The final structural model accounted for 42% of the variance in student engagement. Theoretical and pedagogical implications are discussed.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b2c9524dd3180b31842882961fb7139ed5185204",
+   "tldr": null,
+   "influential": 15,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4283770729",
+   "doi": "https://doi.org/10.1016/j.lindif.2022.102183",
+   "title": "How classroom management and instructional clarity relate to students' academic emotions in Hong Kong and England: A multi-group analysis based on the control-value theory",
+   "year": 2022,
+   "cited_by": 110,
+   "authors": [
+    "Xin Chen",
+    "Linhai Lu"
+   ],
+   "venue": "Learning and Individual Differences",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/53fbf6a246b12d58885fb4009994676d62598687",
+   "tldr": null,
+   "influential": 7,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1978021256",
+   "doi": "https://doi.org/10.1080/08824099809362122",
+   "title": "The development of the teacher clarity short inventory (TCSI) to measure clear teaching in the classroom",
+   "year": 1998,
+   "cited_by": 110,
+   "authors": [
+    "Joseph L. Chesebro",
+    "James C. McCroskey"
+   ],
+   "venue": "Communication Research Reports",
+   "type": "article",
+   "abstract": "This study presents the Teacher Clarity Short Inventory (TCSI) as an alternative to existing measures of teacher clarity. Though existing scales measure both the clarity of content and classroom processes, they are disproportionate in length when compared to common instructional measures, such as measures of immediacy, student state motivation, and student affect. Analyses revealed a 10 item scale with an acceptable factor structure, acceptable reliability and validity. Furthermore, the instrument measures both the clarity of instructional content and instructional processes.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/961fed8a9961ccb7729b4f14d57b909c2ea02b94",
+   "tldr": null,
+   "influential": 18,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4407281084",
+   "doi": "https://doi.org/10.1016/j.actpsy.2025.104775",
+   "title": "Examining the role of ClassPoint tool in shaping EFL students' perceived E-learning experiences: A social cognitive theory perspective",
+   "year": 2025,
+   "cited_by": 105,
+   "authors": [
+    "Huma Akram",
+    "Abbas Hussein Abdelrady"
+   ],
+   "venue": "Acta Psychologica",
+   "type": "article",
+   "abstract": "The productivity of technology-integrated e-learning designs for teaching English as a foreign language (EFL) can be reinforced by facilitating students in an interactive learning environment. The ClassPoint tool has emerged as an innovative digital platform, allowing learners to shape their learning practices more interactive. To explore this further, the present study examined the effect of the ClassPoint tool on students' perceived learning experiences in light of Social Cognitive Theory (SCT). Following a quasi-experimental longitudinal mixed-method design, the study revealed a substantial improvement in students' personal factors (PF) dimension, where their self-efficacy, instructional clarity, and learning expectations were observed to increase overtime using ClassPoint. Qualitative interviews further provided in-depth insights, showing that students found ClassPoint user-friendly and beneficial in maintaining their interest and engagement in the learning process. This finding implies that ClassPoint can significantly enhance EFL learning by promoting self-efficacy, creating a supportive learning environment, and encouraging active learning behaviors. These inferences enrich the comprehension of the evolving discourse on interactive technological applications and offer insightful recommendations for teachers, programmers, and educational organizations directing to optimize ClassPoint integration in EFL learning.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7d7a661aa0c1f6b3c89bdd2ec682e5314392d95e",
+   "tldr": "A substantial improvement in students' personal factors (PF) dimension is revealed, which implies that ClassPoint can significantly enhance EFL learning by promoting self-efficacy, creating a supportive learning environment, and encouraging active learning behaviors.",
+   "influential": 0,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S0001691825000885/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W1990476286",
+   "doi": "https://doi.org/10.1177/002248717702800216",
+   "title": "An Empirical Investigation of Teacher Clarity",
+   "year": 1977,
+   "cited_by": 100,
+   "authors": [
+    "Andrew J. Bush",
+    "John Kennedy",
+    "Donald R. Cruickshank"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "In an attempt to investigate and define the clarity of presentation complex of teacher behaviors and to relate them to a number of presage and context variables, four instruments consisting of selected low inference behaviors were administered to four groups of ninth-grade students for rating the behaviors of their most clear and least clear teachers. The resulting data sets were factor analyzed.to a principal aids, varimax rotated solutiou with resultant factors somewhat consistent across forms and highly consistent across clarity levels for each form. The data suggests that teacher clarity consists of a general dimension involving explaining concepts in an understandable manner, at an appropriate pace, involving use of examples and illustrations in presenting material. Practical implications appear in several areas: (1) junior high school teacherg who wish to be judged as clear teachers should use clarifying techniques in their teaching methods; (2) teacher educators who wish to train clear teachers should stress the practice and frequent use of understandable presentations, appropriate pace, and use of examples; (3) researchers might well find similar success in identifying and defining other high inference constructs (e.g., teacher variability, enthusiasm, task-oriented behavior, etc.) by using similar methods. (MB)",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/62463563c812b7454da0fb20944101129d0aaa07",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2014714006",
+   "doi": "https://doi.org/10.1007/bf01792954",
+   "title": "Influences on students' internal locus of attribution for academic success in the first year of college",
+   "year": 1996,
+   "cited_by": 98,
+   "authors": [
+    "Ernest T. Pascarella",
+    "Marcia I. Edison",
+    "Linda Serra Hagedorn",
+    "Amaury Nora",
+    "Patrick T. Terenzini"
+   ],
+   "venue": "Research in Higher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/fc84513703dd53e4c4f3821fa52309f6bbf5f341",
+   "tldr": null,
+   "influential": 7,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1987103164",
+   "doi": "https://doi.org/10.1080/03634523.2012.656669",
+   "title": "Students' Perceived Understanding Mediates the Effects of Teacher Clarity and Nonverbal Immediacy on Learner Empowerment",
+   "year": 2012,
+   "cited_by": 97,
+   "authors": [
+    "Amber N. Finn",
+    "Paul Schrodt"
+   ],
+   "venue": "Communication Education",
+   "type": "article",
+   "abstract": "This study examined students' perceived understanding as a mediator of the relationship between student perceptions of teacher clarity, nonverbal immediacy cues, and learner empowerment (i.e., meaningfulness, competence, and impact). Participants included 261 undergraduate students who completed survey instruments. Results of structural equation modeling indicated that students' perceptions of teacher clarity and nonverbal immediacy enhanced students' perceived understanding, which in turn positively predicted all three dimensions of learner empowerment. Bootstrapping analyses revealed significant indirect effects for student perceptions of teacher clarity and immediacy on the impact and competence dimensions of learner empowerment. Collectively, the results highlight perceived understanding as a key theoretical mechanism that further explains the associations among student perceptions of instructors' communication behaviors and learner empowerment.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/76ff43ed533bfaf05a6d9a2abb20b71c12a8ca5a",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2908162194",
+   "doi": "https://doi.org/10.1016/j.tate.2018.12.016",
+   "title": "Stability and change in students' motivational profiles in mathematics classrooms: The role of perceived teaching",
+   "year": 2018,
+   "cited_by": 94,
+   "authors": [
+    "Rebecca Lazarides",
+    "Julia Dietrich",
+    "Päivi H. Taskinen"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4ac328dd120071e71d3e51d70928e76a2999b2e8",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3046148393",
+   "doi": "https://doi.org/10.1016/j.stueduc.2020.100912",
+   "title": "Professional vision of inclusive classrooms: A validation of teachers’ reasoning on differentiated instruction and teacher-student interactions",
+   "year": 2020,
+   "cited_by": 90,
+   "authors": [
+    "Wendelien Vantieghem",
+    "Iris Roose",
+    "Esther Gheyssens",
+    "Júlia Griful-Freixenet",
+    "Karolien Keppens",
+    "Ruben Vanderlinde",
+    "Katrien Struyven",
+    "Piet Van Avermaet"
+   ],
+   "venue": "Studies In Educational Evaluation",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b5622782392fcba86c036c1626c2dc456f68f029",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3173158043",
+   "doi": "https://doi.org/10.1080/13562517.2021.1947226",
+   "title": "Teacher educators’ teaching styles: relation with learning motivation and academic engagement in pre-service teachers",
+   "year": 2021,
+   "cited_by": 71,
+   "authors": [
+    "Sokhom Chan",
+    "Sorakrich Maneewan",
+    "Ravinder Koul"
+   ],
+   "venue": "Teaching in Higher Education",
+   "type": "article",
+   "abstract": "Teaching styles that satisfy students’ needs for autonomy, competence, and relatedness have been found to influence various types of learning outcomes in school and college contexts. However, little is known about how these teaching styles are associated with pre-service teachers’ learning motivation and academic engagement. This study examined the relationship between pre-service teachers’ perceptions of their teacher educators’ teaching styles (i.e. instructional clarity, support and feedback, autonomy support, and support for cooperative learning) and their learning motivation and academic engagement. Data were collected from 601 first-year pre-service secondary teachers randomly selected from regional teacher training centres in Cambodia. Structural equation analyses revealed that perceptions of teacher educators’ teaching styles have significant associations with pre-service teachers’ intrinsic motivation and academic engagement. This study provides more scientific evidence concerning determinants of pre-service teachers’ learning motivation and academic engagement. In addition, practical implication is recommended for teacher educators.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/cbe33cbff53063c1141bb7dce5e0d73a31e60ab2",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1964530686",
+   "doi": "https://doi.org/10.1177/002248718503600210",
+   "title": "Applying Research on Teacher Clarity",
+   "year": 1985,
+   "cited_by": 57,
+   "authors": [
+    "Donald R. Cruickshank"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "In this article, Cruickshank highlights selected findings from the research on teacher clarity. He then projects from the findings a set of implications for teacher education programming and for faculty instructional practices. In the final section, he identifies a series of clarity-related issues that warrant research attention.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b7eb0f129a16be393bdfe3f8052e79464a8c46ea",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2018111105",
+   "doi": "https://doi.org/10.1080/00220671.1991.10702820",
+   "title": "Can Teachers Be Trained to Make Clear Presentations?",
+   "year": 1991,
+   "cited_by": 28,
+   "authors": [
+    "Kim K. Metcalf",
+    "Donald R. Cruickshank"
+   ],
+   "venue": "The Journal of Educational Research",
+   "type": "article",
+   "abstract": "The present study examined whether (a) preservice teachers can be trained to be clearer in their instructional presentations, (b) trained teachers produce greater student learning, and (c) trained teachers produce greater learner satisfaction. Preservice teachers (N = 73) enrolled in an educational methods course were assigned to treatment in a modified Solomon Four Group Design. Experimental group teachers received 8 weeks of training in the use of 17 behaviors that students believe make instruction clearer. Before and after training, the subjects taught short lessons while being videotaped, and their learners completed tests of content and rated their satisfaction with the teaching. Analyses indicated that training affected significant improvements in teachers' clarity and ability to produce student learning. However, significant effects on learner satisfaction were not found.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/356d93248b5e1e5c2e8c0c963325ae4f8fdef972",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2019951675",
+   "doi": "https://doi.org/10.1016/0742-051x(92)90026-y",
+   "title": "The effects of a guided training experience on the instructional clarity of preservice teachers",
+   "year": 1992,
+   "cited_by": 23,
+   "authors": [
+    "Kim K. Metcalf"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d446b52a7587cc36a12c42fd4d2d5a0f86d1d7fe",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2018693385",
+   "doi": "https://doi.org/10.1080/0260747790050103",
+   "title": "Clear teaching: what is it?",
+   "year": 1979,
+   "cited_by": 21,
+   "authors": [
+    "Donald R. Cruickshank",
+    "John Kennedy",
+    "Andrew Bush",
+    "Betty Myers"
+   ],
+   "venue": "Journal of Education for Teaching International Research and Pedagogy",
+   "type": "article",
+   "abstract": "Summary and conclusions The attempt to answer the question: What is teacher clarity? has resulted in three studies. In the first students were asked to describe what teachers did that made learning clear. The result was a list of no low‐inference statements of clear teacher behaviors which were subjectively placed in one of twelve intermediate‐inference categories. In the second study students were given the no low‐inference statements and asked which of them were descriptive of their most clear or unclear teachers. The results of the study were a list of behaviors which discriminated between clear and unclear teachers, eight intermediate‐inference categories into which the behaviors could be grouped and the discovery that two of the intermediate‐inference categories ‐‐ explaining by using verbal or written examples and explains the work to be done and how to do it ‐‐ seemed most important because they contained the largest number of low‐inference discriminating behaviors. In the third study students were given a refined list of 61 low‐inference statements and asked which of them were descriptive of their most clear and unclear teachers. The results of that study were a list of prime discriminators and a set of four intermediate‐inference categories into which the prime discriminators could be grouped. Each of the three studies seems to have provided these investigators with a clear picture of what clear teaching is. At this point in time, it seems safe to say, that, as Rosenshine and Furst suspected, teacher clarity is indeed a multi‐dimensional factor. As a result of our studies we feel it has now been reasonably well‐defined operationally. Consequently it probably can be observed, recorded, and measured. This state‐of‐the‐art permits at least two things to happen. First pre‐service and inservice teacher educators who want to help teachers to be more clear have some direction for doing so. They can describe what teachers need to do if they are to be perceived by their students as being clear. Practitioners themselves can use the results of the studies to construct checklists containing clear teacher behaviors and then ask their students to provide them with feedback regarding their clarity. On the other hand, researchers can now begin to work toward answering the three basic training questions: Can teacher clarity be taught? Do teachers who learn the requisite behaviors use them in natural settings? Do teachers who learn the requisite behaviors and use t",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bc2d825e37c0f5d5f7f3bd5ad1ebd332e91c433f",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4411440500",
+   "doi": "https://doi.org/10.31538/nzh.v8i1.64",
+   "title": "English Reading in Indonesian Islamic Boarding Schools: Needs and Materials",
+   "year": 2025,
+   "cited_by": 19,
+   "authors": [
+    "Fahriany Fahriany",
+    "Wahyunengsih Wahyunengsih"
+   ],
+   "venue": "Nazhruna: Jurnal Pendidikan Islam",
+   "type": "article",
+   "abstract": "Pesantren, Islamic boarding schools in Indonesia, have a unique educational framework. Pesantren combines religious and general subjects, including English. However, existing English reading materials are still questionable in meeting the specific needs of pesantren students. This study explores the differing perceptions of English reading materials among students, teachers, and experts at four Islamic boarding schools (Pesantren) in Indonesia. The study used a quantitative research design involving 10th-grade students from four pesantren: Al-Kautsar Al-Akbar Islamic Boarding School (North Sumatra), Darunnajah Islamic Boarding School (Jakarta), Assaadah Pamulang Islamic Boarding School (South Tangerang), and An-Nahdlah Islamic Boarding School (Depok, West Java). Data collection methods included questionnaires for students, teachers, and experts. A one-way ANOVA found significant variations across five evaluation dimensions: content relevance, comprehension support, exercise quality, instructional clarity, and motivational appeal (F = 31.648, p < 0.05). Based on the data from the Bonferroni post hoc analysis, the most positive rating for English reading materials was shown by students, followed by teachers, and the lowest by experts. Each group has a unique and different perspective. The findings of this study indicate that current reading materials are sufficient to meet basic curriculum standards and student interests. Still, based on expert observations, they do not meet the standards for teaching quality. Teachers need to find a bridge between the realities of classroom practice and pedagogical objectives. Therefore, a collaborative approach is required to develop English reading skills that align with curriculum objectives, classroom implementation, and student involvement in Islamic Boarding Schools. Development of inclusive materials, collaboration on revision communication with the government, ongoing teacher training, and integration of student feedback are highly recommended for developing practical and relevant student reading materials in Islamic boarding schools in the context and culture of the Islamic boarding school itself.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3cadaecf975c7d0e10b1a862f35d907fd3f9a032",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://nazhruna.uacmjk.ac.id/index.php/nzh/article/download/64/29"
+  },
+  {
+   "openalex": "https://openalex.org/W1600706834",
+   "doi": null,
+   "title": "Supervising the Student Teacher in the Public School.",
+   "year": 2009,
+   "cited_by": 19,
+   "authors": [
+    "Marlow Ediger"
+   ],
+   "venue": null,
+   "type": "article",
+   "abstract": "Preparing Student Teachers Prior to the student teaching experience, the pre-service teacher has been engaged in general education course work, methods of teaching classes, seminars, field experiences, as well as observation and participation in classrooms. These experiences have assisted the prospective student teacher to gain knowledge, skill, and understandings pertaining to teaching and learning situations. The university supervisor will now have the responsibility of assisting the student teacher to integrate what has been previously acquired in teaching pupils in the public school classroom. The supervisor will also need to clarify expectations for the student teaching experience. What will the supervisor expect of the student teacher during the time allotted to this final activity prior to becoming a full time licensed teacher? The following need to be clarified with the student teacher: * Lesson plan development for each lesson taught * A unit to be developed for unit teaching * A seating chart of pupils in the classroom * Grouping of pupils for instruction * Conference expectations of the university supervisor * Evaluation considerations for student teaching * Working responsibly with the cooperating teacher. Evaluation of Student Teaching Prior to each observational visit, the university supervisor needs to clarify the objectives to be emphasized in teaching pupils with the student teacher. Clarity of meaning is important in what will be emphasized in teaching and learning situations. The learning activities on the daily lesson plan need to match up with each intended objective. The evaluation techniques listed assist in ascertaining what pupils have learned from the lesson taught. During the time the lesson is taught, the university supervisor needs to record salient information on teaching and learning being stressed by the student teacher. This needs to be done in a manner which does not distract the student teacher from doing a good job of teaching. Developing a good self concept is a must for the student teacher. It is important to notice if pupils are actively engaged in the lesson. Interest in learning is a powerful factor in educational psychology. If selected pupils did not appear to be interested, what might be suggested during conference time with the student teacher to aid in pupil lesson engagement? A notice needs be filled out so that the student teacher may work on recorded deficiencies (See Ritchhart and Perkins, 2008). Second, pu",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4409605648",
+   "doi": "https://doi.org/10.1111/bjep.12775",
+   "title": "Student motivation and instructional clarity: Linking experience sampling method data to objective behavioural observations",
+   "year": 2025,
+   "cited_by": 16,
+   "authors": [
+    "Alina Oschwald",
+    "Julia Moeller",
+    "Bärbel Kracke",
+    "Jaana Viljaranta",
+    "Julia Dietrich"
+   ],
+   "venue": "British Journal of Educational Psychology",
+   "type": "article",
+   "abstract": "THEORETICAL BACKGROUND: Previous studies indicate that students' learning motivation varies across learning situations and is influenced by situational characteristics such as teaching behaviour. We focus on instructional clarity as one factor that may influence expectancies and task values. AIMS AND RESEARCH QUESTIONS: This study combines a previously published dataset of university students' experience sampling method (ESM) self-reports about their current motivation with unpublished video recorded data of the same learning situations. We examined how lecturers' instructional clarity predicted states of students' learning motivation. SAMPLE(S): One hundred and fifty-five preservice teachers assessed their situated expectancies and task values three times within each weekly 90-minute lecture over the period of 10 weeks. Simultaneously, video recordings of the lecturer were made and coded qualitatively for instructional clarity. METHODS: We then combined students' motivation to lecturers' instructional clarity in the same learning situations. We used cross-classified multilevel models to examine the associations of ESM surveys of students' motivation (level 1; n = 2227), nested in students (level 2a; n = 155), to ratings of lecturers' instructional clarity from videos (level 2b; n = 81). RESULTS: Our findings indicated that none of the three indicators of instructional clarity (detail of explanation, variation of explanation and logical inconsistency) predicted global measures of motivation at the learning situation level. When exploring further into the facets of motivation, a detailed explanation predicted expectations of success and effort costs. RELEVANCE: Overall, the idea of combining objective observation and subjective assessments emerged as valuable for adequately mapping complex dynamics in teaching-learning situations.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/103d71fdf8783043c302c0a0de309a8db59caec7",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.1111/bjep.12775"
+  },
+  {
+   "openalex": "https://openalex.org/W2981226331",
+   "doi": "https://doi.org/10.1002/9781405186407.wbiecc035",
+   "title": "Classroom Student–Teacher Interaction",
+   "year": 2008,
+   "cited_by": 16,
+   "authors": [
+    "Scott A. Myers"
+   ],
+   "venue": "Wiley eBooks",
+   "type": "reference-entry",
+   "abstract": "Student–teacher interaction, both in and out of the classroom, is influenced strongly by the teaching perspective embraced by the teacher. Within the instructional communication discipline, teaching can be viewed from two perspectives: the rhetorical perspective and the relational perspective (Mottet & Beebe 2006). Teachers whose student–teacher interaction is governed by the rhetorical perspective communicate with their students as a means to influence or persuade them. Communication is teacher‐centered, which means that teachers send a message to students who play a passive role as the recipient of the message. To communicate effectively with their students, teachers focus on teaching clearly, making course content relevant, and acting in an assertive manner (→ Teacher Clarity; Teacher Assertiveness). In essence, their in‐class communication behaviors center on performing their classroom functions as lecturer and discussion leader and managing the classroom.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4410908046",
+   "doi": "https://doi.org/10.37251/isej.v6i2.1543",
+   "title": "Development and Validation of Microbiology and Parasitology Laboratory Manual for Science Education",
+   "year": 2025,
+   "cited_by": 15,
+   "authors": [
+    "Kennedy A. Beltran"
+   ],
+   "venue": "Integrated Science Education Journal",
+   "type": "article",
+   "abstract": "Purpose of the study: This study aimed to develop and validate a Microbiology and Parasitology Laboratory Manual specifically designed for Science Education students, in alignment with the Commission on Higher Education (CHED) Memorandum Order No. 75, series of 2017. The manual seeks to bridge theoretical knowledge with practical application through structured, inquiry-based laboratory activities that cultivate scientific skills, promote critical thinking, and reinforce adherence to laboratory safety protocols. Methodology: The validation process was conducted in two phases. First, subject matter experts in microbiology, parasitology, and science education evaluated the manual based on content accuracy, instructional clarity, relevance, alignment with CHED competencies, and pedagogical soundness. Their feedback was systematically integrated to enhance the manual’s quality. Second, pilot testing was conducted with science education students to assess usability, engagement, and impact on learning outcomes. Data were collected through expert validation checklists, student perception surveys, and performance assessments during laboratory sessions. Main Findings: Findings revealed that the manual was highly satisfactory across all validation criteria. Quantitative and qualitative results from pilot implementation demonstrated significant improvements in students’ comprehension of microbiological and parasitological concepts, laboratory competencies, and overall engagement. Novelty/Originality of this study: This study offers a discipline-specific, standards-aligned laboratory manual developed for teacher preparation, filling a critical gap in localized instructional materials. It emphasizes not only scientific content but also the pedagogical approaches needed for future educators, contributing to quality enhancement in science teacher education.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4408411804",
+   "doi": "https://doi.org/10.1186/s40536-025-00238-x",
+   "title": "Does teaching quality matter for Nordic primary school students’ mathematics confidence and mathematics achievement? A multilevel structural equation analysis of Nordic TIMSS 2019 grade 4 data",
+   "year": 2025,
+   "cited_by": 15,
+   "authors": [
+    "Lena Asp",
+    "Alli Klapp",
+    "Monica Rosén"
+   ],
+   "venue": "Large-scale Assessments in Education",
+   "type": "article",
+   "abstract": "Background Teaching quality is assumed to be an essential prerequisite for student learning outcomes such as mathematics confidence and mathematics achievement. Notwithstanding its significance, empirical research examining the relations between teaching quality and learning outcomes is still limited, particularly among primary school students. Addressing this gap is important for understanding how to support student learning outcomes. This study aims to examine the relationships between student-perceived teaching quality and student outcomes and differences between classrooms. Methods Utilizing Trends in Mathematics and Science Study (TIMSS) data 2019 from fourth graders in mathematics classrooms in the Nordic countries (Denmark, Finland, Norway, and Sweden), the present study examines the relationships between student-perceived teaching quality (classroom management and instructional clarity) and the two student outcomes mathematics confidence and mathematics achievement in Grade 4 at both student and classroom levels. To identify latent constructs of aspects of teaching quality (classroom management and instructional clarity) and mathematics confidence, multilevel confirmatory factor analysis (MCFA) is used in the modelling process. To capture the hierarchical structure of the data, multilevel structural equation modelling (MSEM) is used as it keeps individual and classroom variation separate when investigating relations between teaching quality, mathematics confidence and mathematics achievement. Results This study shows how student-perceived instructional clarity relates substantially to mathematics confidence at both the student- and the classroom levels in the Nordic countries. Student-perceived classroom management relates, at the student-level, significantly and positively to mathematics achievement in all countries but Denmark. At the classroom-level, classroom management relates positively to classroom mathematics achievement in Sweden and Denmark. The relationships between the student background factors and mathematics achievement were higher at both levels compared to the relationships to mathematics confidence. The findings suggest there are differences between classrooms’ mathematics achievement related to the average SES of the classroom. Conclusions The findings highlight the importance of teachers’ generic pedagogical skills for high-quality teaching. The implications from these findings emphasize the importance of teacher education to as",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5042cd48a0d5f13826c3a9dfd983b6a0a1dea342",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://largescaleassessmentsineducation.springeropen.com/counter/pdf/10.1186/s40536-025-00238-x"
+  },
+  {
+   "openalex": "https://openalex.org/W2804713303",
+   "doi": null,
+   "title": "An investigation of the efficacy of a research-based regimen of skill development on the instructional clarity of preservice teachers",
+   "year": 1989,
+   "cited_by": 13,
+   "authors": [
+    "Kim K. Metcalf"
+   ],
+   "venue": "OhioLink ETD Center (Ohio Library and Information Network)",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2725177657",
+   "doi": null,
+   "title": "Measures of Teacher Clarity and their Relationships to Student Achievement and Satisfaction.",
+   "year": 1982,
+   "cited_by": 13,
+   "authors": [
+    "Constance V. Hines"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "conference-paper",
+   "abstract": "The relationship between teacher clarity (as reflected by both low-inference and high-inference measures and the student outcome measures of achievement and satisfaction were examined. Data on 32 preservice teachers, each of whom taught the same lesson to a small group of their peers, were provided by trained observers using the Teacher Clarity Observation Instrument; by the teachers completing a Teacher Post-Instruction Questionnaire; and by participating students completing a short unit posttest and a corresponding student Post-Instruction Questionnaire. The data were subjected to a variety of canonical variate and regression analyses, as well as path analysis techniques. It was shown that there is a positive, highly significant, and substantial relationship between clear teaching behavior and student achievement and satisfaction when assessed within the context of a peer teaching laboratory situation.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4415879325",
+   "doi": "https://doi.org/10.26803/ijlter.24.11.16",
+   "title": "Exploring Pre-service Mathematics Teachers’ Reflections in Lesson Planning with Generative Artificial Intelligence",
+   "year": 2025,
+   "cited_by": 12,
+   "authors": [
+    "Sybel Joy Farillon Labis"
+   ],
+   "venue": "International Journal of Learning, Teaching and Educational Research",
+   "type": "article",
+   "abstract": "Generative artificial intelligence (GenAI) holds transformative potential for education, yet its integration by pre-service mathematics teachers in resource-constrained contexts, such as the Philippines, remains underexplored. This qualitative study investigates 30 first-year pre-service mathematics teachers’ reflections on their use of GenAI tools (ChatGPT-4, Gemini 2.5 Flash, and Perplexity AI) for lesson planning. Guided by Schön’s (1983) reflective practice framework, it addresses: (1) How do pre-service teachers engage in reflection-in-action during GenAI use? (2) What insights emerge from reflection-on-action after completing AI-assisted lesson plans? Reflexive Thematic Analysis of data from individual written reflections, group observation logs, and final drafts of lesson plans revealed five themes: streamlining planning and stimulating creativity; fostering comparative tool literacy in GenAI integration; emphasizing prompt precision and instructional clarity; negotiating AI outputs via pedagogical judgment; and developing confidence as novice lesson designers. While GenAI enhances efficiency and innovation, participants stressed the need for human oversight to ensure curricular alignment, accurate and factual information, and ethical practice. Findings highlight the need for teacher education programs to incorporate training in prompt engineering, critical AI evaluation, and ethical reflection, equipping pre-service teachers for responsible GenAI use. Additionally, the study advocates for AI policy development to guide pre-service teachers in integrating GenAI into evolving educational landscapes.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f89a00a77530f469383f77c69ad706af6ddbdccc",
+   "tldr": "Analysis of data from individual written reflections, group observation logs, and final drafts of lesson plans revealed five themes: streamlining planning and stimulating creativity; fostering comparative tool literacy in GenAI integration; emphasizing prompt precision and instructional clarity; negotiating AI outputs via pedagogical judgment; and developing confidence as novice lesson designers.",
+   "influential": 2,
+   "oa_pdf": "https://ijlter.org/index.php/ijlter/article/download/14575/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W276894580",
+   "doi": null,
+   "title": "the Effects of Nonverbal Behavior Training on Teacher Clarity, Interest, Assertiveness, and Persuasiveness during Microteaching.",
+   "year": 1984,
+   "cited_by": 10,
+   "authors": [
+    "Hans Gerhard Klinzing"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "conference-paper",
+   "abstract": "Based on evaluation of studies on nonverbal aspects of communication in instructional settings, a teacher training program was developed for nonverbal perceptiveness and expressiveness. An experimental study was conducted to test the effect of the program on secondary school preservice teachers (N=34). Focus was upon vocal delivery, eye contact, facial expressions, gesturing, and body movement, and the effect of these behaviors on clarity, interest, verbal speech quality, assertiveness, and persuasiveness during a microteaching lesson. Results indicated that expressive nonverbal behavior is trainable and that an increase in the level of expressiveness caused an increase in the majority of the variables (clarity, interest, assertiveness, and persuasiveness). Charts outlining the activities, specific objectives and goals, and the time schedule of the training program are appended.",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4411865988",
+   "doi": "https://doi.org/10.1111/ejed.70168",
+   "title": "Understanding Early Career Teacher Instructional Quality: A Person‐Centred Approach",
+   "year": 2025,
+   "cited_by": 9,
+   "authors": [
+    "Hoi Vo",
+    "David Turner",
+    "David Lynch",
+    "Declan Forrester",
+    "Tony Yeigh",
+    "Lana McCarthy",
+    "Tom Casey"
+   ],
+   "venue": "European Journal of Education",
+   "type": "article",
+   "abstract": "The instructional quality of early career teachers is an important area of research that has potential to inform policy and practice. However, earlier research on this topic is primarily concerned with examining the relationship between early career teachers and their instructional quality. This study took a person‐centred approach to examining instructional quality profiles of early career teachers and relevant correlates. Data analysis conducted on a sample of 712 early career teachers in Australia revealed five distinct profiles of instructional quality: a laissez‐faire profile, a controlling profile, a low instructional clarity profile, a high instructional clarity profile and an exemplar profile. Teacher self‐efficacy and formal mentorship were found to be significant predictors of teacher membership in these five profiles. The findings offer important implications for early career teacher education and teacher professional development.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7523e1f811112c5078536470793d6c35b528cec6",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.1111/ejed.70168"
+  },
+  {
+   "openalex": "https://openalex.org/W2883739841",
+   "doi": null,
+   "title": "An investigation into the effectiveness of a preservice teacher clarity training unit in two different experimental settings",
+   "year": 1983,
+   "cited_by": 9,
+   "authors": [
+    "Gene W. Gloeckner"
+   ],
+   "venue": "OhioLink ETD Center (Ohio Library and Information Network)",
+   "type": "dissertation",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3093450591",
+   "doi": "https://doi.org/10.11606/t.47.2020.tde-19102020-172548",
+   "title": "Psicologia escolar e desenvolvimento Profissional Docente: tecendo diálogos com professores sobre educação inclusiva",
+   "year": 2020,
+   "cited_by": 8,
+   "authors": [
+    "Liliane dos Guimarães Alvim Nunes"
+   ],
+   "venue": "Digital Library of Theses and Dissertations  (Universidade de São Paulo)",
+   "type": "dissertation",
+   "abstract": "Among the numerous demands directed to the Educational Psychology field today are those related to inclusion and teacher training. Specialized literature and national legislation itself point out that one of the ways to make inclusive education effective is to train teachers. However, in view of teacher work conditions, their historical professional devaluation, in addition to the initial training courses, it is often insufficient to train them for an inclusive practice. It appears that Brazilian schools are very far from carrying this out in effectively inclusive manner. Based on the principle that teachers are also trained in the course of their professional and life experience, we defend the importance of the teacher being supported in everyday dilemmas and being in permanent development. In this perspective, we designed the present research which aimed to elaborate, develop and analyze a formative proposal on inclusive education, in the light of School Psychology, in a critical aspect, as to contribute for teacher professional development. It is research-training with an investigative and formative character; qualitative approach; based on the assumptions of School and Educational Psychology in a critical perspective and in Historical-Cultural Psychology. The research involved 10 elementary school teachers from a state school in Uberlândia / MG and was developed through professional development meetings and semi-structured individual interviews. Based on the content analysis methodology, we defined five axes of analysis: i) human differences, inclusive education and school inclusion; ii) school-family-inclusion relation; iii) the exclusion / inclusion paradigm; iv.) Education and teaching relation; v) Continuing education, professional teacher development and inclusive education. In the analysis, we identified the following issues: blaming families for difficulties in schooling and school inclusion; lack and need of continuing teacher education for inclusive education; teachers\\' lack of understanding about the repercussion of the student\\'s concrete life conditions in the schooling performance; lack of teacher clarity on the importance of pedagogical intentionality and systematic study on inclusion; precarious teaching conditions interfering in performance of differentiated teaching practice. On the other hand, it was possible to apprehend that the formative proposal, carried out in the context of the teacher\\'s work, in a group, through dialogues and",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/305bf22825797555785bd8338416e2760d762ed9",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "http://www.teses.usp.br/teses/disponiveis/47/47131/tde-19102020-172548/publico/nunes_corrigida.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W63058236",
+   "doi": null,
+   "title": "Implementing the BIE Intervention Strategy with Early Field Experience Student Teachers. Final Report.",
+   "year": 1995,
+   "cited_by": 7,
+   "authors": [
+    "Carmen R. Giebelhaus",
+    "Josué Cruz"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "report",
+   "abstract": "This study examines the effect and effectiveness of the \"bug-in-the-ear\" (BIE) intervention strategy used with early field placement teacher education students to see whether meaningful feedback early in training would significantly help with developing teaching competencies. The BIE strategy involves a one-way communication device to prompt or cue teacher education field placement students on specific teaching behaviors during the teaching process. This investigation used the BIE device with 25 elementary education field experience students and their cooperating teachers. The students received audio-cuing via the BIE device from either their cooperating teacher or their university supervisor at least once each week during a teaching episode. The target skills to be cued were eight discrete teacher clarity behaviors. Descriptive data were gathered from several sources including two previously utilized self-reporting instruments, audiotapes of pre- and post-conferences, reaction journals submitted by the field placement students, and video-taped lessons. The results confirmed that student teachers could attend to two different verbal stimuli simultaneously; cooperating teachers liked using the device; student teachers did respond to the cued behaviors; cues attended to various aspects of pedagogy, classroom management, and content; and BIE gave student teachers a sense of confidence. Limitations included the equipment itself, personal reluctance of some individuals, and the structure of the early field experiences. (Contains one figure and eight references.)",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4407860548",
+   "doi": "https://doi.org/10.59075/ijss.v3i1.695",
+   "title": "Bridging Communication Gaps: Enhancing Student-Teacher Interaction for Academic Success",
+   "year": 2025,
+   "cited_by": 6,
+   "authors": [
+    "Zobia Shakoor",
+    "Aabida Lateef*",
+    "Sakhy Mehmood"
+   ],
+   "venue": "Indus Journal of Social Sciences",
+   "type": "article",
+   "abstract": "Effective communication is a fundamental determinant of academic success, serving as the cornerstone of the teaching-learning process, which is inherently interactive and dependent on the exchange of content and information. Communication gaps between teachers, students, and peers can significantly disrupt this process, impeding comprehension, engagement, and overall learning outcomes. Inadequate communication between teachers and students often correlates with diminished academic performance, underscoring the necessity of identifying and addressing the factors contributing to these gaps. The primary objective of this study was to investigate and analyze the underlying causes of communication gaps concerning students’ academic performance and to propose strategies for minimizing these barriers. A convenience sampling method was employed to select participating schools, while a simple random sampling technique was utilized to draw a sample of 160 students. Data were collected using a self-structured questionnaire based on a five-point Likert scale, designed to assess various dimensions of communication effectiveness. Descriptive statistical analysis was applied to interpret the collected data. The findings revealed that communication gaps exert a significant negative impact on students’ academic performance. Key contributing factors identified include lack of instructional clarity, teacher behavior issues, strained student-teacher relationships, psychological barriers, and emotional obstacles. Based on these findings, the study recommends targeted interventions to address these communication challenges. Implementing these strategies could enhance the quality of teacher-student interactions, thereby fostering a more conducive learning environment and promoting improved academic outcomes.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1d152444dcc8880d1c5d01896d4549e045a5a716",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://induspublishers.com/IJSS/article/download/695/649"
+  },
+  {
+   "openalex": "https://openalex.org/W4407143704",
+   "doi": "https://doi.org/10.1027/1015-5759/a000882",
+   "title": "French Validation of the Teacher Emotion Scale (TES-FR)",
+   "year": 2025,
+   "cited_by": 6,
+   "authors": [
+    "Catherine Audrin",
+    "Marine Hascoët",
+    "Nicolas Burel",
+    "Philippe Gay"
+   ],
+   "venue": "European Journal of Psychological Assessment",
+   "type": "article",
+   "abstract": "The aim of this study is to propose a French validation of the Teacher Emotion Scale (TES-FR), a self-reported measure of teacher’s emotions (anxiety, anger, and joy). We collected data on two independent samples of teachers (pre- and in service). In Study 1 ( N = 668), exploratory and confirmatory factor analyses supported a three-factor solution representing the three emotions of the TES-FR. In addition, correlation and network analyses revealed that the TES-FR scores were related to teachers’ perceived competence, the importance is they allow to teach, and their interest in the profession. In Study 2 ( N = 249), we performed a confirmatory factor analysis (CFA), which was followed by a structural equation model (SEM) testing how teachers’ perceptions regarding (1) students’ engagement, (2) instruction clarity, and (3) classroom management predicted their emotions. This article supports the three-factor structure proposed in the original version of the TES ( Frenzel et al., 2016 ) and further highlights a good internal consistency and external validity of the TES-FR in preservice and in-service teachers.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/58df38b25bf5c0675f9c993d84aa614d86000837",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W7202136763",
+   "doi": "https://doi.org/10.23969/jijac.v5i2.24557",
+   "title": "The Impact of Microteaching Practices on EFL Students’ Teaching Skills and Confidence in Teaching English to Young Learners",
+   "year": 2025,
+   "cited_by": 5,
+   "authors": [
+    "Iwan Dudy Gunawan"
+   ],
+   "venue": "Jomantara: Indonesian Journal of Art and Culture",
+   "type": "article",
+   "abstract": "This study explores the impact of microteaching practices on EFL undergraduate students’ teaching skills and self-confidence in preparing to teach English to young learners (TEYL). Conducted with 12 participants enrolled in a TEYL course, the research applied a mixed-methods approach involving pre- and post-tests and thematic analysis of reflective journals. The teaching skills assessed included classroom management, instructional clarity, use of child-centered strategies, and the ability to actively engage young learners. Results showed a marked improvement in both pedagogical competence and confidence following a series of microteaching sessions. Statistical analysis using paired-sample t-tests confirmed significant differences between pre- and post-intervention scores. Qualitative data further revealed enhanced student awareness of effective TEYL practices and growing readiness for classroom teaching. The findings suggest that microteaching is a valuable pedagogical tool, not only for building instructional proficiency but also for developing the emotional and psychological readiness needed to teach young learners. This study highlights the need for experiential learning in TEYL teacher preparation programs.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/86165b9202bb2945b1cbf9dda439e43bc3636284",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://journal.unpas.ac.id/index.php/jomantara/article/download/24557/15037"
+  },
+  {
+   "openalex": "https://openalex.org/W4417442915",
+   "doi": "https://doi.org/10.69569/jip.2025.740",
+   "title": "Effect of Code-Switching in Teaching Among Filipino Pre-Service Teachers",
+   "year": 2026,
+   "cited_by": 3,
+   "authors": [
+    "Aslie Ral",
+    "Johoney Amay",
+    "Honey Mae Buslon",
+    "Chares Ray Quilang",
+    "Jeddah Quiño-Justol"
+   ],
+   "venue": "Journal of Interdisciplinary Perspectives",
+   "type": "article",
+   "abstract": "Language plays a vital role in education, serving as the primary tool for teaching, learning, and communication between teachers and students. In a multilingual country like the Philippines, teachers navigate multiple languages to ensure learners’ comprehension. One strategy widely used in classrooms is code-switching, or the alternation between two or more languages during instruction. Numerous studies have explored code-switching in English instruction; however, limited research has examined its pedagogical impact in Filipino language teaching, particularly among pre-service teachers in local colleges. Most existing studies focus on sociolinguistic aspects rather than their implications for instructional clarity and classroom management. This gap underscores the need to examine how code-switching affects teaching effectiveness in multilingual settings. This study determined how pre-service teachers at Tagoloan Community College use code-switching in teaching and its effects on instructional clarity and classroom management. It employed a descriptive research design with 82 participants using a Likert-scale survey questionnaire. Results showed a high positive impact of code-switching on teaching (M = 4.61, SD = 0.45), particularly in clarifying concepts and supporting classroom management. Findings indicate that code-switching is not merely a matter of convenience but a deliberate pedagogical choice that responds to learners’ linguistic and cognitive needs. Overall, the study affirms that code-switching is a practical and pedagogically sound strategy in preparing future teachers for multilingual classroom settings.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/56457266eb8a151e5dc08b23d8bf56c3089eaef4",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.jippublication.com/index.php/jip/article/download/1945/1154"
+  }
+ ]
+}

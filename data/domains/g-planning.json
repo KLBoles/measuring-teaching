@@ -45,48 +45,19 @@
     },
     {
       "tool": "lessonplan",
-      "how": "This catalog entry groups rubrics and coding schemes for written plans. Examples include a TPACK performance assessment applied to 138 preservice mathematics teachers' plans (W2808190467) and an MKT-based analysis of plans across lesson study, in which 16 categories of problems fell to 6 (W4322628604).",
+      "how": "This catalog entry groups rubrics and coding schemes for written plans. Content-analysis criteria for pedagogical adaptivity score how well a lesson's main task fits learners' cognitive level; they measured planning reliably, showed subject-specific decisions were harder than generic ones, and detected growth during induction (W2981625169, W3017508431). The CODE-PLAN model codes six cognitive demands of planning and was applied to 337 candidates' plans with evidence on construct, curricular and predictive validity (W3173382873). A 17-criterion rubric for collaborative-learning plans scored 323 second-year PSTs' plans (W2080475746). In elementary science, PSTs' PCK improved when they critiqued and adapted curriculum materials against the same criterion several times (W1983449048). Mathematics examples include a TPACK performance assessment of 138 PSTs' plans (W2808190467) and an MKT-based analysis of plans across lesson study (W4322628604).",
       "cites": [
         "W2808190467",
-        "W4322628604"
-      ]
-    },
-    {
-      "tool": null,
-      "name": "Pedagogical adaptivity in written plans (König and colleagues)",
-      "how": "Content-analysis criteria score how well the main task of a demonstration lesson fits learners' cognitive level. The method measured planning reliably, showed subject-specific decisions were harder than generic ones, and detected growth during induction (W2981625169, W3017508431).",
-      "cites": [
+        "W4322628604",
+        "W3173382873",
+        "W2080475746",
+        "W1983449048",
         "W2981625169",
         "W3017508431"
       ]
     },
     {
-      "tool": null,
-      "name": "CODE-PLAN model",
-      "how": "Plans are coded for six cognitive demands: content transformation, task creation, adaptation to student learning dispositions, clarity of learning objectives, unit contextualization and phasing. It was applied to 337 candidates' plans with evidence on construct, curricular and predictive validity (W3173382873).",
-      "cites": [
-        "W3173382873"
-      ]
-    },
-    {
-      "tool": null,
-      "name": "Collaborative-learning lesson plan rubric",
-      "how": "A 17-criterion rubric in three domains (instruction, organization, evaluation) scored 323 second-year PSTs' plans, showing strengths in tasks and materials and weaknesses in social objectives and group rules (W2080475746).",
-      "cites": [
-        "W2080475746"
-      ]
-    },
-    {
-      "tool": null,
-      "name": "Criterion-based lesson plan analysis",
-      "how": "PSTs critique and adapt existing curriculum materials against stated criteria. In elementary science, their PCK improved when they applied the same criterion several times (W1983449048).",
-      "cites": [
-        "W1983449048"
-      ]
-    },
-    {
-      "tool": null,
-      "name": "Lesson plays",
+      "tool": "lessonplays",
       "how": "Candidates write part of a lesson as a scripted dialogue between teacher and students, as an alternative to a standard lesson-plan template (W177223955). It is a planning task rather than a scored instrument.",
       "cites": [
         "W177223955"

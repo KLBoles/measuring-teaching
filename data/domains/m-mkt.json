@@ -5,30 +5,112 @@
     "The domain matters to teacher educators because it is the knowledge base the other mathematics domains draw on. Case studies tie MKT to how teachers use representations, give explanations, use precise language and build on student contributions (W2015161508), and to whether tasks keep their cognitive level when they are enacted (W1976522438). It is also unevenly held. In a national sample of 625 elementary teachers, items requiring specialized knowledge were the hardest, and MKT bore little relation to teachers' self-reported college mathematics preparation (W133683625). Ball and Forzani argue that this knowledge should be developed in the context of the tasks of teaching rather than as separate coursework (W2157762133)."
   ],
   "measured": [
-    {"tool": "mkt", "how": "The LMT multiple-choice items set mathematics questions inside classroom scenarios (evaluating a student method, choosing a representation) and are scaled with IRT. They were built for in-service teachers, but their reliability has been checked with pre-service samples, and they are used as pre/post measures of content courses.", "cites": ["W2152881131", "W2132870490", "W2272350924"]},
-    {"tool": "ckt", "how": "ETS's Content Knowledge for Teaching forms ask about the content problems teachers meet while teaching, such as recognizing and responding to student work. Three mathematics forms (Grades 4-5, 6-8 and Algebra I) were built for the MET study.", "cites": ["W1515933309", "W2792647118"]},
-    {"tool": "cva", "how": "Teachers write analyses of short video clips of mathematics lessons, and raters score the analyses for mathematical content, student thinking and alternative strategies. It measures knowledge as it is applied to a specific classroom moment, and scores correlated moderately with an MKT measure.", "cites": ["W2043750942"]},
-    {"tool": "pid", "how": "Video vignettes measure perception, interpretation and decision-making, the situation-specific skills that sit between knowledge and performance in the competence-as-a-continuum model. In a German study, teachers' content and pedagogical content knowledge affected students only through these skills and instructional quality.", "cites": ["W2328446221", "W4214808482"]},
-    {"tool": "mqi", "how": "The MQI does not test knowledge. Its Richness of the Mathematics and Errors and Imprecision dimensions rate the mathematical substance of a videotaped lesson, so they are where MKT shows up in practice. The instrument was developed alongside the MKT measures, and early cases linked the two.", "cites": ["W2115565953", "W2600654447"]},
-    {"tool": null, "name": "COACTIV CK and PCK tests", "how": "These open-response tests of secondary mathematics teachers' content knowledge and pedagogical content knowledge were validated against contrast groups, including candidate teachers and mathematics students. They are the basis of the German knowledge-to-instruction studies.", "cites": ["W2040893130", "W1994942604"]},
-    {"tool": null, "name": "TEDS-M MCK and MPCK tests", "how": "These are paper-and-pencil tests of future teachers' mathematics content knowledge and mathematics pedagogical content knowledge, given in their final year of preparation in 15-17 countries. They are used to compare programs and country-level quality assurance.", "cites": ["W4252479066", "W2623337850", "W4255139417"]},
-    {"tool": null, "name": "Unpacking-learning-goals tasks (Morris, Hiebert and Spitzer)", "how": "In four written tasks, PSTs are given a lesson-level learning goal and asked to plan or evaluate teaching with that goal in mind, for example judging whether a student's work shows understanding of decimal addition.", "cites": ["W2167449351"]},
-    {"tool": null, "name": "Interpretative knowledge tasks", "how": "These tasks ask prospective teachers to make sense of pupils' answers to a fraction problem. The authors treat the skill as a form of MKT linked to common and specialized content knowledge.", "cites": ["W4405012554"]},
-    {"tool": null, "name": "Fraction knowledge test for PSTs (Van Steenbrugge and colleagues)", "how": "The test measures PSTs' conceptual and procedural knowledge of fractions and their ability to explain the rationale for a procedure. Its design draws on research on students' fraction difficulties.", "cites": ["W1970711379"]}
+    {
+      "tool": "mkt",
+      "how": "The LMT multiple-choice items set mathematics questions inside classroom scenarios (evaluating a student method, choosing a representation) and are scaled with IRT. They were built for in-service teachers, but their reliability has been checked with pre-service samples, and they are used as pre/post measures of content courses.",
+      "cites": [
+        "W2152881131",
+        "W2132870490",
+        "W2272350924"
+      ]
+    },
+    {
+      "tool": "ckt",
+      "how": "ETS's Content Knowledge for Teaching forms ask about the content problems teachers meet while teaching, such as recognizing and responding to student work. Three mathematics forms (Grades 4-5, 6-8 and Algebra I) were built for the MET study.",
+      "cites": [
+        "W1515933309",
+        "W2792647118"
+      ]
+    },
+    {
+      "tool": "cva",
+      "how": "Teachers write analyses of short video clips of mathematics lessons, and raters score the analyses for mathematical content, student thinking and alternative strategies. It measures knowledge as it is applied to a specific classroom moment, and scores correlated moderately with an MKT measure.",
+      "cites": [
+        "W2043750942"
+      ]
+    },
+    {
+      "tool": "pid",
+      "how": "Video vignettes measure perception, interpretation and decision-making, the situation-specific skills that sit between knowledge and performance in the competence-as-a-continuum model. In a German study, teachers' content and pedagogical content knowledge affected students only through these skills and instructional quality.",
+      "cites": [
+        "W2328446221",
+        "W4214808482"
+      ]
+    },
+    {
+      "tool": "mqi",
+      "how": "The MQI does not test knowledge. Its Richness of the Mathematics and Errors and Imprecision dimensions rate the mathematical substance of a videotaped lesson, so they are where MKT shows up in practice. The instrument was developed alongside the MKT measures, and early cases linked the two.",
+      "cites": [
+        "W2115565953",
+        "W2600654447"
+      ]
+    },
+    {
+      "tool": "mathk",
+      "how": "Two related test traditions separate mathematics content knowledge from pedagogical content knowledge. TEDS-M's paper-and-pencil tests were given to future teachers in their final year of preparation in 15–17 countries and are used to compare programs (W4252479066, W2623337850, W4255139417). COACTIV's open-response tests of secondary teachers' CK and PCK were validated against contrast groups, including candidate teachers, and are the basis of the German knowledge-to-instruction studies (W2040893130, W1994942604).",
+      "cites": [
+        "W4252479066",
+        "W2623337850",
+        "W4255139417",
+        "W2040893130",
+        "W1994942604"
+      ]
+    },
+    {
+      "tool": "unpacking",
+      "how": "In four written tasks, PSTs are given a lesson-level learning goal and asked to plan or evaluate teaching with that goal in mind, for example judging whether a student's work shows understanding of decimal addition.",
+      "cites": [
+        "W2167449351"
+      ]
+    },
+    {
+      "tool": null,
+      "name": "Interpretative knowledge tasks",
+      "how": "These tasks ask prospective teachers to make sense of pupils' answers to a fraction problem. The authors treat the skill as a form of MKT linked to common and specialized content knowledge.",
+      "cites": [
+        "W4405012554"
+      ]
+    },
+    {
+      "tool": null,
+      "name": "Fraction knowledge test for PSTs (Van Steenbrugge and colleagues)",
+      "how": "The test measures PSTs' conceptual and procedural knowledge of fractions and their ability to explain the rationale for a procedure. Its design draws on research on students' fraction difficulties.",
+      "cites": [
+        "W1970711379"
+      ]
+    },
+    {
+      "tool": "lessonplays",
+      "how": "Scripts are analyzed with the Knowledge Quartet to see how candidates' mathematical knowledge for teaching shows up in imagined instruction. They have exposed content gaps such as rule-based explanations of fraction multiplication.",
+      "cites": [
+        "W2937671807",
+        "W4289813442",
+        "W7117459779"
+      ]
+    }
   ],
   "pst_research": [
-    {"heading": "How MKT and PCK change across preparation", "paragraphs": [
-      "Cross-sectional comparisons in Germany found the largest differences in content and pedagogical content knowledge between the beginning and the end of initial teacher education, and differences in program structure showed up in the scores (W1994942604). TEDS-M found large differences across countries in future primary teachers' MCK and MPCK, along with gender and language effects, partly because different groups chose different programs (W4252479066). Countries with stronger quality-assurance policies for entry and certification had future teachers with more knowledge (W2623337850). Not every program shows growth. Van Steenbrugge and colleagues found Belgian last-year PSTs did no better on fractions than first-year PSTs (W1970711379).",
-      "Studies that link specific experiences to MKT point to what is taught, not how much. Among Chinese elementary candidates, courses in number theory and mathematical reasoning, certain methods-course topics, and full instructional responsibility during student teaching were associated with higher MKT, but the total number of mathematics courses and the length of student teaching were not (W2042325631). A longitudinal study of novice elementary teachers found growth on several MKT dimensions from preparation into the first years of teaching, related to growth in efficacy beliefs (W3163641413). In a large in-service sample, taking mathematics content/methods courses was one of the teacher characteristics that predicted student outcomes (W2788196642)."
-    ]},
-    {"heading": "Building MKT in content and methods courses", "paragraphs": [
-      "Several course studies use the LMT items as a pre/post measure. PSTs in inquiry-based mathematics content courses taught in mathematics departments made significant LMT gains and saw the gains as relevant to their future teaching (W2272350924). Replacing 20 minutes of each methods session with elementary mathematics content produced greater growth on the CKT-M measure than a traditional methods course (W2141931962). Gleason's reliability study is a reminder that this use with PSTs is 'off-label' and needs its own checks (W2132870490).",
-      "Other work describes what developing specialized knowledge looks like. Bair and Rich traced developmental levels of SCK in algebraic reasoning and number theory across content courses (W2000664468). Patterson and colleagues set out ways for content-course instructors to assess whether PSTs' knowledge is organized to support teaching, not only whether they can solve problems (W2999451803). Superfine and colleagues describe the knowledge teacher educators themselves need to help PSTs relearn mathematics (W3010718015). A review of PCK intervention studies found that most were qualitative and in mathematics or science, and that effective interventions usually included reflection, PCK-focused courses, contact with other teachers and experience in practice (W1489817462)."
-    ]},
-    {"heading": "Using knowledge in tasks of teaching", "paragraphs": [
-      "Several studies ask PSTs to use their knowledge inside a teaching task rather than on a test. Morris, Hiebert and Spitzer found that K-8 PSTs could identify the subconcepts of a learning goal in supportive contexts but did not spontaneously unpack goals when planning or evaluating teaching (W2167449351). Ghousseini's analysis of 30 rehearsals in elementary methods courses showed which rehearsal tasks called on MKT and how teacher educators supported that learning during the interaction (W2616741000). Jakobsen and colleagues designed fraction tasks to develop and assess the interpretative knowledge PSTs need to make sense of pupils' answers (W4405012554).",
-      "Whether knowledge carries over to practice is less clear for PSTs. In 171 secondary teachers, knowledge facets and video-based diagnostic and teaching skills were related but distinct, and teacher education affected them differently (W2280152012). Among 495 Chinese PSTs, MCK and MPCK did not correlate with self-reported inquiry-oriented practice, while beliefs did and partly mediated the link (W3005652080). Thomas and colleagues argue that skilled noticing sits where developed MKT meets responsiveness to students (W2758093401)."
-    ]}
+    {
+      "heading": "How MKT and PCK change across preparation",
+      "paragraphs": [
+        "Cross-sectional comparisons in Germany found the largest differences in content and pedagogical content knowledge between the beginning and the end of initial teacher education, and differences in program structure showed up in the scores (W1994942604). TEDS-M found large differences across countries in future primary teachers' MCK and MPCK, along with gender and language effects, partly because different groups chose different programs (W4252479066). Countries with stronger quality-assurance policies for entry and certification had future teachers with more knowledge (W2623337850). Not every program shows growth. Van Steenbrugge and colleagues found Belgian last-year PSTs did no better on fractions than first-year PSTs (W1970711379).",
+        "Studies that link specific experiences to MKT point to what is taught, not how much. Among Chinese elementary candidates, courses in number theory and mathematical reasoning, certain methods-course topics, and full instructional responsibility during student teaching were associated with higher MKT, but the total number of mathematics courses and the length of student teaching were not (W2042325631). A longitudinal study of novice elementary teachers found growth on several MKT dimensions from preparation into the first years of teaching, related to growth in efficacy beliefs (W3163641413). In a large in-service sample, taking mathematics content/methods courses was one of the teacher characteristics that predicted student outcomes (W2788196642)."
+      ]
+    },
+    {
+      "heading": "Building MKT in content and methods courses",
+      "paragraphs": [
+        "Several course studies use the LMT items as a pre/post measure. PSTs in inquiry-based mathematics content courses taught in mathematics departments made significant LMT gains and saw the gains as relevant to their future teaching (W2272350924). Replacing 20 minutes of each methods session with elementary mathematics content produced greater growth on the CKT-M measure than a traditional methods course (W2141931962). Gleason's reliability study is a reminder that this use with PSTs is 'off-label' and needs its own checks (W2132870490).",
+        "Other work describes what developing specialized knowledge looks like. Bair and Rich traced developmental levels of SCK in algebraic reasoning and number theory across content courses (W2000664468). Patterson and colleagues set out ways for content-course instructors to assess whether PSTs' knowledge is organized to support teaching, not only whether they can solve problems (W2999451803). Superfine and colleagues describe the knowledge teacher educators themselves need to help PSTs relearn mathematics (W3010718015). A review of PCK intervention studies found that most were qualitative and in mathematics or science, and that effective interventions usually included reflection, PCK-focused courses, contact with other teachers and experience in practice (W1489817462)."
+      ]
+    },
+    {
+      "heading": "Using knowledge in tasks of teaching",
+      "paragraphs": [
+        "Several studies ask PSTs to use their knowledge inside a teaching task rather than on a test. Morris, Hiebert and Spitzer found that K-8 PSTs could identify the subconcepts of a learning goal in supportive contexts but did not spontaneously unpack goals when planning or evaluating teaching (W2167449351). Ghousseini's analysis of 30 rehearsals in elementary methods courses showed which rehearsal tasks called on MKT and how teacher educators supported that learning during the interaction (W2616741000). Jakobsen and colleagues designed fraction tasks to develop and assess the interpretative knowledge PSTs need to make sense of pupils' answers (W4405012554).",
+        "Whether knowledge carries over to practice is less clear for PSTs. In 171 secondary teachers, knowledge facets and video-based diagnostic and teaching skills were related but distinct, and teacher education affected them differently (W2280152012). Among 495 Chinese PSTs, MCK and MPCK did not correlate with self-reported inquiry-oriented practice, while beliefs did and partly mediated the link (W3005652080). Thomas and colleagues argue that skilled noticing sits where developed MKT meets responsiveness to students (W2758093401)."
+      ]
+    }
   ],
   "outcomes": [
     "The strongest evidence on student learning comes from studies of practicing teachers. Hill, Rowan and Ball found that teachers' MKT predicted first- and third-graders' mathematics gains after controlling for student and teacher covariates (W2122081458). In German secondary classrooms, pedagogical content knowledge had a substantial effect on learning gains that was mediated by cognitive activation and individual learning support (W2141462352), and PCK predicted instructional quality, which in turn predicted student outcomes, while general academic ability did not (W1976072050). A later German study of 154 classrooms found no direct effect of knowledge on students: the effect ran through teachers' situation-specific skills and instructional quality (W4214808482). Hill and Chin found that teachers' accuracy in predicting student performance could be measured and related to instruction and outcomes, while knowledge of misconceptions was harder to measure (W2802233154).",
@@ -36,18 +118,54 @@
     "There are null results too. In the Scaling Up SimCalc data, teacher knowledge predicted achievement in only one of three studies and was not correlated with key instructional decisions (W1973051456). An RCT of the Responsive Classroom approach found no direct or indirect links from MKT to achievement (W2167426512). A randomized trial of a widely used PD program found limited effects on MKT and none on instruction or student outcomes (W2575600720). The main gap for teacher educators is that almost none of these studies measure knowledge during preparation and follow it to graduates' instruction or their students' learning. The link is inferred from in-service samples."
   ],
   "key_papers": [
-    {"openalex": "https://openalex.org/W2115258890", "why": "Ball, Thames and Phelps: the practice-based theory of content knowledge for teaching and its subdomains."},
-    {"openalex": "https://openalex.org/W2152881131", "why": "Development of the LMT/MKT measures."},
-    {"openalex": "https://openalex.org/W2122081458", "why": "MKT predicts student achievement gains in grades 1 and 3."},
-    {"openalex": "https://openalex.org/W2115565953", "why": "MKT and the Mathematical Quality of Instruction: strong but mediated association."},
-    {"openalex": "https://openalex.org/W2141462352", "why": "COACTIV: PCK affects learning via cognitive activation."},
-    {"openalex": "https://openalex.org/W4214808482", "why": "Knowledge affects students only through situation-specific skills and instructional quality."},
-    {"openalex": "https://openalex.org/W2921046491", "why": "Replication showing qualified, context-dependent mediation."},
-    {"openalex": "https://openalex.org/W2055257241", "why": "Written assessment predicts practice at the extremes, not in the middle."},
-    {"openalex": "https://openalex.org/W2792647118", "why": "MET data: MKT best fits a single dimension."},
-    {"openalex": "https://openalex.org/W1994942604", "why": "CK and PCK across stages of German teacher education."},
-    {"openalex": "https://openalex.org/W2042325631", "why": "Which coursework and student-teaching features relate to candidates' MKT."},
-    {"openalex": "https://openalex.org/W2167449351", "why": "PSTs' use of specialized knowledge to unpack learning goals."}
+    {
+      "openalex": "https://openalex.org/W2115258890",
+      "why": "Ball, Thames and Phelps: the practice-based theory of content knowledge for teaching and its subdomains."
+    },
+    {
+      "openalex": "https://openalex.org/W2152881131",
+      "why": "Development of the LMT/MKT measures."
+    },
+    {
+      "openalex": "https://openalex.org/W2122081458",
+      "why": "MKT predicts student achievement gains in grades 1 and 3."
+    },
+    {
+      "openalex": "https://openalex.org/W2115565953",
+      "why": "MKT and the Mathematical Quality of Instruction: strong but mediated association."
+    },
+    {
+      "openalex": "https://openalex.org/W2141462352",
+      "why": "COACTIV: PCK affects learning via cognitive activation."
+    },
+    {
+      "openalex": "https://openalex.org/W4214808482",
+      "why": "Knowledge affects students only through situation-specific skills and instructional quality."
+    },
+    {
+      "openalex": "https://openalex.org/W2921046491",
+      "why": "Replication showing qualified, context-dependent mediation."
+    },
+    {
+      "openalex": "https://openalex.org/W2055257241",
+      "why": "Written assessment predicts practice at the extremes, not in the middle."
+    },
+    {
+      "openalex": "https://openalex.org/W2792647118",
+      "why": "MET data: MKT best fits a single dimension."
+    },
+    {
+      "openalex": "https://openalex.org/W1994942604",
+      "why": "CK and PCK across stages of German teacher education."
+    },
+    {
+      "openalex": "https://openalex.org/W2042325631",
+      "why": "Which coursework and student-teaching features relate to candidates' MKT."
+    },
+    {
+      "openalex": "https://openalex.org/W2167449351",
+      "why": "PSTs' use of specialized knowledge to unpack learning goals."
+    }
   ],
   "verify": [
     "Ball, Thames and Phelps (W2115258890): the subdomain names (CCK, SCK, KCS, KCT) are from general knowledge; the abstract is truncated before listing them.",

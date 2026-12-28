@@ -1,0 +1,366 @@
+{
+ "id": "cme",
+ "name": "Video tests of classroom management expertise (CME, CME-Decide)",
+ "query": "\"classroom management expertise\" OR \"CME-Decide\"",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 15,
+  "preservice": 11,
+  "preservice_math": 1
+ },
+ "by_year": {
+  "2020": 3,
+  "2015": 2,
+  "2021": 2,
+  "2025": 2,
+  "2012": 1,
+  "2014": 1,
+  "2017": 1,
+  "2019": 1,
+  "2023": 1,
+  "2024": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W3123109807",
+   "doi": "https://doi.org/10.1007/s10649-020-10021-0",
+   "title": "The links between pedagogical competence, instructional quality, and mathematics achievement in the lower secondary classroom",
+   "year": 2021,
+   "cited_by": 310,
+   "authors": [
+    "Johannes König",
+    "Sigrid Blömeke",
+    "Armin Jentsch",
+    "Lena Schlesinger",
+    "Caroline Felske",
+    "Frank Musekamp",
+    "Gabriele Kaiser"
+   ],
+   "venue": "Educational Studies in Mathematics",
+   "type": "article",
+   "abstract": "It is widely assumed that teachers play a key role in providing high-quality learning opportunities to students and fostering students’ learning. Yet it is still unclear how specific teacher knowledge facets as part of their professional competence contribute to classroom processes and learning outcomes. Focusing on mathematics education at the secondary level, this study investigates the links between teachers’ pedagogical competence (i.e., cognitive pedagogical facets of their professional competence), instructional quality, and students’ mathematics achievement. The sample comprises mathematics teacher and student data from 59 classrooms in Germany. Student mathematics achievement was measured across two time points (grade 7 and 8). Teachers’ pedagogical competence was tested using two tests measuring their general pedagogical knowledge (GPK) and situation-specific classroom management expertise (CME). Instructional quality was measured using observational rating data from in vivo rating in mathematics classrooms. Research questions on the relation of teachers’ competence and students’ mathematics achievement were answered using multilevel models. Results from multilevel regression analyses indicate that both GPK and CME predict instructional quality. Direct statistical effects on students’ mathematical progress were identified, whereas no indirect statistical effects via instructional quality could be identified. Although teachers’ measured pedagogical competence is not subject-specific, it serves as a significant predictor for cognitive activation as an indispensable part of quality-oriented mathematical teaching and learning processes in the lower secondary mathematics classroom, and it contributes to students’ mathematical progress.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1fd91fb3dc73ea151327983b5623929aabc11942",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10649-020-10021-0.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2104261784",
+   "doi": "https://doi.org/10.1007/s11858-015-0705-4",
+   "title": "Teacher professional knowledge and classroom management: on the relation of general pedagogical knowledge (GPK) and classroom management expertise (CME)",
+   "year": 2015,
+   "cited_by": 208,
+   "authors": [
+    "Johannes König",
+    "Charlotte Krämer"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3f1551f61c55c4613b6865b0936b30d483d11727",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2585104819",
+   "doi": "https://doi.org/10.1007/s11618-017-0732-8",
+   "title": "Der Einsatz von Unterrichtsvideos in der universitären Ausbildung: Zur Wirksamkeit video- und transkriptgestützter Seminare zur Klassenführung auf pädagogisches Wissen und situationsspezifische Fähigkeiten angehender Lehrkräfte",
+   "year": 2017,
+   "cited_by": 111,
+   "authors": [
+    "Charlotte Krämer",
+    "Johannes König",
+    "Gabriele Kaiser",
+    "Rudy Ligtvoet",
+    "Sigrid Blömeke"
+   ],
+   "venue": "Zeitschrift für Erziehungswissenschaft",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3af0dd2acfa167b236880e069892b9c5f168127c",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://hdl.handle.net/10852/59439"
+  },
+  {
+   "openalex": "https://openalex.org/W3037287457",
+   "doi": "https://doi.org/10.1016/j.ijer.2020.101624",
+   "title": "Classroom videos or transcripts? A quasi-experimental study to assess the effects of media-based learning on pre-service teachers’ situation-specific skills of classroom management",
+   "year": 2020,
+   "cited_by": 75,
+   "authors": [
+    "Charlotte Krämer",
+    "Johannes König",
+    "Sarah Strauß",
+    "Kai Kaspar"
+   ],
+   "venue": "International Journal of Educational Research",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/44a50de362109c967d019bfce1d7727583a93a12",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1987571116",
+   "doi": "https://doi.org/10.1080/2331186x.2014.991178",
+   "title": "Measuring classroom management expertise (CME) of teachers: A video-based assessment approach and statistical results",
+   "year": 2015,
+   "cited_by": 73,
+   "authors": [
+    "Johannes König"
+   ],
+   "venue": "Cogent Education",
+   "type": "article",
+   "abstract": "The study aims at developing and exploring a novel video-based assessment that captures classroom management expertise (CME) of teachers and for which statistical results are provided. CME measurement is conceptualized by using four video clips that refer to typical classroom management situations in which teachers are heavily challenged (involving the challenges to manage transitions, instructional time, student behavior, and instructional feedback) and by applying three cognitive demands posed on respondents when responding to test items related to the video clips (accuracy of perception, holistic perception, and justification of action). Research questions are raised regarding reliability, testlet effects (related to the four video clips applied for measurement), intercorrelations of cognitive demands, and criterion-related validity of the instrument. Evidence is provided that (1) using a video-based assessment CME can be measured in a reliable way, (2) the CME total score represents a general ability that is only slightly influenced by testlet effects related to the four video clips, (3) the three cognitive demands conceptualized for the measurement of CME are highly intercorrelated, and (4) the CME measure is positively correlated with declarative-conceptual general pedagogical knowledge (medium effect size), whereas it shows only small size correlations with non-cognitive teacher variables.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1c60ac23cdfdf2c7f3243d38b909cbee2695d109",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/2331186X.2014.991178"
+  },
+  {
+   "openalex": "https://openalex.org/W4389264473",
+   "doi": "https://doi.org/10.1016/j.tate.2023.104426",
+   "title": "Measuring pre-service teachers’ decision-making in classroom management: A video-based assessment approach",
+   "year": 2023,
+   "cited_by": 40,
+   "authors": [
+    "Jonas Weyers",
+    "Charlotte Krämer",
+    "Kai Kaspar",
+    "Johannes König"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "This study presents a video-based test instrument entitled CME-Decide that focuses on pre-service teachers' decision-making skills as part of their Classroom Management Expertise. A sample of 284 pre-service teachers viewed 12 short video clips of instructional practice and indicated after each how they would behave in this situation. Correlation and regression analyses revealed that the CME-Decide test was associated with perception/interpretation skills in classroom management, general pedagogical knowledge, teaching enthusiasm, and school-based learning opportunities but not with university-based learning opportunities in general pedagogy. These findings suggest that the CME-Decide test is appropriate for assessing pre-service teachers’ competence development.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/64e0810072d017c16a6d125b361e5d3c9898ea8b",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.1016/j.tate.2023.104426"
+  },
+  {
+   "openalex": "https://openalex.org/W2801207719",
+   "doi": "https://doi.org/10.25656/01:14729",
+   "title": "Classroom Management Expertise (CME) von Lehrkräften messen: Überlegungen zur Testung mithilfe von Videovignetten und erste empirische Befunde",
+   "year": 2012,
+   "cited_by": 29,
+   "authors": [
+    "Johannes König",
+    "Morena Lebens"
+   ],
+   "venue": "Pedocs (German Institute for International Educational Research)",
+   "type": "article",
+   "abstract": "Klassenführung (Classroom Management) gilt übereinstimmend als zentrale Basisdimension der Unterrichtsqualität und stellt an Lehrkräfte hohe berufliche Anforderungen. Lehrkräfte benötigen für die Bewältigung solcher Anforderungen Expertise (pädagogisches Wissen und Können). Im vorliegenden Beitrag werden Überlegungen zur Messung der Classroom Management Expertise (CME) von Lehrkräften mit Videovignetten dargestellt. Dazu wird die wissensgesteuerte Verarbeitung von Unterricht anhand von drei Dimensionen kognitiver Anforderungen konkretisiert: Genauigkeit der Wahrnehmung, Holistische Wahrnehmung und Rechtfertigung einer Handlung. Am Beispiel einer Videovignette und prototypischer Testaufgaben, die diese drei kognitiven Anforderungsdimensionen exemplarisch abbilden, sowie unter Verwendung einer Stichprobe (n = 108) von Lehramtsstudierenden, Referendaren und berufstätigen Lehrpersonen, die Experten-Novizen-Vergleiche ermöglicht, erfolgt eine empirische Untersuchung von CME. Die Ergebnisse verdeutlichen erwartungskonform, dass berufstätige Lehrkräfte besser als Referendare und diese wiederum besser als Lehramtsstudierende in der Lage sind, die in der Videovignette gezeigte Unterrichtssituation genauer und holistischer wahrzunehmen. Tendenziell sind die Referendare eher in der Lage, eine beobachtete Handlung zu rechtfertigen. Die Ergebnisse werden unter Bezugnahme auf Erkenntnisse der Expertiseforschung diskutiert. (DIPF/Orig.)",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2910447474",
+   "doi": "https://doi.org/10.1007/s42010-019-00037-8",
+   "title": "Entwicklung von Wissen und selbsteingeschätztem Wissen zur Klassenführung während des Praxissemesters im Lehramtsstudium",
+   "year": 2019,
+   "cited_by": 19,
+   "authors": [
+    "Sabine Schlag",
+    "Sabine Glock"
+   ],
+   "venue": "Unterrichtswissenschaft",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/674d760c592122366f257788483bf874706db081",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4407862794",
+   "doi": "https://doi.org/10.56294/sctconf20251510",
+   "title": "Teaching Beyond Degrees of Non-Teacher Education DOST Scholars: A Phenomenology",
+   "year": 2025,
+   "cited_by": 6,
+   "authors": [
+    "Ricky P. Alalid",
+    "Almar M. Baledio",
+    "Arian Balunan",
+    "Francell Shane L. Marilla",
+    "Kim Patrick B. Pretencio",
+    "Kurt Daniel L. Valera",
+    "Rey Vincent V. Verginesa",
+    "Gino Gasang Sumalinog"
+   ],
+   "venue": "Salud, Ciencia y Tecnología - Serie de Conferencias",
+   "type": "article",
+   "abstract": "Introduction :This study explores the experiences of the Department of Science and Technology (DOST) scholars by examining the challenges of the profession, the multiple roles they fulfill, the skills they apply, and the support they receive in their professional development. Methods: Using a descriptive phenomenological approach, the study examines the challenges, role expectations, skill applications, and support systems that shape their professional journeys. Ten non-teacher education graduates serving as Senior High School teachers were purposively selected and interviewed. Data was analyzed using thematic analysis. Results: Through a phenomenological approach, the research identified several themes, including (1) teaching is a challenging profession, (2) teaching is a multiple-role task, (3) teaching requires learned skills, and (4) teaching requires support from others. Findings reveal that these teachers face significant challenges due to a lack of pedagogical training, lesson planning skills, and classroom management expertise. Additionally, they navigate multiple responsibilities, including administrative duties and out-of-field teaching assignments. Despite these difficulties, they utilize their collegiate learning, social and communication skills, and innovative strategies such as game-based learning to enhance student engagement. The study also highlights the crucial role of mentorship, coaching, and colleague collaboration in supporting their teaching effectiveness and professional development. Conclusion: The narratives of the participants highlight the challenges, responsibilities, skill applications, and support systems that shape their professional journey. Findings reveal that teaching, while fulfilling, is a demanding profession requiring specific pedagogical competencies. The lack of formal training in pedagogy, lesson planning, and classroom management posed significant struggles, reinforcing the need for structured professional development programs for non-education graduates.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8f2962f6e72633fef050375f249928332d2224aa",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://conferencias.ageditor.ar/index.php/sctconf/article/download/1510/1908"
+  },
+  {
+   "openalex": "https://openalex.org/W4406824010",
+   "doi": "https://doi.org/10.69569/jip.2024.0685",
+   "title": "Classroom Management Experiences Through the Lens of Non-Education Graduate Mathematics Instructors",
+   "year": 2025,
+   "cited_by": 1,
+   "authors": [
+    "Alfred P. Pantaleon",
+    "Mary Joy Rodriguez",
+    "ZJ Villanueva",
+    "Avelina C. Visaya"
+   ],
+   "venue": "Journal of Interdisciplinary Perspectives",
+   "type": "article",
+   "abstract": "This phenomenological research focuses on the classroom management of non-education graduate mathematics instructors in Ilocos Sur Polytechnic State College (ISPSC). The work applied transcendental phenomenological research design and purposive sampling to choose five participants with teaching experience in classroom management ranging from one to three years. Semi-structured interviews were used to elicit in-depth perspectives, and thematic analysis indicated three main themes. The three areas of significance include (1) the area of classroom management difficulties, (2) the area of classroom management approaches, and (3) the area of professional development. The study reveals the challenges educators face in their classrooms concerning the micro level of interactions, including how to address diverse student behaviors emerging from sociocultural and technological contexts. In addition, the emphasis is placed on the participants’ approaches to addressing these problems and their constant demand for relevant professional learning to enhance classroom management expertise. This study enhanced our appreciation of the difficulties of teacher learning in higher education, especially those with no educational background. It points out that much attention should be given to offering them the requisite equipment and training to preserve the joyful learning atmosphere.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c7d900fcac51b0dfa5c545cd59d4556ff8f4b883",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.jippublication.com/index.php/jip/article/download/712/551"
+  },
+  {
+   "openalex": "https://openalex.org/W4403613132",
+   "doi": "https://doi.org/10.1007/978-3-658-46018-1_14",
+   "title": "Measuring Pre-Service Teachers’ Decision-Making in Classroom Management: A Video-Based Assessment Approach",
+   "year": 2024,
+   "cited_by": 0,
+   "authors": [
+    "Jonas Weyers",
+    "Charlotte Krämer",
+    "Kai Kaspar",
+    "Johannes König"
+   ],
+   "venue": "Perspektiven der Mathematikdidaktik",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3163930181",
+   "doi": "https://doi.org/10.4018/978-1-7998-6922-1.ch005",
+   "title": "Assessment of Case-Based Instruction in a Graduate Educational Psychology Course: Preparing P-12 Teachers for Classroom Management",
+   "year": 2021,
+   "cited_by": 0,
+   "authors": [
+    "Alpana Bhattacharya"
+   ],
+   "venue": "Advances in educational technologies and instructional design book series",
+   "type": "book-chapter",
+   "abstract": "This chapter showcases a teacher educator's assessment of case-based instruction in an advanced level educational psychology course. First, action research, self-study, and reflective practice are explained as constructs of practitioner inquiry. Then, case-based instructional models related to teacher candidates' classroom management proficiencies are reviewed. Next, the teacher educator's examination of own teacher preparation practice is described to highlight development, implementation, and improvement of the target educational psychology course geared towards advancement of teacher candidates' classroom management capacities. Thereafter, solutions and recommendations for promoting teacher candidates' P-12 grades classroom management expertise are discussed. Finally, future research directions are proposed for ascertaining effectiveness of case-based instruction as evidence-based pedagogical approach for strengthening teacher candidates' P-12 grades classroom management aptitudes.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1bfe5e8ed786cf83e21e0bd3c8271e9b72d7e2dc",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3108595831",
+   "doi": "https://doi.org/10.18716/ojs/kon/2020.2.11",
+   "title": "Das Experimentieren in inklusiven Lerngruppen (An-)Leiten lernen",
+   "year": 2020,
+   "cited_by": 0,
+   "authors": [
+    "Felix Pawlak",
+    "Katharina Groß"
+   ],
+   "venue": "k:ON - Kölner Online Journal für Lehrer*innenbildung",
+   "type": "article",
+   "abstract": "Das Experiment ist zentraler Bestandteil des Chemieunterrichts und fordert Lehrer*innen in inklusiven Lerngruppen bei der Schaffung sicherer und förderlicher Voraussetzungen heraus. Der Beitrag stellt ein Projektseminar vor, in dem eine Möglichkeit aufgezeigt wird, wie angehende Chemielehrer*innen mit Hilfe von Classroom-Management-Strategien diesen Herausforderungen begegnen können und das Gemeinsame Experimentieren von Schüler*innen praxisnah (an-)leiten. Experiments are an integral part of teaching chemistry. Nonetheless, they pose a challenge for teachers in inclusive learning environments when it comes to creating and ensuring safe and supportive learning conditions. This article describes a project seminar aiming at fostering classroom management expertise of future chemistry teachers during university education. The pre-service chemistry teachers get the possibility to develop the necessary classroom management expertise. Consequently, they acquire skills to meet these challenges and to put Cooperative Experimenting into practice.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/524839892ef29075098247f32057321ce6eae182",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4297861790",
+   "doi": "https://doi.org/10.3102/1581968",
+   "title": "Presence and Efficacy: Training Preservice Teachers' Classroom Management Skills in Virtual Reality",
+   "year": 2020,
+   "cited_by": 0,
+   "authors": [
+    "Yizhen Huang",
+    "Eric Richter",
+    "Dirk Richter"
+   ],
+   "venue": "American Educational Research Association Annual Meeting (AERA)",
+   "type": "conference-paper",
+   "abstract": "Engaging, realistic and autonomous––virtual reality (VR) environments have been widely used for training various professionals, but rarely for training teachers. The current study evaluated a VR classroom for fostering preservice teacher’s classroom management expertise. Forty-three participating preservice teachers filled out questionnaires about their user experience, sense of presence and efficacy for classroom management after teaching in VR. Results indicated that preservice teachers rated positively about their user experience and sense of presence inside the VR classroom. More importantly, participants’ ratings of presence predicted their efficacy for classroom management at the end of the seminar. These results demonstrated the functionality of VR simulation in training for preservice teacher’s classroom management expertise, both in terms of learning experience and learning gain.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1e087e957d988fb4f92bd6deb58bdf3cbc898ab8",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4240562697",
+   "doi": "https://doi.org/10.4324/9781315797687-1",
+   "title": "Introduction",
+   "year": 2014,
+   "cited_by": 0,
+   "authors": [
+    "Fiona C. Chambers"
+   ],
+   "venue": "Routledge eBooks",
+   "type": "book-chapter",
+   "abstract": "This introduction presents an overview of the key concepts discussed in the subsequent chapters of this book. The book gives readers the opportunity to interrogate mentoring and to learn how to craft a mentoring approach which is meaningful and effective for both mentors and mentees in a physical education or sport coaching context. It also allows the reader to step back and to address mentoring from a socio-cultural viewpoint. Mentoring is a core principle of professional teacher education and coach education. The presence of experienced mentors in formative field experiences is a vital component in ensuring meaningful work-based learning for pre-service teachers and coaches. In addition, mentees learn to sharpen classroom management expertise, personal time management skills, workloads and behaviour. Liam O'Callaghan shares how this has impacted the experiences of Black and Minority Ethnic (BME) trainee Physical Education (PE) teachers.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ]
+  }
+ ]
+}
