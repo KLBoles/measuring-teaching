@@ -44,6 +44,7 @@ TRACK_PAGE = {"math": "math.html", "gen": "general.html"}
 TRACK_LABEL = {"math": "Mathematics", "gen": "General"}
 EVIDENCE = ["clinical", "coaching", "steval", "gpk", "met", "mkt"]
 EV_MATH = {"mkt"}
+NOTEAM_TAG = '<span class="noteam-tag" title="None of the TEAM General Educator Rubric indicators addresses this domain">Not in TEAM</span>'
 MATH_TAG = '<span class="evtag">Mathematics</span>'
 
 DOM_BY_ID = {}
@@ -287,7 +288,7 @@ def verify_box(items):
 def build_home(ms, writeups, evid):
     def track_panel(t):
         cards = "".join(
-            f'<a class="dcard dcard-{t["id"]}" href="domains/{d["id"]}.html"><h3>{e(d["name"])}</h3><p>{e(d["def"])}</p>'
+            f'<a class="dcard dcard-{t["id"]}{" dcard-noteam" if not d["frameworks"].get("TEAM") else ""}" href="domains/{d["id"]}.html">{NOTEAM_TAG if not d["frameworks"].get("TEAM") else ""}<h3>{e(d["name"])}</h3><p>{e(d["def"])}</p>'
             f'<p class="stats"><span>{len(d["tools"])} tools</span>{"<span>write-up pending</span>" if d["id"] not in writeups else ""}</p></a>'
             for d in t["domains"])
         sub = ('<p class="track-sub">Subject-specific domains for preparing mathematics teachers. Several sharpen a general domain above for mathematics.</p>'
@@ -321,7 +322,7 @@ def build_track(t, by_id, writeups):
         cells = "".join(f'<td class="{"on" if i in d["tools"] else ""}">{"●" if i in d["tools"] else ""}</td>' for d in t["domains"])
         rows.append(f'<tr class="{"r-math" if is_math(m) else "r-gen"}"><th class="mname">{mchip(m)}</th>{cells}</tr>')
     cards = "".join(
-        f'<a class="dcard dcard-{t["id"]}" href="domains/{d["id"]}.html"><h3>{e(d["name"])}</h3><p>{e(d["def"])}</p>'
+        f'<a class="dcard dcard-{t["id"]}{" dcard-noteam" if not d["frameworks"].get("TEAM") else ""}" href="domains/{d["id"]}.html">{NOTEAM_TAG if not d["frameworks"].get("TEAM") else ""}<h3>{e(d["name"])}</h3><p>{e(d["def"])}</p>'
         f'<p class="fw">{e(" · ".join(k for k in d["frameworks"] if k not in ("TEAM", "FFT")))}</p></a>' for d in t["domains"])
     other = [x for x in DOMS["tracks"] if x["id"] != t["id"]][0]
     body = f"""<h1><span class="sw sw-{t['id']}"></span>{e(t['name'])}</h1>
@@ -379,7 +380,7 @@ def build_domain(d, w, by_id):
         tools = " ".join(mchip(by_id[i], 1) for i in d["tools"] if i in by_id)
         main = f"""<p class="muted">The research write-up for this domain is being prepared.</p><p>Tools mapped to this domain: {tools}</p></div>{aside}</div>"""
     body = f"""<p class="crumbs"><a href="../{TRACK_PAGE[t]}">{e(DOMS_TRACK_NAME[t])}</a></p>
-<header class="m-head"><div class="badges"><span class="badge {'subj-math' if t == 'math' else 'subj-gen'}">{'Mathematics domain' if t == 'math' else 'General domain'}</span></div><h1>{e(d['name'])}</h1></header>
+<header class="m-head"><div class="badges"><span class="badge {'subj-math' if t == 'math' else 'subj-gen'}">{'Mathematics domain' if t == 'math' else 'General domain'}</span>{NOTEAM_TAG if not d["frameworks"].get("TEAM") else ""}</div><h1>{e(d['name'])}</h1></header>
 <p class="lede">{e(d['def'])}</p>{cp}
 <div class="two"><div>{main}
 <p class="note">Search used: <code>{e(raw['query'])}</code> · harvested {e(raw['harvested'])}</p>"""

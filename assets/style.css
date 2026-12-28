@@ -224,3 +224,6 @@ table.fwalk thead tr.supra th.al{color:#5b4a8a}
 .legend .lg-math{background:#fff1e8;border:2px solid var(--math)}
 .legend .lg-gen{background:#eef1f5;border:2px solid var(--gen)}
 .legend .lg-align{background:#f1eef8;border:2px solid #b8acd9}
+.dcard.dcard-noteam{background:#eceeef;border-top-color:#9aa3ad}
+.noteam-tag{display:inline-block;font-size:.68rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#4b5563;background:#dfe2e6;border-radius:3px;padding:.1em .45em;margin-bottom:.35rem}
+.badges .noteam-tag{margin:0 0 0 .4rem;vertical-align:middle}
