@@ -3,27 +3,31 @@
   "name": "Framework for Teaching (Danielson)",
   "short": "FFT",
   "kind": "measure",
-  "category": "Observation protocol (content-general)",
+  "category": "Observation protocol",
   "subject": "Content-general",
   "grades": "K–12",
   "developer": "Charlotte Danielson (The Danielson Group)",
-  "summary": "The Framework for Teaching is a rubric-based description of teaching practice organized into four domains and 22 components. It is one of the most widely used frameworks for teacher evaluation and for structuring professional conversations about teaching in US schools. Many teacher preparation programs base student-teaching evaluation forms on it.",
+  "summary": "The Framework for Teaching (FFT) describes teaching practice in four domains, 22 components and 76 elements. It is used across subjects and grade levels to structure teacher evaluation, coaching and professional conversations, and many teacher preparation programs build their student-teaching evaluation forms on it. The current 2022 edition renamed the domains and many components and organizes the framework around three core beliefs: equity, engaged learning and principled teaching. Most published research, including the MET study, used the 1996, 2007, 2011 or 2013 versions, whose domains were Planning and Preparation, Classroom Environment, Instruction and Professional Responsibilities.",
   "dimensions": [
     "Planning and Preparation",
-    "Classroom Environment",
-    "Instruction",
-    "Professional Responsibilities"
+    "Learning Environments",
+    "Learning Experiences",
+    "Principled Teaching"
   ],
-  "format": "Observers rate 22 components, which are grouped into four domains, at four performance levels: unsatisfactory, basic, proficient and distinguished. The components are further broken into 76 smaller elements. The Classroom Environment and Instruction domains are rated from observed lessons, live or on video. Planning and Professional Responsibilities draw on artifacts and conferences. There are no fixed computational rules linking component scores to domain scores.",
+  "format": "The framework has 4 domains, 22 components and 76 elements. Observers judge each component against a leveled rubric. Earlier editions used four levels: unsatisfactory, basic, proficient and distinguished. Learning Environments (Domain 2) and Learning Experiences (Domain 3) are judged from observed lessons, live or on video. Planning and Preparation (Domain 1) and Principled Teaching (Domain 4) draw mainly on artifacts such as lesson plans and on conferences. There are no fixed computational rules that turn component ratings into domain or overall ratings. The full 2022 text is in the ASCD book Enhancing Professional Practice (3rd edition), and the component rubrics are sold separately.",
   "practice_domains": [
     "Planning",
     "Classroom environment & management",
     "Relational & emotional support",
+    "Equity & participation",
     "Orchestrating discussion & discourse",
     "Explanation & representation of content",
     "Formative assessment & feedback"
   ],
-  "tq_layer": ["Enacted instructional practice", "Classroom interactions & climate"],
+  "tq_layer": [
+    "Enacted instructional practice",
+    "Classroom interactions & climate"
+  ],
   "pbte_uses": [
     "Representation (making practice visible)",
     "Decomposition (naming components of practice)",
@@ -32,38 +36,207 @@
     "Program improvement & research"
   ],
   "preservice_status": "Used or adapted with PSTs",
-  "preservice_notes": "Programs have built student-teaching evaluation instruments on the FFT's domains and components. Examples include a university supervisor form with cooperating-teacher and self-report versions (W146882415) and a modified FFT for full-time student teaching (W348765731). Studies have rated pre-service teachers' practicum videos with the FFT (W3097975254), used teaching videos to help candidates notice FFT practices (W2791702424), and compared co-teaching and traditional student-teaching models on FFT components (W4385178343). A program-level analysis found secondary majors, including secondary math, scored slightly lower on FFT during student teaching than other majors (W7112499919).",
-  "evidence_notes": "FFT-based evaluation scores have shown modest positive associations with student achievement in district studies (W2028694161), and Chicago's FFT pilot reported valid and reliable principal ratings (W24316693). An alternative composite scoring approach gave more stable and more predictive scores than traditional holistic scoring (W2778776793). Research on raters shows that administrators use many reasoning strategies not sanctioned by training (W2889788217). The MET project compared FFT with four other instruments (W1862185716). FFT also converged moderately with CLASS and Tripod in middle-school data (W2945719774).",
+  "preservice_notes": "Programs have long built student-teaching evaluation forms on the FFT, often with parallel supervisor, cooperating-teacher and self-rating versions (W146882415, W348765731). Studies have rated practicum videos with the FFT (W3097975254), used it to focus candidates' video reflections and their noticing (W2893890433, W2791702424), and compared co-teaching with traditional student teaching on its components (W4385178343). In one program, secondary majors, including secondary math, scored slightly lower than other majors during student teaching (W7112499919).",
+  "evidence_notes": "FFT scores are modestly related to student achievement, both in district systems (W2028694161) and in MET's random-assignment data (W2143685597), but the year-to-year correlation of a teacher's FFT scores is modest. Generalizability studies show that dependable scores need more lessons and raters than evaluation systems usually use, especially for the Instruction domain in mathematics lessons (W3010977500, W2769262159). Administrators use many reasoning strategies their training does not sanction (W2889788217, W2803050046). Chicago's principal-led pilot reported valid and reliable ratings (W24316693). Averaging components into domain scores gave more stable and more predictive results than holistic domain ratings (W2778776793).",
   "access": "Varies/unclear",
   "access_note": "The framework is widely published (books and Danielson Group materials); formal training and certification for evaluators are offered commercially.",
   "considerations": [
-    "FFT is generic. It names practices like questioning and discussion but does not judge mathematical quality, so pair it with a math-specific tool when mathematics teaching is the focus.",
-    "Danielson herself noted that the 22 components and 76 elements can be too much for focused conversations, and proposed a streamlined set of clusters (W2265973716). With pre-service teachers, choosing a few components per cycle may work better.",
-    "Because many districts use FFT, aligning candidate feedback with it can ease the transition into district evaluation, but it can also pull supervision toward compliance rather than learning.",
-    "Score candidates on several lessons and check that supervisors and mentors interpret the levels the same way, since rater reasoning varies (W2889788217)."
+    "Decide which FFT components carry the mathematics. Components such as 1a, 3b and 3d name the right areas, but the generic rubric does not judge mathematical accuracy, the cognitive demand of tasks or the quality of mathematical discussion. Pair it with a math-specific tool, such as MQI or IQA, for those components.",
+    "Plan for more than one or two observations. In generalizability studies, reliable FFT Instruction scores for mathematics lessons needed several raters each scoring many lessons (W3010977500). A single supervisor visit is a weak basis for a high-stakes decision about a candidate.",
+    "Calibrate supervisors and cooperating teachers together, and look at agreement pair by pair. Cooperating teachers often rate higher than university supervisors, and pooled agreement statistics can hide weak pairs (W95537652, W2120556400). Self-ratings are a poor check on quality (W2065255936).",
+    "Use a few components per cycle as the focus for feedback. Danielson herself proposed a streamlined set of clusters because the full framework is too much for focused conversations (W2265973716).",
+    "Check which edition your instruments and the research use. Most validity evidence comes from the 2007–2013 versions. Studies of the 2022 edition were not found in the harvest."
+  ],
+  "extended": [
+    {
+      "heading": "Using the FFT with pre-service teachers",
+      "paragraphs": [
+        "The most common use is as the backbone of the student-teaching evaluation form. One early program built a university supervisor form on all 22 components, plus parallel cooperating-teacher and self-report versions, and found high internal consistency and agreement among the three sources in a small sample of 33 student teachers (W146882415). Another program that adopted a modified FFT for full-time student teaching found that the change depended on full-time faculty supervision, continuous mentoring, joint professional development for cooperating teachers and faculty, and early exposure of candidates to the performance expectations (W348765731). A third program used Danielson-based rubrics with 282 candidates and found that ratings rose as candidates moved through the program (W2137079323). A residency program's use of Danielson's 2007 framework has also been analyzed (W2463034073), but its abstract was not available.",
+        "Several studies use the FFT with video. In one, practicum lessons from 84 EFL pre-service teachers were each videotaped ten times and rated on 16 components from three domains of the 2013 edition; most ratings fell at the basic level and very few at the distinguished level (W3097975254). In elementary science methods, FFT-focused video reflections, combined with repeated teaching to small groups, gave candidates tools for growth and for documenting it (W2893890433). A secondary certification program used teaching videos to help candidates notice FFT practices before and during practicum (W2791702424). A newer conferencing guide for school-based teacher educators draws on the FFT alongside other frameworks to structure weekly reflective conversations (W7118170689).",
+        "The FFT has also been used to compare models of field experience and to study who does well. Educators rated co-teaching student teaching above the traditional model on every Danielson component, and most preferred it (W4385178343). In one university's data, student-teaching FFT scores were unrelated to demographic characteristics and only weakly related to high-school GPA and test scores (W7112499919). Secondary majors, including secondary math, scored 3–7% of a standard deviation lower than elementary, special education and early childhood majors. That gap is small, but it is a reminder that a single generic rubric applied across majors may not mean the same thing in every placement."
+      ],
+      "cites": [
+        "https://openalex.org/W146882415",
+        "https://openalex.org/W348765731",
+        "https://openalex.org/W2137079323",
+        "https://openalex.org/W2463034073",
+        "https://openalex.org/W3097975254",
+        "https://openalex.org/W2893890433",
+        "https://openalex.org/W2791702424",
+        "https://openalex.org/W7118170689",
+        "https://openalex.org/W4385178343",
+        "https://openalex.org/W7112499919"
+      ]
+    },
+    {
+      "heading": "Rater agreement and rating patterns",
+      "paragraphs": [
+        "Research on practicing teachers shows that FFT scores vary a lot with the lesson and the rater. In a kindergarten generalizability study, three raters scored 200 reading and mathematics lessons (W3010977500). Teacher differences accounted for most of the variance in Classroom Environment scores but less of it in Instruction scores, especially in mathematics (37%). The authors estimated that reliable Instruction scores for mathematics need more than four raters each scoring eight lessons. A companion study comparing FFT with CLASS reached a similar conclusion: individual-level decisions need more raters and lessons than the one or two raters and fewer than three lessons common in practice (W2769262159). Ignoring features of the observation occasion can overstate reliability, and classroom composition explained a large share of the variance in teacher scores (W2772923274).",
+        "Rater judgment is not just noise to be trained away. Administrators rating a brief clip with an FFT-aligned protocol used a wide range of reasoning strategies, many of them not sanctioned by their training, and strategy use was not clearly related to accuracy (W2889788217). In applied settings, raters' strategies shifted with the rating context and drifted further from training over time (W2803050046). Rater severity can also drift over a scoring period, as preliminary CLASS analyses from a large video study that also used FFT suggest (W2475108823). On the positive side, Chicago's principal-led FFT pilot reported valid and reliable ratings and more reflective conferences (W24316693). Averaging components into domain scores was more stable over time than holistic domain ratings (W2778776793).",
+        "In student teaching, the main issue is agreement between cooperating teachers and university supervisors. One of the harvested studies of FFT-based forms reported high agreement among candidates, cooperating teachers and supervisors, but in a small sample (W146882415). Studies of other student-teaching forms found that cooperating teachers rated higher than college supervisors (W95537652). They also found leniency and halo effects in cooperating-teacher reports (W1982999696), and supervisors who were reliable overall but differed in severity (W4296865344). Pooled agreement statistics can hide weak supervisor–cooperating-teacher pairs, so pair-level analysis is recommended (W2120556400). In another study, cooperating teachers' judgments of readiness predicted first-year observation ratings, while candidates' own sense of preparedness did not (W3094442044). Among first-year special educators, supervisor ratings on a Danielson-based scale separated traditionally and provisionally licensed teachers, but self-ratings did not (W2065255936). No harvested study directly measured leniency or inflation in FFT-based student-teaching ratings."
+      ],
+      "cites": [
+        "https://openalex.org/W3010977500",
+        "https://openalex.org/W2769262159",
+        "https://openalex.org/W2772923274",
+        "https://openalex.org/W2889788217",
+        "https://openalex.org/W2803050046",
+        "https://openalex.org/W2475108823",
+        "https://openalex.org/W24316693",
+        "https://openalex.org/W2778776793",
+        "https://openalex.org/W146882415",
+        "https://openalex.org/W95537652",
+        "https://openalex.org/W1982999696",
+        "https://openalex.org/W4296865344",
+        "https://openalex.org/W2120556400",
+        "https://openalex.org/W3094442044",
+        "https://openalex.org/W2065255936"
+      ]
+    },
+    {
+      "heading": "What the MET study found about the FFT",
+      "paragraphs": [
+        "The Measures of Effective Teaching project scored video-recorded lessons from nearly 3,000 volunteer teachers in six districts with five instruments: FFT, CLASS, PLATO, MQI and UTOP (W1862185716, W4255103603). Teachers taught mathematics or English language arts in grades 4–8, Algebra I, grade 9 English or high-school biology. Each instrument was meant to focus observers on specific aspects of practice and to set common standards of evidence for each level. Item-level FFT scores are part of the public MET data (W4242305372).",
+        "Using MET's random assignment of teachers to classes, FFT scores were correlated with student achievement (W2143685597). However, the modest year-to-year correlation of a teacher's FFT scores and incomplete compliance with randomization limited causal conclusions. A cross-instrument analysis of MET data found that most dimensions of practice were shared across the five instruments (W2567017912). It also found that every dimension with quantitative data was modestly related to value-added, and that classroom management was the most consistent predictor across instruments, subjects and grades. Estimating growth in a teacher's practice from FFT scores is even harder: at least eight observations over two years gave a growth reliability of only about .39 (W2913142427).",
+        "Secondary analyses of MET data raise fairness questions for any observation rubric. Observation ratings were lower for male teachers and for classrooms with more Black, Hispanic, male or low-performing students, and random assignment suggests these gaps were not real differences in teacher quality (W2556979109). Incoming student achievement also shaped measured performance (W2276065988). Danielson and Ferguson showed that FFT components and Tripod student-survey scales fit together conceptually and empirically, and argued that using both can enrich feedback (W2108639563). For a teacher educator, the practical lessons are to observe often, to interpret ratings in light of the placement classroom, and to add student or other evidence."
+      ],
+      "cites": [
+        "https://openalex.org/W1862185716",
+        "https://openalex.org/W4255103603",
+        "https://openalex.org/W4242305372",
+        "https://openalex.org/W2143685597",
+        "https://openalex.org/W2567017912",
+        "https://openalex.org/W2913142427",
+        "https://openalex.org/W2556979109",
+        "https://openalex.org/W2276065988",
+        "https://openalex.org/W2108639563"
+      ]
+    },
+    {
+      "heading": "Mathematics and the FFT",
+      "paragraphs": [
+        "The FFT is written for every subject. It names areas central to mathematics teaching, such as content knowledge in planning, questioning and discussion, and assessment for learning. However, its rubrics do not judge whether the mathematics is accurate, whether tasks are cognitively demanding, or whether students' reasoning is taken up. Generic and math-specific instruments overlap only partly. In more than 2,000 upper-elementary math lessons scored with both CLASS and MQI, the best-fitting models kept general and math-specific factors separate (W2600654447, W2270005778). The same pattern is likely for FFT, but no harvested study factor-analyzed FFT and MQI together. Cross-subject MET data also show that elementary teachers' quality is only moderately consistent across subjects, so an FFT rating from a literacy lesson says little about mathematics teaching (W2888698557).",
+        "FFT scores also seem to be less dependable in mathematics lessons. In kindergarten, Instruction-domain reliability was lower for mathematics than for reading, and more raters and lessons were needed (W3010977500). A year-long kindergarten study found that FFT scores predicted standardized mathematics achievement only negligibly and did not predict standards-based mathematics achievement (W4296494761). A district study found FFT-based ratings significantly related to achievement in only 4 of 9 grade-test combinations (W2028694161), and composite FFT scores predicted mathematics growth better than holistic scores (W2778776793).",
+        "The usual solution in research is to use the FFT alongside a math-specific instrument. MET scored mathematics lessons with FFT, CLASS, MQI and UTOP (W1862185716), and another large video study scored middle-school mathematics lessons with both FFT and MQI (W2475108823). In the MET data, UTOP and value-added captured complementary information about mathematics teaching (W2179350419). Mathematics teacher educators have compared math-specific protocols such as RTOP, IQA and MQI for program use (W2755553157). Where national competence frameworks are generic, one response has been to build and validate a competence framework specific to secondary mathematics student teachers (W2591276205)."
+      ],
+      "cites": [
+        "https://openalex.org/W2600654447",
+        "https://openalex.org/W2270005778",
+        "https://openalex.org/W2888698557",
+        "https://openalex.org/W3010977500",
+        "https://openalex.org/W4296494761",
+        "https://openalex.org/W2028694161",
+        "https://openalex.org/W2778776793",
+        "https://openalex.org/W1862185716",
+        "https://openalex.org/W2475108823",
+        "https://openalex.org/W2179350419",
+        "https://openalex.org/W2755553157",
+        "https://openalex.org/W2591276205"
+      ]
+    },
+    {
+      "heading": "The 2022 edition",
+      "paragraphs": [
+        "The 2022 edition keeps the overall shape of the framework: 4 domains, 22 components and 76 elements. It renames the domains Planning and Preparation, Learning Environments, Learning Experiences and Principled Teaching, and many component names change. It frames the work around three core beliefs, equity, engaged learning and principled teaching. Examples of new component names include 2a Cultivating Respectful and Affirming Environments and 4f Acting in Service of Students. Because the component letters carry over, earlier studies can usually be mapped component by component, but the rubric language is different.",
+        "The research base on the 2022 edition is thin. No study in the harvest clearly used it. The harvested studies that name an edition used the 2007 or 2013 versions (W3097975254, W4296494761, W2463034073), and MET used an earlier version (W1862185716). The 2022 edition's emphasis on equity responds to concerns raised about earlier versions. A content analysis argued that the earlier Instruction domain did not fully reflect effective instruction for students with learning disabilities (W3043208851, W2161253653). An EL-modified FFT was built and validated because the standard form did not capture the specialized work of teaching English learners (W2981672280). One correlational study found no relationship between teachers' culturally responsive teaching practices and their Danielson evaluation scores (W4307935072).",
+        "For a program adopting the 2022 edition, the reliability and validity evidence on this page is borrowed from older versions. It is reasonable to expect similar rater and lesson effects, but the new components have not been tested separately. Programs should collect their own evidence, such as agreement between supervisors and cooperating teachers by component and how candidate ratings are distributed across levels. Earlier, Danielson had already proposed a streamlined set of clusters for focused conversations (W2265973716). The clusters show that the framework's authors expect it to be reorganized for different purposes."
+      ],
+      "cites": [
+        "https://openalex.org/W3097975254",
+        "https://openalex.org/W4296494761",
+        "https://openalex.org/W2463034073",
+        "https://openalex.org/W1862185716",
+        "https://openalex.org/W3043208851",
+        "https://openalex.org/W2161253653",
+        "https://openalex.org/W2981672280",
+        "https://openalex.org/W4307935072",
+        "https://openalex.org/W2265973716"
+      ]
+    }
   ],
   "key_papers": [
-    {"openalex": "https://openalex.org/W2265973716", "why": "Danielson on the framework's structure and a streamlined reorganization"},
-    {"openalex": "https://openalex.org/W1797652430", "why": "Danielson on evaluation designed to support teacher learning"},
-    {"openalex": "https://openalex.org/W2028694161", "why": "FFT-based evaluation scores and student achievement (Washoe County)"},
-    {"openalex": "https://openalex.org/W24316693", "why": "Chicago Excellence in Teaching pilot: reliability, validity and implementation"},
-    {"openalex": "https://openalex.org/W2778776793", "why": "Reliability and validity of alternative composite scoring"},
-    {"openalex": "https://openalex.org/W2889788217", "why": "How administrators reason when rating with an FFT-aligned protocol"},
-    {"openalex": "https://openalex.org/W1862185716", "why": "MET project comparison of FFT with other observation instruments"},
-    {"openalex": "https://openalex.org/W2945719774", "why": "Convergence of FFT, CLASS and Tripod with each other and with value-added"}
+    {
+      "openalex": "https://openalex.org/W2265973716",
+      "why": "Danielson on the framework's structure and a streamlined set of clusters"
+    },
+    {
+      "openalex": "https://openalex.org/W1862185716",
+      "why": "MET report comparing FFT with four other observation instruments"
+    },
+    {
+      "openalex": "https://openalex.org/W2143685597",
+      "why": "FFT scores and student achievement under MET random assignment; modest year-to-year stability"
+    },
+    {
+      "openalex": "https://openalex.org/W2567017912",
+      "why": "Content, predictive power and potential bias of FFT and four other instruments (MET data)"
+    },
+    {
+      "openalex": "https://openalex.org/W3010977500",
+      "why": "Generalizability study of FFT scores for reading and mathematics lessons"
+    },
+    {
+      "openalex": "https://openalex.org/W2889788217",
+      "why": "How administrators reason when rating with an FFT-aligned protocol"
+    },
+    {
+      "openalex": "https://openalex.org/W24316693",
+      "why": "Chicago Excellence in Teaching pilot: reliability, validity and implementation"
+    },
+    {
+      "openalex": "https://openalex.org/W2778776793",
+      "why": "Composite versus holistic scoring of FFT domains"
+    }
   ],
   "pst_papers": [
-    {"openalex": "https://openalex.org/W146882415", "why": "Development and validation of an FFT-based student teaching assessment"},
-    {"openalex": "https://openalex.org/W348765731", "why": "Program implementation of a modified FFT during student teaching"},
-    {"openalex": "https://openalex.org/W3097975254", "why": "Practicum videos of 84 EFL pre-service teachers rated with FFT"},
-    {"openalex": "https://openalex.org/W2791702424", "why": "Teaching videos used to help candidates notice FFT practices"},
-    {"openalex": "https://openalex.org/W4385178343", "why": "Co-teaching vs. traditional student teaching compared on FFT components"},
-    {"openalex": "https://openalex.org/W7112499919", "why": "Candidate characteristics vs. FFT scores during student teaching"}
+    {
+      "openalex": "https://openalex.org/W146882415",
+      "why": "FFT-based supervisor, cooperating-teacher and self-report forms for student teaching"
+    },
+    {
+      "openalex": "https://openalex.org/W348765731",
+      "why": "Program implementation of a modified FFT during full-time student teaching"
+    },
+    {
+      "openalex": "https://openalex.org/W3097975254",
+      "why": "Ten practicum videos each from 84 EFL pre-service teachers rated with the 2013 FFT"
+    },
+    {
+      "openalex": "https://openalex.org/W2893890433",
+      "why": "FFT-focused video reflections for elementary science teacher candidates"
+    },
+    {
+      "openalex": "https://openalex.org/W2791702424",
+      "why": "Teaching videos used to help secondary candidates notice FFT practices"
+    },
+    {
+      "openalex": "https://openalex.org/W4385178343",
+      "why": "Co-teaching versus traditional student teaching compared on FFT components"
+    },
+    {
+      "openalex": "https://openalex.org/W7112499919",
+      "why": "Candidate characteristics and major versus FFT scores during student teaching"
+    },
+    {
+      "openalex": "https://openalex.org/W2137079323",
+      "why": "FFT-based rubrics used to track 282 urban candidates' growth across a program"
+    }
   ],
-  "related": ["class", "met", "tripod", "cpast"],
+  "related": [
+    "class",
+    "met",
+    "tripod",
+    "cpast"
+  ],
   "verify": [
-    "The 2022 revision of the Framework for Teaching may rename or reorganize components; confirm which edition the site should describe.",
-    "Whether MET scored only the Classroom Environment and Instruction domains from video.",
-    "Current access and training terms from the Danielson Group."
+    "The 2022 rubric level labels: earlier editions used unsatisfactory, basic, proficient and distinguished, so confirm whether 2022 keeps them.",
+    "That the 2022 component letters (1a–4f) map one-to-one onto the 2013 components (e.g., 2013 3d 'Using Assessment in Instruction' becoming 'Using Assessment for Learning').",
+    "That MET scored only Domains 2 and 3 (Classroom Environment and Instruction, 8 components in total) from video. This is general knowledge and is not stated in the harvested abstracts.",
+    "Which MET-era FFT version was used (likely a 2011 adaptation of the 2007 edition). The abstracts do not say.",
+    "Whether the MET findings on classroom composition and teacher gender (W2556979109, W2276065988) apply specifically to FFT scores. The abstracts refer only to observation ratings in general.",
+    "That FFT was among the instruments rated lowest on questioning, discussion and intellectual challenge in MET. This is commonly reported but not stated in the harvested abstracts, so it was left out of the text.",
+    "No harvested study directly documents leniency or inflation in FFT-based student-teaching ratings. The leniency evidence cited comes from other student-teaching forms.",
+    "No harvested study combines FFT and MQI in a factor analysis. The general versus math-specific evidence uses CLASS with MQI.",
+    "Current access, licensing and training terms from the Danielson Group for the 2022 rubrics."
   ]
 }

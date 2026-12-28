@@ -51,8 +51,7 @@ The scope covers observation protocols, rubrics, assessments, approximations of 
 
 ## Controlled vocabularies
 **CATEGORIES**
-- Observation protocol (math-specific)
-- Observation protocol (content-general)
+- Observation protocol (math-specific vs general is carried by `subject`)
 - Approximation of practice / performance task
 - Knowledge assessment
 - Noticing / video-based assessment

@@ -16,8 +16,7 @@ SITE = json.loads((D / "site.json").read_text())
 SEED = json.loads((D / "seed.json").read_text())
 
 CATEGORIES = [
-    "Observation protocol (math-specific)",
-    "Observation protocol (content-general)",
+    "Observation protocol",
     "Approximation of practice / performance task",
     "Noticing / video-based assessment",
     "Knowledge assessment",
@@ -82,7 +81,7 @@ def load():
 
 def page(title, body, depth=0, active=""):
     up = "../" * depth
-    nav = [("index.html", "Catalog"), ("crosswalk.html", "Crosswalk"), ("lenses.html", "Two lenses"), ("methods.html", "Methods")]
+    nav = [("index.html", "Catalog"), ("crosswalk.html", "Crosswalk"), ("danielson.html", "Building on Danielson"), ("gaps.html", "Gaps"), ("lenses.html", "Two lenses"), ("methods.html", "Methods")]
     links = "".join(f'<a href="{up}{h}"{" class=on" if h == active else ""}>{t}</a>' for h, t in nav)
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -133,7 +132,7 @@ def spark(by_year):
 
 def badges(m):
     pst_cls = {"Designed for PSTs": "pst-yes", "Used or adapted with PSTs": "pst-some", "Little PST evidence found": "pst-no"}
-    b = [f'<span class="badge cat">{e(m["category"])}</span>', f'<span class="badge subj">{e(m["subject"])}</span>']
+    b = [f'<span class="badge cat">{e(m["category"])}</span>', f'<span class="badge subj {"subj-math" if m["subject"] == "Mathematics" else "subj-gen"}">{"Math-specific" if m["subject"] == "Mathematics" else e(m["subject"])}</span>']
     if m.get("kind") != "evidence":
         b.append(f'<span class="badge {pst_cls.get(m["preservice_status"], "")}">{e(m["preservice_status"])}</span>')
     return '<div class="badges">' + "".join(b) + "</div>"
@@ -168,6 +167,28 @@ def build_index(ms):
     (OUT / "index.html").write_text(page(SITE["title"], body, active="index.html"))
 
 
+FFT_BY_MEASURE = {}
+
+
+def fft_html(m):
+    comps = FFT_BY_MEASURE.get(m["id"], [])
+    if not comps or m["id"] == "fft":
+        return ""
+    links = "".join(f'<a class="tag tag-fft" href="../danielson.html#c{c}" title="{e(n)}">{c}</a>' for c, n in comps)
+    return f'<h3>Danielson 2022 components it informs</h3><div class="tags">{links}</div>'
+
+
+def inline_cites(text, papers):
+    def rep(mt):
+        p = papers.get("https://openalex.org/" + mt.group(1))
+        if not p:
+            raise AssertionError(f"inline cite {mt.group(1)} not in any raw file")
+        a = p.get("authors") or ["Anon."]
+        who = a[0].split()[-1] + (" et al." if len(a) > 2 else f" & {a[1].split()[-1]}" if len(a) == 2 else "")
+        return f'<a class="icite" href="{e(p.get("doi") or p["openalex"])}" target="_blank" rel="noopener" title="{e(p["title"])}">{e(who)}, {e(p.get("year") or "n.d.")}</a>'
+    return re.sub(r"(?<=[(;,\s])(W\d{5,})(?=[);,\s])", rep, e(text))
+
+
 def build_measure(m, by_id, prev, nxt):
     c = m["_raw"]["counts"]
     facts = [("Type", m["category"]), ("Subject", m["subject"]), ("Grades", m.get("grades")), ("Developer", m.get("developer")),
@@ -185,8 +206,8 @@ def build_measure(m, by_id, prev, nxt):
     key = "".join(cite(m["_papers"][r["openalex"]], r.get("why", "")) for r in m.get("key_papers", []))
     pst = "".join(cite(m["_papers"][r["openalex"]], r.get("why", "")) for r in m.get("pst_papers", []))
     pst_status = "" if m.get("kind") == "evidence" else f'<p><b>{e(m["preservice_status"])}.</b></p>'
-    pst_section = (f'<h2>Use with pre-service teachers</h2>{pst_status}<p>{e(m.get("preservice_notes", ""))}</p>'
-                   if m.get("preservice_notes") else "")
+    pst_section = (f'<h2>Use with pre-service teachers</h2>{pst_status}<p>{inline_cites(m.get("preservice_notes", ""), m["_papers"])}</p>'
+                   if m.get("preservice_notes") and not m.get("extended") else "")
     body = f"""<p class="crumbs"><a href="../index.html">Catalog</a> › {e(m['category'])}</p>
 <header class="m-head">{badges(m)}<h1>{e(m['name'])}</h1></header>
 <p class="lede">{e(m['summary'])}</p>
@@ -196,13 +217,14 @@ def build_measure(m, by_id, prev, nxt):
 </div>
 <aside class="lens-box"><h3>Teacher-quality layer</h3><div class="tags">{taglist(m.get('tq_layer', []), 'lenses.html')}</div>
 <h3>PBTE uses</h3><div class="tags">{taglist(m.get('pbte_uses', []), 'lenses.html')}</div>
-<h3>Practice domains</h3><div class="tags">{taglist(m.get('practice_domains', []), 'crosswalk.html')}</div>
+{fft_html(m)}<h3>Practice domains</h3><div class="tags">{taglist(m.get('practice_domains', []), 'crosswalk.html')}</div>
 {spark(m['_raw'].get('by_year', {}))}
 <p class="note">{c['all']} papers match in OpenAlex; {c['preservice']} also use pre-service terms; {c['preservice_math']} pre-service + mathematics.</p></aside>
 </div>
 {pst_section}
-<h2>Evidence and cautions</h2><p>{e(m.get('evidence_notes', ''))}</p>
-<h2>Considerations for teacher educators</h2>{lst(m.get('considerations', []))}
+{''.join(f'<h2>{e(x["heading"])}</h2>' + ''.join(f'<p>{inline_cites(t, m["_papers"])}</p>' for t in x["paragraphs"]) for x in m.get("extended", []))}
+<h2>Evidence and cautions</h2><p>{inline_cites(m.get('evidence_notes', ''), m['_papers'])}</p>
+<h2>Considerations for teacher educators</h2><ul>{''.join(f"<li>{inline_cites(c, m['_papers'])}</li>" for c in m.get('considerations', []))}</ul>
 <h2>Key papers</h2><ol class="refs">{key}</ol>
 {('<h2>Papers involving pre-service teachers</h2><ol class="refs">' + pst + '</ol>') if pst else ''}
 {('<p><b>Related:</b> ' + rel_html + '</p>') if rel_html else ''}
@@ -212,24 +234,95 @@ def build_measure(m, by_id, prev, nxt):
     (OUT / "measures" / f"{m['id']}.html").write_text(page(m["name"], body, depth=1))
 
 
+def is_math(m):
+    return m["subject"] == "Mathematics"
+
+
 def build_crosswalk(ms):
+    ms = [m for m in ms if m.get("kind") != "evidence"]
+    blocks = [("math", "Mathematics-specific measures", [m for m in ms if is_math(m)]),
+              ("gen", "Content-general and STEM-wide measures", [m for m in ms if not is_math(m)])]
     head = "".join(f'<th id="{tag(d)}"><span>{e(d)}</span></th>' for d in DOMAINS)
-    rows = []
-    for cat in CATEGORIES:
-        group = [m for m in ms if m["category"] == cat and m.get("kind") != "evidence"]
-        if not group:
-            continue
-        rows.append(f'<tr class="cat-row"><th colspan="{len(DOMAINS) + 1}">{e(cat)}</th></tr>')
-        for m in group:
-            cells = "".join(f'<td class="{"on" if d in m.get("practice_domains", []) else ""}">{"●" if d in m.get("practice_domains", []) else ""}</td>' for d in DOMAINS)
-            rows.append(f'<tr><th class="mname"><a href="measures/{m["id"]}.html">{e(m.get("short") or m["name"])}</a></th>{cells}</tr>')
-    totals = "".join(f'<td class="tot">{sum(d in m.get("practice_domains", []) for m in ms)}</td>' for d in DOMAINS)
+
+    def table(key, title, group):
+        rows = []
+        for cat in CATEGORIES:
+            sub = [m for m in group if m["category"] == cat]
+            if not sub:
+                continue
+            rows.append(f'<tr class="cat-row"><th colspan="{len(DOMAINS) + 1}">{e(cat)}</th></tr>')
+            for m in sub:
+                cells = "".join(f'<td class="{"on" if d in m.get("practice_domains", []) else ""}">{"●" if d in m.get("practice_domains", []) else ""}</td>' for d in DOMAINS)
+                note = f' <span class="subj-note">{e(m["subject"])}</span>' if m["subject"] == "STEM" else ""
+                rows.append(f'<tr><th class="mname"><a href="measures/{m["id"]}.html">{e(m.get("short") or m["name"])}</a>{note}</th>{cells}</tr>')
+        totals = "".join(f'<td class="tot">{sum(d in m.get("practice_domains", []) for m in group)}</td>' for d in DOMAINS)
+        return (f'<section class="xblock xb-{key}" data-block="{key}"><h2><span class="sw sw-{key}"></span>{e(title)} <span class="count">({len(group)})</span></h2>'
+                f'<div class="xwrap"><table class="xwalk x-{key}"><thead><tr><th></th>{head}</tr></thead><tbody>{"".join(rows)}'
+                f'<tr class="tot-row"><th>Measures addressing each domain</th>{totals}</tr></tbody></table></div></section>')
+
+    # Paired coverage bars: math vs general per domain
+    mx = max(max(sum(d in m.get("practice_domains", []) for m in g) for _, _, g in blocks) for d in DOMAINS) or 1
+    cov = []
+    for d in DOMAINS:
+        nm = sum(d in m.get("practice_domains", []) for m in blocks[0][2])
+        ng = sum(d in m.get("practice_domains", []) for m in blocks[1][2])
+        cov.append(f'<tr><th>{e(d)}</th><td><div class="bar bar-math" style="width:{100 * nm / mx:.0f}%"></div><span>{nm}</span></td>'
+                   f'<td><div class="bar bar-gen" style="width:{100 * ng / mx:.0f}%"></div><span>{ng}</span></td></tr>')
     body = f"""<h1>Crosswalk: measures × practice domains</h1>
-<p class="lede">This table shows which aspects of teaching each measure gives evidence on. Use it to find measures for a practice you are teaching, or to see which practices your current tools leave unmeasured.</p>
-<div class="xwrap"><table class="xwalk"><thead><tr><th></th>{head}</tr></thead><tbody>{''.join(rows)}
-<tr class="tot-row"><th>Number of measures</th>{totals}</tr></tbody></table></div>
-<p class="note">Domains were coded from each instrument's published dimensions and descriptions. A dot means the measure addresses the domain; it does not say how well.</p>"""
+<p class="lede">This page shows which aspects of teaching each measure gives evidence on, with mathematics-specific measures kept separate from content-general ones. A generic tool and a mathematics tool may both address "discussion", but only the mathematics tool judges whether the discussion builds a mathematical idea.</p>
+<h2>Coverage at a glance</h2>
+<div class="xwrap"><table class="coverage"><thead><tr><th>Practice domain</th><th><span class="sw sw-math"></span>Mathematics-specific</th><th><span class="sw sw-gen"></span>Content-general / STEM</th></tr></thead><tbody>{''.join(cov)}</tbody></table></div>
+<p class="note">Each bar counts the measures in the catalog that address the domain. Mathematics-specific tools cluster around tasks, student thinking, discourse and mathematical precision. Content-general tools cluster around classroom environment, management and relational support.</p>
+<div class="xtoggle" role="group" aria-label="Show"><button data-show="all" class="on">Both</button><button data-show="math">Mathematics-specific only</button><button data-show="gen">Content-general only</button></div>
+{table(*blocks[0])}
+{table(*blocks[1])}
+<p class="note">Domains were coded from each instrument's published dimensions and descriptions. A dot means the measure addresses the domain; it does not say how well. STEM-wide protocols (such as RTOP and UTOP) have science and mathematics versions or items, but are not mathematics-specific. For how these line up with Danielson's components, see <a href="danielson.html">Building on Danielson</a>.</p>"""
     (OUT / "crosswalk.html").write_text(page("Crosswalk", body, active="crosswalk.html"))
+
+
+def mchip(m, depth=0):
+    up = "../" * depth
+    href = f"{up}measures/{m['id']}.html" if depth == 0 else f"{m['id']}.html"
+    return f'<a class="mchip {"mc-math" if is_math(m) else "mc-gen"}" href="{href}">{e(m.get("short") or m["name"])}</a>'
+
+
+def build_danielson(ms, by_id, fftmap):
+    rows = []
+    for dom in fftmap["domains"]:
+        rows.append(f'<tr class="cat-row"><th colspan="4">Domain {e(dom["id"])}: {e(dom["name"])}</th></tr>')
+        for c in dom["components"]:
+            gen = " ".join(mchip(by_id[i]) for i in c["generic"] if i in by_id) or '<span class="muted">—</span>'
+            mat = " ".join(mchip(by_id[i]) for i in c["math"] if i in by_id) or '<span class="muted">—</span>'
+            rows.append(f'<tr id="c{e(c["id"])}"><td class="comp"><b>{e(c["id"])}</b> {e(c["name"])}<div class="gloss">{e(c["gloss"])}</div></td>'
+                        f'<td class="gen-col">{gen}</td><td class="math-col">{mat}</td><td class="gap">{e(c["gap"])}</td></tr>')
+    body = f"""<h1>Building on Danielson</h1>
+<p class="lede">{e(fftmap['intro'])}</p>
+<p><a href="measures/fft.html">About the Framework for Teaching as a measure</a> (use with pre-service teachers, rater agreement, MET findings) · <a href="gaps.html">Gap analysis for mathematics</a></p>
+<div class="xwrap"><table class="fftmap"><thead><tr><th>Component (2022)</th><th><span class="sw sw-gen"></span>Content-general tools that address it</th><th><span class="sw sw-math"></span>Mathematics-specific tools that add depth</th><th>What a Danielson observation of a math PST may miss</th></tr></thead>
+<tbody>{''.join(rows)}</tbody></table></div>
+<p class="note">{e(fftmap['source_note'])}</p>"""
+    (OUT / "danielson.html").write_text(page("Building on Danielson", body, active="danielson.html"))
+
+
+def build_gaps(ms, by_id, gaps, fftmap):
+    comp = {c["id"]: c["name"] for d in fftmap["domains"] for c in d["components"]}
+    cards = []
+    for g in gaps["gaps"]:
+        f = ", ".join(f'<a href="danielson.html#c{c}">{c} {e(comp[c])}</a>' for c in g["fft"])
+        cards.append(f"""<section class="gapcard"><h2>{e(g['title'])}</h2><p class="fftref">Danielson components: {f}</p>
+<p>{e(g['why'])}</p><p class="mlist"><b>Measures that fill the gap:</b> {' '.join(mchip(by_id[i]) for i in g['measures'] if i in by_id)}</p>
+<p class="where"><b>Where in the program:</b> {e(g['where'])}</p></section>""")
+    mn = gaps["measurement_note"]
+    stages = "".join(f'<div class="stage"><h3>{e(s["stage"])}</h3><p>{" ".join(mchip(by_id[i]) for i in s["measures"] if i in by_id)}</p></div>' for s in gaps["stages"])
+    body = f"""<h1>Gap analysis: a Danielson-based program and mathematics</h1>
+<p class="lede">{e(gaps['intro'])}</p>
+{''.join(cards)}
+<section class="notes"><h2>{e(mn['title'])}</h2><ul>{''.join(f'<li>{e(x)}</li>' for x in mn['points'])}</ul>
+<p>See {' '.join(mchip(by_id[i]) for i in mn['links'] if i in by_id)} for the evidence.</p></section>
+<h2>One way to layer measures across a program</h2>
+<p class="note">This is an illustration, not a recommendation from the literature. Mathematics-specific tools are shown in orange, content-general tools in grey.</p>
+<div class="stages">{stages}</div>"""
+    (OUT / "gaps.html").write_text(page("Gap analysis", body, active="gaps.html"))
 
 
 def build_lenses(ms):
@@ -277,9 +370,21 @@ def main():
     (OUT / "measures").mkdir(parents=True)
     shutil.copytree(ROOT / "assets", OUT / "assets")
     build_index(ms)
+    for dom in json.loads((D / "danielson.json").read_text())["domains"]:
+        for c in dom["components"]:
+            for i in c["generic"] + c["math"]:
+                FFT_BY_MEASURE.setdefault(i, []).append((c["id"], c["name"]))
     for i, m in enumerate(ms):
         build_measure(m, by_id, ms[i - 1] if i else None, ms[i + 1] if i + 1 < len(ms) else None)
     build_crosswalk(ms)
+    fftmap = json.loads((D / "danielson.json").read_text())
+    gaps = json.loads((D / "gaps.json").read_text())
+    for dom in fftmap["domains"]:
+        for c in dom["components"]:
+            for i in c["generic"] + c["math"]:
+                assert i in by_id, f"danielson.json: unknown measure {i}"
+    build_danielson(ms, by_id, fftmap)
+    build_gaps(ms, by_id, gaps, fftmap)
     build_lenses(ms)
     build_methods(ms)
     print(f"built {len(ms)} measures into {OUT}")

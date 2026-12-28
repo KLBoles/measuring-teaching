@@ -1,0 +1,160 @@
+{
+  "intro": "A program built on Danielson's Framework for Teaching has a strong common language for teaching, and its candidates enter districts that often use the same framework. The framework is content-general by design, however, so some things that matter most in learning to teach mathematics go unmeasured or are left to each observer's judgment. This page names those gaps, the catalog measures that could fill them, and where in a program each could be used. The suggestions are this site's analysis; follow the links for the evidence behind each measure.",
+  "gaps": [
+    {
+      "title": "Mathematical quality of what is taught",
+      "fft": [
+        "1a",
+        "3a"
+      ],
+      "why": "A lesson can be clear, well-paced and warm, and still contain imprecise language, unexplained procedures or weak connections between representations. The framework asks whether content is accurate, but does not ask how rich or precise the mathematics is.",
+      "measures": [
+        "mqi",
+        "mscan",
+        "tedsinstruct"
+      ],
+      "where": "Use one or two MQI dimensions (for example, Richness of the Mathematics, or Errors and Imprecision) as a lens for video analysis in methods courses. Add a short mathematics addendum to the student-teaching observation form."
+    },
+    {
+      "title": "Cognitive demand of tasks, and whether it is maintained",
+      "fft": [
+        "1c",
+        "1d",
+        "3c"
+      ],
+      "why": "Intellectual engagement is rated in general terms. Mathematics education research separates the demand a task offers on paper from the demand students actually experience. Novices often lower demand during a lesson by giving away the strategy.",
+      "measures": [
+        "taskanalysis",
+        "iqa",
+        "tru"
+      ],
+      "where": "Have candidates sort and adapt tasks with the Task Analysis Guide in planning assignments. Observers can then note whether demand held up during the lesson, which IQA calls task potential versus implementation."
+    },
+    {
+      "title": "Mathematical discussion that builds an idea",
+      "fft": [
+        "3b"
+      ],
+      "why": "Question level and participation can be rated in any subject. Whether a discussion presses for justification, connects strategies and moves toward a mathematical goal needs a mathematics-specific lens.",
+      "measures": [
+        "iqa",
+        "mcop2",
+        "fivepractices",
+        "talkmoves",
+        "rehearsal",
+        "spt"
+      ],
+      "where": "Rehearse discussion moves in methods courses (coached rehearsals) and assess them with a standardized task. In the field, use transcripts or automated talk feedback between formal observations."
+    },
+    {
+      "title": "Eliciting and interpreting student thinking",
+      "fft": [
+        "1b",
+        "3d",
+        "3e"
+      ],
+      "why": "The framework rates monitoring and responsiveness as visible behaviors. The skill underneath is noticing the mathematically important details of what a student said or did, and deciding what to do next. That skill can be measured, and developed, before candidates are responsible for a class.",
+      "measures": [
+        "noticing",
+        "spt",
+        "cva",
+        "pid"
+      ],
+      "where": "Assess noticing with video or student-work prompts at the start and end of methods courses. Standardized-student eliciting tasks work well as a performance assessment before student teaching."
+    },
+    {
+      "title": "Equity of participation and positioning",
+      "fft": [
+        "2a",
+        "3b",
+        "4f"
+      ],
+      "why": "Respect and rapport can look strong while a few students do most of the public mathematical talk. Equity-focused tools turn the question 'who gets to be smart here?' into data a candidate can act on.",
+      "measures": [
+        "equip",
+        "tru",
+        "crmt"
+      ],
+      "where": "Use EQUIP participation counts as peer-observation or supervisor data in early field experiences. Use the CRMT tool for lesson-plan analysis in methods courses."
+    },
+    {
+      "title": "Mathematical knowledge for teaching",
+      "fft": [
+        "1a"
+      ],
+      "why": "Knowledge of content and pedagogy is inferred from plans and conversations, not measured directly. Specialized knowledge can be assessed on its own, for example making sense of nonstandard student methods or choosing representations.",
+      "measures": [
+        "mkt",
+        "ckt",
+        "cva"
+      ],
+      "where": "Give MKT/LMT items at entry and exit of the mathematics content and methods sequence to inform program improvement rather than individual high-stakes decisions."
+    },
+    {
+      "title": "Students' own experience of mathematics class",
+      "fft": [
+        "2b",
+        "3c"
+      ],
+      "why": "Observers see a handful of lessons. Students experience all of them. Brief student surveys add a perspective that observation rubrics, Danielson's included, do not capture.",
+      "measures": [
+        "practical",
+        "tripod"
+      ],
+      "where": "During student teaching, use a short practical-measure survey after discussion-heavy lessons, so candidates can see their effect from students' point of view."
+    }
+  ],
+  "measurement_note": {
+    "title": "Measurement cautions that apply to any Danielson-based observation",
+    "points": [
+      "Single observations are unreliable. Research on observation instruments, including the MET project, points toward more lessons and more than one observer rather than longer visits.",
+      "Supervisors, cooperating teachers and candidates often rate differently. Calibrate raters on shared video before the semester.",
+      "Studies of student-teaching evaluation forms report leniency and differences between raters, for example cooperating teachers rating higher than university supervisors. Few studies examine Danielson-based forms specifically. Focusing each observation cycle on a few components, with mathematics-specific look-fors, gives candidates more to act on."
+    ],
+    "links": [
+      "met",
+      "fft"
+    ]
+  },
+  "stages": [
+    {
+      "stage": "Content and methods courses",
+      "measures": [
+        "mkt",
+        "noticing",
+        "taskanalysis",
+        "fivepractices",
+        "crmt",
+        "pid",
+        "cva"
+      ]
+    },
+    {
+      "stage": "Approximations (before or alongside early field)",
+      "measures": [
+        "rehearsal",
+        "spt",
+        "mixedreality"
+      ]
+    },
+    {
+      "stage": "Early field experiences",
+      "measures": [
+        "equip",
+        "mqi",
+        "iqa",
+        "talkmoves"
+      ]
+    },
+    {
+      "stage": "Student teaching (alongside Danielson)",
+      "measures": [
+        "fft",
+        "mqi",
+        "practical",
+        "equip",
+        "talkmoves"
+      ]
+    }
+  ]
+}

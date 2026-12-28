@@ -3,7 +3,7 @@
   "name": "Teaching for Robust Understanding",
   "short": "TRU",
   "kind": "measure",
-  "category": "Observation protocol (math-specific)",
+  "category": "Observation protocol",
   "subject": "Mathematics",
   "grades": "K–12",
   "developer": "Alan H. Schoenfeld and colleagues (University of California, Berkeley)",
@@ -50,20 +50,57 @@
     "Pairs well with video clubs and lesson study in which PSTs analyze their own and others' teaching."
   ],
   "key_papers": [
-    {"openalex": "https://openalex.org/W2781949442", "why": "TRU framework for video analysis in research and professional development"},
-    {"openalex": "https://openalex.org/W4327519697", "why": "Theory of teaching; states the five TRU dimensions"},
-    {"openalex": "https://openalex.org/W2889854641", "why": "Schoenfeld and colleagues on classroom observation"},
-    {"openalex": "https://openalex.org/W4362556680", "why": "Practitioner guide to the five TRU dimensions"},
-    {"openalex": "https://openalex.org/W3197668407", "why": "Teacher educators learning with and from TRU"},
-    {"openalex": "https://openalex.org/W3083209630", "why": "L-TRU: rating-scheme extension with reliability evidence"},
-    {"openalex": "https://openalex.org/W4225161380", "why": "L-TRU dimensions and student achievement"},
-    {"openalex": "https://openalex.org/W4285386507", "why": "AIM–TRU video-based professional learning cycle"}
+    {
+      "openalex": "https://openalex.org/W2781949442",
+      "why": "TRU framework for video analysis in research and professional development"
+    },
+    {
+      "openalex": "https://openalex.org/W4327519697",
+      "why": "Theory of teaching; states the five TRU dimensions"
+    },
+    {
+      "openalex": "https://openalex.org/W2889854641",
+      "why": "Schoenfeld and colleagues on classroom observation"
+    },
+    {
+      "openalex": "https://openalex.org/W4362556680",
+      "why": "Practitioner guide to the five TRU dimensions"
+    },
+    {
+      "openalex": "https://openalex.org/W3197668407",
+      "why": "Teacher educators learning with and from TRU"
+    },
+    {
+      "openalex": "https://openalex.org/W3083209630",
+      "why": "L-TRU: rating-scheme extension with reliability evidence"
+    },
+    {
+      "openalex": "https://openalex.org/W4225161380",
+      "why": "L-TRU dimensions and student achievement"
+    },
+    {
+      "openalex": "https://openalex.org/W4285386507",
+      "why": "AIM–TRU video-based professional learning cycle"
+    }
   ],
   "pst_papers": [
-    {"openalex": "https://openalex.org/W4408511814", "why": "17 secondary PSTs' noticing of video organized by TRU Math dimensions"},
-    {"openalex": "https://openalex.org/W3197668407", "why": "Teacher educators' use of TRU"}
+    {
+      "openalex": "https://openalex.org/W4408511814",
+      "why": "17 secondary PSTs' noticing of video organized by TRU Math dimensions"
+    },
+    {
+      "openalex": "https://openalex.org/W3197668407",
+      "why": "Teacher educators' use of TRU"
+    }
   ],
-  "related": ["noticing", "corepractices", "nctm", "mqi", "equip", "fivepractices"],
+  "related": [
+    "noticing",
+    "corepractices",
+    "nctm",
+    "mqi",
+    "equip",
+    "fivepractices"
+  ],
   "verify": [
     "Developer affiliation and current home of TRU materials (website and licence)",
     "Score scale and episode structure of the TRU Math research scoring rubric",

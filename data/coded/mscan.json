@@ -3,7 +3,7 @@
   "name": "Mathematics Scan",
   "short": "M-Scan",
   "kind": "measure",
-  "category": "Observation protocol (math-specific)",
+  "category": "Observation protocol",
   "subject": "Mathematics",
   "grades": "Elementary (also used in secondary)",
   "developer": "Robert Q. Berry III, Sara Rimm-Kaufman, Erin Ottmar, Temple Walkowiak and Eileen Merritt",
@@ -48,18 +48,48 @@
     "Most validation work is in elementary classrooms."
   ],
   "key_papers": [
-    {"openalex": "https://openalex.org/W2080472970", "why": "Introduces the M-Scan with validity and score-reliability evidence"},
-    {"openalex": "https://openalex.org/W2795763997", "why": "Affordances and limitations of the M-Scan"},
-    {"openalex": "https://openalex.org/W2958912424", "why": "Validity arguments for the M-Scan compared with an instructional log"},
-    {"openalex": "https://openalex.org/W4399363008", "why": "What the M-Scan captures and misses about culturally relevant pedagogy"},
-    {"openalex": "https://openalex.org/W1559821202", "why": "M-Scan quality and achievement for low-income third graders"},
-    {"openalex": "https://openalex.org/W2768444262", "why": "M-Scan scores, MKT and potential misconceptions in third-grade lessons"}
+    {
+      "openalex": "https://openalex.org/W2080472970",
+      "why": "Introduces the M-Scan with validity and score-reliability evidence"
+    },
+    {
+      "openalex": "https://openalex.org/W2795763997",
+      "why": "Affordances and limitations of the M-Scan"
+    },
+    {
+      "openalex": "https://openalex.org/W2958912424",
+      "why": "Validity arguments for the M-Scan compared with an instructional log"
+    },
+    {
+      "openalex": "https://openalex.org/W4399363008",
+      "why": "What the M-Scan captures and misses about culturally relevant pedagogy"
+    },
+    {
+      "openalex": "https://openalex.org/W1559821202",
+      "why": "M-Scan quality and achievement for low-income third graders"
+    },
+    {
+      "openalex": "https://openalex.org/W2768444262",
+      "why": "M-Scan scores, MKT and potential misconceptions in third-grade lessons"
+    }
   ],
   "pst_papers": [
-    {"openalex": "https://openalex.org/W2465104287", "why": "Tracked eight pre-service secondary teachers' growth and one student teacher with the M-Scan"},
-    {"openalex": "https://openalex.org/W4387672382", "why": "Beginning teachers' number talks scored for ambitious instruction"}
+    {
+      "openalex": "https://openalex.org/W2465104287",
+      "why": "Tracked eight pre-service secondary teachers' growth and one student teacher with the M-Scan"
+    },
+    {
+      "openalex": "https://openalex.org/W4387672382",
+      "why": "Beginning teachers' number talks scored for ambitious instruction"
+    }
   ],
-  "related": ["class", "mqi", "iqa", "nctm", "crmt"],
+  "related": [
+    "class",
+    "mqi",
+    "iqa",
+    "nctm",
+    "crmt"
+  ],
   "verify": [
     "The list of eight dimensions (from general knowledge, not stated in the harvested abstracts)",
     "Rating scale (often described as a 7-point scale)",

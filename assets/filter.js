@@ -27,3 +27,17 @@
   form.addEventListener("input", apply);
   apply();
 })();
+
+// Crosswalk toggle: both / math-specific / content-general
+(function () {
+  const bar = document.querySelector(".xtoggle");
+  if (!bar) return;
+  bar.addEventListener("click", ev => {
+    const b = ev.target.closest("button");
+    if (!b) return;
+    bar.querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b));
+    document.querySelectorAll(".xblock").forEach(s => {
+      s.hidden = b.dataset.show !== "all" && s.dataset.block !== b.dataset.show;
+    });
+  });
+})();

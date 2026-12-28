@@ -3,7 +3,7 @@
   "name": "UTeach Observation Protocol",
   "short": "UTOP",
   "kind": "measure",
-  "category": "Observation protocol (math-specific)",
+  "category": "Observation protocol",
   "subject": "STEM",
   "grades": "K–12 (developed for secondary)",
   "developer": "UTeach program, University of Texas at Austin (Candace Walkington, Michael Marder and colleagues)",
@@ -46,15 +46,40 @@
     "Has been adapted for science and engineering, which helps in combined STEM programs."
   ],
   "key_papers": [
-    {"openalex": "https://openalex.org/W2789314476", "why": "Using the UTOP to understand the quality of mathematics instruction"},
-    {"openalex": "https://openalex.org/W2179350419", "why": "UTOP scores versus value-added in MET lessons"},
-    {"openalex": "https://openalex.org/W2567017912", "why": "MET-based comparison of five observation instruments including UTOP"},
-    {"openalex": "https://openalex.org/W4411320374", "why": "UTOP used to profile 174 lessons in a national PD program"},
-    {"openalex": "https://openalex.org/W1918248153", "why": "Describes UTOP's purpose and 1–5 indicator scale; engineering adaptation"},
-    {"openalex": "https://openalex.org/W7166310977", "why": "Automated scoring of lessons with the UTOP using LLMs"}
+    {
+      "openalex": "https://openalex.org/W2789314476",
+      "why": "Using the UTOP to understand the quality of mathematics instruction"
+    },
+    {
+      "openalex": "https://openalex.org/W2179350419",
+      "why": "UTOP scores versus value-added in MET lessons"
+    },
+    {
+      "openalex": "https://openalex.org/W2567017912",
+      "why": "MET-based comparison of five observation instruments including UTOP"
+    },
+    {
+      "openalex": "https://openalex.org/W4411320374",
+      "why": "UTOP used to profile 174 lessons in a national PD program"
+    },
+    {
+      "openalex": "https://openalex.org/W1918248153",
+      "why": "Describes UTOP's purpose and 1–5 indicator scale; engineering adaptation"
+    },
+    {
+      "openalex": "https://openalex.org/W7166310977",
+      "why": "Automated scoring of lessons with the UTOP using LLMs"
+    }
   ],
   "pst_papers": [],
-  "related": ["rtop", "mqi", "met", "mcop2", "class", "fft"],
+  "related": [
+    "rtop",
+    "mqi",
+    "met",
+    "mcop2",
+    "class",
+    "fft"
+  ],
   "verify": [
     "Names of the four UTOP sections as listed here",
     "Current access terms and training requirements",

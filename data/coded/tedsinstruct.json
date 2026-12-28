@@ -3,7 +3,7 @@
   "name": "TEDS-Instruct observation instrument",
   "short": "TEDS-Instruct",
   "kind": "measure",
-  "category": "Observation protocol (math-specific)",
+  "category": "Observation protocol",
   "subject": "Mathematics",
   "grades": "Secondary (adapted for Grades 5–6 in Norway)",
   "developer": "Armin Jentsch, Lena Schlesinger, Gabriele Kaiser, Sigrid Blömeke and colleagues (TEDS-Instruct project)",
@@ -22,7 +22,10 @@
     "Mathematical precision & richness",
     "Explanation & representation of content"
   ],
-  "tq_layer": ["Enacted instructional practice", "Classroom interactions & climate"],
+  "tq_layer": [
+    "Enacted instructional practice",
+    "Classroom interactions & climate"
+  ],
   "pbte_uses": [
     "Decomposition (naming components of practice)",
     "Program improvement & research"
@@ -39,15 +42,38 @@
     "There is no published pre-service use, so any use with candidates would be exploratory."
   ],
   "key_papers": [
-    {"openalex": "https://openalex.org/W4298281796", "why": "Describes and tests the subject-specific mathematics dimension"},
-    {"openalex": "https://openalex.org/W3002372465", "why": "Teacher competence profiles related to instructional quality (TEDS-Instruct/TEDS-Validate)"},
-    {"openalex": "https://openalex.org/W4413353701", "why": "Overview of the four-dimension observation system across subjects"},
-    {"openalex": "https://openalex.org/W4407542532", "why": "Adaptation and validation for Norwegian Grade 6 mathematics and science"},
-    {"openalex": "https://openalex.org/W4412754093", "why": "Video ratings of mathematics teaching quality by classroom composition"},
-    {"openalex": "https://openalex.org/W4285269763", "why": "Validation strategy for measuring mathematics teaching quality (German chapter; abstract not available)"}
+    {
+      "openalex": "https://openalex.org/W4298281796",
+      "why": "Describes and tests the subject-specific mathematics dimension"
+    },
+    {
+      "openalex": "https://openalex.org/W3002372465",
+      "why": "Teacher competence profiles related to instructional quality (TEDS-Instruct/TEDS-Validate)"
+    },
+    {
+      "openalex": "https://openalex.org/W4413353701",
+      "why": "Overview of the four-dimension observation system across subjects"
+    },
+    {
+      "openalex": "https://openalex.org/W4407542532",
+      "why": "Adaptation and validation for Norwegian Grade 6 mathematics and science"
+    },
+    {
+      "openalex": "https://openalex.org/W4412754093",
+      "why": "Video ratings of mathematics teaching quality by classroom composition"
+    },
+    {
+      "openalex": "https://openalex.org/W4285269763",
+      "why": "Validation strategy for measuring mathematics teaching quality (German chapter; abstract not available)"
+    }
   ],
   "pst_papers": [],
-  "related": ["basicdims", "mqi", "class", "icalt"],
+  "related": [
+    "basicdims",
+    "mqi",
+    "class",
+    "icalt"
+  ],
   "verify": [
     "Whether 'educational structuring' is the formal name of the subject-specific mathematics dimension (sometimes described as mathematics educational structuring).",
     "Rating scale and standard segment length in the original German version.",

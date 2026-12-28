@@ -3,7 +3,7 @@
   "name": "Mathematical Quality of Instruction",
   "short": "MQI",
   "kind": "measure",
-  "category": "Observation protocol (math-specific)",
+  "category": "Observation protocol",
   "subject": "Mathematics",
   "grades": "K–8 (mostly upper elementary and middle school)",
   "developer": "Learning Mathematics for Teaching Project (Heather Hill, Deborah Loewenberg Ball and colleagues)",
@@ -46,24 +46,74 @@
     "Scoring needs video, which raises consent and logistics questions in field placements."
   ],
   "key_papers": [
-    {"openalex": "https://openalex.org/W2115565953", "why": "Foundational study linking MKT to the mathematical quality of instruction"},
-    {"openalex": "https://openalex.org/W4254999541", "why": "Instrument description by the Learning Mathematics for Teaching Project"},
-    {"openalex": "https://openalex.org/W2027375110", "why": "Validity argument; effects of rater pool, procedure and district context"},
-    {"openalex": "https://openalex.org/W2600654447", "why": "Factor analysis of MQI alongside CLASS (general vs. math-specific dimensions)"},
-    {"openalex": "https://openalex.org/W2782930828", "why": "Overview of MQI as a content-specific lens on instructional quality"},
-    {"openalex": "https://openalex.org/W2755553157", "why": "Comparison of RTOP, IQA and MQI written for mathematics teacher educators"},
-    {"openalex": "https://openalex.org/W2637726946", "why": "MQI scores and student achievement across five districts"},
-    {"openalex": "https://openalex.org/W2567017912", "why": "MET-based comparison of five observation instruments including MQI"}
+    {
+      "openalex": "https://openalex.org/W2115565953",
+      "why": "Foundational study linking MKT to the mathematical quality of instruction"
+    },
+    {
+      "openalex": "https://openalex.org/W4254999541",
+      "why": "Instrument description by the Learning Mathematics for Teaching Project"
+    },
+    {
+      "openalex": "https://openalex.org/W2027375110",
+      "why": "Validity argument; effects of rater pool, procedure and district context"
+    },
+    {
+      "openalex": "https://openalex.org/W2600654447",
+      "why": "Factor analysis of MQI alongside CLASS (general vs. math-specific dimensions)"
+    },
+    {
+      "openalex": "https://openalex.org/W2782930828",
+      "why": "Overview of MQI as a content-specific lens on instructional quality"
+    },
+    {
+      "openalex": "https://openalex.org/W2755553157",
+      "why": "Comparison of RTOP, IQA and MQI written for mathematics teacher educators"
+    },
+    {
+      "openalex": "https://openalex.org/W2637726946",
+      "why": "MQI scores and student achievement across five districts"
+    },
+    {
+      "openalex": "https://openalex.org/W2567017912",
+      "why": "MET-based comparison of five observation instruments including MQI"
+    }
   ],
   "pst_papers": [
-    {"openalex": "https://openalex.org/W2973303809", "why": "Teacher candidates used MQI richness codes to reflect on video of faculty, peers and themselves"},
-    {"openalex": "https://openalex.org/W4232840216", "why": "PSTs used MQI in structured video observation in a clinically embedded methods course"},
-    {"openalex": "https://openalex.org/W2602923306", "why": "MQI scores compared for pre-service and in-service teachers"},
-    {"openalex": "https://openalex.org/W2616025061", "why": "PSTs' MKT and the MQI of their practicum lessons"},
-    {"openalex": "https://openalex.org/W3217154576", "why": "Turkish adaptation framed as a feedback tool for PSTs"},
-    {"openalex": "https://openalex.org/W4417005338", "why": "MQI richness codes used to analyze a senior pre-service teacher's lesson"}
+    {
+      "openalex": "https://openalex.org/W2973303809",
+      "why": "Teacher candidates used MQI richness codes to reflect on video of faculty, peers and themselves"
+    },
+    {
+      "openalex": "https://openalex.org/W4232840216",
+      "why": "PSTs used MQI in structured video observation in a clinically embedded methods course"
+    },
+    {
+      "openalex": "https://openalex.org/W2602923306",
+      "why": "MQI scores compared for pre-service and in-service teachers"
+    },
+    {
+      "openalex": "https://openalex.org/W2616025061",
+      "why": "PSTs' MKT and the MQI of their practicum lessons"
+    },
+    {
+      "openalex": "https://openalex.org/W3217154576",
+      "why": "Turkish adaptation framed as a feedback tool for PSTs"
+    },
+    {
+      "openalex": "https://openalex.org/W4417005338",
+      "why": "MQI richness codes used to analyze a senior pre-service teacher's lesson"
+    }
   ],
-  "related": ["mkt", "class", "iqa", "rtop", "utop", "met", "mcop2"],
+  "related": [
+    "mkt",
+    "class",
+    "iqa",
+    "rtop",
+    "utop",
+    "met",
+    "mcop2"
+  ],
   "verify": [
     "Current access terms and cost of MQI rater training and certification",
     "Exact segment length and score scale for the current MQI version (commonly described as 7.5-minute segments)",

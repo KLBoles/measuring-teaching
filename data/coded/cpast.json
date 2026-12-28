@@ -3,12 +3,15 @@
   "name": "Candidate Preservice Assessment of Student Teaching",
   "short": "CPAST",
   "kind": "measure",
-  "category": "Observation protocol (content-general)",
+  "category": "Observation protocol",
   "subject": "Content-general",
   "grades": "Pre-K–12 (all licensure areas)",
   "developer": "The Ohio State University (College of Education and Human Ecology)",
   "summary": "CPAST is a rubric that supervisors and cooperating teachers use to assess teacher candidates during student teaching. It is aligned to the InTASC standards and covers planning, instruction and assessment, together with professional dispositions. Unlike portfolio assessments such as edTPA, it is based on observing candidates and working with them in their placements over the clinical experience.",
-  "dimensions": ["Pedagogy (planning, instruction, assessment)", "Dispositions"],
+  "dimensions": [
+    "Pedagogy (planning, instruction, assessment)",
+    "Dispositions"
+  ],
   "format": "Rubric completed by the university supervisor and cooperating teacher based on observations during student teaching. Ratings are usually discussed with the candidate.",
   "practice_domains": [
     "Planning",
@@ -16,7 +19,9 @@
     "Classroom environment & management",
     "Explanation & representation of content"
   ],
-  "tq_layer": ["Enacted instructional practice"],
+  "tq_layer": [
+    "Enacted instructional practice"
+  ],
   "pbte_uses": [
     "Field observation (practicum/student teaching)",
     "Feedback & coaching",
@@ -34,16 +39,36 @@
     "Its weak relationship with edTPA in one program suggests it should not be treated as interchangeable with portfolio assessments (W4296496473)."
   ],
   "key_papers": [
-    {"openalex": "https://openalex.org/W4296496473", "why": "Concurrent validity: CPAST vs. edTPA for 76 candidates"},
-    {"openalex": "https://openalex.org/W4297034237", "why": "CPAST and edTPA scores for remote vs. face-to-face clinical placements"},
-    {"openalex": "https://openalex.org/W7222391093", "why": "CPAST adopted to standardize clinical evaluation in a residency improvement study"}
+    {
+      "openalex": "https://openalex.org/W4296496473",
+      "why": "Concurrent validity: CPAST vs. edTPA for 76 candidates"
+    },
+    {
+      "openalex": "https://openalex.org/W4297034237",
+      "why": "CPAST and edTPA scores for remote vs. face-to-face clinical placements"
+    },
+    {
+      "openalex": "https://openalex.org/W7222391093",
+      "why": "CPAST adopted to standardize clinical evaluation in a residency improvement study"
+    }
   ],
   "pst_papers": [
-    {"openalex": "https://openalex.org/W4296496473", "why": "Student teachers rated with CPAST during their final semester"},
-    {"openalex": "https://openalex.org/W4297034237", "why": "Pandemic-era candidates in remote vs. in-person placements rated with CPAST"},
-    {"openalex": "https://openalex.org/W7222391093", "why": "Rural residency program using CPAST for candidate evaluation"}
+    {
+      "openalex": "https://openalex.org/W4296496473",
+      "why": "Student teachers rated with CPAST during their final semester"
+    },
+    {
+      "openalex": "https://openalex.org/W4297034237",
+      "why": "Pandemic-era candidates in remote vs. in-person placements rated with CPAST"
+    },
+    {
+      "openalex": "https://openalex.org/W7222391093",
+      "why": "Rural residency program using CPAST for candidate evaluation"
+    }
   ],
-  "related": ["fft"],
+  "related": [
+    "fft"
+  ],
   "verify": [
     "Developer: The Ohio State University (from general knowledge, not the harvested abstracts).",
     "Rubric structure (Pedagogy and Dispositions sections), the number of rows and the rating scale.",

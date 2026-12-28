@@ -3,7 +3,7 @@
   "name": "International Comparative Analysis of Learning and Teaching observation instrument",
   "short": "ICALT",
   "kind": "measure",
-  "category": "Observation protocol (content-general)",
+  "category": "Observation protocol",
   "subject": "Content-general",
   "grades": "Primary and secondary",
   "developer": "Wim van de Grift and the inspectorates of education of England, Flanders, Lower Saxony and the Netherlands; later developed further at the University of Groningen",
@@ -24,7 +24,10 @@
     "Formative assessment & feedback",
     "Student sense-making & agency"
   ],
-  "tq_layer": ["Enacted instructional practice", "Classroom interactions & climate"],
+  "tq_layer": [
+    "Enacted instructional practice",
+    "Classroom interactions & climate"
+  ],
   "pbte_uses": [
     "Decomposition (naming components of practice)",
     "Field observation (practicum/student teaching)",
@@ -43,18 +46,47 @@
     "The upper items on differentiation and teaching learning strategies are the hardest to observe and to score consistently (W2972299391)."
   ],
   "key_papers": [
-    {"openalex": "https://openalex.org/W2102261514", "why": "Original development by four European inspectorates; reliability and validity"},
-    {"openalex": "https://openalex.org/W2571205566", "why": "Rasch analysis showing a developmental ordering of teaching behaviors"},
-    {"openalex": "https://openalex.org/W3033084648", "why": "Measurement invariance across six countries in secondary education"},
-    {"openalex": "https://openalex.org/W4385211458", "why": "Invariance in Netherlands, England and United States"},
-    {"openalex": "https://openalex.org/W2972299391", "why": "Calibrating ICALT and a student survey onto a common metric"},
-    {"openalex": "https://openalex.org/W2801392632", "why": "ICALT used to observe beginning teachers in a study of stress and attrition"}
+    {
+      "openalex": "https://openalex.org/W2102261514",
+      "why": "Original development by four European inspectorates; reliability and validity"
+    },
+    {
+      "openalex": "https://openalex.org/W2571205566",
+      "why": "Rasch analysis showing a developmental ordering of teaching behaviors"
+    },
+    {
+      "openalex": "https://openalex.org/W3033084648",
+      "why": "Measurement invariance across six countries in secondary education"
+    },
+    {
+      "openalex": "https://openalex.org/W4385211458",
+      "why": "Invariance in Netherlands, England and United States"
+    },
+    {
+      "openalex": "https://openalex.org/W2972299391",
+      "why": "Calibrating ICALT and a student survey onto a common metric"
+    },
+    {
+      "openalex": "https://openalex.org/W2801392632",
+      "why": "ICALT used to observe beginning teachers in a study of stress and attrition"
+    }
   ],
   "pst_papers": [
-    {"openalex": "https://openalex.org/W4285061762", "why": "ICALT scores from three internships linked to intake characteristics of pre-service teachers"},
-    {"openalex": "https://openalex.org/W2803513908", "why": "Learning to teach with classroom observation and stage-focused feedback (abstract not available)"}
+    {
+      "openalex": "https://openalex.org/W4285061762",
+      "why": "ICALT scores from three internships linked to intake characteristics of pre-service teachers"
+    },
+    {
+      "openalex": "https://openalex.org/W2803513908",
+      "why": "Learning to teach with classroom observation and stage-focused feedback (abstract not available)"
+    }
   ],
-  "related": ["basicdims", "class", "tripod", "fft"],
+  "related": [
+    "basicdims",
+    "class",
+    "tripod",
+    "fft"
+  ],
   "verify": [
     "Exact names and number of ICALT domains (five in the 2007 paper; six commonly cited later, adding activating teaching) and the number of items in the current version.",
     "Rating scale used for items (often described as a four-point scale).",

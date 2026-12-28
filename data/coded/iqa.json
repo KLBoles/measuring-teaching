@@ -3,7 +3,7 @@
   "name": "Instructional Quality Assessment (Mathematics)",
   "short": "IQA",
   "kind": "measure",
-  "category": "Observation protocol (math-specific)",
+  "category": "Observation protocol",
   "subject": "Mathematics",
   "grades": "Elementary and middle school (most research in middle school)",
   "developer": "Learning Research and Development Center, University of Pittsburgh, with CRESST (Melissa Boston, Lindsay Clare Matsumura, Brian Junker, Lauren Resnick and colleagues)",
@@ -44,21 +44,61 @@
     "Train raters together; reliability depends on rater training and on how many lessons are observed."
   ],
   "key_papers": [
-    {"openalex": "https://openalex.org/W2131855198", "why": "Describes the IQA Mathematics Toolkit and what it detects"},
-    {"openalex": "https://openalex.org/W64789736", "why": "Development of the Academic Rigor in Mathematics rubrics"},
-    {"openalex": "https://openalex.org/W2185409225", "why": "Pilot study of reliability and validity in urban middle schools"},
-    {"openalex": "https://openalex.org/W2346644144", "why": "How many observations are needed for reliable IQA scores"},
-    {"openalex": "https://openalex.org/W2786453333", "why": "IQA as a tool for reflecting on instructional practice"},
-    {"openalex": "https://openalex.org/W2731913186", "why": "IQA as a professional development tool"},
-    {"openalex": "https://openalex.org/W2003810645", "why": "IQA results across 114 middle school classrooms"},
-    {"openalex": "https://openalex.org/W2755553157", "why": "Comparison of RTOP, IQA and MQI for mathematics teacher educators"}
+    {
+      "openalex": "https://openalex.org/W2131855198",
+      "why": "Describes the IQA Mathematics Toolkit and what it detects"
+    },
+    {
+      "openalex": "https://openalex.org/W64789736",
+      "why": "Development of the Academic Rigor in Mathematics rubrics"
+    },
+    {
+      "openalex": "https://openalex.org/W2185409225",
+      "why": "Pilot study of reliability and validity in urban middle schools"
+    },
+    {
+      "openalex": "https://openalex.org/W2346644144",
+      "why": "How many observations are needed for reliable IQA scores"
+    },
+    {
+      "openalex": "https://openalex.org/W2786453333",
+      "why": "IQA as a tool for reflecting on instructional practice"
+    },
+    {
+      "openalex": "https://openalex.org/W2731913186",
+      "why": "IQA as a professional development tool"
+    },
+    {
+      "openalex": "https://openalex.org/W2003810645",
+      "why": "IQA results across 114 middle school classrooms"
+    },
+    {
+      "openalex": "https://openalex.org/W2755553157",
+      "why": "Comparison of RTOP, IQA and MQI for mathematics teacher educators"
+    }
   ],
   "pst_papers": [
-    {"openalex": "https://openalex.org/W2995749244", "why": "IQA used to structure feedback cycles for a preservice elementary teacher"},
-    {"openalex": "https://openalex.org/W3152694464", "why": "Conversational-agent simulation for PSTs built on modified IQA metrics"},
-    {"openalex": "https://openalex.org/W2806940554", "why": "Cognitive demand of PSTs' technology-based activities (Boston co-author)"}
+    {
+      "openalex": "https://openalex.org/W2995749244",
+      "why": "IQA used to structure feedback cycles for a preservice elementary teacher"
+    },
+    {
+      "openalex": "https://openalex.org/W3152694464",
+      "why": "Conversational-agent simulation for PSTs built on modified IQA metrics"
+    },
+    {
+      "openalex": "https://openalex.org/W2806940554",
+      "why": "Cognitive demand of PSTs' technology-based activities (Boston co-author)"
+    }
   ],
-  "related": ["mqi", "rtop", "taskanalysis", "talkmoves", "mscan", "fivepractices"],
+  "related": [
+    "mqi",
+    "rtop",
+    "taskanalysis",
+    "talkmoves",
+    "mscan",
+    "fivepractices"
+  ],
   "verify": [
     "Exact rubric names and score ranges in the current mathematics toolkit",
     "Whether a separate 'Expectations' rubric is part of the current version",

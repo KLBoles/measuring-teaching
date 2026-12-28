@@ -3,7 +3,7 @@
   "name": "Mathematics Classroom Observation Protocol for Practices",
   "short": "MCOP²",
   "kind": "measure",
-  "category": "Observation protocol (math-specific)",
+  "category": "Observation protocol",
   "subject": "Mathematics",
   "grades": "K–16",
   "developer": "Jim Gleason, Stefanie D. Livers and Jeremy Zelkowski",
@@ -43,18 +43,47 @@
     "Aligned with the Standards for Mathematical Practice, which makes it easy to connect to methods-course content."
   ],
   "key_papers": [
-    {"openalex": "https://openalex.org/W2663355466", "why": "Validation study (content validity, reliability, two-factor structure)"},
-    {"openalex": "https://openalex.org/W3182362487", "why": "Many-facet Rasch re-evaluation; rater effects"},
-    {"openalex": "https://openalex.org/W7223119673", "why": "Rasch calibration framework for comparing ratings across sites"},
-    {"openalex": "https://openalex.org/W2992515651", "why": "GSIOP, an adaptation of MCOP² for graduate student instructors"},
-    {"openalex": "https://openalex.org/W4296495621", "why": "MCOP² compared with RTOP and MQI on lessons from three countries"}
+    {
+      "openalex": "https://openalex.org/W2663355466",
+      "why": "Validation study (content validity, reliability, two-factor structure)"
+    },
+    {
+      "openalex": "https://openalex.org/W3182362487",
+      "why": "Many-facet Rasch re-evaluation; rater effects"
+    },
+    {
+      "openalex": "https://openalex.org/W7223119673",
+      "why": "Rasch calibration framework for comparing ratings across sites"
+    },
+    {
+      "openalex": "https://openalex.org/W2992515651",
+      "why": "GSIOP, an adaptation of MCOP² for graduate student instructors"
+    },
+    {
+      "openalex": "https://openalex.org/W4296495621",
+      "why": "MCOP² compared with RTOP and MQI on lessons from three countries"
+    }
   ],
   "pst_papers": [
-    {"openalex": "https://openalex.org/W4213360643", "why": "MCOP² tracked teacher candidates' effective teaching practices across four programs"},
-    {"openalex": "https://openalex.org/W4296874611", "why": "PSTs' teaching videos scored with MCOP² for the Standards for Mathematical Practice"},
-    {"openalex": "https://openalex.org/W7223119673", "why": "Calibration framework motivated by teacher education program needs"}
+    {
+      "openalex": "https://openalex.org/W4213360643",
+      "why": "MCOP² tracked teacher candidates' effective teaching practices across four programs"
+    },
+    {
+      "openalex": "https://openalex.org/W4296874611",
+      "why": "PSTs' teaching videos scored with MCOP² for the Standards for Mathematical Practice"
+    },
+    {
+      "openalex": "https://openalex.org/W7223119673",
+      "why": "Calibration framework motivated by teacher education program needs"
+    }
   ],
-  "related": ["rtop", "mqi", "nctm", "utop"],
+  "related": [
+    "rtop",
+    "mqi",
+    "nctm",
+    "utop"
+  ],
   "verify": [
     "Item scale (commonly 0–3) and whether a user guide with item descriptors is freely available",
     "Current access point for the protocol",
