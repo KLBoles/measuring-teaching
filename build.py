@@ -597,10 +597,11 @@ def build_methods(ms):
 <ul>
 <li><b>Three general domains come from the three basic dimensions of teaching quality</b> (classroom management, student support, cognitive activation), which line up closely with the three CLASS domains.</li>
 <li><b>Five general domains group TeachingWorks' high-leverage practices</b> (2026 list): explaining; leading discussion; eliciting, assessment and feedback; planning; and learning about students and families.</li>
+<li><b>A ninth general domain, reflecting, collaborating and growing professionally, was added later</b>, when the crosswalk showed that one high-leverage practice (analyzing instruction to improve it) and three FFT Domain 4 components (4a, 4d, 4e) were not represented anywhere. The fourth unmapped component, 4b Documenting Student Progress, fits better with formative assessment and is mapped there.</li>
 <li><b>The mathematics domains follow NCTM's eight Mathematics Teaching Practices</b>, checked against the TRU dimensions and the MQI. Mathematical knowledge for teaching was added as a domain, and NCTM's three task-related practices were merged into one.</li>
 <li><b>TEAM and Danielson's Framework for Teaching were mapped onto the domains afterward</b> (shaded in the crosswalk). The domains line up with both rubrics and could largely be reached from them in combination with the research frameworks; they simply were not used as the backbone.</li>
 </ul>
-<p>The domains mix two kinds of category. The first three general domains are qualities of a lesson that observers rate; the others are practices a teacher carries out. That is one reason some domains overlap, such as cognitive activation and leading discussion. Some areas are not yet represented as domains: teaching students with disabilities and inclusive practice, supporting multilingual learners' language development, social-emotional learning, collaborating with colleagues, and reflecting on one's own teaching.</p>
+<p>The domains mix two kinds of category. The first three general domains are qualities of a lesson that observers rate; the others are practices a teacher carries out. That is one reason some domains overlap, such as cognitive activation and leading discussion. Some areas are not yet represented as domains: teaching students with disabilities and inclusive practice, supporting multilingual learners' language development, and social-emotional learning.</p>
 {crosswalk}
 <p>For each domain, OpenAlex titles and abstracts were searched in four ways:</p>
 <ul>

@@ -13,7 +13,7 @@
     {
       "id": "gen",
       "name": "Practice domains",
-      "intro": "These eight domains apply to teaching in any subject. They recur across the three basic dimensions of teaching quality, CLASS, TeachingWorks' high-leverage practices and state evaluation rubrics such as TEAM. Each page shows where the domain appears in those frameworks, how it has been measured, and what has been studied about it with pre-service teachers and with students. Where a domain has a mathematics-specific counterpart, the page links to it.",
+      "intro": "These nine domains apply to teaching in any subject. They recur across the three basic dimensions of teaching quality, CLASS, TeachingWorks' high-leverage practices and state evaluation rubrics such as TEAM. Each page shows where the domain appears in those frameworks, how it has been measured, and what has been studied about it with pre-service teachers and with students. Where a domain has a mathematics-specific counterpart, the page links to it.",
       "domains": [
         {
           "id": "g-management",
@@ -246,7 +246,8 @@
             ],
             "FFT": [
               "1f Designing and Analyzing Assessments",
-              "3d Using Assessment for Learning"
+              "3d Using Assessment for Learning",
+              "4b Documenting Student Progress"
             ]
           },
           "tools": [
@@ -344,6 +345,28 @@
             "m-equity"
           ],
           "q": "(\"culturally responsive\" OR \"culturally relevant\" OR \"culturally sustaining\" OR \"knowledge of students\" OR \"funds of knowledge\" OR differentiation OR \"differentiated instruction\")"
+        },
+        {
+          "id": "g-professional",
+          "name": "Reflecting, collaborating and growing professionally",
+          "def": "Analyzing one's own and others' teaching in order to improve it, learning with colleagues (for example through lesson study, video clubs or co-planning), and taking responsibility for ongoing professional growth.",
+          "frameworks": {
+            "HLP": [
+              "Analyzing instruction for the purpose of improving it"
+            ],
+            "FFT": [
+              "4a Engaging in Reflective Practice",
+              "4d Contributing to School Community and Culture",
+              "4e Growing and Developing Professionally"
+            ]
+          },
+          "tools": [
+            "hlp",
+            "profvision",
+            "fft"
+          ],
+          "math_counterpart": [],
+          "q": "\"reflective practice\" OR \"reflection on practice\" OR \"analyzing instruction\" OR \"analysis of teaching\" OR \"lesson analysis\" OR \"lesson study\" OR \"video club\" OR \"video clubs\" OR \"teacher collaboration\" OR \"professional learning community\" OR \"collaborative inquiry\" OR \"professional growth\""
         }
       ]
     },
