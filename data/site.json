@@ -1,7 +1,7 @@
 {
-  "title": "Practices and Measures for Preparing Mathematics Teachers",
+  "title": "Practices and Measures for Preparing Teachers",
   "short": "Practices & Measures",
-  "lede": "This catalog covers observation protocols, rubrics, assessments, approximations of practice and practical measures that can inform mathematics teacher education. It reads each one through two lenses: teacher quality and practice-based teacher education.",
+  "lede": "This catalog covers observation protocols, rubrics, assessments, approximations of practice and practical measures that can inform teacher preparation. It reads each one through two lenses: teacher quality and practice-based teacher education. Content-general tools sit alongside mathematics-specific ones, which are marked in orange.",
   "intro": [
     "Each entry describes what the measure captures, how it has been used with pre-service teachers (PSTs), what the reliability and validity evidence suggests, and practical considerations for teacher educators. The literature behind each entry was harvested from OpenAlex and Semantic Scholar, and every paper cited on the site links back to its record.",
     "The scope is deliberately formative and practice-facing. Large summative, licensure and accountability instruments are left out, such as edTPA and other portfolio assessments, Praxis, and value-added models (see Methods). The Measures of Effective Teaching (MET) study is included as an evidence base, because its findings bear on almost every observation protocol here."
@@ -29,9 +29,9 @@
     "Literature counts come from title-and-abstract searches in OpenAlex. They show how much a measure is discussed, not how good it is, and broad search terms inflate some counts.",
     "Items marked 'To verify' were flagged during coding as claims a person should check against primary sources."
   ],
-  "home_lede": "This site is a research map for mathematics teacher educators. It is organized around the practice domains that research keeps returning to, with a parallel set for content-general teaching. For each domain it shows how the domain has been measured, what has been studied with pre-service teachers, and what is known about links to student learning.",
+  "home_lede": "This site is a research map for teacher educators. It is organized around the practice domains that research on teaching keeps returning to. For each domain it shows how the domain has been measured, what has been studied with pre-service teachers, and what is known about links to student learning. A mathematics section adds the subject-specific domains and tools that matter for preparing mathematics teachers.",
   "home_intro": [
-    "Every claim links to the studies it rests on, harvested from OpenAlex and Semantic Scholar. Four evidence pages cover research that cuts across domains: mathematical knowledge for teaching, the Measures of Effective Teaching (MET) project, the research on clinical preparation by Ronfeldt and colleagues, and coaching pre-service teachers and how to measure it. The tool catalog describes each observation protocol, rubric and assessment in detail, and the TEAM page shows how Tennessee's evaluation rubric lines up with all of it."
+    "Every claim links to the studies it rests on, harvested from OpenAlex and Semantic Scholar. Four evidence pages cover research that cuts across domains: clinical preparation (Ronfeldt and colleagues), coaching pre-service teachers and how to measure it, the Measures of Effective Teaching (MET) project, and, for mathematics, mathematical knowledge for teaching. The tool catalog describes each observation protocol, rubric and assessment in detail, and the TEAM page shows how Tennessee's evaluation rubric lines up with all of it."
   ],
-  "evidence_intro": "These pages cover research that cuts across the practice domains: what mathematical knowledge for teaching predicts, what the largest study of observation measures found, what is known about how clinical preparation shapes new teachers, and how candidates are coached and how that coaching can be measured."
+  "evidence_intro": "These pages cover research that cuts across the practice domains: what is known about how clinical preparation shapes new teachers, how candidates are coached and how that coaching can be measured, what the largest study of observation measures found, and, for mathematics, what mathematical knowledge for teaching predicts."
 }

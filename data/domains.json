@@ -10,254 +10,9 @@
   },
   "tracks": [
     {
-      "id": "math",
-      "name": "Mathematics practice domains",
-      "intro": "These seven domains are what the research on mathematics teaching and mathematics teacher education keeps returning to: they recur across NCTM's teaching practices, TeachingWorks' high-leverage practices, the TRU framework and the dimensions of the MQI. Each page shows where the domain appears in those frameworks, how it has been measured, and what has been studied about it with pre-service teachers and with students.",
-      "domains": [
-        {
-          "id": "m-mkt",
-          "name": "Knowing mathematics for teaching",
-          "def": "The specialized mathematical knowledge teaching requires: making sense of students' nonstandard methods, choosing and connecting representations, explaining why procedures work, and knowing common student conceptions.",
-          "frameworks": {
-            "MQI": [
-              "Errors and Imprecision",
-              "Richness of the Mathematics"
-            ],
-            "TRU": [
-              "The Mathematics"
-            ],
-            "TEAM": [
-              "Teacher Content Knowledge"
-            ]
-          },
-          "tools": [
-            "mkt",
-            "ckt",
-            "cva",
-            "pid",
-            "mqi"
-          ],
-          "generic_counterpart": [],
-          "q": "(\"mathematical knowledge for teaching\" OR \"content knowledge for teaching\" OR \"specialized content knowledge\" OR \"pedagogical content knowledge\")"
-        },
-        {
-          "id": "m-goals",
-          "name": "Setting mathematical goals and planning for student thinking",
-          "def": "Setting clear goals for the mathematics students will learn, and planning lessons that anticipate how students will approach a task and how their ideas will be used.",
-          "frameworks": {
-            "NCTM": [
-              "Establish mathematics goals to focus learning"
-            ],
-            "HLP": [
-              "Setting learning goals",
-              "Preparing for teaching using instructional materials"
-            ],
-            "TEAM": [
-              "Standards and Objectives",
-              "Instructional Plans"
-            ]
-          },
-          "tools": [
-            "fivepractices",
-            "lessonplan",
-            "taskanalysis",
-            "crmt",
-            "artzt"
-          ],
-          "generic_counterpart": [
-            "g-planning"
-          ],
-          "q": "(\"lesson planning\" OR \"lesson plan\" OR \"lesson plans\" OR \"learning goals\" OR \"anticipating student\" OR \"anticipate student\" OR \"planning instruction\")"
-        },
-        {
-          "id": "m-tasks",
-          "name": "Selecting and implementing cognitively demanding tasks",
-          "def": "Choosing tasks that call for reasoning and problem solving, and keeping their demand high during the lesson, including supporting productive struggle and building fluency from understanding.",
-          "frameworks": {
-            "NCTM": [
-              "Implement tasks that promote reasoning and problem solving",
-              "Support productive struggle in learning mathematics",
-              "Build procedural fluency from conceptual understanding"
-            ],
-            "TRU": [
-              "Cognitive Demand"
-            ],
-            "BASIC": [
-              "Cognitive activation"
-            ],
-            "TEAM": [
-              "Activities and Materials",
-              "Problem-Solving",
-              "Thinking",
-              "Student Work"
-            ]
-          },
-          "tools": [
-            "taskanalysis",
-            "iqa",
-            "tru",
-            "mcop2",
-            "mscan",
-            "tedsinstruct",
-            "nctm"
-          ],
-          "generic_counterpart": [
-            "g-activation"
-          ],
-          "q": "(\"cognitive demand\" OR \"cognitively demanding\" OR \"high-level tasks\" OR \"rich tasks\" OR \"productive struggle\" OR \"task selection\" OR \"mathematical tasks\")"
-        },
-        {
-          "id": "m-eliciting",
-          "name": "Eliciting, interpreting and responding to students' mathematical thinking",
-          "def": "Drawing out what students think, attending to the mathematically important details, interpreting them, and deciding how to respond: in the moment, in student work, and in formative assessment.",
-          "frameworks": {
-            "NCTM": [
-              "Elicit and use evidence of student thinking"
-            ],
-            "HLP": [
-              "Eliciting, interpreting, and responding to student thinking",
-              "Interpreting student work to inform instruction",
-              "Designing, adapting, and using formative assessments"
-            ],
-            "TRU": [
-              "Formative Assessment"
-            ],
-            "MQI": [
-              "Working with Students and Mathematics"
-            ],
-            "TEAM": [
-              "Academic Feedback",
-              "Teacher Knowledge of Students"
-            ]
-          },
-          "tools": [
-            "noticing",
-            "spt",
-            "cva",
-            "pid",
-            "tru",
-            "mqi",
-            "talkmoves",
-            "rehearsal"
-          ],
-          "generic_counterpart": [
-            "g-assessment"
-          ],
-          "q": "(\"eliciting student thinking\" OR \"student thinking\" OR \"students' thinking\" OR \"professional noticing\" OR \"responsive teaching\" OR \"formative assessment\")"
-        },
-        {
-          "id": "m-discourse",
-          "name": "Orchestrating mathematical discussion and questioning",
-          "def": "Posing purposeful questions and leading discussions in which students explain, justify and build on one another's ideas toward a mathematical goal.",
-          "frameworks": {
-            "NCTM": [
-              "Facilitate meaningful mathematical discourse",
-              "Pose purposeful questions"
-            ],
-            "HLP": [
-              "Leading a group discussion",
-              "Implementing norms and routines for discourse"
-            ],
-            "MQI": [
-              "Student Participation in Meaning-Making and Reasoning"
-            ],
-            "TEAM": [
-              "Questioning",
-              "Grouping Students"
-            ]
-          },
-          "tools": [
-            "iqa",
-            "mcop2",
-            "mqi",
-            "fivepractices",
-            "talkmoves",
-            "practical",
-            "equip",
-            "rehearsal",
-            "spt",
-            "mscan"
-          ],
-          "generic_counterpart": [
-            "g-discussion"
-          ],
-          "q": "(\"mathematical discourse\" OR \"mathematics discussion\" OR \"mathematical discussion\" OR \"whole-class discussion\" OR \"classroom discussion\" OR \"talk moves\" OR questioning OR orchestrating)"
-        },
-        {
-          "id": "m-representations",
-          "name": "Representations, explanation and mathematical precision",
-          "def": "Using and connecting mathematical representations, giving explanations that make the mathematics visible, and using precise language and notation.",
-          "frameworks": {
-            "NCTM": [
-              "Use and connect mathematical representations"
-            ],
-            "HLP": [
-              "Explaining and modeling content"
-            ],
-            "MQI": [
-              "Richness of the Mathematics",
-              "Errors and Imprecision"
-            ],
-            "TRU": [
-              "The Mathematics"
-            ],
-            "TEAM": [
-              "Presenting Instructional Content",
-              "Teacher Content Knowledge"
-            ]
-          },
-          "tools": [
-            "mqi",
-            "mscan",
-            "tedsinstruct",
-            "mkt",
-            "ckt"
-          ],
-          "generic_counterpart": [
-            "g-explaining"
-          ],
-          "q": "(\"mathematical representations\" OR \"multiple representations\" OR \"instructional explanations\" OR \"mathematical explanations\" OR \"mathematical language\" OR \"mathematical precision\")"
-        },
-        {
-          "id": "m-equity",
-          "name": "Equitable participation and mathematical identity",
-          "def": "Making sure every student has access to rich mathematics and to public mathematical talk, positioning students as competent, and drawing on their identities and communities.",
-          "frameworks": {
-            "TRU": [
-              "Equitable Access to Mathematics",
-              "Agency, Ownership, and Identity"
-            ],
-            "HLP": [
-              "Acknowledging competence",
-              "Attending to identity in interactions with students and families",
-              "Setting up and managing small group work"
-            ],
-            "TEAM": [
-              "Respectful Culture",
-              "Expectations",
-              "Grouping Students",
-              "Questioning"
-            ]
-          },
-          "tools": [
-            "equip",
-            "tru",
-            "crmt",
-            "practical",
-            "gai"
-          ],
-          "generic_counterpart": [
-            "g-students",
-            "g-climate"
-          ],
-          "q": "(\"equitable participation\" OR \"mathematical identity\" OR \"mathematics identity\" OR \"culturally responsive\" OR equity OR positioning OR \"complex instruction\")"
-        }
-      ]
-    },
-    {
       "id": "gen",
-      "name": "General practice domains",
-      "intro": "These eight domains are content-general. They recur across the three basic dimensions of teaching quality, CLASS, TeachingWorks' high-leverage practices and state evaluation rubrics such as TEAM. They apply in any subject; where a domain has a mathematics-specific counterpart, the page links to it.",
+      "name": "Practice domains",
+      "intro": "These eight domains apply to teaching in any subject. They recur across the three basic dimensions of teaching quality, CLASS, TeachingWorks' high-leverage practices and state evaluation rubrics such as TEAM. Each page shows where the domain appears in those frameworks, how it has been measured, and what has been studied about it with pre-service teachers and with students. Where a domain has a mathematics-specific counterpart, the page links to it.",
       "domains": [
         {
           "id": "g-management",
@@ -510,6 +265,251 @@
             "m-equity"
           ],
           "q": "(\"culturally responsive\" OR \"culturally relevant\" OR \"culturally sustaining\" OR \"knowledge of students\" OR \"funds of knowledge\" OR differentiation OR \"differentiated instruction\")"
+        }
+      ]
+    },
+    {
+      "id": "math",
+      "name": "Mathematics practice domains",
+      "intro": "This section is for preparing mathematics teachers. Its seven domains are what research on mathematics teaching and mathematics teacher education keeps returning to: they recur across NCTM's teaching practices, TeachingWorks' high-leverage practices, the TRU framework and the dimensions of the MQI. Several sharpen a general domain for mathematics, and each page links to its general counterpart. Each shows where the domain appears in those frameworks, how it has been measured, and what has been studied with pre-service teachers and with students.",
+      "domains": [
+        {
+          "id": "m-mkt",
+          "name": "Knowing mathematics for teaching",
+          "def": "The specialized mathematical knowledge teaching requires: making sense of students' nonstandard methods, choosing and connecting representations, explaining why procedures work, and knowing common student conceptions.",
+          "frameworks": {
+            "MQI": [
+              "Errors and Imprecision",
+              "Richness of the Mathematics"
+            ],
+            "TRU": [
+              "The Mathematics"
+            ],
+            "TEAM": [
+              "Teacher Content Knowledge"
+            ]
+          },
+          "tools": [
+            "mkt",
+            "ckt",
+            "cva",
+            "pid",
+            "mqi"
+          ],
+          "generic_counterpart": [],
+          "q": "(\"mathematical knowledge for teaching\" OR \"content knowledge for teaching\" OR \"specialized content knowledge\" OR \"pedagogical content knowledge\")"
+        },
+        {
+          "id": "m-goals",
+          "name": "Setting mathematical goals and planning for student thinking",
+          "def": "Setting clear goals for the mathematics students will learn, and planning lessons that anticipate how students will approach a task and how their ideas will be used.",
+          "frameworks": {
+            "NCTM": [
+              "Establish mathematics goals to focus learning"
+            ],
+            "HLP": [
+              "Setting learning goals",
+              "Preparing for teaching using instructional materials"
+            ],
+            "TEAM": [
+              "Standards and Objectives",
+              "Instructional Plans"
+            ]
+          },
+          "tools": [
+            "fivepractices",
+            "lessonplan",
+            "taskanalysis",
+            "crmt",
+            "artzt"
+          ],
+          "generic_counterpart": [
+            "g-planning"
+          ],
+          "q": "(\"lesson planning\" OR \"lesson plan\" OR \"lesson plans\" OR \"learning goals\" OR \"anticipating student\" OR \"anticipate student\" OR \"planning instruction\")"
+        },
+        {
+          "id": "m-tasks",
+          "name": "Selecting and implementing cognitively demanding tasks",
+          "def": "Choosing tasks that call for reasoning and problem solving, and keeping their demand high during the lesson, including supporting productive struggle and building fluency from understanding.",
+          "frameworks": {
+            "NCTM": [
+              "Implement tasks that promote reasoning and problem solving",
+              "Support productive struggle in learning mathematics",
+              "Build procedural fluency from conceptual understanding"
+            ],
+            "TRU": [
+              "Cognitive Demand"
+            ],
+            "BASIC": [
+              "Cognitive activation"
+            ],
+            "TEAM": [
+              "Activities and Materials",
+              "Problem-Solving",
+              "Thinking",
+              "Student Work"
+            ]
+          },
+          "tools": [
+            "taskanalysis",
+            "iqa",
+            "tru",
+            "mcop2",
+            "mscan",
+            "tedsinstruct",
+            "nctm"
+          ],
+          "generic_counterpart": [
+            "g-activation"
+          ],
+          "q": "(\"cognitive demand\" OR \"cognitively demanding\" OR \"high-level tasks\" OR \"rich tasks\" OR \"productive struggle\" OR \"task selection\" OR \"mathematical tasks\")"
+        },
+        {
+          "id": "m-eliciting",
+          "name": "Eliciting, interpreting and responding to students' mathematical thinking",
+          "def": "Drawing out what students think, attending to the mathematically important details, interpreting them, and deciding how to respond: in the moment, in student work, and in formative assessment.",
+          "frameworks": {
+            "NCTM": [
+              "Elicit and use evidence of student thinking"
+            ],
+            "HLP": [
+              "Eliciting, interpreting, and responding to student thinking",
+              "Interpreting student work to inform instruction",
+              "Designing, adapting, and using formative assessments"
+            ],
+            "TRU": [
+              "Formative Assessment"
+            ],
+            "MQI": [
+              "Working with Students and Mathematics"
+            ],
+            "TEAM": [
+              "Academic Feedback",
+              "Teacher Knowledge of Students"
+            ]
+          },
+          "tools": [
+            "noticing",
+            "spt",
+            "cva",
+            "pid",
+            "tru",
+            "mqi",
+            "talkmoves",
+            "rehearsal"
+          ],
+          "generic_counterpart": [
+            "g-assessment"
+          ],
+          "q": "(\"eliciting student thinking\" OR \"student thinking\" OR \"students' thinking\" OR \"professional noticing\" OR \"responsive teaching\" OR \"formative assessment\")"
+        },
+        {
+          "id": "m-discourse",
+          "name": "Orchestrating mathematical discussion and questioning",
+          "def": "Posing purposeful questions and leading discussions in which students explain, justify and build on one another's ideas toward a mathematical goal.",
+          "frameworks": {
+            "NCTM": [
+              "Facilitate meaningful mathematical discourse",
+              "Pose purposeful questions"
+            ],
+            "HLP": [
+              "Leading a group discussion",
+              "Implementing norms and routines for discourse"
+            ],
+            "MQI": [
+              "Student Participation in Meaning-Making and Reasoning"
+            ],
+            "TEAM": [
+              "Questioning",
+              "Grouping Students"
+            ]
+          },
+          "tools": [
+            "iqa",
+            "mcop2",
+            "mqi",
+            "fivepractices",
+            "talkmoves",
+            "practical",
+            "equip",
+            "rehearsal",
+            "spt",
+            "mscan"
+          ],
+          "generic_counterpart": [
+            "g-discussion"
+          ],
+          "q": "(\"mathematical discourse\" OR \"mathematics discussion\" OR \"mathematical discussion\" OR \"whole-class discussion\" OR \"classroom discussion\" OR \"talk moves\" OR questioning OR orchestrating)"
+        },
+        {
+          "id": "m-representations",
+          "name": "Representations, explanation and mathematical precision",
+          "def": "Using and connecting mathematical representations, giving explanations that make the mathematics visible, and using precise language and notation.",
+          "frameworks": {
+            "NCTM": [
+              "Use and connect mathematical representations"
+            ],
+            "HLP": [
+              "Explaining and modeling content"
+            ],
+            "MQI": [
+              "Richness of the Mathematics",
+              "Errors and Imprecision"
+            ],
+            "TRU": [
+              "The Mathematics"
+            ],
+            "TEAM": [
+              "Presenting Instructional Content",
+              "Teacher Content Knowledge"
+            ]
+          },
+          "tools": [
+            "mqi",
+            "mscan",
+            "tedsinstruct",
+            "mkt",
+            "ckt"
+          ],
+          "generic_counterpart": [
+            "g-explaining"
+          ],
+          "q": "(\"mathematical representations\" OR \"multiple representations\" OR \"instructional explanations\" OR \"mathematical explanations\" OR \"mathematical language\" OR \"mathematical precision\")"
+        },
+        {
+          "id": "m-equity",
+          "name": "Equitable participation and mathematical identity",
+          "def": "Making sure every student has access to rich mathematics and to public mathematical talk, positioning students as competent, and drawing on their identities and communities.",
+          "frameworks": {
+            "TRU": [
+              "Equitable Access to Mathematics",
+              "Agency, Ownership, and Identity"
+            ],
+            "HLP": [
+              "Acknowledging competence",
+              "Attending to identity in interactions with students and families",
+              "Setting up and managing small group work"
+            ],
+            "TEAM": [
+              "Respectful Culture",
+              "Expectations",
+              "Grouping Students",
+              "Questioning"
+            ]
+          },
+          "tools": [
+            "equip",
+            "tru",
+            "crmt",
+            "practical",
+            "gai"
+          ],
+          "generic_counterpart": [
+            "g-students",
+            "g-climate"
+          ],
+          "q": "(\"equitable participation\" OR \"mathematical identity\" OR \"mathematics identity\" OR \"culturally responsive\" OR equity OR positioning OR \"complex instruction\")"
         }
       ]
     }

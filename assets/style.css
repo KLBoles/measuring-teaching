@@ -181,3 +181,5 @@ table.covtable { border-collapse: collapse; width: 100%; font-size: .88rem; }
 
 ul.plist{margin:-.4em 0 1em 1.2em;padding-left:1em}
 ul.plist li{margin:.25em 0}
+.evtag{display:inline-block;font-size:.72rem;font-weight:600;letter-spacing:.03em;text-transform:uppercase;color:var(--math);background:#fff1e8;border-radius:3px;padding:.1em .45em;margin-bottom:.4em}
+.track-sub{margin:-.4em 0 1em;color:#555;font-size:.95rem}

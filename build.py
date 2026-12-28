@@ -42,7 +42,9 @@ PBTE = list(SITE["pbte_uses"])
 PST = ["Designed for PSTs", "Used or adapted with PSTs", "Little PST evidence found"]
 TRACK_PAGE = {"math": "math.html", "gen": "general.html"}
 TRACK_LABEL = {"math": "Mathematics", "gen": "General"}
-EVIDENCE = ["mkt", "met", "clinical", "coaching"]
+EVIDENCE = ["clinical", "coaching", "met", "mkt"]
+EV_MATH = {"mkt"}
+MATH_TAG = '<span class="evtag">Mathematics</span>'
 
 DOM_BY_ID = {}
 TOOL_DOMS = {}
@@ -131,7 +133,7 @@ def load_json_dir(sub, ids):
 
 # ---------- shared rendering ----------
 
-NAV = [("index.html", "Home"), ("math.html", "Math domains"), ("general.html", "General domains"),
+NAV = [("index.html", "Home"), ("general.html", "Practice domains"), ("math.html", "Mathematics"),
        ("evidence.html", "Evidence"), ("catalog.html", "Tool catalog"), ("anchor.html", "TEAM alignment"), ("methods.html", "Methods")]
 
 
@@ -269,16 +271,18 @@ def build_home(ms, writeups, evid):
             f'<a class="dcard dcard-{t["id"]}" href="domains/{d["id"]}.html"><h3>{e(d["name"])}</h3><p>{e(d["def"])}</p>'
             f'<p class="stats"><span>{len(d["tools"])} tools</span>{"<span>write-up pending</span>" if d["id"] not in writeups else ""}</p></a>'
             for d in t["domains"])
-        return (f'<section class="track track-{t["id"]}"><h2><span class="sw sw-{t["id"]}"></span><a href="{TRACK_PAGE[t["id"]]}">{e(t["name"])}</a></h2>'
+        sub = ('<p class="track-sub">Subject-specific domains for preparing mathematics teachers. Several sharpen a general domain above for mathematics.</p>'
+               if t["id"] == "math" else "")
+        return (f'<section class="track track-{t["id"]}"><h2><span class="sw sw-{t["id"]}"></span><a href="{TRACK_PAGE[t["id"]]}">{e(t["name"])}</a></h2>{sub}'
                 f'<div class="dgrid">{cards}</div></section>')
-    ev = "".join(f'<a class="dcard dcard-ev" href="evidence/{i}.html"><h3>{e(evid[i]["title"])}</h3><p>{e(evid[i]["lede"])}</p></a>' for i in EVIDENCE if i in evid)
+    ev = "".join(f'<a class="dcard dcard-ev" href="evidence/{i}.html">{MATH_TAG if i in EV_MATH else ""}<h3>{e(evid[i]["title"])}</h3><p>{e(evid[i]["lede"])}</p></a>' for i in EVIDENCE if i in evid)
     body = f"""<section class="hero"><h1>{e(SITE['title'])}</h1><p class="lede">{e(SITE['home_lede'])}</p>
 {''.join(f'<p>{e(p)}</p>' for p in SITE['home_intro'])}</section>
 {''.join(track_panel(t) for t in DOMS['tracks'])}
 <section class="track"><h2><a href="evidence.html">Evidence on measuring teaching and preparing teachers</a></h2><div class="dgrid">{ev}</div></section>
 <section class="track"><h2>Tools and alignment</h2><div class="dgrid">
 <a class="dcard" href="catalog.html"><h3>Tool catalog ({len(ms)})</h3><p>Observation protocols, rubrics, assessments, approximations of practice and practical measures, each with its research, use with pre-service teachers and practical considerations.</p></a>
-<a class="dcard" href="anchor.html"><h3>TEAM alignment</h3><p>How Tennessee's TEAM General Educator Rubric lines up with the practice domains and tools, and what a TEAM observation of a mathematics pre-service teacher may miss.</p></a>
+<a class="dcard" href="anchor.html"><h3>TEAM alignment</h3><p>How Tennessee's TEAM General Educator Rubric lines up with the practice domains and tools, with a worked example of what a TEAM observation of a mathematics pre-service teacher may miss.</p></a>
 </div></section>"""
     (OUT / "index.html").write_text(page(SITE["title"], body, active="index.html"))
 
@@ -289,7 +293,7 @@ def build_track(t, by_id, writeups):
         for i in d["tools"]:
             if i in by_id and i not in tools:
                 tools.append(i)
-    tools.sort(key=lambda i: (not is_math(by_id[i]), (by_id[i].get("short") or by_id[i]["name"]).lower()))
+    tools.sort(key=lambda i: (is_math(by_id[i]) != (t["id"] == "math"), (by_id[i].get("short") or by_id[i]["name"]).lower()))
     head = "".join(f'<th><span><a href="domains/{d["id"]}.html">{e(d["name"])}</a></span></th>' for d in t["domains"])
     rows = []
     for i in tools:
@@ -358,7 +362,7 @@ def build_domain(d, w, by_id):
 
 
 def build_evidence(evid, by_id):
-    cards = "".join(f'<a class="dcard dcard-ev" href="evidence/{i}.html"><h3>{e(evid[i]["title"])}</h3><p>{e(evid[i]["lede"])}</p></a>' for i in EVIDENCE if i in evid)
+    cards = "".join(f'<a class="dcard dcard-ev" href="evidence/{i}.html">{MATH_TAG if i in EV_MATH else ""}<h3>{e(evid[i]["title"])}</h3><p>{e(evid[i]["lede"])}</p></a>' for i in EVIDENCE if i in evid)
     body = f"""<h1>Evidence</h1><p class="lede">{e(SITE['evidence_intro'])}</p><div class="dgrid">{cards}</div>"""
     (OUT / "evidence.html").write_text(page("Evidence", body, active="evidence.html"))
     for i in EVIDENCE:
@@ -391,8 +395,8 @@ def build_catalog(ms):
 {chips('category', 'Type', [tag(c) for c in cats], {tag(c): c for c in cats})}
 {chips('subject', 'Subject', [tag(s) for s in sorted({m['subject'] for m in ms})], {tag(s): s for s in {m['subject'] for m in ms}})}
 {chips('pst', 'Pre-service evidence', [tag(p) for p in PST], {tag(p): p for p in PST})}
+{chips('domain', 'Practice domain', gdom, names)}
 {chips('domain', 'Mathematics domain', mdom, names)}
-{chips('domain', 'General domain', gdom, names)}
 <fieldset class="filter search"><legend>Search</legend><input type="search" id="q" placeholder="e.g. discourse, MQI, equity"></fieldset>
 </form><p class="result-count" id="count"></p>
 <div class="grid">{''.join(cards)}</div>"""
@@ -501,7 +505,7 @@ def build_methods(ms):
     excl = "".join(f"<li>{e(x['name'])}</li>" for x in SEED.get("excluded", []))
     body = f"""<h1>Methods</h1>
 <h2>Practice domains</h2>
-<p>The domains were chosen because they recur across research-based frameworks of teaching: NCTM's Mathematics Teaching Practices, TeachingWorks' high-leverage practices (the 2026 list), the TRU framework, the MQI, the three basic dimensions of teaching quality, and CLASS. Each domain page lists where it appears. TEAM is shown for alignment, not used to define the domains.</p>
+<p>The domains were chosen because they recur across research-based frameworks of teaching. The general domains draw on the three basic dimensions of teaching quality, CLASS and TeachingWorks' high-leverage practices (the 2026 list). The mathematics domains also draw on NCTM's Mathematics Teaching Practices, the TRU framework and the MQI. Each domain page lists where it appears. TEAM is shown for alignment, not used to define the domains.</p>
 <p>For each domain, OpenAlex titles and abstracts were searched in four ways:</p>
 <ul>
 <li>with pre-service terms (40 most-cited)</li>
@@ -511,7 +515,7 @@ def build_methods(ms):
 </ul>
 <p>Mathematics domains also required mathematics terms. Write-ups were drafted with AI assistance from these records and the catalog's records, and every citation resolves to a harvested record.</p>
 <div class="xwrap"><table class="courses"><thead><tr><th>Domain</th><th>Search (title & abstract)</th><th>Pre-service</th><th>+ measurement</th><th>+ student outcomes</th></tr></thead><tbody>{''.join(drows)}</tbody></table></div>
-<h2>Evidence pages</h2><p>The MKT page draws on Heather C. Hill's works (all, via OpenAlex author records) and a search for MKT/PCK and student achievement or instructional quality. The clinical-preparation page draws on Matthew Ronfeldt's works (via OpenAlex author records) and a search on student teaching, placements and cooperating teachers. The MET page draws on a search for the Measures of Effective Teaching project.</p>
+<h2>Evidence pages</h2><p>The MKT page draws on Heather C. Hill's works (all, via OpenAlex author records) and a search for MKT/PCK and student achievement or instructional quality. The clinical-preparation page draws on Matthew Ronfeldt's works (via OpenAlex author records) and a search on student teaching, placements and cooperating teachers. The MET page draws on a search for the Measures of Effective Teaching project. The coaching page draws on searches for coaching, mentoring and supervision of pre-service teachers, ways of coaching (such as bug-in-ear, video and coached rehearsal), cooperating teachers and supervisors, in-service coaching effects and mathematics coaching, plus four foundational works looked up by title.</p>
 <h2>Tool catalog</h2>
 <p>Each tool has a search expression. It was run against titles and abstracts in OpenAlex in four ways:</p>
 <ul>
