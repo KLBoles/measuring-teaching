@@ -212,3 +212,8 @@ table.fwalk tr.grp th{background:#fafaf7;font-size:.75rem;text-transform:upperca
 .unmapped{color:#a16207;font-style:italic}
 table.fwalk th:first-child{width:22%}
 table.fwalk tbody th .dchip{white-space:normal}
+table.fwalk td.al,table.fwalk th.al{background:#f1eef8}
+table.fwalk thead tr.supra th{font-size:.68rem;text-transform:uppercase;letter-spacing:.05em;color:#555;border-bottom:none;padding-bottom:0}
+table.fwalk thead tr.supra th.al{color:#5b4a8a}
+.xw-fw.al{background:#f7f5fb;border-color:#ddd6ee}
+.altag{font-family:system-ui,sans-serif;font-size:.65rem;text-transform:uppercase;letter-spacing:.05em;color:#5b4a8a;background:#e9e3f6;border-radius:3px;padding:.1em .4em;vertical-align:2px}

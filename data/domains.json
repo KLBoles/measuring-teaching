@@ -6,7 +6,8 @@
     "MQI": "Mathematical Quality of Instruction (MQI) dimensions",
     "BASIC": "Three basic dimensions of teaching quality",
     "CLASS": "CLASS domains",
-    "TEAM": "TEAM General Educator Rubric indicators (Tennessee)"
+    "TEAM": "TEAM General Educator Rubric indicators (Tennessee)",
+    "FFT": "Danielson Framework for Teaching (2022) components"
   },
   "tracks": [
     {
@@ -33,6 +34,11 @@
               "Managing Student Behavior",
               "Lesson Structure and Pacing",
               "Environment"
+            ],
+            "FFT": [
+              "2c Maintaining Purposeful Environments",
+              "2d Supporting Positive Student Behavior",
+              "2e Organizing Spaces for Learning"
             ]
           },
           "tools": [
@@ -76,6 +82,10 @@
               "Respectful Culture",
               "Expectations",
               "Motivating Students"
+            ],
+            "FFT": [
+              "2a Cultivating Respectful and Affirming Environments",
+              "2b Fostering a Culture for Learning"
             ]
           },
           "tools": [
@@ -116,6 +126,9 @@
               "Problem-Solving",
               "Activities and Materials",
               "Student Work"
+            ],
+            "FFT": [
+              "3c Engaging Students in Learning"
             ]
           },
           "tools": [
@@ -150,6 +163,9 @@
             ],
             "TEAM": [
               "Presenting Instructional Content"
+            ],
+            "FFT": [
+              "3a Communicating About Purpose and Content"
             ]
           },
           "tools": [
@@ -186,6 +202,9 @@
             "TEAM": [
               "Questioning",
               "Grouping Students"
+            ],
+            "FFT": [
+              "3b Using Questioning and Discussion Techniques"
             ]
           },
           "tools": [
@@ -224,6 +243,10 @@
             "TEAM": [
               "Academic Feedback",
               "Assessment"
+            ],
+            "FFT": [
+              "1f Designing and Analyzing Assessments",
+              "3d Using Assessment for Learning"
             ]
           },
           "tools": [
@@ -262,6 +285,12 @@
               "Standards and Objectives",
               "Instructional Plans",
               "Lesson Structure and Pacing"
+            ],
+            "FFT": [
+              "1c Setting Instructional Outcomes",
+              "1d Using Resources Effectively",
+              "1e Planning Coherent Instruction",
+              "3e Responding Flexibly to Student Needs"
             ]
           },
           "tools": [
@@ -294,6 +323,11 @@
             "TEAM": [
               "Teacher Knowledge of Students",
               "Motivating Students"
+            ],
+            "FFT": [
+              "1b Knowing and Valuing Students",
+              "4c Engaging Families and Communities",
+              "4f Acting in Service of Students"
             ]
           },
           "tools": [
@@ -332,6 +366,9 @@
             ],
             "TEAM": [
               "Teacher Content Knowledge"
+            ],
+            "FFT": [
+              "1a Applying Knowledge of Content and Pedagogy"
             ]
           },
           "tools": [
@@ -362,6 +399,10 @@
             "TEAM": [
               "Standards and Objectives",
               "Instructional Plans"
+            ],
+            "FFT": [
+              "1c Setting Instructional Outcomes",
+              "1e Planning Coherent Instruction"
             ]
           },
           "tools": [
@@ -399,6 +440,10 @@
               "Problem-Solving",
               "Thinking",
               "Student Work"
+            ],
+            "FFT": [
+              "3c Engaging Students in Learning",
+              "1d Using Resources Effectively"
             ]
           },
           "tools": [
@@ -437,6 +482,11 @@
             "TEAM": [
               "Academic Feedback",
               "Teacher Knowledge of Students"
+            ],
+            "FFT": [
+              "3d Using Assessment for Learning",
+              "1f Designing and Analyzing Assessments",
+              "3e Responding Flexibly to Student Needs"
             ]
           },
           "tools": [
@@ -474,6 +524,9 @@
             "TEAM": [
               "Questioning",
               "Grouping Students"
+            ],
+            "FFT": [
+              "3b Using Questioning and Discussion Techniques"
             ]
           },
           "tools": [
@@ -515,6 +568,10 @@
             "TEAM": [
               "Presenting Instructional Content",
               "Teacher Content Knowledge"
+            ],
+            "FFT": [
+              "3a Communicating About Purpose and Content",
+              "1a Applying Knowledge of Content and Pedagogy"
             ]
           },
           "tools": [
@@ -548,6 +605,11 @@
               "Expectations",
               "Grouping Students",
               "Questioning"
+            ],
+            "FFT": [
+              "2a Cultivating Respectful and Affirming Environments",
+              "2b Fostering a Culture for Learning",
+              "4f Acting in Service of Students"
             ]
           },
           "tools": [
@@ -566,5 +628,55 @@
         }
       ]
     }
-  ]
+  ],
+  "alignment": {
+    "note": "TEAM and FFT were not used to derive the domains. They are mapped onto them afterward to show alignment.",
+    "lists": {
+      "TEAM": [
+        "Standards and Objectives",
+        "Motivating Students",
+        "Presenting Instructional Content",
+        "Lesson Structure and Pacing",
+        "Activities and Materials",
+        "Questioning",
+        "Academic Feedback",
+        "Grouping Students",
+        "Teacher Content Knowledge",
+        "Teacher Knowledge of Students",
+        "Thinking",
+        "Problem-Solving",
+        "Instructional Plans",
+        "Student Work",
+        "Assessment",
+        "Expectations",
+        "Managing Student Behavior",
+        "Environment",
+        "Respectful Culture"
+      ],
+      "FFT": [
+        "1a Applying Knowledge of Content and Pedagogy",
+        "1b Knowing and Valuing Students",
+        "1c Setting Instructional Outcomes",
+        "1d Using Resources Effectively",
+        "1e Planning Coherent Instruction",
+        "1f Designing and Analyzing Assessments",
+        "2a Cultivating Respectful and Affirming Environments",
+        "2b Fostering a Culture for Learning",
+        "2c Maintaining Purposeful Environments",
+        "2d Supporting Positive Student Behavior",
+        "2e Organizing Spaces for Learning",
+        "3a Communicating About Purpose and Content",
+        "3b Using Questioning and Discussion Techniques",
+        "3c Engaging Students in Learning",
+        "3d Using Assessment for Learning",
+        "3e Responding Flexibly to Student Needs",
+        "4a Engaging in Reflective Practice",
+        "4b Documenting Student Progress",
+        "4c Engaging Families and Communities",
+        "4d Contributing to School Community and Culture",
+        "4e Growing and Developing Professionally",
+        "4f Acting in Service of Students"
+      ]
+    }
+  }
 }

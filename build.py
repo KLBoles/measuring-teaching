@@ -337,7 +337,7 @@ def measured_table(items, by_id, how_label, depth=1):
 
 def build_domain(d, w, by_id):
     t = d["track"]
-    fw = "".join(f'<dt>{e(k)}</dt><dd>{"; ".join(e(x) for x in v)}</dd>' for k, v in d["frameworks"].items() if k != "TEAM")
+    fw = "".join(f'<dt>{e(k)}</dt><dd>{"; ".join(e(x) for x in v)}</dd>' for k, v in d["frameworks"].items() if k not in ("TEAM", "FFT"))
     team = "".join(f'<a class="tag tag-fft" href="../anchor.html#c{IND_BY_NAME[n]}">{e(n)}</a>' for n in d["frameworks"].get("TEAM", []))
     cov = ANCHOR.get("domain_coverage", {}).get(d["id"])
     cp_ids = d.get("generic_counterpart") or d.get("math_counterpart") or []
@@ -345,6 +345,7 @@ def build_domain(d, w, by_id):
     raw = json.loads((D / "raw" / f"dom_{d['id']}.json").read_text())
     c = raw["counts"]
     aside = f"""<aside class="lens-box"><h3>Where it appears in research frameworks</h3><dl class="fwlist">{fw or '<dd class="muted">—</dd>'}</dl>
+<h3>Danielson FFT (alignment)</h3><p class="note">{"; ".join(e(x) for x in d["frameworks"].get("FFT", [])) or "—"}</p>
 <h3>TEAM indicators</h3><div class="tags">{team or '<span class="muted">—</span>'}</div>
 {f'<p class="cov"><b>TEAM coverage: {e(cov[0])}.</b> {e(cov[1])}</p>' if cov else ''}
 <h3>Literature found (OpenAlex)</h3><p class="note">{c['pst']} papers with pre-service terms; {c['pst_measure']} of these also use measurement terms; {c['outcomes']} with student-outcome terms.</p></aside>"""
@@ -548,15 +549,19 @@ def build_program(by_id):
 def build_crosswalk(by_id):
     """Domain-by-framework table, plus every framework category and the domains it feeds (unmapped ones flagged)."""
     order = [("BASIC", "basicdims"), ("CLASS", "class"), ("HLP", "hlp"), ("NCTM", "nctm"), ("TRU", "tru"), ("MQI", "mqi")]
+    align = ["TEAM", "FFT"]
+    alists = DOMS.get("alignment", {}).get("lists", {})
     norm = lambda x: re.sub(r"\s*\(.*\)$", "", x).strip().lower()
     rows = []
     for t in DOMS["tracks"]:
-        rows.append(f'<tr class="grp"><th colspan="{len(order) + 1}">{e(t["name"])}</th></tr>')
+        rows.append(f'<tr class="grp"><th colspan="{len(order) + len(align) + 1}">{e(t["name"])}</th></tr>')
         for d in t["domains"]:
             cells = "".join("<td>" + "<br>".join(e(c) for c in d["frameworks"].get(k, [])) + "</td>" for k, _ in order)
+            cells += "".join('<td class="al">' + "<br>".join(e(c) for c in d["frameworks"].get(k, [])) + "</td>" for k in align)
             rows.append(f'<tr><th>{dchip(d["id"])}</th>{cells}</tr>')
-    head = "".join(f"<th>{e(k)}</th>" for k, _ in order)
-    table1 = f'<div class="xwrap"><table class="fwalk"><thead><tr><th>Domain</th>{head}</tr></thead><tbody>{"".join(rows)}</tbody></table></div>'
+    head = "".join(f"<th>{e(k)}</th>" for k, _ in order) + "".join(f'<th class="al">{e(k)}</th>' for k in align)
+    supra = f'<tr class="supra"><th></th><th colspan="{len(order)}">Research frameworks the domains were derived from</th><th class="al" colspan="{len(align)}">Evaluation rubrics: alignment only</th></tr>'
+    table1 = f'<div class="xwrap"><table class="fwalk"><thead>{supra}<tr><th>Domain</th>{head}</tr></thead><tbody>{"".join(rows)}</tbody></table></div>'
     blocks = []
     for k, mid in order:
         cats = by_id[mid].get("dimensions") or [] if mid in by_id else []
@@ -565,7 +570,14 @@ def build_crosswalk(by_id):
             hits = [d["id"] for t in DOMS["tracks"] for d in t["domains"] if any(norm(x) == norm(c) for x in d["frameworks"].get(k, []))]
             items.append(f'<li>{e(c)}: {" ".join(dchip(h) for h in hits) if hits else "<span class=\"unmapped\">not mapped to a domain</span>"}</li>')
         blocks.append(f'<div class="xw-fw"><h3>{e(DOMS["frameworks"][k] if isinstance(DOMS["frameworks"][k], str) else DOMS["frameworks"][k].get("name", k))}</h3><ul>{"".join(items)}</ul></div>')
-    return (f"<h3>Crosswalk: which framework categories feed each domain</h3>{table1}"
+    for k in align:
+        items = []
+        for c in alists.get(k, []):
+            hits = [d["id"] for t in DOMS["tracks"] for d in t["domains"] if c in d["frameworks"].get(k, [])]
+            items.append(f'<li>{e(c)}: {" ".join(dchip(h) for h in hits) if hits else "<span class=\"unmapped\">not mapped to a domain</span>"}</li>')
+        blocks.append(f'<div class="xw-fw al"><h3>{e(DOMS["frameworks"][k])} <span class="altag">alignment</span></h3><ul>{"".join(items)}</ul></div>')
+    return (f"<h3>Crosswalk: which framework categories feed each domain</h3>"
+            f'<p class="note">The six research frameworks on the left were used to derive the domains. The shaded columns show two evaluation rubrics, Tennessee\'s TEAM and Danielson\'s Framework for Teaching (2022), mapped onto the domains afterward. The domains line up with them, and could largely be reached from them together with the research frameworks, but neither rubric was used as the backbone. FFT is shown by component name only.</p>{table1}'
             f'<h3>Every framework category, and the domains it feeds</h3><p class="note">Categories marked "not mapped" are not represented in any domain.</p><div class="xw-grid">{"".join(blocks)}</div>')
 
 
@@ -586,7 +598,7 @@ def build_methods(ms):
 <li><b>Three general domains come from the three basic dimensions of teaching quality</b> (classroom management, student support, cognitive activation), which line up closely with the three CLASS domains.</li>
 <li><b>Five general domains group TeachingWorks' high-leverage practices</b> (2026 list): explaining; leading discussion; eliciting, assessment and feedback; planning; and learning about students and families.</li>
 <li><b>The mathematics domains follow NCTM's eight Mathematics Teaching Practices</b>, checked against the TRU dimensions and the MQI. Mathematical knowledge for teaching was added as a domain, and NCTM's three task-related practices were merged into one.</li>
-<li><b>TEAM was mapped onto the domains afterward</b>, for the alignment page. It did not shape them.</li>
+<li><b>TEAM and Danielson's Framework for Teaching were mapped onto the domains afterward</b> (shaded in the crosswalk). The domains line up with both rubrics and could largely be reached from them in combination with the research frameworks; they simply were not used as the backbone.</li>
 </ul>
 <p>The domains mix two kinds of category. The first three general domains are qualities of a lesson that observers rate; the others are practices a teacher carries out. That is one reason some domains overlap, such as cognitive activation and leading discussion. Some areas are not yet represented as domains: teaching students with disabilities and inclusive practice, supporting multilingual learners' language development, social-emotional learning, collaborating with colleagues, and reflecting on one's own teaching.</p>
 {crosswalk}
