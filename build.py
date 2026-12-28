@@ -42,7 +42,7 @@ PBTE = list(SITE["pbte_uses"])
 PST = ["Designed for PSTs", "Used or adapted with PSTs", "Little PST evidence found"]
 TRACK_PAGE = {"math": "math.html", "gen": "general.html"}
 TRACK_LABEL = {"math": "Mathematics", "gen": "General"}
-EVIDENCE = ["clinical", "coaching", "met", "mkt"]
+EVIDENCE = ["clinical", "coaching", "steval", "gpk", "met", "mkt"]
 EV_MATH = {"mkt"}
 MATH_TAG = '<span class="evtag">Mathematics</span>'
 
@@ -86,6 +86,7 @@ def load_pool():
 
 
 POOL = load_pool()
+EV_TITLES = {p.stem: json.loads(p.read_text())["title"] for p in (D / "evidence").glob("*.json")}
 DOMS_TRACK_NAME = {t["id"]: t["name"] for t in json.loads((D / "domains.json").read_text())["tracks"]}
 # Broken DOI landing pages: send readers to a working link instead (data/link_overrides.json)
 for _wid, _url in json.loads((D / "link_overrides.json").read_text()).items():
@@ -134,7 +135,7 @@ def load_json_dir(sub, ids):
 
 # ---------- shared rendering ----------
 
-NAV = [("index.html", "Home"), ("general.html", "Practice domains"), ("math.html", "Mathematics"),
+NAV = [("index.html", "Home"), ("program.html", "Program design"), ("general.html", "Practice domains"), ("math.html", "Mathematics"),
        ("evidence.html", "Evidence"), ("catalog.html", "Tool catalog"), ("anchor.html", "TEAM alignment"), ("methods.html", "Methods")]
 
 
@@ -279,6 +280,7 @@ def build_home(ms, writeups, evid):
     ev = "".join(f'<a class="dcard dcard-ev" href="evidence/{i}.html">{MATH_TAG if i in EV_MATH else ""}<h3>{e(evid[i]["title"])}</h3><p>{e(evid[i]["lede"])}</p></a>' for i in EVIDENCE if i in evid)
     body = f"""<section class="hero"><h1>{e(SITE['title'])}</h1><p class="lede">{e(SITE['home_lede'])}</p>
 {''.join(f'<p>{e(p)}</p>' for p in SITE['home_intro'])}</section>
+<section class="track"><div class="dgrid"><a class="dcard dcard-prog" href="program.html" style="grid-column:1/-1"><h3>Start here: designing a top-quality pre-service program</h3><p>Design principles, a way to assess candidates across the program, and the main parts of a program (curriculum, knowledge, approximations of practice, coaching, placements, assessment, knowing students, new technology), each with what research suggests, design moves, measures and open questions.</p></a></div></section>
 {''.join(track_panel(t) for t in DOMS['tracks'])}
 <section class="track"><h2><a href="evidence.html">Evidence on measuring teaching and preparing teachers</a></h2><div class="dgrid">{ev}</div></section>
 <section class="track"><h2>Tools and alignment</h2><div class="dgrid">
@@ -372,7 +374,8 @@ def build_evidence(evid, by_id):
             continue
         v = evid[i]
         secs = "".join(f'<h2>{e(s["heading"])}</h2>{paras(s["paragraphs"])}' for s in v["sections"])
-        body = f"""<p class="crumbs"><a href="../evidence.html">Evidence</a></p><h1>{e(v['title'])}</h1><p class="lede">{e(v['lede'])}</p>
+        tool_link = (f'<p class="counterpart">Catalog entry: {mchip(by_id[i], 1)}</p>' if i in by_id and i != "met" else "")
+        body = f"""<p class="crumbs"><a href="../evidence.html">Evidence</a></p><h1>{e(v['title'])}</h1><p class="lede">{e(v['lede'])}</p>{tool_link}
 {secs}{('<h2>Measures at a glance</h2>' + measured_table(v['measured'], by_id, 'What it measures and how')) if v.get('measured') else ''}<div class="implications"><h2>What this means for pre-service teacher education</h2>{lst(v.get('implications', []))}</div>
 <h2>Key papers</h2>{refs(v.get('key_papers', []))}{verify_box(v.get('verify', []))}"""
         (OUT / "evidence" / f"{i}.html").write_text(page(v["title"], body, depth=1, active="evidence.html"))
@@ -424,7 +427,8 @@ def build_measure(m, by_id, prev, nxt):
     pst_status = "" if m.get("kind") == "evidence" else f'<p><b>{e(m["preservice_status"])}.</b></p>'
     pst_section = (f'<h2>Use with pre-service teachers</h2>{pst_status}<p>{inline_cites(m.get("preservice_notes", ""))}</p>'
                    if m.get("preservice_notes") and not m.get("extended") else "")
-    ev_link = f'<p class="counterpart">Evidence page: <a href="../evidence/met.html">The MET project</a></p>' if m["id"] == "met" else ""
+    ev_link = (f'<p class="counterpart">Evidence page: <a href="../evidence/{m["id"]}.html">{e(EV_TITLES[m["id"]])}</a></p>'
+               if m["id"] in EV_TITLES else "")
     body = f"""<p class="crumbs"><a href="../catalog.html">Tool catalog</a> › {e(m['category'])}</p>
 <header class="m-head">{badges(m)}<h1>{e(m['name'])}</h1></header>
 <p class="lede">{e(m['summary'])}</p>{ev_link}
@@ -496,6 +500,48 @@ def build_lenses(ms):
     (OUT / "lenses.html").write_text(page("Lenses", body))
 
 
+def linkify(html, depth=0):
+    """[[path|label]] in already-escaped text becomes a link to a site page."""
+    pre = "../" * depth
+    return re.sub(r"\[\[([^|\]]+)\|([^\]]+)\]\]", lambda mt: f'<a href="{pre}{mt.group(1)}">{mt.group(2)}</a>', html)
+
+
+def rich(t):
+    return linkify(inline_cites(t))
+
+
+def build_program(by_id):
+    f = D / "program.json"
+    if not f.exists():
+        print("note: program.json not written yet")
+        return
+    P = json.loads(f.read_text())
+    tools = lambda ids: " ".join(mchip(by_id[i]) for i in ids if i in by_id)
+    princ = "".join(f'<div class="princ"><h3>{e(p["head"])}</h3><p>{rich(p["text"])}</p></div>' for p in P["principles"])
+    prow = "".join(f'<tr><th>{e(r["stage"])}</th><td>{rich(r["learning"])}</td><td>{rich(r["measure"])}</td><td class="tchips">{tools(r.get("tools", []))}</td><td>{rich(r["use"])}</td></tr>'
+                   for r in P["pathway"]["rows"])
+    toc = "".join(f'<li><a href="#{c["id"]}">{e(c["heading"])}</a></li>' for c in P["components"])
+    comps = []
+    for c in P["components"]:
+        ul = lambda items: "<ul>" + "".join(f"<li>{rich(x)}</li>" for x in items) + "</ul>" if items else ""
+        pages = " · ".join(f'<a href="{e(p["href"])}">{e(p["label"])}</a>' for p in c.get("pages", []))
+        comps.append(f"""<section class="comp" id="{c['id']}"><h2>{e(c['heading'])}</h2><p class="comp-sum">{rich(c['summary'])}</p>
+<div class="comp-grid"><div><h3>What the research suggests</h3>{ul(c['research'])}</div><div><h3>Design moves</h3>{ul(c['design'])}</div></div>
+{f'<p class="comp-tools"><b>Measures to use:</b> {tools(c["tools"])}</p>' if c.get("tools") else ''}
+{f'<div class="comp-open"><h3>Open questions</h3>{ul(c["open"])}</div>' if c.get("open") else ''}
+{f'<p class="comp-more">Go deeper: {pages}</p>' if pages else ''}</section>""")
+    body = f"""<h1>{e(P['title'])}</h1><p class="lede">{rich(P['lede'])}</p>{''.join(f'<p>{rich(x)}</p>' for x in P.get('intro', []))}
+<nav class="toc"><h3>On this page</h3><ol><li><a href="#principles">Design principles</a></li><li><a href="#pathway">Assessing candidates across the program</a></li>{toc}<li><a href="#limits">Where the research runs out</a></li></ol></nav>
+<h2 id="principles">Design principles</h2><div class="princ-grid">{princ}</div>
+<h2 id="pathway">Assessing candidates across the program</h2><p>{rich(P['pathway']['intro'])}</p>
+<div class="xwrap"><table class="pathway"><thead><tr><th>Stage</th><th>What candidates are learning</th><th>What to look at</th><th>Tools</th><th>How to use it</th></tr></thead><tbody>{prow}</tbody></table></div>
+{''.join(comps)}
+<h2 id="limits">Where the research runs out</h2><p>{rich(P['limits_intro'])}</p><ul>{''.join(f'<li>{rich(x)}</li>' for x in P['limits'])}</ul>
+{verify_box(P.get('verify', []))}"""
+    check_ids(P, "program")
+    (OUT / "program.html").write_text(page(P["title"], body, active="program.html"))
+
+
 def build_methods(ms):
     rows = "".join(f'<tr><td>{mchip(m)}</td><td><code>{e(m["_query"])}</code></td>'
                    f'<td class="n">{m["_raw"]["counts"]["all"]}</td><td class="n">{m["_raw"]["counts"]["preservice"]}</td><td class="n">{m["_raw"]["counts"]["preservice_math"]}</td></tr>' for m in ms)
@@ -517,7 +563,7 @@ def build_methods(ms):
 </ul>
 <p>Mathematics domains also required mathematics terms. Write-ups were drafted with AI assistance from these records and the catalog's records, and every citation resolves to a harvested record.</p>
 <div class="xwrap"><table class="courses"><thead><tr><th>Domain</th><th>Search (title & abstract)</th><th>Pre-service</th><th>+ measurement</th><th>+ student outcomes</th></tr></thead><tbody>{''.join(drows)}</tbody></table></div>
-<h2>Evidence pages</h2><p>The MKT page draws on Heather C. Hill's works (all, via OpenAlex author records) and a search for MKT/PCK and student achievement or instructional quality. The clinical-preparation page draws on Matthew Ronfeldt's works (via OpenAlex author records) and a search on student teaching, placements and cooperating teachers. The MET page draws on a search for the Measures of Effective Teaching project. The coaching page draws on searches for coaching, mentoring and supervision of pre-service teachers, ways of coaching (such as bug-in-ear, video and coached rehearsal), cooperating teachers and supervisors, in-service coaching effects and mathematics coaching, plus four foundational works looked up by title.</p>
+<h2>Evidence pages</h2><p>The MKT page draws on Heather C. Hill's works (all, via OpenAlex author records) and a search for MKT/PCK and student achievement or instructional quality. The clinical-preparation page draws on Matthew Ronfeldt's works (via OpenAlex author records) and a search on student teaching, placements and cooperating teachers. The MET page draws on a search for the Measures of Effective Teaching project. The general pedagogical knowledge page draws on searches for general pedagogical (pedagogical-psychological) knowledge, alone and with pre-service and outcome terms, plus three foundational works looked up by title. The student-teaching evaluation page draws on searches for student-teaching ratings with predictive-validity, instrument-quality and rater-agreement terms. The coaching page draws on searches for coaching, mentoring and supervision of pre-service teachers, ways of coaching (such as bug-in-ear, video and coached rehearsal), cooperating teachers and supervisors, in-service coaching effects and mathematics coaching, plus four foundational works looked up by title.</p>
 <h2>Tool catalog</h2>
 <p>Each tool has a search expression. It was run against titles and abstracts in OpenAlex in four ways:</p>
 <ul>
@@ -570,6 +616,7 @@ def main():
     build_anchor(by_id)
     build_lenses(ms)
     build_methods(ms)
+    build_program(by_id)
     (OUT / ".nojekyll").write_text("")
     print(f"built {len(ms)} tools, {len(DOM_BY_ID)} domains ({len(writeups)} written), {len(evid)} evidence pages")
 

@@ -41,25 +41,61 @@
   ],
   "implications": [
     "Choose placement schools for how well they function as workplaces (teacher collaboration, achievement growth, retention), not only for their demographics. Experimental evidence shows that better placement sites improve candidates' growth during student teaching (W1904152819, W2053081391, W4211086028).",
-    "Recruit mathematics cooperating teachers on evidence of instructional effectiveness rather than years of experience. Administrative-data recommendation lists are a tested, low-cost way to do this (W2757040270, W2982167029, W4390822524).",
-    "Ask mentors to coach, not only to model, and give them specific mathematics coaching foci. Coaching predicted candidates' preparedness and first-year ratings, but generic mentor PD did not change candidates' outcomes, so program-specific content may be needed (W2885341248, W4252017123, W4384522270).",
+    "Recruit cooperating teachers on evidence of instructional effectiveness rather than years of experience. Administrative-data recommendation lists are a tested, low-cost way to do this (W2757040270, W2982167029, W4390822524).",
+    "Ask mentors to coach, not only to model, and give them specific coaching foci (for mathematics, content-specific ones). Coaching predicted candidates' preparedness and first-year ratings, but generic mentor PD did not change candidates' outcomes, so program-specific content may be needed (W2885341248, W4252017123, W4384522270).",
     "Give candidates real instructional responsibility during student teaching and pair it with methods coursework. Responsibility and methods work, not just weeks in the field, were related to knowledge, preparedness and retention (W2042325631, W2280497078).",
-    "Use completers' TEAM observation ratings and growth as one program-improvement signal, alongside mathematics-specific evidence. Programs can be distinguished this way, but ratings carry bias and say little about mathematics teaching (W2430101341, W3193442609, W2556979109, W4200031854).",
+    "Use completers' TEAM observation ratings and growth as one program-improvement signal, alongside subject-specific evidence. Programs can be distinguished this way, but ratings carry bias and say little about subject-specific teaching such as mathematics (W2430101341, W3193442609, W2556979109, W4200031854).",
     "Watch STEM completers' early-career growth and classroom management specifically. Tennessee STEM teachers improved more slowly, and management struggles predicted attrition (W3202041363, W4406244212)."
   ],
   "key_papers": [
-    {"openalex": "https://openalex.org/W2053081391", "why": "Placement-school characteristics predict retention and effectiveness (NYC)"},
-    {"openalex": "https://openalex.org/W1904152819", "why": "Placement schools with strong collaboration produce more effective teachers"},
-    {"openalex": "https://openalex.org/W2757040270", "why": "More effective cooperating teachers produce more effective graduates (Tennessee)"},
-    {"openalex": "https://openalex.org/W2982167029", "why": "Randomized test of recruiting effective mentors (Mentors Matter)"},
-    {"openalex": "https://openalex.org/W4390822524", "why": "Mentors Matter replication with student-teaching ratings as outcomes"},
-    {"openalex": "https://openalex.org/W4211086028", "why": "Experimental assignment to stronger placements improves candidate growth (with Goldhaber)"},
-    {"openalex": "https://openalex.org/W2754102732", "why": "Goldhaber, Krieg and Theobald: match between placement and first-job demographics"},
-    {"openalex": "https://openalex.org/W2885341248", "why": "Cooperating teachers as models and coaches"},
-    {"openalex": "https://openalex.org/W2280497078", "why": "More practice teaching and methods coursework predict preparedness and retention"},
-    {"openalex": "https://openalex.org/W2430101341", "why": "Evaluating Tennessee programs with completers' observation ratings"},
-    {"openalex": "https://openalex.org/W3193442609", "why": "Programs differ in graduates' early-career growth"},
-    {"openalex": "https://openalex.org/W4252017123", "why": "Preparation features predicting first-year observation ratings (Chicago)"}
+    {
+      "openalex": "https://openalex.org/W2053081391",
+      "why": "Placement-school characteristics predict retention and effectiveness (NYC)"
+    },
+    {
+      "openalex": "https://openalex.org/W1904152819",
+      "why": "Placement schools with strong collaboration produce more effective teachers"
+    },
+    {
+      "openalex": "https://openalex.org/W2757040270",
+      "why": "More effective cooperating teachers produce more effective graduates (Tennessee)"
+    },
+    {
+      "openalex": "https://openalex.org/W2982167029",
+      "why": "Randomized test of recruiting effective mentors (Mentors Matter)"
+    },
+    {
+      "openalex": "https://openalex.org/W4390822524",
+      "why": "Mentors Matter replication with student-teaching ratings as outcomes"
+    },
+    {
+      "openalex": "https://openalex.org/W4211086028",
+      "why": "Experimental assignment to stronger placements improves candidate growth (with Goldhaber)"
+    },
+    {
+      "openalex": "https://openalex.org/W2754102732",
+      "why": "Goldhaber, Krieg and Theobald: match between placement and first-job demographics"
+    },
+    {
+      "openalex": "https://openalex.org/W2885341248",
+      "why": "Cooperating teachers as models and coaches"
+    },
+    {
+      "openalex": "https://openalex.org/W2280497078",
+      "why": "More practice teaching and methods coursework predict preparedness and retention"
+    },
+    {
+      "openalex": "https://openalex.org/W2430101341",
+      "why": "Evaluating Tennessee programs with completers' observation ratings"
+    },
+    {
+      "openalex": "https://openalex.org/W3193442609",
+      "why": "Programs differ in graduates' early-career growth"
+    },
+    {
+      "openalex": "https://openalex.org/W4252017123",
+      "why": "Preparation features predicting first-year observation ratings (Chicago)"
+    }
   ],
   "verify": [
     "Ronfeldt and Reininger, 'More or better student teaching?' (W1994301784): no abstract. It is commonly summarized as finding that the quality of student teaching mattered more than its length, which should be checked before stating it.",

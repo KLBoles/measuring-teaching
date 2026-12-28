@@ -48,7 +48,10 @@
             "qti",
             "profvision",
             "sjt",
-            "mtp"
+            "mtp",
+            "gpk",
+            "steval",
+            "dmee"
           ],
           "math_counterpart": [],
           "q": "(\"classroom management\" OR \"classroom organization\" OR \"behavior management\" OR \"behaviour management\")"
@@ -87,7 +90,9 @@
             "profvision",
             "sjt",
             "mtp",
-            "criop"
+            "criop",
+            "steval",
+            "dmee"
           ],
           "math_counterpart": [
             "m-equity"
@@ -154,7 +159,8 @@
             "fft",
             "cpast",
             "tripod",
-            "istof"
+            "istof",
+            "dmee"
           ],
           "math_counterpart": [
             "m-representations"
@@ -188,7 +194,8 @@
             "fft",
             "mixedreality",
             "tseda",
-            "rehearsal"
+            "rehearsal",
+            "dmee"
           ],
           "math_counterpart": [
             "m-discourse"
@@ -225,7 +232,10 @@
             "csas",
             "profvision",
             "clinsim",
-            "farrop"
+            "farrop",
+            "gpk",
+            "steval",
+            "dmee"
           ],
           "math_counterpart": [
             "m-eliciting"
@@ -254,7 +264,9 @@
             "rtop",
             "stemop",
             "hlp",
-            "lessonplan"
+            "lessonplan",
+            "gpk",
+            "steval"
           ],
           "math_counterpart": [
             "m-goals"

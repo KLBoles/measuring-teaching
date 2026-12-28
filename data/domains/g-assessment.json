@@ -129,6 +129,30 @@
         "W3034015598",
         "W7151746763"
       ]
+    },
+    {
+      "tool": "gpk",
+      "how": "GPK tests include knowledge of classroom assessment. The PPK test covers it, and the OECD ITEL Teacher Knowledge Survey has an assessment domain.",
+      "cites": [
+        "W2004587743",
+        "W2763967182"
+      ]
+    },
+    {
+      "tool": "steval",
+      "how": "Assessment is a standard domain of student-teaching forms. Examples are the assessment domain of a validated 30-competency instrument and the assessment ratings used to compare PDS and non-PDS candidates.",
+      "cites": [
+        "W7128502725",
+        "W2129054754"
+      ]
+    },
+    {
+      "tool": "dmee",
+      "how": "Assessment is one of the eight DMEE teacher factors, rated by observers and in the student questionnaire. A review of formative assessment recommends the related dynamic approach to professional development for improving teachers' assessment practice.",
+      "cites": [
+        "W2095611016",
+        "W4413098927"
+      ]
     }
   ],
   "pst_research": [

@@ -242,6 +242,21 @@
    "id": "mtp",
    "name": "MyTeachingPartner (CLASS-based video coaching)",
    "q": "\"MyTeachingPartner\" OR \"My Teaching Partner\""
+  },
+  {
+   "id": "gpk",
+   "name": "General pedagogical knowledge tests",
+   "q": "\"general pedagogical knowledge\" OR \"pedagogical-psychological knowledge\" OR \"pedagogical/psychological knowledge\" OR \"pedagogical and psychological knowledge\""
+  },
+  {
+   "id": "steval",
+   "name": "Student-teaching evaluation forms (supervisor and mentor ratings)",
+   "q": "\"student teaching evaluation\" OR \"student teaching evaluations\" OR \"student teacher evaluation\" OR \"evaluations of student teachers\" OR \"student teaching ratings\" OR \"student teaching performance\" OR \"student teacher performance evaluation\""
+  },
+  {
+   "id": "dmee",
+   "name": "Dynamic Model of Educational Effectiveness observation instruments",
+   "q": "\"dynamic model of educational effectiveness\" OR \"dynamic approach to teacher professional development\""
   }
  ],
  "excluded": [

@@ -1,0 +1,122 @@
+{
+  "id": "gpk",
+  "name": "General pedagogical knowledge tests",
+  "short": "GPK tests",
+  "kind": "measure",
+  "category": "Knowledge assessment",
+  "subject": "Content-general",
+  "grades": "Teachers of any subject and phase (the tests assess teachers, not a grade band); versions have been used with pre-service teachers of mathematics, English, German, physics and early literacy",
+  "developer": "Several research teams, most of them in Germany. The TEDS-M GPK test was developed in Germany, Taiwan and the United States (König, Blömeke and colleagues); a pedagogical/psychological knowledge (PPK) test was developed by Voss, Kunter and Baumert; the OECD's ITEL Teacher Knowledge Survey piloted an internationally comparative GPK instrument.",
+  "summary": "General pedagogical knowledge (GPK) is the knowledge teachers need to create and run teaching–learning situations across subjects, such as knowledge of classroom management, teaching methods, classroom assessment and student heterogeneity. GPK tests measure this knowledge directly with standardized items rather than self-report. Most were built to study how much candidates learn in teacher education and how that knowledge relates to instructional quality. Newer situated versions use short classroom videos to ask what a teacher perceives, how they interpret it and what they would do.",
+  "dimensions": [
+    "PPK test (Voss, Kunter and Baumert): classroom management, teaching methods, classroom assessment, student heterogeneity",
+    "OECD ITEL Teacher Knowledge Survey: assessment, instructional processes, learning processes",
+    "TEDS-M GPK test: four task-based and three cognitive subdimensions (names not given in the harvested abstracts)"
+  ],
+  "format": "Standardized paper-and-pencil or online tests. The PPK test has 39 items of three types: multiple-choice, short-answer and video-based (W2004587743). Situated, video-based companions include a classroom management expertise (CME) test built on four video clips of transitions, instructional time, student behavior and feedback, scored for accuracy of perception, holistic perception and justification of action (W1987571116), and CME-Decide, in which pre-service teachers watch 12 short clips and say what they would do (W4389264473). Open responses need trained scorers and a coding manual.",
+  "practice_domains": [
+    "Classroom environment & management",
+    "Formative assessment & feedback",
+    "Planning"
+  ],
+  "tq_layer": [
+    "Knowledge for teaching",
+    "Situated perception & decision-making"
+  ],
+  "pbte_uses": [
+    "Program improvement & research"
+  ],
+  "preservice_status": "Designed for PSTs",
+  "preservice_notes": "GPK tests were built mainly for teacher candidates. In TEDS-M, representative samples of future middle school teachers in Germany, Taiwan and the United States took the GPK test; U.S. candidates scored lower overall but showed a relative strength in generating strategies for classroom situations (W1988531176). Studies of 1,347 student teachers in 37 German and Austrian programs linked knowledge gains to opportunities to learn about adaptivity and lesson structuring (W2605286569), and a five-wave study found that GPK rises across university study and then flattens (W4399009392). Candidates' GPK of adaptivity predicted the adaptivity of their written lesson plans during induction (W3017508431). Knowledge growth stopped at the move from university into teaching practice (W4391360967).",
+  "evidence_notes": "Validation of the PPK test with 746 German teacher candidates supported its expected relations with other constructs, separated it from general reasoning and subject-specific knowledge, and linked it to students' ratings of instructional quality (W2004587743). GPK can be separated empirically from pedagogical content knowledge in German, English and mathematics (W4291805624), and the TEDS-M data supported a multidimensional GPK structure (W1988531176). Among 246 Austrian in-service teachers, GPK predicted student-rated classroom management, clarity and teacher–student relationships after controlling for personality and experience (W2495582704). A meta-analysis reported effects of GPK on teaching quality (d = .64) and student outcomes (d = .26) (W2995062861). Not every study agrees: in an Estonian sample, self-efficacy mattered more than GPK for self-reported instructional quality (W4391323680).",
+  "access": "Varies/unclear",
+  "access_note": "These are research instruments. Item pools and scoring manuals are held by the research teams, and access terms were not stated in the harvested abstracts.",
+  "considerations": [
+    "A GPK test shows what candidates know about teaching, not whether they can enact it. Pair it with observation or an approximation of practice; the review evidence stresses that teachers also need skills to turn knowledge into practice (W2995062861).",
+    "Results are most useful at program level: they let you compare cohorts or courses and see which opportunities to learn are associated with knowledge gains (W2605286569). They are less suited to decisions about individual candidates.",
+    "Most tests were developed in Germany and in German-language systems. Items about school organization and the answer keys need checking before use in other contexts (W1988531176).",
+    "Video-based classroom management tests add situated perception and decision-making to a declarative test, and they correlate with it only moderately (W1987571116, W4389264473).",
+    "Test at several points. Growth flattens late in a program and can stall at the move into teaching (W4399009392, W4391360967)."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W2004587743",
+      "why": "Construction and validation of the pedagogical/psychological knowledge (PPK) test with 746 teacher candidates"
+    },
+    {
+      "openalex": "https://openalex.org/W1988531176",
+      "why": "TEDS-M GPK test: framework, subdimensions and comparison of future teachers in the U.S., Germany and Taiwan"
+    },
+    {
+      "openalex": "https://openalex.org/W4291805624",
+      "why": "GPK separable from PCK among 889 pre-service teachers of German, English and mathematics"
+    },
+    {
+      "openalex": "https://openalex.org/W2495582704",
+      "why": "GPK as a predictor of student-rated instructional quality"
+    },
+    {
+      "openalex": "https://openalex.org/W1987571116",
+      "why": "Video-based classroom management expertise (CME) test: reliability and relation to GPK"
+    },
+    {
+      "openalex": "https://openalex.org/W2763967182",
+      "why": "OECD ITEL Teacher Knowledge Survey pilot: an internationally comparative GPK instrument"
+    },
+    {
+      "openalex": "https://openalex.org/W4223657164",
+      "why": "Systematic review of how GPK has been defined and assessed"
+    },
+    {
+      "openalex": "https://openalex.org/W2995062861",
+      "why": "Meta-analysis of GPK effects on teaching quality and student outcomes"
+    }
+  ],
+  "pst_papers": [
+    {
+      "openalex": "https://openalex.org/W2004587743",
+      "why": "746 German teacher candidates in the validation study"
+    },
+    {
+      "openalex": "https://openalex.org/W1988531176",
+      "why": "Representative samples of future middle school teachers in three countries"
+    },
+    {
+      "openalex": "https://openalex.org/W2605286569",
+      "why": "1,347 student teachers from 37 programs, tested at two time points"
+    },
+    {
+      "openalex": "https://openalex.org/W4399009392",
+      "why": "Pre-service teachers' GPK tracked over five annual measurement points"
+    },
+    {
+      "openalex": "https://openalex.org/W3017508431",
+      "why": "172 pre-service teachers' GPK and the adaptivity of their demonstration-lesson plans"
+    },
+    {
+      "openalex": "https://openalex.org/W4389264473",
+      "why": "CME-Decide video test with 284 pre-service teachers"
+    },
+    {
+      "openalex": "https://openalex.org/W1924466084",
+      "why": "53 teacher candidates' declarative knowledge and professional vision before and after courses on teaching and learning"
+    },
+    {
+      "openalex": "https://openalex.org/W4391360967",
+      "why": "191 teachers tested from entry to teacher education into teaching"
+    }
+  ],
+  "related": [
+    "mkt",
+    "ckt",
+    "profvision",
+    "sjt"
+  ],
+  "verify": [
+    "Whether the Voss, Kunter and Baumert PPK test (W2004587743) is the COACTIV-R instrument. The abstract does not name COACTIV.",
+    "The BilWiss educational-knowledge test does not appear in the harvested literature. Its relation to the PPK and TEDS-M tests is unconfirmed.",
+    "The names of the TEDS-M GPK subdimensions. The abstract says only that there are four task-based and three cognitive subdimensions (W1988531176).",
+    "Whether any GPK test, its items or its scoring manual is available to programs outside the research teams.",
+    "The video-based GPK study by König, Blömeke and colleagues (W2014732501) and the pre-service GPK, self-efficacy and practice study (W2765246698) have no harvested abstracts, so their findings are not described here."
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "id": "steval",
+  "name": "Student-teaching evaluation forms (supervisor and mentor ratings)",
+  "short": "Student-teaching evaluations",
+  "kind": "measure",
+  "category": "Observation protocol",
+  "subject": "Content-general",
+  "grades": "Pre-K–12 (all licensure areas)",
+  "developer": "Usually an individual preparation program or a state. Examples in the harvested literature include program forms aligned to INTASC standards, a university supervisor form built on Danielson's Framework for Teaching, the Iowa Department of Education Student Teacher Evaluation (IDESTE), the Missouri Educator Evaluation System (MEES) as used in student teaching, and the InClass scale for classroom management in inclusive schools.",
+  "summary": "These are the rating forms that university supervisors and cooperating (mentor) teachers complete during student teaching and other clinical placements. Their ratings rest on repeated observation of the candidate and on working with them over the placement. Almost every program uses one, and the forms usually cover planning, instruction, classroom management, assessment and professionalism. Unlike research protocols, most are built locally, and their quality depends heavily on how raters are prepared and how well the items match the program's goals.",
+  "dimensions": [],
+  "format": "A rubric or Likert-type form, typically completed by both the university supervisor and the cooperating teacher, and sometimes also by the candidate as a self-assessment. Content and scales vary. One program's form has 30 competencies in four domains (planning, onstage teaching, assessment, professionalism) (W7128502725). The Iowa state form uses a 5-point scale (W196870119), and MEES is scored 0–4 by two evaluators (W7155755482). InClass has three scales: adaptive teaching, relationships and behavior management (W4392054927).",
+  "practice_domains": [
+    "Planning",
+    "Classroom environment & management",
+    "Formative assessment & feedback",
+    "Relational & emotional support"
+  ],
+  "tq_layer": [
+    "Enacted instructional practice"
+  ],
+  "pbte_uses": [
+    "Field observation (practicum/student teaching)",
+    "Feedback & coaching",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Designed for PSTs",
+  "preservice_notes": "These forms exist only for candidates in clinical practice. Programs also use the ratings as outcome data. Candidates placed in professional development schools were rated higher than other candidates on planning, instruction, management and assessment (W2129054754). Studies of admission criteria found that basic-skills test scores did not predict student-teaching ratings (W1999591673), and GPA was related to cooperating-teacher ratings of lesson planning (W314966764). Some forms are designed for formative use: InClass was built so that student teachers can observe, evaluate and reflect on classroom management with heterogeneous groups, and it was tested with 480 interns (W4392054927). Rating by videoconference agreed with on-site observation 86% of the time (W2158329524).",
+  "evidence_notes": "Evidence on the quality of these ratings is mixed and mostly comes from single programs. Cooperating-teacher reports showed strong leniency and halo effects. Ratings bunched at the top, which made comparisons between candidates inappropriate (W1982999696, W2164419245). On the Iowa form, about 60% of scores were the maximum (W196870119). Cooperating teachers tended to rate higher than college supervisors (W95537652), and supervisor–mentor agreement varies from pair to pair (W2120556400, W4396241944). After calibration training, supervisors' ratings of recorded lessons were reliable overall (Rel = .95), but supervisors differed in severity and some were not self-consistent (W4296865344). A factor analysis partly confirmed one program's four-domain structure (W7128502725). A survey of program handbooks found that the outcomes the forms rated often did not match the programs' stated goals (W2725566636).",
+  "access": "Varies/unclear",
+  "access_note": "Most forms are owned by programs or states and shared on request. Published examples appear in some reports, such as the Danielson-based USER instrument (W146882415).",
+  "considerations": [
+    "Expect leniency and ceiling effects, and plan for them. Behavioral descriptors on the form did not remove leniency and halo in one study (W2164419245), so also train and calibrate raters on shared video and look at score distributions before treating ratings as evidence (W1982999696, W4296865344).",
+    "Check supervisor–mentor agreement pair by pair, not only in aggregate. The pairs that disagree are where conversations about expectations pay off (W2120556400, W4396241944).",
+    "Map each item to a program goal and drop items that do not serve one; mismatches between the two are common (W2725566636).",
+    "A local form is rarely validated. A researched rubric such as CPAST, TEAM or the Framework for Teaching may serve better, or a local form can be checked against one (W146882415).",
+    "The forms are content-general. Add subject-specific look-fors, for mathematics or other subjects, if you want feedback on the quality of the content taught."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W1982999696",
+      "why": "Leniency and halo effects in Likert-type cooperating-teacher reports"
+    },
+    {
+      "openalex": "https://openalex.org/W7128502725",
+      "why": "Factor-analytic validation of a 30-competency student teaching evaluation instrument"
+    },
+    {
+      "openalex": "https://openalex.org/W4296865344",
+      "why": "Many-facet Rasch analysis of supervisor ratings after calibration training"
+    },
+    {
+      "openalex": "https://openalex.org/W2120556400",
+      "why": "Inter-rater reliability between supervisors and cooperating teachers, analysed by matched pair"
+    },
+    {
+      "openalex": "https://openalex.org/W4396241944",
+      "why": "Methods for assessing mentor–supervisor agreement for program improvement"
+    },
+    {
+      "openalex": "https://openalex.org/W95537652",
+      "why": "Cooperating teachers' and college supervisors' final ratings compared"
+    },
+    {
+      "openalex": "https://openalex.org/W196870119",
+      "why": "Reliability, validity and ceiling effects of a state student teacher evaluation (IDESTE)"
+    },
+    {
+      "openalex": "https://openalex.org/W2725566636",
+      "why": "Handbook analysis: congruence between program goals and evaluated outcomes"
+    }
+  ],
+  "pst_papers": [
+    {
+      "openalex": "https://openalex.org/W4392054927",
+      "why": "InClass classroom-management scale validated with 480 student teachers in internships"
+    },
+    {
+      "openalex": "https://openalex.org/W146882415",
+      "why": "Danielson-based supervisor, cooperating teacher and self-report forms for 33 student teachers"
+    },
+    {
+      "openalex": "https://openalex.org/W2129054754",
+      "why": "Student teaching evaluations used to compare PDS and non-PDS candidates"
+    },
+    {
+      "openalex": "https://openalex.org/W1999591673",
+      "why": "Student-teaching ratings of 1,062 graduates as the outcome in an admission-test validity study"
+    },
+    {
+      "openalex": "https://openalex.org/W314966764",
+      "why": "Cooperating-teacher final evaluations related to GPA and Praxis I scores"
+    },
+    {
+      "openalex": "https://openalex.org/W2168526151",
+      "why": "Supervisor and cooperating teacher ratings related to candidates' emotional intelligence"
+    },
+    {
+      "openalex": "https://openalex.org/W2158329524",
+      "why": "On-site and videoconference supervisors' agreement when observing pre-service special educators"
+    },
+    {
+      "openalex": "https://openalex.org/W21928177",
+      "why": "Reliability of cooperating-teacher observations with a Direct Instruction checklist"
+    }
+  ],
+  "related": [
+    "cpast",
+    "team",
+    "fft"
+  ],
+  "verify": [
+    "The harvest for this tool was very noisy. Most hits for 'student teaching evaluation' concern college students' evaluations of their instructors, or are off topic altogether (medicine, for example). Only the studies cited here concern ratings of student teachers.",
+    "Whether student-teaching ratings predict later effectiveness as a teacher. One 1981 dissertation (W2951235776) addresses this, but its abstract reports no results, so predictive validity is not established here.",
+    "The MEES study (W7155755482) abstract describes planned analyses. Its findings are not reported.",
+    "Many of the sources are dissertations, ERIC reports or single-program studies. Check the full texts before citing specific figures."
+  ]
+}

@@ -1,0 +1,944 @@
+{
+ "id": "steval",
+ "name": "Student-teaching evaluation forms (supervisor and mentor ratings)",
+ "query": "\"student teaching evaluation\" OR \"student teaching evaluations\" OR \"student teacher evaluation\" OR \"evaluations of student teachers\" OR \"student teaching ratings\" OR \"student teaching performance\" OR \"student teacher performance evaluation\"",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 583,
+  "preservice": 583,
+  "preservice_math": 31
+ },
+ "by_year": {
+  "2024": 24,
+  "2025": 24,
+  "2014": 22,
+  "2026": 21,
+  "2023": 20,
+  "2019": 19,
+  "2015": 18,
+  "2016": 18,
+  "2010": 17,
+  "2017": 17,
+  "2020": 16,
+  "2009": 15,
+  "2018": 14,
+  "1994": 13,
+  "2022": 13,
+  "1991": 12,
+  "2003": 12,
+  "2011": 12,
+  "2012": 12,
+  "2013": 12,
+  "2021": 12,
+  "2008": 11,
+  "1990": 9,
+  "2006": 9,
+  "1980": 8,
+  "1981": 8,
+  "1985": 8,
+  "1996": 8,
+  "2002": 8,
+  "2007": 8,
+  "1973": 7,
+  "1974": 7,
+  "1978": 7,
+  "1986": 7,
+  "1987": 7,
+  "1997": 7,
+  "1971": 6,
+  "1972": 6,
+  "1977": 6,
+  "1988": 6,
+  "1989": 6,
+  "1992": 6,
+  "1993": 6,
+  "1999": 6,
+  "1968": 5,
+  "1969": 5,
+  "1982": 5,
+  "2000": 5,
+  "2004": 5,
+  "1967": 4,
+  "1979": 4,
+  "1983": 4,
+  "2001": 4,
+  "2005": 4,
+  "1964": 3,
+  "1975": 3,
+  "1976": 3,
+  "1984": 3,
+  "1950": 2,
+  "1959": 2,
+  "1963": 2,
+  "1970": 2,
+  "1998": 2,
+  "1937": 1,
+  "1951": 1,
+  "1956": 1,
+  "1962": 1,
+  "1966": 1,
+  "1995": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W1545131993",
+   "doi": null,
+   "title": "Curriculum: Foundations, Principles, and Issues",
+   "year": 1988,
+   "cited_by": 708,
+   "authors": [
+    "Allan C. Ornstein",
+    "Francis P. Hunkins"
+   ],
+   "venue": null,
+   "type": "book",
+   "abstract": "Curriculum Tips Preface 1. The Field of Curriculum Curriculum Approaches - Behavioral Approach - Managerial Approach - The Systems Approach - Academic Approach - Humanistic Approach - Reconceptualists Definition of Curriculum - The Challenges of Definition - Background Issues for Defining the Field - Fundamental Questions Foundations of Curriculum - Major Foundations: Philosophy, History, Psychology, and Sociology Domains of Curriculum - Curriculum Development - Curriculum Design - Other Domains of Curriculum - The Planned and Unplanned Curriculum Theory and Practice - From Theory to Practice - Curriculum Certification The Roles of the Curriculum Worker - Responsibilities of the Curriculum Worker - The Role of the Student - The Teacher and the Curriculum - The Principal and the Curriculum Conclusion I. FOUNDATIONS OF CURRICULUM 2. Philosophical Foundations of Curriculum Philosophy and Curriculum - Philosophy and the Curriculum Worker - Philosophy as a Curriculum Source Major Philosophies - Idealism - Realism - Pragmatism - Existentialism Educational Philosophies - Perennialism - Essentialism - Progressivism - Reconstructionism Conclusion 3. Historical Foundations of Curriculum The Colonial Period: 1642-1776 - Three Colonial Regions - Colonial Schools - Old Textbooks, Old Readers The National Period: 1776-1850 - Rush: Science, Progress, and Free Education - Jefferson: Education for Citizenship - Webster: Schoolmaster and Cultural Nationalism - McGuffey: The Readers and American Virtues Nineteenth-Century European Educators - Pestalozzi: General and Special Methods - Froebel: The Kindergarten Movement - Herbart: Moral and Intellectual Development - Spencer: Utilitarian and Scientific Education The Rise of Universal Education: 1820-1920 - Monitorial Schools - Common Schools - Secondary Schools - The Academy - The High School The Transitional Period: 1893-1918 - Reaffirming the Traditional Curriculum - Three Committees - Marris and Eliot: Two Conservative Reformers Curriculum as a Field Is Born: 1918-1949 - Bobbitt and Charters: Behaviorism and Scientific Principles - Kilpatrick: The Progressive Influence - The Twenty-Sixth Yearbook - Rugg and Caswell: The Development Period - Tyler: Basic Principles - Goodlad: School Reform - Current Focus Conclusion 4. Psychological Foundations of Curriculum Behaviorism - Connectionism - Thornedike's Influence: Tyler, Taba, and Bruner - Classical Conditioning - Operant Conditioning - Acquiring New Operants Cognitive Psycholo",
+   "groups": [
+    "top",
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2131464571",
+   "doi": "https://doi.org/10.14293/s2199-1006.1.sor-edu.aofrqa.v1",
+   "title": "An evaluation of course evaluations",
+   "year": 2014,
+   "cited_by": 211,
+   "authors": [
+    "Philip B. Stark",
+    "Richard L. Freishtat"
+   ],
+   "venue": "ScienceOpen Research",
+   "type": "article",
+   "abstract": "Student ratings of teaching have been used, studied, and debated for almost a century. This article examines student ratings of teaching from a statistical perspective. The common practice of relying on averages of student teaching evaluation scores as the primary measure of teaching effectiveness for promotion and tenure decisions should be abandoned for substantive and statistical reasons: There is strong evidence that student responses to questions of “effectiveness” do not measure teaching effectiveness. Response rates and response variability matter. And comparing averages of categorical responses, even if the categories are represented by numbers, makes little sense. Student ratings of teaching are valuable when they ask the right questions, report response rates and score distributions, and are balanced by a variety of other sources and methods to evaluate teaching.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9b9d5bf621cb7437c196678fd4294b9086840c36",
+   "tldr": null,
+   "influential": 21,
+   "oa_pdf": "https://www.scienceopen.com/document_file/ad8a9ac9-8c60-432a-ba20-4402a2a38df4/ScienceOpen/1826_XE9106672292100478299.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2129054754",
+   "doi": "https://doi.org/10.1177/0022487105284211",
+   "title": "Do Professional Development Schools (PDSs) Make a Difference? A Comparative Study of PDS and Non-PDS Teacher Candidates",
+   "year": 2006,
+   "cited_by": 186,
+   "authors": [
+    "Sharon Castle",
+    "Rebecca Kanak Fox",
+    "Kathleen O'Hanlan Souder"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "This study assesses the impact of professional development schools (PDSs) on preservice teachers, comparing PDS and non-PDS candidates at the point of licensure. Data sources include student teaching evaluations and portfolio presentations. Statistical analyses reveal PDS candidates scored significantly higher than non-PDS candidates on aspects of planning, instruction, management, and assessment. Qualitative analysis of portfolio presentations reveals PDS candidates showed greater ownership of their school and classroom and more sophistication in applying and integrating Interstate New Teacher Assessment and Support Consortium standards. Five differences are discussed: how and why versus what, standards connected versus standards isolated, assessment as driving instruction versus assessment as tools, reflection connected to practice versus reflection not connected to practice, and student focus versus self-focus. Contextual and programmatic differences are used to explain the differences. The case is made that PDS graduates may affect student learning sooner than traditionally trained beginning teachers.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9661d3b10be112ee6407fa873f7bab1151818885",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1522584940",
+   "doi": null,
+   "title": "Student Teaching in the United States",
+   "year": 2011,
+   "cited_by": 159,
+   "authors": [
+    "Julie Greenberg",
+    "Laura Pomerance",
+    "Kate Walsh"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "report",
+   "abstract": "Nearly three years ago, in an effort to understand just how to get student teaching \"right,\" the National Council on Teacher Quality (NCTQ) entered into a comprehensive review of the student teaching experience. For this work, the authors focused on its delivery at the undergraduate level for future elementary teachers, but they can identify no reason why their findings and recommendations would not generally extend to both undergraduate and graduate preparation of all classroom teachers. The implications of this review stretch beyond student teaching. Given the many similarities among all forms of clinical practice, the findings and recommendations of this report have important implications for improving the full range of field work opportunities, as the National Council for Accreditation of Teacher Education (NCATE) intends. This report offers an in-depth preview of the aspects of student teaching that will be included in NCTQ's national review. This review looks at 134 higher education institutions offering an undergraduate student teaching program to elementary teacher candidates, approved by their states to prepare public school teachers. In all they comprise nearly 10 percent of the nation's institutions offering traditional teacher preparation. The authors selected the institutions using a stratified random sampling that was designed to include approximately three teacher preparation programs in every state and the District of Columbia. Appended are: (1) Documents Solicited from Institutions; (2) Elementary Principal Survey Instrument; (3) Methodology: Data Collection, Analysis and Production of Ratings; (4) Research Citations; (5) Biographies of NCTQ Student Teaching Advisory Group; (6) Standard-by-Standard Rationales, Methodologies and Findings; (7) Review of Student Teacher Evaluation Instruments Used by Institutions; and (8) Comments from Institutions. (Contains 51 footnotes.) [For \"Student Teaching in the United States. Executive Summary,\" see ED521917.]",
+   "groups": [
+    "top",
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2036410865",
+   "doi": "https://doi.org/10.1080/0013188870290102",
+   "title": "Student teachers' anxieties: four measured factors and their relationships to pupil disruption in class",
+   "year": 1987,
+   "cited_by": 129,
+   "authors": [
+    "Norah I. Hart"
+   ],
+   "venue": "Educational Research",
+   "type": "article",
+   "abstract": "Summary This paper describes the construction of ‘The Student Teacher Anxiety Scale’, which measures four orthogonal factors in teaching practice anxiety, and its use in a study of relationships between these factors and the levels of pupil disruption in student teachers' classrooms. Student teachers' ‘evaluation’ anxiety showed the highest positive correlation with pupil disruption, followed by ‘class control’ anxiety. ‘Teaching practice requirements’ anxiety showed a statistically significant correlation but a non‐significant partial correlation with pupil disruption. Anxiety arising from ‘pupil and professional concerns’ showed no statistically significant correlation with pupil disruption levels in the student teachers' classrooms.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b1975ec204657c191b30b2f615503220f18b675f",
+   "tldr": null,
+   "influential": 15,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2080123116",
+   "doi": "https://doi.org/10.1111/j.1528-3585.2009.00392.x",
+   "title": "Do Role-Playing Simulations Generate Measurable and Meaningful Outcomes? A Simulation’s Effect on Exam Scores and Teaching Evaluations",
+   "year": 2010,
+   "cited_by": 128,
+   "authors": [
+    "Chad Raymond"
+   ],
+   "venue": "International Studies Perspectives",
+   "type": "article",
+   "abstract": "Role-playing simulations are frequently claimed to be effective pedagogical tools in the teaching of international relations (IR); however, there is a surprising lack of empirical evidence on their classroom utility. The assessment of simulations remains mostly anecdotal, and some recent research has found little to no statistically significant improvements in quantitative measures of academic performance among students who participated in them [for example, International Studies Perspectives (2006), vol. 7, pp. 395; International Studies Perspectives (2008), vol. 9, pp. 75–89]. Scant research has been conducted on how role-playing simulations might affect students’ perceptions of the instructor’s teaching. This paper investigates whether a simulation had statistically significant effect on students’ exam scores in an IR course or on student teaching evaluation scores.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c26f3499e63225673d0f44c3efa94b46035e59fb",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": "https://digitalcommons.salve.edu/context/fac_staff_pub/article/1021/viewcontent/auto_convert.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2042088808",
+   "doi": "https://doi.org/10.1007/s11135-007-9112-4",
+   "title": "A meta-validation model for assessing the score-validity of student teaching evaluations",
+   "year": 2007,
+   "cited_by": 122,
+   "authors": [
+    "Anthony John Onwuegbuzie",
+    "Larry G. Daniel",
+    "Kathleen M. T. Collins"
+   ],
+   "venue": "Quality & Quantity",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/fbb18c1e30a0a9826c786b6d13ce93eca36e4312",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2003140890",
+   "doi": "https://doi.org/10.1080/08832320309598619",
+   "title": "Are Student Evaluations of Teaching Valid? Evidence From an Analytical Business Core Course",
+   "year": 2003,
+   "cited_by": 121,
+   "authors": [
+    "Penelope J. Yunker",
+    "James A. Yunker"
+   ],
+   "venue": "Journal of Education for Business",
+   "type": "article",
+   "abstract": "In this study, the authors examined the relationship between student achievement (as measured by student grade earned in Intermediate Accounting I) and student evaluations (as measured by the mean class evaluation of the student's instructor in Introductory Accounting II). Controlling for ability with three variables–student grade in Introductory Accounting II, student grade point average, and student ACT score–the authors found a statistically significant negative relationship between student evaluations and student achievement. Thus, this research strengthens some faculty members' concern that widespread and significant application of student teacher evaluations in faculty performance evaluation may be partially responsible for the interrelated phenomena of grade inflation and content debasement.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/94953e32ef3ead82d988fced85dc8e6eed050faa",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2037070450",
+   "doi": "https://doi.org/10.1007/bf03173469",
+   "title": "Positive aspects of the teacher training supervision: The student teachers’ perspective",
+   "year": 2007,
+   "cited_by": 118,
+   "authors": [
+    "Susana Caires",
+    "Leandro S. Almeida"
+   ],
+   "venue": "European Journal of Psychology of Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e83b77d4c8e17c89f64ae8e04f171c68c7819e22",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1986459212",
+   "doi": "https://doi.org/10.1080/08832320209599676",
+   "title": "What Are They Thinking? Students' Expectations and Self-Assessments",
+   "year": 2002,
+   "cited_by": 105,
+   "authors": [
+    "Lawrence B. Chonko",
+    "John F. Tanner",
+    "Roger Davis"
+   ],
+   "venue": "Journal of Education for Business",
+   "type": "article",
+   "abstract": "Student teacher evaluations have been the subject of a great deal of research. In this study, the authors surveyed 750 freshmen in an Introduction to Business class. The authors found that students' actual perceptions often diverged from what they were assessing on teaching evaluations and that their expectations of the teacher and the class, as well as their self-assessments, were very related to how students rate classes and teachers. The authors suggest that caution should be exercised in the use of student evaluations.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f792bd92f56eb2813519e2fc34c97d0ef24cf5c1",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2164342199",
+   "doi": "https://doi.org/10.1080/0260293022000009320",
+   "title": "Attitudes of Business Faculty Towards Two Methods of Collecting Teaching Evaluations: Paper vs. Online",
+   "year": 2002,
+   "cited_by": 104,
+   "authors": [
+    "Curt J. Dommeyer",
+    "Paul Baum",
+    "Kenneth S. Chapman",
+    "Robert W. Hanna"
+   ],
+   "venue": "Assessment & Evaluation in Higher Education",
+   "type": "article",
+   "abstract": "Business professors were surveyed to determine their attitudes towards two methods of collecting students' teaching evaluations of faculty--the traditional paper-and-pencil method conducted in class and the online method conducted via the Internet. Faculty preferred the traditional paper method, mainly because they believed it would produce a higher and more accurate response than the online method. Faculty characteristics were examined to determine whether they were related to attitudes towards the online method of collecting teaching evaluations. No characteristics were found to be significantly associated with attitudes towards the online method. Suggestions for future researchers are offered.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/447d62d4897f3ef2c5fe42fcc0213cb9c850a447",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2099063655",
+   "doi": null,
+   "title": "Student Teacher Evaluations of Cooperating Teachers as Indices of Effective Mentoring",
+   "year": 2012,
+   "cited_by": 97,
+   "authors": [
+    "Kristin L. Sayeski",
+    "Kim J. Paulsen"
+   ],
+   "venue": "Teacher education quarterly (Claremont, Calif.)",
+   "type": "article",
+   "abstract": "Every year teacher preparation programs invest considerable time and energy in selecting and supporting cooperating teachers who serve as mentors for their student teachers. Given the weight and importance educators place on the student teaching experience and the powerful role it can play in shaping future teachers, it makes sense for teacher preparation programs to identify those practices of cooperating teachers that contribute to quality student teaching experiences. Further, knowledge of highly valued practices can be used to create professional development designed to enhance the mentoring skills of those teachers who serve as cooperating teachers. In this article, the authors present analysis of data from 389 student teachers' evaluations of cooperating teachers. From this data set, the authors identified those practices that student teachers acknowledged as having a positive influence on their professional development. The focus of this article is to codify specific cooperating teacher behaviors that were identified repeatedly in the data set as contributing value to student teacher development. The authors then provide suggestion for how these practices can be addressed in the professional development of cooperating teachers. (Contains 1 table.)",
+   "groups": [
+    "top",
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2097379203",
+   "doi": "https://doi.org/10.15408/a.v1i1.1131",
+   "title": "STRATEGI PENGELOLAAN KOMPONEN PEMBELAJARAN BAHASA ARAB",
+   "year": 2014,
+   "cited_by": 92,
+   "authors": [
+    "Fathur Rohman"
+   ],
+   "venue": "ARABIYAT: Jurnal Pendidikan Bahasa Arab dan Kebahasaaraban",
+   "type": "article",
+   "abstract": "In the field of education, teaching management is one of the most important parts to ensure the success and the effectiveness of teaching. This article aims to describe the application of teaching management in the field of Arabic language teaching. The results presented in this article is that there are some aspects that need to manage in the field of teaching Arabic language, those are: curriculum, teaching materials, students, teachers, evaluation, teaching methods, and teaching purposes. DOI: 10.15408/a.v1i1.1131",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/074ef11397f3b986aef0707f6b848a2c5673453c",
+   "tldr": "There are some aspects that need to manage in the field of teaching Arabic language, those are: curriculum, teaching materials, students, teachers, evaluation, teaching methods, and teaching purposes.",
+   "influential": 0,
+   "oa_pdf": "https://journal.uinjkt.ac.id/index.php/arabiyat/article/download/1131/1003"
+  },
+  {
+   "openalex": "https://openalex.org/W1928247651",
+   "doi": null,
+   "title": "Scientific Inquiry Based Professional Development Models in Teacher Education",
+   "year": 2012,
+   "cited_by": 90,
+   "authors": [
+    "Mehmet Ali Çorlu",
+    "M. Sencer Çorlu"
+   ],
+   "venue": "Educational Sciences: Theory & Practice",
+   "type": "article",
+   "abstract": "Scientific inquiry helps students develop critical thinking abilities and enables students to think and construct knowledge like a scientist. The study describes a method course implementation at a major public teachers college in Turkey. The main goal of the course was to improve research and teaching abilities of prospective physics teachers (N=48) by developing scientific inquiry skills. The impact of the course was measured in two-folds: (a) The results obtained from pre- and post-course scientific inquiry self-evaluations of student teachers, which showed a statistically significant improvement, (b) independently measured scientific inquiry levels, which were found highly correlated with student grades from practical courses. Qualitative data indicated that the student teachers were having difficulties in applying mathematical formula into physics applications. (Contains 3 figures and 4 tables.)",
+   "groups": [
+    "top",
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2302173459",
+   "doi": "https://doi.org/10.1089/jwh.2015.5475",
+   "title": "Student Evaluation of Faculty Physicians: Gender Differences in Teaching Evaluations",
+   "year": 2016,
+   "cited_by": 86,
+   "authors": [
+    "Helen Kang Morgan",
+    "Joel A. Purkiss",
+    "Annie C. Porter",
+    "Monica L. Lypson",
+    "Sally A. Santen",
+    "Jennifer G. Christner",
+    "Cyril M. Grum",
+    "Maya M. Hammoud"
+   ],
+   "venue": "Journal of Women's Health",
+   "type": "article",
+   "abstract": "PURPOSE: To investigate whether there is a difference in medical student teaching evaluations for male and female clinical physician faculty. METHODS: The authors examined all teaching evaluations completed by clinical students at one North American medical school in the surgery, obstetrics and gynecology, pediatrics, and internal medicine clinical rotations from 2008 to 2012. The authors focused on how students rated physician faculty on their \"overall quality of teaching\" using a 5-point response scale (1 = Poor to 5 = Excellent). Linear mixed-effects models provided estimated mean differences in evaluation outcomes by faculty gender. RESULTS: There were 14,107 teaching evaluations of 965 physician faculty. Of these evaluations, 7688 (54%) were for male physician faculty and 6419 (46%) were for female physician faculty. Female physicians received significantly lower mean evaluation scores in all four rotations. The discrepancy was largest in the surgery rotation (males = 4.23, females = 4.01, p = 0.003). Pediatrics showed the next greatest difference (males = 4.44, females = 4.29, p = 0.009), followed by obstetrics and gynecology (males = 4.38, females = 4.26, p = 0.026), and internal medicine (males = 4.35, females = 4.27, p = 0.043). CONCLUSIONS: Female physicians received lower teaching evaluations in all four core clinical rotations. This comprehensive examination adds to the medical literature by illuminating subtle differences in evaluations based on physician gender, and provides further evidence of disparities for women in academic medicine.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5e13dd4012bbef6759133055da6560990f4183ee",
+   "tldr": "This comprehensive examination of teaching evaluations completed by clinical students at one North American medical school in the surgery, obstetrics and gynecology, pediatrics, and internal medicine clinical rotations from 2008 to 2012 provides further evidence of disparities for women in academic medicine.",
+   "influential": 1,
+   "oa_pdf": "https://digitalcommons.wustl.edu/open_access_pubs/4998"
+  },
+  {
+   "openalex": "https://openalex.org/W4253418562",
+   "doi": "https://doi.org/10.7330/9780874218701.c017",
+   "title": "Are Student Teaching Evaluations Holding Back Women and Minorities?: The Perils of “Doing” Gender and Race in the Classroom",
+   "year": 2012,
+   "cited_by": 85,
+   "authors": [
+    "Sylvia R. Lazos"
+   ],
+   "venue": "Utah State University Press eBooks",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2895231235",
+   "doi": "https://doi.org/10.1108/md-04-2018-0488",
+   "title": "Assessing teaching performance in higher education: a framework for continuous improvement",
+   "year": 2018,
+   "cited_by": 82,
+   "authors": [
+    "Daniela Carlucci",
+    "Paolo Renna",
+    "Carmelina Izzo",
+    "Giovanni Schiuma"
+   ],
+   "venue": "Management Decision",
+   "type": "article",
+   "abstract": "Purpose The purpose of this paper is to propose a framework for the analysis of students’ ratings of teaching quality in higher education and the disclosure of risky issues undermining the quality of teaching and courses that require attention for continuous improvement. The framework integrates two decision-based methods: the standardized u-control chart and the ABC analysis using fuzzy weights. The control chart, using the students’ ratings, allows the identification of those courses requiring an improvement of teaching quality in the short-medium term. While the ABC analysis uses fuzzy weights to deal with the vagueness and uncertainty of students’ teaching evaluations and provides a risk map of the potential areas of teaching performances improvement in the long term. The proposed framework allows the identification of teaching and course quality aspects that need corrective actions in response to students’ criticisms in accordance with different levels of priority. Design/methodology/approach This study adopts two methods, commonly used in industrial applications, i.e. the u-control chart and ABC analysis. Combining the results of a literature review on teaching evaluation and the application of these two methods as building blocks for the assessment, a framework to detect potential risks reducing teaching quality in higher education is proposed. The application of the framework is shown through an action-based case study developed in an Italian public university. Findings The study proposes a framework that combines two methods, i.e. u-control chart and ABC analysis with fuzzy weights, to support the assessment of teaching and course quality. The framework is proposed as an assessment approach of the teaching performance in higher education with the purpose to continuously improve the quality of teaching and courses both in the short, medium and long term. Originality/value The study provides an original contribution to the understanding of how to analyze students’ evaluation of teaching performance in order to take proper and timely decisions on corrective actions in response to the need of continuously improving the level of teaching and course quality.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/fee8d101d1556800056dbee142e270947f37f6a4",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2031662589",
+   "doi": "https://doi.org/10.1039/b801288c",
+   "title": "A case study on German first year chemistry student teachers beliefs about chemistry teaching, and their comparison with student teachers from other science teaching domains",
+   "year": 2008,
+   "cited_by": 82,
+   "authors": [
+    "Silvija Markic",
+    "Ingo Eilks"
+   ],
+   "venue": "Chemistry Education Research and Practice",
+   "type": "article",
+   "abstract": "This paper gives insights into the beliefs of 85 German first year chemistry student teachers about chemistry teaching and learning at the beginning of their teacher education. The study is based on student teachers drawings of themselves in a typical classroom situation and four open questions. The approach evaluated: (I) Beliefs about Classroom Organisation, (II) Beliefs about Teaching Objectives, and (III) Epistemological Beliefs. The tool, evaluation pattern and the results of the 85 first year chemistry student teachers evaluated by Grounded Theory are discussed and compared with similar studies from secondary biology, secondary physics, and primary science education, respectively. The results show that the first year chemistry student teachers in this sample hold heterogeneous beliefs about science teaching and learning. A minority are oriented around modern theories of learning, especially in their epistemological beliefs; the majority tend towards more traditional beliefs of chemistry teaching, not in line with modern educational theory. The latter tendencies are not as strong as they are among their physics colleagues. Beliefs of their biology colleagues and even more so among first year primary science student teachers from our sample are much more student-centred, oriented towards scientific literacy and constructivistic learning. Implications for teacher education are discussed.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2cfd4e713f92e1e0a5d2c7443bd8d272951bb871",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W338246999",
+   "doi": "https://doi.org/10.2307/40253388",
+   "title": "Student Teaching Evaluations: Inaccurate, Demeaning, Misused",
+   "year": 2003,
+   "cited_by": 81,
+   "authors": [
+    "Mary W. Gray",
+    "Barbara R. Bergmann"
+   ],
+   "venue": "Academe",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/be0c13a8e2652d81fd32aac6c9d25bcf58d47bf6",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2023291770",
+   "doi": "https://doi.org/10.1080/1361126032000138300",
+   "title": "Student teachers' conceptions and evaluations of ‘theory’ in initial teacher training (ITT)",
+   "year": 2003,
+   "cited_by": 79,
+   "authors": [
+    "Andrew J. Hobson"
+   ],
+   "venue": "Mentoring & Tutoring: Partnership in Learning",
+   "type": "article",
+   "abstract": "This article reports findings from a small-scale study of secondary student teachers' evaluations of one-year, postgraduate initial teacher training (ITT) programmes in England [1]. Data were collected via in-depth interviews with 16 student teachers and self-complete questionnaires completed by 224 student teachers from four training courses in central and northern England. The findings suggest that, in line with studies conducted prior to the shift towards school-based training in the early 1990s, some student teachers today remain unconvinced about the utility of ‘theoretical’ components of their training courses. The author examines what some student teachers mean and understand by ‘theory’, suggests a three-fold typology of student teachers, relating to their approaches to learning to teach, and considers some implications for the tutoring process in ITT.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b44ee3d8761c513f6bbf27dd02b43617d964dc12",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4393176674",
+   "doi": "https://doi.org/10.2378/peu2024.art08d",
+   "title": "Empirische Arbeit: Comparing Generative AI and Expert Feedback to Students’ Writing: Insights from Student Teachers",
+   "year": 2024,
+   "cited_by": 74,
+   "authors": [
+    "Thorben Jansen",
+    "Lars Höft",
+    "Luca Bahr",
+    "Johanna Fleckenstein",
+    "Jens Møller",
+    "Olaf Köller",
+    "Jennifer Meyer"
+   ],
+   "venue": "Psychologie in Erziehung und Unterricht",
+   "type": "article",
+   "abstract": "Feedback is crucial for learning complex tasks like writing, yet its creation is time-consuming, often leading to students receiving insufficient feedback. Generative artificial intelligence, particularly Large Language Models (LLMs) like ChatGPT 3.5-Turbo, has been discussed as a solution for providing more feedback. However, there needs to be more evidence that AI-feedback already meets the quality criteria for classroom use, and studies have yet to investigate whether LLM-generated feedback already seems useful to its potential users. In our study, 89 student teachers evaluated the usefulness of feedback for students’ argumentative writing, comparing LLM against expert-generated feedback without receiving information about the feedback source. Participants rated LLM-generated feedback as useful for revision in 59% of texts (compared to 88% for expert feedback). 23% of the time, participants preferred to give LLM-generated feedback to students. Our discussion focuses on the conditions in which AI-generated feedback might be effectively and appropriately used in educational settings.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4f0119a0929c26f33d8c4c3a7cbedd5a7496e0ff",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://reinhardt-journals.de/index.php/peu/article/download/156746/6896"
+  },
+  {
+   "openalex": "https://openalex.org/W2010656804",
+   "doi": "https://doi.org/10.1177/002200277301700102",
+   "title": "The Cyprus Conflict as a Prisoner's Dilemma Game",
+   "year": 1973,
+   "cited_by": 74,
+   "authors": [
+    "Malvern Lumsden"
+   ],
+   "venue": "Journal of Conflict Resolution",
+   "type": "article",
+   "abstract": "One hundred thirty-four Greek Cypriot and 51 Turkish Cypriot student teachers evaluated Cyprus now and in five years' time under four contingencies (peace, war, Enosis, and Taksim) on self-anchoring scales. Presentation of the resulting measures of utility in matrix form shows that of the 78 possible nonequivalent 2 x 2 games, the Cyprus conflict may be regarded as a Prisoner's Dilemma game where war is not seen as the worst possibility by either side, and peace offers a Pareto-optimal solution. Measures to resolve such conflicts suggested by the experimental literature are discussed.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b9d2d56c8d4b62b0f67394a04219d74a5f937d6e",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1980238959",
+   "doi": "https://doi.org/10.2307/1319109",
+   "title": "Gender Matters Most: The Interaction of Gendered Expectations, Feminist Course Content, and Pregnancy in Student Course Evaluations",
+   "year": 1997,
+   "cited_by": 68,
+   "authors": [
+    "Phyllis Baker",
+    "Martha Copp"
+   ],
+   "venue": "Teaching Sociology",
+   "type": "article",
+   "abstract": "In this paper, we explore undergraduate students' contradictory expectations of a woman professor (Dr. Baker) who taught a feminist course. Over the course of three semesters teaching the same class, the professor got pregnant and carried her child to term. Using qualitative and quantitative teaching evaluation data from this course, we analyze how students' reactions to their professor shifted depending on their professor's capacity to fulfill their gendered expectations. We also examine how the interactions between students' gendered expectations, their reactions to feminist course content, and their responses to their pregnant professor influenced the students' teaching evaluations of Dr. Baker.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a7881612a73971fc25e430a6f17c67c45dab59fe",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1999591673",
+   "doi": "https://doi.org/10.1080/00220670209596594",
+   "title": "Pre-Professional Skills Test Scores as College of Education Admission Criteria",
+   "year": 2002,
+   "cited_by": 67,
+   "authors": [
+    "Audrey Mikitovics",
+    "Kevin D. Crehan"
+   ],
+   "venue": "The Journal of Educational Research",
+   "type": "article",
+   "abstract": "The authors examined aspects of concurrent, predictive, and consequential validity evidence of the Pre-Professional Skills Test (PPST) scores as college of education admission criteria. American College Test (ACT) scores and PPST subtest scores of 372 graduates, and PPST scores, undergraduate grade point averages (GPAs), and student-teaching ratings of 1,062 graduates of a southwestern urban teacher education program were investigated. Findings of correlation and hierarchical regression analyses suggest evidence of a concurrent relationship between corresponding PPST and ACT subtest scores, no predictive relationship between PPST scores and student-teaching ratings, and a weak predictive relationship between PPST scores and student undergraduate GPAs. In addition, a differential impact of the use of the PPST on ethnic minorities was apparent. The plausibility of waiving PPST requirements for applicants with above-average ACT subtest scores is discussed.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1572ddfbe78c6f2618d97bb940b196f57d74fc9a",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2006890338",
+   "doi": "https://doi.org/10.1016/j.paid.2004.02.012",
+   "title": "Do university students’ thinking styles matter in their preferred teaching approaches?",
+   "year": 2004,
+   "cited_by": 66,
+   "authors": [
+    "Li‐fang Zhang"
+   ],
+   "venue": "Personality and Individual Differences",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f8814ed3a83fcbb31bd2fb1fdebab45b0b20dbcf",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4392816821",
+   "doi": "https://doi.org/10.11648/j.ijeedu.20241301.12",
+   "title": "Understanding the Mechanism of Conducting Benchmark Test for the Infrastructure of Physical Education Curricula in the Age of Artificial Intelligence",
+   "year": 2024,
+   "cited_by": 50,
+   "authors": [
+    "Mayasa Abd Ali Kadhim",
+    "Anwar Abd Alkader Mashi",
+    "Lamyaa Hasan Aldewan",
+    "Mohammed Asim Ghazi"
+   ],
+   "venue": "International Journal of Elementary Education",
+   "type": "article",
+   "abstract": "The study aims to propose a vision for creating a standardized test according to the development of physical education curricula in the era of artificial intelligence, so that we can be able to measure student achievement and master the new curriculum standards. Based on the results, the following can be concluded: directing the teaching and learning process, and determining levels. For students, students’ teaching performance, students’ level of understanding and knowledge, application and achievement of lesson objectives in physical education. There is a strong correlation between most of the skills, knowledge, and behaviors that were measured in the study. This suggests that these skills, knowledge, and behaviors are related to each other, and that students who are high in one are more likely to have a high level in the other skills, knowledge, and behaviors. This is due to the fact that the students who participated in the study had a good level of performance in all the criteria that were measured. Based on the results, the following recommendations can be made: Focus on developing teaching skills and interaction with students, as they are closely related to the level of understanding and knowledge of students. Focus on developing knowledge and understanding of mathematical concepts, mathematical skills, and sporting values and behaviors’, as these skills and knowledge are closely linked to the application and achievement of lesson objectives in physical education.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6754b2e9afdc34ad2430e40bb06c37cecffadd5a",
+   "tldr": "There is a strong correlation between most of the skills, knowledge, and behaviors that were measured in the study and this suggests that students who are high in one are more likely to have a high level in the other skills, knowledge, and behaviors.",
+   "influential": 0,
+   "oa_pdf": "https://article.sciencepg.com/pdf/j.ijeedu.20241301.12"
+  },
+  {
+   "openalex": "https://openalex.org/W3008367974",
+   "doi": "https://doi.org/10.1177/1052562920907132",
+   "title": "Preparing Academics to Teach: Example of a Structured Method of Preparing Doctoral Students in Business Programs to Teach",
+   "year": 2020,
+   "cited_by": 40,
+   "authors": [
+    "Robert Lee Bonner",
+    "Christopher B. Stone",
+    "Sarah Mittal",
+    "William Phillips",
+    "Richard Lee Utecht"
+   ],
+   "venue": "Organizational Behavior Teaching Review",
+   "type": "article",
+   "abstract": "The qualifications of academics to teach students are often left unquestioned. Current accreditation standards, for an academic to teach, are typically determined by courses taken, certifications or degrees obtained, and/or industry experience. Doctoral programs are inconsistent in their approaches to formal instruction in pedagogy and their degree of emphasis on teaching skills assessment beyond the typical student teaching evaluations. Furthermore, in many instances, doctoral students begin teaching while they are still in their doctoral program without any formal training. We aim to address this institutionalized deficiency by providing a concise and actionable framework for teaching doctoral students how to teach that can serve as a template for other business school doctoral programs seeking to implement a doctoral teaching seminar. We provide an example of a doctoral teaching seminar in a College of Business developed to train doctoral students in five teaching competencies intended to ensure they are able to provide quality instruction to university students. In doing so, we explain the assignments and then provide evidence of the assignments’ effectiveness as well as the teaching seminar’s overall effectiveness.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/690b2eae876f77b3941faad1ba6b051ce3620442",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://journals.sagepub.com/doi/pdf/10.1177/1052562920907132"
+  },
+  {
+   "openalex": "https://openalex.org/W3115097608",
+   "doi": "https://doi.org/10.1080/13562517.2020.1863351",
+   "title": "The Debate on student evaluations of teaching: global convergence confronts higher education traditions",
+   "year": 2020,
+   "cited_by": 35,
+   "authors": [
+    "Pedro Pineda",
+    "Isabel Steinhardt"
+   ],
+   "venue": "Teaching in Higher Education",
+   "type": "article",
+   "abstract": "Through co-occurrence analysis of 1139 documents (1964–2018) we identified discussions about the implementation of student teaching evaluation (SET). We found that: (1) Attention to SET originated in the US in the 1970s, spreading to German-speaking countries in the mid-1990s and continuing in China and Latin America in the early 2000s. (2) SET is commonly viewed as a control tool deserving methodological improvement, while bias is debated in the US. We also found local trajectories: (3) Whereas in the US and Latin America SET is primarily seen as a management tool, German-speaking and Chinese authors reflect more on improving teaching. Chinese scholars consider SET a valid instrument for state control associated with artificial intelligence. Also, (4) SET is commonly used in medical education in the US and the German-speaking region and in physical education in China. We conclude that SET is discussed cross-nationally but affected by regional path dependencies.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ef0ed88a1d0574acefb37c57de847ce47b0caf8b",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://doi.org/10.31235/osf.io/45mzw"
+  },
+  {
+   "openalex": "https://openalex.org/W3011421212",
+   "doi": "https://doi.org/10.29333/iji.2020.13242a",
+   "title": "Students’ Evaluation on Teaching in Vocational and Technical Schools",
+   "year": 2020,
+   "cited_by": 34,
+   "authors": [
+    "Edy Supriyadi",
+    "Yuwono Indro Hatmojo",
+    "Eko Priyanto",
+    "Faranita Surwi"
+   ],
+   "venue": "International Journal of Instruction",
+   "type": "article",
+   "abstract": "This study developed an Electronic Evaluation System (E-ES) for students' teaching evaluation in Vocational and Technical Schools (VTS). The E-ES model consisted of an application program and an instrument of students' teaching evaluation. This study employed the Analyse Design Develop Implement and Evaluate (ADDIE) model. The implementation of the E-ES model was carried out in 12 VTSs, with the sample of 312 students and 32 teachers selected randomly. The data were collected through questionnaires and interviews and analyzed by using descriptive statistics and t-test. The data collection was conducted twice, at the end of the sixth week and the twelfth week of the odd semester. The results of the study showed that (1) the E-ES application program was successfully developed and was considered feasible at a moderately high degree and; (2) the teaching evaluation instrument was valid (V-Aiken Coefficient Index=0.78), and its reliability with Alfa Cronbach was α=0.74; (3) the usability of the model was in a moderately high degree; (4) the students' satisfaction with E-ES was classified into the a moderately high degree, and the teachers' satisfaction of the E-ES was in a moderately high; (5) There was an increase of the teaching quality after the E-ES implementation .",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8a3c9c5bcdeb946bd9acf258e729bdccc623860c",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://doi.org/10.29333/iji.2020.13242a"
+  },
+  {
+   "openalex": "https://openalex.org/W3084019709",
+   "doi": "https://doi.org/10.1080/09645292.2020.1814997",
+   "title": "Student evaluations of teaching: unidimensionality, subjectivity, and biases",
+   "year": 2020,
+   "cited_by": 29,
+   "authors": [
+    "Natalia Radchenko"
+   ],
+   "venue": "Education Economics",
+   "type": "article",
+   "abstract": "This work contributes to the literature raising concerns with the use of SET (student teaching evaluation) scores to evaluate teaching effectiveness and to motivate or demotivate faculty tenure and promotion decisions. It shows that the non-deterministic and qualitative nature of the SETs controverts their analysis and interpretation. It also reinforces empirical evidence that the SET usage introduces multiple biases related to professor, course, and class characteristics and facilitates grade inflation. This study exploits a large data set coming from an American research university.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/69371320bbfa72060c4c2ade5a255afca20fc3be",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://docs.iza.org/dp13603.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4392054927",
+   "doi": "https://doi.org/10.3389/feduc.2024.1316059",
+   "title": "InClass – an instrument to assess classroom management in inclusive and special education with a focus on heterogeneous learning groups",
+   "year": 2024,
+   "cited_by": 25,
+   "authors": [
+    "Stephanie Lutz",
+    "Anne Frey",
+    "Astrid Rank",
+    "Markus Gebhardt"
+   ],
+   "venue": "Frontiers in Education",
+   "type": "article",
+   "abstract": "Organizing lessons for heterogeneous learning groups is a challenge for student teachers and novice teachers. To observe and improve classroom management during student teaching, we have developed an assessment tool. The aim of this study is to evaluate and improve the instrument “Scale for Classroom Management in Inclusive Schools (InClass)” with data from 480 student teachers in internships at elementary or special schools in Germany and Austria. The instrument consists of the three dimensions Adaptive Teaching Scale (ATS), Relationship Scale (RS), Behavior Management Scale (BMS). Confirmatory factor analyses revealed good reliable values (CFI = 0.97, TLI = 0.96, RMSEA = 0.06, SRMR = 0.04) for the three-factor InClass model and could confirm the theoretically developed scales. The latent correlations were between r = 0.74 and r = 0.63. Teachers in elementary schools also showed latent correlations between the three dimensions and their assessment of the implementation of inclusive education in the school ranging from r = 0.51 to r = 0.84. In order to meet the individual needs of all students, with and without special educational needs (SEN), novice teachers in particular should be supported in dealing with heterogeneous learning groups and in using effective classroom management. Instruments such as InClass help student teachers evaluate and reflect on instruction and therefore have an important contribution to teacher education.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d44cd8002c74883d76f16df9514d42398c1d33a0",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.frontiersin.org/articles/10.3389/feduc.2024.1316059/pdf?isPublishedV2=False"
+  },
+  {
+   "openalex": "https://openalex.org/W4367172298",
+   "doi": "https://doi.org/10.1016/j.tate.2023.104144",
+   "title": "One text, two worlds, third space: Design principles for bridging the two-worlds divide in teacher education",
+   "year": 2023,
+   "cited_by": 21,
+   "authors": [
+    "Karoline Trepper",
+    "Sarah R. Levine",
+    "Karla Lomelí",
+    "Antero Garcia"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e1a79f1055b55dde9d760ed39a63f597437a72d0",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3145835855",
+   "doi": "https://doi.org/10.1111/ijal.12346",
+   "title": "Understanding the impact of teaching systemic functional grammar in initial English language teacher education",
+   "year": 2021,
+   "cited_by": 21,
+   "authors": [
+    "Darío Luis Banegas"
+   ],
+   "venue": "International Journal of Applied Linguistics",
+   "type": "article",
+   "abstract": "The role of systemic functional grammar (SFG) is usually investigated in postgraduate courses and in‐service programmes with experienced teachers. In contrast, this study examines the impact of SFG on student‐teachers’ professional development in a pre‐service second language teacher education programme in Argentina. Framed in teacher research and ecological perspectives, a tutor examined the perceptions of a group of student‐teachers during the course of an academic year in a mandatory SFG module which favoured content and language integrated learning (CLIL) and metalinguistic knowledge. Data were collected through student‐teachers’ evaluations, summaries of group discussions, coursework samples, and whole class discussions as inherent parts of the module dynamics. Student‐teachers’ perceptions indicated that SFG had a positive effect on content knowledge and pedagogical content knowledge.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c5ee47745450c9d5805469eb45c6bacc42ef38c0",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/ijal.12346"
+  },
+  {
+   "openalex": "https://openalex.org/W4367674899",
+   "doi": "https://doi.org/10.1109/iciet56899.2023.10111408",
+   "title": "Teaching Practice of Engineering Mechanics Based on Finite Element Analysis",
+   "year": 2023,
+   "cited_by": 16,
+   "authors": [
+    "Shang Wang",
+    "Xuelei Wang",
+    "Fei Peng"
+   ],
+   "venue": "International Conference on Information and Education Technology (ICIET)",
+   "type": "conference-paper",
+   "abstract": "The students in vocational colleges are weak in mathematical calculation, which affects the teaching quality of Engineering Mechanics. In order to improve teaching quality, the research team propose a solution strategy combining simulation calculation and mathematical integral calculation. This article carried on the teaching practice starting from a typical problem raised by the students. The finite element model was established and simulated on a computer. The Mises stress nephogram and date were obtained by the simulation calculation, which solved the students’ doubts. These visual materials provide support for the students to understand the abstract concepts of Engineering Mechanics. However, the simulation only described the final results and the students could not get the specific calculation process from the finite element model. Subsequently, the detailed integral calculation process was sorted out by the teachers, which helped the students understand the strain accumulation of the prism. The result of integral calculation is 0.1143 mm, which is very close to the result of the simulation (0.1123 mm). The finite element analysis and calculus calculation process were sorted into the teaching materials of Engineering Mechanics. Subsequently, a teaching practice was applied to a class of 35 students. Teaching evaluation shows that teaching quality has been significantly improved. On the one hand, digital materials such as stress nephogram have the characteristics of visualization, which provides convenience for students to understand complex mechanics concepts. On the other hand, students’ interest in learning has been enhanced, and classroom interaction has increased significantly. This study provides a new way to answer complex questions in Engineering Mechanics teaching, which should be paid more attention and explored by more scholars.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/362bb5f8f11a0cbedcbb42e2efd11646e8b67086",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4393445035",
+   "doi": "https://doi.org/10.37680/scaffolding.v4i3.4289",
+   "title": "The Merdeka Curriculum Reform on Aspects of Historical Thinking Skills in History Subjects in Senior High Schools",
+   "year": 2024,
+   "cited_by": 15,
+   "authors": [
+    "M. Ari Kuwoto",
+    "Leli Yulifar",
+    "Tarunasena Ma’mur"
+   ],
+   "venue": "SCAFFOLDING: Jurnal Pendidikan Islam dan Multikulturalisme",
+   "type": "article",
+   "abstract": "The aims of this research are (1) to plan history learning using the Merdeka curriculum for historical thinking skills, (2) to improve the Merdeka curriculum in relation to aspects of history learning for historical thinking skills, and (3) As an evaluation of history teaching and learning activities based on thinking skills. Merdeka Curriculum Aspects of Historical Thinking Skills in SMA Pasundan 2 Cimahi, Especially in Schools that Implement the Merdeka Curriculum. This research applies qualitative methods with a case study approach. The data sources are informants: teachers, students, documents, curriculum, and historical thinking skills. Research findings show that (1) Merdeka Curriculum history learning planning is carried out by teachers who prepare their own ATP and learning modules; However, one of the schools where he could use KOSP was closed, and the teachers at both schools did not know the whereabouts and contents of his KOSP. (2) Implementation of history learning depends on student performance. There are several learning processes that do not follow learning principles, such as Education modules that are not prepared. PLP students take classes based on a unique curriculum. There are no student teaching evaluations for teachers. There are also monotonous learning methods, less situational learning, and unused social studies books. (3) In evaluating teaching and learning activities, there are several cases where the implementation does not follow the principles of teaching and learning evaluation based on the Merdeka Curriculum. Teaching and learning activities in history classes are not in line with assessment principles. There are no student self-assessments or peer assessments, no in-module assessment rubrics, and no post-test quizzes. However, teachers have tried to adhere to some principles and implement their own curriculum as closely as possible. Implementing the Merdeka Curriculum from the perspective of historical thinking skills in history education can be adapted to the implementation of the Merdeka Curriculum established by the Ministry of Education, Culture, Research and Technology of the Republic of Indonesia.",
+   "groups": [
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4386260217",
+   "doi": "https://doi.org/10.46328/ijres.3102",
+   "title": "Tadaluring Microteaching Learning Model: A Practical and Applicable Key to Improve Teacher Students’ Qualified Teaching Achievements",
+   "year": 2023,
+   "cited_by": 15,
+   "authors": [
+    "Ririn Ambarini",
+    "Abdurrachman Faridi",
+    "Sukarno Sukarno",
+    "Issy Yuliasri"
+   ],
+   "venue": "International Journal of Research in Education and Science",
+   "type": "article",
+   "abstract": "This article reports an analysis of teacher students' teaching achievement in designing lesson plans, improving teaching practice, and developing teacher competency. The research followed a mixed method research design, combining quantitative and qualitative data. It further employed a one-group pretest-posttest design in a quasi-experimental approach with the participants observed to obtain the needed data for further statistical analysis. The findings reveal that Tadaluring Microteaching Learning Model (TMLM), with its five-component microteaching cycle (e.g. syntax, social systems, principles of reactions, support systems, and effects of models) helps teacher students improve teaching achievement in Microteaching course by providing extra resources of experience to improve lesson plan design, teaching practice implementation, and teacher competence enhancement. This study also examines the experiences of both supervisors and teacher students in implementing the five components of the TMLM microteaching cycle. It reports that teacher students are able to design good lesson plans after participating in the TMLM microteaching cycle. It further shows the five components of the TMLM microteaching cycle aroused the teacher students’ positive attitude and motivation to create and improve teaching practice during peer teaching sessions while improving their personality and social competence at the same time. This study provides a better understanding that the use of TMLM's five components in the microteaching cycle can support teacher students' teaching performance effectively in the future.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3814e2bc9084d489b8ab0cd742839187c7147aee",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://ijres.net/index.php/ijres/article/download/3102/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4410786125",
+   "doi": "https://doi.org/10.1186/s12909-025-07300-w",
+   "title": "Bias in student evaluations of teaching in undergraduate medical education: a qualitative study from a medical school in Northern China",
+   "year": 2025,
+   "cited_by": 13,
+   "authors": [
+    "Yuanheng Li",
+    "Chao Sun",
+    "Yazhou Wang",
+    "Haoyu Chi",
+    "Hanye Tang",
+    "Mingxue Ma",
+    "Lifeng Wei",
+    "Linjun Zhong",
+    "Jida Li",
+    "Kun Wei",
+    "Zhuowa Sha",
+    "Chao Fan",
+    "Gangyu Zhang",
+    "Peihang Sun",
+    "Mingli Jiao"
+   ],
+   "venue": "BMC Medical Education",
+   "type": "article",
+   "abstract": "BACKGROUND: Student evaluations of teaching (SET) are widely used in medical education as a tool to improve teaching quality. However, biases in SET can undermine their effectiveness. While numerous studies have explored bias factors in SET within higher education, few have specifically investigated these factors among medical students in China. This study aims to systematically explore the multidimensional causes of bias in Chinese undergraduate medical students' teaching evaluations. METHODS: A qualitative study was conducted using semi-structured interviews with medical students from a medical university in northern China. Participants were selected through purposive sampling to ensure diversity in gender, academic year, and major. Interviews were transcribed verbatim and analyzed using thematic analysis to identify themes and subthemes related to biases in teaching evaluations. RESULTS: The analysis revealed several key themes contributing to biases in SET among medical students: (1) Teacher-Student Interaction: High personal affinity of teachers led to positive bias, while strict classroom management and poor teacher-student relationships resulted in negative bias. (2) Aspects Related to Medical Students: Course attributes and personal interest influenced evaluations, with elective courses and low-interest subjects leading to arbitrary bias. Group influences, such as peer effects and conformity, also contributed to bias. (3) Evaluation System Factors: Doubts about the anonymity of the evaluation system and lack of timely feedback led to self-protective scoring behaviors and arbitrary bias. The presence of informal agreements between teachers and students introduced moral hazards that further skewed evaluations. CONCLUSIONS: Biases in medical students' teaching evaluations are multifaceted and can primarily be attributed to teacher-student interpersonal relationships, student perceptions, and systemic issues within the evaluation process. To enhance the objectivity and effectiveness of SET, it is essential to address these biases by reshaping students' understanding of evaluations, improving teacher-student communication, and establishing a digital evaluation system that ensures anonymity and timely feedback.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c692d5a4bc0b1d258abe5b6d6a9cc471eacef722",
+   "tldr": "To enhance the objectivity and effectiveness of SET, it is essential to address these biases by reshaping students’ understanding of evaluations, improving teacher-student communication, and establishing a digital evaluation system that ensures anonymity and timely feedback.",
+   "influential": 0,
+   "oa_pdf": "https://bmcmededuc.biomedcentral.com/counter/pdf/10.1186/s12909-025-07300-w"
+  },
+  {
+   "openalex": "https://openalex.org/W4324116732",
+   "doi": "https://doi.org/10.1007/978-3-031-26051-3_12",
+   "title": "Nordic Student Teachers’ Evaluation of Educational Theory, Subject Didactics, Practice Training, Time on Task and Turnover Intentions",
+   "year": 2023,
+   "cited_by": 11,
+   "authors": [
+    "Eyvind Elstad",
+    "Knut-Andreas Abben Christophersen",
+    "Are Turmo"
+   ],
+   "venue": "Evaluating Education: Normative Systems and Institutional Practices",
+   "type": "book-chapter",
+   "abstract": "This chapter compares the quality of aspects of teacher education in the Nordic countries. Scandinavian countries employ nationwide surveys in higher education that provide essential information for education authorities of each country; these measurements are used in public sector debates concerning teacher education, and in individual teacher education environments. The results from these measurements can be used for benchmarking. This chapter compares the quality of various aspects of teacher across Nordic countries via a survey of student teachers. We collected data from all Nordic countries using similar surveys that were translated into the various Nordic languages by native speakers. All student teachers who participated in the study were in the final phase of their teacher education programme. Student teachers’ evaluations of educational theory, subject didactics, practice training, time-on-task, as well as several motivation categories were examined. The analyses show several similarities. However, the biggest difference between average scale values is found between the Danish and Finnish data sets. There is a standard deviation in difference in favour of Denmark between the relevance of educational theory teaching experienced in Denmark and Finland. Further, the time on task in Danish teacher education is far higher than in the other Nordic countries.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4bd5d808c7d274920353c1f1c7eaa5d3d7e3a70f",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/978-3-031-26051-3_12.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4284706454",
+   "doi": "https://doi.org/10.3389/feduc.2022.817963",
+   "title": "Evaluative Knowledge and Skills of Student Teachers Within the Adapted Degree Courses",
+   "year": 2022,
+   "cited_by": 11,
+   "authors": [
+    "Laura Sara Agrati",
+    "Viviana Vinci"
+   ],
+   "venue": "Frontiers in Education",
+   "type": "article",
+   "abstract": "Due to the COVID-19 pandemic, many university initial teacher education courses have been adapted into remote mode. Starting from specific topics of the training curriculum, the work focuses on adapting courses on evaluative knowledge and skills in an e-learning environment; it examined the development of student teachers’ evaluative knowledge (terminology and concepts) and skills (design of paper and pencil assessment tools) who took the adapted courses. A comparative study of two adapted university degree courses (University of Bergamo and Mediterranean University of Reggio Calabria in Italy – initial training of future primary school teachers) in the area of evaluation, was carried out. The study involved 155 primary school student teachers and made a mixed method investigation with sequential system. The first exploratory method collected quantitative data by an “ad hoc” questionnaire on student teacher’ knowledge, the second confirmatory method gained qualitative data through the document analysis of paper-and-pencil assessment tool on student teachers’ skill. The results highlight substantial similarities on knowledge (function of evaluation, difference between evaluation and assessment, object of school evaluation) and skill (ability to refer to real situations and promote situated knowledge) but also differences (construct of school “evaluation processes” and ability to provide different solutions for solving the task) e specific difficulty in implementing the “constructive alignment.”",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b12e227293d94b44a33cf24df9f1f7a9225e8c47",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.frontiersin.org/articles/10.3389/feduc.2022.817963/pdf"
+  }
+ ]
+}

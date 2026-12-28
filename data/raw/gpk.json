@@ -1,0 +1,1136 @@
+{
+ "id": "gpk",
+ "name": "General pedagogical knowledge tests",
+ "query": "\"general pedagogical knowledge\" OR \"pedagogical-psychological knowledge\" OR \"pedagogical/psychological knowledge\" OR \"pedagogical and psychological knowledge\"",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 498,
+  "preservice": 228,
+  "preservice_math": 56
+ },
+ "by_year": {
+  "2026": 41,
+  "2021": 37,
+  "2019": 36,
+  "2017": 34,
+  "2020": 32,
+  "2016": 30,
+  "2024": 29,
+  "2023": 28,
+  "2018": 27,
+  "2013": 26,
+  "2022": 26,
+  "2025": 26,
+  "2015": 22,
+  "2014": 14,
+  "2011": 13,
+  "2012": 13,
+  "2006": 7,
+  "2008": 7,
+  "2009": 7,
+  "2007": 6,
+  "2010": 6,
+  "2003": 4,
+  "2005": 4,
+  "1988": 2,
+  "1995": 2,
+  "1997": 2,
+  "2001": 2,
+  "2002": 2,
+  "1971": 1,
+  "1987": 1,
+  "1990": 1,
+  "1991": 1,
+  "1992": 1,
+  "1993": 1,
+  "1994": 1,
+  "1996": 1,
+  "1998": 1,
+  "1999": 1,
+  "2000": 1,
+  "2004": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W2569150354",
+   "doi": "https://doi.org/10.1080/09500693.2016.1265158",
+   "title": "Teacher pedagogical content knowledge, practice, and student achievement",
+   "year": 2017,
+   "cited_by": 647,
+   "authors": [
+    "Julie Gess‐Newsome",
+    "J. Ashley Taylor",
+    "Janet Carlson",
+    "April L. Gardner",
+    "Christopher D. Wilson",
+    "Molly A. M. Stuhlsatz"
+   ],
+   "venue": "International Journal of Science Education",
+   "type": "article",
+   "abstract": "In this exploratory study, we attempted to measure potential changes in teacher knowledge and practice as a result of an intervention, as well as trace such changes through a theoretical path of influence that could inform a model of teacher professional knowledge. We created an instrument to measure pedagogical content knowledge (PCK), studied the impact of a two-year professional development intervention, explored the relationships among teacher variables to attempt to validate a model of teacher professional knowledge, and examined the relationship of teacher professional knowledge and classroom practice on student achievement. Teacher professional knowledge and skill was measured in terms of academic content knowledge (ACK), general pedagogical knowledge (GenPK), PCK and teacher practice. Our PCK instrument identified two factors within PCK: PCK-content knowledge and PCK-pedagogical knowledge. Teacher gains existed for all variables. Only GenPK had a significant relationship to teacher practice. ACK was the only variable that explained a substantial portion of student achievement. Our findings provide empirical evidence that we interpret through the lens of the model of teacher professional knowledge and skill, including PCK [Gess-Newsome, J. (2015). A model of teacher professional knowledge and skill including PCK: Results of the thinking from the PCK summit. In A. Berry, P. Friedrichsen, & J. Loughran (Eds.), Re-examining pedagogical content knowledge in science education (pp. 28–42). London: Routledge Press], highlighting the complexity of measuring teacher professional knowledge and skill.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/74d5c4146ace5ac9dfe551ed02e81672d0fea806",
+   "tldr": null,
+   "influential": 10,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2004587743",
+   "doi": "https://doi.org/10.1037/a0025125",
+   "title": "Assessing teacher candidates' general pedagogical/psychological knowledge: Test construction and validation.",
+   "year": 2011,
+   "cited_by": 607,
+   "authors": [
+    "Thamar Voss",
+    "Mareike Kunter",
+    "Jürgen Baumert"
+   ],
+   "venue": "Journal of Educational Psychology",
+   "type": "article",
+   "abstract": "Teachers' general pedagogical/psychological knowledge (PPK) can be defined as the knowledge needed to create and optimize teaching--learning situations across subjects, including declarative and procedural knowledge of classroom management, teaching methods, classroom assessment, and student heterogeneity. Although PPK is thought to be an important aspect of teacher quality, it has seen little empirical investigation--largely because no direct and valid measure of PPK has previously been available. Study 1 describes the development of a 39-item measure using multiple-choice items, short-answer items, and video-based items to assess PPK. Experts rated the items to be relevant for teaching and domain general. Study 2 provides further evidence for the measure's validity. Data obtained from 746 German teacher candidates supported the hypothesized nomological network of PPK; the measure was sensitive to differences between groups; and variations in PPK did not overlap to any great extent with variations in discriminant constructs such as general reasoning abilities, personal beliefs, and domain-specific knowledge. Furthermore, PPK was positively associated with indicators of instructional quality from the students' perspective",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/fa03b342085e1c71a75fdff70388adbb4ad1f539",
+   "tldr": null,
+   "influential": 37,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1985148750",
+   "doi": "https://doi.org/10.1016/0742-051x(88)90011-x",
+   "title": "Subject matter and related pedagogical knowledge in teacher education",
+   "year": 1988,
+   "cited_by": 589,
+   "authors": [
+    "Pinchas Tamir"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2abf689370d5ead143192292276ed35c96540fdc",
+   "tldr": null,
+   "influential": 28,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2473252980",
+   "doi": "https://doi.org/10.1016/j.learninstruc.2016.06.006",
+   "title": "Teachers’ professional competence and wellbeing: Understanding the links between general pedagogical knowledge, self-efficacy and burnout",
+   "year": 2016,
+   "cited_by": 526,
+   "authors": [
+    "Fani Lauermann",
+    "Johannes König"
+   ],
+   "venue": "Learning and Instruction",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/94a146cd5631bddaf588c63c27a265f67a338e07",
+   "tldr": null,
+   "influential": 13,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2757093712",
+   "doi": "https://doi.org/10.6007/ijarbss/v7-i10/3387",
+   "title": "Validity and Reliability of The Instrument Using Exploratory Factor Analysis and Cronbach’s alpha",
+   "year": 2017,
+   "cited_by": 496,
+   "authors": [
+    "Liew Lee Chan",
+    "Noraini Idris"
+   ],
+   "venue": "International Journal of Academic Research in Business and Social Sciences",
+   "type": "article",
+   "abstract": "The study was conducted to produce empirical data on the reliability and validity of the Teaching Framework for Mathematics (TF@Maths) questionnaire. A survey was conducted in one public university and one institution of teacher education in Northern Zone of Malaysia towards 436 students from the Mathematics Education. The reliability and validity of the TF@Maths questionnaire were tested with the Cronbach’s alpha and Exploratory Factor Analysis (EFA) respectively using the Statistical Package for the Social Sciences (SPSS) software version 23. The TF@Maths questionnaire is a 7 point Likert- scale survey consisted of 86 items. The Cronbach’s alpha test conducted shows that the overall score was 0.939 indicating high reliability of the items in the instrument. For validity, EFA was then conducted with the items using principal component analysis extraction and Varimax rotation. There were 62 items retaining with the factor loadings that was above 0.4. The factor analysis shows that the TF@Maths produced six factors, namely: mathematics content knowledge, mathematical pedagogical knowledge, general pedagogical knowledge, classroom management skill, mathematics disposition and quality mathematics teacher. The findings of TF@Maths will bebefit educational practitioners in designing a Teaching Mathematics Framework.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f6976fe98a53e3aadc0d64d8c1be6df21149d195",
+   "tldr": null,
+   "influential": 53,
+   "oa_pdf": "https://doi.org/10.6007/ijarbss/v7-i10/3387"
+  },
+  {
+   "openalex": "https://openalex.org/W2015384578",
+   "doi": "https://doi.org/10.1080/17408989.2012.732563",
+   "title": "Research on self-determination in physical education: key findings and proposals for future research",
+   "year": 2012,
+   "cited_by": 473,
+   "authors": [
+    "Lynn Van den Berghe",
+    "Maarten Vansteenkiste",
+    "Greet Cardon",
+    "David Kirk",
+    "Leen Haerens"
+   ],
+   "venue": "Physical Education and Sport Pedagogy",
+   "type": "article",
+   "abstract": "Background: During the last 30 years, several theories of motivation have generated insights into the motives underlying learners' behavior in physical education. Self-determination theory (SDT), a general theory on social development and motivation, has enjoyed increasing popularity in physical education research during the past decade. SDT states that for students to be optimally motivated for physical education, it is critical to support the satisfaction of their innate, psychological needs for autonomy, competence, and relatedness by being autonomy-supportive, by structuring the environment, and by creating a warm and solid relationship with the students. Purpose: Our goal was to provide a critical review of 74 SDT-grounded peer-reviewed studies in the field of physical education, to identify research gaps, and to provide suggestions for moving this line of research forward by discussing how insights from a pedagogical view can contribute to the development of SDT-based research. Findings: The included studies confirmed the motivational sequence as proposed by SDT. It was revealed that future research can be of extra value if (a) combinations of the three dimensions of need-supportive practices are addressed, (b) more intervention and experimental studies are conducted, (c) more insight is gained into antecedents of teachers' behaviors, (d) a broader set of learning outcomes is investigated, and (e) relevant physical education-related contextual factors are taken into account. Conclusions: Given the increasing number of SDT studies in the context of physical education, this review recommends a better integration of pedagogical and psychological knowledge in future SDT-grounded work in the context of physical education. A better integration is needed because it can lead to ecologically valid and practical recommendations on how to enhance students' motivation taking into account the pedagogical context of physical education.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6b208ba6607d0d9429eada70c661cafed2e05bf1",
+   "tldr": null,
+   "influential": 7,
+   "oa_pdf": "https://strathprints.strath.ac.uk/49246/2/Van_den_Berghe_etal_PESP2014_self_determination_in_physical_education.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2050917361",
+   "doi": "https://doi.org/10.1080/1359866x.2012.700045",
+   "title": "Motivations for choosing teaching as a career: effects on general pedagogical knowledge during initial teacher education",
+   "year": 2012,
+   "cited_by": 396,
+   "authors": [
+    "Johannes König",
+    "Martin Rothland"
+   ],
+   "venue": "Asia-Pacific Journal of Teacher Education",
+   "type": "article",
+   "abstract": "The authors first ask to what extent future teachers in Germany endorse teaching motivations indicated by the FIT-Choice scale. This includes reporting on the confirmatory factor analysis they carried out to examine and to replicate the FIT-Choice scale structure in the specific cultural context of Germany with a sample of 1287 preservice teachers. Secondly, they investigate the relationship between future teachers' teaching motivations and their general pedagogical knowledge (GPK) using a subsample of 130 preservice teachers whose GPK was tested twice. Here the authors examine effects of preservice teachers' motivations for choosing teaching on their GPK. Among other findings of our study (1) the FIT-Choice instrument's factor structure is replicated, (2) the motivation profile typical for preservice teachers in Germany is replicated, (3) evidence is provided that intrinsic motivation is positively correlated, whereas extrinsic motivation is negatively correlated, with GPK at the first occasion of measurement, (4) extrinsic motivation has a positive effect on learning gain, whereas intrinsic motivation has not.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/36facf221f3651b79d05e598d51512ac148d0864",
+   "tldr": null,
+   "influential": 15,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2145986837",
+   "doi": "https://doi.org/10.1002/tea.20283",
+   "title": "Does teaching experience matter? Examining biology teachers' prior knowledge for teaching in an alternative certification program",
+   "year": 2009,
+   "cited_by": 396,
+   "authors": [
+    "Patricia Meis Friedrichsen",
+    "Sandra K. Abell",
+    "Enrique Manuel Pareja",
+    "Patrick L. Brown",
+    "Deanna Lankford",
+    "Mark J. Volkmann"
+   ],
+   "venue": "Journal of Research in Science Teaching",
+   "type": "article",
+   "abstract": "Alternative certification programs (ACPs) have been proposed as a viable way to address teacher shortages, yet we know little about how teacher knowledge develops within such programs. The purpose of this study was to investigate prior knowledge for teaching among students entering an ACP, comparing individuals with teaching experience to those lacking teaching experience. Of the four participants seeking secondary biology teaching certification, two participants had 2 years of prior biology teaching experience. We used the Lesson Preparation Method as a data collection tool, asking participants to create lesson plans to teach the concept of heritable variation. Primary data sources were the lesson plans and follow‐up interview transcripts. Prior teaching experience made little difference as both groups held didactic teaching orientations and wrote similar lesson plans. Both groups drew on general pedagogical knowledge (PK), and had little pedagogical content knowledge for teaching heritable variation. Teaching experience did appear to lead to more integration among PK components. The study includes implications for the teacher education, research, and policy. © 2009 Wiley Periodicals, Inc. J Res Sci Teach 46: 357–383, 2009",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5865788e833b4ba4cc09fa26da5342f7d5845e87",
+   "tldr": "Investigating prior knowledge for teaching among students entering an ACP, comparing individuals with teaching experience to those lacking teaching experience found prior teaching experience made little difference and teaching experience did appear to lead to more integration among PK components.",
+   "influential": 30,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2039925475",
+   "doi": "https://doi.org/10.1007/s10763-015-9616-7",
+   "title": "About the Complexities of Video-Based Assessments: Theoretical and Methodological Approaches to Overcoming Shortcomings of Research on Teachers’ Competence",
+   "year": 2015,
+   "cited_by": 386,
+   "authors": [
+    "Gabriele Kaiser",
+    "Andreas Busse",
+    "Jessica Hoth",
+    "Johannes König",
+    "Sigrid Blömeke"
+   ],
+   "venue": "International Journal of Science and Mathematics Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9783d82d35b588519994cfafff906cbc24f252ba",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2064797836",
+   "doi": "https://doi.org/10.1016/0742-051x(88)90024-8",
+   "title": "Unacknowledged knowledge growth: A re-examination of the effects of teacher education",
+   "year": 1988,
+   "cited_by": 376,
+   "authors": [
+    "Pamela L. Grossman",
+    "Anna Ershler Richert"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e80efd1e2f9c7ac46ee5978237e9cc56e6171bd9",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2014732501",
+   "doi": "https://doi.org/10.1016/j.tate.2013.11.004",
+   "title": "Is teachers' general pedagogical knowledge a premise for noticing and interpreting classroom situations? A video-based assessment approach",
+   "year": 2013,
+   "cited_by": 359,
+   "authors": [
+    "Johannes König",
+    "Sigrid Blömeke",
+    "Patricia Jacobs Klein",
+    "Ute Suhl",
+    "Andreas Busse",
+    "Gabriele Kaiser"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f65e1fed3702cadc31a0a0c65b171f0cc06e7695",
+   "tldr": null,
+   "influential": 18,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1988531176",
+   "doi": "https://doi.org/10.1177/0022487110388664",
+   "title": "General Pedagogical Knowledge of Future Middle School Teachers: On the Complex Ecology of Teacher Education in the United States, Germany, and Taiwan",
+   "year": 2011,
+   "cited_by": 338,
+   "authors": [
+    "Johannes König",
+    "Sigrid Blömeke",
+    "Lynn Webster Paine",
+    "William H. Schmidt",
+    "Feng-Jui Hsieh"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "For more than two decades, three components of teacher knowledge have been discussed, namely, content knowledge (CK), pedagogical content knowledge (PCK), and general pedagogical knowledge (GPK). Although there is a growing body of analytic clarification and empirical testing with regard to CK and PCK, especially with a focus on mathematics teachers, hardly any attempt has been made to learn more about teachers’ GPK. In the context of the Teacher Education and Development Study in Mathematics (TEDS-M), Germany, Taiwan, and the United States worked on closing this research gap by conceptualizing a theoretical framework and developing a standardized test of GPK, which was taken by representative samples of future middle school teachers in these countries. Four task-based subdimensions of GPK and three cognitive subdimensions of GPK were distinguished in this test. TEDS-M data are used (a) to test the hypothesis that GPK is not homogenous but multidimensional and (b) to compare the achievement of U.S. future middle school teachers with future middle school teachers from Germany and Taiwan. The data revealed that U.S. future teachers were outperformed by both the other groups. They showed a relative strength in one of the cognitive subdimensions, generating strategies to perform in the classroom, indicating that in particular they had acquired procedural GPK during teacher education.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a8f9b53e3ec41a9f1737ba6de6cea1ebb7110635",
+   "tldr": null,
+   "influential": 12,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2116578974",
+   "doi": "https://doi.org/10.1111/j.1365-2729.2011.00472.x",
+   "title": "Using TPACK as a framework to understand teacher candidates' technology integration decisions",
+   "year": 2012,
+   "cited_by": 333,
+   "authors": [
+    "Charles R. Graham",
+    "Jered Borup",
+    "N.B. Smith"
+   ],
+   "venue": "Journal of Computer Assisted Learning",
+   "type": "article",
+   "abstract": "This research uses the technological pedagogical and content knowledge (TPACK) framework as a lens for understanding how teacher candidates make decisions about the use of information and communication technology in their teaching. Pre‐ and post‐treatment assessments required elementary teacher candidates at Brigham Young University to articulate how and why they would integrate technology in three content teaching design tasks. Researchers identified themes from student rationales that mapped to the TPACK constructs. Rationales simultaneously supported subcategories of knowledge that could be helpful to other researchers trying to understand and measure TPACK. The research showed significant student growth in the use of rationales grounded in content‐specific knowledge and general pedagogical knowledge, while rationales related to general technological knowledge remained constant.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4148a3313731fb69180f0c12253b20a90c67f77b",
+   "tldr": "The research showed significant student growth in the use of rationales grounded in content-specific knowledge and general pedagogical knowledge, while rationales related to general technological knowledge remained constant.",
+   "influential": 13,
+   "oa_pdf": "https://scholarsarchive.byu.edu/context/facpub/article/9080/viewcontent/72._Using_TPACK_as_a_framework_to_understand_teacher_candidates__technology.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W1924466084",
+   "doi": "https://doi.org/10.1111/j.2044-8279.2012.02075.x",
+   "title": "Declarative knowledge and professional vision in teacher education: Effect of courses in teaching and learning",
+   "year": 2012,
+   "cited_by": 322,
+   "authors": [
+    "Kathleen Stürmer",
+    "Karen D. Könings",
+    "Tina Seidel"
+   ],
+   "venue": "British Journal of Educational Psychology",
+   "type": "article",
+   "abstract": "BACKGROUND: Teachers' professional vision includes the ability to apply general pedagogical knowledge about components of effective teaching and learning to reason about significant features of classroom practice. It requires teachers to (a) describe, (b) explain, and (c) predict classroom situations. Although the acquisition of underling knowledge can be considered as a key element of university-based teacher education programmes, to date, there has been little empirical research on teacher candidates' development of professional vision. AIMS: This study aims to improve understanding of how different university-based courses in teaching and learning impact the development of professional vision. SAMPLE: Participants were teacher candidates (N= 53) attending the same teacher education programme at a German university. They were enrolled in one of three different compulsory courses in teaching and learning, lasting one semester. METHODS: In a pre-test-post-test design, participants' declarative knowledge about teaching and learning was measured with a test, professional vision with the online tool Observer. Analysis of covariance and multivariate analysis of variance were conducted. RESULTS: Teacher candidates in all three courses showed significant gains both in declarative knowledge and professional vision. Patterns of results differed depending on the course attended. A video-based course with a focus on effective teaching resulted in highest gains in prediction of the consequences of observed events for student learning processes, which is the highest level of knowledge transfer. CONCLUSION: The development of professional vision is a strongly knowledge-guided process. In line with their content and aims, university-based courses can enhance teaching-relevant knowledge for teacher candidates.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1921701229b01d0f51892a0bcb9ffe0b58f7b990",
+   "tldr": "The development of professional vision is a strongly knowledge-guided process and university-based courses can enhance teaching-relevant knowledge for teacher candidates in line with their content and aims.",
+   "influential": 13,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W366455754",
+   "doi": "https://doi.org/10.1007/s11618-015-0626-6",
+   "title": "Stichwort Pädagogisches Wissen von Lehrkräften: Empirische Zugänge und Befunde",
+   "year": 2015,
+   "cited_by": 321,
+   "authors": [
+    "Thamar Voss",
+    "Olga Kunina‐Habenicht",
+    "Verena Hoehne",
+    "Mareike Kunter"
+   ],
+   "venue": "Zeitschrift für Erziehungswissenschaft",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1da9f5b5caabd8bd1e5c35bf4a51a7ae9d76fb3e",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3123109807",
+   "doi": "https://doi.org/10.1007/s10649-020-10021-0",
+   "title": "The links between pedagogical competence, instructional quality, and mathematics achievement in the lower secondary classroom",
+   "year": 2021,
+   "cited_by": 310,
+   "authors": [
+    "Johannes König",
+    "Sigrid Blömeke",
+    "Armin Jentsch",
+    "Lena Schlesinger",
+    "Caroline Felske",
+    "Frank Musekamp",
+    "Gabriele Kaiser"
+   ],
+   "venue": "Educational Studies in Mathematics",
+   "type": "article",
+   "abstract": "It is widely assumed that teachers play a key role in providing high-quality learning opportunities to students and fostering students’ learning. Yet it is still unclear how specific teacher knowledge facets as part of their professional competence contribute to classroom processes and learning outcomes. Focusing on mathematics education at the secondary level, this study investigates the links between teachers’ pedagogical competence (i.e., cognitive pedagogical facets of their professional competence), instructional quality, and students’ mathematics achievement. The sample comprises mathematics teacher and student data from 59 classrooms in Germany. Student mathematics achievement was measured across two time points (grade 7 and 8). Teachers’ pedagogical competence was tested using two tests measuring their general pedagogical knowledge (GPK) and situation-specific classroom management expertise (CME). Instructional quality was measured using observational rating data from in vivo rating in mathematics classrooms. Research questions on the relation of teachers’ competence and students’ mathematics achievement were answered using multilevel models. Results from multilevel regression analyses indicate that both GPK and CME predict instructional quality. Direct statistical effects on students’ mathematical progress were identified, whereas no indirect statistical effects via instructional quality could be identified. Although teachers’ measured pedagogical competence is not subject-specific, it serves as a significant predictor for cognitive activation as an indispensable part of quality-oriented mathematical teaching and learning processes in the lower secondary mathematics classroom, and it contributes to students’ mathematical progress.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1fd91fb3dc73ea151327983b5623929aabc11942",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10649-020-10021-0.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2765246698",
+   "doi": "https://doi.org/10.1016/j.tate.2017.10.003",
+   "title": "General pedagogical knowledge, self-efficacy and instructional practice: Disentangling their relationship in pre-service teacher education",
+   "year": 2017,
+   "cited_by": 298,
+   "authors": [
+    "Fien Depaepe",
+    "Johannes König"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/fde81077f0b267b52c246036eef6991f9ae43419",
+   "tldr": null,
+   "influential": 13,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2046758784",
+   "doi": "https://doi.org/10.1207/s15326985ep3804_3",
+   "title": "Representation in Teaching: Inferences From Research of Expert and Novice Teachers",
+   "year": 2003,
+   "cited_by": 289,
+   "authors": [
+    "Tracy M. Hogan",
+    "Mitchell Rabinowitz",
+    "John Craven"
+   ],
+   "venue": "Educational Psychologist",
+   "type": "article",
+   "abstract": "Research examining differences between expert and novice teachers is reviewed through the lens of cognition to outline and establish how features of the classroom are mentally represented. Studies are reviewed under Shulman's (1986b) framework characterizing knowledge bases necessary for teacher effectiveness, including content knowledge, pedagogical content knowledge, and general pedagogical knowledge. Inferences are made as to how teachers, varying in experience level, represent classroom events including curriculum planning, instruction, management, and communication. Implications for teacher education and professional development programs are discussed.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/fc5c0dd3a49947bde890ecc78e8b6bb2131b330d",
+   "tldr": null,
+   "influential": 13,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2108087527",
+   "doi": "https://doi.org/10.15027/34311",
+   "title": "Teacher Professional Development in Tanzania : Perceptions and Practices",
+   "year": 2008,
+   "cited_by": 284,
+   "authors": [
+    "Willy L. M. Komba",
+    "Emmanuel Nkumbi"
+   ],
+   "venue": "Kokusai kyōiku kyōryoku ronshū",
+   "type": "article",
+   "abstract": "This study focused on and critically analyses perceptions and practice of Teacher Professional Development by head teachers, primary school teachers, ward education coordinators, district education officers, school inspectors, and members of the school committee in six school districts. A total of 186 respondents were purposively sampled and reached. Data on the nature, importance, organization, motivation, adequacy of and support for Teacher Professional Development, were gathered using questionnaires, interviews and observation checklist. Qualitative responses were coded, categorized and analyzed into themes. Quantitative data were analyzed using frequencies and percentages. Majority respondents perceived Teacher Professional Development as being important because it improves the teacher professionally, academically and technically. However, most respondents thought it was inadequately supported and motivated. At all levels (national, district, ward and school levels), Teacher Professional Development was poorly coordinated and rarely budgeted for. The findings indicate a conception and practice of Teacher Professional Development which combines both the raising of teacher academic qualifications and professional growth. This study is a significant contribution to the understanding of Teacher Professional Development in developing countries contexts where general pedagogical knowledge takes precedence over the teacher's knowledge of the subject matter.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e697ddc46a76e80525a3c3d4805373f7e94e1e99",
+   "tldr": null,
+   "influential": 12,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2901344120",
+   "doi": "https://doi.org/10.1111/bjep.12256",
+   "title": "What makes a good teacher? The relative importance of mathematics teachers’ cognitive ability, personality, knowledge, beliefs, and motivation for instructional quality",
+   "year": 2018,
+   "cited_by": 282,
+   "authors": [
+    "Franziska Baier‐Mosch",
+    "Anna‐Theresia Decker",
+    "Thamar Voss",
+    "Thilo Kleickmann",
+    "Uta Klusmann",
+    "Mareike Kunter"
+   ],
+   "venue": "British Journal of Educational Psychology",
+   "type": "article",
+   "abstract": "BACKGROUND: Teachers differ substantially in their instructional performance in the classroom. Thus, researchers and policymakers are interested in how these differences can be explained and how the instruction provided by low-performing teachers can be improved. Previous research has focused either on generic (cognitive ability and personality) or profession-specific (professional knowledge, beliefs, and motivation for teaching) teacher characteristics as predictors of instructional quality but their relative importance has not yet been tested. AIMS: Hardly any studies have combined central generic and profession-specific variables in ascertaining their relative importance for instructional quality. In the present study, we seek to close this research gap. SAMPLES: We investigated 209 German mathematics teachers and their 4,672 students attending grades 7-10 (13- to 16-year-old students). METHODS: Teacher characteristics (cognitive ability, personality, professional knowledge, beliefs about, and enthusiasm for teaching) were assessed using standardized tests and self-report measures. Instructional quality (learning support, classroom disruptions, and cognitive activation) was rated by the students. RESULTS: Using structural equation modelling, we found extraversion, enthusiasm for teaching, and pedagogical/psychological knowledge to be significant predictors of learning support (R2 = .31) and conscientiousness and enthusiasm for teaching to be significant predictors of classroom discipline (R2 = .21). We did not find significant predictors for cognitive activation. CONCLUSIONS: Our results indicate the relative significance of generic and profession-specific teacher variables for instructional quality. Overall, a substantial amount of variance in instructional quality is explained by teacher characteristics.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d797669a6e39a18ec0b931a8125c8c4057efebb6",
+   "tldr": "A substantial amount of variance in instructional quality is explained by teacher characteristics, and the results indicate the relative significance of generic and profession-specific teacher variables for instructional quality.",
+   "influential": 5,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2495582704",
+   "doi": "https://doi.org/10.1080/02619768.2016.1214128",
+   "title": "Is teacher knowledge associated with performance? On the relationship between teachers’ general pedagogical knowledge and instructional quality",
+   "year": 2016,
+   "cited_by": 221,
+   "authors": [
+    "Johannes König",
+    "Barbara Pflanzl"
+   ],
+   "venue": "European Journal of Teacher Education",
+   "type": "article",
+   "abstract": "Researchers have identified general pedagogical knowledge (GPK) as a relevant category of teacher knowledge. However, hardly any study has examined the relationship between GPK of teachers and the instructional quality delivered to their students. This article therefore investigates the relationship between teachers’ GPK assessed via a standardised paper–pencil test and the quality of their instruction rated by their students. A sample of 246 in-service teachers at vocational schools in Austria is used. Teachers’ GPK positively correlates with students’ perceptions of effective classroom management, generic teaching methods/teacher clarity and teacher–student relationships. Regression analysis shows that GPK is a significant predictor for instructional quality even when controlled for teacher education grades, teacher personality (Big-Five) and teaching experience. Implications of teachers’ GPK as a resource for their teaching, limitations of the study and perspectives for future research are discussed.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4bd951f49139a8ce250c765af6c85bb22e695654",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2344637540",
+   "doi": "https://doi.org/10.1177/0022487116644956",
+   "title": "Teachers’ Professional Knowledge for Teaching English as a Foreign Language: Assessing the Outcomes of Teacher Education",
+   "year": 2016,
+   "cited_by": 216,
+   "authors": [
+    "Johannes König",
+    "Sandra Lammerding",
+    "Günter Nold",
+    "Andreas Rohde",
+    "Sarah Strauß",
+    "Sarantis Tachtsoglou"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "Despite an increasing research interest in subject-specific teacher knowledge, the scientific understanding regarding teachers’ professional knowledge for teaching English as a foreign language (TEFL) is very limited. This study therefore applies standardized tests to directly assess content knowledge (CK), pedagogical content knowledge (PCK), and general pedagogical knowledge (GPK) of preservice teachers for TEFL in Germany from different programs and stages during initial teacher education (during their master’s studies at university and at the end of their induction phase). Structural analysis provides evidence that teacher knowledge with respect to TEFL is a multidimensional construct and PCK is closely related to both CK and GPK. Test scores vary across preservice teachers from different programs and stages, which adequately reflects differences in the learning opportunities they had during teacher education.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/155683eff1abed7ab211862be086e657557b1bbf",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2010218982",
+   "doi": "https://doi.org/10.1002/(sici)1098-2736(199708)34:6<633::aid-tea6>3.0.co;2-o",
+   "title": "Beginning science teacher cognition and its origins in the preservice secondary science teacher program",
+   "year": 1997,
+   "cited_by": 210,
+   "authors": [
+    "Paul E. Adams",
+    "Gerald H. Krockover"
+   ],
+   "venue": "Journal of Research in Science Teaching",
+   "type": "article",
+   "abstract": "The objectives of this study were to (a) identify the major tenets of a preservice secondary science education program as expressed by science education faculty, (b) identify knowledge structures that beginning secondary science teachers have constructed about the teaching and learning of science, and (c) identify the correlatives that exist between the first two objectives. The study was grounded in the postulates of teacher cognition in that teachers construct their own schema from their experiences in order to comprehend, plan for, and respond to the dynamics of their classroom. This qualitative study consisted of interviews and observations of beginning science teachers, interviews with science education faculty, and an analysis of the course syllabi of that faculty. Methods of single and cross-case analytic induction were combined to analyze the data. Based on the data, it may be concluded that aspects of the program, such as student-centered learning, cooperative learning, general pedagogical knowledge, and pedagogical content knowledge, were adopted into the schema of the beginning teachers; the degree of adoption appeared to be linked to the individual's most significant learning experiences and the constraints of the school situation. © 1997 John Wiley & Sons, Inc. J Res Sci Teach 34: 633–653, 1997.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/01fce6d1b5eeb2e6895ce57a8fb19d48238471eb",
+   "tldr": null,
+   "influential": 13,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2104261784",
+   "doi": "https://doi.org/10.1007/s11858-015-0705-4",
+   "title": "Teacher professional knowledge and classroom management: on the relation of general pedagogical knowledge (GPK) and classroom management expertise (CME)",
+   "year": 2015,
+   "cited_by": 208,
+   "authors": [
+    "Johannes König",
+    "Charlotte Krämer"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3f1551f61c55c4613b6865b0936b30d483d11727",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2280152012",
+   "doi": "https://doi.org/10.1016/j.tate.2016.02.003",
+   "title": "The relation between content-specific and general teacher knowledge and skills",
+   "year": 2016,
+   "cited_by": 203,
+   "authors": [
+    "Sigrid Blömeke",
+    "Andreas Busse",
+    "Gabriele Kaiser",
+    "Johannes König",
+    "Ute Suhl"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "The relation between teacher knowledge and skills and how these were influenced by teacher education was examined with 171 secondary mathematics teachers. Six paper-and-pencil and video tests were applied to assess content knowledge, pedagogical content knowledge and general pedagogical knowledge as well as diagnostic, teaching and classroom management skills. It was hypothesized that the relation between these six cognitive facets was best approximated by distinguishing between levels of generalizability across different mathematics teaching situations. The data strongly supported this model in confirmatory factor analyses. The data also revealed the hypothesized differential relations between teacher cognitions and teacher education.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8a95a49751de5dfbc7eea08bd12d348bc9362796",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S0742051X16300294/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3017508431",
+   "doi": "https://doi.org/10.1080/00220272.2020.1752804",
+   "title": "General pedagogical knowledge, pedagogical adaptivity in written lesson plans, and instructional practice among preservice teachers",
+   "year": 2020,
+   "cited_by": 200,
+   "authors": [
+    "Johannes König",
+    "Albert Bremerich-Vos",
+    "Christiane Buchholtz",
+    "Nina Glutsch"
+   ],
+   "venue": "Journal of Curriculum Studies",
+   "type": "article",
+   "abstract": "Lesson planning of teachers as a research field has received little attention in terms of modelling and measuring relevant competences. As an innovative measurement approach, we developed a standardised method for analysing written plans of demonstration lessons. Our focus is on the demand of pedagogical adaptivity, i.e., the ways in which lesson assignments fit with the cognitive level of learners so that they are guided into their zone of proximal development. This conceptualisation is operationalised by using several indicators (content analysis criteria) to reconstruct and quantify situation-specific planning perception, interpretation, and decision-making. We use the data from 172 preservice teachers in Germany with their first demonstration lesson during induction. Findings show their declarative general pedagogical knowledge of adaptivity (assessed via a standardised test) is a significant predictor for the situation-specific skill of pedagogical adaptivity in written lesson plans, and the latter effects preservice teachers’ self-reported instructional practice of teaching that lesson. Findings are discussed towards their implication for the design of teacher education.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/180b487a330a948a33312d55018dbbcea6a6385c",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/00220272.2020.1752804"
+  },
+  {
+   "openalex": "https://openalex.org/W104480625",
+   "doi": "https://doi.org/10.1123/jtpe.14.2.157",
+   "title": "The Influence of Teacher Education Programs on the Beliefs of Student Teachers: General Pedagogical Knowledge, Pedagogical Content Knowledge, and Teacher Education Course Work",
+   "year": 1995,
+   "cited_by": 172,
+   "authors": [
+    "Kim C. Graber"
+   ],
+   "venue": "Journal of Teaching in Physical Education",
+   "type": "article",
+   "abstract": "The purpose of this study was to (a) examine how student teachers believed they incorporated general pedagogical knowledge into lessons, (b) examine how student teachers believed they incorporated pedagogical content knowledge into lessons, and (c) examine the beliefs held by student teachers regarding those elements of their teacher education program that most directly guided their practice. Twenty student teachers, 7 teacher educators, and 8 cooperating teachers were interviewed. Data were analyzed and grouped into themes. The results indicate that the degree to which students incorporated general pedagogical knowledge into teaching was contingent on the placement setting, support of the cooperating teacher, influence of pupils, and level the student teacher was teaching. Student teachers had greater difficulty incorporating pedagogical content knowledge. The student teachers from one university all believed they were primarily influenced by one particular teacher educator. A single powerful individual may be more important in shaping preservice student beliefs than an entire program of courses and experiences.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5ed197e96885d574a830ced4b0f0b37061d348c4",
+   "tldr": null,
+   "influential": 19,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2726580055",
+   "doi": "https://doi.org/10.1080/09500693.2017.1346326",
+   "title": "Structure and development of pre-service physics teachers’ professional knowledge",
+   "year": 2017,
+   "cited_by": 168,
+   "authors": [
+    "Stefan Sorge",
+    "Jochen Kröger",
+    "Stefan Petersen",
+    "Knut Neumann"
+   ],
+   "venue": "International Journal of Science Education",
+   "type": "article",
+   "abstract": "Teachers’ professional knowledge is considered one of the most important predictors of instructional quality. According to Shulman, such professional knowledge includes content, pedagogical content and pedagogical knowledge. Although recent research shed some light on the structure of the dimensions of professional knowledge, little is known how teacher education impacts pre-service physics teachers’ professional knowledge. In an effort to address this issue, we examined the content, pedagogical content and pedagogical knowledge of N = 200 pre-service physics teachers enrolled in different years of teacher education at 12 major teacher education universities in Germany. We used structural equation modelling (1) to examine the relations amongst pre-service physics teachers’ content, pedagogical content and pedagogical knowledge, (2) to explore how the three kinds of knowledge and their relations differ across different stages of teacher education and (3) to identify factors affecting the level of each component of professional knowledge. Our findings suggest that content, pedagogical content and pedagogical knowledge represent distinct types of knowledge. Furthermore, our findings show that in the first years of professional education, pedagogical content knowledge is more closely related with general pedagogical knowledge while in later years, it is more closely related with content knowledge, suggesting that it develops from a general knowledge about teaching and learning into knowledge about the teaching and learning of specific content. Finally, beyond school achievement and years of enrolment as predictors, we find in particular the amount of classroom observations to have a positive impact on the professional knowledge of pre-service physics teachers.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2d4a90998ebcfff22b9ac7e056d29acd5c17df51",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/09500693.2017.1346326"
+  },
+  {
+   "openalex": "https://openalex.org/W2002050768",
+   "doi": "https://doi.org/10.1007/s10763-015-9619-4",
+   "title": "Teacher Change During Induction: Development of Beginning Primary Teachers’ Knowledge, Beliefs and Performance",
+   "year": 2015,
+   "cited_by": 162,
+   "authors": [
+    "Sigrid Blömeke",
+    "Jessica Hoth",
+    "Martina Döhrmann",
+    "Andreas Busse",
+    "Gabriele Kaiser",
+    "Johannes König"
+   ],
+   "venue": "International Journal of Science and Mathematics Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6bf462ef7ea0c0e2e36b2a5e3b835cc03ca893c7",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://hdl.handle.net/10852/50499"
+  },
+  {
+   "openalex": "https://openalex.org/W2605286569",
+   "doi": "https://doi.org/10.1016/j.stueduc.2017.03.001",
+   "title": "Effects of opportunities to learn in teacher preparation on future teachers’ general pedagogical knowledge: Analyzing program characteristics and outcomes",
+   "year": 2017,
+   "cited_by": 154,
+   "authors": [
+    "Johannes König",
+    "Rudy Ligtvoet",
+    "Stefan Klemenz",
+    "Martin Rothland"
+   ],
+   "venue": "Studies In Educational Evaluation",
+   "type": "article",
+   "abstract": "Empirical studies in higher education are needed that systematically connect program characteristics to program outcomes. We therefore examine the effects of opportunities to learn in teacher preparation on future teachers’ general pedagogical knowledge. A sample of 1347 student teachers from 37 teacher preparation programs in 18 universities and pedagogical colleges in Germany and Austria with two time points is used. Results using hierarchical linear modeling show that measures of learning opportunities related to pedagogical content and teaching practice influence the gain in knowledge. Whereas measures for pedagogical content related to areas of didactics (adaptivity in teaching, structuring lessons) show effects on the knowledge gain both on the individual and on the program level, teaching practice measures related to in-school opportunities to learn have effects only on the individual level of future teachers. Implications for the effectiveness of teacher preparation and research suggestions are discussed.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/79eba7b31db051330d1531b72773204b1d96456f",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S0191491X16301201/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2022920726",
+   "doi": "https://doi.org/10.1177/0022429411414716",
+   "title": "Turning Into Teachers: Influences of Authentic Context Learning Experiences on Occupational Identity Development of Preservice Music Teachers",
+   "year": 2011,
+   "cited_by": 126,
+   "authors": [
+    "Warren Haston",
+    "Joshua A. Russell"
+   ],
+   "venue": "Journal of Research in Music Education",
+   "type": "article",
+   "abstract": "The purpose of this study was to examine the occupational identity development of undergraduate music education majors as they participated in a yearlong authentic context learning (ACL) experience situated within a professional development school (PDS). Five undergraduate music education majors enrolled in either a string pedagogy class or an instrumental methods class were required to teach in the band or string projects at the PDS. The authors utilized a multiple case study method and collected data from interviews, observations, and participant written reflections. The transformation of data included transcribing interviews and indexing student reflections. The authors identified four emergent themes: the development of general pedagogical knowledge, knowledge of self, performer/teacher symbiotic outcomes, and professional perspectives. The impact of the perceived positive or negative ACL experiences as well as interactions with peers was mediated by either adaptive or maladaptive participant responses to ACL experiences. Participants’ descriptions fit the framework of an extended apprenticeship of what the authors labeled a critical apprenticeship of observation. Based on these findings, they developed a conceptual diagram in order to describe the impact of the ACL experiences on teacher occupational identity development.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9eb4473ade6132fbf04ce8ea7885568b36123dff",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4291805624",
+   "doi": "https://doi.org/10.1007/s11618-017-0765-z",
+   "title": "Pädagogisches Wissen versus fachdidaktisches Wissen? Struktur des professionellen Wissens bei angehenden Deutsch‑, Englisch- und Mathematiklehrkräften im Studium",
+   "year": 2017,
+   "cited_by": 119,
+   "authors": [
+    "Johannes König",
+    "Jörg Doll",
+    "Nils Frederik Buchholtz",
+    "Sabrina Förster",
+    "Kai Kaspar",
+    "Anna-Maria Rühl",
+    "Sarah Strauß",
+    "Albert Bremerich-Vos",
+    "Ilka Fladung",
+    "Gabriele Kaiser"
+   ],
+   "venue": "Zeitschrift für Erziehungswissenschaft",
+   "type": "article",
+   "abstract": "General pedagogical knowledge (GPK) and pedagogical content knowledge (PCK) are central cognitive elements in the professional competence of teachers. Thus initial teacher education aims at the acquisition of this relevant knowledge. However, the question how GPK and PCK are related to each other or can be separated from each other has not yet been answered, neither conceptually nor empirically. Against this background, this article focuses on two research questions on the basis of standardized knowledge tests administered to 889 pre-service teachers of German, English and Mathematics from two large universities: (1) Can GPK empirically be separated from PCK of German, English, and Mathematics? (2) Are there differences in pre-service teachers’ PCK test scores depending on their stage of training (Bachelor versus Master) and can PCK test scores additionally be explained by specific learning opportunities in the area of PCK (when compared with GPK test scores)? On the one hand, findings show that GPK and PCK can empirically be separated. This is true for all three domains (construct validity), whereby the correlation between GPK and Mathematics PCK is lower than the correlations between GPK and German PCK and English PCK (when controlled for background and entry characteristics of students and their learning opportunities). On the other hand, a comparison between cohorts of Bachelor and Master student teachers provides evidence that the more advanced Master students outperform the Bachelor students in all knowledge tests (curricular validity). In addition, German PCK and English PCK (better than Mathematics PCK) can be explained by subject-specific learning opportunities (convergent validity) and be demarcated from GPK (discriminant validity). Implications for current initiatives of quality assurance in initial teacher education are discussed.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5188c48a104905961992e0e5b7f633c5473d3bad",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s11618-017-0765-z.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4283464852",
+   "doi": "https://doi.org/10.1007/s11092-022-09393-z",
+   "title": "Teachers’ professional knowledge for teaching early literacy: conceptualization, measurement, and validation",
+   "year": 2022,
+   "cited_by": 86,
+   "authors": [
+    "Johannes König",
+    "Petra Hanke",
+    "Nina Glutsch",
+    "Daniela J. Jäger-Biela",
+    "Thorsten Pohl",
+    "Michael Becker-Mrotzek",
+    "Alfred Schabmann",
+    "Tina Waschewski"
+   ],
+   "venue": "Educational Assessment, Evaluation and Accountability",
+   "type": "article",
+   "abstract": "This study suggests a comprehensive conceptualization of teacher knowledge for teaching early literacy in primary schools. Following the discourse on the professional knowledge of teachers, we argue that teachers’ knowledge relevant to support reading and writing at the beginning of primary school education is multidimensional by nature: Teachers need content knowledge (CK), pedagogical content knowledge (PCK), and general pedagogical knowledge (GPK). Although research on teacher knowledge has made remarkable progress over the last decade, and in particular in domains such as mathematics, relevant empirical research using standardized assessment that would allow in-depth analyses of how teacher knowledge is acquired by pre-service teachers during teacher education and how teacher knowledge influences instructional quality and student learning in early literacy is very scarce. The following research questions are focused on: (1) Can teachers’ professional knowledge for teaching early literacy be conceptualized in terms of CK, PCK, and GPK allowing empirical measurement? (2) How do teachers acquire such knowledge during initial teacher education? (3) Is teachers’ professional knowledge a premise for instructional quality in teaching early literacy to students? We present the conceptualization of teacher knowledge for teaching early literacy in primary schools in Germany as the country of our study and specific measurement instruments recently developed by our research group. Assessment data of 386 pre-service teachers at different teacher education stages is used to analyze our research questions. Findings show (1) construct validity of the standardized tests related to the hypothesized structure, (2) curricular validity related to teacher education, and (3) predictive validity related to instructional quality. Implications for teacher education and the professional development of teachers are discussed.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bf8280c38740813fa68f1ef18201394f163bbdc5",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s11092-022-09393-z.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3002929204",
+   "doi": "https://doi.org/10.1007/s11191-019-00090-w",
+   "title": "Enabling Factors of Preservice Science Teachers’ Pedagogical Content Knowledge for Nature of Science and Nature of Scientific Inquiry",
+   "year": 2020,
+   "cited_by": 69,
+   "authors": [
+    "Günkut Mesci",
+    "Reneé Schwartz",
+    "Brandy Ann-Skjold Pleasants"
+   ],
+   "venue": "Science & Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/510688f4ef866769fbaeb10ccf1a85c518a745d2",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3126891109",
+   "doi": "https://doi.org/10.1080/1046560x.2020.1871206",
+   "title": "Proposed Teacher Competencies to Support Effective Nature of Science Instruction: A Meta-Synthesis of the Literature",
+   "year": 2021,
+   "cited_by": 51,
+   "authors": [
+    "Noushin Nouri",
+    "Maryam Saberi",
+    "William F. McComas",
+    "Mehdi Mohammadi"
+   ],
+   "venue": "Journal of Science Teacher Education",
+   "type": "article",
+   "abstract": "Enhancing students’ understanding of aspects of the nature of science (NOS) recommended by the science education community is an important goal of science instruction. This can occur only when teachers are adequately prepared for teaching NOS. However, the science education community is still considering what is needed to enhance the efficiency of NOS instruction with respect to the preparation of NOS teachers. Based on a qualitative meta-synthesis of recent literature (2009–2018), we propose a framework of competencies for what teachers need to know to be an effective NOS instructor. Fifty-eight peer-reviewed journal articles targeting NOS instruction for, and related classroom practices of, preservice and inservice teachers were analyzed. This evaluation resulted in the identification of 20 specific competencies clustered in seven categories deemed necessary in the support of effective NOS instruction, generally divided into those that are NOS specific and those directed at more general pedagogical issues. These include (1) general NOS knowledge, (2) subject matter knowledge, (3) knowledge of learners with respect to NOS, (4) knowledge about NOS instructional strategies, (5) knowledge about NOS assessment, (6) general pedagogical knowledge, and (7) teachers’ motivations and beliefs about teaching NOS. The proposed competencies can be used as a guide for science educators preparing teachers who, in turn, are able to demonstrate NOS competencies and enhance the quality and depth of their students’ learning.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7359dec28feea245c6a65f092a1463420fb68c3f",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://scholarworks.utrgv.edu/context/tl_fac/article/1237/viewcontent/auto_convert.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4391323680",
+   "doi": "https://doi.org/10.3389/fpsyg.2024.1287313",
+   "title": "What predicts instructional quality and commitments to teaching: self-efficacy, pedagogical knowledge or integration of the two?",
+   "year": 2024,
+   "cited_by": 45,
+   "authors": [
+    "Äli Leijen",
+    "Margus Pedaste",
+    "Aleksandar Baucal",
+    "Katrin Poom‐Valickis",
+    "Liina Lepp"
+   ],
+   "venue": "Frontiers in Psychology",
+   "type": "article",
+   "abstract": "The aim of the paper is to identify different groups of in-service teachers based on their general pedagogical knowledge (GPK) and self-efficacy beliefs and to explore potential differences among these groups regarding their instructional quality and commitments to teaching. A sample of 161 in-service subject teachers (science, mathematics, or Estonian language) who taught in lower secondary schools in Estonia were included in the study. Data was collected with a GPK test and self-reported questionnaires on instructional quality and commitments to teaching in the context of an OECD Teacher Knowledge Survey. Based on the cluster analysis, three groups of in-service teachers were identified: \"the over-confident\" teachers with average self-efficacy and very low GPK, \"the competent\" teachers with high self-efficacy and GPK, and \"the insecure\" teachers with low self-efficacy and average GPK. These three types of teachers were different in terms of instructional quality and commitments to teaching. It seemed that teachers' self-efficacy beliefs are more important than GPK for instructional quality; however, GPK is more important for teachers' professional persistence illuminating their general sense of professional identity. Implications of these findings for teacher education and teacher retention will be discussed.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d8363624eb030906090a06ca99077b4f4bf6fb01",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.frontiersin.org/articles/10.3389/fpsyg.2024.1287313/pdf?isPublishedV2=False"
+  },
+  {
+   "openalex": "https://openalex.org/W3162447908",
+   "doi": "https://doi.org/10.3389/fpsyg.2021.562658",
+   "title": "Cross-Disciplinary Research on Learning and Instruction – Coming to Terms",
+   "year": 2021,
+   "cited_by": 45,
+   "authors": [
+    "Nicole Heitzmann",
+    "Ansgar Opitz",
+    "Matthias J. Stadler",
+    "Daniel Sommerhoff",
+    "Maximilian C. Fink",
+    "Andreas Obersteiner",
+    "Ralf Schmidmaier",
+    "Birgit Jana Neuhaus",
+    "Stefan Ufer",
+    "Tina Seidel",
+    "Martin Rudolf Fischer",
+    "Frank Fischer"
+   ],
+   "venue": "Frontiers in Psychology",
+   "type": "article",
+   "abstract": "1 Cross-disciplinary research collaborationsResearch in universities and other organizations is often conducted within established disciplines that are historically based and highly arbitrary (Campbell, 2014). However, emergent phenomena fail to fit into disciplinary boundaries, making cross-disciplinary research necessary, often involving corresponding collaboration (Hall et al., 2008). One area of research involving complex phenomena that cannot be well addressed by one discipline alone is learning and instruction in higher education. Higher education programs aim to teach professional knowledge to students as a prerequisite for their later professional activities (Blömeke et al., 2015). For example, in teacher education programs usually focus on content knowledge (CK), pedagogical content knowledge (PCK), and pedagogical-psychological knowledge (PK) (see Shulman, 1987). In order to teach such knowledge, it seems reasonable and is increasingly common that psychologists and educational scientists, in addition to experts in the subject matter domains, are involved in designing study programs. Similarly, it also seems reasonable to involve researchers from these various domains for conducting research on how to facilitate teaching in higher education programs. Thus, cross-disciplinary collaboration is the rule rather than the exception in higher education practice and is becoming increasingly common in research on higher education. An example for a cross-disciplinary research endevour in learning and instruction is a research unit on facilitating diagnostic competences in simulation-based learning environments in the university context in which reseachers from subject matter domains (biology education, mathematics education, medical education) are working together with researchers from education and from educational psychology .Even though there is a decent amount of research on cross-disciplinarity, for example from the science of team science (Hall et al., 2018, 2019), there is only limited research on cross-disciplinarity in the field of learning and instruction, and especially on collaborative processes. In this opinion paper, we claim that ideas and concepts from the field of collaborative problem solving have the potential to yield valuable insights when designing or conducting cross-disciplinary research in learning and instruction.2 Conceptualization of cross-disciplinary research endeavorsThere is substantial evidence on some specific features that",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b6be95990bbee764f68054898398883e7de806ef",
+   "tldr": "This paper aims to demonstrate the efforts towards in-situ applicability of EMMARM, as to provide real-time information about concrete mechanical properties such as E-modulus and compressive strength.",
+   "influential": 1,
+   "oa_pdf": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.562658/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3123436544",
+   "doi": "https://doi.org/10.1080/03055698.2021.1873738",
+   "title": "Identifying teachers’ general pedagogical knowledge: A video stimulated recall study",
+   "year": 2021,
+   "cited_by": 42,
+   "authors": [
+    "Liina Malva",
+    "Äli Leijen",
+    "Francesco Arcidiacono"
+   ],
+   "venue": "Educational Studies",
+   "type": "article",
+   "abstract": "Teachers’ general pedagogical knowledge (GPK) has been emphasized as an important factor in pupils’ learning, although a gap appears when describing this concept in the context of school practices. The aim of this study is to identify how teachers define and use GPK in their everyday teaching. Data were collected using video stimulated recall interviews with seven experienced teachers of science, mother tongue, and mathematics. The results show that teachers define GPK as knowledge of teaching, classroom management, and child development despite the subject. The findings reveal a variety of dimensions that are used in practice. Also, we identified areas of overlapping between the dimensions which concern teachers’ intention and activity. These findings are relevant for further research on GPK as well as for teacher education.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/06c61efbfddfabbabfbe26cb2e30d41c9ab14704",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4389264473",
+   "doi": "https://doi.org/10.1016/j.tate.2023.104426",
+   "title": "Measuring pre-service teachers’ decision-making in classroom management: A video-based assessment approach",
+   "year": 2023,
+   "cited_by": 40,
+   "authors": [
+    "Jonas Weyers",
+    "Charlotte Krämer",
+    "Kai Kaspar",
+    "Johannes König"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "This study presents a video-based test instrument entitled CME-Decide that focuses on pre-service teachers' decision-making skills as part of their Classroom Management Expertise. A sample of 284 pre-service teachers viewed 12 short video clips of instructional practice and indicated after each how they would behave in this situation. Correlation and regression analyses revealed that the CME-Decide test was associated with perception/interpretation skills in classroom management, general pedagogical knowledge, teaching enthusiasm, and school-based learning opportunities but not with university-based learning opportunities in general pedagogy. These findings suggest that the CME-Decide test is appropriate for assessing pre-service teachers’ competence development.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/64e0810072d017c16a6d125b361e5d3c9898ea8b",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.1016/j.tate.2023.104426"
+  },
+  {
+   "openalex": "https://openalex.org/W4381433379",
+   "doi": "https://doi.org/10.1007/s11618-023-01162-y",
+   "title": "Opportunities to learn, technological pedagogical knowledge, and personal factors of pre-service teachers: understanding the link between teacher education program characteristics and student teacher learning outcomes in times of digitalization",
+   "year": 2023,
+   "cited_by": 40,
+   "authors": [
+    "Kristina Gerhard",
+    "Daniela J. Jäger-Biela",
+    "Johannes König"
+   ],
+   "venue": "Zeitschrift für Erziehungswissenschaft",
+   "type": "article",
+   "abstract": "Despite the need to foster pre-service teacher competence with respect to information and communication technology (ICT) integration in school during the current era of digitalization, scientific understanding of the correlation between the relevant characteristics of teacher education programs and student teachers’ learning outcomes remains limited. This paper thus examines the relationship between student teachers’ opportunities to learn (OTL) and technological pedagogical knowledge (TPK) with the aim of obtaining insights into their learning processes and the effectiveness of teachers’ preparation upon completing their bachelor studies. A sample of 338 student teachers in their 6th semester at the University of Cologne was used. Findings from path modeling reveal that measures of OTL relate to TPK. While no direct effect of technological pedagogical OTL on TPK was identified, an indirect effect between conventional pedagogical OTL and TPK, mediated by student teachers’ general pedagogical knowledge (GPK) was found. Among the personal factors that affect student teachers, their motivation for using ICT reveals a direct effect on TPK. Further factors, such as gender and teacher education program type have no effect on TPK. The findings will be discussed in relation to expectations of teacher education effectiveness.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6e15fb423e4561a7d76fe93db1cc6e771331a1c7",
+   "tldr": "An indirect effect between conventional pedagogical OTL and TPK, mediated by student teachers’ general pedagological knowledge (GPK) was found, and among the personal factors that affect student teachers, their motivation for using ICT reveals a direct effect on TPK.",
+   "influential": 1,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s11618-023-01162-y.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4391360967",
+   "doi": "https://doi.org/10.1080/13540602.2024.2308895",
+   "title": "Discontinued knowledge growth: on the development of teachers’ general pedagogical knowledge at the transition from higher education into teaching practice",
+   "year": 2024,
+   "cited_by": 36,
+   "authors": [
+    "Johannes König",
+    "Rudy Ligtvoet",
+    "Stefan Klemenz",
+    "Martin Rothland"
+   ],
+   "venue": "Teachers and Teaching",
+   "type": "article",
+   "abstract": "In spite of a prominent discussion in the literature about the relationship between theory and practice in teacher education there is a lack of empirical research examining the effects on teachers’ development of professional knowledge after graduating from higher education into teaching practice. This study uses a database of 191 German and Austrian teachers whose general pedagogical knowledge (GPK) was tested at four time points to cover their teaching career from entering into initial teacher education through graduation until entering the teaching profession. In both country contexts, teachers acquire knowledge during their initial teacher education, indicating the impact of formal opportunities to learn (OTL) during higher education. However, the knowledge growth discontinues at the transition from academic learning in higher education institutions into teaching practice at school. Teachers with high school grade point average (GPA) are significantly less affected, which reflects the relevance of future teachers’ cognitive entrance characteristics to higher education.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2b3d5b222359cf62ab8fca9ad025894dfa27d424",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/13540602.2024.2308895?needAccess=true"
+  },
+  {
+   "openalex": "https://openalex.org/W3037658894",
+   "doi": "https://doi.org/10.3390/educsci10070170",
+   "title": "The Development of Pedagogical Content Knowledge about Teaching Redox Reactions in German Chemistry Teacher Education",
+   "year": 2020,
+   "cited_by": 32,
+   "authors": [
+    "Luciane Fernandes de Goes",
+    "Carmen Fernández",
+    "Ingo Eilks"
+   ],
+   "venue": "Education Sciences",
+   "type": "article",
+   "abstract": "This paper presents a qualitative cross-level study with a focus on prospective and in-service teachers’ pedagogical content knowledge (PCK) of redox reactions in Germany. The objective was to investigate and analyze the differences in PCK between those in pre-service teacher education and those working as teachers. The sample included four different groups: bachelor’s students, master’s students, graduate teacher trainees, and in-service teachers. Data were collected by an online questionnaire and semi-structured interviews. The online questionnaire was developed based on misconceptions and learning difficulties regarding redox reactions. Sixty-two participants answered the questionnaire and the interviews were carried out with twelve participants. The results revealed that teaching experience makes a difference. Pre-service teachers described quite traditional and content-focused approaches while experienced teachers emphasized the application of the content. Experienced teachers showed a more developed repertoire of instructional strategies. Participants differed also in their knowledge about learners and the curriculum. Concerning assessment, practices were at a quite general pedagogical knowledge level and not domain-specific. Although teacher education in Germany includes several chances for internships, it is suggested that central aspects of teachers’ PCK start to develop and settle only when they begin to work as teachers. To avoid perpetuating traditional practices, investment in continuous professional development is needed.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f247e924d97bc6c9aa7045ed1ff9e77cbd129a36",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://www.mdpi.com/2227-7102/10/7/170/pdf?version=1594002598"
+  },
+  {
+   "openalex": "https://openalex.org/W4408952230",
+   "doi": "https://doi.org/10.1007/s11858-025-01673-4",
+   "title": "Pedagogical content knowledge for simulations and mathematical modelling with digital tools: a quasi-experimental study with pre-service mathematics teachers",
+   "year": 2025,
+   "cited_by": 31,
+   "authors": [
+    "Jascha Quarder",
+    "Gilbert Greefrath",
+    "Sebastian Gerber",
+    "Hans-Stefan Siller"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "This study investigates the promotion of pedagogical content knowledge for simulations and mathematical modelling with digital tools among pre-service teachers. This knowledge can be described as modelling-specific TPaCK in the context of digital tools. In a quasi-experimental design, three groups of pre-service teachers (N = 230) were analysed and compared over four semesters. Experimental Group 1 attended a course on simulations and mathematical modelling with digital tools, Experimental Group 2 attended a course on mathematical modelling without the use of digital tools and the control group attended mathematics education courses without specific reference to modelling or digital tools. The results show that TPaCK was promoted significantly more in the group that worked with digital tools than in the other two groups in its four theoretically and empirically derived dimensions (theory knowledge, task knowledge, process knowledge and intervention knowledge). This study confirms that courses specifically designed for digital tools can effectively promote the modelling-specific TPaCK of pre-service mathematics teachers in all four dimensions. The results underscore the importance of integrating digital tools into teacher training and show that general pedagogical knowledge for modelling is not sufficient without a focus on digital tools to build pedagogical knowledge for simulations and mathematical modelling with digital tools.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4079c9e5b2a2eb95e4478e1a3fc7941d3243ca84",
+   "tldr": "It is confirmed that courses specifically designed for digital tools can effectively promote the modelling-specific TPaCK of pre-service mathematics teachers in all four dimensions and underscores the importance of integrating digital tools into teacher training.",
+   "influential": 2,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s11858-025-01673-4.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4387671832",
+   "doi": "https://doi.org/10.1007/s10639-023-12212-7",
+   "title": "Preservice teachers' professional knowledge for ICT integration in the classroom: Analysing its structure and its link to teacher education",
+   "year": 2023,
+   "cited_by": 29,
+   "authors": [
+    "Sandra Heine",
+    "Matthias Krepf",
+    "Daniela J. Jäger-Biela",
+    "Kristina Gerhard",
+    "Rebecca Stollenwerk",
+    "Johannes König"
+   ],
+   "venue": "Education and Information Technologies",
+   "type": "article",
+   "abstract": "As digitalisation is becoming increasingly important in educational settings, teachers' key competencies – in particular, their professional knowledge regarding the integration of information and communication technology (ICT) in the classroom – warrant targeted development. Aside from their general pedagogical knowledge (GPK), teachers’ technological pedagogical knowledge (TPK) and technological knowledge (TK) are becoming increasingly necessary for mastering professional teaching-related tasks (as outlined in the well-known technological pedagogical content knowledge (TPACK) model). To date, however, the question of whether these knowledge facets are discrete or interrelated – at least, on the basis of standardised assessments – has remained largely unanswered. In the present study, therefore, a sample of 619 preservice teachers (320 bachelor’s and 299 master’s students in their second semesters) were considered via an online survey with three different knowledge tests. In this article, we investigate hypotheses concerning the structures of those knowledge facets and further hypothesise that initial teacher education learning opportunities relate to preservice teachers’ GPK, TPK, and TK. Our findings reveal that the three knowledge facets can be empirically separated. Master’s students outperform bachelor’s students in all three tests, however, with effects varying from strong (GPK) to medium (TPK, TK). As expected, pedagogical learning opportunities – surveyed through students’ self-reports – directly correlate with GPK. By contrast, technological pedagogical and technological learning opportunities are not correlated with TPK and TK, respectively. We discuss the findings’ implications for future initial teacher education design – in particular, the evident need to update the curriculum to meet the needs of the current era of digitalisation.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5085f806237c6380dc6b8ee35128bf59e6df6e15",
+   "tldr": "The findings reveal that the three knowledge facets can be empirically separated and discuss the findings’ implications for future initial teacher education design – in particular, the evident need to update the curriculum to meet the needs of the current era of digitalisation.",
+   "influential": 2,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10639-023-12212-7.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4399009392",
+   "doi": "https://doi.org/10.1080/00220272.2024.2355923",
+   "title": "How does pre-service teachers’ general pedagogical knowledge develop during university teacher education? Examining the impact of learning opportunities and entry characteristics over five time points using longitudinal models",
+   "year": 2024,
+   "cited_by": 28,
+   "authors": [
+    "Jonas Weyers",
+    "Rudy Ligtvoet",
+    "Johannes König"
+   ],
+   "venue": "Journal of Curriculum Studies",
+   "type": "article",
+   "abstract": "General pedagogical knowledge (GPK) is regarded as a central component of the competence that teachers acquire during university teacher education. However, existing research on GPK typically uses only one or two measurement points to assess development and identify influencing factors. The present study draws on an annual survey of pre-service teachers’ GPK over 5 measurement points during the course of university teacher education (i.e. over the standard five-year study period). Latent growth curve models were used to assess knowledge development and explore potential influences. Knowledge development was best described as an increasing trend that flattens out over time. While students’ initial knowledge levels differed, their knowledge increase showed little interindividual variance. Initial knowledge level was related to the use of learning opportunities at the beginning of the study programme, but no significant association was identified between knowledge growth and increased learning opportunities over time. Moreover, initial knowledge level was predicted by the grade point average achieved in secondary school examinations but not by intrinsic motivation. Overall, the findings indicate that university teacher education effectively promotes GPK, with the entry phase being of particular significance.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/dce2bf13a73ecda717d494fb1066d3b15d767d78",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/00220272.2024.2355923?needAccess=true"
+  },
+  {
+   "openalex": "https://openalex.org/W3081537941",
+   "doi": "https://doi.org/10.15388/actpaed.44.3",
+   "title": "Novice Teachers’ Beliefs and Knowledge about Education for Sustainable Development",
+   "year": 2020,
+   "cited_by": 26,
+   "authors": [
+    "Olena Zhukova",
+    "Ilona Fjodorova",
+    "Dzintra Iliško"
+   ],
+   "venue": "Acta Paedagogica Vilnensia",
+   "type": "article",
+   "abstract": "Incorporating education for sustainable development (ESD) into the curriculum is one of the main priorities of education policy in Latvia and internationally. Implementation of ESD relies greatly on individual teachers’ beliefs, enthusiasm, theoretical knowledge and practical expertise. It is widely recognized that teachers’ beliefs influence their decisions about the curriculum, pedagogy and assessment. While teachers’ beliefs and general pedagogical knowledge receive considerable attention in teacher education research worldwide, novice teachers’ beliefs and knowledge regarding sustainability and ESD are not widely discussed despite the widespread assumption that teacher’s preparedness and intention to teach ESD tend to be motivated by the beliefs and knowledge a teacher holds. Some education researchers argue that novice teachers tend to have limited understanding of sustainability and ESD. The aim of the research described in this article was to reveal the range of ways in which a sample of 32 volunteer novice teachers in Latvia perceive, understand and experience ESD, as well as how ESD relates to their professional practice. A phenomenographic approach is applied in this study. Data collection methods include semi-structured interviews, written questionnaires, and focus group discussions. The study revealed a range of ways in which novice teachers conceptualize sustainability and ESD. The insights from this research might serve to inform teaching and learning practices in the undergraduate and postgraduate teaching courses and to prepare teachers more adequately to implement ESD.",
+   "groups": [
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/86294925882ccec0c856ca88f80d4240c121df76",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://www.journals.vu.lt/acta-paedagogica-vilnensia/article/download/19383/18508"
+  }
+ ]
+}

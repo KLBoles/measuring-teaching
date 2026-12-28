@@ -1,0 +1,215 @@
+{
+  "title": "Designing a top-quality pre-service program",
+  "lede": "What would a pre-service program look like if it were built from what research says about learning to teach, and if it used measures to help candidates get better rather than only to sort them? This page sets out design principles, a way to assess candidates across the program, and the main parts of a program, each with what the research suggests, design moves, measures to use and open questions.",
+  "intro": [
+    "It is a synthesis, not a template. Each part links to the practice-domain, evidence and tool pages that hold the studies behind it. Where the research is thin, the page says so: those are the places where a program has the most room to design something new and to study it. The general design comes first. Subject-specific branches such as [[math.html|mathematics]] add to it rather than replace it."
+  ],
+  "principles": [
+    {"head": "Organize preparation around practice", "text": "Build courses and field work around a small set of practice domains that recur across research frameworks, such as [[domains/g-discussion.html|leading discussion]], [[domains/g-assessment.html|checking understanding and giving feedback]] and [[domains/g-climate.html|building a supportive climate]], with subject-specific versions layered on. Candidates should see, take apart and try each practice before they are expected to do it alone."},
+    {"head": "Practice before performance", "text": "Give candidates many low-stakes chances to try practices in settings of reduced complexity, such as rehearsals, simulations and standardized conversations, with coaching in between. Simulation studies show that short, targeted coaching improves candidates' targeted skills (W3008309614, W2517199833)."},
+    {"head": "Coaching is the engine", "text": "Every attempt at practice should come with specific feedback from someone who knows what good looks like. Coaching, more than time in the field, is what drives growth, and it can be designed and measured (see [[evidence/coaching.html|Coaching]])."},
+    {"head": "Choose placements and mentors on evidence", "text": "Where candidates student-teach and with whom matters. Experimental evidence shows that better-functioning placement schools improve candidates' growth (W1904152819, W4211086028), and mentors' instructional effectiveness matters more than their years of experience (W2757040270, W2982167029)."},
+    {"head": "Measure to improve, with several views", "text": "No single lesson, rater or test is enough to judge a candidate (W1973660751, W2143685597). Combine knowledge measures, situated measures, approximations and observed teaching, and use them first for feedback and support."},
+    {"head": "Knowledge and practice together", "text": "General pedagogical knowledge and content knowledge for teaching both grow measurably in preparation and are linked to instructional quality (W2605286569, W4399009392). Pair every knowledge test with a measure of whether candidates can use what they know (W1987571116, W3017508431)."},
+    {"head": "Learn students and communities as a practice", "text": "Learning about students, families and communities, and using that knowledge in teaching, is a practice in its own right. It can be rehearsed in standardized conversations with families (W2797114236, W3005002046) and observed with protocols such as CRIOP (W2260741427)."},
+    {"head": "Study the program itself", "text": "Track how candidates' measured skills grow and what happens to graduates. The research on whether preparation measures predict later teaching is thin (W3094442044), so a program that collects its own evidence adds to the field as well as improving itself."}
+  ],
+  "pathway": {
+    "intro": "A program can assess candidates at several points, with different measures doing different jobs. The table moves from knowledge to situated judgment to approximations to teaching real students. Most of these uses are formative: they tell the candidate and the program what to work on next. Where a measure is used for a progression decision, it should be one of several sources.",
+    "rows": [
+      {"stage": "Entry and early coursework", "learning": "Foundational knowledge about teaching and learning, and for subject specialists, content knowledge for teaching.", "measure": "Baseline knowledge of teaching; how candidates reason about classroom situations.", "tools": ["gpk", "sjt", "mkt"], "use": "A baseline for growth and targeted support. Situational judgment tests are also used for selection, but their reliability varies and adverse impact has been documented, so use them cautiously (see [[measures/sjt.html|SJTs]])."},
+      {"stage": "Learning to see teaching", "learning": "Noticing and interpreting what matters in classroom events, using representations of practice such as video.", "measure": "Professional vision: what candidates notice in video and how they reason about it.", "tools": ["profvision", "noticing", "cva"], "use": "Formative. Video-based courses raised both knowledge and professional vision (W1924466084, W3027523811)."},
+      {"stage": "Methods courses: approximations", "learning": "Enacting practices such as leading a discussion or responding to student thinking in rehearsals and simulations.", "measure": "Performance on standardized scenarios and rehearsals, scored for the targeted practice.", "tools": ["rehearsal", "mixedreality", "clinsim", "corepractices"], "use": "Formative, with coaching between attempts. Standardized scenarios also let a program compare candidates fairly, because everyone faces the same situation."},
+      {"stage": "Early field experiences", "learning": "Trying practices with real students in limited, planned ways; planning lessons.", "measure": "Lesson plans scored against planning goals; targeted observation of one or two practices; talk analysis.", "tools": ["lessonplan", "tseda", "talkmoves"], "use": "Formative. Narrow, practice-specific measures fit this stage better than a full evaluation rubric."},
+      {"stage": "Student teaching", "learning": "Teaching full lessons and units with growing responsibility, coached by a mentor and supervisor.", "measure": "Observed teaching across several lessons and raters; student perceptions in the placement class; the quality of the coaching itself.", "tools": ["steval", "cpast", "team", "class", "tripod", "qti"], "use": "Formative through the placement, then one input to the completion decision. Expect lenient, compressed ratings and design for it (W1982999696, W2164419245). Pair ratings with a second view such as blind-scored video (W3097975254)."},
+      {"stage": "Completion and induction", "learning": "Independent teaching in the first years.", "measure": "Graduates' observation ratings, growth and retention; their own reports of preparedness.", "tools": ["team", "fft", "class"], "use": "Program improvement, not judgments about individual candidates. Ratings carry bias related to the students taught (W2276065988, W2556979109), and self-reported preparedness did not predict first-year ratings (W3094442044)."}
+    ]
+  },
+  "components": [
+    {
+      "id": "curriculum",
+      "heading": "A curriculum built on practice domains",
+      "summary": "The core of the program is a shared set of practices, taught across courses and field work, with a common language that candidates, faculty and mentors all use.",
+      "research": [
+        "The same practice domains recur across the three basic dimensions of teaching quality, CLASS, TeachingWorks' high-leverage practices and state rubrics such as TEAM (see [[general.html|Practice domains]]).",
+        "Candidates who rehearsed core practices took up practiced talk moves extensively in their own classrooms, but took up framing and closing discussions less (W2914202406).",
+        "A systematic review found that assessment of candidates' learning of core practices is still 'incipient' (W3166900434)."
+      ],
+      "design": [
+        "Choose a small number of focal practices for each phase of the program and sequence them, rather than covering everything everywhere.",
+        "Use the same practice names and rubrics in methods courses, rehearsals, field observation and mentor conferences, so feedback adds up.",
+        "Audit field evaluation forms against the program's practices. Handbooks often show little match between what is taught and what is rated (W2725566636).",
+        "Layer subject-specific versions of each practice on the general one, for example [[domains/m-discourse.html|orchestrating mathematical discussion]] on [[domains/g-discussion.html|leading discussion]]."
+      ],
+      "tools": ["hlp", "corepractices", "basicdims"],
+      "open": [
+        "Which practices to teach first, and in what order, is not settled by research.",
+        "How general and subject-specific versions of a practice should be sequenced is largely untested."
+      ],
+      "pages": [{"href": "general.html", "label": "Practice domains"}, {"href": "math.html", "label": "Mathematics domains"}, {"href": "measures/hlp.html", "label": "High-leverage practices"}]
+    },
+    {
+      "id": "knowledge",
+      "heading": "Knowledge that teaching uses",
+      "summary": "Candidates need general pedagogical knowledge (about management, instruction, assessment and how students learn) and, for each subject, content knowledge for teaching. Both can be taught and measured.",
+      "research": [
+        "Standardized tests of general pedagogical knowledge detect growth and differences between programs, and coursework on adaptivity and lesson structuring predicted gains (W2605286569, W4399009392, W4291805624).",
+        "Growth was steepest at the start of preparation and stalled at the move into teaching (W4399009392, W4391360967).",
+        "Declarative knowledge and situated, video-based knowledge are related but distinct (W1987571116, W3017508431).",
+        "Links to instructional quality are consistent, but direct evidence for pre-service teachers' later students is missing (W2995062861, W3123109807). For mathematics, see [[evidence/mkt.html|MKT]]."
+      ],
+      "design": [
+        "Treat pedagogy coursework as having measurable outcomes, and test at entry and later points.",
+        "Build knowledge through video of real classrooms, so it is tied to practice from the start (W1924466084, W3027523811).",
+        "Do not rely on self-reports of knowledge. Confident candidates can have very low tested knowledge (W2299397672, W4391323680)."
+      ],
+      "tools": ["gpk", "profvision", "sjt", "mkt"],
+      "open": [
+        "Whether gains in tested knowledge show up in candidates' later teaching and their students' learning.",
+        "How to keep knowledge growing through induction, when growth tends to stall."
+      ],
+      "pages": [{"href": "evidence/gpk.html", "label": "General pedagogical knowledge"}, {"href": "evidence/mkt.html", "label": "Mathematical knowledge for teaching"}]
+    },
+    {
+      "id": "approximations",
+      "heading": "Approximations of practice",
+      "summary": "Rehearsals, mixed-reality and AI simulations, and conversations with standardized parents or colleagues let candidates try practices repeatedly, with coaching, before the stakes are real.",
+      "research": [
+        "In simulation experiments, short, targeted and directive coaching improved candidates' targeted skills. Effects were smaller without related coursework and uneven when candidates moved to real classrooms (W3008309614, W3203016949, W2313200263, W2517199833).",
+        "Classroom management is the most common target of mixed-reality simulations with candidates (W2517199833, W2934620737).",
+        "Standardized conversations with parents and colleagues let educators observe how candidates partner with diverse families and respond to deficit talk (W2797114236, W3005002046).",
+        "In AI-driven discussion simulations, expert human mentors gave more nuanced feedback than large language models (W4411015105)."
+      ],
+      "design": [
+        "Tie each approximation to a practice taught in the methods course, and plan explicitly for transfer to the field placement.",
+        "Run cycles: try, get coached, try again. Score the targeted practice the same way each time so growth is visible.",
+        "Use standardized scenarios for fair comparisons across candidates, and to rehearse situations candidates may never meet in a placement, such as a difficult family conversation."
+      ],
+      "tools": ["rehearsal", "mixedreality", "clinsim", "spt"],
+      "open": [
+        "How much simulated practice transfers to real classrooms, and what helps it transfer.",
+        "How far AI-generated students and AI feedback can stand in for human-designed scenarios and expert coaches."
+      ],
+      "pages": [{"href": "measures/rehearsal.html", "label": "Coached rehearsals"}, {"href": "measures/mixedreality.html", "label": "Mixed-reality simulation"}, {"href": "measures/clinsim.html", "label": "Clinical simulations"}]
+    },
+    {
+      "id": "coaching",
+      "heading": "Coaching throughout the program",
+      "summary": "Faculty, supervisors and mentors coach candidates in rehearsals, in the field and in conferences. The quality of that coaching can be developed and measured.",
+      "research": [
+        "Candidates grew most when mentors or supervisors made their planning reasoning explicit, and feedback on lesson plans amplified gains (W3162864521, W4385077659).",
+        "Coaching by cooperating teachers predicted candidates' preparedness and first-year ratings, but generic mentor professional development did not change candidates' outcomes (W2885341248, W4252017123, W4384522270).",
+        "Most validated measures of coaching are candidate surveys of mentoring practices. Coding recorded conferences gives a direct look at what is said (W1984393690, W2069163696).",
+        "Effect sizes from coaching practicing teachers are context, not a forecast: they come mostly from literacy coaching and shrink at scale (W2788534938)."
+      ],
+      "design": [
+        "Move some coaching before the lesson, into co-planning.",
+        "Give mentors specific coaching foci tied to the program's practices, and a shared rubric for conferences.",
+        "Measure both sides: a candidate survey of mentoring practices plus a small sample of recorded, coded conferences, alongside measures of candidates' teaching.",
+        "Do not judge coaching only by candidates' satisfaction (W4384522270, W3094442044)."
+      ],
+      "tools": ["mtp", "class", "steval"],
+      "open": [
+        "Which coaching moves matter most for novices, and how to prepare mentors to use them.",
+        "Whether coaching during preparation affects the learning of candidates' later students."
+      ],
+      "pages": [{"href": "evidence/coaching.html", "label": "Coaching pre-service teachers"}]
+    },
+    {
+      "id": "clinical",
+      "heading": "Clinical placements and mentors",
+      "summary": "Field placements are where candidates do most of their learning, so choosing schools and mentors, and defining candidates' responsibilities, are central design decisions.",
+      "research": [
+        "Candidates placed in better-functioning schools grew more during student teaching, in experimental studies (W1904152819, W2053081391, W4211086028).",
+        "Mentors' instructional effectiveness, which can be identified from administrative data, predicts candidates' later outcomes (W2757040270, W2982167029, W4390822524).",
+        "Real instructional responsibility and methods coursework, not just weeks in the field, were related to knowledge, preparedness and retention (W2042325631, W2280497078)."
+      ],
+      "design": [
+        "Select placement schools for how well they function as workplaces: collaboration, achievement growth and retention.",
+        "Recruit mentors on evidence of instructional effectiveness and coaching, not seniority.",
+        "Give candidates graduated, real responsibility for planning and teaching, linked to methods coursework."
+      ],
+      "tools": ["steval", "cpast", "team"],
+      "open": [
+        "How to scale high-quality placements in districts with few strong placement schools.",
+        "Most of this research is content-general and from a few states, so subject-specific placement effects are little studied."
+      ],
+      "pages": [{"href": "evidence/clinical.html", "label": "Clinical preparation"}]
+    },
+    {
+      "id": "assessment",
+      "heading": "A candidate assessment system",
+      "summary": "The program needs a coherent set of measures, used at the right points (see the table above), that tells candidates and faculty what to work on and supports fair progression decisions.",
+      "research": [
+        "Lesson-to-lesson and rater-to-rater variation is large. A second observer adds more reliability than a second lesson scored by the same observer (W1973660751, W2143685597; see [[evidence/met.html|MET]]).",
+        "Student-teaching ratings tend to be lenient and compressed, and supervisors and mentors often disagree (W1982999696, W2120556400).",
+        "Whether student-teaching ratings predict later effectiveness is mostly untested (W4211086028, W3094442044).",
+        "Observation ratings are lower in classes with more low-achieving students and students of color, for reasons that are not about teaching quality (W2276065988, W2556979109).",
+        "Student perception surveys are reliable and related to other measures, but are not ready for high-stakes use with candidates (W2548512122, W2767094318)."
+      ],
+      "design": [
+        "Use several measures and several raters for any decision, and keep most measures formative.",
+        "Train and calibrate supervisors and mentors on shared video, and look at agreement pair by pair (W2120556400, W3088852397).",
+        "Pair a general observation protocol with a subject-specific one where it matters, such as MQI in mathematics (W2600654447).",
+        "Treat 'all top scores' as a prompt for a rater conversation rather than as evidence of readiness (W2164419245).",
+        "If you adopt a standardized form such as CPAST, collect your own validity evidence (W4296496473)."
+      ],
+      "tools": ["steval", "cpast", "team", "fft", "class", "icalt", "tripod", "qti"],
+      "open": [
+        "Which combination of preparation measures best predicts later teaching.",
+        "How to set fair progression standards when ratings depend partly on the placement classroom."
+      ],
+      "pages": [{"href": "evidence/steval.html", "label": "Student-teaching evaluations"}, {"href": "evidence/met.html", "label": "The MET project"}, {"href": "catalog.html", "label": "Tool catalog"}]
+    },
+    {
+      "id": "students",
+      "heading": "Knowing students and communities",
+      "summary": "Learning about students' experiences, cultures, families and identities, and using that knowledge in teaching, runs through the whole program rather than sitting in one course.",
+      "research": [
+        "Standardized conversations with families let candidates practice partnering with diverse families and let educators assess how they do it (W2797114236, W3005002046, W4411185381).",
+        "The CRIOP rates lessons on seven elements of culturally responsive instruction, including relationships, family collaboration and discourse (W2260741427). Evidence on its use with candidates is thin.",
+        "A brief situational judgment test assesses how accurately pre-service teachers interpret behavior across cultural differences (W4225384983)."
+      ],
+      "design": [
+        "Rehearse conversations with families and colleagues in simulations before candidates meet them in placements.",
+        "Include culturally responsive practices in observation tools used in the field, not only in coursework."
+      ],
+      "tools": ["clinsim", "criop", "sjt", "gai"],
+      "open": [
+        "Measures of this domain are the least developed and least validated with candidates."
+      ],
+      "pages": [{"href": "domains/g-students.html", "label": "Knowing students and culturally responsive teaching"}, {"href": "domains/m-equity.html", "label": "Equitable participation (mathematics)"}]
+    },
+    {
+      "id": "future",
+      "heading": "What is new: technology for practice and feedback",
+      "summary": "Video platforms, AI-driven simulations and automated analysis of classroom talk make it possible to give candidates far more practice and feedback than a supervisor's few visits allow.",
+      "research": [
+        "Teachers' uptake of student ideas can now be measured automatically from transcripts (W3169947649). In a randomized trial with 1,136 instructors of an online course, automated feedback on uptake increased it by 13% (W3208686870). Neither tool has been validated with pre-service teachers.",
+        "AI-driven simulations let candidates lead discussions under controlled conditions, and performance can be coded for sequences of talk moves (W4402484204). Expert human mentors still gave more nuanced feedback than large language models (W4411015105).",
+        "Video-based tasks and courses build professional vision, and short task instructions worked as well as in-video prompts (W4403397110)."
+      ],
+      "design": [
+        "Use automated and AI feedback to add practice and feedback between human coaching sessions, not to replace coaches.",
+        "Pilot new tools on a small scale with a clear measure of the practice they target, and compare against human scoring before relying on them."
+      ],
+      "tools": ["talkmoves", "mixedreality", "profvision"],
+      "open": [
+        "Whether automated feedback changes candidates' teaching with real students.",
+        "How to protect privacy and consent when recording candidates' and students' classroom talk."
+      ],
+      "pages": [{"href": "measures/talkmoves.html", "label": "Automated discourse feedback"}, {"href": "measures/mixedreality.html", "label": "Mixed-reality simulation"}]
+    }
+  ],
+  "limits_intro": "Some of the most important design questions are ones the research cannot yet answer. A program that builds in careful measurement can help answer them.",
+  "limits": [
+    "Almost no studies follow measures taken during preparation through to the learning of candidates' later students.",
+    "Much of the strongest evidence concerns practicing teachers or simulated classrooms, not candidates teaching real students.",
+    "Validated measures of coaching quality, and of knowing students and communities, are scarce.",
+    "Subject-specific evidence outside mathematics is thin on this site so far.",
+    "Most clinical-preparation research comes from a few states and districts, and may not transfer to every context."
+  ],
+  "verify": [
+    "This page synthesizes the site's evidence and domain pages; check the linked pages and primary sources before using any claim in a program document."
+  ]
+}

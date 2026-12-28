@@ -1,0 +1,98 @@
+{
+  "id": "dmee",
+  "name": "Dynamic Model of Educational Effectiveness: teacher factors and instruments",
+  "short": "DMEE",
+  "kind": "measure",
+  "category": "Observation protocol",
+  "subject": "Content-general",
+  "grades": "Mainly primary. The harvested validation studies used grades 1–4, and the model has also been applied in higher education.",
+  "developer": "Bert Creemers and Leonidas Kyriakides, with Panayiotis Antoniou, Anastasia Panayiotou and colleagues",
+  "summary": "The Dynamic Model of Educational Effectiveness is a multilevel theory of the factors at the student, classroom, school and system levels that are associated with student learning. At the classroom level it names eight teacher factors: orientation, structuring, questioning, teaching modelling, application, management of time, the teacher's role in making the classroom a learning environment, and assessment. Each factor is measured on five dimensions: frequency, focus, stage, quality and differentiation. The research group built external observation instruments and student questionnaires around these factors. It also built a 'dynamic approach' to teacher professional development, which uses those measures to target improvement.",
+  "dimensions": [
+    "Orientation",
+    "Structuring",
+    "Questioning",
+    "Teaching modelling",
+    "Application",
+    "Management of time",
+    "Classroom as a learning environment",
+    "Assessment"
+  ],
+  "format": "The teacher factors are measured by external classroom observation (W2964226583) and by student questionnaires. One questionnaire was completed by 9,967 grade 4 students in six European countries (W2095611016). Each factor is scored on five measurement dimensions: frequency, focus, stage, quality and differentiation (W2127872011). School-level factors are measured with teacher questionnaires (W2158894819).",
+  "practice_domains": [
+    "Classroom environment & management",
+    "Explanation & representation of content",
+    "Orchestrating discussion & discourse",
+    "Formative assessment & feedback"
+  ],
+  "tq_layer": [
+    "Enacted instructional practice",
+    "Classroom interactions & climate",
+    "Student experience"
+  ],
+  "pbte_uses": [
+    "Decomposition (naming components of practice)",
+    "Feedback & coaching",
+    "Program improvement & research"
+  ],
+  "preservice_status": "Little PST evidence found",
+  "preservice_notes": "No harvested study used DMEE instruments with student teachers. The developers draw implications for teacher education from their student-rating study (W2095611016) and argue that teacher professional development should be built on the model's validated teacher factors (W4229526567). A meta-analysis of 132 studies organized by the model suggests that prospective teachers could practice and rehearse the factors and get feedback on them (W4212967224). That is a proposal, not a tested use. The dynamic approach has been studied with practising teachers, for example to develop assessment skills (W3166550577). Any use with candidates would therefore be an adaptation.",
+  "evidence_notes": "Across six countries, structural equation models supported the reliability and construct validity of the student questionnaire for measuring the eight factors (W2095611016). A Cypriot study supported measuring classroom factors on all five dimensions, which added explained variance in achievement (W2127872011). In a longitudinal study of 1,444 students, almost all observed teacher factors were associated with mathematics achievement at the end of Grades 1 and 3 (W2964226583). A cross-country study confirmed most teacher factors but not modelling or qualitative structuring (W2158894819). The model has been applied in Ghana, the Maldives and Taiwan, and the Taiwanese study stresses adapting it to local context (W2277762982, W3212105125, W7170130946). Most validation work comes from the developers' own group.",
+  "access": "Varies/unclear",
+  "access_note": "The instruments are described in the developers' articles and books. Whether the observation and questionnaire instruments are freely available was not stated in the harvested abstracts.",
+  "considerations": [
+    "DMEE is a research model of teaching effectiveness, not a practicum tool. Adapting it for candidates means simplifying the instruments and training observers.",
+    "The eight factors make a compact, content-general vocabulary for decomposing a lesson. Structuring, questioning, application and assessment map readily onto methods-course work (W2095611016).",
+    "Scoring every factor on five dimensions gives rich feedback, for example on quality and differentiation as well as frequency, but it is demanding to code live (W2127872011).",
+    "The developers grouped teaching skills into stages, the idea behind the dynamic approach, which could help a program sequence feedback for candidates. This has not been tested with pre-service teachers (W7170130946).",
+    "DMEE overlaps with other generic frameworks such as the three basic dimensions and ICALT, and a review discusses combining them (W3160343233)."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W2127872011",
+      "why": "Five measurement dimensions of classroom factors: validity study in Cyprus"
+    },
+    {
+      "openalex": "https://openalex.org/W2095611016",
+      "why": "Student questionnaire on the eight teacher factors validated with 9,967 grade 4 students in six countries"
+    },
+    {
+      "openalex": "https://openalex.org/W2964226583",
+      "why": "Observed teacher factors and student mathematics achievement over three years"
+    },
+    {
+      "openalex": "https://openalex.org/W2158894819",
+      "why": "Cross-country test of teacher and school factors for high- and low-achieving groups"
+    },
+    {
+      "openalex": "https://openalex.org/W2069165868",
+      "why": "Meta-analysis of studies of effective-teaching factors (no abstract harvested)"
+    },
+    {
+      "openalex": "https://openalex.org/W4250368095",
+      "why": "Book presenting the revised model and the dynamic approach to teacher and school improvement"
+    },
+    {
+      "openalex": "https://openalex.org/W4229526567",
+      "why": "Chapter on using the dynamic model for teacher professional development"
+    },
+    {
+      "openalex": "https://openalex.org/W3160343233",
+      "why": "Review comparing DMEE with other generic teaching-quality frameworks"
+    }
+  ],
+  "pst_papers": [],
+  "related": [
+    "basicdims",
+    "icalt",
+    "istof",
+    "tripod"
+  ],
+  "verify": [
+    "The eight factor names are confirmed in abstracts (W2095611016, W3212105125, W2277762982). Their sub-elements, for example what 'classroom as a learning environment' covers, are not described in the harvested abstracts.",
+    "The names, item counts and rating scales of the DMEE observation instruments (high- and low-inference) are not given in the harvested abstracts.",
+    "The details of the dynamic approach to teacher professional development and its effects come from titles only (W3166550577, W1992484316, W2150337368). Check them in the full texts.",
+    "Developer affiliation (University of Cyprus) is from general knowledge, not the abstracts.",
+    "Whether any study has used DMEE instruments or the dynamic approach in initial teacher education."
+  ]
+}

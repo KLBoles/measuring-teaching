@@ -1,0 +1,685 @@
+{
+ "id": "dmee",
+ "name": "Dynamic Model of Educational Effectiveness observation instruments",
+ "query": "\"dynamic model of educational effectiveness\" OR \"dynamic approach to teacher professional development\"",
+ "harvested": "2026-12-28",
+ "counts": {
+  "all": 119,
+  "preservice": 8,
+  "preservice_math": 3
+ },
+ "by_year": {
+  "2021": 15,
+  "2025": 11,
+  "2026": 10,
+  "2015": 8,
+  "2020": 8,
+  "2022": 8,
+  "2024": 8,
+  "2012": 7,
+  "2018": 7,
+  "2013": 6,
+  "2023": 6,
+  "2017": 5,
+  "2010": 4,
+  "2014": 4,
+  "2009": 3,
+  "2016": 3,
+  "2019": 3,
+  "2006": 1,
+  "2008": 1,
+  "2011": 1
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W2150337368",
+   "doi": "https://doi.org/10.1016/j.tate.2008.06.001",
+   "title": "Teacher behaviour and student outcomes: Suggestions for research on teacher training and professional development",
+   "year": 2008,
+   "cited_by": 476,
+   "authors": [
+    "Leonidas E. Kyriakides",
+    "Bert Creemers",
+    "Panayiotis Antoniou"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/34ef7952db5e0060840b4ee6827adc6d9e3211c0",
+   "tldr": null,
+   "influential": 13,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2069165868",
+   "doi": "https://doi.org/10.1016/j.tate.2013.07.010",
+   "title": "What matters for student learning outcomes: A meta-analysis of studies exploring factors of effective teaching",
+   "year": 2013,
+   "cited_by": 427,
+   "authors": [
+    "Leonidas E. Kyriakides",
+    "Christiana Christoforou",
+    "Charalambos Y. Charalambous"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "review",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/451369575efbc9936864a64a07408e249c370082",
+   "tldr": null,
+   "influential": 12,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2150112748",
+   "doi": "https://doi.org/10.1080/01411920903165603",
+   "title": "A synthesis of studies searching for school factors: Implications for theory and research",
+   "year": 2010,
+   "cited_by": 252,
+   "authors": [
+    "Leonidas E. Kyriakides",
+    "Bert Creemers",
+    "Panayiotis Antoniou",
+    "Demetris Demetriou"
+   ],
+   "venue": "British Educational Research Journal",
+   "type": "article",
+   "abstract": "This paper reports the results of a meta‐analysis in which the dynamic model of educational effectiveness is used as a framework to search for school factors associated with student achievement. The methods and results of a synthesis of 67 studies are presented. Findings reveal that effective schools are able to develop policies and take actions in order to improve their teaching practice and learning environment. Factors excluded from the dynamic model were found to be only weakly associated with outcomes. Implications for research on school effectiveness and for improvement of practice are drawn. It is illustrated that this approach of conducting meta‐analysis helps us interpret the findings by providing support to the validity of the dynamic model and suggestions for its further development.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/88c5c253e0b4e9129449127b3c37a6946b99c822",
+   "tldr": null,
+   "influential": 11,
+   "oa_pdf": "https://pure.rug.nl/ws/files/154922673/A_synthesis_of_studies_searching_for_school_factors_implications_for_theory.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2145299496",
+   "doi": "https://doi.org/10.1080/09243453.2012.691100",
+   "title": "The use of theory in school effectiveness research revisited",
+   "year": 2012,
+   "cited_by": 219,
+   "authors": [
+    "Jaap Scheerens"
+   ],
+   "venue": "School Effectiveness and School Improvement",
+   "type": "article",
+   "abstract": "From an international review of 109 school effectiveness research studies, only 6 could be seen as theory driven. As the border between substantive conceptual models of educational effectiveness and theory-based models is not always very sharp, this number might be increased to 11 by including those studies that are based on models that make reference to specific broader conceptual principles. From this perspective, the most important conceptual/theoretical approaches are the dynamic model of educational effectiveness (Creemers & Kyriakides, 2006), micro-economic theory, and organizational scientific perspectives, like the Quinn and Rohrbaugh (1983) competing values framework. As the use of theoretical principles in educational effectiveness research is likely to remain eclectic rather than encompassing and re-constructional rather than pro-active, piecemeal improvement of conceptual models is seen as an effective approach to furthering the field, next to the search for theory-based explanatory mechanisms.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ac9aab70277913925ba19b7b4256f43dcf2232c9",
+   "tldr": null,
+   "influential": 17,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2103082640",
+   "doi": "https://doi.org/10.1080/00313831003764529",
+   "title": "School Factors Explaining Achievement on Cognitive and Affective Outcomes: Establishing a Dynamic Model of Educational Effectiveness",
+   "year": 2010,
+   "cited_by": 147,
+   "authors": [
+    "Bert Creemers",
+    "Leonidas E. Kyriakides"
+   ],
+   "venue": "Scandinavian Journal of Educational Research",
+   "type": "article",
+   "abstract": "The dynamic model of educational effectiveness defines school level factors associated with student outcomes. Emphasis is given to the two main aspects of policy, evaluation, and improvement in schools which affect quality of teaching and learning at both the level of teachers and students: a) teaching and b) school learning environment. Five measurement dimensions are used to define each factor: frequency, stage, focus, quality and differentiation. This paper reports the results of a longitudinal study testing the validity of the dynamic model at the school level. The multidimensional approach to measure the school level factors was supported and most of the factors and their dimensions were found to be associated with student achievement in different learning outcomes. Implications for the development of the dynamic model and for educational practice are drawn.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ce9722628f836cd730bf7033278b75a1ffb6098f",
+   "tldr": null,
+   "influential": 7,
+   "oa_pdf": "https://pure.rug.nl/ws/files/155864757/School_Factors_Explaining_Achievement_on_Cognitive_and_Affective_Outcomes.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4250368095",
+   "doi": "https://doi.org/10.4324/9780203732250",
+   "title": "Quality and Equity in Education: Revisiting Theory and Research on Educational Effectiveness and Improvement",
+   "year": 2020,
+   "cited_by": 140,
+   "authors": [
+    "Leonidas E. Kyriakides",
+    "Bert Creemers",
+    "Anastasia Panayiotou",
+    "Evi Charalambous"
+   ],
+   "venue": "Routledge eBooks",
+   "type": "book",
+   "abstract": "Quality and Equity in Education draws attention to the importance of developing and testing theories of educational effectiveness and using these theories for improvement purposes. It makes a major contribution to knowledge and theory building in research on promoting quality and equity in education. The book presents an improved version of the dynamic model of educational effectiveness based on the empirical data emerged from studies testing its validity, claiming that the proposed theory can be used for establishing links between educational effectiveness research and school improvement. Towards that end, the book presents the Dynamic Approach to teacher and school improvement, demonstrating its impact on quality and equity in education. The book not only proposes an agenda for further research on developing and testing the dynamic theory of educational effectiveness but also refers to research methods that can be used to test the assumptions of this theory and search for relevant cause and effect relations. The agenda also refers to the need of identifying the conditions under which the dynamic approach to teacher and school improvement can have an effect on student learning outcomes. This book will be of great interest for academics, researchers and postgraduate students working in education research and the area of quality and equity in education. It will also be of interest to policymakers, school advisors and other stakeholders in education.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d675665df11701920ae9b1a2a4bffb13aa363460",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1989296523",
+   "doi": "https://doi.org/10.1080/03323310903522669",
+   "title": "Using the Dynamic Model to develop an evidence-based and theory-driven approach to school improvement",
+   "year": 2010,
+   "cited_by": 113,
+   "authors": [
+    "Bert Creemers",
+    "Leonidas E. Kyriakides"
+   ],
+   "venue": "Irish Educational Studies",
+   "type": "article",
+   "abstract": "This paper refers to a dynamic perspective of educational effectiveness and improvement stressing the importance of using an evidence-based and theory-driven approach. Specifically, an approach to school improvement based on the dynamic model of educational effectiveness is offered. The recommended approach to school improvement gives emphasis to quality of teaching and to conditions created at different levels for improving the quality of teaching. Moreover, we stress the importance of a whole school approach and the use of data collected through school self-evaluation mechanisms for decision-making about improvement of policies and actions. Furthermore, the improvement approach related to this model emphasizes the use of the available knowledge-base in relation to the main aims of the efforts made by schools to deal with the different challenges/problems being faced. Finally, we provide suggestions for research investigating under which conditions schools can make use of the dynamic model and establish an evidence-based and theory-driven approach to school improvement.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8506c3ded29aac19837e023ca287ae8ee389543e",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://research.rug.nl/files/156196594/Using_the_Dynamic_Model_to_develop_an_evidence_based_and_theory_driven_approach.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2979938105",
+   "doi": "https://doi.org/10.1016/j.stueduc.2019.100810",
+   "title": "Searching for the impact of teacher behavior on promoting students’ cognitive and metacognitive skills",
+   "year": 2019,
+   "cited_by": 111,
+   "authors": [
+    "Leonidas E. Kyriakides",
+    "Maria Anthimou",
+    "Anastasia Panayiotou"
+   ],
+   "venue": "Studies In Educational Evaluation",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2f3a29a0374cff0ad9374ed2c36df713c718b4f7",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2100669292",
+   "doi": "https://doi.org/10.1080/09243453.2010.512795",
+   "title": "Explaining stability and changes in school effectiveness by looking at changes in the functioning of school factors",
+   "year": 2010,
+   "cited_by": 108,
+   "authors": [
+    "Bert Creemers",
+    "Leonidas E. Kyriakides"
+   ],
+   "venue": "School Effectiveness and School Improvement",
+   "type": "article",
+   "abstract": "This paper investigates the extent to which changes in the effectiveness status of schools can be related to changes in the functioning of school factors included in the dynamic model of educational effectiveness. The methods of a follow-up study were identical to those of a study conducted 4 years ago in order to test the validity of the dynamic model. Since the follow-up study took place in the same schools where the original study took place, changes in the effectiveness status of schools and in the functioning of effectiveness factors were identified. Discriminant function analysis reveals that changes not only in the functioning of some school factors but also in the quality of teaching practice can help us classify the schools into those which improved their effectiveness status, those which remained equally effective, and those which even reduced their effectiveness status. Implications of findings for the development of educational effectiveness research are drawn.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c68ae89263d7b1ea3f814f44cb314071c1662581",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://pure.rug.nl/ws/files/61952574/Explaining_stability_and_changes_in_school_effectiveness_by_looking_at_changes_in_the_functioning_of_school_factors.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3166550577",
+   "doi": "https://doi.org/10.1016/j.stueduc.2021.101051",
+   "title": "Developing teacher assessment skills: The impact of the dynamic approach to teacher professional development",
+   "year": 2021,
+   "cited_by": 105,
+   "authors": [
+    "Margarita Christoforidou",
+    "Leonidas E. Kyriakides"
+   ],
+   "venue": "Studies In Educational Evaluation",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/fca6bbc2896305b8b6f4c8a6ecf96f9f1ce8a59b",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2004407392",
+   "doi": "https://doi.org/10.1007/s11092-013-9182-x",
+   "title": "Teacher behavior and student outcomes: Results of a European study",
+   "year": 2014,
+   "cited_by": 96,
+   "authors": [
+    "Anastasia Panayiotou",
+    "Leonidas E. Kyriakides",
+    "Bert Creemers",
+    "Léan McMahon",
+    "Gudrun Vanlaar",
+    "Michael Pfeifer",
+    "Galini Rekalidou",
+    "Matevž Bren"
+   ],
+   "venue": "Educational Assessment, Evaluation and Accountability",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e65cc3bf54d644bc788349f82145b255d11ceb63",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://lirias.kuleuven.be/retrieve/a1d06410-5b68-48c3-b834-5af5044c2e20"
+  },
+  {
+   "openalex": "https://openalex.org/W1992698103",
+   "doi": "https://doi.org/10.1080/09243453.2013.869233",
+   "title": "Developing, testing, and using theoretical models for promoting quality in education",
+   "year": 2015,
+   "cited_by": 89,
+   "authors": [
+    "Bert Creemers",
+    "Leonidas E. Kyriakides"
+   ],
+   "venue": "School Effectiveness and School Improvement",
+   "type": "article",
+   "abstract": "This paper argues that the dynamic model of educational effectiveness can be used to establish stronger links between educational effectiveness research (EER) and school improvement. It provides research evidence to support the validity of the model. Thus, the importance of using the dynamic model to establish an evidence-based and theory-driven approach to school improvement is stressed. In this context, the dynamic approach to school improvement (DASI), which attempts to use the knowledge base of EER for improvement purposes, is presented. Beyond presenting the essential characteristics, assumptions, and stages of DASI, its relationship with the dynamic model is clarified. Moreover, studies investigating the impact of DASI on promoting student learning outcomes are presented. These studies reveal the conditions in which DASI can promote student learning outcomes. Finally, suggestions for further research are provided.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6bd0dfe2a8fc7d1e7d5d21c1b47b39d106570be4",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://pure.rug.nl/ws/files/86540562/Developing_testing_and_using_theoretical_models_of_educational.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W1992484316",
+   "doi": "https://doi.org/10.1016/j.stueduc.2013.11.006",
+   "title": "Searching for stages of teacher's skills in assessment",
+   "year": 2013,
+   "cited_by": 87,
+   "authors": [
+    "Margarita Christoforidou",
+    "Leonidas E. Kyriakides",
+    "Panayiotis Antoniou",
+    "Bert Creemers"
+   ],
+   "venue": "Studies In Educational Evaluation",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5100a550bc553b6edac0184eda1aedd5c633768f",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2080127937",
+   "doi": "https://doi.org/10.1080/10824669.2011.610269",
+   "title": "Can Schools Achieve Both Quality and Equity? Investigating the Two Dimensions of Educational Effectiveness",
+   "year": 2011,
+   "cited_by": 74,
+   "authors": [
+    "Leonidas E. Kyriakides",
+    "Bert Creemers"
+   ],
+   "venue": "Journal of Education for Students Placed at Risk (JESPAR)",
+   "type": "article",
+   "abstract": "This article investigates the extent to which schools can achieve both equity and quality. Data emerged from two effectiveness studies in teaching mathematics and Greek language, which were conducted to test the validity of the dynamic model of educational effectiveness. Separate multilevel analyses for each subject were conducted and it was found that the effectiveness status of schools does not change significantly when the two dimensions (equity and quality) are used to measure their effectiveness status in each subject. Changes in their effectiveness status in terms of each dimension of measuring effectiveness were also examined. In each subject, schools that were found to improve their effectiveness status in terms of the equity dimension were also found to improve their effectiveness status in terms of the quality dimension. Moreover, no school that was found to improve its effectiveness status in terms of one dimension had declining effectiveness in terms of the other dimension of effectiveness. Implications of these findings for the development of educational effectiveness research are drawn.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/08cf900dee3a7a117af5ecb6866fa5c70e7ae840",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3160343233",
+   "doi": "https://doi.org/10.1016/j.stueduc.2021.101028",
+   "title": "Conceptualizing and exploring the quality of teaching using generic frameworks: A way forward",
+   "year": 2021,
+   "cited_by": 70,
+   "authors": [
+    "A. Panayiotou",
+    "Benjamin Herbert",
+    "Pam Sammons",
+    "Leonidas E. Kyriakides"
+   ],
+   "venue": "Studies In Educational Evaluation",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6c0365ea6315829cfba2a4bf61d80e5485b33bc6",
+   "tldr": "The main characteristics of three dominant frameworks within the field of educational effectiveness are summarized and possibilities for combining different generic frameworks of effective teaching to provide a more complete view of teaching quality are discussed.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2964226583",
+   "doi": "https://doi.org/10.1080/09243453.2019.1642212",
+   "title": "Short- and long-term effects of the home learning environment and teachers on student achievement in mathematics: a longitudinal study",
+   "year": 2019,
+   "cited_by": 69,
+   "authors": [
+    "Andria Dimosthenous",
+    "Leonidas E. Kyriakides",
+    "Anastasia Panayiotou"
+   ],
+   "venue": "School Effectiveness and School Improvement",
+   "type": "article",
+   "abstract": "This paper investigates the short- and long-term effects of both the home learning environment (HLE) and the teacher factors of the dynamic model of educational effectiveness upon student mathematics achievement. Written tests were administered to Grade 1 students (N = 1,444) of 48 primary schools at the beginning of Year 1 and at the end of Year 1, Year 2, and Year 3. A parent questionnaire measured student background factors and the HLE, whereas external observations measured the teacher factors. One aspect of the HLE (i.e., home learning materials) was associated with student achievement, not only at the end of Year 1 but also at the end of Year 3. Almost all teacher factors were associated with student achievement at the end of Year 1 and at the end of Year 3. The long-term effect of teachers was stronger than their short-term effect. Implications for research, policy, and practice are drawn.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/48cf8a0459d6cedfd71eaab6dd256763ca92a09f",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4239975261",
+   "doi": "https://doi.org/10.15700/saje.v29n3a270",
+   "title": "Situational effects of the school factors included in the dynamic model of educational effectiveness",
+   "year": 2009,
+   "cited_by": 69,
+   "authors": [
+    "Bert Creemers",
+    "Leonidas E. Kyriakides"
+   ],
+   "venue": "South African Journal of Education",
+   "type": "article",
+   "abstract": "We present results of a longitudinal study in which 50 schools, 113 classes and 2,542 Cypriot primary students participated. We tested the validity of the dynamic model of educational effectiveness and especially its assumption that the impact of school factors depends on the current situation of the school and on the type of problems/difficulties the school is facing. Reference is made to the methods used to test this assumption of the dynamic model by measuring school effectiveness in mathematics, Greek language, and religious education over two consecutive school years. The main findings are as follows. School factors were found to have situational effects. Specifically, the development of a school policy for teaching and the school evaluation of policy for teaching were found to have stronger effects in schools where the quality of teaching at classroom level was low. Moreover, time stability in the effectiveness status of schools was identified and thereby changes in the functioning of schools were found not to have a significant impact on changes in the effectiveness status of schools. Implications of the findings for the development of the dynamic model and suggestions for further research are presented.",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2886633217",
+   "doi": "https://doi.org/10.1007/s11858-018-0919-3",
+   "title": "Using educational effectiveness research to promote quality of teaching: the contribution of the dynamic model",
+   "year": 2018,
+   "cited_by": 61,
+   "authors": [
+    "Leonidas E. Kyriakides",
+    "Bert Creemers",
+    "Anastasia Panayiotou"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/dc0e44a64fc485ca0bf9cd10afc0bb829e2006a8",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://pure.rug.nl/ws/files/67691421/Kyriakides2018_Article_UsingEducationalEffectivenessR.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4413098927",
+   "doi": "https://doi.org/10.1016/j.stueduc.2025.101496",
+   "title": "Teacher assessment literacy, formative assessment practices, and their perceived efficacy in Tanzania: A scoping review",
+   "year": 2025,
+   "cited_by": 59,
+   "authors": [
+    "Rajabu Abdalah Shafii",
+    "Jean‐Louis Berger"
+   ],
+   "venue": "Studies In Educational Evaluation",
+   "type": "article",
+   "abstract": "This scoping review explored the formative assessment (FA) practices, assessment literacy, and perceived efficacy in assessment practices of teachers in Tanzania and synthesised the evidence from 41 studies published between 2005 and 2024. The results highlight key FA strategies, such as feedback practice, questioning, peer and self-assessments, and clarifying learning intentions and success criteria. The results indicate that teachers’ FA practices are constrained by inadequate assessment literacy, large class sizes, resource shortage, and the dominance of traditional assessment approaches geared towards national examinations. Despite curriculum reforms emphasising FA, traditional teacher-centred methods remain prevalent. This review underscores the need for professional development and policy initiatives that strengthen knowledge of assessment and the confidence of teachers in adopting assessment practices. The dynamic approach to teacher professional development is recommended to meet specific teacher’s needs and embedded in daily teaching practices to support effective implementation of FA and to improve student learning outcomes.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8876bd74a6ce2b7e09b2c559c2349e284c043141",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S0191491X25000537/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2095611016",
+   "doi": "https://doi.org/10.1080/02619768.2014.882311",
+   "title": "Using student ratings to measure quality of teaching in six European countries",
+   "year": 2014,
+   "cited_by": 58,
+   "authors": [
+    "Leonidas E. Kyriakides",
+    "Bert Creemers",
+    "Anastasia Panayiotou",
+    "Gudrun Vanlaar",
+    "Michael Pfeifer",
+    "Gašper Cankar",
+    "Léan McMahon"
+   ],
+   "venue": "European Journal of Teacher Education",
+   "type": "article",
+   "abstract": "This paper argues for the value of using student ratings to measure quality of teaching. An international study to test the validity of the dynamic model of educational effectiveness was conducted. At classroom level, the model consists of eight factors relating to teacher behaviour: orientation, structuring, questioning, teaching modelling, application, management of time, teacher role in making classroom a learning environment and assessment. In each participating country (i.e. Belgium/Flanders, Cyprus, Germany, Greece, Ireland and Slovenia), a sample of at least 50 primary schools was used and all grade 4 students (n = 9967) were asked to complete a questionnaire concerning the eight factors of the dynamic model. Structural equation modelling techniques were used to test the construct validity of the questionnaire. Both across- and within-country analyses revealed that student ratings are reliable and valid for measuring the functioning of the teacher factors of the dynamic model. Implications for teacher education are drawn.",
+   "groups": [
+    "top",
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/af2133b73554a3a691b78932a4bc5cc6eb992d93",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": "https://pure.rug.nl/ws/files/96152204/Using_student_ratings_to_measure_quality_of_teaching_in_six_European_countries.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2158894819",
+   "doi": "https://doi.org/10.1080/02671522.2015.1027724",
+   "title": "Do the teacher and school factors of the dynamic model affect high- and low-achieving student groups to the same extent? a cross-country study",
+   "year": 2015,
+   "cited_by": 57,
+   "authors": [
+    "Gudrun Vanlaar",
+    "Leonidas E. Kyriakides",
+    "Anastasia Panayiotou",
+    "Machteld Vandecandelaere",
+    "Léan McMahon",
+    "Bieke De Fraine",
+    "Jan Van Damme"
+   ],
+   "venue": "Research Papers in Education",
+   "type": "article",
+   "abstract": "Background. The dynamic model of educational effectiveness (DMEE) is a comprehensive theoretical framework including factors that are important for school learning, based on consistent findings within educational effectiveness research. Purpose. This study investigates the impact of teacher and school factors of DMEE on mathematics and science achievement, and identifies factors with equalising qualities in terms of helping low-achieving student groups to catch up with their better-achieving peers. Sample. Data were retrieved from a large-scale, longitudinal project conducted in 571 classes in 334 schools in 6 European countries (Belgium/Flanders, Cyprus, Germany, Greece, Ireland and Slovenia). In each country, a sample of about 50 schools was drawn, and tests in mathematics and science were administered to all grade 4 students (N = 10,742) at the beginning and end of school-year 2010–2011. Design and methods. Data on teacher factors were collected through student questionnaires, and data on school factors were collected through teacher questionnaires. Two-level regression models were applied. Interaction effects between the factor and the group composition were estimated, while controlling for prior achievement. Results. Our results confirm the importance of most tested teacher factors (except for modelling and qualitative structuring) and all tested school factors of DMEE for effective math and science education. The majority of these factors appear to make an even greater difference for low-achieving student groups. Conclusions. Our results provide further validity to DMEE at classroom and school level, and indicate that most factors make a greater difference for low-achieving student groups. Thus, effective teaching is an important aspect for reducing the achievement gap. This illustrates the importance of placing the most effective teachers in schools with the highest percentage of underachieving students. Policy should encourage good teachers to teach in low-achieving schools by making these jobs more attractive, both financially and in terms of work conditions.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/065bdee5405b9b49d6febe6f883562b700046067",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4212967224",
+   "doi": "https://doi.org/10.3389/feduc.2021.824504",
+   "title": "A Meta Analysis of Factors Affecting Teaching and Student Learning in Higher Education",
+   "year": 2022,
+   "cited_by": 49,
+   "authors": [
+    "Priya Chaudhary",
+    "Reetesh Kumar Singh"
+   ],
+   "venue": "Frontiers in Education",
+   "type": "review",
+   "abstract": "The objective of this study was to conduct a meta analysis of studies conducted in the past on effective teaching and its impact on student learning outcomes. Meta analysis is a powerful tool for synthesizing previous research and empirically validating theoretical frameworks. For this purpose, the dynamic model of educational effectiveness was used as a guiding framework to select and organize 132 studies examining the impact of teaching factors on student learning outcomes. The teaching factors of dynamic model were found to be moderately associated with learning outcomes. Various moderators like level of education and type of study were also identified. The study has various theoretical, methodological and practical implications. The study points out that when it comes to teaching, imposing non-essential and superfluous dichotomies between different teaching approaches might be impractical. The findings of this meta analysis may also provide implications for practitioners and policymakers especially in the domain of faculty development and education programs. It can give existing or prospective teachers an opportunity to practice and rehearse these factors in classroom, reflect on them and receive feedback on how their practice can be improved.",
+   "groups": [
+    "top",
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/84a3c544c66bb43b4e2b53fb720c5a74f737acdc",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://www.frontiersin.org/articles/10.3389/feduc.2021.824504/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2114012073",
+   "doi": "https://doi.org/10.1080/09243453.2013.771686",
+   "title": "Using the dynamic model of educational effectiveness to design strategies and actions to face bullying",
+   "year": 2013,
+   "cited_by": 45,
+   "authors": [
+    "Leonidas E. Kyriakides",
+    "Bert Creemers",
+    "Daniël Muijs",
+    "Lyset T. M. Rekers-Mombarg",
+    "Dona Papastylianou",
+    "Peter Van Petegem",
+    "Diana Pearson"
+   ],
+   "venue": "School Effectiveness and School Improvement",
+   "type": "article",
+   "abstract": "This project investigates the impact of the dynamic approach to school improvement (DASI) aiming to help schools face and reduce bullying through integrating research on bullying with educational effectiveness research (EER). A network of approximately 15 schools in each participating country (i.e., Belgium, Cyprus, England, Greece, and The Netherlands) received support to use DASI in order to improve the functioning of school factors included in the dynamic model of educational effectiveness which are associated with reduction of bullying. The Revised Olweus Bully/Victim Questionnaire was administered to students of the experimental (n = 1461) and control (n = 1535) group at the beginning and at the end of the intervention. With the use of multilevel modelling techniques, it was found that schools which made use of DASI were able to reduce bullying at a significantly higher level than the schools of the control group. Implications for the development of effective policies and practices in reducing bullying are drawn.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8192e30d76d7872cee5efee141fbc09a5671e13e",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://research.rug.nl/files/96153792/Using_the_dynamic_model_of_educational_effectiveness_to_design_strategies.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2235960333",
+   "doi": null,
+   "title": "Process-Product Research: A Cornerstone in Educational Effectiveness Research.",
+   "year": 2015,
+   "cited_by": 37,
+   "authors": [
+    "Bert Creemers",
+    "Leonidas E. Kyriakides"
+   ],
+   "venue": "The Journal of classroom interaction",
+   "type": "article",
+   "abstract": "This article links the contribution of process-product studies in developing the theoretical framework of educational effectiveness by pointing out the importance of teacher behavior in the classroom. The role that Jere Brophy played in this evolving research is described within the various phases of teacher effectiveness research. Process-product studies revealed the importance of moving from investigating the personal characteristics of teachers to identifying characteristics of effective teaching practices. Research on factors other than the teacher behavior, conducted during the last three decades, have not generated empirical support to show that these factors have direct effect on student achievement and only few of them reveal indirect effects through influencing teacher behavior in the classroom. It is also argued that current models of educational effectiveness research drawn from Brophy's research further the development of constructs generated through process and product studies. We additionally refer to the dynamic model of educational effectiveness and show how the original ideas in the process-product studies were taken into account in describing and analysing the dynamic nature of effectiveness and expand them further by introducing a multidimensional approach to measure the impact of these factors and grouping of factors on student learning outcomes",
+   "groups": [
+    "top"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2586761407",
+   "doi": "https://doi.org/10.1080/09243453.2019.1702562",
+   "title": "Educational process factors for effective education in resource-constrained countries: a multilevel analysis",
+   "year": 2020,
+   "cited_by": 35,
+   "authors": [
+    "Hamis Mugendawala",
+    "Daniël Muijs"
+   ],
+   "venue": "School Effectiveness and School Improvement",
+   "type": "article",
+   "abstract": "Earlier studies of educational effectiveness in resource-constrained countries tended to focus on fiscal and material resources. However, the impact thereof can be limited where effective processes at the school and classroom levels are not present. Using hierarchical linear modelling, this study draws on SACMEQ data to generate an effective education model for resource-constrained countries, using Uganda as a case study. Rasch modelling was used to construct the educational process indicators, and the dynamic model of educational effectiveness provided the basis for the conceptual framework used. On adjusting for confounding variables, the factors that significantly predicted both mathematics and reading outcomes included opportunity to learn (OTL), school management competences, school–community relationships, and school-based HIV/AIDS support. The effect of teacher academic and professional capital (TAPC) was mediated by OTL. The study argues for refocused attention on the school and teaching processes as key to enhancing educational effectiveness in resource-constrained countries.",
+   "groups": [
+    "top"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7d429ead8e35c73eeeda8fc2720efb1fe95a5844",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://eprints.soton.ac.uk/453728/1/Educational_process_factors_for_effective_education_in_resource_constrained_countries_a_multilevel_analysis.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3212105125",
+   "doi": "https://doi.org/10.82357/gnosis/262",
+   "title": "A longitudinal study on the impact of instructional quality on student learning in primary schools of Maldives",
+   "year": 2021,
+   "cited_by": 9,
+   "authors": [
+    "Hawwa Shiuna Musthafa"
+   ],
+   "venue": "Gnosis",
+   "type": "dissertation",
+   "abstract": "The conceptual framework of the Dynamic Model of educational effectiveness was used to identify the factors, dimensions and stages of effective teaching in the Maldives The DM refers to the factors operating at four levels: student, teacher (classroom), school, and the educational system. However, this study seeks to identify factors operating only at the student and teacher (classroom) level. At the teacher (classroom) level, the model refers to eight factors related to teachers’ behaviour in the classroom: orientation, structuring, questioning, application, teaching-modelling, management of time, classroom as a learning environment and assessment. The model assumes that each of the above factors can be defined and measured using five dimensions of frequency, focus, stage, quality and differentiation. One of the main aims of the study is to determine if the factors and dimensions of the DM operating at the student and teacher (classroom) level can be detected in primary classrooms and whether they have an impact on student learning. A multi-stage sampling procedure was used in the collection of data. The sample consisted of grade 4 students (n =350) and class teachers (n =31) from 8 primary schools in Male’, the capital city of Maldives. Written tests were administered to students in term 1 and at the end of term 2 for the year 2018 - 2019. Data was also collected on additional student background factors (eg., socio-economic status, students’ perception of importance of studying, parental involvement in students’ study behaviour, students’ trust in parents, and further tuition help). Data was also collected on teachers’ background factors (eg., teachers’ age, qualification and years of experience). One high-inference, the second low-inference observation instrument, and the student questionnaire from the DM were used in collecting data on instructional quality of teachers. In addition, an observation tool of differentiated instruction was used in order to check if additional factors of differentiation could be captured. The multilevel analysis revealed associations with teaching effects and student learning. The data that emerged from the student questionnaire, second low-inference and the high-inference instruments were able to identify and associate teacher factors with student learning. However, the data from the differentiated instruction instrument did not capture any teaching effects on student learning. It was also revealed that student background ",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4229526567",
+   "doi": "https://doi.org/10.1163/9789087907891_013",
+   "title": "Integrating Research on Teacher Education and Educational Effectiveness: Using the Dynamic Model for Teacher Professional Development",
+   "year": 2009,
+   "cited_by": 3,
+   "authors": [
+    "Panayiotis Antoniou",
+    "Bert Creemers",
+    "Leonidas E. Kyriakides"
+   ],
+   "venue": "BRILL eBooks",
+   "type": "book-chapter",
+   "abstract": "This chapter is concerned with research on teacher professional development addressing the effectiveness of different approaches that can be used to improve the quality of teaching. The two main strands of research in teacher education are presented and their strengths and weaknesses are discussed. One is concerned with the focus of teacher education on the development of specific competences and the other with the provision of a more holistic approach encouraging reflection on experiences and beliefs. It is shown that none of them is validated substantially and questions about the relation between the uses of each of these approaches in relation to quality of teaching can be raised. It also is argued that teacher professional development has to be related with teacher effectiveness research. Thus, this chapter shows how findings of research on teacher professional development can be integrated with validated theoretical models of educational effectiveness. Specifically, we discuss the extent to which the dynamic model of educational effectiveness can be used in order to help teachers improve their knowledge and skills and ultimately their effectiveness. To support the use of a theory-driven and evidence based approach to teacher professional development, empirical evidence about the importance of teacher factors taken into account for the development of this approach is presented and suggestions for research and practice in teacher professional development are provided.",
+   "groups": [
+    "top_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a862e6b7d396d05df41e3a9a9d7bb8393aeabab4",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2277762982",
+   "doi": "https://doi.org/10.82357/gnosis/571",
+   "title": "Searching for teaching factors that explain variation in student learning outcomes : a longitudinal study in primary schools of Ghana",
+   "year": 2016,
+   "cited_by": 2,
+   "authors": [
+    "John Bosco Azigwe"
+   ],
+   "venue": "The Library of Electronic Cyprus Thematic Organized Collections (LYKYTHOS) (University of Cyprus)",
+   "type": "dissertation",
+   "abstract": "One of the key findings of Educational Effectiveness Research (EER) is the importance of the classroom level as a predictor of pupil outcomes. Research from developed countries has therefore centered on the classroom, and classroom processes as an important determinant of students' learning outcomes. Unfortunately, little of this strand of research has been conducted in sub-Saharan African countries, particularly in Ghana. This study is the first of its kind in Ghana, if not the entire sub-Saharan African region. The conceptual framework of the dynamic model of educational effectiveness was used in studying the impact of teaching factors on student learning gains in mathematics. The aim was to determine the degree to which teaching processes identified as effective in developed countries are equally effective in developing countries. The dynamic model refers to factors operating at four levels: student, teacher, school, and educational system. At the classroom level, the model refers to eight factors relating to teacher behavior in the classroom: orientation, structuring, questioning, teaching-modeling, application, management of time, classroom learning environment, and assessment. The model assumes that each of the factors can be defined and measured using five dimensions: frequency, focus, stage, quality, and differentiation. Seven longitudinal studies in Europe provided empirical support to the validity of this measurement framework and also revealed that teacher and school factors are associated with student learning outcomes. However, none of these studies has been conducted in developing countries where class sizes can be large. In this context, the study sought to determine whether the teacher factors of the dynamic model can be observed in primary classrooms in Ghana, and/or whether they are associated with student achievement. A multi-stage sampling procedure was used to generate data. Specifically, a representative sample of 73 primary schools in Ghana was selected and all grade six classes/teachers (N=99) and students (N=4386) participated in the study. Written tests in mathematics were administered to all the students both at the beginning and end of the school year 2013–2014. Data on student background factors (i.e., SES, home learning environment) was also collected. One high-inference and one low-inference observation instruments, and a student questionnaire were used in collecting data on quality of teaching. Confirmatory factor analyses p",
+   "groups": [
+    "top_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3163202706",
+   "doi": null,
+   "title": "EDUCATIONAL QUALITY AND EQUITY IN SOUTH AFRICA: EVIDENCE FROM TIMSS 2015",
+   "year": 2020,
+   "cited_by": 1,
+   "authors": [
+    "Ernest Mensah"
+   ],
+   "venue": "Gothenburg University Publications Electronic Archive (Gothenburg University)",
+   "type": "dissertation",
+   "abstract": "Aim: This study aims to investigate the relationship between teacher qualification and characteristics, teacher instructional quality, students’ family socioeconomic background, and student mathematics achievement with the South Africa data from TIMSS 2015. Theory: The dynamic model of educational effectiveness, proposed by Creemers and Kyriakides (2008) in understanding variables within each level and across different levels related (such as student-level and classroom-level), and Input-Process-Outcome (IPO) model, proposed by Goe (2007) was used as the theoretical framework which leads the selection of variables and was operationalized with the achievement and contextual data available in South Africa TIMSS 2015 data. Method: Two-level structural equation models were estimated at student and classroom-levels using Statistic Software Program SPSS Version 25 for proper data management to make the variables appropriate to be analysed in Mplus Version 8.3. Results: No significant relationship between teacher qualification and characteristics, teacher instructional quality, and student average mathematics achievement was found. Teacher characteristics and teacher instructional quality had no relationship to the classroom average mathematics achievement. However, teacher characteristics were 3 significantly related to teacher instructional quality, indicating teachers with a higher level of confidence offered a higher quality of instruction, as required by their students. Teachers with experience, and level of formal education, and teachers who focus on either mathematics or mathematics education had no association with the classroom mean mathematics achievement. The context of classroom SES composition was found to be the strongest classroom-level factor, strongly associated with increased variations (inequity) in classroom average mathematics achievement scores of South African students. Student-level SES significantly affect mathematics achievement, but the effects were not strong at the student-level.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W7170130946",
+   "doi": "https://doi.org/10.1007/s10984-026-09592-1",
+   "title": "Linking the stages of teaching skills based on the dynamic model of education effectiveness with student outcomes in Taiwan",
+   "year": 2026,
+   "cited_by": 0,
+   "authors": [
+    "Sally Po Tsai",
+    "Minho Lee",
+    "Tzu‐Bin Lin",
+    "Robert Pinsler"
+   ],
+   "venue": "Learning Environments Research",
+   "type": "article",
+   "abstract": "Understanding how teaching quality influences student achievement offers insights for the design and implementation of professional development programs. Drawing from an adapted version of the Dynamic Model of Educational Effectiveness for the Taiwanese educational context, this study aims to investigate the relationship between teaching quality and student outcomes in Taiwan. Data for this study were collected through a questionnaire and mathematics tests, involving 55 Taiwanese primary school teachers and 1480 students. Teachers were classified into three stages of teaching quality, which were then linked to students’ mathematics performance. Results showed that students taught by teachers in the highest-quality teaching stage generally achieved higher final mathematics scores, regardless of their initial performance. The study also reveals that students’ initial mathematics performance and socioeconomic status (SES) are significant predictors of their final mathematics outcomes. The outcomes highlight the necessity of considering cultural and contextual factors when identifying stages of teaching quality. Additionally, the findings reaffirm that teaching quality is an important factor in student achievement, as students in high-quality learning environments tend to achieve better academic outcomes. Suggestions related to teacher professional development are proposed, encompassing the development of a student feedback instrument to support teachers in optimising the quality of their teaching and enhancing the overall learning environment.",
+   "groups": [
+    "top_preservice",
+    "recent_preservice"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/09ad2a96a5f308462adcb920f92b163ca205d730",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10984-026-09592-1.pdf"
+  }
+ ]
+}
