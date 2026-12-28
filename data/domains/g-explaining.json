@@ -1,0 +1,161 @@
+{
+  "id": "g-explaining",
+  "overview": [
+    "Explaining and modeling content means making ideas clear to students: stating what is being learned, sequencing it, using examples, and showing one's thinking while working through a problem. In the content-general literature this has mostly been studied as 'teacher clarity'. An early study is unusual because its teachers were PSTs: 32 pre-service teachers taught the same lesson to small groups, and both high- and low-inference measures of their clarity, from observers, students and the teachers themselves, were related to students' achievement and satisfaction (W2162837201). Two later meta-analyses found that teacher clarity has a moderate effect on student learning, larger for affective than cognitive learning, with substantial unexplained variation across studies (W1927134272). Experiments that manipulated clarity found that students taught by a clear teacher learned more and felt less apprehension (W1993437531, W2082192513).",
+    "Explanation also matters for novices in practice. When Tennessee administrators name one area of refinement for a novice teacher, presenting content is one of the two skills they flag most often, alongside classroom management (W4406244212). Research on learning from worked examples looks at how a teacher's instructional explanations interact with students' own self-explanations, and finds that they can support them or crowd them out (W2075057699, W2049693469), and an IES practice guide recommends combining worked examples with problems, and graphical with verbal descriptions (W2729170457). For mathematics pre-service teachers, a clear explanation must also be mathematically sound. Unclear language and misused representations were a main source of potential misconceptions in third-grade mathematics lessons, and they were more frequent among teachers with lower MKT (W2768444262). The mathematics counterpart, Representations, explanation and mathematical precision (m-representations), covers that subject-specific side."
+  ],
+  "measured": [
+    {
+      "tool": "icalt",
+      "how": "'Clear and structured instruction' is one of ICALT's six scales; its items describe observable behaviors such as explaining clearly and structuring the lesson, ordered from basic to complex by Rasch analysis (W2571205566).",
+      "cites": [
+        "W2571205566",
+        "W2102261514"
+      ]
+    },
+    {
+      "tool": "class",
+      "how": "The Instructional Support domain rates how teachers develop concepts and extend understanding, from timed observation cycles. It captures explanation only indirectly, through interaction quality, and it is the domain in which PSTs tend to score lowest (W3010984600).",
+      "cites": [
+        "W3010984600",
+        "W2161513722"
+      ]
+    },
+    {
+      "tool": "hlp",
+      "how": "'Explaining and modeling content, practices, and strategies' is one of the TeachingWorks high-leverage practices. The list has no scoring rubric, so programs build their own rubrics or rehearsal protocols for it; MET video analysis found that modeling predicted value-added on a high-stakes test but not on a problem-solving test (W3107283966).",
+      "cites": [
+        "W3107283966",
+        "W2157762133",
+        "W2982134762"
+      ]
+    },
+    {
+      "tool": "utop",
+      "how": "Lesson Structure and Implementation indicators, along with the content section, address how clearly and accurately content is presented, rated 1–5 for a lesson (W2789314476).",
+      "cites": [
+        "W2789314476",
+        "W2179350419"
+      ]
+    },
+    {
+      "tool": "team",
+      "how": "Presenting Instructional Content is a TEAM Instruction indicator rated 1–5. Administrators flag it, with classroom management, as a novice's most common area of refinement (W4406244212).",
+      "cites": [
+        "W4406244212"
+      ]
+    },
+    {
+      "tool": "fft",
+      "how": "Communicating about purpose and content is rated within the instruction domain (Learning Experiences in the 2022 edition) from observed lessons. Instruction-domain scores need more lessons and raters to be dependable than environment scores do (W3010977500).",
+      "cites": [
+        "W3010977500"
+      ]
+    },
+    {
+      "tool": "cpast",
+      "how": "CPAST's pedagogy rows rate a candidate's instruction during student teaching, based on supervisor and cooperating-teacher observation; the harvested studies report overall scores rather than explanation-specific ones (W4296496473, W4297034237).",
+      "cites": [
+        "W4296496473",
+        "W4297034237"
+      ]
+    },
+    {
+      "tool": null,
+      "name": "Teacher clarity measures (low- and high-inference)",
+      "how": "Observer, student and self-ratings of specific clarity behaviors, developed with PSTs teaching a common lesson (W2162837201). Student-report clarity scales are used widely in the meta-analyzed studies (W1927134272).",
+      "cites": [
+        "W2162837201",
+        "W1927134272"
+      ]
+    },
+    {
+      "tool": null,
+      "name": "Instructional Video Evaluation Scale (IVES)",
+      "how": "Rates PST-made mathematics explanation videos on establishing context, explanation heuristics, minimizing cognitive load and engagement; used to give feedback that improved second videos (W3176702282).",
+      "cites": [
+        "W3176702282"
+      ]
+    },
+    {
+      "tool": "tripod",
+      "how": "Students rate the Clarify scale, which asks whether the teacher explains things clearly. It is listed here because it is the only student-survey measure of this domain in the catalog; Tripod is not listed for this domain in domains.json.",
+      "cites": [
+        "W2767094318"
+      ]
+    }
+  ],
+  "pst_research": [
+    {
+      "heading": "Clarity in microteaching and practicum",
+      "paragraphs": [
+        "The clarity research began partly with PSTs. In a laboratory setting where 32 pre-service teachers taught the same lesson, specific clarity behaviors were identified that related directly to student achievement and satisfaction (W2162837201). Coaching, mentoring and supervision during the practicum had a small overall effect on PSTs' planning and clarity of instruction (d = 0.41) in a meta-analysis of experimental and quasi-experimental studies. The effect was much larger (d = 0.90) when cooperating teachers or supervisors used cognitive modeling, making their own thinking explicit and demonstrating the practice (W3162864521). In instrumental music, guided observation within a methods course nearly tripled the share of complete instructional sequences in preservice teachers' rehearsals (W2005605642). So the evidence suggests that explaining can be taught, and that modeling by teacher educators is a strong lever."
+      ]
+    },
+    {
+      "heading": "Mathematical explanations by prospective teachers",
+      "paragraphs": [
+        "Mathematics education research studies explanation as a knowledge-dependent practice. Charalambous, Hill and Ball examined how prospective teachers learn to give instructional explanations and what that learning might take (W2088986134); the abstract is not in the harvest. Thirty-seven PSTs who made mathematics explanation videos improved on clarity problems after feedback using the IVES (W3176702282). Problems included unclear problem labels, missing visual supports and not noting likely errors. In observed field experience, five mathematics PSTs mostly gave descriptive explanations of procedures and fewer reason-giving ones (W2884979854). A study of mathematics researchers' and teachers' explanations reported that content knowledge predicts how process-oriented they are (W2217717575); only the title is available."
+      ]
+    },
+    {
+      "heading": "Explanation within dialogue",
+      "paragraphs": [
+        "Explanation does not have to be a teacher monologue. Analysis of a fifth-grade unit on functions showed instructional explanations co-constructed through dialogue, with central questions flagged and potential errors made public (W1979900255). This links to the discussion domains. It also affects how generic 'presenting content' indicators should be read for mathematics PSTs: a rubric that rewards a teacher's clear presentation may not credit an explanation built from students' ideas."
+      ]
+    }
+  ],
+  "outcomes": [
+    "Clarity is related to student learning across many studies (W1927134272), including experiments (W1993437531) and the PST-based study above (W2162837201). The effects vary a lot across studies, and the meta-analysis found larger effects on affective learning than on cognitive learning. In MET mathematics lessons, modeling and procedural strategy instruction predicted value-added on the high-stakes state test but not on a low-stakes open-ended problem-solving test, and qualitative analysis showed instruction oriented toward test success (W3107283966). Explanation-focused practices may therefore look more effective on procedural tests than on measures of reasoning.",
+    "There is little longitudinal evidence that PSTs' explanation quality in coursework predicts their later teaching or students' learning. The Tennessee area-of-refinement data show that presenting content is a common early-career weakness, and teachers who stay improve on it (W4406244212). Teachers' general pedagogical knowledge correlated with students' views of teacher clarity in Austrian vocational schools (W2495582704), and in mathematics, lower MKT went with more unclear or misleading explanations (W2768444262). The harvest for this domain was noisy, and much of the clarity research comes from communication studies with college students, so transfer to K–12 mathematics PSTs is an inference."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W2162837201",
+      "why": "Clarity behaviors of 32 PSTs related to student achievement and satisfaction"
+    },
+    {
+      "openalex": "https://openalex.org/W1927134272",
+      "why": "Two meta-analyses of teacher clarity and student learning"
+    },
+    {
+      "openalex": "https://openalex.org/W3162864521",
+      "why": "Meta-analysis: coaching and cognitive modeling improve PSTs' clarity of instruction"
+    },
+    {
+      "openalex": "https://openalex.org/W4406244212",
+      "why": "Presenting content is a common area of refinement for novices (Tennessee TEAM)"
+    },
+    {
+      "openalex": "https://openalex.org/W3107283966",
+      "why": "MET video: modeling predicts high-stakes but not problem-solving value-added"
+    },
+    {
+      "openalex": "https://openalex.org/W2768444262",
+      "why": "Unclear explanations, misconceptions and MKT in elementary mathematics"
+    },
+    {
+      "openalex": "https://openalex.org/W3176702282",
+      "why": "IVES rubric for mathematics PSTs' explanation videos"
+    },
+    {
+      "openalex": "https://openalex.org/W2088986134",
+      "why": "Prospective teachers learning to give instructional explanations (mathematics)"
+    },
+    {
+      "openalex": "https://openalex.org/W1979900255",
+      "why": "Co-constructed instructional explanations in mathematics dialogue"
+    },
+    {
+      "openalex": "https://openalex.org/W2729170457",
+      "why": "IES guide on worked examples and combining representations"
+    }
+  ],
+  "verify": [
+    "Tripod is not listed for g-explaining in domains.json; it was added because its Clarify scale is the catalog's only student-survey measure of clarity. Remove it if the mapping should be strictly followed.",
+    "The description of FFT 'communicating about purpose and content' and of CLASS concept development is from general knowledge; the harvested abstracts do not name these components.",
+    "The UTOP indicators described are inferred from its section names in the catalog; check specific items.",
+    "W2088986134, W2075057699 and W2217717575 have no abstracts and are cited only for their titles.",
+    "The domain harvest was noisy (many off-topic computer-science and literacy hits), so content-general PST studies of explaining may be missing."
+  ]
+}

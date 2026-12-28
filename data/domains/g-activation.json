@@ -1,0 +1,172 @@
+{
+  "id": "g-activation",
+  "overview": [
+    "Cognitive activation is the content-general name for teaching that asks students to do the thinking: analysing, reasoning, connecting ideas and working on problems that are not routine. It is one of the three basic dimensions of teaching quality and appears in CLASS's Instructional Support domain and in TEAM's Thinking and Problem-Solving indicators. The strongest evidence comes from mathematics. In the German COACTIV study of Grade 10 mathematics, teachers' pedagogical content knowledge raised students' learning gains, and the effect ran through the cognitive activation and individual learning support they provided (W2141462352). A biology study found the same pattern, with cognitively activating instruction mediating the effect of teachers' PCK on learning (W2557451040). In lower-secondary mathematics, teachers' general pedagogical knowledge and classroom-management expertise also predicted observed cognitive activation (W3123109807).",
+    "Cognitive activation is hard both to do and to measure. A systematic review of mathematics studies found broad agreement on the construct but inconsistent operationalization, and many measures did not separate the opportunities a teacher offers from students' uptake of them (W4307374503). Student ratings of cognitive activation are the least comparable across grades and subjects of the three dimensions (W4377861844), and in Icelandic mathematics classrooms students' and observers' ratings of it agreed only weakly (W4311650399). Teachers sometimes believe higher-order thinking suits only high achievers, yet low-achieving students in four science programs also gained from instruction designed to foster it (W2068368418, W2147235279). For mathematics pre-service teachers, the mathematics counterpart is Selecting and implementing cognitively demanding tasks (m-tasks), which supplies the subject-specific tools, such as task-demand frameworks, that generic activation ratings lack."
+  ],
+  "measured": [
+    {
+      "tool": "basicdims",
+      "how": "Cognitive activation is one of the three dimensions, measured with high-inference video ratings, student surveys or teacher reports, with item sets that differ from study to study (W4307374503). Student teachers' lesson plans have also been coded for it (W7125821364).",
+      "cites": [
+        "W4307374503",
+        "W7125821364",
+        "W4377861844"
+      ]
+    },
+    {
+      "tool": "class",
+      "how": "The Instructional Support domain, which includes a focus on analysis and problem solving in the secondary version, is rated by certified observers in timed cycles (W2161513722). PSTs' Instructional Support scores tend to be low and did not rise over a long internship (W3010984600).",
+      "cites": [
+        "W2161513722",
+        "W3010984600",
+        "W3201741225"
+      ]
+    },
+    {
+      "tool": "rtop",
+      "how": "The 25 items rate inquiry-oriented, student-centered lessons on a 0–4 scale, including lesson design and procedural and propositional content. It has been adapted and validated with 114 preservice science and mathematics teachers (W2188925702) and used with 108 preservice elementary mathematics teachers (W3152523678).",
+      "cites": [
+        "W2188925702",
+        "W3152523678",
+        "W3010113884",
+        "W1990731512"
+      ]
+    },
+    {
+      "tool": "stemop",
+      "how": "Items such as cognitive engagement in STEM, developing multiple solutions and evidence-based reasoning are rated 0–3 from live or video observation. It is STEM-specific, and no harvested study used it with PSTs (W3190000074, W4391562350).",
+      "cites": [
+        "W3190000074",
+        "W4391562350",
+        "W4318687074"
+      ]
+    },
+    {
+      "tool": "utop",
+      "how": "Indicators in the Implementation and Mathematics/Science Content sections are rated 1–5 for a lesson. In MET lessons, UTOP scores and value-added each gave separate information about mathematics teaching (W2179350419).",
+      "cites": [
+        "W2179350419",
+        "W2567017912"
+      ]
+    },
+    {
+      "tool": "tripod",
+      "how": "Students rate the Challenge scale. In MET data, Control, Challenge and Captivate carry nearly all of Tripod's information about student learning (W2214686562), but student and observer ratings of cognitive activation agree weakly (W4311650399).",
+      "cites": [
+        "W2214686562",
+        "W4311650399"
+      ]
+    },
+    {
+      "tool": "team",
+      "how": "The Thinking and Problem-Solving indicators list types of thinking and problem-solving that students should engage in, and Activities and Materials and Student Work address the demand of tasks; all are rated 1–5 by administrators.",
+      "cites": []
+    },
+    {
+      "tool": "fft",
+      "how": "Intellectual engagement is rated in the instruction domain (Learning Experiences in the 2022 edition). In kindergarten lessons, FFT Instruction scores were much less dependable than Classroom Environment scores, especially in mathematics (W3010977500).",
+      "cites": [
+        "W3010977500",
+        "W2143685597"
+      ]
+    },
+    {
+      "tool": null,
+      "name": "Cognitive-activation rating manuals for video (e.g., COACTIV and biology video studies)",
+      "how": "Trained raters code videotaped lessons for cognitively activating features with study-specific manuals; the authors suggest the manual items can serve as exemplars in preservice seminars (W2557451040, W2141462352).",
+      "cites": [
+        "W2557451040",
+        "W2141462352"
+      ]
+    },
+    {
+      "tool": null,
+      "name": "ICAP-based coding of lesson plans and student behaviour",
+      "how": "Teachers' lesson plans and students' enacted behaviors are coded as Passive, Active, Constructive or Interactive (W2810423422).",
+      "cites": [
+        "W2810423422"
+      ]
+    },
+    {
+      "tool": null,
+      "name": "Electronic Quality of Inquiry Protocol (science; not the EQUIP participation tool in the catalog)",
+      "how": "Observers rate questioning level and complexity alongside student cognitive engagement in science lessons; the two were positively correlated (W1965639766).",
+      "cites": [
+        "W1965639766"
+      ]
+    }
+  ],
+  "pst_research": [
+    {
+      "heading": "PSTs rarely reach high levels of cognitive activation",
+      "paragraphs": [
+        "Where PSTs' teaching has been rated, intellectual challenge is usually the weakest area. Licensed CLASS observers rated pre-service PE teachers' lessons before and after a five-month internship and found no significant gains, with Instructional Support remaining low (W3010984600). Their written reflections paid little attention to Instructional Support, and their mentors also gave it little attention (W3201741225). Prospective PE teachers planning lessons together tended to disregard cognitive activation in favor of transmissive teaching, drawing on their own experiences as students (W4392719401). In 130 student teachers' lesson plans, higher-level technology integration went with student support more than with cognitive activation (W7125821364). These studies are mostly outside mathematics, so how often mathematics PSTs reach high activation on generic protocols is not well documented in this harvest."
+      ]
+    },
+    {
+      "heading": "Learning to design and enact higher-order tasks",
+      "paragraphs": [
+        "Some interventions target PSTs' ability to design cognitively demanding work. Preservice secondary science teachers given metacognitive scaffolding (IMPROVE self-questioning) improved more than a control group in comprehending and designing higher-order thinking tasks (W4390638058). With in-service teachers, a five-year ICAP project found teachers had little success designing Constructive and Interactive activities, yet students learned more in Constructive than Active activities (W2810423422). Beginning grade 5–12 teachers who had taken more reformed, inquiry-based college mathematics and science courses taught in a more reformed way on the RTOP, and the gap grew over their first years (W3010113884). Among 108 preservice elementary mathematics teachers, those with higher van Hiele geometry levels showed more constructivist teaching on the RTOP (W3152523678), which points back to content knowledge as a resource for activation."
+      ]
+    },
+    {
+      "heading": "Knowledge as a precursor",
+      "paragraphs": [
+        "Several large studies place teacher knowledge upstream of cognitive activation. In COACTIV, PCK affected student gains through cognitive activation (W2141462352). Teachers' general pedagogical knowledge and classroom-management expertise predicted observed instructional quality, including cognitive activation, in German mathematics classrooms (W3123109807). A teacher-education implication is that generic activation ratings of a mathematics PST may be capturing their mathematical knowledge as much as a generic skill; see the m-mkt and m-tasks pages."
+      ]
+    }
+  ],
+  "outcomes": [
+    "Observed cognitive activation predicts learning in several mathematics and science studies (W2141462352, W2557451040), and CLASS-S ratings that included a focus on analysis and problem solving predicted secondary achievement (W2161513722). The MET project adds an important qualification. In MET data, a language-arts protocol's Cognitive and Disciplinary Demand factor was more strongly related to gains on a more ambitious open-ended test than to gains on state tests (W2133352432). In mathematics lessons, the practices that 'look effective' depended on the test: modeling and procedural strategy instruction predicted value-added on a high-stakes test but not on a low-stakes problem-solving test (W3107283966). Teachers' effects on complex open-ended tasks were only weakly related to the measures used in evaluation systems (W2752698760).",
+    "For teacher educators, this means activation is a domain where the choice of outcome matters a great deal, and where state-test-based evidence may understate its value. Student surveys capture Challenge in ways that relate to value-added (W2214686562), but students and observers disagree about cognitive activation (W4311650399). The harvest does not contain studies that follow PSTs' activation scores during preparation into their later students' learning."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W2141462352",
+      "why": "COACTIV: PCK affects mathematics learning through cognitive activation"
+    },
+    {
+      "openalex": "https://openalex.org/W4307374503",
+      "why": "Systematic review of how instructional quality, including cognitive activation, is measured in mathematics"
+    },
+    {
+      "openalex": "https://openalex.org/W4311650399",
+      "why": "Weak agreement between student surveys and observers on cognitive activation"
+    },
+    {
+      "openalex": "https://openalex.org/W3107283966",
+      "why": "MET video: which practices predict value-added depends on the test"
+    },
+    {
+      "openalex": "https://openalex.org/W2133352432",
+      "why": "MET: cognitive demand ratings are more sensitive to ambitious tests"
+    },
+    {
+      "openalex": "https://openalex.org/W3010984600",
+      "why": "PSTs' CLASS Instructional Support stays low through an internship"
+    },
+    {
+      "openalex": "https://openalex.org/W4390638058",
+      "why": "Scaffolding PSTs' design of higher-order thinking tasks"
+    },
+    {
+      "openalex": "https://openalex.org/W3010113884",
+      "why": "Reformed preservice courses and beginning teachers' RTOP scores"
+    },
+    {
+      "openalex": "https://openalex.org/W2810423422",
+      "why": "ICAP: teachers' difficulty designing constructive and interactive activities"
+    },
+    {
+      "openalex": "https://openalex.org/W3123109807",
+      "why": "Pedagogical knowledge predicts cognitive activation in mathematics classrooms"
+    }
+  ],
+  "verify": [
+    "TEAM Thinking and Problem-Solving descriptors are summarized from the rubric's structure; check the wording against the official rubric. No harvested paper studies these indicators specifically.",
+    "CLASS-S Instructional Support dimension name 'analysis and problem solving' is taken from W2161513722's abstract wording; confirm the exact dimension label.",
+    "FFT 2022 component names in Learning Experiences are not in the harvested abstracts.",
+    "W4324032741 (a higher-order-thinking scale for PSTs) and W2093040787 have no abstracts and are not cited for findings."
+  ]
+}

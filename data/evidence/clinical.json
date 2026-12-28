@@ -1,0 +1,73 @@
+{
+  "id": "clinical",
+  "title": "Clinical preparation: what Ronfeldt and colleagues found about student teaching and programs",
+  "lede": "Matthew Ronfeldt and his collaborators have linked the details of student teaching (where it happens, with whom, and for how long) to graduates' later observation ratings, value-added and retention, mostly using state and district administrative data from New York City, Chicago and Tennessee. Two randomized experiments with Dan Goldhaber's group show that some of these relationships are causal. Most of the research is content-general. It tells mathematics programs a lot about placements and mentors, but very little about what mathematics candidates should do while they are there.",
+  "sections": [
+    {
+      "heading": "Where candidates student teach",
+      "paragraphs": [
+        "Using data on almost 3,000 New York City teachers, Ronfeldt found that candidates who learned to teach in easier-to-staff placement schools had better retention and larger student achievement gains later, even when they went on to work in the hardest-to-staff schools. The share of poor, minority and low-achieving students in the placement school was unrelated to later effectiveness and retention (W2053081391). In a second large urban district, teachers whose placement schools had stronger teacher collaboration, higher achievement gains and, to a lesser degree, better teacher retention were later more effective at raising achievement. Yet these schools were less likely to be used as placements (W1904152819). Collaboration in instructional teams is itself associated with student achievement (W2168273971), and teacher turnover harms it (W2135469880).",
+        "Goldhaber, Krieg and Theobald, using six Washington programs, found that teachers were more effective when the student demographics of their current school matched those of their student-teaching school. They describe this result as descriptive (W2754102732). The causal test came from an experiment in two states. Candidates randomly assigned to higher-quality placement sites improved more during student teaching, as rated by their university field instructors (W4211086028, W3168722246). The same experiments had unexpected labor-market effects. Candidates placed with more effective mentors in more effective schools were later hired into higher-income, less diverse schools. Candidates whose clinical evaluation results were reported to them, their supervisors and their mentors were more likely to be hired by their placement school (W7125713151). A simulation of scaling up placement algorithms statewide showed how such a policy could produce racial inequities, and how adjustments could prevent them (W4416928658)."
+      ]
+    },
+    {
+      "heading": "Cooperating teachers",
+      "paragraphs": [
+        "In statewide Tennessee data on nearly 2,900 candidates and over 3,200 cooperating teachers (CTs), candidates whose CTs had higher observation ratings and value-added themselves had higher observation ratings and value-added in their first years of teaching. CTs' years of experience were mostly unrelated to these outcomes (W2757040270). In Chicago, candidates felt better prepared when their CTs both modeled effective instruction and coached, providing instructional support, frequent and adequate feedback, collaboration, job-search help and a balance of autonomy and encouragement (W2885341248). Goldhaber, Krieg and Theobald also asked whether more productive mentors produce more productive mentees (W2994879722); its abstract is not available. In an early study of five secondary mathematics candidates, suggestions from cooperating teachers were cited as sources of teaching decisions more often than those from the university supervisor (W1978055549).",
+        "Two experiments tested ways to strengthen the mentor pool. In Mentors Matter Recruitment, districts randomly assigned to receive lists of promising CTs, generated from administrative data, recruited more effective and experienced CTs, and their candidates felt better prepared (W2982167029). A replication with a second cohort found again that the lists recruited stronger mentors. Candidates with list-recruited mentors were rated as more instructionally effective during student teaching. A third trial under more typical conditions produced smaller effects (W4390822524). A randomized offer of mentor professional development on coaching increased how often mentors coached and their own instructional effectiveness, but did not change candidates' satisfaction or feelings of preparedness (W4384522270). Teachers worried about hosting a candidate need not: in years they served as CTs, teachers received significantly better observation ratings and somewhat better achievement gains (W2953691799)."
+      ]
+    },
+    {
+      "heading": "Amount and quality of student teaching",
+      "paragraphs": [
+        "Ronfeldt and Reininger asked whether \"more or better\" student teaching matters (W1994301784); only the title is in the harvest. In a related study of more than 1,000 candidates in a large urban district, surveyed before and after student teaching, career plans were more often tied to candidates' own characteristics, while self-perceived instructional quality was more often tied to features of clinical preparation (W2079349184). Using the nationally representative Schools and Staffing Survey, Ronfeldt, Schwartz and Jacob found that teachers who completed more practice teaching and methods coursework felt better prepared and were more likely to stay. The relationships were stronger for mathematics and science teachers, among others (W2280497078).",
+        "Length alone is not the whole story. Among Chinese elementary candidates, having full instructional responsibility during student teaching predicted higher MKT, but the overall length of student teaching did not (W2042325631). A federal random-assignment study of alternatively and traditionally certified teachers found no difference in student achievement and no evidence that more coursework, or its content, predicted effectiveness (W2724402806). Residencies, which promise longer and more intensive clinical work, do offer longer placements and more mentor training in Tennessee. But most do not differ in recruitment, partnership, mentor selection or curriculum, and their distinctiveness is fading (W4396695765). Chicago pathways differed in student-teaching duration, methods coursework, mentor characteristics and types of mentoring (W3166878523). A Tennessee analysis found little evidence that converting to a residency improved diversity, employment or retention, with suggestive evidence of higher effectiveness (W7166542713). Earlier work in New York City examined how coherent candidates found the link between coursework and fieldwork (W1977861235)."
+      ]
+    },
+    {
+      "heading": "Evaluating programs with completers' observation ratings and value-added",
+      "paragraphs": [
+        "Ronfeldt and Campbell used statewide Tennessee data on almost 9,500 completers from 44 providers (183 programs) over three years. The ratings came from the state's observation-based teacher evaluation system. They detected meaningful differences between programs that held up across models, and program rankings based on observation ratings were positively related to rankings based on achievement gains (W2430101341). Bardelli, Ronfeldt and Papay followed all Tennessee completers from 2010 to 2018. Programs differed in graduates' initial effectiveness and in their early-career growth, and the program features that predicted initial levels were not the ones that predicted growth (W3193442609, W4296862105). Mathematics, science and special education completers had first-year observation ratings and achievement gains similar to other teachers, but STEM and special education teachers improved more slowly afterwards (W3202041363).",
+        "In Chicago, 305 candidates had stronger first-year observation ratings when their CTs had stronger ratings, when their CTs reported stronger coaching in specific areas, when they were hired into their placement school and when they student taught in self-contained elementary classrooms (W4252017123, W3094442044). CTs' judgments of candidates' preparedness predicted first-year ratings; candidates' own sense of preparedness did not, and the preparation features that predicted ratings were mostly unrelated to either survey measure (W3094442044). Tennessee administrators' \"area of refinement\" choices show that novices most often struggle with classroom management and presenting content, and that management struggles are linked to leaving the profession (W4406244212).",
+        "The ratings used to judge programs carry known biases. Observation ratings are lower for men and for teachers whose classes have more Black, Hispanic, male or low-performing students (W2556979109). Teachers of different identities with comparable expertise receive systematically different ratings on specific items (W4296871461). Tennessee shows race and gender gaps in ratings that persist after controlling for other measures (W4200031854). Rater error is difficult to measure with typical monitoring (W4398225034)."
+      ]
+    },
+    {
+      "heading": "What is missing",
+      "paragraphs": [
+        "Almost all of this work measures student teaching by its structure (school, mentor, length, setting) rather than by what candidates do or learn there. Outcomes are general observation ratings, value-added and survey reports of preparedness. None of the harvested clinical studies uses a mathematics-specific observation tool or examines mathematics teaching practices during placements. Mathematics appears as a subgroup in some analyses (W2280497078, W3202041363) and in studies of mathematics recruitment pathways (W2070277907), but not as a focus of clinical design. Ronfeldt and Goldhaber have called for more causal evidence on effective preparation (W4417038882), and most of the causal evidence so far comes from the placement and mentor-recruitment experiments (W4211086028, W2982167029, W4390822524)."
+      ]
+    }
+  ],
+  "implications": [
+    "Choose placement schools for how well they function as workplaces (teacher collaboration, achievement growth, retention), not only for their demographics. Experimental evidence shows that better placement sites improve candidates' growth during student teaching (W1904152819, W2053081391, W4211086028).",
+    "Recruit mathematics cooperating teachers on evidence of instructional effectiveness rather than years of experience. Administrative-data recommendation lists are a tested, low-cost way to do this (W2757040270, W2982167029, W4390822524).",
+    "Ask mentors to coach, not only to model, and give them specific mathematics coaching foci. Coaching predicted candidates' preparedness and first-year ratings, but generic mentor PD did not change candidates' outcomes, so program-specific content may be needed (W2885341248, W4252017123, W4384522270).",
+    "Give candidates real instructional responsibility during student teaching and pair it with methods coursework. Responsibility and methods work, not just weeks in the field, were related to knowledge, preparedness and retention (W2042325631, W2280497078).",
+    "Use completers' TEAM observation ratings and growth as one program-improvement signal, alongside mathematics-specific evidence. Programs can be distinguished this way, but ratings carry bias and say little about mathematics teaching (W2430101341, W3193442609, W2556979109, W4200031854).",
+    "Watch STEM completers' early-career growth and classroom management specifically. Tennessee STEM teachers improved more slowly, and management struggles predicted attrition (W3202041363, W4406244212)."
+  ],
+  "key_papers": [
+    {"openalex": "https://openalex.org/W2053081391", "why": "Placement-school characteristics predict retention and effectiveness (NYC)"},
+    {"openalex": "https://openalex.org/W1904152819", "why": "Placement schools with strong collaboration produce more effective teachers"},
+    {"openalex": "https://openalex.org/W2757040270", "why": "More effective cooperating teachers produce more effective graduates (Tennessee)"},
+    {"openalex": "https://openalex.org/W2982167029", "why": "Randomized test of recruiting effective mentors (Mentors Matter)"},
+    {"openalex": "https://openalex.org/W4390822524", "why": "Mentors Matter replication with student-teaching ratings as outcomes"},
+    {"openalex": "https://openalex.org/W4211086028", "why": "Experimental assignment to stronger placements improves candidate growth (with Goldhaber)"},
+    {"openalex": "https://openalex.org/W2754102732", "why": "Goldhaber, Krieg and Theobald: match between placement and first-job demographics"},
+    {"openalex": "https://openalex.org/W2885341248", "why": "Cooperating teachers as models and coaches"},
+    {"openalex": "https://openalex.org/W2280497078", "why": "More practice teaching and methods coursework predict preparedness and retention"},
+    {"openalex": "https://openalex.org/W2430101341", "why": "Evaluating Tennessee programs with completers' observation ratings"},
+    {"openalex": "https://openalex.org/W3193442609", "why": "Programs differ in graduates' early-career growth"},
+    {"openalex": "https://openalex.org/W4252017123", "why": "Preparation features predicting first-year observation ratings (Chicago)"}
+  ],
+  "verify": [
+    "Ronfeldt and Reininger, 'More or better student teaching?' (W1994301784): no abstract. It is commonly summarized as finding that the quality of student teaching mattered more than its length, which should be checked before stating it.",
+    "Goldhaber, Krieg and Theobald, 'Effective like me?' (W2994879722): no abstract; it is cited only by title.",
+    "W1904152819: the abstract says 'a large, urban district'; confirm which one before naming it.",
+    "Ronfeldt and Campbell (W2430101341): the abstract does not name the TEAM rubric; confirm that the observation ratings were TEAM scores (or a TEAM-approved alternative model).",
+    "Ronfeldt and Goldhaber's 'Toward Causal Evidence on Effective Teacher Preparation' (W4417038882) and Ronfeldt's 'Links Among Teacher Preparation, Retention, and Teaching Effectiveness' (W3200548739) have no abstracts.",
+    "Boyd et al. on NYC Math Immersion teachers (W2070277907): the abstract describes the comparison but not the results; it is cited only as an example of mathematics-pathway research.",
+    "Two-state experiment (W4211086028): confirm which states (likely Washington and Tennessee) before naming them."
+  ]
+}

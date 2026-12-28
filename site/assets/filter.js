@@ -9,7 +9,7 @@
     const groups = {};
     form.querySelectorAll("fieldset[data-group]").forEach(fs => {
       const on = [...fs.querySelectorAll("input:checked")].map(i => i.value);
-      if (on.length) groups[fs.dataset.group] = on;
+      if (on.length) groups[fs.dataset.group] = (groups[fs.dataset.group] || []).concat(on);
     });
     const text = (q.value || "").trim().toLowerCase();
     let n = 0;

@@ -1,0 +1,2342 @@
+{
+ "id": "m-mkt",
+ "query": "((\"mathematical knowledge for teaching\" OR \"content knowledge for teaching\" OR \"specialized content knowledge\" OR \"pedagogical content knowledge\")) AND (mathematics OR math OR mathematical)",
+ "harvested": "2026-12-28",
+ "counts": {
+  "pst": 1977,
+  "pst_measure": 752,
+  "outcomes": 564,
+  "recent": 965
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W2141462352",
+   "doi": "https://doi.org/10.3102/0002831209345157",
+   "title": "Teachers’ Mathematical Knowledge, Cognitive Activation in the Classroom, and Student Progress",
+   "year": 2010,
+   "cited_by": 3028,
+   "authors": [
+    "Jürgen Baumert",
+    "Mareike Kunter",
+    "Werner Friedrich Blum",
+    "Martin Brunner",
+    "Thamar Voss",
+    "Alexander Jordan",
+    "Uta Klusmann",
+    "Stefan Krauß",
+    "Michael Neubrand",
+    "Yi‐Miau Tsai"
+   ],
+   "venue": "American Educational Research Journal",
+   "type": "article",
+   "abstract": "In both the United States and Europe, concerns have been raised about whether preservice and in-service training succeeds in equipping teachers with the professional knowledge they need to deliver consistently high-quality instruction. This article investigates the significance of teachers’ content knowledge and pedagogical content knowledge for high-quality instruction and student progress in secondary-level mathematics. It reports findings from a 1-year study conducted in Germany with a representative sample of Grade 10 classes and their mathematics teachers. Teachers’ pedagogical content knowledge was theoretically and empirically distinguishable from their content knowledge. Multilevel structural equation models revealed a substantial positive effect of pedagogical content knowledge on students’ learning gains that was mediated by the provision of cognitive activation and individual learning support.",
+   "groups": [
+    "pst",
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a883770cee44bcd415bc32e4271b526f5017f0b9",
+   "tldr": null,
+   "influential": 224,
+   "oa_pdf": "http://hdl.handle.net/11858/00-001M-0000-0024-F3F0-B"
+  },
+  {
+   "openalex": "https://openalex.org/W2168559056",
+   "doi": "https://doi.org/10.1016/j.tate.2005.03.006",
+   "title": "Preparing teachers to teach science and mathematics with technology: Developing a technology pedagogical content knowledge",
+   "year": 2005,
+   "cited_by": 2207,
+   "authors": [
+    "Margaret L. Niess"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3b8404f22d97947200deba9745cf44b261df2db0",
+   "tldr": "The study examined the TPCK of student teachers in a multi-dimensional science and mathematics teacher preparation program that integrated teaching and learning with technology throughout the program.",
+   "influential": 122,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1975309959",
+   "doi": "https://doi.org/10.1016/j.tate.2013.03.001",
+   "title": "Pedagogical content knowledge: A systematic review of the way in which the concept has pervaded mathematics educational research",
+   "year": 2013,
+   "cited_by": 974,
+   "authors": [
+    "Fien Depaepe",
+    "Lieven Verschaffel",
+    "Geert Kelchtermans"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "review",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5d33d8ec36019c9683e5a882665101d1a2bdd55d",
+   "tldr": null,
+   "influential": 39,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1994942604",
+   "doi": "https://doi.org/10.1177/0022487112460398",
+   "title": "Teachers’ Content Knowledge and Pedagogical Content Knowledge: The Role of Structural Differences in Teacher Education",
+   "year": 2012,
+   "cited_by": 949,
+   "authors": [
+    "Thilo Kleickmann",
+    "Dirk Richter",
+    "Mareike Kunter",
+    "Jürgen Elsner",
+    "Michael Besser",
+    "Stefan Krauß",
+    "Jürgen Baumert"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "Pedagogical content knowledge (PCK) and content knowledge (CK) are key components of teacher competence that affect student progress. However, little is known about how teacher education affects the development of CK and PCK. To address this question, our research group constructed tests to directly assess mathematics teachers’ CK and PCK. Based on these tests, we compared the PCK and CK of four groups of mathematics teachers at different points in their teaching careers in Germany. Confirmatory factor analyses showed that PCK and CK measurement was satisfactorily invariant across the teacher populations considered. As expected, the largest differences in CK and PCK were found between the beginning and the end of initial teacher education. Differences in the structures of teacher education were reasonably well reflected in participants’ CK and PCK.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/920e47ccfdb5d1a689cef021652b981f2839d884",
+   "tldr": null,
+   "influential": 33,
+   "oa_pdf": "https://doi.org/10.5283/epub.34499"
+  },
+  {
+   "openalex": "https://openalex.org/W2004747846",
+   "doi": "https://doi.org/10.1177/002248719004100302",
+   "title": "Pedagogical Content Knowledge: From a Mathematical Case to a Modified Conception",
+   "year": 1990,
+   "cited_by": 912,
+   "authors": [
+    "Rick Marks"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "Eight fifth-grade teachers were interviewed about their teaching of equivalence of fractions. Analysis of the interviews resulted in a conception of pedagogical content knowledge consisting of four components: subject matter for instructional purposes, students' understanding of the subject matter, media for instruction in the subject matter, and instructional processes for the subject matter. Ambiguities and complexities inherent in the notion of pedagogical content knowledge are discussed, and revisions in teacher education practices designed to integrate con tent and pedagogy are suggested.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/38b81594832be472c0e1c1f97f436978e76a473b",
+   "tldr": null,
+   "influential": 52,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1706869822",
+   "doi": null,
+   "title": "Mathematics Teacher TPACK Standards and Development Model",
+   "year": 2009,
+   "cited_by": 655,
+   "authors": [
+    "Margaret L. Niess",
+    "Robert N. Ronau",
+    "Kathryn G. Shafer",
+    "Shannon O. S. Driskell",
+    "Suzanne R. Harper",
+    "Chris Johnston",
+    "Christine A. Browning",
+    "S. Aslı Özgün‐Koca",
+    "Gladis Kersaint"
+   ],
+   "venue": "Contemporary issues in technology and teacher education",
+   "type": "article",
+   "abstract": "What knowledge is needed to teach mathematics with digital technologies? The overarching construct, called technology, pedagogy, and content knowledge (TPACK), has been proposed as the interconnection and intersection of technology, pedagogy, and content knowledge. Mathematics Teacher TPACK Standards offer guidelines for thinking about this construct. A Mathematics Teacher Development Model describes the development of TPACK toward meeting these standards. The standards and model provide structured detail to further the work of various groups. The proposals may guide teachers, researchers, teacher educators, professional development consultants, and school administrators in the development and evaluation of professional development activities, mathematics education programs, and school mathematics programs. 4 Contemporary Issues in Technology and Teacher Education, 9(1) In 1986 Lee Shulman launched a new way of thinking about the knowledge teachers need for teaching with a construct that he called pedagogical content knowledge (PCK). This new way of thinking about the knowledge teachers need for teaching called for the integration of content knowledge (the knowledge previously considered the primary knowledge for teachers) and pedagogical knowledge (the knowledge about teaching and learning). The intersection of these two knowledge bases, PCK, was described as the way of representing and formulating subject matter knowledge, the knowledge that makes the",
+   "groups": [
+    "pst"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W1985438082",
+   "doi": "https://doi.org/10.1080/09500690802186993",
+   "title": "Teaching for Understanding: The complex nature of pedagogical content knowledge in pre‐service education",
+   "year": 2008,
+   "cited_by": 513,
+   "authors": [
+    "Pernilla Nilsson"
+   ],
+   "venue": "International Journal of Science Education",
+   "type": "article",
+   "abstract": "This paper explores the development of student‐teachers’ pedagogical content knowledge (PCK) during pre‐service education. Four student‐teachers in mathematics and science participated in a project teaching physics to students aged 9–11 years once a week over a 12‐month period. One‐third of the lessons were videotaped and the student‐teachers were later interviewed using the videotape for stimulated recall. Participants reflected on their classroom practice based on their conceptual understanding of physics. This empirical study emphasises the role of teaching experience and reflection in science teacher education as a way of better understanding the complex entities that constitute a knowledge base for teaching. The paper draws attention to the value of student‐teachers participating in experiences that might contribute to the development of their PCK and supports a view of PCK development as a process of transformation.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/71c9420155ab889422e5044abd63a2aa1b1cd467",
+   "tldr": null,
+   "influential": 29,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2128231646",
+   "doi": "https://doi.org/10.1007/s10857-008-9089-5",
+   "title": "Toward a framework for the development of mathematical knowledge for teaching",
+   "year": 2008,
+   "cited_by": 404,
+   "authors": [
+    "Jason H. Silverman",
+    "Patrick W Thompson"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/76ac47e5fb14dfd3d4def20d4dccb9e76f783f53",
+   "tldr": null,
+   "influential": 24,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2039925475",
+   "doi": "https://doi.org/10.1007/s10763-015-9616-7",
+   "title": "About the Complexities of Video-Based Assessments: Theoretical and Methodological Approaches to Overcoming Shortcomings of Research on Teachers’ Competence",
+   "year": 2015,
+   "cited_by": 386,
+   "authors": [
+    "Gabriele Kaiser",
+    "Andreas Busse",
+    "Jessica Hoth",
+    "Johannes König",
+    "Sigrid Blömeke"
+   ],
+   "venue": "International Journal of Science and Mathematics Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9783d82d35b588519994cfafff906cbc24f252ba",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2140270506",
+   "doi": "https://doi.org/10.1123/jtpe.21.4.368",
+   "title": "Content Knowledge for Physical Education",
+   "year": 2002,
+   "cited_by": 366,
+   "authors": [
+    "Daryl Siedentop"
+   ],
+   "venue": "Journal of Teaching in Physical Education",
+   "type": "article",
+   "abstract": "The first source of the knowledge base is content knowledge-the knowledge, understanding, skill, and disposition that are to be learned by school children. This knowledge rests on two foundations: the accumulated literature and studies in the content areas, and the historical and philosophical scholarship on the nature of knowledge in those fields of study. Lee Shulman (1987, pp.8-9) My task is to discuss issues related to the definition of content knowledge for physical education. While it is clear that current thinking in teacher education favors the view that content knowledge and pedagogy need to be studied together-the domain of the knowledge base that Shulman calls pedagogical content knowledge-it is equally clear that to do so requires that the parameters of the content knowledge domain be identified. In math or English or music or art, the task of defining the content knowledge base would be straightforward. That is because the math, English, music, and art that children learn in school is clearly related to the math, English, music, and art that prospective teachers learn in the university as content knowledge in their teacher preparation programs. To be sure, the university versions of these content fields are more sophisticated, complex, and intellectually rigorous than what is taught in schools, but school curricula in these fields are obviously a developmental version of the mature subject fields of study in the university. The content knowledge domain for physical education is not so easily identified. In fact, it continues to be a source of serious controversy in our field. What I will argue this morning is that we, and by \"we\" I mean particularly the teacher educators in physical education, have largely given up the historic content knowledge of our field, and, in so doing, have virtually eliminated the possibility of developing a serious body of pedagogical content knowledge for teaching physical education. Pedagogical content knowledge is the \"main stuff\" from which effectiveness and expertise in teaching and coaching derives. But, this much is clear: You can't have pedagogical content knowledge without content knowledge, and all of our advances in pedagogy in physical education can't change that simple truth. Several of our colleagues have for some time pointed out the degree to which we are emphasizing pedagogy without a corresponding emphasis on content knowledge.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1c2811216c3049951a4fa713f63c1b84d8841ad5",
+   "tldr": null,
+   "influential": 29,
+   "oa_pdf": "https://journals.humankinetics.com/downloadpdf/journals/jtpe/21/4/article-p368.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2040893130",
+   "doi": "https://doi.org/10.1007/s11858-008-0141-9",
+   "title": "Secondary mathematics teachers’ pedagogical content knowledge and content knowledge: validation of the COACTIV constructs",
+   "year": 2008,
+   "cited_by": 363,
+   "authors": [
+    "Stefan Krauß",
+    "Jürgen Baumert",
+    "Werner Friedrich Blum"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "Research interest in the professional knowledge of mathematics teachers has grown considerably in recent years. In the COACTIV project, tests of secondary mathematics teachers’ pedagogical content knowledge (PCK) and content knowledge (CK) were developed and implemented in a sample of teachers whose classes participated in the PISA 2003/04 longitudinal assessment in Germany. The present article investigates the validity of the COACTIV constructs of PCK and CK. To this end, the COACTIV tests of PCK and CK were administered to various “contrast populations,” namely, candidate mathematics teachers, mathematics students, teachers of biology and chemistry, and advanced school students. The hypotheses for each population’s performance in the PCK and CK tests were formulated and empirically tested. In addition, the article compares the COACTIV approach with related conceptualizations and findings of two other research groups.",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3a40ec16ab4d0276858da21557062e273015cd26",
+   "tldr": null,
+   "influential": 23,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s11858-008-0141-9.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W1988531176",
+   "doi": "https://doi.org/10.1177/0022487110388664",
+   "title": "General Pedagogical Knowledge of Future Middle School Teachers: On the Complex Ecology of Teacher Education in the United States, Germany, and Taiwan",
+   "year": 2011,
+   "cited_by": 338,
+   "authors": [
+    "Johannes König",
+    "Sigrid Blömeke",
+    "Lynn Webster Paine",
+    "William H. Schmidt",
+    "Feng-Jui Hsieh"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "For more than two decades, three components of teacher knowledge have been discussed, namely, content knowledge (CK), pedagogical content knowledge (PCK), and general pedagogical knowledge (GPK). Although there is a growing body of analytic clarification and empirical testing with regard to CK and PCK, especially with a focus on mathematics teachers, hardly any attempt has been made to learn more about teachers’ GPK. In the context of the Teacher Education and Development Study in Mathematics (TEDS-M), Germany, Taiwan, and the United States worked on closing this research gap by conceptualizing a theoretical framework and developing a standardized test of GPK, which was taken by representative samples of future middle school teachers in these countries. Four task-based subdimensions of GPK and three cognitive subdimensions of GPK were distinguished in this test. TEDS-M data are used (a) to test the hypothesis that GPK is not homogenous but multidimensional and (b) to compare the achievement of U.S. future middle school teachers with future middle school teachers from Germany and Taiwan. The data revealed that U.S. future teachers were outperformed by both the other groups. They showed a relative strength in one of the cognitive subdimensions, generating strategies to perform in the classroom, indicating that in particular they had acquired procedural GPK during teacher education.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a8f9b53e3ec41a9f1737ba6de6cea1ebb7110635",
+   "tldr": null,
+   "influential": 12,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2998678747",
+   "doi": "https://doi.org/10.1016/j.learninstruc.2019.101300",
+   "title": "Professional knowledge or motivation? Investigating the role of teachers’ expertise on the quality of technology-enhanced lesson plans",
+   "year": 2019,
+   "cited_by": 331,
+   "authors": [
+    "Iris Backfisch",
+    "Andreas Lachner",
+    "Christoff Hische",
+    "Frank Loose",
+    "Katharina Scheiter"
+   ],
+   "venue": "Learning and Instruction",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ebadd586ac3a4408358821a3aefb18b91372081a",
+   "tldr": "It is suggested that teachers’ motivational beliefs play a crucial role for effectively applying technology in mathematics instruction.",
+   "influential": 13,
+   "oa_pdf": "https://psyarxiv.com/xa7tg/download"
+  },
+  {
+   "openalex": "https://openalex.org/W2167449351",
+   "doi": "https://doi.org/10.5951/jresematheduc.40.5.0491",
+   "title": "Mathematical Knowledge for Teaching in Planning and Evaluating Instruction: What Can Preservice Teachers Learn?",
+   "year": 2009,
+   "cited_by": 306,
+   "authors": [
+    "Anne Morris",
+    "James Hiebert",
+    "Sandy M. Spitzer"
+   ],
+   "venue": "Journal for Research in Mathematics Education",
+   "type": "article",
+   "abstract": "The goal of this study is to uncover the successes and challenges that preservice teachers are likely to experience as they unpack lesson-level mathematical learning goals (i.e., identify the subconcepts and subskills that feed into target learning goals). Unpacking learning goals is a form of specialized mathematical knowledge for teaching, an essential starting point for studying and improving one's teaching. Thirty K–8 preservice teachers completed 4 written tasks. Each task specified a learning goal and then asked the preservice teachers to complete a teaching activity with this goal in mind. For example, preservice teachers were asked to evaluate whether a student's responses to a series of mathematics problems showed understanding of decimal number addition. The results indicate that preservice teachers can identify mathematical subconcepts of learning goals in supportive contexts but do not spontaneously apply a strategy of unpacking learning goals to plan for, or evaluate, teaching and learning. Implications for preservice education are discussed.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/31aaa13d3617fc699e3e63723f7470bb7b7e5898",
+   "tldr": null,
+   "influential": 18,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2019720810",
+   "doi": "https://doi.org/10.1016/0742-051x(95)00049-p",
+   "title": "Preservice elementary teachers' views of pedagogical and mathematical content knowledge",
+   "year": 1996,
+   "cited_by": 273,
+   "authors": [
+    "Donna H. Foss",
+    "Robert C. Kleinsasser"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4730d129ac4e42f0fa28d941820f567aa5cf58ad",
+   "tldr": null,
+   "influential": 10,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2113751585",
+   "doi": "https://doi.org/10.14742/ajet.827",
+   "title": "Developing technological pedagogical content knowledge in pre-service mathematics teachers through collaborative design",
+   "year": 2012,
+   "cited_by": 269,
+   "authors": [
+    "Douglas Darko Agyei",
+    "Joke M. Voogt"
+   ],
+   "venue": "Australasian Journal of Educational Technology",
+   "type": "article",
+   "abstract": "Although many studies have shown the need to pay attention to teachers' preparation for the integration of technology in classroom practice, most teachers in Ghana have not had any preparation that develops their technological pedagogical content knowledge (TPCK). This paper presents a case study of four pre-service mathematics teachers from the University of Cape Coast, Ghana, who worked in two design teams to develop lessons, and subsequently taught in a technology-based environment for the first time. It was evident from the findings that more systematic efforts are needed to engage pre-service teachers in technology-rich design activities, to develop their TPCK adequately. The study also showed the potential of TPCK as a new frame for developing pre-service teachers' experiences in technology integration within initial teacher education, particularly in Sub-Saharan African countries.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5ad689c04f0c45c68a1fed6c772e2001d337a3b2",
+   "tldr": "It was evident from the findings that more systematic efforts are needed to engage pre-service teachers in technology-rich design activities, to develop their TPCK adequately.",
+   "influential": 15,
+   "oa_pdf": "https://ajet.org.au/index.php/AJET/article/download/827/124"
+  },
+  {
+   "openalex": "https://openalex.org/W1583272836",
+   "doi": null,
+   "title": "Development of the TTF TPACK Survey Instrument",
+   "year": 2013,
+   "cited_by": 243,
+   "authors": [
+    "Romina Jamieson-Proctor",
+    "Peter Albion",
+    "Glenn Finger",
+    "Rob Cavanagh",
+    "Robert N. Fitzgerald",
+    "Trevor G. Bond",
+    "Peter M. Grimbeek"
+   ],
+   "venue": "ResearchOnline - JCU (James Cook University)",
+   "type": "article",
+   "abstract": "One of the major outcomes from the national Teaching Teachers for the Future (TTF) Project in 2011 was the development and statistical validation of a survey instrument to measure the Technological Pedagogical Content Knowledge (TPACK) of pre-service teachers as a result of the TTF intervention implemented across all Australian Education Institutions (HEI) delivering pre-service teacher education programs. The TTF project was positioned within the context of the emerging implementation of National Professional Standards for Teachers (AITSL, 2011) and focused specifically on the national curriculum areas of Mathematics, Science, English and History. The TTF TPACK Survey instrument developed for the TTF Project was informed by earlier work on the measurement of TPACK and ICT integration in classrooms (Albion, Jamieson-Proctor & Finger, 2010; Jamieson-Proctor & Finger, 2009; Jamieson-Proctor, Watson, Finger, Grimbeek & Burnett, 2007). The development of the instrument was guided by the TTF Research and Evaluation Working Group and incorporated additional items to extend the earlier developed TPACK Confidence Survey (TCS), in order to meet the particular needs of the TTF project. The data collected were subject to a battery of complementary analysis procedures using both the pre (N=12881) and post (N=5809) data. Four scales were investigated and confirmed as reliable: (1) Confidence - teacher items; (2) Usefulness - teacher items; (3) Confidence - student items; and (4) Usefulness - student items. This paper describes the theoretical framework and psychometric properties of the TTF TPACK Survey developed and administered in 2011.",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2142874104",
+   "doi": "https://doi.org/10.1111/j.1949-8594.2007.tb17797.x",
+   "title": "A Longitudinal Study of Elementary Pre‐service Teachers' Mathematics Beliefs and Content Knowledge",
+   "year": 2007,
+   "cited_by": 237,
+   "authors": [
+    "Susan Swars Auslander",
+    "Lynn Cecilia Hart",
+    "Stephanie Z. Smith",
+    "Marvin E. Smith",
+    "Tammy D. Tolar"
+   ],
+   "venue": "School Science and Mathematics",
+   "type": "article",
+   "abstract": "This study investigated the mathematics beliefs and content knowledge of 103 elementary pre‐service teachers in a developmental teacher preparation program that included a two course mathematics methods sequence. Pre‐service teachers' pedagogical beliefs became more cognitively‐oriented during the teacher preparation program with these changes occurring during the two methods courses. Pedagogical beliefs remained stable during student teaching. The pre‐service teachers also significantly increased their personal efficacy for teaching mathematics throughout the program with these shifts occurring across both methods courses and into student teaching. Pedagogical beliefs and teaching efficacy beliefs were not related at the beginning of the program, but, in general, were positively related throughout the program. In addition, the pre‐service teachers' pedagogical beliefs were positively related to their specialized content knowledge for teaching mathematics at the end of the program.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c89de973c6e2129597892cfe1adfc2493f9e5e5c",
+   "tldr": null,
+   "influential": 15,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2808190467",
+   "doi": "https://doi.org/10.1016/j.compedu.2018.06.012",
+   "title": "Measuring technological pedagogical content knowledge (TPACK) through performance assessment",
+   "year": 2018,
+   "cited_by": 234,
+   "authors": [
+    "Didem Akyüz"
+   ],
+   "venue": "Computers & Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ffa1ef3f6f6ed4de6ed7eb277ef323769ac7ff19",
+   "tldr": "Analysis of lesson plans collected from 138 preservice mathematics teachers obtained from a technology-integration course over a period of five years found the performance- and self-assessment based measures were found to yield similar results except for pedagogy related knowledge domains.",
+   "influential": 15,
+   "oa_pdf": "https://hdl.handle.net/11511/42769"
+  },
+  {
+   "openalex": "https://openalex.org/W4252479066",
+   "doi": "https://doi.org/10.1177/0022487110386798",
+   "title": "Teacher Education Effectiveness: Quality and Equity of Future Primary Teachers’ Mathematics and Mathematics Pedagogical Content Knowledge",
+   "year": 2011,
+   "cited_by": 230,
+   "authors": [
+    "Sigrid Blömeke",
+    "Ute Suhl",
+    "Gabriele Kaiser"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "The effectiveness of teacher education was examined by taking two indicators into account: future teachers’ mean achievement on a paper-and-pencil test as an indicator of quality, and the variability of teacher achievement due to background characteristics as an indicator of equity. In detail, the effects of gender and language on mathematics content knowledge and mathematics pedagogical content knowledge were examined. The analyses were embedded in the International Association for the Evaluation of Educational Achievement’s Teacher Education and Development Study in Mathematics, and they referred to primary teachers from 15 countries in their final year of teacher education. The study revealed significant cultural differences in the effectiveness of teacher education. Gender and language effects could be decomposed into direct and indirect effects. The latter represented a combination of differential choices of teacher education programs according to background and differential achievement of teachers from these programs. Implications for educational policy in the United States are discussed.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ce5f5e70ea5aebc42124a21006041b3e18e15434",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2028310235",
+   "doi": "https://doi.org/10.1007/s11618-006-0166-1",
+   "title": "Welche Zusammenhänge bestehen zwischen dem fachspezifischen Professionswissen von Mathematiklehrkräften und ihrer Ausbildung sowie beruflichen Fortbildung?",
+   "year": 2006,
+   "cited_by": 220,
+   "authors": [
+    "Martin Brunner",
+    "Mareike Kunter",
+    "Stefan Krauß",
+    "Jürgen Baumert",
+    "Werner Friedrich Blum",
+    "Thamar Dubberke",
+    "Alexander Jordan",
+    "Uta Klusmann",
+    "Yi‐Miau Tsai",
+    "Michael Neubrand"
+   ],
+   "venue": "Zeitschrift für Erziehungswissenschaft",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/98708b430a0be8617e6857399648fef533a61c15",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://doi.org/10.5283/epub.34318"
+  },
+  {
+   "openalex": "https://openalex.org/W2156722799",
+   "doi": "https://doi.org/10.1016/s0742-051x(01)00050-6",
+   "title": "A cognitive strategy for developing pedagogical content knowledge in the secondary mathematics methods course: toward a model of effective practice",
+   "year": 2002,
+   "cited_by": 219,
+   "authors": [
+    "Barbara M. Kinach"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8b0ce29d610aa7d247fb823444806be913945926",
+   "tldr": null,
+   "influential": 20,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2099975698",
+   "doi": "https://doi.org/10.14742/ajet.1240",
+   "title": "ICT Use in Science and Mathematics Teacher Education in Tanzania: Developing Technological Pedagogical Content Knowledge",
+   "year": 2015,
+   "cited_by": 217,
+   "authors": [
+    "Ayoub Kafyulilo",
+    "Petra Fisser",
+    "Jules M. Pieters",
+    "Joke M. Voogt"
+   ],
+   "venue": "Australasian Journal of Educational Technology",
+   "type": "article",
+   "abstract": "Currently, teacher education colleges in Tanzania are being equipped with computers to prepare teachers who can integrate technology in teaching. Despite these efforts, teachers are not embracing the use of technology in their teaching. This study adopted Technological Pedagogical Content Knowledge (TPACK) as a framework for describing the knowledge and skills that pre-service teachers need to develop in order to effectively integrate technology in science and mathematics teaching. Pre-service teachers (N=22) participated in microteaching, hands-on training, collaborative lesson design in design teams, and reflection with peers. Pre- and post-assessment results of the pre-service teachers’ perceived knowledge and skills of integrating technology in teaching, showed significant changes in technology-related components of TPACK. We conclude that opportunities for pre-service teachers to participate in professional development programs that involve lesson design, teaching, evaluation and re-design, can be effective for the development of the knowledge and skills of integrating technology in science and mathematics teaching.",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e9246ed9e3aa89e6e9420426a4b98f1494a210be",
+   "tldr": "It is concluded that opportunities for pre-service teachers to participate in professional development programs that involve lesson design, teaching, evaluation and re-design, can be effective for the development of the knowledge and skills of integrating technology in science and mathematics teaching.",
+   "influential": 4,
+   "oa_pdf": "https://ajet.org.au/index.php/AJET/article/download/1240/1288"
+  },
+  {
+   "openalex": "https://openalex.org/W2280152012",
+   "doi": "https://doi.org/10.1016/j.tate.2016.02.003",
+   "title": "The relation between content-specific and general teacher knowledge and skills",
+   "year": 2016,
+   "cited_by": 203,
+   "authors": [
+    "Sigrid Blömeke",
+    "Andreas Busse",
+    "Gabriele Kaiser",
+    "Johannes König",
+    "Ute Suhl"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "The relation between teacher knowledge and skills and how these were influenced by teacher education was examined with 171 secondary mathematics teachers. Six paper-and-pencil and video tests were applied to assess content knowledge, pedagogical content knowledge and general pedagogical knowledge as well as diagnostic, teaching and classroom management skills. It was hypothesized that the relation between these six cognitive facets was best approximated by distinguishing between levels of generalizability across different mathematics teaching situations. The data strongly supported this model in confirmatory factor analyses. The data also revealed the hypothesized differential relations between teacher cognitions and teacher education.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8a95a49751de5dfbc7eea08bd12d348bc9362796",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S0742051X16300294/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2068047324",
+   "doi": "https://doi.org/10.1007/s10857-008-9092-x",
+   "title": "A longitudinal study of effects of a developmental teacher preparation program on elementary prospective teachers’ mathematics beliefs",
+   "year": 2008,
+   "cited_by": 202,
+   "authors": [
+    "Susan Swars Auslander",
+    "Stephanie Z. Smith",
+    "Marvin E. Smith",
+    "Lynn Cecilia Hart"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b06875caef2c323fe1737deecb1227959641972f",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2049801792",
+   "doi": "https://doi.org/10.1177/0022487198049003002",
+   "title": "A Comparison of Alternatively and Traditionally Prepared Teachers",
+   "year": 1998,
+   "cited_by": 200,
+   "authors": [
+    "John W. Miller",
+    "Michael C. McKenna",
+    "Beverly A. McKenna"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "By 1993, 40 states had instituted alternative certification (AC) programs for degree holders wishing to teach (Sindelar & Marks, 1993). Although these alternative certification programs have occasioned controversy over their value, researchers have conducted very few substantive investigations on their effectiveness. The few extant studies have somewhat contradictory results. One problem with investigations and even discussion of AC and traditional certification (TC) is the variety of the former. Cornett (1990) provides useful descriptions of the broadly differing ends of the spectrum of AC programs: [Some AC programs] simply give teachers without the proper credentials (requirements such as education hours completed) an interim status and allow them to be employed while they work to earn the college credits that are equivalent to standard requirements for teacher education programs. On the other hand, several states have developed alternative certification programs--ones that permit Arts and Sciences graduates to go through intensified but shorter programs (not requiring the typical accumulation of education hours), or meet requirements by demonstrating competencies, or by gaining the necessary expertise through field-based experiences while holding a teaching position (p. 5 7, emphasis in original). In this article, we compare TC program graduates with individuals completing a carefully constructed AC program. The AC program required condensed coursework to meet provisional certification standards, an induction mentoring program, and ongoing coursework to meet minimal state certification guidelines. It did not meet the full requirements for a degree program in middle-level education. Darling-Hammond (1992), reviewing the literature on alternative teacher certification programs, reports: Studies of teachers admitted through quick-entry alternate routes frequently note that the candidates have difficulty with curriculum development, pedagogical content knowledge, attending to students' differing learning styles and levels, classroom management and student motivation (Feiman-Nemser & Parker, 1990; Grossman, 1989; Lenk, 1989; Mitchell, 1987). Novice teachers without full training show more ignorance about student needs and differences and about teaching basics than trained beginners (Rottenberg & Berliner, 1990) (Darling, Hammond, 1992, p. 131). Some researchers question the content preparation of AC teachers, a supposed strength of AC programs. McDiarmid an",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7a0bf6b4a94d482882ffdc7d56cd70eba11d15fb",
+   "tldr": null,
+   "influential": 12,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3172700680",
+   "doi": "https://doi.org/10.4438/1988-592x-0034-8082-re",
+   "title": "Las canciones motrices en inglés para trabajar la Expresión Corporal en Educación Infantil",
+   "year": 2021,
+   "cited_by": 199,
+   "authors": [
+    "Felipe Gértrudix Barrio",
+    "Juan Manuel Fernández Soria"
+   ],
+   "venue": "Institutional Repository University of Extremadura (University of Extremadura)",
+   "type": "article",
+   "abstract": "Different studies suggest the need to introduce elementary algebraic reasoning at an early age, which in current curricular proposals is only taught in Secondary Education. In this paper, the responses to a questionnaire evaluating prospective primary school teachers’ didactic-mathematical knowledge regarding elementary algebraic reasoning are analysed. The aim is to provide a diagnosis of prospective primary school teachers’ knowledge regarding elementary algebra and its teaching. The results will be used to develop a training programme for teachers, which ultimately ensures an effective study process in primary education. The sample consisted of 597 students from the Universities of Granada, Jaén, Public University of Navarra, Santiago de Compostela in Spain, and the University of Aveiro in Portugal. The questionnaire comprises 25 items that assess algebraic and pedagogical content knowledge in primary education. Taking into account that in these universities the groups are ad extra homogeneous and ad intro heterogeneous, entire groups were intentionally selected at each university. The quantitative analysis of the results enabled the estimation of the instrument psychometric properties (difficulty and discrimination indexes, reliability and validity). The comparison of the training programmes in mathematics and the way in which the subject is taught in the different universities reveals that current curriculum emphasizes on the psycho-pedagogical area. It also reveals an unsatisfactory disciplinary training that does not include algebraic reasoning. Results show significant differences among universities in the participants’ level of knowledge in the various didactic - mathematical knowledge components. We conclude that it is necessary to improve the teachers’ education programmes so they can progressively foster their pupils’ algebraic reasoning. To achieve this goal these programmes should include specific training activities on elementary algebraic reasoning",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/742abce4f0f5bf81004dc505944b651229117c58",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4241680978",
+   "doi": "https://doi.org/10.1016/j.tate.2011.08.006",
+   "title": "Family background, entry selectivity and opportunities to learn: What matters in primary teacher education? An international comparison of fifteen countries",
+   "year": 2011,
+   "cited_by": 199,
+   "authors": [
+    "Sigrid Blömeke",
+    "Ute Suhl",
+    "Gabriele Kaiser",
+    "Martina Döhrmann"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2100899582",
+   "doi": null,
+   "title": "Preparing to Teach Mathematics With Technology: An Integrated Approach to Developing Technological Pedagogical Content Knowledge",
+   "year": 2008,
+   "cited_by": 191,
+   "authors": [
+    "Hollylynne Stohl Lee",
+    "Karen Flanagan Hollebrands"
+   ],
+   "venue": "Contemporary issues in technology and teacher education",
+   "type": "article",
+   "abstract": "Several organizations have highlighted the importance of preparing teachers to teach students mathematics using appropriate technology (e.g., Association of Mathematics Teacher Educators, 2006; International Society for Technology in Education, 2008). This article provides examples from teacher education materials that were developed using an approach that integrally develops teachers' understandings of content, technology, and pedagogy to prepare them to teach data analysis and probablity topics using specific technology tools.",
+   "groups": [
+    "pst"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W1804816805",
+   "doi": "https://doi.org/10.14742/ajet.1139",
+   "title": "Planning to teach with digital tools: Introducing the interactive whiteboard to pre-service secondary mathematics teachers",
+   "year": 2009,
+   "cited_by": 188,
+   "authors": [
+    "Kathryn Holmes"
+   ],
+   "venue": "Australasian Journal of Educational Technology",
+   "type": "article",
+   "abstract": "Teaching is a complex endeavour that requires teachers to meld knowledge about the nature of learners, pedagogical strategies and discipline content. In recent years an increasing variety of educational technologies are finding their way into the school classroom, including the widespread acceptance of interactive whiteboards (IWBs). The emerging literature on IWB use is mixed, with no clear verdict on the merits of this technology in relation to teaching or student learning outcomes. However, as this equipment is fast becoming standard in a growing number of classrooms, it is important for pre-service teachers to be familiar with its features, potential difficulties and to have had experience in developing lesson activities that utilise the technology. This study examines the lesson activities developed by a group (n=13) of final year undergraduate secondary mathematics pre-service teachers. The analysis is guided by the Technological Pedagogical Content Knowledge (TPCK) framework of Mishra and Koehler (2006). The study reveals that the pre-service teachers were able to plan effectively to integrate IWB features within their mathematical lessons and demonstrated developing TPCK as a result. They found that the primary benefits of the technology related to its potential to engage students with varied visual representations and virtual manipulatives which can aid conceptual understanding.",
+   "groups": [
+    "pst",
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c5d76c06be2b9b92e9d9a8eb204fd2e83d374486",
+   "tldr": "The study reveals that the pre-service teachers were able to plan effectively to integrate IWB features within their mathematical lessons and demonstrated developing TPCK as a result.",
+   "influential": 17,
+   "oa_pdf": "https://ajet.org.au/index.php/AJET/article/download/1139/388"
+  },
+  {
+   "openalex": "https://openalex.org/W2606030662",
+   "doi": null,
+   "title": "Professional vision in action: An exploratory study",
+   "year": 2008,
+   "cited_by": 188,
+   "authors": [
+    "Miriam Gamoran Sherin",
+    "Rosemary S. Russ",
+    "Bruce L. Sherin",
+    "Adam A. Colestock"
+   ],
+   "venue": "Issues in teacher education",
+   "type": "article",
+   "abstract": "For the past two decades, much of mathematics teacher education and professional development has focused on helping teachers develop their subject matter knowledge and pedagogical content knowledge (Shulman, 1987). The idea has been that teachers need a deep under-standing of mathematics, and one that is pedagogical in nature. More recently, researchers and teacher educators have begun to consider how teachers apply this knowledge in planning for and carrying out instruc-tion (Franke, Carpenter, Levi, & Fennema, 2001; Lampert, 2001). Of particular concern are the ways in which teachers employ knowledge in the very moments of instruction, when they are leading discussions or interacting one-on-one with students. Given the current context of reform in the U.S, the in-the-moment demands that mathematics teachers encounter have become increasingly great. Rather than carefully follow a pre-planned lesson, mathematics teaching today calls for a great deal of on-the-fly decision making (Smith, 1996; Wallach & Even; 2005). Teachers must be able to quickly diagnose students ’ thinking, decide whether or not to pursue an unexpected tan-gent, and continually assess the progress of an on-going lesson. Other researchers have also noted the importance of this kind of expertise both",
+   "groups": [
+    "pst"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2146112660",
+   "doi": null,
+   "title": "THE PEDAGOGICAL CONTENT KNOWLEDGE IN MATHEMATICS: PRE- SERVICE PRIMARY MATHEMATICS TEACHERS' PERSPECTIVES IN TURKEY",
+   "year": 2007,
+   "cited_by": 187,
+   "authors": [
+    "Elif Türnüklü",
+    "Sibel Yeşildere"
+   ],
+   "venue": "Dokuz Eylül University - AVESIS",
+   "type": "article",
+   "abstract": "The purpose of this research was to determine the pre-service primary mathematics teachers ’ competency of pedagogical content knowledge in mathematics. The data were collected by means of four open ended problems from the participation of 45 primary mathematics teacher candidates. Teacher candidates ’ responses were analyzed based on pre-determined criteria. According to findings it was found that having a deep understanding of mathematical knowledge was necessary but not sufficient to teach mathematics. This finding pointed out the connection between knowledge of mathematics and knowledge of mathematics teaching. It is suggested that primary mathematics teacher candidates should be educated both from “mathematics knowledge ” and “pedagogical content knowledge ” aspects.",
+   "groups": [
+    "pst"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2339027181",
+   "doi": "https://doi.org/10.1016/j.tate.2016.04.002",
+   "title": "Using lesson study to support knowledge development in initial teacher education: Insights from early number classrooms",
+   "year": 2016,
+   "cited_by": 186,
+   "authors": [
+    "Aisling Leavy",
+    "Máiréad Hourigan"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/fb9000cc463a6292660845bd35708752bfefd0e3",
+   "tldr": null,
+   "influential": 11,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3005652080",
+   "doi": "https://doi.org/10.1007/s11858-020-01145-x",
+   "title": "Relationship between pre-service mathematics teachers’ knowledge, beliefs and instructional practices in China",
+   "year": 2020,
+   "cited_by": 182,
+   "authors": [
+    "Xinrong Yang",
+    "Gabriele Kaiser",
+    "Johannes König",
+    "Sigrid Blömeke"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "In this paper we examine the relationship between teachers’ knowledge, beliefs and instructional practices based on a study with 495 Chinese pre-service mathematics teachers. The results indicate that Chinese pre-service mathematics teachers tend to hold mixed beliefs about the nature of mathematics, and a constructivist view about mathematics teaching and learning, and that they are inclined to report that their teaching is inquiry-oriented. Mathematical content knowledge (MCK) and mathematics pedagogical content knowledge (MPCK) were found not to correlate with the teachers’ self-reported instructional practice, in contrast to pre-service mathematics teachers’ beliefs, which showed a stronger association with their self-reported inquiry-oriented instructional practice. Moreover, pre-service teachers’ dynamic beliefs about the nature of mathematics, and constructivist beliefs about mathematics teaching and learning, acted as mediators between pre-service mathematics teachers’ MCK, MPCK and instructional practice respectively.",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e2eefa57d88f8696e98c553c7c5e7eeaf4afc202",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s11858-020-01145-x.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2790472948",
+   "doi": "https://doi.org/10.1007/s13138-018-0127-2",
+   "title": "What Kind of Content Knowledge do Secondary Mathematics Teachers Need? A Conceptualization Taking into Account Academic and School Mathematics",
+   "year": 2018,
+   "cited_by": 181,
+   "authors": [
+    "Anika Dreher",
+    "Anke M. Lindmeier",
+    "Aiso Heinze",
+    "Carolin Niemand"
+   ],
+   "venue": "Journal für Mathematik-Didaktik",
+   "type": "article",
+   "abstract": "The discrepancy between school and academic mathematics as well as the resulting problems for secondary mathematics teachers’ content knowledge (CK) have been well known since Felix Klein pointed out the problem of so-called double discontinuity. However, even today, the field of mathematics education has no clear answer to the question as to what kind of profession-specific CK secondary mathematics teachers need and should be taught during the course of their teacher education. Hence, a model of professional CK for teaching secondary mathematics is required which takes into account the discrepancy between the academic mathematics that teachers learn at university and the school mathematics they teach in school. In order to characterize such a profession-specific CK, this theoretical paper traces and integrates different approaches to bridge this gap. Consequently, a construct called school-related content knowledge (SRCK) is introduced, which describes a profession-specific CK for teaching secondary mathematics concerning interrelations between academic and school mathematics. The conceptualization of this construct encompasses three facets that are illustrated by means of a corresponding operationalization. The distinction of SRCK from the construct of specialized content knowledge is discussed, as are emerging research questions.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/30951021e6361e529c30f59995dd94cb7ca683b5",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007%2Fs13138-018-0127-2.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W1972179135",
+   "doi": "https://doi.org/10.1080/0261976990220102",
+   "title": "The Lesson Preparation Method: a way of investigating pre-service teachers’ pedagogical content knowledge",
+   "year": 1999,
+   "cited_by": 180,
+   "authors": [
+    "T. van der Valk",
+    "H.G.B. Broekman"
+   ],
+   "venue": "European Journal of Teacher Education",
+   "type": "article",
+   "abstract": "SUMMARY Teacher education should build on the knowledge base that pre-service teachers already have on account of their lifelong learning in and outside of school. An international team of mathematics and science teacher educators developed a method of investigating the pedagogical content knowledge parts of this knowledge base. They asked pre-service teachers to prepare a lesson about a topic, e.g. area, as if they had to teach that lesson the next day. In this article the main aspects of the research environment are described and their effects on the research outcomes are evaluated.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/fd69dca37ac340d2ce8fe568a084850d7a2119ef",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2623337850",
+   "doi": "https://doi.org/10.3102/0013189x17711900",
+   "title": "Quality Assurance in Teacher Education and Outcomes: A Study of 17 Countries",
+   "year": 2017,
+   "cited_by": 167,
+   "authors": [
+    "Lawrence C Ingvarson",
+    "Glenn L. Rowley"
+   ],
+   "venue": "Educational Researcher",
+   "type": "article",
+   "abstract": "This study investigated the relationship between policies related to the recruitment, selection, preparation, and certification of new teachers and (a) the quality of future teachers as measured by their mathematics content and pedagogy content knowledge and (b) student achievement in mathematics at the national level. The study used data collected for the Teacher Education and Development Study in Mathematics, which compared the ways in which 17 countries prepared teachers of mathematics for the primary and secondary levels. A consistent positive association was found between the strength of a country’s quality assurance arrangements and future teachers’ knowledge of mathematics and mathematics pedagogy. Countries with strong policies for assuring the quality of new teachers were also found to be among the strongest performers on international tests of mathematics achievement.",
+   "groups": [
+    "pst",
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d0c168e3171ce35775d36ef8eca0402b07afa9db",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1489817462",
+   "doi": "https://doi.org/10.1155/2015/790417",
+   "title": "Developing Pedagogical Content Knowledge: Lessons Learned from Intervention Studies",
+   "year": 2015,
+   "cited_by": 167,
+   "authors": [
+    "Marie Evens",
+    "Jan Elen",
+    "Fien Depaepe"
+   ],
+   "venue": "Education Research International",
+   "type": "review",
+   "abstract": "Pedagogical content knowledge (PCK) is generally accepted as positively impacting teaching quality and student learning. Therefore, research on PCK development in (prospective) teachers is highly relevant. Based on a search in three databases (ERIC, PsycInfo, and Web of Science), a systematic review is conducted on intervention studies aiming at PCK development. The research questions are threefold: (1) How are the studies designed? (2) How are the interventions designed? and (3) What elements of interventions contribute to PCK development? The results show that most intervention studies are conducted in math and science education and use a qualitative methodology. Reflection, PCK courses, contact with other teachers, and experiences in educational practice are typically part of effective interventions. The review enables the identification of clear guidelines that may strengthen future research on stimulating PCK.",
+   "groups": [
+    "pst",
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4dd8152dcee40d90fff5ff87f324b04c4dcff964",
+   "tldr": null,
+   "influential": 7,
+   "oa_pdf": "https://downloads.hindawi.com/journals/edri/2015/790417.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2002050768",
+   "doi": "https://doi.org/10.1007/s10763-015-9619-4",
+   "title": "Teacher Change During Induction: Development of Beginning Primary Teachers’ Knowledge, Beliefs and Performance",
+   "year": 2015,
+   "cited_by": 162,
+   "authors": [
+    "Sigrid Blömeke",
+    "Jessica Hoth",
+    "Martina Döhrmann",
+    "Andreas Busse",
+    "Gabriele Kaiser",
+    "Johannes König"
+   ],
+   "venue": "International Journal of Science and Mathematics Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6bf462ef7ea0c0e2e36b2a5e3b835cc03ca893c7",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://hdl.handle.net/10852/50499"
+  },
+  {
+   "openalex": "https://openalex.org/W4255139417",
+   "doi": "https://doi.org/10.1007/s11858-012-0432-z",
+   "title": "The conceptualisation of mathematics competencies in the international teacher education study TEDS-M",
+   "year": 2012,
+   "cited_by": 160,
+   "authors": [
+    "Martina Döhrmann",
+    "Gabriele Kaiser",
+    "Sigrid Blömeke"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/cdbeacebc967c8e37477a8f754839d69ba68f330",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2162841162",
+   "doi": "https://doi.org/10.1007/s11858-015-0711-6",
+   "title": "Epistemological beliefs of prospective preschool teachers and their relation to knowledge, perception, and planning abilities in the field of mathematics: a process model",
+   "year": 2015,
+   "cited_by": 147,
+   "authors": [
+    "Simone Dunekacke",
+    "Lars Jenßen",
+    "Katja Eilerts",
+    "Sigrid Blömeke"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/266d4b54c06efa140b89336acffaeb3a2646911b",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W177223955",
+   "doi": null,
+   "title": "Lesson Plays: Planning Teaching versus Teaching Planning.",
+   "year": 2009,
+   "cited_by": 146,
+   "authors": [
+    "Rina Zazkis",
+    "Peter Liljedahl",
+    "Nathalie Sinclair"
+   ],
+   "venue": "for the learning of mathematics",
+   "type": "article",
+   "abstract": "Planning for instruction is an important and integral part of the complex activity of teaching. Learning how to plan for instruction continues to challenge teacher educators, who seek effective ways of supporting prospective teachers in this endeavor. Among different options available, creating lesson plans continues to be a popular one. In fact, almost everyone who has undergone a formal teacher education program has had to devise a lesson plan according to some prescribed format. We conjecture that almost no one, having become a teacher (even a very good one), plans lessons according to this same format. If so, why is there such discordance between what successful teachers do and what prospective teachers learn to do? How can teacher educators support and foster preparation for the practice of teaching a lesson, without turning that preparation into an activity of filling tables of rubrics? [1] We examine the roots of the traditional lesson and address several studies of teachers' planning. We then consider an example of a traditional plan and analyse its characteristic features and potential for success. With these features in mind, and somewhat as a counterpoint to them, we introduce the notion of lesson play, in which part of a lesson is presented in dialogue format between a teacher and students. The lesson play is offered as a means to support the preparation for a lesson, which involves, as Lampert (2001) argues, both the work involved in being able to teach a lesson, but also to learn from whatever happens in the lesson (p. 119). However, in contrast with the lesson plan, our model of preparation is one that speaks to the possible, the contingent, and the imaginative. We provide an example of a lesson play and discuss the implementation of this strategy with a dual agenda as a professional development tool for teachers and as a window for researchers to investigate mathematical knowledge for teaching (Ball & Bass, 2003; Davis & Simmt, 2006; Hill et al, 2007) and its various components.",
+   "groups": [
+    "pst_measure"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2768116394",
+   "doi": "https://doi.org/10.14221/ajte.2017v42n11.10",
+   "title": "Pre-Service Teachers’ TPACK Development and Conceptions through a TPACK-Based Course",
+   "year": 2017,
+   "cited_by": 144,
+   "authors": [
+    "Levent Durdu",
+    "Funda Dağ"
+   ],
+   "venue": null,
+   "type": "article",
+   "abstract": "This study examines pre-service teachers’ Technological Pedagogical Content Knowledge (TPACK) development and analyses their conceptions of learning and teaching with technology. With this aim in mind, researchers designed and implemented a computer-based mathematics course based on a TPACK framework. As a research methodology, a parallel mixed method approach was used. The data were collected from 71 pre-service teachers taking the course. The TPACK survey, a semi-structured interview, and evaluation scores of pre-service teachers’ microteaching performance, which also included analysis of lesson plans, were used as data collection instruments. The findings indicated that the implemented instructional processes affected pre-service teachers’ TPACK development positively. There were significant differences before and after the course implementation concerning Technology Knowledge, Technological Content Knowledge, Technological Pedagogical Knowledge, and TPACK in general. Qualitative findings support and overlap the statistical inferences. There should be more courses which require pre-service teachers to develop computer-based instructional materials and use their materials with microteaching sessions. Instructors of faculties of education should use technology in their instructional environments not only for presentation purposes.",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4f756331e38f4d8b38c1b674a2497e4d3920fa1e",
+   "tldr": "The findings indicated that the implemented instructional processes affected pre-service teachers' TPACK development positively and there were significant differences before and after the course implementation concerning Technology Knowledge, Technological Content Knowledge,Technological Pedagogical Knowledge, and TPACK in general.",
+   "influential": 4,
+   "oa_pdf": "https://ro.ecu.edu.au/cgi/viewcontent.cgi?article=3427&context=ajte"
+  },
+  {
+   "openalex": "https://openalex.org/W3158258746",
+   "doi": null,
+   "title": "Teknolojik Pedagojik Alan Bilgisi (TPAB) Üzerine Alanyazın İncelemesi: Türkiye Örneği",
+   "year": 2015,
+   "cited_by": 144,
+   "authors": [
+    "Evrim Baran",
+    "Sedef Canbazoğlu Bilici"
+   ],
+   "venue": "Gazi University - AVESIS",
+   "type": "article",
+   "abstract": "© 2015, Hacettepe University. All rights reserved. Technological Pedagogical Content Knowledge (TPACK) framework has played an important role in rethinking current teacher education and technology practices both in Turkey and around the world. Due to the recent increase in the number of research studies conducted on TPACK in Turkey, there has been an emerging need to investigate the research on TPACK to evaluate the current literature as well as to guide future research studies. To help better inform teacher educators and researchers, the authors embarked upon a systematic review of 30 research articles published between January 2005 and December 2013 and that investigated the TPACK framework in Turkey’s teacher education contexts. To understand the research trends in the literature the research articles’ contexts, subjects, TPACK approaches, research methods, participants, TPACK based activities, data collection tools, data analysis methods, validity and reliability studies, and main results were analyzed. The results of the study revealed that; surveys were the main data sources used in TPACK research in Turkey, preservice teachers were the most common participant groups, and science and math disciplines were the most common subject domains investigated. The study provides recommendations and research directions to teacher educators and researchers for improving teachers’ effective technology integration knowledge and practices in teacher education programs.",
+   "groups": [
+    "pst_measure"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2051640957",
+   "doi": "https://doi.org/10.1080/15391523.2013.10782618",
+   "title": "Developing and Validating a Reliable TPACK Instrument for Secondary Mathematics Preservice Teachers",
+   "year": 2013,
+   "cited_by": 141,
+   "authors": [
+    "Jeremy Zelkowski",
+    "Jim Gleason",
+    "Dana C. Cox",
+    "Stephen F. Bismarck"
+   ],
+   "venue": "Journal of Research on Technology in Education",
+   "type": "article",
+   "abstract": "Within the realm of teaching middle and high school mathematics, the ability to teach mathematics effectively using various forms of technology is now more important than ever, as expressed by the recent development of the Common Core State Standards for Mathematical Practice. This article presents the development process and the results from 15 institutions and more than 300 surveys completed by secondary mathematics preservice teachers. The results suggest that technological, pedagogical, and content knowledge; technology knowledge; content knowledge; and pedagogical knowledge constructs are valid and reliable, whereas pedagogical content knowledge, technological content knowledge, and technological pedagogical knowledge domains remain difficult for preservice teachers to separate and self-report.",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3b2758bba140ec0bb875441e528bc361027e92dc",
+   "tldr": null,
+   "influential": 10,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2064837356",
+   "doi": "https://doi.org/10.1016/j.appdev.2008.04.008",
+   "title": "What is teaching mathematics to young children? A theoretical perspective and case study",
+   "year": 2008,
+   "cited_by": 139,
+   "authors": [
+    "Herbert P. Ginsburg",
+    "Miriam Amit"
+   ],
+   "venue": "Journal of Applied Developmental Psychology",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1072690294355edab6220d8350e4153233bcc340",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2349836853",
+   "doi": "https://doi.org/10.1007/s10857-016-9349-8",
+   "title": "Assessing key epistemic features of didactic-mathematical knowledge of prospective teachers: the case of the derivative",
+   "year": 2016,
+   "cited_by": 134,
+   "authors": [
+    "Luis Roberto Pino-Fan",
+    "Juan D. Godino",
+    "Vicenç Font"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b57c7a7fdb19b909a5dc98b9a1087dd4d92c2c49",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2001498143",
+   "doi": "https://doi.org/10.1007/s10857-013-9244-5",
+   "title": "The development of beginning mathematics teacher pedagogical content knowledge",
+   "year": 2013,
+   "cited_by": 120,
+   "authors": [
+    "John K. Lannin",
+    "Matthew Webb",
+    "Kathryn B. Chval",
+    "Fran Arbaugh",
+    "Sarah Hicks",
+    "Cynthia E. Taylor",
+    "Rebecca Bruton"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/687d0477ed58b814745d9b19d0e9e98b7e8a562e",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4291805624",
+   "doi": "https://doi.org/10.1007/s11618-017-0765-z",
+   "title": "Pädagogisches Wissen versus fachdidaktisches Wissen? Struktur des professionellen Wissens bei angehenden Deutsch‑, Englisch- und Mathematiklehrkräften im Studium",
+   "year": 2017,
+   "cited_by": 119,
+   "authors": [
+    "Johannes König",
+    "Jörg Doll",
+    "Nils Frederik Buchholtz",
+    "Sabrina Förster",
+    "Kai Kaspar",
+    "Anna-Maria Rühl",
+    "Sarah Strauß",
+    "Albert Bremerich-Vos",
+    "Ilka Fladung",
+    "Gabriele Kaiser"
+   ],
+   "venue": "Zeitschrift für Erziehungswissenschaft",
+   "type": "article",
+   "abstract": "General pedagogical knowledge (GPK) and pedagogical content knowledge (PCK) are central cognitive elements in the professional competence of teachers. Thus initial teacher education aims at the acquisition of this relevant knowledge. However, the question how GPK and PCK are related to each other or can be separated from each other has not yet been answered, neither conceptually nor empirically. Against this background, this article focuses on two research questions on the basis of standardized knowledge tests administered to 889 pre-service teachers of German, English and Mathematics from two large universities: (1) Can GPK empirically be separated from PCK of German, English, and Mathematics? (2) Are there differences in pre-service teachers’ PCK test scores depending on their stage of training (Bachelor versus Master) and can PCK test scores additionally be explained by specific learning opportunities in the area of PCK (when compared with GPK test scores)? On the one hand, findings show that GPK and PCK can empirically be separated. This is true for all three domains (construct validity), whereby the correlation between GPK and Mathematics PCK is lower than the correlations between GPK and German PCK and English PCK (when controlled for background and entry characteristics of students and their learning opportunities). On the other hand, a comparison between cohorts of Bachelor and Master student teachers provides evidence that the more advanced Master students outperform the Bachelor students in all knowledge tests (curricular validity). In addition, German PCK and English PCK (better than Mathematics PCK) can be explained by subject-specific learning opportunities (convergent validity) and be demarcated from GPK (discriminant validity). Implications for current initiatives of quality assurance in initial teacher education are discussed.",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5188c48a104905961992e0e5b7f633c5473d3bad",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s11618-017-0765-z.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4213360643",
+   "doi": "https://doi.org/10.3390/educsci12020133",
+   "title": "Teaching Mathematics with Technology: TPACK and Effective Teaching Practices",
+   "year": 2022,
+   "cited_by": 117,
+   "authors": [
+    "Christopher R. Rakes",
+    "Michele Lee Stites",
+    "Robert N. Ronau",
+    "Sarah B. Bush",
+    "Molly H. Fisher",
+    "Farshid Safi",
+    "Siddhi Desai",
+    "Ashley Schmidt",
+    "Janet B. Andreasen",
+    "Jon C. Saderholm",
+    "Lisa Amick",
+    "Margaret J. Mohr‐Schroeder",
+    "Julian Viera"
+   ],
+   "venue": "Education Sciences",
+   "type": "article",
+   "abstract": "This paper examines how 17 secondary mathematics teacher candidates (TCs) in four university teacher preparation programs implemented technology in their classrooms to teach for conceptual understanding in online, hybrid, and face to face classes during COVID-19. Using the Professional Development: Research, Implementation, and Evaluation (PrimeD) framework, TCs, classroom mentor teachers, field experience supervisors, and university faculty formed a Networked Improvement Community (NIC) to discuss a commonly agreed upon problem of practice and a change idea to implement in the classroom. Through Plan-Do-Study-Act cycles, participants documented their improvement efforts and refinements to the change idea and then reported back to the NIC at the subsequent monthly meeting. The Technology Pedagogical Content Knowledge framework (TPACK) and the TPACK levels rubric were used to examine how teacher candidates implemented technology for Mathematics conceptual understanding. The Mathematics Classroom Observation Protocol for Practices (MCOP2) was used to further examine how effective mathematics teaching practices (e.g., student engagement) were implemented by TCs. MCOP2 results indicated that TCs increased their use of effective mathematics teaching practices. However, growth in TPACK was not significant. A relationship between TPACK and MCOP2 was not evident, indicating a potential need for explicit focus on using technology for mathematics conceptual understanding.",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/aa7d592543a01f70dd8a8cdb3f0f9e87cf72a024",
+   "tldr": "Examination of secondary mathematics teacher candidates in four university teacher preparation programs implemented technology in their classrooms to teach for conceptual understanding in online, hybrid, and face to face classes during COVID-19 indicated that TCs increased their use of effective mathematics teaching practices, but growth in TPACK was not significant.",
+   "influential": 6,
+   "oa_pdf": "https://www.mdpi.com/2227-7102/12/2/133/pdf?version=1645169855"
+  },
+  {
+   "openalex": "https://openalex.org/W2607050018",
+   "doi": "https://doi.org/10.1080/2331186x.2017.1311501",
+   "title": "A comparison of in-service and pre-service teachers’ technological pedagogical content knowledge self-confidence",
+   "year": 2017,
+   "cited_by": 113,
+   "authors": [
+    "Fatih Saltan",
+    "Kürşat Arslan"
+   ],
+   "venue": "Cogent Education",
+   "type": "article",
+   "abstract": "This study aimed to investigate and compare in-service and pre-service teachers’ self confidence on technological pedagogical content knowledge (TPACK) in relation to their teaching experience, expertise, technology usage, and gender. To achieve this goal, survey method was conducted as part of a quantitative method design. Participants of the study consisted of 388 pre-service and 211 in-service teachers from four different concentrations: science, mathematics, information, and communications technology (ICT) and classroom teachers. The data were analyzed using paired Sample T-test and MANOVA statistical analysis. Results showed that both pre-service and in-service participants exhibit the highest self-confidence level in the technological content knowledge domain. While pre-service teachers had the lowest score in TPACK, in-service teachers had the lowest score in the technological knowledge domain. While pre-service mathematics teachers have significantly lower TPACK than pre-service science teachers, in-service ICT teachers’ TPACK level is significantly higher than science, math, and classroom teachers’ levels considering TPACK, pedagogical content knowledge (PCK) and technology knowledge (TK) domains.",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b9ebe65f1f24675f7c952ca6083002cc6f6b517f",
+   "tldr": "Results showed that both pre-service and in-service participants exhibit the highest self-confidence level in the technological content knowledge domain, which is significantly higher than science, math, and classroom teachers’ levels considering TPACK, pedagogical content knowledge (PCK) and technology knowledge (TK) domains.",
+   "influential": 4,
+   "oa_pdf": "https://doi.org/10.1080/2331186x.2017.1311501"
+  },
+  {
+   "openalex": "https://openalex.org/W2069837411",
+   "doi": "https://doi.org/10.1080/02568540509594555",
+   "title": "The Mathematics Content Knowledge Role in Developing Preservice Teachers' Pedagogical Content Knowledge",
+   "year": 2005,
+   "cited_by": 113,
+   "authors": [
+    "Robert M. Capraro",
+    "Mary Margaret Capraro",
+    "Dawn Parker",
+    "Gerald Kulm",
+    "Tammy Raulerson"
+   ],
+   "venue": "Journal of Research in Childhood Education",
+   "type": "article",
+   "abstract": "This paper outlines the nexus between mathematics content knowledge and pedagogical knowledge in developing pedagogical content knowledge. Increasing expectations about what students should know and be able to do, breakthroughs in research on how children learn, and the increasing diversity of the student population have put significant pressure on the knowledge and skills teachers must have to meet education goals for the 21st century. Specifically, in undergraduate mathematics education, how pedagogical awareness is taught should relate to deeper and broader understandings of mathematical concepts for preservice teachers. The participants (n = 193) were enrolled in their senior integrated methods block in the semester prior to beginning their student teaching. Among the data analyzed were previous mathematics course performance, a pre- and post-assessment instrument, success on the state level teacher certification examination, and portfolios and journals. The results indicated that previous mathematics ability and posttest performance were valuable predictors to student success on all portions of the state-mandated teacher certification exam, ExCET. The qualitative data indicated that mathematically competent preservice teachers exhibited progressively more pedagogical content knowledge as they were exposed to mathematics pedagogy during their mathematics methods course.",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e0f1625a764f93b75e60cbb385d8e01be059fb84",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1970711379",
+   "doi": "https://doi.org/10.1080/00220272.2013.839003",
+   "title": "Preservice elementary school teachers’ knowledge of fractions: a mirror of students’ knowledge?",
+   "year": 2013,
+   "cited_by": 112,
+   "authors": [
+    "Hendrik Van Steenbrugge",
+    "Ellen Lesage",
+    "Martín Valcke",
+    "Annemie Desoete"
+   ],
+   "venue": "Journal of Curriculum Studies",
+   "type": "article",
+   "abstract": "This research analyses preservice teachers’ knowledge of fractions. Fractions are notoriously difficult for students to learn and for teachers to teach. Previous studies suggest that student learning of fractions may be limited by teacher understanding of fractions. If so, teacher education has a key role in solving the problem. We first reviewed literature regarding students’ knowledge of fractions. We did so because assessments of required content knowledge for teaching require review of the students’ understanding to determine the mathematics difficulties encountered by students. The preservice teachers were tested on their conceptual and procedural knowledge of fractions, and on their ability in explaining the rationale for a procedure or the conceptual meaning. The results revealed that preservice teachers’ knowledge of fractions indeed is limited and that last-year preservice teachers did not perform better than first-year preservice teachers. This research is situated within the broader domain of mathematical knowledge for teaching and suggests ways to improve instruction and student learning.",
+   "groups": [
+    "pst_measure",
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1c97332cb4bf30e1ae5218a47a33f26cc2eabeb4",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": "https://biblio.ugent.be/publication/5671645/file/5671651.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2060094373",
+   "doi": "https://doi.org/10.1016/j.tate.2014.11.004",
+   "title": "Content knowledge and pedagogical content knowledge in Taiwanese and German mathematics teachers",
+   "year": 2014,
+   "cited_by": 107,
+   "authors": [
+    "Thilo Kleickmann",
+    "Dirk Richter",
+    "Mareike Kunter",
+    "Jürgen Elsner",
+    "Michael Besser",
+    "Stefan Krauß",
+    "Marie Cheo",
+    "Jürgen Baumert"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/89474f746485dc52ebdb4ef5fb0d47ffe2d0f65b",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://doi.org/10.5283/epub.34252"
+  },
+  {
+   "openalex": "https://openalex.org/W2609799533",
+   "doi": null,
+   "title": "The Teacher Education and Development Study in Mathematics (TEDS-M): Policy, Practice, and Readiness to Teach Primary and Secondary Mathematics in 17 Countries. Technical Report",
+   "year": 2013,
+   "cited_by": 97,
+   "authors": [
+    "Кирил Банков",
+    "Alena Becker",
+    "Falk Brese",
+    "Soo‐yong Byun",
+    "Ralph Carstens",
+    "Jean Dumais",
+    "Lawrence C Ingvarson",
+    "Yang Lu",
+    "Yukiko Maeda",
+    "Barbara Malak-Minkiewicz",
+    "Sabine Meinck",
+    "Ray Peck",
+    "Inese Berzina-Pitcher",
+    "Marc Reckase",
+    "Michael C. Rodriguez",
+    "Glenn L. Rowley",
+    "John Schwille",
+    "Sharon L. Senk",
+    "María Teresa Tatto",
+    "Alana Yu"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "report",
+   "abstract": "The Teacher Education and Development Study in Mathematics (TEDS-M), conducted under the aegis of the International Association for the Evaluation of Educational Achievement (IEA), was designed to inform policy and practice in mathematics teacher education. For educational policymakers, TEDS-M contributes data on institutional arrangements that are effective in helping future teachers become sufficiently knowledgeable in mathematics and related teaching knowledge. For the teacher educators who design, implement, and evaluate teacher education curricula, TEDS-M contributes a shared terminology, a shared database, and benchmarks for examining their teacher education provision against what has proved possible and desirable to do in other settings. For mathematics teachers in schools, TEDS-M provides a better understanding of what qualified teachers of mathematics learn about the content and pedagogy of mathematics during their preservice education, as well as about the arrangements and conditions conducive to acquisition of this knowledge. For educators in general and for informed laypersons, TEDS-M provides a better understanding about what and how teachers learn as they prepare to teach. The TEDS-M joint-international research centers at Michigan State University (MSU) and the Australian Council for Educational Research (ACER) worked from 2006 to 2011 with the study's national research coordinators (NRCs) in the 17 participating countries to develop, implement, and report on the findings of this study. TEDS-M asked three key questions: (1) What are the policies that support primary and secondary teachers' achieved level and depth of mathematics and related teaching knowledge? (2) What learning opportunities available to prospective primary and lower- secondary mathematics teachers allow them to attain such knowledge? and (3) What level and depth of mathematics and related teaching knowledge have prospective primary and lower-secondary teachers attained by the end of their preservice teacher education? The first research question was addressed through individual case study country reports, questionnaires, and interviews issued by the TEDS-M international study centers. The second and third research questions were answered via surveys of nationally representative samples of: (1) Teacher education institutions and programs; (2) Teacher educators; (3) Future primary school teachers preparing to teach mathematics; and (4) Future lower-secondary school teachers a",
+   "groups": [
+    "pst_measure"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2940652435",
+   "doi": "https://doi.org/10.1007/s10758-019-09404-x",
+   "title": "Analysis of Relationship Between Five Domains of TPACK Framework: TK, PK, CK Math, CK Science, and TPACK of Pre-service Special Education Teachers",
+   "year": 2019,
+   "cited_by": 96,
+   "authors": [
+    "Aleksandra Kaplon-Schilis",
+    "Irina E. Lyublinskaya"
+   ],
+   "venue": "Technology, Knowledge and Learning",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/188761a0f37deca2f2e460fcee784d18433347ff",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2081357712",
+   "doi": "https://doi.org/10.1080/001318800440614",
+   "title": "Trainee teachers' perception of their knowledge about expert teaching",
+   "year": 2000,
+   "cited_by": 91,
+   "authors": [
+    "Olugbemiro J. Jegede",
+    "Margaret Taplin",
+    "Sing Lai Chan"
+   ],
+   "venue": "Educational Research",
+   "type": "article",
+   "abstract": "The current global movement in the reform of education seems to focus on a number of issues that include standards, quality and teacher preparation. With regard to the latter, while teacher education curricula in most parts of the world attempt to strike a balance between content and professional training, the emerging scenario is that of training expert teachers. Three types of knowledge identified as necessary for expert teaching are content knowledge, pedagogical knowledge and pedagogical content knowledge. For Hong Kong to embark on a satisfactory and effective public education reform, it is essential that its most valuable human resource (i.e. teachers) must be comprehensively and adequately developed. Attention must be paid to both pre-service and in-service to raise an excellent quality-oriented teaching force. Teacher educators and researchers make important and well-informed decisions about what should be included in pre-service and in-service teacher development programmes. However, it is also important to take into account the teachers' own perceptions about the areas in which they feel confident and knowledgeable and those inwhich they do not. One practical avenue of sourcing such information is the teacher in training who is learning to acquire and display expertise. This paper reports on an investigation using a sample of 183 science and mathematics trainee teachers. A 60-item instrument, the Science and Mathematics Expert Teacher Preparation Survey (SMETPS),was developed to gather data on trainee teachers' perceptions of their current knowledge and what they think they need to know to become expert teachers. The data, analysed using both descriptive and inferential statistics, indicated some of the areas in which trainee teachers identified the need for future professional development that would contribute towards expert training. Several issues which emerged from the results are discussed, with reference to implications for current efforts in expert teacher training.",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ecd3da723b0ca01a48343a68682b52b4b41b8a4c",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4210758959",
+   "doi": "https://doi.org/10.3390/educsci12020079",
+   "title": "Analysis of Differences in the Levels of TPACK: Unpacking Performance Indicators in the TPACK Levels Rubric",
+   "year": 2022,
+   "cited_by": 90,
+   "authors": [
+    "Irina E. Lyublinskaya",
+    "Aleksandra Kaplon-Schilis"
+   ],
+   "venue": "Education Sciences",
+   "type": "article",
+   "abstract": "Since the development of the technological pedagogical content knowledge (TPACK) framework, researchers have been developing a variety of instruments to measure the TPACK of pre-service and in-service teachers. The task of developing an efficient, reliable, and valid instrument is difficult. Even validated instruments require guidance for consistent use that preserves the instrument fidelity. The purpose of this study is to provide guidance for using the TPACK Levels Rubric, a validated instrument that was developed on the basis of the model for the progressive levels of TPACK. The authors systematically examined the criteria of the rubric in order to understand the differences in the levels of TPACK for each rubric component, and developed lesson exemplars to create guidelines for educators using this tool in assessing the TPACK levels of teachers. The iterative instrument analysis also led to the revision of the original rubric to establish the horizontal and vertical alignments and the consistency of the rubric, for each level across four components, and for each component across five levels. The construct validity of the revised rubric was confirmed on the basis of a exploratory factor analysis of 175 mathematics lesson plans and videos of taught lessons developed by graduate special education pre-service and in-service elementary school teachers.",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/220de46e52419b4b88f858e5cccd9ca3f35c833d",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://www.mdpi.com/2227-7102/12/2/79/pdf?version=1643273494"
+  },
+  {
+   "openalex": "https://openalex.org/W2044816976",
+   "doi": "https://doi.org/10.1007/s11858-012-0400-7",
+   "title": "Knowledge of future primary teachers for teaching mathematics: an international comparative study",
+   "year": 2012,
+   "cited_by": 90,
+   "authors": [
+    "Sharon L. Senk",
+    "María Teresa Tatto",
+    "Mark D. Reckase",
+    "Glenn L. Rowley",
+    "Ray Peck",
+    "Кирил Банков"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5ef63b9eac4afa588b98c60df4ccf11ba66e2958",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2894726722",
+   "doi": "https://doi.org/10.1002/tea.21482",
+   "title": "A new instrument for measuring pre‐service biology teachers' pedagogical content knowledge: The PCK‐IBI",
+   "year": 2018,
+   "cited_by": 88,
+   "authors": [
+    "Jörg Großschedl",
+    "Virginia Deborah Elaine Welter",
+    "Ute Harms"
+   ],
+   "venue": "Journal of Research in Science Teaching",
+   "type": "article",
+   "abstract": "Teachers' pedagogical content knowledge (PCK) is highly important for effective design and implementation of school teaching. Thus, the current status, development and efficacy of this knowledge, its relationships with teaching quality parameters, and its impact on students' learning processes and success, require rigorous examination. Thoroughly validated, objective and reliable test instruments that are highly sensitive to changes in variables of proven knowledge‐related relevance in teacher education are also required. Previous attempts to design such instruments for assessing science teachers' PCK have largely focused on mathematical content. Therefore, here we present an instrument (the pedagogical content knowledge in biology inventory, PCK‐IBI), based on conceptualizations of teachers' professional competence, for assessing secondary school pre‐service biology teachers' PCK. In a series of three evaluations and refinements it was tested with samples of N = 274 and N = 432 German pre‐service as well as one sample of n = 65 German pre‐service and n = 35 German in‐service biology teachers. Item analysis, scale analysis and empirically obtained indicators of validity suggest that the final 34‐item‐version of the PCK‐IBI is unidimensional, provides objective test scores and enables reliable and valid registration of pre‐service biology teachers' PCK. Thus, hypotheses regarding specific aspects of the model on which the PCK‐IBI's construction is based on are empirically supported. The results of our study provide empirical support for the instrument's potential utility.",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/aae1d207223118dccc774098366ca59436ac1071",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/tea.21482"
+  },
+  {
+   "openalex": "https://openalex.org/W4283464852",
+   "doi": "https://doi.org/10.1007/s11092-022-09393-z",
+   "title": "Teachers’ professional knowledge for teaching early literacy: conceptualization, measurement, and validation",
+   "year": 2022,
+   "cited_by": 86,
+   "authors": [
+    "Johannes König",
+    "Petra Hanke",
+    "Nina Glutsch",
+    "Daniela J. Jäger-Biela",
+    "Thorsten Pohl",
+    "Michael Becker-Mrotzek",
+    "Alfred Schabmann",
+    "Tina Waschewski"
+   ],
+   "venue": "Educational Assessment, Evaluation and Accountability",
+   "type": "article",
+   "abstract": "This study suggests a comprehensive conceptualization of teacher knowledge for teaching early literacy in primary schools. Following the discourse on the professional knowledge of teachers, we argue that teachers’ knowledge relevant to support reading and writing at the beginning of primary school education is multidimensional by nature: Teachers need content knowledge (CK), pedagogical content knowledge (PCK), and general pedagogical knowledge (GPK). Although research on teacher knowledge has made remarkable progress over the last decade, and in particular in domains such as mathematics, relevant empirical research using standardized assessment that would allow in-depth analyses of how teacher knowledge is acquired by pre-service teachers during teacher education and how teacher knowledge influences instructional quality and student learning in early literacy is very scarce. The following research questions are focused on: (1) Can teachers’ professional knowledge for teaching early literacy be conceptualized in terms of CK, PCK, and GPK allowing empirical measurement? (2) How do teachers acquire such knowledge during initial teacher education? (3) Is teachers’ professional knowledge a premise for instructional quality in teaching early literacy to students? We present the conceptualization of teacher knowledge for teaching early literacy in primary schools in Germany as the country of our study and specific measurement instruments recently developed by our research group. Assessment data of 386 pre-service teachers at different teacher education stages is used to analyze our research questions. Findings show (1) construct validity of the standardized tests related to the hypothesized structure, (2) curricular validity related to teacher education, and (3) predictive validity related to instructional quality. Implications for teacher education and the professional development of teachers are discussed.",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bf8280c38740813fa68f1ef18201394f163bbdc5",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s11092-022-09393-z.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2122081458",
+   "doi": "https://doi.org/10.3102/00028312042002371",
+   "title": "Effects of Teachers’ Mathematical Knowledge for Teaching on Student Achievement",
+   "year": 2005,
+   "cited_by": 4109,
+   "authors": [
+    "Heather C. Hill",
+    "Brian P. Rowan",
+    "Deborah Loewenberg Ball"
+   ],
+   "venue": "American Educational Research Journal",
+   "type": "article",
+   "abstract": "This study explored whether and how teachers’ mathematical knowledge for teaching contributes to gains in students’ mathematics achievement. The authors used a linear mixed-model methodology in which first and third graders’ mathematical achievement gains over a year were nested within teachers, who in turn were nested within schools. They found that teachers’ mathematical knowledge was significantly related to student achievement gains in both first and third grades after controlling for key student- and teacher-level covariates. This result, while consonant with findings from the educational production function literature, was obtained via a measure focusing on the specialized mathematical knowledge and skills used in teaching mathematics. This finding provides support for policy initiatives designed to improve students’ mathematics achievement by improving teachers’ mathematical knowledge.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4272837bc0843202982574a1fdecc15cf0f2dfc1",
+   "tldr": "It is found that teachers’ mathematical knowledge was significantly related to student achievement gains in both first and third grades after controlling for key student- and teacher-level covariates.",
+   "influential": 195,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1976072050",
+   "doi": "https://doi.org/10.1037/a0032583",
+   "title": "Professional competence of teachers: Effects on instructional quality and student development.",
+   "year": 2013,
+   "cited_by": 2474,
+   "authors": [
+    "Mareike Kunter",
+    "Uta Klusmann",
+    "Jürgen Baumert",
+    "Dirk Richter",
+    "Thamar Voss",
+    "Axinja Hachfeld"
+   ],
+   "venue": "Journal of Educational Psychology",
+   "type": "article",
+   "abstract": "This study investigates teachers’ pedagogical content knowledge, professional beliefs, work-related motivation, and self-regulation as aspects of their professional competence. Specifically, it examines how these aspects impact instruction and, in turn, student outcomes. In a nationally representative sample of 194 German secondary school mathematics classes, multiple measures were used to assess teacher competence, instructional quality, and students’ achievement and motivation. The effect of teachers’ professional competence on student outcomes was estimated in a 1-year repeated-measures design. Two-level structural equation models revealed positive effects of teachers’ pedagogical content knowledge, enthusiasm for teaching, and self-regulatory skills on instructional quality, which in turn affected student outcomes. In contrast, teachers’ general academic ability did not affect their instruction. The multidimensional model of teachers’ professional competence introduced in this article seems suited to stimulate further research on the personal indicators of teacher quality.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4fd8ef9e2cc62d22acbe0aabe22b7f8834233996",
+   "tldr": null,
+   "influential": 111,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2090566942",
+   "doi": "https://doi.org/10.1207/s1532690xci0601_1",
+   "title": "Teacher's Pedagogical Content Beliefs in Mathematics",
+   "year": 1989,
+   "cited_by": 664,
+   "authors": [
+    "Penelope L. Peterson",
+    "Elizabeth H. Fennema",
+    "Thomas P. Carpenter",
+    "Megan Loef Franke"
+   ],
+   "venue": "Cognition and Instruction",
+   "type": "article",
+   "abstract": "This study examined relationships among first-grade teachers' pedagogical content beliefs, teachers' pedagogical content knowledge, and students' achievement in mathematics. Teachers (N = 39) completed structured questionnaires and interviews on their beliefs and knowledge about instruction, children's learning, and the mathematics content in addition and subtraction. Results indicated significant positive relationships among teachers' beliefs, teachers' knowledge, and students' problem-solving achievement. Compared to teachers with a less cognitively based perspective (LCB teachers), teachers with a more cognitively based perspective (CB teachers) made extensive use of word problems in introducing and teaching addition and subtraction. They also spent time developing children's counting strategies before teaching number facts. CB teachers had greater knowledge of word problem types and greater knowledge of their children's problem-solving strategies than did LCB teachers. Furthermore, CB teachers obtained this latter knowledge by observing their children in problem situations rather than by relying on tests or formal assessments. Children with CB teachers scored higher on word problem-solving achievement than did children with LCB teachers, but children from both types of classes did equally well on addition/subtraction number facts.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/dbca2b57bd9646d799308aa30c191d8e25c84b58",
+   "tldr": null,
+   "influential": 24,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4214808482",
+   "doi": "https://doi.org/10.1016/j.learninstruc.2022.101600",
+   "title": "Opening up the black box: Teacher competence, instructional quality, and students’ learning progress",
+   "year": 2022,
+   "cited_by": 539,
+   "authors": [
+    "Sigrid Blömeke",
+    "Armin Jentsch",
+    "Natalie Ross",
+    "Gabriele Kaiser",
+    "Johannes König"
+   ],
+   "venue": "Learning and Instruction",
+   "type": "article",
+   "abstract": "Existing research indicates inconsistent or at best weak predictive effects of teacher knowledge on student achievement. Data from Germany were used to examine the relation between teachers' content and pedagogical content knowledge, their perception, interpretation, and decision-making skills, the instructional quality implemented in class, and students' learning progression in mathematics. Rather than direct effects of teacher knowledge on students, we hypothesized an effect chain with multiple mediation processes while controlling for school type and student background. Multi-level modeling with 3496 students from 154 classrooms revealed a mediating role of teachers' skills and their instructional quality for the relation between teacher knowledge and students' learning progress. Effect sizes were medium to strong, and the model explained a large amount of variance. No direct effects of teachers’ knowledge on student progress were found. We discuss our findings with respect to the teacher-competence-as-a-continuum model and with respect to future research.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8a6e4f70cb785b5273dec1d908446aa9591c70a3",
+   "tldr": null,
+   "influential": 20,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S0959475222000214/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W1970592940",
+   "doi": "https://doi.org/10.1007/s11858-012-0429-7",
+   "title": "Assessment of teacher knowledge across countries: a review of the state of research",
+   "year": 2012,
+   "cited_by": 408,
+   "authors": [
+    "Sigrid Blömeke",
+    "Seán Delaney"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/224dacaae552bd5865c497fef12503e6fe6494de",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "http://hdl.handle.net/2262/86714"
+  },
+  {
+   "openalex": "https://openalex.org/W2026796636",
+   "doi": "https://doi.org/10.3102/0013189x12442801",
+   "title": "Learning Trajectory Based Instruction: Toward a Theory of Teaching",
+   "year": 2012,
+   "cited_by": 345,
+   "authors": [
+    "Paola Sztajn",
+    "Jere Confrey",
+    "P. Holt Wilson",
+    "Cynthia Edgington"
+   ],
+   "venue": "Educational Researcher",
+   "type": "article",
+   "abstract": "In this article, we propose a theoretical connection between research on learning and research on teaching through recent research on students’ learning trajectories (LTs). We define learning trajectory based instruction (LTBI) as teaching that uses students’ LTs as the basis for instructional decisions. We use mathematics as the context for our argument, first examining current research on LTs and then examining emerging research on how mathematics teachers use LTs to support their teaching. We consider how LTs provide specificity to four highly used frameworks for examining mathematics teaching, namely mathematical knowledge for teaching, task analysis, discourse facilitation practices, and formative assessment. We contend that by unifying various teaching frameworks around the science of LTs, LTBI begins to define a theory of teaching organized around and grounded in research on student learning. Thus, moving from the accumulation of various frameworks into a reorganization of the frameworks, LTBI provides an integrated explanatory framework for teaching.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e7c37a4ed42f0e0a6a1defb1e2dd95667ec264a2",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2076036792",
+   "doi": "https://doi.org/10.1007/bf03339063",
+   "title": "Die Untersuchung des professionellen Wissens deutscher Mathematik-Lehrerinnen und -Lehrer im Rahmen der COACTIV-Studie",
+   "year": 2008,
+   "cited_by": 334,
+   "authors": [
+    "Stefan Krauß",
+    "Michael Neubrand",
+    "Werner Friedrich Blum",
+    "Jürgen Baumert",
+    "Martin Brunner",
+    "Mareike Kunter",
+    "Alexander Jordan"
+   ],
+   "venue": "Journal für Mathematik-Didaktik",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ee0457c5c4168a20035b4069028e1ad1d4b1fdb1",
+   "tldr": null,
+   "influential": 18,
+   "oa_pdf": "https://doi.org/10.5283/epub.34277"
+  },
+  {
+   "openalex": "https://openalex.org/W155126191",
+   "doi": "https://doi.org/10.1177/016146810811000401",
+   "title": "Critical Friends Groups: The Possibilities and Limitations Embedded in Teacher Professional Communities Aimed at Instructional Improvement and School Reform",
+   "year": 2008,
+   "cited_by": 276,
+   "authors": [
+    "Marnie W. Curry"
+   ],
+   "venue": "Teachers College Record: The Voice of Scholarship in Education",
+   "type": "article",
+   "abstract": "Background/Context This study builds upon research on teacher professional communities and high school restructuring reforms. It employs a conceptual framework that draws upon theories of “community of practice” and “community of learners.” Purpose/Objective/Research Question/Focus of Study This study analyzes how teachers’ professional inquiry communities at the high school level constitute a resource for school reform and instructional improvement. Setting This research focused on a reforming, comprehensive urban public high school with site-based management. Population/Participants/Subjects This study investigates the practices of six school-based oral inquiry groups known as Critical Friends Groups (CFGs), which were selected as cases of mature professional communities. Twenty-five teachers and administrators participated as informants. Research Design This research involved a video-based, qualitative case study. Data Collection and Analysis Data included observations of CFG meetings, interviews with teachers and administrators, and document collection. Analysis entailed coding with qualitative software, development of analytic cross-CFG meta-matrices, discourse analytic techniques, and joint viewing of video records with informants. Findings/Results The author explores four particular design features of CFGs—their diverse menu of activities, their decentralized structure, their interdisciplinary membership, and their reliance on structured conversation tools called “protocols”—showing how these features carry within them endemic tensions that compel these professional communities to negotiate a complicated set of professional development choices. Conclusions/Recommendations The findings demonstrate how the enactment of design choices holds particular consequences for the nature and quality of teacher learning and school improvement. Although CFGs enhanced teachers’ collegial relationships, their awareness of research-based practices and reforms, their schoolwide knowledge, and their capacity to undertake instructional improvement, these professional communities offered an inevitably partial combination of supports for teacher professional development. In particular, CFGs exerted minimal influence on teachers’ pedagogical content knowledge. CFGs would benefit from regular and systematic metacognitive and process-oriented reflections to identify how their collaborative practices might optimally advance their “bottom line” goal of improving teacher pract",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7f4fe7d9bd21ea1bc8555c6dd140ef9bacea7107",
+   "tldr": null,
+   "influential": 36,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2575600720",
+   "doi": "https://doi.org/10.1080/19345747.2016.1273411",
+   "title": "The Impact of a Professional Development Program on Teachers' Mathematical Knowledge for Teaching, Instruction, and Student Achievement",
+   "year": 2017,
+   "cited_by": 275,
+   "authors": [
+    "Robin Tepper Jacob",
+    "Heather C. Hill",
+    "Douglas Lyman Corey"
+   ],
+   "venue": "Journal of Research on Educational Effectiveness",
+   "type": "article",
+   "abstract": "In this paper, we describe findings from a three-year evaluation of a well-developed mathematics professional development program that is commercially available on a wide scale. The professional development is designed to improve teachers' mathematical knowledge for teaching and to enable them to elicit more student thinking and reasoning during mathematics lessons. Specifically, it focused on helping teachers (a) learn more mathematics, (b) understand how children learn math, (c) use formative assessment to develop insight into what specific students know and do not know, and (d) develop effective classroom instructional strategies that enable student problem solving. Participants included 105 fourth- and fifth-grade teachers teaching in 19 low-income schools within a single district. Teachers were randomly assigned within schools either to a “business as usual” control group or to receive the professional development. The training consisted of a week-long summer institute and four to six in-service days during the school year. The training was run by full-time trained associates. We find some limited evidence of positive impacts on teachers' mathematical knowledge for teaching, but no effects on instructional practice or student outcomes.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/26392872793784fec69db35ca100a27ea3cc8589",
+   "tldr": null,
+   "influential": 14,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2948530858",
+   "doi": "https://doi.org/10.3102/0162373719849044",
+   "title": "Strengthening the Research Base That Informs STEM Instructional Improvement Efforts: A Meta-Analysis",
+   "year": 2019,
+   "cited_by": 234,
+   "authors": [
+    "Kathleen Lynch",
+    "Heather C. Hill",
+    "Kathryn E Gonzalez",
+    "Cynthia Pollard"
+   ],
+   "venue": "Educational Evaluation and Policy Analysis",
+   "type": "review",
+   "abstract": "We present results from a meta-analysis of 95 experimental and quasi-experimental pre-K–12 science, technology, engineering, and mathematics (STEM) professional development and curriculum programs, seeking to understand what content, activities, and formats relate to stronger student outcomes. Across rigorously conducted studies, we found an average weighted impact estimate of +0.21 standard deviations. Programs saw stronger outcomes when they helped teachers learn to use curriculum materials; focused on improving teachers’ content knowledge, pedagogical content knowledge, and/or understanding of how students learn; incorporated summer workshops; and included teacher meetings to troubleshoot and discuss classroom implementation. We discuss implications for policy and practice.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2651aab9eb7b0c50055f052e6e9bb995f62b0ffd",
+   "tldr": null,
+   "influential": 13,
+   "oa_pdf": "https://doi.org/10.26300/mng3-f427"
+  },
+  {
+   "openalex": "https://openalex.org/W2127751238",
+   "doi": "https://doi.org/10.1080/10986061003786349",
+   "title": "Advanced Mathematical Knowledge in Teaching Practice: Perceptions of Secondary Mathematics Teachers",
+   "year": 2010,
+   "cited_by": 226,
+   "authors": [
+    "Rina Zazkis",
+    "Роза Лейкин"
+   ],
+   "venue": "Mathematical Thinking and Learning",
+   "type": "article",
+   "abstract": "For the purpose of our research we define Advanced Mathematical Knowledge (AMK) as knowledge of the subject matter acquired during undergraduate studies at colleges or universities. We examine the responses of secondary school teachers about their usage of AMK in teaching. We find that the majority of teachers focus on the purposes and advantages of their AMK for student learning, such as personal confidence, the ability to make connections, and to respond to students' questions; only a few provide content-specific examples. We conclude with a call for a more articulated relationship between AMK and mathematical knowledge for teaching.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/dc2724be6714a58b9b0772e35dde1cc9507de0f3",
+   "tldr": null,
+   "influential": 7,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1575656879",
+   "doi": null,
+   "title": "Reformed Teaching Observation Protocol (RTOP) Reference Manual. Technical Report.",
+   "year": 2000,
+   "cited_by": 211,
+   "authors": [
+    "Michael D. Piburn",
+    "Daiyo Sawada"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "other",
+   "abstract": "The Reformed Teaching Observation Protocol (RTOP) was created by the Evaluation Group of the Arizona Collaborative for Excellence in the Preparation of Teachers (ACEPT) as an observational instrument designed to measure \"reformed\" teaching. This document is a guide to its use. The theoretical concepts that guided the development of the instrument are presented, as are reliability and validity information. In addition, the results of an exploratory factor analysis of the RTOP are presented. The RTOP, developed in 1998 and 1999, was used on all courses in the Fall 1999 evaluation of the ACEPT program. Results show that the RTOP is highly worthwhile in the study of mathematics and science classrooms in middle and high schools, colleges, and universities. With appropriate training, it is possible to achieve very high interrater reliability with the instrument. RTOP scores predict student learning in mathematics and science classrooms at all levels. Analysis of the RTOP suggests that it is largely a uni-factorial instrument that taps a single construct of inquiry. A finer-scale analysis lends new meaning to the phrases \"pedagogical content knowledge: and \"community of learners.\" The instrument seems to be able to measure what it purports to measure, reformed teaching. An appendix contains the RTOP. (Contains 17 references.)",
+   "groups": [
+    "outcomes"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2008206803",
+   "doi": "https://doi.org/10.1007/s11092-013-9157-y",
+   "title": "Development and use of a test instrument to measure biology teachers’ content knowledge (CK) and pedagogical content knowledge (PCK)",
+   "year": 2013,
+   "cited_by": 186,
+   "authors": [
+    "Melanie Jüttner",
+    "William John Boone",
+    "Soonhye Park",
+    "Birgit Jana Neuhaus"
+   ],
+   "venue": "Educational Assessment, Evaluation and Accountability",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4b6847d1fae716d3248299a6c25e4cc9ce302229",
+   "tldr": "The results indicate that the instruments measured teachers’ CK and PCK in an objective, valid, and reliable way, and suggests that the new instruments can be used in combination with classroom observations to examine teaching quality and further its relation to student learning.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2077493840",
+   "doi": "https://doi.org/10.1007/s10763-006-9053-8",
+   "title": "Effective Professional Development in Science and Mathematics Education: Teachers' and Facilitators' Views",
+   "year": 2006,
+   "cited_by": 176,
+   "authors": [
+    "Meredith Park Rogers",
+    "Sandra K. Abell",
+    "John K. Lannin",
+    "Chia-Yu Wang",
+    "Kusalin Musikul",
+    "David Barker",
+    "Shannon Dingman"
+   ],
+   "venue": "International Journal of Science and Mathematics Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bc1599eabc05c5c97006473a9311417b431456b2",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2093108862",
+   "doi": "https://doi.org/10.1080/15391523.2012.10782595",
+   "title": "Impact of Online Professional Development or Teacher Quality and Student Achievement in Fifth Grade Mathematics",
+   "year": 2012,
+   "cited_by": 171,
+   "authors": [
+    "Sheralyn Dash",
+    "Raquel Magidin de Kramer",
+    "Laura M. O’Dwyer",
+    "Jessica Masters",
+    "Michael Russell"
+   ],
+   "venue": "Journal of Research on Technology in Education",
+   "type": "article",
+   "abstract": "Despite the ever-increasing number of online professional development (OPD) programs, relatively few studies have been conducted to examine the efficacy of such programs for teachers and students. This manuscript presents findings from an impact study of OPD courses infractions, algebraic thinking, and measurement on 79 fifth grade teachers’ pedagogical content knowledge and pedagogical practices as well as their students’ mathematics achievement. The OPD courses were offered one course per semester for three semesters, and each course comprised 1 week of orientation and 6 weeks of course content. Overall, teachers participated in more than approximately 70 hours of OPD. The research findings showed that teachers who had been randomly assigned to the experimental group had significantly greater gains in scores for pedagogical content knowledge and pedagogical practices than teachers in the control group. Nevertheless, the positive changes in teacher outcomes did not translate to any meaningful differences in students’ mathematics achievement.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/cc09b9533eaaf43e3a3e81ee8f659f15ab8951f5",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3016152979",
+   "doi": "https://doi.org/10.1007/s11858-020-01151-z",
+   "title": "Competence as a continuum in the COACTIV study: the “cascade model”",
+   "year": 2020,
+   "cited_by": 159,
+   "authors": [
+    "Stefan Krauß",
+    "Georg Bruckmaier",
+    "Alfred Lindl",
+    "Sven Hilbert",
+    "Karin Binder",
+    "Nicole Steib",
+    "Werner Friedrich Blum"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/563c117953641b09774831f26bde78c163118190",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.5283/epub.50106"
+  },
+  {
+   "openalex": "https://openalex.org/W2165280122",
+   "doi": "https://doi.org/10.1080/10986060701360944",
+   "title": "The Problem-Solving Cycle: A Model to Support the Development of Teachers' Professional Knowledge",
+   "year": 2007,
+   "cited_by": 140,
+   "authors": [
+    "Karen Koellner",
+    "Jennifer K. Jacobs",
+    "Hilda Borko",
+    "Craig Schneider",
+    "Mary Ellen Pittman",
+    "Eric Eiteljorg",
+    "Kim Bunning",
+    "Jeffrey A. Frykholm"
+   ],
+   "venue": "Mathematical Thinking and Learning",
+   "type": "article",
+   "abstract": "This article focuses on the Problem-Solving Cycle (PSC), a model of professional development designed to assist teachers in supporting their students' mathematical reasoning. Each PSC is a series of three interrelated workshops in which teachers share a common mathematical and pedagogical experience, organized around a rich mathematical task. Throughout the workshops, teachers delve deeply into issues involving mathematical content, pedagogy, and student thinking as they pertain to the selected task. We analyze this professional development model in relation to the ways it supports the development of content and pedagogical content knowledge. We highlight the ways in which specific knowledge strands are foregrounded during each of the three PSC workshops, while also demonstrating their interconnectedness. The improvement of students' opportunities to learn mathematics depends fundamentally on teachers' skill and knowledge. No curriculum or framework is self-enacting, nostudents self-teaching. Moreover, teachers are often expected to teach mathematical topics and skills in ways substantially different from the ways in which they themselves learned that content.… Hence, if students' learning is to improve, teachers' professional learning opportunities are key. (Boaler & Humphreys, 2005 Boaler, J. and Humphreys, C. 2005. Connecting mathematical ideas: Middle school video cases to support teaching and learning., Portsmouth, NH: Heinemann. [Google Scholar])",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/114ad579ab8acc5ae2269b40d9056eb31ba260c5",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2924962131",
+   "doi": "https://doi.org/10.1177/2332858419839702",
+   "title": "The Construct Validation of the Math Anxiety Scale for Teachers",
+   "year": 2019,
+   "cited_by": 139,
+   "authors": [
+    "Colleen M. Ganley",
+    "Robert C. Schoen",
+    "Mark LaVenia",
+    "Amanda M. Tazaz"
+   ],
+   "venue": "AERA Open",
+   "type": "article",
+   "abstract": "Past research indicates that teacher math anxiety is related to student outcomes and can be decreased through intervention. However, there is little research on this topic, partially due to a lack of math anxiety measures validated for use with practicing teachers. In this study of 399 elementary school teachers, we report on the construct validation of the Math Anxiety Scale for Teachers. Factor analyses support a distinction between components of general math anxiety and anxiety about teaching math. Math anxiety scores correlate with other teacher characteristics in expected ways: higher math anxiety is associated with lower mathematical knowledge for teaching, more traditional beliefs about math teaching and learning, being a lower elementary school teacher, and a lack of math-specific teaching credentials. The 15-item Math Anxiety Scale for Teachers can be administered efficiently in large-scale studies and may support advances in research exploring relations among practicing teachers’ math anxiety, instruction, and student learning.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f852d72623cf9a632b0271b449ebcb41372286fe",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://journals.sagepub.com/doi/pdf/10.1177/2332858419839702"
+  },
+  {
+   "openalex": "https://openalex.org/W1486549429",
+   "doi": "https://doi.org/10.1108/20468251211224181",
+   "title": "Mathematics lesson study in the United States: Current status and ideas for conducting high quality and effective lesson study",
+   "year": 2012,
+   "cited_by": 135,
+   "authors": [
+    "Makoto Yoshida"
+   ],
+   "venue": "International Journal for Lesson and Learning Studies",
+   "type": "article",
+   "abstract": "Purpose Teachers in the USA have been conducting lesson study for more than ten years since it was introduced from Japan in the late 1990s. Although interest in conducting lesson study in the USA is still strong and greater numbers of teachers have become involved in this professional learning, there are significant obstacles to conducting high quality and effective lesson study that enhances teachers’ content and pedagogical knowledge, as well as improving their instruction and student learning in classrooms. Because of the needs of improvement in lesson study in the USA, so it can be administered effectively and sustained, the purpose of this paper is to discuss the current status of lesson study in the USA, what high quality and effective lesson study is, and what ideas might be help to improve lesson study in the USA. Design/methodology/approach In this paper, issues that are common barriers to conducting effective lesson study, such as: US teachers’ misunderstanding or lack of understanding of lesson study; teachers’ insufficient knowledge of content, pedagogical content, curriculum knowledge; lack of support from administrators for lesson study; non‐systematic approach to implement lesson study; and having short‐sighted vision to conduct lesson study will be discussed. The discussions are based on the author's 12 years of experience working with teachers, schools, and school districts in the USA, interactions and information exchanges with other lesson study educators and researchers and professional development coordinators in schools and districts in the USA, and existing research documents in the USA. Through this discussion, the author attempts to provide suggestions for improving lesson study in the USA. Findings In order for lesson study to be successful, teachers need to think of lesson study as a way to improve their own learning as well as student learning. Spending more time studying mathematical content and curriculum, developing a strong pedagogical content knowledge with colleagues, and establishing a professional community of learning through lesson study will help it to be effective for improving classroom teaching and learning. Originality/value The paper provides some helpful suggestions for improving quality and effectiveness of lesson study in order to improve: classroom teaching – teacher's content, pedagogical content and curriculum knowledge; and student learning. The paper is particularly valuable for lesson study practitioners",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/676be8708c39d51f36a198501812008b0a27c249",
+   "tldr": null,
+   "influential": 7,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2558811055",
+   "doi": "https://doi.org/10.1155/2016/6068930",
+   "title": "Pedagogical Content Knowledge-Guided Lesson Study: Effects on Teacher Competence and Students’ Achievement in Chemistry",
+   "year": 2016,
+   "cited_by": 128,
+   "authors": [
+    "John Lou S. Lucenario",
+    "Rosanelia T. Yangco",
+    "Amelia E. Punzalan",
+    "Allen A. Espinosa"
+   ],
+   "venue": "Education Research International",
+   "type": "article",
+   "abstract": "This study aimed to investigate the effectiveness of Pedagogical Content Knowledge-Guided Lesson Study (PCKLS) as an intervention to develop PCK competencies among teachers and consequently enhance student achievement in terms of conceptual understanding and problem-solving skills. Using quasi-experimental design, teacher competencies and student achievement in the PCKLS group and the conventional group were compared. In the PCKLS group, the intervention involved planning the lesson by the research team, teaching the planned lesson while PCK observations were made by the researcher and another teacher from the group, including a feedback meeting, implementing the improvements in the reteach stage of the lesson study cycle by another teacher from the research team, and, finally, revising lesson plans based on the consolidated suggestions for improvement. Analyses of data showed that there was a significant difference in the science teacher competencies of the PCKLS group teacher respondents compared to those of the conventional group. Also, student respondents showed a significant increase on mean scores in terms of conceptual understanding and problem-solving skills. Therefore, it was concluded that PCKLS was an effective method to develop the teachers’ PCK competencies and student achievement in terms of conceptual understanding and problem solving. This study recommends that this intervention be used across chemistry topics and in other science classes such as Biology, Earth and Environmental Science, Physics, and Mathematics.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5c4cab15fb6963b1489b8ecd4faa00d4ade8a362",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://downloads.hindawi.com/journals/edri/2016/6068930.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2984751899",
+   "doi": "https://doi.org/10.1177/0022487119886290",
+   "title": "Does Teacher Learning Last? Understanding How Much Teachers Retain Their Knowledge After Professional Development",
+   "year": 2019,
+   "cited_by": 127,
+   "authors": [
+    "Shuangshuang Liu",
+    "Geoffrey Phelps"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "Teacher professional development (PD) is seen as a promising intervention to improve teacher knowledge, instructional practice, and ultimately student learning. While research finds instances of significant program effects on teacher knowledge, little is known about how long these effects last. If teachers forget what is learned, the contribution of the intervention will be diminished. Using a large-scale data set, this study examines the sustainability of gains in teachers’ content knowledge for teaching mathematics (CKT-M). Results show that there is a negative rate of change in CKT after teachers complete the training, suggesting that the average score gain from the program is lost in just 37 days. There is, however, variation in how quickly knowledge is lost, with teachers participating in summer programs losing more rapidly than those who attend programs that occur during school years. The implications of these findings on designing and evaluating PD programs are discussed.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6b0fd9d9382c9b6ddebd0ba8f93742c2cd2331b4",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://journals.sagepub.com/doi/pdf/10.1177/0022487119886290"
+  },
+  {
+   "openalex": "https://openalex.org/W1924522350",
+   "doi": "https://doi.org/10.1080/0020739x.2015.1078001",
+   "title": "Making mathematics and science integration happen: key aspects of practice",
+   "year": 2015,
+   "cited_by": 127,
+   "authors": [
+    "Máire Ní Ríordáin",
+    "Jennifer Johnston",
+    "Gráinne Walshe"
+   ],
+   "venue": "International Journal of Mathematical Education in Science and Technology",
+   "type": "article",
+   "abstract": "The integration of mathematics and science teaching and learning facilitates student learning, engagement, motivation, problem-solving, criticality and real-life application. However, the actual implementation of an integrative approach to the teaching and learning of both subjects at classroom level, with in-service teachers working collaboratively, at second-level education, is under-researched due to the complexities of school-based research. This study reports on a year-long case study on the implementation of an integrated unit of learning on distance, speed and time, within three second-level schools in Ireland. This study employed a qualitative approach and examined the key aspects of practice that impact on the integration of mathematics and science teaching and learning. We argue that teacher perspective, teacher knowledge of the ‘other subject’ and of technological pedagogical content knowledge (TPACK), and teacher collaboration and support all impact on the implementation of an integrative approach to mathematics and science education.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ad4fd4c83d4b981ce8f9822f5c20f9438ae909e7",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": "http://hdl.handle.net/10379/13658"
+  },
+  {
+   "openalex": "https://openalex.org/W95575603",
+   "doi": "https://doi.org/10.1007/978-3-319-04993-9_16",
+   "title": "Facilitating Video-Based Professional Development: Planning and Orchestrating Productive Discussions",
+   "year": 2014,
+   "cited_by": 105,
+   "authors": [
+    "Hilda Borko",
+    "Jennifer K. Jacobs",
+    "Nanette Seago",
+    "Charmaine Mangram"
+   ],
+   "venue": "Advances in mathematics education",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8691440c82d184f52b477f1ec7c97eec5d25c8f6",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3097618032",
+   "doi": "https://doi.org/10.3390/su12219050",
+   "title": "Indonesian Science, Mathematics, and Engineering Preservice Teachers’ Experiences in STEM-TPACK Design-Based Learning",
+   "year": 2020,
+   "cited_by": 137,
+   "authors": [
+    "Ching Sing Chai",
+    "Yuli Rahmawati",
+    "Morris Siu–Yung Jong"
+   ],
+   "venue": "Sustainability",
+   "type": "article",
+   "abstract": "This paper presents Indonesian preservice teachers’ experiences in designing a Science Technology Engineering and Mathematics-Technological Pedagogical Content Knowledge (STEM-TPACK) learning website. The framework of TPACK was expanded to include all STEM subjects for the synthesis of the theoretical/design framework. The STEM-TPACK framework is further epitomized as a replicable website to support preservice teachers in designing STEM lesson activities. The framework is also employed to examine preservice teachers’ efficacies and experiences in learning how to design the learning website. Thirty-seven second- and third-year Indonesian preservice teachers from science, mathematics, computer science, and engineering backgrounds formed interdisciplinary groups to design the STEM-TPACK website based on the current secondary school curricula. Data were collected from TPACK-STEM questionnaires, interviews, reflective journals, and observation. The preservice teachers’ efficacy for their STEM-TPACK developed significantly, with large effect sizes, after they co-designed the websites. The results also indicate that the preservice teachers faced challenges in communicating their discipline-based content knowledge when developing the STEM projects. Contextualizing and connecting their content knowledge with real-world design challenges was also difficult for them. Consequently, the preservice teachers realized that teaching is a complex matter, especially when they need to integrate the different disciplines for STEM education. However, this was viewed in a positive light for professional development. This study implies that preservice teachers may benefit from learning by design, employing the TPACK framework in the social setting of interdisciplinary STEM communities.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2d4b9dee00738fa912165e18b507d7fbd9b19aff",
+   "tldr": "Indonesian preservice teachers’ experiences in designing a Science Technology Engineering and Mathematics-Technological Pedagogical Content Knowledge (STEM-TPACK) learning website implies that preservices may benefit from learning by design, employing the TPACK framework in the social setting of interdisciplinary STEM communities.",
+   "influential": 5,
+   "oa_pdf": "https://www.mdpi.com/2071-1050/12/21/9050/pdf?version=1604063469"
+  },
+  {
+   "openalex": "https://openalex.org/W3157874875",
+   "doi": "https://doi.org/10.1007/s10649-021-10038-z",
+   "title": "Pre-service secondary teachers’ pedagogical content knowledge for the teaching of mathematical modelling",
+   "year": 2021,
+   "cited_by": 115,
+   "authors": [
+    "Gilbert Greefrath",
+    "Hans-Stefan Siller",
+    "Heiner Klock",
+    "Raphael Wess"
+   ],
+   "venue": "Educational Studies in Mathematics",
+   "type": "article",
+   "abstract": "The article deals with the pedagogical content knowledge of mathematical modelling as part of the professional competence of pre-service teachers. With the help of a test developed for this purpose from a conceptual model, we examine whether this pedagogical content knowledge can be promoted in its different facets—especially knowledge about modelling tasks and about interventions—by suitable university seminars. For this purpose, the test was administered to three groups in a seminar for the teaching of mathematical modelling: (1) to those respondents who created their own modelling tasks for use with students, (2) to those trained to intervene in mathematical modelling processes, and (3) participating students who are not required to address mathematical modelling. The findings of the study—based on variance analysis—indicate that certain facets (knowledge of modelling tasks, modelling processes, and interventions) have increased significantly in both experimental groups but to varying degrees. By contrast, pre-service teachers in the control group demonstrated no significant change to their level of pedagogical content knowledge.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/77e157dade386fec0b1dca821e5561b4a6c0b761",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10649-021-10038-z.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4392811664",
+   "doi": "https://doi.org/10.1007/s10639-024-12614-1",
+   "title": "Understanding pre-service mathematics teachers’ intentions to use GeoGebra: The role of technological pedagogical content knowledge",
+   "year": 2024,
+   "cited_by": 102,
+   "authors": [
+    "Esra YILDIZ",
+    "İbrahim Arpacı"
+   ],
+   "venue": "Education and Information Technologies",
+   "type": "article",
+   "abstract": "The research investigated the “Technological Pedagogical Content Knowledge” (TPACK) of pre-service mathematics teachers and its impact on their sustained intention to utilize GeoGebra in teaching mathematics. This study introduced a novel research model by extending the “Unified Theory of Acceptance and Use of Technology” (UTAUT) with TPACK. Through “Structural Equation Modeling” (SEM) applied to data collected from 205 pre-service teachers, the research model was evaluated. The results revealed that factors like effort expectancy, social influence, performance expectancy, and TPACK significantly predicted the continuous use intention of GeoGebra. However, no substantial relationship was found concerning facilitating conditions. The findings have managerial and practical implications for academics, teachers, principals, and decision-makers promoting the use of GeoGebra in educational settings.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/06f5188e3210b61eedca6f81e9d3a1f9b130470a",
+   "tldr": "The research investigated the “Technological Pedagogical Content Knowledge” of pre-service mathematics teachers and its impact on their sustained intention to utilize GeoGebra in teaching mathematics and revealed that factors like effort expectancy, social influence, performance expectancy, and TPACK significantly predicted the continuous use intention of GeoGebra.",
+   "influential": 3,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10639-024-12614-1.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2985450870",
+   "doi": "https://doi.org/10.1007/978-3-030-18811-5_14",
+   "title": "Inequalities in Teacher Knowledge in South Africa",
+   "year": 2019,
+   "cited_by": 95,
+   "authors": [
+    "Nick Taylor"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/61af54f28d9dfb578fb9e336f221b0d6074d948b",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3030916164",
+   "doi": "https://doi.org/10.3389/feduc.2020.00059",
+   "title": "Teacher Expertise and Professional Vision: Examining Knowledge-Based Reasoning of Pre-Service Teachers, In-Service Teachers, and School Principals",
+   "year": 2020,
+   "cited_by": 87,
+   "authors": [
+    "Andreas Gegenfurtner",
+    "Doris Lewalter",
+    "Erno Lehtinen",
+    "Maria Schmidt",
+    "Hans G Gruber"
+   ],
+   "venue": "Frontiers in Education",
+   "type": "article",
+   "abstract": "Classroom professional vision is a teaching skill that refers to the ability of teachers to rapidly notice information in class and engage in knowledge-based reasoning about the noticed information. Knowledge-based reasoning includes three interrelated processes: description, explanation, and prediction. The present study aimed to examine how pre-service teachers, in-service teachers, and school principals differed in these three reasoning processes after viewing classroom photographs with varying presentation time and interactional complexity. A 3 × 2 × 4 factorial design was used. Teacher expertise (pre-service teachers vs. in-service teachers vs. school principals) was a between-group factor, presentation time (1 vs. 3 s) and complexity (teacher vs. dyad vs. small group vs. whole class) were within-group factors. Analysis of verbal reports suggested that in-service teachers and school principals used significantly more episodic knowledge, content knowledge, and pedagogical content knowledge in their reasoning than pre-service teachers did. Explanations with mathematical content knowledge were more frequent for in-service teachers, for shorter rather than longer presentation times, and for photographs showing the teacher only. Explanations with pedagogical content knowledge were more frequent for in-service teachers, for shorter rather than longer presentation times, and for photographs showing a small group. Across time and complexity, school principals verbalized less frequently what they noticed. In-service teachers and school principals verbalized significantly more self-monitoring and more predictions of teacher actions than pre-service teachers. The study findings contribute to the growing body of evidence on classroom professional vision, teacher noticing, and visual teacher expertise, and provide initial evidence on expert teachers' frequent metacognitive self-monitoring.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b7e34c9be6bf71a9002880c6f07a71d423c2048b",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://www.frontiersin.org/articles/10.3389/feduc.2020.00059/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4392129211",
+   "doi": "https://doi.org/10.1016/j.tate.2024.104532",
+   "title": "Enhancing pre-service teachers’ technological pedagogical content knowledge (TPACK): Utility-value interventions support knowledge integration",
+   "year": 2024,
+   "cited_by": 86,
+   "authors": [
+    "Iris Backfisch",
+    "Leonie Sibley",
+    "Andreas Lachner",
+    "Kenneth Tulku Kirchner",
+    "Christoff Hische",
+    "Katharina Scheiter"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "For meaningful technology-enhanced teaching, teachers need to systematically integrate the basic components of content, pedagogical and technological knowledge. To motivationally foster knowledge integration, we tested the effectiveness of a utility-value intervention in two experiments (laboratory: N = 43, online: N = 115) within German pre-service teacher education. Teachers randomly either received the utility-intervention or not. Afterwards all teachers were asked to learn essential aspects on teaching mathematics with technologies using an online learning environment. We did not find an effect on learning and motivation. Epistemic network analyses revealed that the intervention group realized more integration processes than the control group.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/603ea48429ce20f8506f845844afe1dda798c6d0",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://doi.org/10.1016/j.tate.2024.104532"
+  },
+  {
+   "openalex": "https://openalex.org/W3029487965",
+   "doi": "https://doi.org/10.1007/s10648-020-09536-y",
+   "title": "Student Teachers’ and Experienced Teachers’ Professional Vision of Students’ Understanding of the Rational Number Concept",
+   "year": 2020,
+   "cited_by": 85,
+   "authors": [
+    "Maikki Pouta",
+    "Erno Lehtinen",
+    "Tuire Palonen"
+   ],
+   "venue": "Educational Psychology Review",
+   "type": "article",
+   "abstract": "The aim of this study was to investigate differences in student teachers’ and experienced teachers’ professional vision in natural settings and to elicit clues of the relation of in-the-moment noticing and instruction quality of students’ understanding of rational number concept. Rational number concept challenges both students and teachers because of natural number bias that learning of rational numbers is vulnerable to. Accurate professional vision and adequate instructions are needed to enhance students’ understanding of rational number concept. Mobile eye-tracking technique enables video recording of natural teaching situations from a teacher’s perspective with more specific information of teacher’s in-the-moment noticing. Combined with cued retrospective reporting, this approach can gather more explicit evidence of teachers’ professional vision and instructions. Results indicated that both student teachers and experienced teachers attended to mathematical and fraction-related aspect similarly but differed in interpreting and instructing students’ fraction understanding. Student teachers made more advanced interpretations but their instructions were less adequate, whereas among experienced teachers, it was just the opposite. Furthermore, student teachers made more attempts to shared attention when using fraction understanding non-supporting instructions, whereas experienced teachers’ attempts to shared attention were related to fraction understanding supporting instructions. Results indicate student teachers’ difficulty to transfer pedagogical content knowledge from noticing to actions and experienced teachers to have more enhanced in-the-moment professional vision and its application to teaching. Practical implications for teacher training as well as methodological decisions of in-the-moment professional vision studies in natural settings are discussed.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b9f80a1153f1cb0ea04794178d590c02513d44e1",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.1007/s10648-020-09536-y"
+  },
+  {
+   "openalex": "https://openalex.org/W2947569291",
+   "doi": "https://doi.org/10.22342/jme.10.2.7326.185-202",
+   "title": "EXAMINING PROSPECTIVE TEACHERS’ BELIEF AND PEDAGOGICAL CONTENT KNOWLEDGE TOWARDS TEACHING PRACTICE IN MATHEMATICS CLASS: A CASE STUDY",
+   "year": 2019,
+   "cited_by": 84,
+   "authors": [
+    "Muhtarom Muhtarom",
+    "Dwi Juniati",
+    "Tatag Yuli Eko Siswono"
+   ],
+   "venue": "Journal on Mathematics Education",
+   "type": "article",
+   "abstract": "Beliefs and pedagogical content knowledge (PCK) are two factors influencing teaching practice in the classroom. This research aims to describe the beliefs and PCK of the prospective mathematics teachers and the relationship between the two factors on the teaching practices in the mathematics classroom. Participant in this research includes a prospective teacher who has taken a micro teaching subject and has good communication skill. Data were collected through interview and video analysis on the teaching practice in the classroom. The data obtained were coded, simplified, presented, and triangulated for the credibility and concluded. The result of the research shows that the prospective teachers who hold a constructivist belief view mathematics as a dynamic knowledge which evolves and is regarded as the space of creation for humans. Their beliefs on the nature of mathematics support the belief in the teaching-learning process in mathematics classrooms. Furthermore, a good understanding of the prospective teachers have on the components of the PCK has been sufficient, which can be identified in every step of practical activities in the classroom. More elaboration on the relationship between the belief and PCK is presented in this research.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/faa133974338e1737e529e0bc877438f4765b42e",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://ejournal.unsri.ac.id/index.php/jme/article/download/7326/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3018140769",
+   "doi": "https://doi.org/10.1016/j.jmathb.2020.100779",
+   "title": "Preservice teachers learning to teach proof through classroom implementation: Successes and challenges",
+   "year": 2020,
+   "cited_by": 82,
+   "authors": [
+    "Orly Buchbinder",
+    "Sharon McCrone"
+   ],
+   "venue": "The Journal of Mathematical Behavior",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/44116e54a131af31e347a1283947f1d6cd4d4e74",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/am/pii/S0732312320300432"
+  },
+  {
+   "openalex": "https://openalex.org/W4311612455",
+   "doi": "https://doi.org/10.3389/fpsyg.2022.1057730",
+   "title": "Identifying and dealing with student errors in the mathematics classroom: Cognitive and motivational requirements",
+   "year": 2022,
+   "cited_by": 81,
+   "authors": [
+    "Jessica Hoth",
+    "Macarena Larraín",
+    "Gabriele Kaiser"
+   ],
+   "venue": "Frontiers in Psychology",
+   "type": "article",
+   "abstract": "Introduction: Mathematics classrooms are typically characterized by considerable heterogeneity with respect to students' knowledge and skills. Mathematics teachers need to be highly attentive to students' thinking, learning difficulties, and any misconceptions that they may develop. Identification of potential errors and appropriate ways to approach them is crucial for attaining positive learning outcomes. This paper explores which knowledge and affective-motivational skills teachers most require to effectively identify and approach students' errors. Methods: To address this research question within the German follow-up study of the Teacher Education and Development Study in Mathematics (TEDS-M), 131 primary school mathematics teachers' ability to identify students' errors was assessed based on (a) a digitalized speed test showing different students' solutions in a written notation and (b) three video vignettes that showed different scenes from mathematics classes. These scenes dealt, among other things, with children who struggled with the lesson's mathematical content. Teachers were asked to analyze students' thinking and to determine how best to react. In addition, teachers' mathematics pedagogical content knowledge, mathematical content knowledge, and beliefs were assessed in separate tests and served as predictors for teachers' abilities to identify, analyze, and deal with students' errors. Results: The results indicate that all components are interrelated. However, path analysis reveals that teachers' ability to deal with students' errors is mainly predicted by their constructivist beliefs while their ability to quickly identify typical students' errors is largely dependent on their mathematics content knowledge. Discussion: The results show the central filtering function of beliefs. Teachers who believe that students must shape and create their own learning processes are more successful in perceiving and analyzing student errors in classroom situations. They may understand errors as learning opportunities and - thus - pay specific attention to these occurrences.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e33e36daddeb99d51eeda6c20e395efdc96926d6",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://www.frontiersin.org/articles/10.3389/fpsyg.2022.1057730/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4220948741",
+   "doi": "https://doi.org/10.1080/0020739x.2022.2052197",
+   "title": "Preservice mathematics teachers’ TPACK development when they are teaching polygons with geogebra",
+   "year": 2022,
+   "cited_by": 76,
+   "authors": [
+    "Büşra Kartal",
+    "Cengiz Çınar"
+   ],
+   "venue": "International Journal of Mathematical Education in Science and Technology",
+   "type": "article",
+   "abstract": "Technological Pedagogical Content Knowledge (TPACK) is defined as the teacher knowledge needed for effective technology integration. This study aimed to investigate preservice elementary mathematics teachers’ TPACK development. TPACK survey was administered to 33 preservice teachers (PSTs), and six of them were selected via maximum variation sampling to represent as different cases as possible based on their mathematical knowledge and technological self-assessment. These six PSTs implemented four technology-based lessons (two microteaching sessions in the mathematics teaching method course and two lessons in the student teaching). Participants’ TPACK levels were examined based on the development model proposed by Niess, M. L., Sadri, P., & Lee, K. (2007, April). Dynamic spreadsheets as learning technology tools: Developing teachers’ technology pedagogical content knowledge (TPCK). Paper presented at the meeting of the American Educational Research Association Annual Conference, Chicago, IL. Results showed that participants had not used technology effectively and efficiently in their microteaching sessions and the first lessons in their student teaching. After evaluating their first lessons in schools, PSTs improved their teaching considerably. We suggest giving more opportunities for PSTs to teach with technology in classrooms and to assess their teaching practices reflectively.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/999513e2102dc7c5cd5c797ffd91a434d4a6021a",
+   "tldr": "This study investigated preservice elementary mathematics teachers’ TPACK development and showed that participants had not used technology effectively and efficiently in their microteaching sessions and the first lessons in their student teaching.",
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2994042356",
+   "doi": "https://doi.org/10.1007/s10639-019-10044-y",
+   "title": "Effects of Geogebra supported micro teaching applications and technological pedagogical content knowledge (TPACK) game practices on the TPACK levels of prospective teachers",
+   "year": 2019,
+   "cited_by": 74,
+   "authors": [
+    "Kübra AÇIKGÜL",
+    "Recep Aslaner"
+   ],
+   "venue": "Education and Information Technologies",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/30a48e4495a16418aa75d747d84fef0e8250fc21",
+   "tldr": "It was determined all application processes increased prospective teachers’ TPACK efficacy and self-efficacy scores and in terms of group variable there is a statistically significant difference between prospective teachers' TCK and TPack efficacy levels.",
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3198826399",
+   "doi": "https://doi.org/10.3389/feduc.2021.683962",
+   "title": "Teachers’ Ability to Apply Their Subject-Specific Knowledge in Instructional Settings—A Qualitative Comparative Study in the Subjects Mathematics and Economics",
+   "year": 2021,
+   "cited_by": 73,
+   "authors": [
+    "Colin Jeschke",
+    "Christiane Kuhn",
+    "Aiso Heinze",
+    "Olga Zlatkin‐Troitschanskaia",
+    "Hannes Saas",
+    "Anke M. Lindmeier"
+   ],
+   "venue": "Frontiers in Education",
+   "type": "article",
+   "abstract": "To teach effectively, teachers need subject-specific knowledge, such as content knowledge and pedagogical content knowledge, but also an ability to apply that knowledge to master demanding classroom situations. However, there is no consensus in research whether this ability should be modeled as a subject-specific ability or as a generic ability. This question is important for effective teacher training and especially for out-of-field teaching. In this exploratory study, we investigate the subject-specificity of the ability to apply subject-specific knowledge with German secondary pre-service teachers who are equally trained to teach mathematics and economics. We administered paper-pencil tests for subject-specific knowledge in both subjects to 37 pre-service teachers. In addition, video vignettes of instructional situations were used to elicit their ability to apply that knowledge. N = 6 cases showed apt subject-specific knowledge in both subjects to be analyzed regarding knowledge application. Based on a qualitative analysis of 93 responses to the video vignettes, teachers’ ability to apply that knowledge was examined. Our findings indicate systematic qualitative differences in the pre-service teachers’ responses in mathematics and economics. The results favor a subject-specific conceptualization of teachers’ ability to apply subject-specific knowledge in instructional settings. This implies for teacher training that learning opportunities for promoting teachers’ ability to apply their subject-specific knowledge in instructional settings should be designed specifically for the subject that will be taught. Our study also suggests that out-of-field teachers require training in both knowledge and an ability to apply this knowledge in teaching another subject, as their ability to apply knowledge may not transfer from their field of expertise.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/baecd28e84be7f719c93407c31bded168b08f08b",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.frontiersin.org/articles/10.3389/feduc.2021.683962/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2990534844",
+   "doi": "https://doi.org/10.1007/s10857-019-09451-2",
+   "title": "Developing prospective teachers’ noticing and notions of productive struggle with video analysis in a mathematics content course",
+   "year": 2019,
+   "cited_by": 71,
+   "authors": [
+    "Hiroko Kawaguchi Warshauer",
+    "Christina Starkey",
+    "Christine A. Herrera",
+    "Shawnda Smith"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/95bc03e0505617104c7180db00175e4bbb29c26d",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2973079138",
+   "doi": "https://doi.org/10.1007/s11858-019-01088-y",
+   "title": "Pedagogical content knowledge in preservice preschool teachers and its association with opportunities to learn during teacher training",
+   "year": 2019,
+   "cited_by": 70,
+   "authors": [
+    "Joke Torbeyns",
+    "Sandy Verbruggen",
+    "Fien Depaepe"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4bda45d2a8fff4dab8a6e47332295e2269300523",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://lirias.kuleuven.be/retrieve/702410ad-966d-4dff-949c-10e20fd8e8c0"
+  },
+  {
+   "openalex": "https://openalex.org/W3151382865",
+   "doi": "https://doi.org/10.1515/edu-2020-0143",
+   "title": "Mathematics Teachers’ TPACK Development Based on an Online Course with Geogebra",
+   "year": 2021,
+   "cited_by": 67,
+   "authors": [
+    "Rafael Winícius da Silva Bueno",
+    "Diego Lieban",
+    "Clarissa Coragem Ballejo"
+   ],
+   "venue": "Open Education Studies",
+   "type": "article",
+   "abstract": "This paper aims to discuss the Technological Pedagogical Content Knowledge (TPACK) development by mathematics teachers (preservice and inservice) that participated in an online course for developing educational apps and puzzles with GeoGebra. Theoretical foundations are based on the authors Punya Mishra, Matthew J. Koehler et al, regarding TPACK framework and Margaret Niess et al regarding the development of TPACK by mathematics teachers. The research method is qualitative, and to analyze the thoughts and ideas discussed by the participants, we used the Discursive Textual Analysis. In this regard, three representative categories were used to build the following metatexts: instructional approaches, classroom environment management and teacher’s professional development. Through the Discursive Textual Analysis, it was possible to understand the participants concerns in creating different instructional approaches using Information and Communication Technologies, once they realized that dealing with digital natives requires pedagogical innovations, supported by new technologies, and new ways to configure and manage classroom environments permeated by digital resources.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/26c6a4570f6bcc85a4b5c2182be14f2b7c9499fc",
+   "tldr": "Through the Discursive Textual Analysis, it was possible to understand the participants concerns in creating different instructional approaches using Information and Communication Technologies, once they realized that dealing with digital natives requires pedagogical innovations, supported by new technologies, and new ways to configure and manage classroom environments permeated by digital resources.",
+   "influential": 3,
+   "oa_pdf": "https://www.degruyter.com/document/doi/10.1515/edu-2020-0143/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3158969179",
+   "doi": "https://doi.org/10.29333/ejmste/10883",
+   "title": "Assessing the Level of Secondary Mathematics Teachers’ Pedagogical Content Knowledge",
+   "year": 2021,
+   "cited_by": 65,
+   "authors": [
+    "Salma Saleh Moh’d",
+    "Jean Uwamahoro",
+    "Joachim Nzotungicimpaye",
+    "John Aluko Orodho"
+   ],
+   "venue": "Eurasia Journal of Mathematics, Science and Technology Education",
+   "type": "article",
+   "abstract": "This study reports mixed-methods research findings, which assesses the level of mathematics teachers’ pedagogical content knowledge (PCK) in selected secondary schools of Zanzibar. A Likert-scale questionnaire related to PCK self-assessment was administered to 69 teachers, 12 of whom were observed three times during lesson delivery in their respective mathematics classrooms. Both descriptive, inferential, and qualitative analyses were used. The study based on a questionnaire revealed that the level of mathematics teachers’ PCK was moderate. However, significant differences in the levels of PCK based on teacher’s education level and teaching experience were observed, while teachers’ specializations showed no significant differences in their PCK level. The findings based on observation indicate that the level of PCK in classroom practices is low. This indicates the teachers’ challenge in the implementation of PCK in classroom practices. There is, therefore, a need for more in-service training on raising teachers’ PCK levels, which will eventually lead to improved mathematics teaching and learning.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/cfde65e13c4808ca46e5bbbdd2584e70b012cddb",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://www.ejmste.com/download/assessing-the-level-of-secondary-mathematics-teachers-pedagogical-content-knowledge-10883.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4401477750",
+   "doi": "https://doi.org/10.1016/j.actpsy.2024.104432",
+   "title": "The relationship between technological pedagogical content knowledge and belief among preservice mathematics teachers",
+   "year": 2024,
+   "cited_by": 62,
+   "authors": [
+    "Riyan Hidayat",
+    "Zamzami Zainuddin",
+    "Nurul Hijja Mazlan"
+   ],
+   "venue": "Acta Psychologica",
+   "type": "article",
+   "abstract": "The increasing interest in exploring beliefs about teaching mathematics with technology has led educators to employ belief systems as a framework for understanding the impact of technology on math instruction. However, the complex nature of pre-service teachers' beliefs in teaching mathematics with technology involves various dimensions. This study aims to investigate the predictive relationship between Technological Pedagogical Content Knowledge (TPACK) sub-components and beliefs in teaching mathematics with technology, revealing a statistically significant direct impact. Utilizing a correlational research approach, we collected data from a cohort of 159 Malaysian pre-service teachers with a focus on mathematics education. Structural Equation Modelling (SEM) was employed to analyze the proposed model. The measurement model exhibited a satisfactory fit with the collected data. Notably, technological knowledge (25 %), technological pedagogical content knowledge (69 %), and technological content knowledge (39 %) significantly influence discovery learning, while technological knowledge (24 %), technological pedagogical content knowledge (74 %), and technological content knowledge (30 %) significantly influence multiple representations. This underscores the critical role of TPACK in shaping educators' perspectives and practices, providing a crucial avenue for enhancing technology integration in teaching mathematics.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3e20b7c5233b9c20013c82d82e3d694fae71e50e",
+   "tldr": "Investigation of the predictive relationship between Technological Pedagogical Content Knowledge sub-components and beliefs in teaching mathematics with technology reveals a statistically significant direct impact, underscoring the critical role of TPACK in shaping educators' perspectives and practices, providing a crucial avenue for enhancing technology integration in teaching mathematics.",
+   "influential": 1,
+   "oa_pdf": "https://doi.org/10.1016/j.actpsy.2024.104432"
+  }
+ ]
+}

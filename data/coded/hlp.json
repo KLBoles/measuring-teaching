@@ -10,13 +10,25 @@
   "summary": "The TeachingWorks high-leverage practices are a set of named teaching practices that beginning teachers should be able to do on day one, such as leading a group discussion or eliciting and interpreting student thinking. The list is not a scored instrument. It is a shared vocabulary that programs use to organize coursework, field experiences and assessments of candidates' practice. A separate set of high-leverage practices for special education was developed through the Council for Exceptional Children (CEC) and the CEEDAR Center.",
   "dimensions": [
     "Leading a group discussion",
-    "Explaining and modeling content, practices, and strategies",
-    "Eliciting and interpreting individual students' thinking",
+    "Explaining and modeling content",
+    "Eliciting, interpreting, and responding to student thinking",
+    "Acknowledging competence",
+    "Implementing norms and routines for discourse",
+    "Implementing organizational routines",
+    "Cultivating and maintaining a safe and productive learning environment",
     "Setting up and managing small group work",
-    "Checking student understanding during and at the conclusion of lessons",
-    "Providing oral and written feedback to students"
+    "Building respectful relationships",
+    "Communicating with families",
+    "Attending to identity in interactions with students and families",
+    "Learning about students",
+    "Setting learning goals",
+    "Preparing for teaching using instructional materials",
+    "Designing, adapting, and using formative assessments",
+    "Interpreting student work to inform instruction",
+    "Providing feedback to students",
+    "Analyzing instruction for the purpose of improving it"
   ],
-  "format": "A list of 19 practices with short descriptions (the dimensions above are selected examples, not the full list). There is no scale, scoring rule or rater training attached to the list itself. Teacher educators turn a chosen practice into a rubric, a performance task or a rehearsal protocol, so the measurement quality depends on that local tool.",
+  "format": "TeachingWorks' current list (revised 2026) has 18 practices; earlier versions, used in most published research, had 19 with somewhat different names. There is no scale, scoring rule or rater training attached to the list itself. Teacher educators turn a chosen practice into a rubric, a performance task or a rehearsal protocol, so the measurement quality depends on that local tool.",
   "practice_domains": [
     "Eliciting & interpreting student thinking",
     "Orchestrating discussion & discourse",
@@ -111,7 +123,7 @@
     "spt"
   ],
   "verify": [
-    "The count of 19 TeachingWorks practices and the exact wording of the example practices; check whether TeachingWorks has since revised the list.",
+    "The 18-practice list was checked on teachingworks.org on 2026-12-28. TeachingWorks says it was revised; research cited here used earlier versions of the list.",
     "The CEC special-education set is usually described as 22 HLPs in four domains; confirm before stating it on the site.",
     "Ball & Forzani's foundational papers on HLPs were not in the harvest and are not cited."
   ]

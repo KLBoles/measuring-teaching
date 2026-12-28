@@ -344,5 +344,68 @@
         }
       ]
     }
-  ]
+  ],
+  "coverage_intro": "This table looks at it from the other direction. For each practice domain, it lists the TEAM indicators that touch it and says how much of the domain those indicators capture. TEAM covers the content-general domains fairly well. The mathematics domains are where a TEAM observation leaves the most to the observer's judgment.",
+  "domain_coverage": {
+    "m-mkt": [
+      "Partial",
+      "Teacher Content Knowledge is TEAM's only subject-specific indicator, but it is inferred from one observed lesson, often by an observer who is not a mathematics specialist, and the rubric does not say what it looks like in mathematics. Specialized knowledge for teaching can be assessed directly with MKT/LMT or CKT items."
+    ],
+    "m-goals": [
+      "Partial",
+      "Standards and Objectives and Instructional Plans check that goals are stated, standards-aligned and sequenced from basic to complex. They do not ask whether goals target conceptual understanding, or whether plans anticipate how students will approach the task."
+    ],
+    "m-tasks": [
+      "Partial",
+      "Activities and Materials, Thinking and Problem-Solving work largely as feature checklists. A task can tick many boxes and still be low-demand, or start high-demand and be reduced in enactment. TEAM does not separate the demand of a task as written from the demand students experience."
+    ],
+    "m-eliciting": [
+      "Weak",
+      "Academic Feedback and Teacher Knowledge of Students rate visible behaviors such as circulating, adjusting and differentiating. TEAM does not assess whether a candidate notices and correctly interprets the mathematics in what students say and do, which can be measured before candidates have their own class."
+    ],
+    "m-discourse": [
+      "Partial",
+      "Questioning counts question types, frequency and wait time, and asks for a balance of students called on. A lesson can do well on these while never building a mathematical idea. TEAM does not ask whether questions press for justification, take up student ideas or connect strategies."
+    ],
+    "m-representations": [
+      "Partial",
+      "Presenting Instructional Content rewards clear presentation, examples and modeling, but it does not distinguish a clear explanation from a mathematically rich and precise one. Read literally, it can favour teacher modeling over students working on a task first."
+    ],
+    "m-equity": [
+      "Partial",
+      "Respectful Culture, Expectations, Grouping Students and the calling-on balance in Questioning touch this domain. TEAM does not examine whose mathematical ideas are taken up, or whether students are positioned as mathematically capable. A classroom can be warm while a few students do most of the reasoning."
+    ],
+    "g-management": [
+      "Strong",
+      "Managing Student Behavior, Lesson Structure and Pacing, and Environment cover this domain directly."
+    ],
+    "g-climate": [
+      "Strong",
+      "Respectful Culture, Expectations and Motivating Students cover relationships, expectations and climate directly."
+    ],
+    "g-activation": [
+      "Partial",
+      "Thinking, Problem-Solving, Activities and Materials, and Student Work address higher-order thinking, mainly as lists of thinking types and features rather than the depth of students' reasoning."
+    ],
+    "g-explaining": [
+      "Strong",
+      "Presenting Instructional Content is built around explanation, modeling, examples and sequencing."
+    ],
+    "g-discussion": [
+      "Partial",
+      "Questioning and Grouping Students cover question types, wait time, participation and group roles. TEAM says less about how a discussion builds on students' contributions."
+    ],
+    "g-assessment": [
+      "Partial",
+      "Academic Feedback covers feedback and monitoring during lessons, and Assessment covers assessment plans. Interpreting student work is not addressed directly."
+    ],
+    "g-planning": [
+      "Strong",
+      "Standards and Objectives, Instructional Plans, and Lesson Structure and Pacing cover planning directly."
+    ],
+    "g-students": [
+      "Partial",
+      "Teacher Knowledge of Students and Motivating Students mention students' interests, cultural heritage and differentiation. TEAM's Professionalism rubric, not covered here, may address communication with families."
+    ]
+  }
 }

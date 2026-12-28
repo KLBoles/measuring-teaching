@@ -1,0 +1,1961 @@
+{
+ "id": "m-goals",
+ "query": "((\"lesson planning\" OR \"lesson plan\" OR \"lesson plans\" OR \"learning goals\" OR \"anticipating student\" OR \"anticipate student\" OR \"planning instruction\")) AND (mathematics OR math OR mathematical)",
+ "harvested": "2026-12-28",
+ "counts": {
+  "pst": 1348,
+  "pst_measure": 526,
+  "outcomes": 1393,
+  "recent": 820
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W2086885113",
+   "doi": "https://doi.org/10.3102/00028312026004473",
+   "title": "Cognition and Improvisation: Differences in Mathematics Instruction by Expert and Novice Teachers",
+   "year": 1989,
+   "cited_by": 1089,
+   "authors": [
+    "Hilda Borko",
+    "Carol Livingston"
+   ],
+   "venue": "American Educational Research Journal",
+   "type": "article",
+   "abstract": "This study investigates the nature of pedagogical expertise by comparing the planning, teaching, and postlesson reflections of three student teachers (two secondary and one elementary) with those of the cooperating teachers with whom they were placed. Participants were observed teaching mathematics for 1 week of instruction and were interviewed prior to and following each lesson. Differences in the thinking and actions of these experts and novices were analyzed by perceiving teaching both as a complex cognitive skill and as improvisational performance Novices showed more time-consuming, less efficient planning, encountered problems when attempts to be responsive to students led them away from scripted lesson plans, and reported more varied, less selective postlesson reflections than experts. These differences were accounted for by the assumptions that novices’ cognitive schemata are less elaborate, interconnected, and accessible than experts’ and that their pedagogical reasoning skills are less well developed. We offer several recommendations for student teaching based on this analysis.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/940a9a391711f31cffbb53efc4b279269b6eb226",
+   "tldr": null,
+   "influential": 60,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1470412944",
+   "doi": "https://doi.org/10.1016/j.compedu.2015.08.005",
+   "title": "Robotics to promote elementary education pre-service teachers' STEM engagement, learning, and teaching",
+   "year": 2015,
+   "cited_by": 463,
+   "authors": [
+    "ChanMin Kim",
+    "Dongho Kim",
+    "Jiangmei Yuan",
+    "Roger B. Hill",
+    "Prashant Doshi",
+    "Chi Ngoc Thai"
+   ],
+   "venue": "Computers & Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b7640d7cc1b2f540f89a6eceb1b476e2cd9abc3d",
+   "tldr": "It is suggested that robotics can be used as a technology in activities designed to enhance teachers' STEM engagement and teaching through improved attitudes toward STEM.",
+   "influential": 28,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2090246671",
+   "doi": "https://doi.org/10.1016/j.tate.2009.09.012",
+   "title": "Investigating how and what prospective teachers learn through microteaching lesson study",
+   "year": 2009,
+   "cited_by": 419,
+   "authors": [
+    "Maria Lorelei Fernández"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2195de9bfeea1698e54defd5da88054d6308461a",
+   "tldr": null,
+   "influential": 22,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W164674736",
+   "doi": "https://doi.org/10.1007/978-1-4419-0594-9_9",
+   "title": "Using Designed Instructional Activities to Enable Novices to Manage Ambitious Mathematics Teaching",
+   "year": 2009,
+   "cited_by": 402,
+   "authors": [
+    "Magdalene Lampert",
+    "Heather L. Beasley",
+    "Hala N. Ghousseini",
+    "Elham Kazemi",
+    "Megan Loef Franke"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/41aa59dbd48ddcf75eb36c4e4a06e03dc0da8b44",
+   "tldr": "It is argued that teaching novices to do routines that structure teacher–student–content relationships over time to accomplish ambitious goals could both maintain and reduce the complexity of what they need to learn to do to carry out this work successfully.",
+   "influential": 17,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2998678747",
+   "doi": "https://doi.org/10.1016/j.learninstruc.2019.101300",
+   "title": "Professional knowledge or motivation? Investigating the role of teachers’ expertise on the quality of technology-enhanced lesson plans",
+   "year": 2019,
+   "cited_by": 331,
+   "authors": [
+    "Iris Backfisch",
+    "Andreas Lachner",
+    "Christoff Hische",
+    "Frank Loose",
+    "Katharina Scheiter"
+   ],
+   "venue": "Learning and Instruction",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ebadd586ac3a4408358821a3aefb18b91372081a",
+   "tldr": "It is suggested that teachers’ motivational beliefs play a crucial role for effectively applying technology in mathematics instruction.",
+   "influential": 13,
+   "oa_pdf": "https://psyarxiv.com/xa7tg/download"
+  },
+  {
+   "openalex": "https://openalex.org/W2167449351",
+   "doi": "https://doi.org/10.5951/jresematheduc.40.5.0491",
+   "title": "Mathematical Knowledge for Teaching in Planning and Evaluating Instruction: What Can Preservice Teachers Learn?",
+   "year": 2009,
+   "cited_by": 306,
+   "authors": [
+    "Anne Morris",
+    "James Hiebert",
+    "Sandy M. Spitzer"
+   ],
+   "venue": "Journal for Research in Mathematics Education",
+   "type": "article",
+   "abstract": "The goal of this study is to uncover the successes and challenges that preservice teachers are likely to experience as they unpack lesson-level mathematical learning goals (i.e., identify the subconcepts and subskills that feed into target learning goals). Unpacking learning goals is a form of specialized mathematical knowledge for teaching, an essential starting point for studying and improving one's teaching. Thirty K–8 preservice teachers completed 4 written tasks. Each task specified a learning goal and then asked the preservice teachers to complete a teaching activity with this goal in mind. For example, preservice teachers were asked to evaluate whether a student's responses to a series of mathematics problems showed understanding of decimal number addition. The results indicate that preservice teachers can identify mathematical subconcepts of learning goals in supportive contexts but do not spontaneously apply a strategy of unpacking learning goals to plan for, or evaluate, teaching and learning. Implications for preservice education are discussed.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/31aaa13d3617fc699e3e63723f7470bb7b7e5898",
+   "tldr": null,
+   "influential": 18,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2944627930",
+   "doi": "https://doi.org/10.1080/09500693.2019.1607983",
+   "title": "Students’ engagement in different STEM learning environments: integrated STEM education as promising practice?",
+   "year": 2019,
+   "cited_by": 280,
+   "authors": [
+    "Annemie Struyf",
+    "Haydée De Loof",
+    "Jelle Boeve‐de Pauw",
+    "Peter Van Petegem"
+   ],
+   "venue": "International Journal of Science Education",
+   "type": "article",
+   "abstract": "In this paper, we explore how students’ engagement varies in different STEM (Science, Technology, Engineering, Mathematics) learning environments. More specifically, we focus on the significance of a learning environment applying an integrated STEM (iSTEM) approach and the significance of STEM learning environments’ student-centredness. Moreover, we explore the relative importance of different student-centred principles (lesson plan and implementation, communicative interactions, student-teacher relationships) for students’ engagement in the STEM learning environment. Applying a mixed-method approach, we draw from observational data of 24 STEM lessons in combination with data from seven focus groups with 67 grade 9 students. The quantitative findings, based on the observational data, show that a learning environment applying an iSTEM approach seems to support students’ engagement. Further investigation made it clear that the student-centredness in this learning environment is especially significant. Regarding the specific student-centred principles, all principles had a significant impact on students’ engagement. The focus group data make clear that, besides student-centredness, the integrative aspect and the use of authentic real-world problems in iSTEM can also be engaging for students. These results indicate that iSTEM is a good practice to engage students in the STEM learning environment, as it facilitates teachers’ implementation of a general student-centred approach.",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0e00f0a2a591a9677d1d82bd5729218096b46c38",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://repository.uantwerpen.be/docman/irua/76cc31/159657_2020_05_09.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2156123562",
+   "doi": "https://doi.org/10.2307/749631",
+   "title": "Elementary Preservice Teachers' Changing Beliefs and Instructional Use of Children's Mathematical Thinking",
+   "year": 1999,
+   "cited_by": 279,
+   "authors": [
+    "Nancy Nesbitt Vacc",
+    "George W. Bright"
+   ],
+   "venue": "Journal for Research in Mathematics Education",
+   "type": "article",
+   "abstract": "In this research, we examined changes in preservice elementary school teachers ’ beliefs about teaching and learning mathematics and their abilities to provide mathematics instruction that was based on children’s thinking. The 34 participants in this study were introduced to Cognitively Guided Instruction (CGI) as part of a mathematics methods course. Belief-scale scores indicated that sig-nificant changes in their beliefs and perceptions about mathematics instruction occurred across the 2-year sequence of professional course work and student teaching during their undergradu-ate program but that their use of knowledge of children’s mathematical thinking during instruc-tional planning and teaching was limited. Preservice teachers may acknowledge the tenets of CGI and yet be unable to use them in their teaching. The results raise several questions about factors that may influence success in planning instruction on the basis of children’s thinking.",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/59eeb71dc8c4c4ff2cd08655f7748082c9309bca",
+   "tldr": null,
+   "influential": 16,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2599263564",
+   "doi": "https://doi.org/10.1186/s40594-017-0058-3",
+   "title": "Supporting integrated STEM in the elementary classroom: a professional development approach centered on an engineering design challenge",
+   "year": 2017,
+   "cited_by": 258,
+   "authors": [
+    "Anne T. Estapa",
+    "Kristina Tank"
+   ],
+   "venue": "International Journal of STEM Education",
+   "type": "article",
+   "abstract": "Science, technology, engineering, and mathematics (STEM) education is becoming more prevalent at the elementary level, and there has been a push to focus on the integration between the STEM disciplines. Researchers within this study sought to understand the extent to which triads composed of a classroom teacher, student teacher, and an engineering fellow were able to use the context of an engineering design challenge to integrate and incorporate STEM concepts into the elementary classroom. Using a content analysis approach, researchers analyzed STEM integration across four phases of learning: professional development workshop, lesson plan, classroom enactment, and post-lesson reflection. Results highlight the ability for triads to conceptualize the integration of STEM concepts but also the challenge to sustain the integration of STEM concepts across phases of enactment. The need to support teacher learning of STEM content and pedagogical practices for integration are discussed.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d7a722696a69bce859d05b8b81327eaabc3c0317",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://stemeducationjournal.springeropen.com/track/pdf/10.1186/s40594-017-0058-3"
+  },
+  {
+   "openalex": "https://openalex.org/W2808190467",
+   "doi": "https://doi.org/10.1016/j.compedu.2018.06.012",
+   "title": "Measuring technological pedagogical content knowledge (TPACK) through performance assessment",
+   "year": 2018,
+   "cited_by": 234,
+   "authors": [
+    "Didem Akyüz"
+   ],
+   "venue": "Computers & Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ffa1ef3f6f6ed4de6ed7eb277ef323769ac7ff19",
+   "tldr": "Analysis of lesson plans collected from 138 preservice mathematics teachers obtained from a technology-integration course over a period of five years found the performance- and self-assessment based measures were found to yield similar results except for pedagogy related knowledge domains.",
+   "influential": 15,
+   "oa_pdf": "https://hdl.handle.net/11511/42769"
+  },
+  {
+   "openalex": "https://openalex.org/W2223617390",
+   "doi": "https://doi.org/10.1007/s10763-015-9709-3",
+   "title": "Analysis of Korean Elementary Pre-Service Teachers’ Changing Attitudes About Integrated STEAM Pedagogy Through Developing Lesson Plans",
+   "year": 2016,
+   "cited_by": 217,
+   "authors": [
+    "Dong-Ryeul Kim",
+    "Molly S. Bolger"
+   ],
+   "venue": "International Journal of Science and Mathematics Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8b8489a032ed48232ee283a5443e420f3534f7de",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2543403935",
+   "doi": "https://doi.org/10.1111/ssm.12185",
+   "title": "Characterizing STEM Teacher Education: Affordances and Constraints of Explicit STEM Preparation for Elementary Teachers",
+   "year": 2016,
+   "cited_by": 210,
+   "authors": [
+    "Carol R. Rinke",
+    "Wendy Gladstone‐Brown",
+    "C. Ryan Kinlaw",
+    "Jean Cappiello"
+   ],
+   "venue": "School Science and Mathematics",
+   "type": "article",
+   "abstract": "Although science, technology, engineering, and mathematics (STEM) education sits at the center of a national conversation, comparatively little attention has been given to growing need for STEM teacher preparation, particularly at the elementary level. This study analyzes the outcomes of a novel, preservice STEM teacher education model. Building on both general and STEM‐specific teacher preparation principles, this program combined two traditional mathematics and science methods courses into one STEM block. Analysis compared preservice teachers in the traditional courses with those enrolled in the STEM block, investigating STEM teaching efficacy, reported and exhibited pedagogical practices, and STEM literacies using a pre‐post survey as well as analysis of lesson planning products. Linear regression models indicated that substantial growth was seen in both approaches but STEM block preservice teachers reported significantly greater gains in STEM teaching efficacy as compared with traditional‐route teachers. Lesson planning artifacts also demonstrated increased facilitation of STEM literacies, with specific attention to content integration, engineering and design, and arts inclusion. Technology and computational thinking emerged as areas for further growth and clarification in STEM teacher education models. Findings contribute to a growing research base on developing the STEM teacher workforce.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e4e4ee29b0788c8a43dcf1701cc3f84edf86199e",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4367179938",
+   "doi": "https://doi.org/10.1007/s11858-023-01487-2",
+   "title": "Empirical research on teacher competence in mathematics lesson planning: recent developments",
+   "year": 2023,
+   "cited_by": 182,
+   "authors": [
+    "Mustafa Çevikbaş",
+    "Johannes König",
+    "Martin Rothland"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "Lesson planning is of central importance to the teaching of all subjects in school. However, despite its high relevance, there is still a substantial need for a comprehensive review of factors affecting lesson planning. Empirical evidence on how teachers' competence in lesson planning can be developed, what challenges may be encountered during the lesson planning process, and successful lesson planning designs and practices should come to light on. To close this gap the current paper presents the results of a systematic review of 20 empirical research studies on teacher competence in mathematics lesson planning. For detailed insight into the most recent contributions of the reviewed studies on mathematics lesson planning, we analyzed studies conducted during the past decade, adapting the \"process model of lesson planning\" and the model of \"competence as continuum\" as a heuristic for approaching lesson planning. We present key results of the studies related to four major themes: (1) dispositions and their influence on developing and implementing lesson plans, (2) quality aspects of lesson plans and the development of lesson planning skills, (3) difficulties in lesson planning, and (4) the relationship between lesson planning skills and performance in implementation of lesson plans. The results of our literature review reveal that teachers (especially novice teachers) face difficulties in lesson planning and their overall competence (and knowledge) are not at an expert level. However, as the results of the examined studies pointed out, teachers can acquire such competence and knowledge through training within initial teacher education and professional development. Overall, teachers need support in planning mathematics lessons by delineating their lesson plan to improve their awareness of students' thinking, possible learning trajectories, effective usage of the curriculum and teaching resources, and the potential of innovative pedagogies that incorporate new technology.",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/40dc63fc1a126f2f3b77b9d11ba1eba0b9360b25",
+   "tldr": null,
+   "influential": 10,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s11858-023-01487-2.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4403656925",
+   "doi": "https://doi.org/10.1007/s40751-024-00162-9",
+   "title": "Using ChatGPT as a Lesson Planning Assistant with Preservice Secondary Mathematics Teachers",
+   "year": 2024,
+   "cited_by": 154,
+   "authors": [
+    "Theresa J. Gurl",
+    "Mara P. Markinson",
+    "Alice F. Artzt"
+   ],
+   "venue": "Digital Experiences in Mathematics Education",
+   "type": "article",
+   "abstract": "The purpose of this qualitative study was to examine the use of ChatGPT as a lesson-planning assistant with preservice teachers (PSTs) of secondary mathematics. PSTs asked ChatGPT to solve a mathematics problem and to assist with lesson planning in a microteaching context in a methods course. The PSTs first developed parts of their microteaching lesson plan individually, then asked ChatGPT to do the same thing. The PSTs then reflected on the output generated by ChatGPT. They then used ChatGPT any way they saw fit throughout the planning process. An analysis of the PSTs’ reflective statements about ChatGPT’s output revealed the importance of critical and evaluative reflection. Although PSTs were generally accurate in their assessment of pedagogical output, noting that ChatGPT’s suggested lessons were teacher-centered and repetitive, indicating little knowledge of students’ needs; they were less accurate about their assessment of mathematical output, often attributing incorrect solutions as a “different approach” to the problem. The findings of this study have implications for the value of a reflective process for PSTs when using ChatGPT and other chatbots for lesson planning and solving mathematics problems, and suggest that a framework for critical examination of mathematical output may be necessary in the age of GAI.",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/daa1b126293d7443a2068fc3804855c71cf7676c",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s40751-024-00162-9.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W177223955",
+   "doi": null,
+   "title": "Lesson Plays: Planning Teaching versus Teaching Planning.",
+   "year": 2009,
+   "cited_by": 146,
+   "authors": [
+    "Rina Zazkis",
+    "Peter Liljedahl",
+    "Nathalie Sinclair"
+   ],
+   "venue": "for the learning of mathematics",
+   "type": "article",
+   "abstract": "Planning for instruction is an important and integral part of the complex activity of teaching. Learning how to plan for instruction continues to challenge teacher educators, who seek effective ways of supporting prospective teachers in this endeavor. Among different options available, creating lesson plans continues to be a popular one. In fact, almost everyone who has undergone a formal teacher education program has had to devise a lesson plan according to some prescribed format. We conjecture that almost no one, having become a teacher (even a very good one), plans lessons according to this same format. If so, why is there such discordance between what successful teachers do and what prospective teachers learn to do? How can teacher educators support and foster preparation for the practice of teaching a lesson, without turning that preparation into an activity of filling tables of rubrics? [1] We examine the roots of the traditional lesson and address several studies of teachers' planning. We then consider an example of a traditional plan and analyse its characteristic features and potential for success. With these features in mind, and somewhat as a counterpoint to them, we introduce the notion of lesson play, in which part of a lesson is presented in dialogue format between a teacher and students. The lesson play is offered as a means to support the preparation for a lesson, which involves, as Lampert (2001) argues, both the work involved in being able to teach a lesson, but also to learn from whatever happens in the lesson (p. 119). However, in contrast with the lesson plan, our model of preparation is one that speaks to the possible, the contingent, and the imaginative. We provide an example of a lesson play and discuss the implementation of this strategy with a dual agenda as a professional development tool for teachers and as a window for researchers to investigate mathematical knowledge for teaching (Ball & Bass, 2003; Davis & Simmt, 2006; Hill et al, 2007) and its various components.",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2768116394",
+   "doi": "https://doi.org/10.14221/ajte.2017v42n11.10",
+   "title": "Pre-Service Teachers’ TPACK Development and Conceptions through a TPACK-Based Course",
+   "year": 2017,
+   "cited_by": 144,
+   "authors": [
+    "Levent Durdu",
+    "Funda Dağ"
+   ],
+   "venue": null,
+   "type": "article",
+   "abstract": "This study examines pre-service teachers’ Technological Pedagogical Content Knowledge (TPACK) development and analyses their conceptions of learning and teaching with technology. With this aim in mind, researchers designed and implemented a computer-based mathematics course based on a TPACK framework. As a research methodology, a parallel mixed method approach was used. The data were collected from 71 pre-service teachers taking the course. The TPACK survey, a semi-structured interview, and evaluation scores of pre-service teachers’ microteaching performance, which also included analysis of lesson plans, were used as data collection instruments. The findings indicated that the implemented instructional processes affected pre-service teachers’ TPACK development positively. There were significant differences before and after the course implementation concerning Technology Knowledge, Technological Content Knowledge, Technological Pedagogical Knowledge, and TPACK in general. Qualitative findings support and overlap the statistical inferences. There should be more courses which require pre-service teachers to develop computer-based instructional materials and use their materials with microteaching sessions. Instructors of faculties of education should use technology in their instructional environments not only for presentation purposes.",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4f756331e38f4d8b38c1b674a2497e4d3920fa1e",
+   "tldr": "The findings indicated that the implemented instructional processes affected pre-service teachers' TPACK development positively and there were significant differences before and after the course implementation concerning Technology Knowledge, Technological Content Knowledge,Technological Pedagogical Knowledge, and TPACK in general.",
+   "influential": 4,
+   "oa_pdf": "https://ro.ecu.edu.au/cgi/viewcontent.cgi?article=3427&context=ajte"
+  },
+  {
+   "openalex": "https://openalex.org/W2059601005",
+   "doi": "https://doi.org/10.1007/s10857-011-9168-x",
+   "title": "Using technology to explore mathematical relationships: a framework for orienting mathematics courses for prospective teachers",
+   "year": 2011,
+   "cited_by": 136,
+   "authors": [
+    "Janet S. Bowers",
+    "Becky Stephens"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/70bb9abe17ad567cc0c7724161e63a1113374ee3",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1493692556",
+   "doi": null,
+   "title": "Classroom Management for Elementary Teachers",
+   "year": 1984,
+   "cited_by": 127,
+   "authors": [
+    "Carolyn M. Evertson"
+   ],
+   "venue": null,
+   "type": "book",
+   "abstract": "Each chapter contains Further Readings and Suggested Activities. Preface. 1. Organizing Your Classroom and Supplies. Five Keys to Good Room Arrangement. Suggestions for Arranging Your Classroom. Checklist 1: Room Preparation. 2. Establishing Classroom Norms and Expectations. What is an Effectively Managed Classroom? Preliminary Considerations. Planning Classroom Procedures. Case Study 2.1: Rules and Procedures in an Second-Grade Class. Case Study 2.2: Using Centers in a Multitask Classroom. Checklist 2: Norms, Expectations, Rules and Procedures. 3. Fostering Student Accountability. Clear Communication of Assignments and Work Requirements. Monitoring Progress on and Completion of Assignments. Managing the Paperwork. Feedback to Students. Case Study 3.1: Managing Student Work. Case Study 3.2: Keeping Students Involved During Center Activities. Case Study 3.3: Using Technology in an Upper Elementary Grade. Case Study 3.4: Poor Work and Study Habits in a Forth-Grade Class. Checklist 3: Accountability Procedures. 4. Getting Off to a Good Start. Creating a Positive Climate in Your Classroom. Teaching Rules and Procedures. Planning for a Good Beginning. Case Study 4.1: Beginning the Year in a Literature Based-Primary Classroom. Case Study 4.2: Beginning the Year in a Sixth-Grade Math Class Using Cooperative Learning. Checklist 4: Preparation for the Beginning of School. 5. Planning and Conducting Instruction. Planning Instructional Activities. Kounin's Concepts for Managing Whole-Group Instruction. Common Problems in Conducting Instruction. Case Study 5.1: A Science Lesson in a Sixth-Grade Classroom. Checklist 5: Planning for Instruction. 6. Managing Cooperative Learning Groups. Research on Cooperative Learning. Examples of Group Activities. Strategies that Support Cooperative Learning. Monitoring Student Work and Behavior. Interventions for Groups. Effective Group-Work Skills. Beginning the Use of Cooperative Learning Groups. Checklist 6: Planning for Cooperative Group Instruction. 7. Maintaining Appropriate Student Behavior. Monitoring Student Behavior. Consistency. Management of Inappropriate Behavior. Building a Positive Climate. Improving Class Climate through Incentives or Rewards. Caution in the Use of Rewards. Case Study 7.1: Example of Incentives and Rewards. 8. Communication Skills for Teaching. Constructive Assertiveness. Empathic Responding. Problem Solving. Talking with Parents. Case Study 8.1: Three Dialogues. 9. Managing Problem Behaviors. What Is ",
+   "groups": [
+    "pst"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4237404430",
+   "doi": "https://doi.org/10.1023/a:1003083812378",
+   "title": "Mathematics teaching as problem solving: A framework for studying teacher metacognition underlying instructional practice in mathematics",
+   "year": 1998,
+   "cited_by": 118,
+   "authors": [
+    "Alice F. Artzt",
+    "Eleanor Armour-Thomas"
+   ],
+   "venue": "Instructional Science",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2120410051",
+   "doi": "https://doi.org/10.1007/s10857-007-9026-z",
+   "title": "The role of attention in expert classroom practice",
+   "year": 2007,
+   "cited_by": 110,
+   "authors": [
+    "Janet Ainley",
+    "Michael Luntley"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c9abd6c0e1371979c177e2f0b8a286a8dc72cb02",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2337529851",
+   "doi": "https://doi.org/10.1080/00220272.2015.1089940",
+   "title": "Curriculum integration in arts education: connecting multiple art forms through the idea of ‘space’",
+   "year": 2015,
+   "cited_by": 103,
+   "authors": [
+    "Alfredo Bautista",
+    "Liang See Tan",
+    "Letchmi Devi Ponnusamy",
+    "Xenia Yau"
+   ],
+   "venue": "Journal of Curriculum Studies",
+   "type": "article",
+   "abstract": "Arts integration research has focused on documenting how the teaching of specific art forms can be integrated with ‘core’ academic subject matters (e.g. science, mathematics and literacy). However, the question of how the teaching of multiple art forms themselves can be integrated in schools remains to be explored by educational researchers. This paper draws on data collected at a secondary school in Singapore. The case study analyses how three art teachers, using the idea of ‘space’ as organizing theme, implemented a module of instruction that connected concepts and processes from a variety of art forms (including dance, music, drama and visual arts). We present evidence from curriculum materials, lesson plans, student–teacher classroom interactions and students’ productions. Students were able to reflect upon the importance of space within the arts, analyse the points of convergence and divergence among several art forms, experiment with space and create their own interdisciplinary performances. Our ultimate aim is to provide insights that might inspire art teachers in designing instructional units focused on ‘big ideas’. We suggest that allowing more curricular freedom and providing teachers with adequate structures for interdisciplinary collaboration are key to achieving meaningful levels of integration.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0e8fef3787a67860c8a89a8687360320cfd40940",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2165734686",
+   "doi": "https://doi.org/10.1177/0022487113511497",
+   "title": "Beyond Comparisons of Online Versus Face-to-Face PD",
+   "year": 2013,
+   "cited_by": 103,
+   "authors": [
+    "Jean Y. Moon",
+    "Cynthia Passmore",
+    "Brian J. Reiser",
+    "Sarah Michaels"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "With the adoption of Common Core State Standards (CCSS) in English Language Arts (ELA) and math and the release and beginning adoptions of the Next Generation Science Standards (NGSS), teachers, schools, and districts are clamoring for professional learning opportunities to refine and re-tool teaching to bring it in line with the reform visions in these documents. This increased need for professional development (PD) raises the question of the capacity of current systems of PD as well as the effectiveness of the most commonly used approaches. The nature of the new demands of these reforms and the scale of the need means that PD will have to use innovative approaches to handle the type of complex learning called for in these reforms, and will have to do so at scale (Wilson, 2013). Many may see online learning environments as part of a solution to address the scale issues, because of the ability to use this technology to reach broad audiences across a wide range of timeframes. There is interest in online or technology-mediated environments that promise certain kinds of functionality to support teachers in the complex work they are being asked to do (U.S. Department of Education, 2010). Wilson (2013) identifies the need to harness new technologies and social media to make high-quality science PD available to all teachers as one of the grand challenges in science education. We argue as part of our response to Fishman et al. that a corollary to the challenge of access is the challenge of developing research-based design principles to guide the ongoing development, implementation, and evaluation efforts in online PD to meet these new, complex demands in teacher learning. Others share this concern. Dede, Ketelhut, Whitehouse, Breit, and McCloskey (2009) lay out the case for the growing importance of online delivery of PD. At the same time, they convey unease about the scarcity of nuanced empirical work to guide the design and implementation of online PD models. Dede et al. make a twofold clarion call to funders and the field to (a) conduct empirical research to tease apart not only what works but why and (b) focus on theory building that articulates design principles that can guide effective PD, disseminated in ways helpful to practitioners and researchers alike. In their recent Journal of Teacher Education (JTE) article, Comparing the Impact of Online and Face-to-Face Professional Development in the Context of Curriculum Implementation, Fishman et al. (2013) con",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/34454c263e3799046d55c41b2eb5d49688aa67b9",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2042241284",
+   "doi": "https://doi.org/10.1111/j.1949-8594.2007.tb18285.x",
+   "title": "Pre‐service Teachers' Beliefs about Knowledge, Mathematics, and Science",
+   "year": 2007,
+   "cited_by": 101,
+   "authors": [
+    "Jo Ann Cady",
+    "Kristin T. Rearden"
+   ],
+   "venue": "School Science and Mathematics",
+   "type": "article",
+   "abstract": "This study examines the beliefs of K‐8 preservice teachers during a content methods course. The goals of this course included exposing the preservice teachers to student‐centered instructional methods for math and science and encouraging the development of lessons that would integrate mathematics and science. Prior research suggested that one must consider preservice teachers' epistemic beliefs ( Cady, Meier, & Lubinski, 2006a ) as it influences their interpretation of the teacher education program. In this study, preservice teachers' epistemic beliefs were identified, their beliefs about mathematics and science teaching and learning were identified and compared, and their descriptions of lessons that integrated mathematics and science were assessed. Findings suggest that preservice teachers made decisions based on an external locus of control and harbored greater anxiety about teaching math as compared to teaching science. They also indicate that the integration of mathematics and science in lesson plans was contrived.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ed11011eddc9e2f655517a04024f61383a114c79",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3038051034",
+   "doi": "https://doi.org/10.1080/02635143.2020.1784125",
+   "title": "Pre-service early childhood teachers’ views on STEM education and their STEM teaching practices",
+   "year": 2020,
+   "cited_by": 98,
+   "authors": [
+    "Ayşe Çiftci",
+    "Mustafa Sami Topçu",
+    "Jaimie A. Foulk"
+   ],
+   "venue": "Research in Science & Technological Education",
+   "type": "article",
+   "abstract": "Background STEM education integrates the disciplines of science, technology, engineering and mathematics. Relevant research emphasizes a strong relationship among characteristics of STEM education and the early childhood period, such as investigation, exploration and observation, communication and playing. To support children in discovering STEM fields and concepts in this early childhood period of rapid learning and development, early childhood educators should prioritize the integration of STEM education into the early childhood curriculum. Purpose This research aims to explore pre-service early childhood teachers’ views on STEM education and their STEM teaching practices. Sample The research group consisted of 91 pre-service early childhood teachers studying at two universities in Istanbul, Turkey. Design and methods An open-ended questionnaire and STEM integrated lesson plans were used as data collection tools. Data were analyzed through content analysis and descriptive analysis. Results As a result, the themes of ‘Contributions of STEM Education’, ‘Why STEM Education is Suitable for Early Childhood Education’ and ‘How to Bring STEM Education into Early Childhood Education’ were obtained based on pre-service early childhood teachers’ views. The categories related to these themes are provided in detail in the ‘Results’ section. In addition, it was concluded that a majority of the pre-service early childhood teachers prepared and implemented STEM integrated lesson plans successfully. Conclusion The present research contributes to the literature related to STEM education in early childhood education, particularly regarding professional development of pre-service early childhood teachers.",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b5cfa6ce9458bc803ab5a6cf9381e4aef14f2350",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": "https://hdl.handle.net/20.500.12639/2208"
+  },
+  {
+   "openalex": "https://openalex.org/W2940833307",
+   "doi": "https://doi.org/10.1080/1046560x.2019.1602803",
+   "title": "Shaping Preservice Teachers’ Understandings of STEM: A Collaborative Math and Science Methods Approach",
+   "year": 2019,
+   "cited_by": 97,
+   "authors": [
+    "Selina L. Bartels",
+    "Kathryn Mary Rupe",
+    "Judith Sweeney Lederman"
+   ],
+   "venue": "Journal of Science Teacher Education",
+   "type": "article",
+   "abstract": "Science, technology, engineering, and math (STEM) education has become an international focus of science education curricular reforms. However, few K–12 teachers have the background to authentically teach STEM in an integrated way. This is especially true of elementary teachers, who are often less confident or prepared to teach STEM disciplines independently. Most methods courses for preservice elementary teachers are taught independently by content area (math, science, language arts, and social studies), and seldom model integrated teaching strategies. Preservice teachers should have opportunities to experience and create developmentally appropriate curricula that integrate STEM disciplines. This study sought to bridge elementary preservice math and science methods courses through the modeling of integrated STEM lessons. The researchers who served as course instructors codesigned a STEM unit and collaborated throughout the semester. After explicit modeling and practice, surveys and lesson plans were used to determine the preservice elementary teachers’ understandings of STEM and their ability to plan integrated STEM lessons. In both the science and mathematics methods courses, the month-long unit on STEM education included explicitly modeled STEM lessons and culminated with preservice teachers planning, teaching, and reflecting on their own integrated lessons. Although misconceptions that a STEM lesson needed to address every discipline remained, the teachers’ ability to recognize and design lessons improved. This study supports the value of collaboratively taught elementary math and science methods courses to provide the experiences teachers will need to deliver STEM instruction in their classrooms.",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5f12d5547193e4e42820a9c8562b1964bf92b251",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1970713159",
+   "doi": "https://doi.org/10.1007/s13138-012-0037-7",
+   "title": "Attitudes of Kindergarten Educators about Math",
+   "year": 2012,
+   "cited_by": 93,
+   "authors": [
+    "Christiane Benz"
+   ],
+   "venue": "Journal für Mathematik-Didaktik",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8a922c93e1bf5296dec8808fdf70563665be1df6",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1598062060",
+   "doi": "https://doi.org/10.1023/a:1021211207232",
+   "title": "Where's the Math? Prospective Teachers Visit the Workplace",
+   "year": 2002,
+   "cited_by": 92,
+   "authors": [
+    "Cynthia Nicol"
+   ],
+   "venue": "Educational Studies in Mathematics",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/75df0069278715424f24cbeb2d7b32c0c6b27f6b",
+   "tldr": null,
+   "influential": 11,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2590099342",
+   "doi": "https://doi.org/10.1787/9789264270695-7-en",
+   "title": "Modelling teachers' professional competence as a multi-dimensional construct",
+   "year": 2017,
+   "cited_by": 91,
+   "authors": [
+    "Sigrid Blömeke"
+   ],
+   "venue": "Educational research and innovation",
+   "type": "book-chapter",
+   "abstract": "This chapter presents a framework for comparative studies that explains student achievement by teacher competence. Teacher competence is modelled as a multi-dimensional construct that includes cognitive and affective-motivational resources necessary to master classroom demands. Lesson planning, motivating students, classroom management and diagnosing student achievement can be regarded as crucial demands teachers have to master in many countries. Processes mediating the transformation of teacher’s cognitive and affective-motivational resources into classroom performance in terms of teachers’ situational skills are included in the framework as well. Perception, interpretation and decision-making are highlighted in this respect. Competence profiles describe the patterns how all teacher resources (cognition, affect, motivation, situational skills) play together. In this chapter, we pay attention particularly to teachers’ general pedagogical knowledge and skills which are facets all teachers need to deal successfully with classroom demands. Empirical results from the international “Teacher Education and Development Study in Mathematics (TEDS-M)” are presented, which examined teacher knowledge in 16 countries at the end of their programmes. In addition, results on mediating situated skills such as teachers’ perception or decision-making are presented.",
+   "groups": [
+    "pst",
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9f27bec642807bf3c1cb89709b56198507aa5ed0",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4210758959",
+   "doi": "https://doi.org/10.3390/educsci12020079",
+   "title": "Analysis of Differences in the Levels of TPACK: Unpacking Performance Indicators in the TPACK Levels Rubric",
+   "year": 2022,
+   "cited_by": 90,
+   "authors": [
+    "Irina E. Lyublinskaya",
+    "Aleksandra Kaplon-Schilis"
+   ],
+   "venue": "Education Sciences",
+   "type": "article",
+   "abstract": "Since the development of the technological pedagogical content knowledge (TPACK) framework, researchers have been developing a variety of instruments to measure the TPACK of pre-service and in-service teachers. The task of developing an efficient, reliable, and valid instrument is difficult. Even validated instruments require guidance for consistent use that preserves the instrument fidelity. The purpose of this study is to provide guidance for using the TPACK Levels Rubric, a validated instrument that was developed on the basis of the model for the progressive levels of TPACK. The authors systematically examined the criteria of the rubric in order to understand the differences in the levels of TPACK for each rubric component, and developed lesson exemplars to create guidelines for educators using this tool in assessing the TPACK levels of teachers. The iterative instrument analysis also led to the revision of the original rubric to establish the horizontal and vertical alignments and the consistency of the rubric, for each level across four components, and for each component across five levels. The construct validity of the revised rubric was confirmed on the basis of a exploratory factor analysis of 175 mathematics lesson plans and videos of taught lessons developed by graduate special education pre-service and in-service elementary school teachers.",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/220de46e52419b4b88f858e5cccd9ca3f35c833d",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://www.mdpi.com/2227-7102/12/2/79/pdf?version=1643273494"
+  },
+  {
+   "openalex": "https://openalex.org/W2616506412",
+   "doi": "https://doi.org/10.1007/978-3-319-46753-5_8",
+   "title": "Mathematical Teacher Noticing: The Key to Learning from Lesson Study",
+   "year": 2017,
+   "cited_by": 89,
+   "authors": [
+    "Mi Yeon Lee",
+    "Ban Heng Choy"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3571e6e262afe280425d0e4f36fddd5010298b9d",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1574138312",
+   "doi": null,
+   "title": "Partners in Learning: Twelve Ways Technology Changes the Teacher-Student Relationship.",
+   "year": 1998,
+   "cited_by": 88,
+   "authors": [
+    "Beth McGrath"
+   ],
+   "venue": "The journal",
+   "type": "article",
+   "abstract": "It's no surprise to teachers who've experimented with technology in the classroom that it's a long and arduous process. Introducing a computer, telecommunications tools or other technological resources into students' learning experiences doesn't automatically result in improved learning. Savvy teachers and administrators know that effective integration of computers and other technology requires that teachers: * become comfortable with the technology itself; * explore software, CD-ROM, Internet-based and other curriculum resources to identify those that might enhance and enrich their current curriculum; * review their curriculum to determine how best to integrate these technology resources into their lesson plans; * revise the lesson plans to incorporate the technology resources; * experiment with the lessons in the classroom; * assess how well things worked; and * refine the lesson. At Stevens Institute of Technology's Center for Improved Engineering and Science Education (CIESE), we have been working with teachers, administrators, schools and districts for 10 years on the integration of technology into K-12 science and mathematics education. These collaborations have encompassed not only professional development activities, but liaison and support for school and district administrators to assist them in planning and fostering meaningful and effective applications of technology. Over the last decade, we have observed astounding effects of technology integration on teachers and students: veteran teachers who undergo a dramatic transformation and find a sense of enthusiasm for their craft which they felt they'd lost; tech-savvy teachers who create wondrous classroom experiences and lessons that engage their students in real-world problem-solving; disaffected students suddenly curious about new areas of inquiry with the help of technology tools; and reticent students who've blossomed into eager, motivated members of a group investigating a common problem. But what about the interaction between teachers and students with the introduction of technology? What changes in the dynamics between them when computers and other technologies are a purposeful part of the learning experience ? How do computers and telecommunications technologies affect the relationship between teachers and learners? To answer these questions, we talked with a group of teachers who have been at the forefront of using computers and the Internet in innovative and compelling ways in science an",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "outcomes"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4389555803",
+   "doi": "https://doi.org/10.33902/jpr.202423016",
+   "title": "Integrating cultural artifacts and tradition from remote regions in developing mathematics lesson plans to enhance mathematical literacy",
+   "year": 2023,
+   "cited_by": 83,
+   "authors": [
+    "Heru Kurniawan",
+    "Riawan Yudi Purwoko",
+    "Dafid Slamet Setiana"
+   ],
+   "venue": "Journal of Pedagogical Research",
+   "type": "article",
+   "abstract": "This research focuses on prospective teachers who are a group that has a key role in teaching mathematics to future generations. A qualitative approach with an ethnographic design is used to understand and explain the culture and social life of a region by relating its role as a learning resource to developing local culture-based mathematics learning plans. This research method involves collecting data through observation, interviews, and analysis of cultural artifacts. We integrate these cultural elements into mathematics instructional planning. The results of this research show that through exploring local culture, it can be used as a reference for developing learning plans to increase mathematical literacy. Cultural studies as a learning resource are not only for instilling concepts but beyond that, they can be used to develop students' problem solving and critical thinking skills. This research underscores the importance of innovative approaches in mathematics teaching that utilize local cultural assets. The integration of cultural artifacts not only improves mathematical literacy, but also promotes the preservation of cultural heritage. The results of this research can be a guide for educational institutions and teachers in developing mathematics learning strategies that are more contextual and meaningful.",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/197f32aff01083d2b2d7e41dd90c3fcef9c6943b",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://www.ijopr.com/download/integrating-cultural-artifacts-and-tradition-from-remote-regions-in-developing-mathematics-lesson-13986.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3018140769",
+   "doi": "https://doi.org/10.1016/j.jmathb.2020.100779",
+   "title": "Preservice teachers learning to teach proof through classroom implementation: Successes and challenges",
+   "year": 2020,
+   "cited_by": 82,
+   "authors": [
+    "Orly Buchbinder",
+    "Sharon McCrone"
+   ],
+   "venue": "The Journal of Mathematical Behavior",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/44116e54a131af31e347a1283947f1d6cd4d4e74",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/am/pii/S0732312320300432"
+  },
+  {
+   "openalex": "https://openalex.org/W2504921688",
+   "doi": "https://doi.org/10.1080/13664530.2016.1204355",
+   "title": "Teaching efficacy: exploring relationships between mathematics and science self-efficacy beliefs, PCK and domain knowledge among preservice teachers from the United States",
+   "year": 2016,
+   "cited_by": 81,
+   "authors": [
+    "Margareta Maria Thomson",
+    "Daniell DiFrancesca",
+    "Sarah Carrier",
+    "Carrie Lee"
+   ],
+   "venue": "Teacher Development",
+   "type": "article",
+   "abstract": "This mixed-methods study investigated the relationships among preservice teachers’ efficacy beliefs, pedagogical content knowledge (PCK) and their domain knowledge (DK) as related to mathematics and science teaching. Quantitative results revealed that participants’ PCK was significantly correlated with their mathematics and science efficacy beliefs. Additionally, participants’ mathematics and science DK did not predict their mathematics and science personal efficacy beliefs, however, their PCK score predicted participants’ outcome expectancies. Interview analysis revealed five inter-related key themes, labeled as: Previous academic experiences, Mathematics and science PCK beliefs, Personal efficacy, Outcome expectancies and Emotions. These common themes describe participants’ views of their quality teacher training and thinking about planned instruction. Educational implications are discussed in relationship with study findings.",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bacfbaf827c992e699e43d296881fff21ed73293",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1994157598",
+   "doi": "https://doi.org/10.1016/j.jmathb.2005.03.001",
+   "title": "Learning to teach high school mathematics: Patterns of growth in understanding right triangle trigonometry during lesson plan study",
+   "year": 2005,
+   "cited_by": 79,
+   "authors": [
+    "Laurie Overman Cavey",
+    "Sarah B. Berenson"
+   ],
+   "venue": "The Journal of Mathematical Behavior",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e48f22066196eebc43e9a04524d2c7660adb353d",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2088577579",
+   "doi": "https://doi.org/10.1177/003172170308400510",
+   "title": "Reflections on Professional Development: Toward High-Quality Teaching and Learning",
+   "year": 2003,
+   "cited_by": 79,
+   "authors": [
+    "Jim Geringer"
+   ],
+   "venue": "Phi Delta Kappan",
+   "type": "article",
+   "abstract": "Based on his years as chair of the Education Commission of the States and as governor of Wyoming, Gov. Geringer offers numerous recommendations for improving the quality of teaching. The task is complicated and requires the efforts of schools of teacher education, teachers, school administrators, certification boards, state governments, district administrators, and business leaders. I STILL remember Miss Olson, my first-grade teacher. She was new to teaching, but not new to what she wanted us to learn. She challenged us to learn on our own, not to expect her to be the source of all knowledge. Our good teachers come to mind quickly. The bad ones just fade away. Unfortunately, the effect of poor teaching is compounding and lingering. Research has clearly shown that a good teacher is the single most important factor affecting student learning -- more important than standards, class size, or money. Business and political leaders, parents, teachers, and researchers know that the future of our nation depends on how well students learn and apply knowledge. We are not doing the job that we should do in teaching our children to understand and use ideas. Heeding the bad news has to involve something more than just wringing our hands and raising a polite rallying cry for improvement. As a member of the National Commission on Mathematics and Science Teaching for the 21st Century, I joined with its chairman, then-Sen. John Glenn of Ohio, to call for a sense of urgency, to press our nation's education system to action, as the title of the commission's report says, Before It's Too Late.1 We are not instructing our children to the level of competence they will need to live their lives fruitfully and to work at their jobs productively. We are not challenging their imaginations deeply enough. The way to interest children in learning is to give them teachers who are enthusiastic about their subjects, who are steeped in their disciplines, and who have professional training as teachers and leaders. Who is responsible for professional development? Teacher-prep institutions? Teachers? School administrators? Certification boards? Governors? Others? The answer is that we all are. And who is to blame for today's state of affairs? That doesn't matter. We need to work to lay a foundation, not to lay blame. I once heard a teacher say, The best time to plant a tree was 20 years ago; the second-best time is today. Arguing over how a tree should grow doesn't matter if it hasn't been plan",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/fafac228609b32ad0637fbf0e2009e1f161ecfda",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2167173505",
+   "doi": null,
+   "title": "PREPARATION OF MATHEMATICS TEACHERS: LESSONS FROM REVIEW OF LITERATURE ON TEACHERS’ KNOWLEDGE, BELIEFS, AND TEACHER EDUCATION",
+   "year": 2015,
+   "cited_by": 78,
+   "authors": [
+    "Dumma C. Mapolelo",
+    "Mojeed Kolawole Akinsola"
+   ],
+   "venue": "American Journal of Educational Research",
+   "type": "article",
+   "abstract": "Teachers’ mathematics knowledge has been known to have a significant impact on instructional practices. This paper discusses research on teachers’ mathematics knowledge. The paper has been summarised in five main areas: (a) the role of subject matter knowledge in teaching and learning, (b) teachers’ beliefs about mathematics teaching and learning, (c) beliefs and beliefs-in-practice: inconsistencies, (d) teacher education and its impact on instructional practices, and (e) future research on teachers’ mathematics knowledge. The review indicated that teachers are critical factors in the learning of mathematics and the extents of their content and pedagogical knowledge do determine students’ achievement. Also, the paper acceded to the view that, a teacher’s memories from the school years is a central influencing factor that affects its mathematics related beliefs, hence there is a need to enhance pre-service teachers’ positive attitude towards mathematics during training. The paper suggested further areas of research should look at: different theoretically-and empirically distinction in content knowledge for teaching and investigate their relationship, separately and in combination, to student achievement; whether mathematics teachers’ knowledge affects their lesson planning strategies and whether the provision of ‘mathematical knowledge for teaching’ by teacher training institutions improve pre-service teachers’ beliefs about mathematics and mathematics teaching. The paper concluded that, mathematics teacher education programme should provide pre-service teachers with awareness of conception of mathematics which may influence their teaching.",
+   "groups": [
+    "pst"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2593962223",
+   "doi": "https://doi.org/10.3102/0002831217695217",
+   "title": "Effects of Teacher Preparation Courses: Do Graduates Use What They Learned to Plan Mathematics Lessons?",
+   "year": 2017,
+   "cited_by": 75,
+   "authors": [
+    "Anne Morris",
+    "James Hiebert"
+   ],
+   "venue": "American Educational Research Journal",
+   "type": "article",
+   "abstract": "We investigated whether the content pre-service teachers studied in elementary teacher preparation mathematics courses was related to their performance on a mathematics lesson planning task 2 and 3 years after graduation. The relevant mathematics knowledge was studied when the teachers were freshmen, 5 to 6 years earlier. Results showed that when there were differences in how completely graduates attended to the key mathematics concepts when planning lessons, the differences favored the topics studied in the courses, especially topics emphasized most heavily. We conjecture that teacher preparation can matter for lesson planning, an important task for teaching, if enough opportunities are provided to acquire the relevant content knowledge for teaching. We consider what this might mean for teacher preparation, more generally.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/430d114dd1e812045636a2e2524a49b534a8cfd7",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3081876698",
+   "doi": "https://doi.org/10.1007/s10649-020-09980-1",
+   "title": "The effects of culture on mathematics lessons: an international comparative study of a collaboratively designed lesson",
+   "year": 2020,
+   "cited_by": 74,
+   "authors": [
+    "Stéphane Clivaz",
+    "Takeshi Miyakawa"
+   ],
+   "venue": "Educational Studies in Mathematics",
+   "type": "article",
+   "abstract": "This paper reports the results of an international comparative study conducted in Switzerland and Japan of an elementary school mathematics lesson. The principal aim of the study was to advance understanding of the cultural specificities of a mathematics lesson in its totality using concrete examples of lesson design and implementation and of how cultural factors within and beyond the classroom/school shape and produce mathematics lessons in a particular country. We analysed two Grade 4 mathematics lessons designed and implemented in Switzerland and Japan by pre-service teachers in the context of a project-based international exchange programme. The lesson, initially designed collaboratively by the pre-service teachers of the two countries, was ultimately realised in different ways in each country. Specifically, we found differences between the Japanese and Swiss lessons in the structure of the lesson and validation of solutions. To elucidate these differences and identify the cultural factors that yield them, we analysed the resources developed and used during lesson design and implementation (lesson plans, official documents, and textbooks). Furthermore, we discuss three aspects of mathematics lessons that account for the main characteristics of each lesson: collective or individualistic teaching and learning, problem-solving lessons, and distance between theory and practice.",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b1b0e3e4c8e70d961053b9451ae04cdc4920970e",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10649-020-09980-1.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2994042356",
+   "doi": "https://doi.org/10.1007/s10639-019-10044-y",
+   "title": "Effects of Geogebra supported micro teaching applications and technological pedagogical content knowledge (TPACK) game practices on the TPACK levels of prospective teachers",
+   "year": 2019,
+   "cited_by": 74,
+   "authors": [
+    "Kübra AÇIKGÜL",
+    "Recep Aslaner"
+   ],
+   "venue": "Education and Information Technologies",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/30a48e4495a16418aa75d747d84fef0e8250fc21",
+   "tldr": "It was determined all application processes increased prospective teachers’ TPACK efficacy and self-efficacy scores and in terms of group variable there is a statistically significant difference between prospective teachers' TCK and TPack efficacy levels.",
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1816010644",
+   "doi": null,
+   "title": "Alternative Certification Programs & Pre-Service Teacher Preparedness.",
+   "year": 2013,
+   "cited_by": 64,
+   "authors": [
+    "Adrie A. Koehler",
+    "Charles R. Feldhaus",
+    "Eugenia Fernandez",
+    "Stephen P. Hundley"
+   ],
+   "venue": "Journal of STEM Education: Innovations and Research",
+   "type": "article",
+   "abstract": "This explanatory sequential mixed methods research study investigated motives and purpose exhibited by professionals transitioning from careers in science, technology, engineering and math (STEM) to secondary education. The study also analyzed personal perception of teaching preparedness, and explored barriers to successful teaching. STEM career changers were surveyed and interviewed. Study participants without industry experience and graduate degrees perceived themselves as being more prepared than study participants with industry experience and graduate degrees when dealing with lesson plans. Additionally, study participants without graduate degrees felt more prepared than those with graduate degrees in the area of classroom management. Overall, participants perceived themselves as most prepared in assessment and their content area and least prepared in classroom management and handling the psychological needs of their students. Specific recommendations for educational programs designed for STEM career changers, instructors within these programs, and STEM career changers are included.",
+   "groups": [
+    "pst_measure"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2896603783",
+   "doi": "https://doi.org/10.5032/jae.2018.03258",
+   "title": "Levels of STEM Integration through Agriculture, Food, and Natural Resources",
+   "year": 2018,
+   "cited_by": 62,
+   "authors": [
+    "Hui-Hui Wang",
+    "Neil A. Knobloch"
+   ],
+   "venue": "Journal of Agricultural Education",
+   "type": "article",
+   "abstract": "The purpose of this action research study was to develop a rubric that identified levels of integrated science, technology, engineering, and mathematics (STEM) lessons through agriculture, food, and natural resources (AFNR) lessons that were developed and implemented in afterschool programs by preservice informal educators. The research study expanded on the knowledge base by identifying three levels and six features of integrated STEM through the context of AFNR. Using the rubric, we analyzed 10 mini-units, consisting of 27 lesson plans, of STEM integrated AFNR lesson plans that were developed by preservice informal educators. There were three major findings. First, teaching AFNR content and skills was the main focus of integrated STEM lesson plans. Second, the lesson plans attempted to use real-world problems to connect students’ learning to use content knowledge and skills to solve the problem, yet failed to connect other disciplines. Finally, students who had previous teaching experiences in non-formal and informal settings achieved the highest scores, but students who were in formal teacher preparation programs had the lowest scores in terms of developing integrated STEM through AFNR lesson plans.",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/89eb42e90e239e69711d9dde9777355a45b7776b",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.5032/jae.2018.03258"
+  },
+  {
+   "openalex": "https://openalex.org/W4401229053",
+   "doi": "https://doi.org/10.1111/bjet.13511",
+   "title": "Integrating a movement‐based learning platform as core curriculum tool in kindergarten classrooms",
+   "year": 2024,
+   "cited_by": 61,
+   "authors": [
+    "Valeria Aloizou",
+    "Stavey Linardatou",
+    "Michael Boloudakis",
+    "Symeon Retalis"
+   ],
+   "venue": "British Journal of Educational Technology",
+   "type": "article",
+   "abstract": "Incorporating immersive technologies in education has become increasingly popular due to their ability to facilitate active learning and engage students in the acquisition of concepts and skills. One form of immersive technology includes educational games that incorporate movement interaction, allowing children to engage with in‐game elements by either immersing their own image within the game environment or by controlling an avatar using their hand and body gestures. Nonetheless, successfully incorporating these technologies into classrooms with sizable student populations presents a challenge, necessitating the implementation of a well‐considered design approach. This paper introduces a systematic learning design approach facilitating the integration of a movement‐based learning platform as a core curriculum tool in multimodal learning stations within authentic Kindergarten classroom settings. The design approach was evaluated in a case study involving three kindergarten teachers and 49 students conducted over a full school year. Progress data were gathered utilizing a combination of quantitative and qualitative evaluation tools. Analysis of the data suggests that integrating multimodal learning activities led to improvements in overall academic performance, particularly in critical mathematical skills compared to pre‐test scores. Teachers expressed a positive attitude towards the integration of movement‐based games using the learning design approach, finding it to be beneficial and effective for student learning. The study emphasizes the importance of purposeful design in creating immersive learning experiences and underscores the significance of utilizing multiple representations to enhance student motivation and engagement. The proposed systematic learning design approach has the potential to be applied to a broad range of grade levels, academic subjects and educational contexts to facilitate the integration of immersive technologies. Practitioner notes What is already known about this topic? Immersive technologies are becoming popular in education. Immersive technologies have been shown to enhance skills and enable the collection of multimodal data to better understand learning processes. The movement‐based learning games fall under the category of immersive technologies that merge real and virtual worlds. Designing effective immersive learning experiences for these new technology‐enhanced learning environments remains a question. What this paper add",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f966da440d3e8a30ba85f4d48d4a9e4dc365c47d",
+   "tldr": "A systematic learning design approach is introduced facilitating the integration of a movement‐based learning platform as a core curriculum tool in multimodal learning stations within authentic Kindergarten classroom settings and suggests that integrating multimodal learning activities led to improvements in overall academic performance.",
+   "influential": 1,
+   "oa_pdf": "https://doi.org/10.1111/bjet.13511"
+  },
+  {
+   "openalex": "https://openalex.org/W2013854944",
+   "doi": "https://doi.org/10.1016/j.tate.2010.01.003",
+   "title": "Analysis of the revisions that pre-service teachers of mathematics make of their own project included in their learning portfolio",
+   "year": 2010,
+   "cited_by": 61,
+   "authors": [
+    "María José Cáceres",
+    "José María Chamoso Sánchez",
+    "María del Pilar Azcárate Goded"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/55476c81939a5039231d8fb6173a0a80c9ca4078",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4366408653",
+   "doi": "https://doi.org/10.22342/jme.v14i2.pp225-252",
+   "title": "TPACK-based hybrid learning model design for computational thinking skills achievement in mathematics",
+   "year": 2023,
+   "cited_by": 60,
+   "authors": [
+    "Yullys Helsa",
+    "Turmudi Turmudi",
+    "Dadang Juandi"
+   ],
+   "venue": "Journal on Mathematics Education",
+   "type": "article",
+   "abstract": "Hybrid learning implementation is closely related with technology. In designing hybrid lessons, lecturers need to have both the pedagogical and content-related skills that make the best use of technology so that it also improves the students’ skills, including their computational thinking skills. The purpose of this research is to examine whether a hybrid learning model based on Technology Pedagogy and Content Knowledge (TPACK) affects the computational thinking skills achievement in a valid, practical, and effective manner. This research is development research using the Plomp’s model and is described in a qualitative descriptive manner. The participants were lecturers and 38 first-year students at Primary School Teacher Education Study Program of Padang State University. The instruments were validation sheets, practicality assessment sheets by lecturers, questionnaire sheets for students, and computational thinking skills test questions. The results of the validity test show that in terms of content, language, and e-learning practice, they all met very valid criteria with an average percentage score of 85.9%, 86.2%, and 84.1%, respectively. The practicality test results of model handbooks, Semester Lesson Plans, Lecture Program Units, computational thinking questions, additional material, and e-learning model meet the practical criteria with an average percentage score of 77.5%, 86.8%, 89.1%, 83.8%, 79%, and 82.4%, respectively. The average percentage of student assessment scores is 82.9% and meets the practical criteria. The results of the effectiveness test showed that 21.9% of students had reached the moderate level, 6.3% reached the low level, and 71.9% reached the very low level. This study recommends future researchers to develop a hybrid learning model based on TPACK to achieve other 21st-century abilities.",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3eb671e5ad8089870c5e462d46568635fdd86d39",
+   "tldr": "A hybrid learning model based on Technology Pedagogy and Content Knowledge (TPACK) affects the computational thinking skills achievement in a valid, practical, and effective manner is examined.",
+   "influential": 1,
+   "oa_pdf": "http://jme.ejournal.unsri.ac.id/index.php/jme/article/download/359/66"
+  },
+  {
+   "openalex": "https://openalex.org/W1878267778",
+   "doi": null,
+   "title": "MATEMATİK ÖĞRETMEN ADAYLARININ PEDAGOJİK ALAN BİLGİLERİNİN ÖLÇME VE DEĞERLENDİRME BİLGİSİ BİLEŞENİ BAĞLAMINDA İNCELENMESİ",
+   "year": 2011,
+   "cited_by": 60,
+   "authors": [
+    "Savaş Baştürk",
+    "Gülden Dönmez"
+   ],
+   "venue": "KIRŞEHİR EĞİTİM FAKÜLTESİ DERGİSİ",
+   "type": "article",
+   "abstract": "One of the components of Pedagogical Content Knowledge is the Knowledge of Assessment. Knowledge of Assessment includes that teacher knows the purposes and strategies of assessment and possess the abilities to construct and implement them. The new secondary mathematics curriculum asks teachers to adopt the constructivist approach in their teaching and assessment methods. In this study, the purpose is to determine student teachers‟ knowledge of assessment related to the limit and continuity concept. First, Content Knowledge Questionnaire on the limit and continuity concepts was administered to 37 student teachers and then 4 of them who had different levels of subject matter were selected taking into account of the results of the questionnaire. Semistructured interviews were conducted with these student teachers, and they asked to prepare a lesson plan of the limit and continuity concepts and then teach it through microteaching. Obtained data shows that the student teachers‟ knowledge of assessment was limited and consisted of traditional assessment methods such as written and oral examination",
+   "groups": [
+    "pst_measure"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3032227663",
+   "doi": "https://doi.org/10.1039/d0rp00074d",
+   "title": "Pre-service chemistry teachers’ pedagogical content knowledge for integrated STEM development with LESMeR model",
+   "year": 2020,
+   "cited_by": 59,
+   "authors": [
+    "Sevgi Aydın",
+    "Betul Ekiz-Kiran",
+    "Elif Selcan ÖZTAY"
+   ],
+   "venue": "Chemistry Education Research and Practice",
+   "type": "article",
+   "abstract": "This study aimed to examine pre-service teachers’ (PST) personal and declarative pedagogical content knowledge (PCK) for integrated science, technology, engineering, and mathematics (STEM) through a 13 week training course. A new model based on research-based practices was proposed. The model includes Learn, Experience, Study with Mentors, and Reflection on own development and learning, and the acronym LESMeR has been coined as the name for this model. The data were collected through Content Representation (CoRe) as pre- and post-lesson plans, semi-structured interviews conducted after the training, and reflection papers written on a weekly basis. Inductive and deductive data analyses were employed. Results revealed that all participants started the training with a topic-specific PCK (PCK A). None of the participants’ pre-CoRe included essential features of integrated STEM. However, after the training, eight participants were able to balance among STEM disciplines, and integrated at least two STEM disciplines; this was coded as PCK for integrated STEM (PCK C). Five PSTs showed PCK for integrated STEM development to some extent but they were unable to achieve balance among STEM disciplines; this was coded as transitional PCK (PCK B). Results revealed that PCK for integrated STEM development requires considerable time and support. Implications are provided for integrated STEM education.",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0cfd9dd7f22529b013dc4417249b3e66388eaf33",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2186335710",
+   "doi": null,
+   "title": "An investigation of pre-service mathematics teachers pedagogical content knowledge: Example of solid objects",
+   "year": 2010,
+   "cited_by": 58,
+   "authors": [
+    "Esra Bukova-Guuml",
+    "zel"
+   ],
+   "venue": "Dokuz Eylül University - AVESIS",
+   "type": "article",
+   "abstract": "The purpose of this study was to investigate pedagogical content knowledge (PCK) of pre-service secondary mathematics teachers using a teaching unit from solid objects. This is a case study where pre-service mathematics teachers' PCK is investigated in detail. The study group consists of three pre-service secondary mathematics teachers in their final year. The data for the study were obtained from semi-structured interviews with students, lesson plans prepared by the students, and video recordings of instructional applications. A framework of PCK was formed using the literature and was also used in the data analysis. Results of the analyses showed that pre-service teachers could emphasize the necessity of moving from a plane object to solid objects and were able to establish relationships with their prior knowledge. Activities prepared by the participants indicated that they used volume, dimension, projection, and one-to-one correspondence of dots, identified the matched objects as the critical points, and could give the definitions of solid objects. In addition, it was found that pre-service teachers utilized visual and concrete materials very often to enable the students to better perceive solid objects which indicated their use of different mathematical demonstrations. It was found that the participating pre-service teachers did not pay attention to possible student misconceptions about the topics and they did not refer to alternative assessment techniques to determine student learning. In light of the findings of the study, it is suggested that in the process of preparing pre-service teachers they should be helped to gain PCK and also be provided with instructional application experiences in which they can demonstrate their PCK.",
+   "groups": [
+    "pst_measure"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2084345615",
+   "doi": "https://doi.org/10.12738/estp.2014.4.2161",
+   "title": "Connecting Theory and Practice in Teacher Education: A Case Study",
+   "year": 2014,
+   "cited_by": 57,
+   "authors": [
+    "Gülsen Ünver"
+   ],
+   "venue": "Educational Sciences: Theory & Practice",
+   "type": "article",
+   "abstract": "AbstractTeachers have many problems transferring theoretical knowledge into practice. That's why teacher educators seek ways for connecting theory and practice in their pre-service teacher education programs. This study describes the activities and the effects of these activities for connecting theory and practice, as well as the recommendations of major stakeholders concerning the activities in the Teaching and Learning Literacy II and Teaching and Learning Numeracy courses in the Elementary Teacher Education Program at the University of Washington, Seattle. 11 instructors, 6 cooperating teachers, and 60 teacher candidates provided the data for this study. The research techniques of the study included document analysis, unstructured interviews with the participants, observations in the partner schools, and surveys. The data was analyzed by administering content analysis. The results of the study revealed that direct instruction by the instructors, observing an instructor's teaching with real students, preparing lesson plans, rehearsing for specific teaching methods with small groups, self-assessment or group discussions during rehearsals, as well as doing assignments are all effective for connecting theory and practice. These activities provide teacher candidates with an understanding of the knowledge of teaching methods, how to conduct teaching methods in real classes, how to make some reflections on their practice, and how to improve their teaching performance. KeywordsConnecting Theory and Practice, Methods Courses, Reflective Thinking, Teacher Education, Teacher Education Program. Universities are often criticized for implementing teacher education programs disconnected from any real practice (Beck & Kosnik, 2002; Fraser, 2007; Levine, 2011; Mu?alo?lu & Do?anca, 2009). In fact, teacher education programs that link theoretical courses to field experiences are more effective than those which don't do this (National Academy of Education, 2005). Some institutions attempt to emphasize practice in their teacher education programs (Levine, 2011; Dilit International House, 2013a, 2013b). For example, in Dilit (Divulgazione Lingua Italiana) Teacher Education Center, teacher candidates practice with real students in small groups and as such, experience how to solve problems in a real teaching and learning context (Lampert, Beasley, Ghousseini, Kazemi, & Franke, 2010). The practices of teacher candidates are video recorded and can be watched through a closed cir",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/07073c33562d0decc6a584317269a069f82adfeb",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://doi.org/10.12738/estp.2014.4.2161"
+  },
+  {
+   "openalex": "https://openalex.org/W2897594361",
+   "doi": "https://doi.org/10.26858/est.v4i2.5563",
+   "title": "Development of Project-based Blended Learning (PjB2L) Model To Increase Pre-Service Primary Teacher Creativity",
+   "year": 2018,
+   "cited_by": 55,
+   "authors": [
+    "Wahyudi Wahyudi",
+    "Adi Winanto"
+   ],
+   "venue": "Journal of Educational Science and Technology (EST)",
+   "type": "article",
+   "abstract": "One of the aims of Indonesian education is to develop the potential of learners to become creative human beings. It takes a creative teacher to meet this need. Not just teaching, but teachers who are able to teach with innovative models, strategies and methods provide an opportunity for students to be skilled from creative products including in the field of mathematics in elementary school (SD). The aim of this research is to develop model to grow pre-service primary teacher students’ creativity in designing the lesson plan. The method used in this research was R&D with ASSURE development model. Product validation was done through an expert’s assessment by using the expert’s validation sheet. Product effectiveness was seen by implementing limited development testing to a particular class with a one group pretest-posttest design and the result was analyzed by using a Paired-Samples T-Test. The result of this research was a project-based e learning model to increase the creativity of pre-service primary teacher college students in designing a lesson plan. The validity of the learning model was proven by the result of the expert assessment in learning (face-to-face and online), material and instructional media. This model is also effectively usable in instructions to produce creative lesson plans for teaching Elementar School Mathematics as it is shown by the difference in the average pretest and posttest scores with sig. (2-tailed) 0,000.",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f6a2e5d858dcae85f9ae7d82b670caf33370ba24",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.26858/est.v4i2.5563"
+  },
+  {
+   "openalex": "https://openalex.org/W4406055951",
+   "doi": "https://doi.org/10.1007/s10639-024-13258-x",
+   "title": "Integration of ChatGPT in mathematical story-focused 5E lesson planning: Teachers and pre-service teachers' interactions with ChatGPT",
+   "year": 2025,
+   "cited_by": 51,
+   "authors": [
+    "Nurullah ŞİMŞEK"
+   ],
+   "venue": "Education and Information Technologies",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ab53dd2d4d0ed6a9983c90b195ceaab1cda741da",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2909664318",
+   "doi": "https://doi.org/10.11114/jets.v7i3.3902",
+   "title": "An Examination of Pre-Service Teachers’ Competencies in Lesson Planning",
+   "year": 2019,
+   "cited_by": 51,
+   "authors": [
+    "Serhat Süral"
+   ],
+   "venue": "Journal of Education and Training Studies",
+   "type": "article",
+   "abstract": "This study concerns the investigation of pre-service teachers’ competencies in lesson planning from different perspectives. In this respect, it is intended to develop a roadmap to figure out the pre-service teachers’ competency levels in lesson planning pertaining to a four-year- education program. The study was designed as a quantitative study and the general screening model was used. This model is designed with the relational screening model. The study population comprises of 3rd grade and senior students majoring in classroom, preschool, science, social sciences, mathematics and Turkish language teaching departments at Pamukkale University in the 2018-2019 academic year. “The Competency Scale for Lesson Planning” developed by the researcher attempted to determine pre-service teachers’ competencies in lesson planning. Considering reliability and validity levels of the scale, this scale can also be administered to different sample groups. The results denoted that pre-service teachers have an optimal level of competency in lesson planning.",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2f215d3a4cef11872b9e7762afb0cfd819ba261e",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://redfame.com/journal/index.php/jets/article/download/3902/4152"
+  },
+  {
+   "openalex": "https://openalex.org/W2546658276",
+   "doi": "https://doi.org/10.1007/s10763-016-9778-y",
+   "title": "The Relationship between Pre-service Mathematics Teachers’ Focus on Student Thinking in Lesson Analysis and Lesson Planning Tasks",
+   "year": 2016,
+   "cited_by": 51,
+   "authors": [
+    "Rukiye Didem Taylan"
+   ],
+   "venue": "International Journal of Science and Mathematics Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/186a86609373f8f8253a24e31ea3baf6fe634748",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "http://doi.org/10.1007/s10763-016-9778-y"
+  },
+  {
+   "openalex": "https://openalex.org/W2303934782",
+   "doi": "https://doi.org/10.1080/13664530.2015.1124138",
+   "title": "Development of pre-service physics teachers’ pedagogical content knowledge (PCK) throughout their initial training",
+   "year": 2016,
+   "cited_by": 50,
+   "authors": [
+    "Işık Saliha Karal",
+    "Nedim Alev"
+   ],
+   "venue": "Teacher Development",
+   "type": "article",
+   "abstract": "The purpose of this study was to investigate the development of pre-service physics teachers’ pedagogical content knowledge (PCK) on the subject of electricity and magnetism after their completion of physics and mathematics courses. A descriptive longitudinal development research was carried out with 13 pre-service teachers (PTs) who completed their subject matter education by the end of the fall term of 2007–2008 academic years. Six of those PTs were selected for further studies on the development of PCK throughout the following three terms. A PCK test, observations, lesson plans and informal interviews were used as data collection instruments. Results showed declines in subject matter knowledge, improvements in representation varieties, and changes in orientations during field-based experience and increases in knowledge of learner difficulties. Past experience, field-based experience, teacher training, written materials, mentor teachers, school context and the nature of subject matter were found as factors affecting the PCK development.",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d84c1f39c7bec14c24557bfe25dcab85b7f921c2",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4412536362",
+   "doi": "https://doi.org/10.1109/access.2025.3586593",
+   "title": "Integration of MATH41 and Generative AI in Pre-Service Mathematics Teacher Education: An Empirical Study on Lesson Design Competency",
+   "year": 2025,
+   "cited_by": 49,
+   "authors": [
+    "Sejun Oh"
+   ],
+   "venue": "IEEE Access",
+   "type": "article",
+   "abstract": "Generative artificial intelligence (AI) tools are rapidly transforming mathematics education by enabling automated problem generation, dynamic visualizations, and adaptive learning experiences. This study presents an empirical study on incorporating MATH41 into a 15-week pre-service teacher preparation course for mathematics majors. Twenty-four participants learned to create parameterized math problems, generate vector graphics. Following guided training, each participant designed and micro-taught a 20-minute lesson incorporating MATH41-generated resources. Reflection journals and final lesson plans were analyzed thematically, while 20 participants completed a self-assessment survey on lesson design competency. Results reveal that the automated problem generation capabilities motivated pre-service teachers to explore a broader range of instructional strategies, including personalized tasks and diverse problem variants. Reflection data indicate that while integrating AI tools can significantly boost confidence and creativity in lesson planning, careful pedagogical alignment remains essential to avoid superficial learning. Participants underscored the importance of maintaining teacher oversight—especially when adapting AI-generated problems for particular learner needs. Additionally, their post-course self-assessments showed high confidence in digital tool integration, yet they acknowledged that anticipating student misconceptions requires further field experience. Overall, this study contributes to understanding how teacher education programs can enhance lesson design competencies via structured AI tool integration. It also highlights the critical role of reflective practice in ensuring that automated content creation fosters deeper instructional effectiveness rather than uncritical AI dependency.",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/041a108851c8a549d9ce28f7fce4c5510bd63cfd",
+   "tldr": "Results reveal that the automated problem generation capabilities motivated pre-service teachers to explore a broader range of instructional strategies, including personalized tasks and diverse problem variants, and highlights the critical role of reflective practice in ensuring that automated content creation fosters deeper instructional effectiveness rather than uncritical AI dependency.",
+   "influential": 3,
+   "oa_pdf": "https://doi.org/10.1109/access.2025.3586593"
+  },
+  {
+   "openalex": "https://openalex.org/W3164125115",
+   "doi": null,
+   "title": "Teknolojik pedagojik alan bilgisi çerçevesinde önerilen eğitim programı sürecinde öğretmen adaylarının şekillendirici ölçme ve değerlendirme bilgi ve becerilerinin gelişiminin incelenmesi",
+   "year": 2009,
+   "cited_by": 42,
+   "authors": [
+    "Ramazan Uğurlu"
+   ],
+   "venue": "Marmara University Open Access System",
+   "type": "dissertation",
+   "abstract": "TEKNOLOJİK PEDAGOJİK ALAN BİLGİSİ ÇERÇEVESİNDE ÖNERİLEN EĞİTİM PROGRAMI SÜRECİNDE ÖĞRETMEN ADAYLARININ ŞEKİLLENDİRİCİ ÖLÇME VE DEĞERLENDİRME BİLGİ VE BECERİLERİNİN GELİŞİMİNİN İNCELENMESİ Yapılan araştırmalar şekillendirici ölçme-değerlendirmenin öğrenmeye olumlu katkılarının olduğunu ancak öğretmenler tarafından kullanılmadığını göstermiştir. Yeniden tanımlanan öğretmen yeterlilikleri öğretmenlere teknolojiyi derslerine eklemleme görevi vermektedir. Matematik öğretmeni adaylarının şekillendirici ölçme-değerlendirmeyi kullanacak ve ölçme-değerlendirme sürecine teknolojiyi eklemleyebilecek şekilde yetiştirilmesi gerekmektedir. Bu amaçla TÜBİTAK projesi kapsamında, öğretmen adaylarını teknolojik pedagojik alan bilgisi çerçevesinde günün gereklerine göre yetiştirmeyi hedefleyen bir dizi çalıştay hazırlanmıştır. Bu çalışmada çalıştaylar boyunca öğretmen adaylarının ölçme ve değerlendirme alanında gözlenen gelişimlerin ortaya konması hedeflenmiştir. Bu amaçla öğretmen adaylarının pedagojik alan bilgilerinin ortaya konması amacıyla hazırlanan anket çalıştaylardan önce ve sonra 40 öğretmen adayına uygulanmıştır. Ayrıca 10 öğretmen adayına çalıştaylardan önce ve sonra ders planı hazırlatılmış, hazırlanan ders planları hakkında yarı yapılandırılmış mülakatlar gerçekleştirilmiştir. Son olarak bu 10 adaya her bir çalıştaydan sonra mikro öğretimler icra ettirilmiştir. Elde edilen veriler nitel veri analizi yöntemleriyle analiz edilmiştir. Sonuç olarak tüm adaylarda ölçme ve değerlendirme özellikle de şekillendirici ölçme ve değerlendirme konusunda büyük gelişim gözlenmiştir. Çalıştaylardan önce ölçme ve değerlendirmeyi sadece tamamlayıcı amaçlarla işe koşan adayların, ilk çalıştaydan sonra şekillendirici amaçla kullanımı daha çok tercih ettiği, son çalıştaydan sonra ise her ikisini de kendi amacına uygun olarak kullanmaya çalıştığı, ders uygulamalarında şekillendirici değerlendirmeyi uygulamaya büyük önem verdikleri gözlenmiştir. Buna ek olarak teknolojinin devreye girdiği durumlarda adayların ölçme-değerlendirme yaklaşımlarını yeni duruma uydurmak için çaba sarf ettikleri de görülmektedir. Sonuç olarak çalıştayların geliştirilmesi gereken yönleri de belirlenmiş ve gerekli tedbirler alınmıştır. ABSTRACT INVESTIGATING THE DEVELOPMENT OF PROSPECTIVE MATHEMATICS TEACHER’S KNOWLEDGE AND SKILLS OF FORMATIVE ASSESSMENT THROUGH A PROGRAM PROPOSED USING TECHNOLOGICAL PEDAGOGICAL CONTENT KNOWLEDGE FRAMEWORK Researches demonstrates that formative assessment can significantly co",
+   "groups": [
+    "pst_measure"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2532919733",
+   "doi": null,
+   "title": "Kartläggning av forskning om formativ bedömning, klassrumsundervisning och läromedel i matematik : Delrapport från skolforsk-projektet",
+   "year": 2015,
+   "cited_by": 40,
+   "authors": [
+    "Andreas Ryve",
+    "Per Nilsson",
+    "Torulf Palm",
+    "Hendrik Van Steenbrugge",
+    "Catarina Andersson",
+    "Andréas Bergwall",
+    "Erika Boström",
+    "Maria Larsson",
+    "Lotta Vingsle"
+   ],
+   "venue": "DiVA - Örebro University (Örebro universitet)",
+   "type": "report",
+   "abstract": "The current project focuses on mathematics education, and is partitioned into three subprojects mapping research on formative assessment, classroom teaching, and curriculum programs in mathematics. The rationale for focusing on these three areas is that they are all highly relevant for understanding and improving Swedish mathematics education and students’ knowing of mathematics. Therefore, the aim of the project is to map research on formative assessment, classroom teaching, and curriculum programs in mathematics education. The methodology of the literature review has been inspired by Gough, Oliver, and Thomas (2013), and we have focused on the mapping on journal articles published on Web of Science (WoS). The results from the sample of articles on formative assessment show that strategies of formative assessment in mathematics are positively correlated to students’ performance in mathematics with medium and large effect sizes. However, based on the current mapping it is difficult to specify aspects of how the formative strategies are to be implemented in order to promote students’ knowing of mathematics. Despite the change in perspective of what constitutes knowledge in mathematics to also include reasoning, problem-solving and communication, the map shows that research is mainly focused on examining teaching methods and their effects on students’ skills in mathematics. A closer examination of the studies that do focus on teaching for supporting students in developing competencies like reasoning and problem-solving shows that connections between and comparison of students’ solutions, as well as teachers’ ways of asking questions to support students in explaining their solutions clearly and in detail, are important for students’ learning of these competencies. A central finding stemming from this review of curriculum programs is the complexity involved in how the programs can support teachers in establishing classroom practices. Curriculum resources and teacher resources, as well as other influencing factors, impact the quality of instruction, and studies have begun to point out how curriculum resources and teacher resources uniquely and jointly impact classroom practices. Multiple research articles have expressed the need for teacher support in implementing curriculum programs, by means of professional development, teacher education and support provided by the curriculum programs themselves. Interesting in this regard is the state of the research field c",
+   "groups": [
+    "pst_measure"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2126180793",
+   "doi": "https://doi.org/10.1177/1529100612453266",
+   "title": "Improving Students’ Learning With Effective Learning Techniques: Promising Directions From Cognitive and Educational Psychology",
+   "year": 2013,
+   "cited_by": 5307,
+   "authors": [
+    "John T. Dunlosky",
+    "Katherine A. Rawson",
+    "Elizabeth J. Marsh",
+    "Mitchell J. Nathan",
+    "Daniel T. Willingham"
+   ],
+   "venue": "Gothic.net",
+   "type": "article",
+   "abstract": "Many students are being left behind by an educational system that some people believe is in crisis. Improving educational outcomes will require efforts on many fronts, but a central premise of this monograph is that one part of a solution involves helping students to better regulate their learning through the use of effective learning techniques. Fortunately, cognitive and educational psychologists have been developing and evaluating easy-to-use learning techniques that could help students achieve their learning goals. In this monograph, we discuss 10 learning techniques in detail and offer recommendations about their relative utility. We selected techniques that were expected to be relatively easy to use and hence could be adopted by many students. Also, some techniques (e.g., highlighting and rereading) were selected because students report relying heavily on them, which makes it especially important to examine how well they work. The techniques include elaborative interrogation, self-explanation, summarization, highlighting (or underlining), the keyword mnemonic, imagery use for text learning, rereading, practice testing, distributed practice, and interleaved practice. To offer recommendations about the relative utility of these techniques, we evaluated whether their benefits generalize across four categories of variables: learning conditions, student characteristics, materials, and criterion tasks. Learning conditions include aspects of the learning environment in which the technique is implemented, such as whether a student studies alone or with a group. Student characteristics include variables such as age, ability, and level of prior knowledge. Materials vary from simple concepts to mathematical problems to complicated science texts. Criterion tasks include different outcome measures that are relevant to student achievement, such as those tapping memory, problem solving, and comprehension. We attempted to provide thorough reviews for each technique, so this monograph is rather lengthy. However, we also wrote the monograph in a modular fashion, so it is easy to use. In particular, each review is divided into the following sections: General description of the technique and why it should work How general are the effects of this technique? 2a. Learning conditions 2b. Student characteristics 2c. Materials 2d. Criterion tasks Effects in representative educational contexts Issues for implementation Overall assessment The review for each technique can be re",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6e0f72f2394124ace4aa3f62153077cacb08da6d",
+   "tldr": null,
+   "influential": 33,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1537158392",
+   "doi": null,
+   "title": "Learner-centered assessment on college campuses : shifting the focus from teaching to learning",
+   "year": 2000,
+   "cited_by": 1298,
+   "authors": [
+    "Mary E. Huba",
+    "Jann E. Freed"
+   ],
+   "venue": "Allyn and Bacon eBooks",
+   "type": "book",
+   "abstract": "Most chapter include Looking Ahead, Try Something New, and References. I.DEVELOPING A LEARNER-CENTERED PERSPECTIVE. 1. Experiencing a Paradigm Shift Through Assessment. Teacher-Centered and Learner-Centered Paradigms of Instruction. A Systems Perspective on Learner-Centered Teaching. Definition of Assessment. Elements of the Assessment Process. A Brief History of the Assessment Movement in Higher Education. Assessment and the Improvement of Undergraduate Education. Learner-Centered Assessment and Time. Figure 1-1: Importance of Learner-Centered Teaching from the Viewpoint of Prominent Leaders in Higher Education. Figure 1-2: Comparison of Teacher-Centered and Learner-Centered Paradigms. Figure 1-3: The Assessment Process. Figure 1-4: Abbreviated Statement of W. Edwards Deming's Fourteen Points for Continuous Improvement. Figure 1-5: Deming's Fourteen Points Adapted for Education. Figure 1-6: Attributes of Quality Undergraduate Education: What the Research Says. Figure 1-7: Allocation of Professor's Time/Effort/Emphasis in Teacher-Centered and Learner-Centered Paradigms. 2. Understanding Hallmarks of Learner-Centered Teaching and Assessment. Learners Are Actively Involved and Receive Feedback. Learners Apply Knowledge to Enduring and Emerging Issues and Problems. Learners Integrate Discipline-Based Knowledge and General Skills. Pause for an Example: Differences between Typical Teaching Practice and the First Three Hallmarks. Learners Understand the Characteristics of Excellent Work. Learners Become Increasingly Sophisticated Learners and Knowers. Professors Coach and Facilitate, Intertwining Teaching and Assessing. Professors Reveal That They Are Learners, Too. Learning Is Interpersonal, and All Learners - Students and Professors - Are Respected and Valued. Figure 2-1: Hallmarks of Learner-Centered Teaching. Figure 2-2: A Learner-Centered Example from Business Management. Figure 2-3: A Learner-Centered Example from Construction Engineering. Figure 2-4: A Learner-Centered Example from Forestry. Figure 2-5: A Learner-Centered Example from Mathematics. Figure 2-6: A Learner-Centered Example from Sociology. 3. Applying Principles of Good Practice in Learner-Centered Assessment. Principles of Good Assessment Practice. Key Questions to Consider When Establishing or Evaluating an Assessment Program. Figure 3-1: Principles of Good Practice for Assessing Student Learning. Figure 3-2: Hallmarks of Successful Assessment Programs to Assess Student Academic Achievement.",
+   "groups": [
+    "outcomes"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3089852400",
+   "doi": "https://doi.org/10.1016/j.compedu.2020.104031",
+   "title": "Effects of a social regulation-based online learning framework on students’ learning achievements and behaviors in mathematics",
+   "year": 2020,
+   "cited_by": 429,
+   "authors": [
+    "Gwo‐Jen Hwang",
+    "Shengyuan Wang",
+    "Chiu‐Lin Lai"
+   ],
+   "venue": "Computers & Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a5fdd6dcb07b4fd169ea2dd2c0f18848a2987754",
+   "tldr": "The social regulation-based online learning approach enhances students' learning achievements and learning motivations in mathematics and guides them to have more meaningful learning behaviors in mathematics.",
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2136134364",
+   "doi": "https://doi.org/10.1111/j.1467-8535.2011.01197.x",
+   "title": "Effects of game technology on elementary student learning in mathematics",
+   "year": 2011,
+   "cited_by": 307,
+   "authors": [
+    "Namsoo Shin",
+    "LeeAnn M. Sutherland",
+    "Cathleen A. Norris",
+    "Elliot M. Soloway"
+   ],
+   "venue": "British Journal of Educational Technology",
+   "type": "article",
+   "abstract": "This paper reports the effects of game technology on student learning in mathematics as investigated in two data sets collected from slightly different subjects. In the first, 41 second graders (7 or 8 years old) from two classes used either a technology‐based game or a paper‐based game for 5 weeks. For the next 13 weeks, both classes used a technology‐based game either two times per week, or more than three times per week. A quasi‐experimental control‐group design with repeated measures analysis of variance and analysis of covariance was employed to explore performance differences between groups. The second study examined student learning in relation to characteristics such as their game performance, attitudes toward the game and toward mathematics, and gender and ethnicity. During a 4‐month period, 50 second grade students from three classes played a technology‐based game under conditions that varied depending on their teacher's direction. Multiple regression was used to determine the relationship between students' arithmetic scores and learner characteristics. Descriptive analyses by ability level, gender and ethnicity, and interview data about attitudes toward the technology game were also analyzed. Results from the two studies revealed that using a technology‐based game in the classroom was beneficial to students of all ability levels in learning arithmetic skills. Practitioner notes What is already known about this topic Technology and games have yielded consistently positive results with regard to motivation, persistence, curiosity, attention and attitude toward learning. The accessibility and flexibility of handheld devices can provide students with more integral and spontaneous opportunities to fully take advantage of “off‐moments” from classroom activity to support learning. There are insufficient data to validate the contribution of technology to student learning. What this paper adds This paper provides evidence that game technology positively impacts elementary students' learning of arithmetic, regardless of ability level. The paper proposes research‐based design principles, generated from a literature review, to guide the development of individualized technology game environments to support student learning. This paper suggests various research methodologies to provide empirical evidence of the impact of technology on academic achievement. Implications for practice and/or policy To select appropriate games for target students, practitioners s",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8bc0378d51530d15a105354dc38e39cd18de854e",
+   "tldr": "Using a technologybased game in the classroom was beneficial to students of all ability levels in learning arithmetic skills and multiple regression was used to determine the relationship between students’ arithmetic scores and learner characteristics.",
+   "influential": 13,
+   "oa_pdf": "https://ies.ed.gov/ncee/pdf/20074005.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W1551946583",
+   "doi": null,
+   "title": "Using Student Achievement Data to Support Instructional Decision Making. IES Practice Guide. NCEE 2009-4067",
+   "year": 2009,
+   "cited_by": 299,
+   "authors": [
+    "Laura S. Hamilton",
+    "Richardson Halverson",
+    "Sharnell S. Jackson",
+    "Ellen Beth Mandinach",
+    "Jonathan A. Supovitz",
+    "Jeffrey C. Wayman"
+   ],
+   "venue": "National Center for Education Evaluation and Regional Assistance",
+   "type": "report",
+   "abstract": "The purpose of this practice guide is to help K-12 teachers and administrators use student achievement data to make instructional decisions intended to raise student achievement. The panel believes that the responsibility for effective data use lies with district leaders, school administrators, and classroom teachers and has crafted the recommendations accordingly. This guide focuses on how schools can make use of common assessment data to improve teaching and learning. For the purpose of this guide, the panel defined common assessments as those that are administered in a routine, consistent manner by a state, district, or school to measure students' academic achievement. These include: (1) annual statewide accountability tests such as those required by No Child Left Behind; (2) commercially produced tests--including interim assessments, benchmark assessments, or early-grade reading assessments--administered at multiple points throughout the school year to provide feedback on student learning; (3) end-of-course tests administered across schools or districts; and (4) interim tests developed by districts or schools, such as quarterly writing or mathematics prompts, as long as these are administered consistently and routinely to provide information that can be compared across classrooms or schools. This guide includes five recommendations that the panel believes are a priority to implement: (1) Make data part of an ongoing cycle of instructional improvement; (2) Teach students to examine their own data and set learning goals; (3) Establish a clear vision for schoolwide data use; (4) Provide supports that foster a data-driven culture within the school; and (5) Develop and maintain a districtwide data system. A glossary of terms used in the report is included. Appended are: (1) Postscript from the Institute of Education Sciences; (2) About the authors; (3) Disclosure of potential conflicts of interest; and (4) Technical information on the studies. (Contains 7 tables and 2 figures.)",
+   "groups": [
+    "outcomes"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2123406765",
+   "doi": null,
+   "title": "Towards an Empirically Grounded Theory of Action for Improving the Quality of Mathematics Teaching at Scale.",
+   "year": 2011,
+   "cited_by": 232,
+   "authors": [
+    "Paul Cobb",
+    "Kara J. Jackson"
+   ],
+   "venue": "Mathematics teacher education and development",
+   "type": "article",
+   "abstract": "Our purpose in this article is to propose a comprehensive, empirically grounded theory of action for improving the quality of mathematics teaching at scale. In doing so, we summarise current research findings that can inform efforts to improve the quality of mathematics instruction on a large scale, and identify questions that are yet to be addressed. We draw on an ongoing collaboration with mathematics teachers, school leaders, and district leaders in four urban school districts in the US. The provisional theory of action that we report encompasses a coherent system of supports for ambitious instruction that includes both formal and job-embedded teacher professional development, teacher networks, mathematics coaches’ practices in providing job-embedded support for teachers’ learning, school leaders’ practices as instructional leaders in mathematics, and district leaders’ practices in supporting the development of school-level capacity for instructional improvement. What does it take to improve the quality of mathematics instruction on a large scale? In this article, we address this question by proposing a comprehensive, empirically grounded theory of action for improving the quality of mathematics teaching at scale. In doing so, we draw on our ongoing collaboration with mathematics teachers, school leaders, and district leaders in four urban school districts in the US that serve a total of 360,000 students. Some components of the theory of action are necessarily provisional, given the limited research base on which we can draw in some areas. Improving the quality of mathematics instruction across classrooms, schools, and broader educational jurisdictions is a pressing issue for both researchers and practitioners. School leaders in a number of countries are under increasing pressure to improve student learning opportunities in mathematics (Even & Ball, 2010). However, the issue of how to support instructional improvement on a large scale continues to be under-researched (Coburn, 2003; Cohen, Moffitt, & Goldin, 2007; Stein, 2004). As a consequence, research can currently provide only limited guidance to district and school leaders who aim to improve the quality of mathematics teaching. In many respects, mathematics education researchers are well positioned to investigate the improvement of the quality of instruction at scale. Over the past 20 years, research in mathematics education and related fields has made considerable progress in documenting learning p",
+   "groups": [
+    "outcomes"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2307728084",
+   "doi": "https://doi.org/10.1187/cbe.14-06-0095",
+   "title": "PORTAAL: A Classroom Observation Tool Assessing Evidence-Based Teaching Practices for Active Learning in Large Science, Technology, Engineering, and Mathematics Classes",
+   "year": 2015,
+   "cited_by": 217,
+   "authors": [
+    "Sarah L. Eddy",
+    "Mercedes Converse",
+    "Mary Pat Wenderoth"
+   ],
+   "venue": "CBE—Life Sciences Education",
+   "type": "article",
+   "abstract": "There is extensive evidence that active learning works better than a completely passive lecture. Despite this evidence, adoption of these evidence-based teaching practices remains low. In this paper, we offer one tool to help faculty members implement active learning. This tool identifies 21 readily implemented elements that have been shown to increase student outcomes related to achievement, logic development, or other relevant learning goals with college-age students. Thus, this tool both clarifies the research-supported elements of best practices for instructor implementation of active learning in the classroom setting and measures instructors' alignment with these practices. We describe how we reviewed the discipline-based education research literature to identify best practices in active learning for adult learners in the classroom and used these results to develop an observation tool (Practical Observation Rubric To Assess Active Learning, or PORTAAL) that documents the extent to which instructors incorporate these practices into their classrooms. We then use PORTAAL to explore the classroom practices of 25 introductory biology instructors who employ some form of active learning. Overall, PORTAAL documents how well aligned classrooms are with research-supported best practices for active learning and provides specific feedback and guidance to instructors to allow them to identify what they do well and what could be improved.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/87d7d515b387614d36f34aea335b3d36917e36d9",
+   "tldr": "PPORTAAL, a new evidence-based classroom observation tool, identifies 21 elements of classroom best practices for active learning that have been correlated with positive student outcomes in the education literature.",
+   "influential": 19,
+   "oa_pdf": "https://www.lifescied.org/doi/pdf/10.1187/cbe.14-06-0095"
+  },
+  {
+   "openalex": "https://openalex.org/W2585533474",
+   "doi": "https://doi.org/10.30191/ets.201701_20(1).0021",
+   "title": "An Action Research Study from Implementing the Flipped Classroom Model in Primary School History Teaching and Learning.",
+   "year": 2017,
+   "cited_by": 197,
+   "authors": [
+    "Vasiliki Aidinopoulou",
+    "Demetrios G. Sampson"
+   ],
+   "venue": "Educational Technology & Society",
+   "type": "article",
+   "abstract": "The benefits of the flipped classroom (FC) model in students' learning are claimed in many recent studies. These benefits are typically accounted to the pedagogically efficient use of classroom time for engaging students in active learning. Although there are several relevant studies for the deployment of the FC model in Science, Technology, Engineering and Maths (STEM) subjects, and at Higher Education and/or High School, there are very few works studying FC in social studies and at primary school level. This paper presents an action research focused on the implementation of the FC model in teaching social studies in primary school. The main scope of this action research, conducted over an entire school year with two different History classes (one representing the experimental group that followed the FC model and the other representing the control group following the traditional lecture based approach) was to compare the use of classroom time for student-centered learning activities and the resulted learning outcomes related to both traditional learning goals of a history course (that is, memorization of historical content) and more ambitious ones such as the cultivation of historical thinking skills (HTS). The study revealed that indeed, the classroom based sessions of the experimental group were used for engaging student -centered activities and that this resulted into better learning outcomes in terms of demonstrating critical HTS. Thus, this initial action research provides encouraging evidences for the potential benefits of the FC model in primary school social studies courses.",
+   "groups": [
+    "outcomes"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2026055318",
+   "doi": "https://doi.org/10.1080/01619561003688688",
+   "title": "Learning to Learn From Benchmark Assessment Data: How Teachers Analyze Results",
+   "year": 2010,
+   "cited_by": 174,
+   "authors": [
+    "Leslie Nabors Oláh",
+    "Nancy R. Lawrence",
+    "Matthew Riggan"
+   ],
+   "venue": "Peabody Journal of Education",
+   "type": "article",
+   "abstract": "Although interim assessments are currently promoted as a mechanism for improving teaching and student learning, we know little about how teachers use this data to modify instruction. This article presents findings from a larger study on teachers’ use of interim assessment information in elementary mathematics. We address the following questions: (a) How do the Philadelphia teachers in our sample analyze benchmark assessment results, (b) how do they plan instruction based on these results, and (c) what are their reported instructional responses to such results? To answer these questions, we interviewed all 3rd- and 5th-grade teachers in five average- and above-average-performing elementary schools three times during the 2006–07 school year. We found that although the teachers in our study used interim assessment results to gain information about students’ learning in mathematics, teachers did not use interim assessments to make sense of students’ conceptual understanding. Furthermore, teachers’ tendency to interpret student errors as procedural missteps was paralleled by a trend toward procedural instructional responses.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9761c7519fa8c36dca56e1ba43a22cb7818169e7",
+   "tldr": null,
+   "influential": 22,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2938310840",
+   "doi": "https://doi.org/10.26618/jtw.v3i02.1597",
+   "title": "Peranan Guru dalam Mengatasi Kesulitan Belajar Siswa",
+   "year": 2018,
+   "cited_by": 150,
+   "authors": [
+    "Munirah Munirah"
+   ],
+   "venue": "TARBAWI: Jurnal Pendidikan Agama Islam",
+   "type": "article",
+   "abstract": "AbstrakDalam proses pembelajaran di sekolah baik guru maupun siswa, pasti mengharapkan agar mencapai hasil yang sebaik-baiknya. Guru mengharapkan agar siswa berhasil dalam belajarnya, dan siswa mengharapkan guru dapat mengajar dengan baik, sehingga mereka memperoleh hasil belajar yang memuaskan. Dalam kenyataan, harapan itu tidak selalu terwujud, masih banyak siswa yang tidak memperoleh hasil yang memuaskan. Kesulitan dalam belajar siswa merupakan suatu gejala yang selalu dihadapi oleh guru, karena guru bertanggung jawab untuk mengatasinya, kesulitan belajar ialah suatu keadaan dimana siswa kurang mampu menghadapi tuntutan-tuntutan yang harus dilakukan dalam proses pembelajaran sehingga proses dan hasilnya kurang memuaskan. Ini terjadi karena kemampuan siswa untuk melakukan tugas yang tidak seimbang dengan tuntunan pembelajaran. Ada siswa yang mendapatkan nilai tinggi dan rendah, bahkan ada pula siswa yang gagal dalam mencapai tujuan pembelajaran. Kenyataan ini, menunjukkan bahwa masih banyak guru yang menghadapi sejumlah hambatan dalam proses pembelajaran di kelas. Kesulitan dalam belajar merupakan suatu bentuk gangguan faktor fisik dan psikis yang mendasar yang meliputi pemahaman atau gangguan bahasa, lisan atau tulisan yang dengan sendirinya muncul berbagai kemampuan tidak sempurna untuk mendengarkan, berpikir, berbicara, membaca, menulis atau membuat perhitungan matematika. Termasuk juga kelemahan motorik ringan, gangguan emosional akibat keadaan ekonomi, budaya atau lingkungan yang tidak menguntungkan. Selanjutnya untuk mengetahui kesulitan belajar yang dialami oleh siswa madrasah ibtidaiyah negeri (MIN) maka digunakan metode wawancara dengan guru yang terkait dengan permasalahan yang ada. Adapun kesulitan belajar yang dialami siswa MIN Turikale Kabupaten Maros yang merupakan hasil pengamantan dan hasil wawancara dengan beberapa guru yang ada di sekolah tersebut adalah kesulitan dalam mata pelajaran matematika yaitu berhitung, kemudian kesulitan memahami soal yang diberikan baik itu soal tertulis maupun soal pertanyaan yang ditanyakan langsung oleh guru dan kesulitan yang lainnya adalah terkadang siswa masih sangat sulit untuk mengeluarkan pendapatnya sendiri. Kata Kunci: Peranan, Guru, Mengatasi ,Kesulitan, Belajar AbstractIn the learning process at schools both teachears and students , surely expect to achieve the best results. The teacher expects that the students succeed in their learning, and students expect the teacher to be able to teach well, ",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/675061a89d8bdca2282254ee71dec62f4ea21876",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://journal.unismuh.ac.id/index.php/tarbawi/article/download/1597/1305"
+  },
+  {
+   "openalex": "https://openalex.org/W3202491335",
+   "doi": "https://doi.org/10.1111/jcal.12611",
+   "title": "A meta‐analysis on the effects of technology's functions and roles on students' mathematics achievement in K‐12 classrooms",
+   "year": 2021,
+   "cited_by": 144,
+   "authors": [
+    "Hua Ran",
+    "Nam Ju Kim",
+    "Walter G. Secada"
+   ],
+   "venue": "Journal of Computer Assisted Learning",
+   "type": "article",
+   "abstract": "Background With the recent pivot to online instruction and/or to mixed online/face‐to‐face (i.e., hybrid) models of teaching necessitated by the novel coronavirus pandemic, the uses of technology to support instruction would seem to have great importance. Whereas effective integration of technology in mathematics classrooms requires recognition of students’ needs and instructional goals that technology could fulfill, very few comprehensive meta‐analytical studies have focused on the roles of instructional technology in support of specific learning goals. Objectives In this meta‐analysis, we investigated and reviewed the roles and affordances of technology in mathematics instruction and its effects on students' mathematics achievement. Methods Cross‐searching multiple bibliographic databases generated a total of 3276 potentially relevant full‐text studies. After applying a series of inclusion/exclusion criteria, we kept 77 studies with 151 effect sizes. Two researchers then coded for seven sets of study features and student characteristics: technology roles, publication‐related features (years and resources), research design, sample size, grade levels, duration of interventions, and types of the testing instruments. The coding achieved acceptable levels of inter‐rater reliabilities. Since effect sizes varied across studies and student populations, random‐effects models were used for overall effect estimates and moderator analyses. Results and conclusions Overall, this meta‐analysis revealed a small, positive, and statistically significant effect of technology on students' mathematics achievement with an average Hedges' s g (ḡ) of 0.23. The largest significant moderator effects were found when technology was used to design and support collaborative and communicative environments (ḡ = 0.49); the next‐largest moderator effects were found when using technology as supports for problem‐solving (ḡ = 0.39), followed by the roles of as supports for conceptual development (ḡ = 0.31) and as adaptive mathematics practices (ḡ = 0.28). This study also found that the effects of technology were differentiated as a function of publication resources, research design, duration of intervention, and the testing instrument. Major takeaways Focusing on the roles and functions of technology, this study can contribute to guide potential synthetical studies as well as the future design of educational technology. In particular, technology is used effectively when it is used (a) to cr",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6ae9b490c7fa3a058fd833da686613fe07db1ffe",
+   "tldr": "A small, positive, and statistically significant effect of technology on students' mathematics achievement is revealed and incorporating computer‐adaptive testing in technology‐based intervention programs is more likely to detect technology effects as adaptive testing could continuously adjust to the abilities of individual students.",
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2182671476",
+   "doi": null,
+   "title": "A mixed-methods study to understand the perceptions of high school leaders about ELL students: the case of mathematics",
+   "year": 2011,
+   "cited_by": 142,
+   "authors": [
+    "Milton Rosa"
+   ],
+   "venue": "California State University ScholarWorks (system-wide DSpace)",
+   "type": "dissertation",
+   "abstract": "Statement of Problem Research has shown that school leaders??? understanding of high quality mathematics instruction and their ideas about how to support it are significantly influenced by their perceptions about the nature of mathematics, teaching, and learning (Nelson, 1999; Spillane & Halverson, 1998; Spillane & Thompson, 1997). It has been proposed that high school leaders??? content knowledge in mathematics and their perceptions about how it is both learned and effectively taught is critical to their effectiveness as school leaders for the improvement of students??? achievement, including ELL students (Nelson & Sassi, 2005; Stein & D???Amico, 2000; Stein & Nelson, 2003). In other words, according to Stein and Nelson (2003), school leaders??? perceptions about the teaching and learning of mathematics influence their decisions and actions because subject matter is central to teaching, learning, and leadership. A strong knowledge of mathematics is the cornerstone for a sound decision making process (Nelson & Sassi, 2005; Stein & Nelson, 2003). From direct and daily experiences, school leaders have realized that students??? future success depends critically on the level of their mathematical, analytical, quantitative, procedural, and statistical skills and abilities that are developed from their learning experiences in mathematics (Nelson & Sassi, 2005; Stein & Nelson, 2003). Since mathematics will continue to be an important subject matter of the school curriculum, a better understanding of mathematical knowledge and its place in the development of human activities is increasingly necessary for school leaders and teachers. According to Stein and Nelson (2003) and Nelson and Sassi (2005), this kind of mathematical knowledge is necessary for the practice of instructional leadership that effectively links school leadership to teacher learning and student learning with subject matter at the core. Thus, the purpose of this study is to capture and describe the perceptions of the school leadership concerning the challenges ELL students face in relation to their academic success in mathematics standardized high-stakes tests under NCLB in nine high schools in Alpha Unified School District (AUSD), a suburban school district near Sacramento, California. This is a mixed-methods study composed of interviews with open-ended questions and a survey that contains both Likert scale (quantitative data) and open-ended questions (qualitative data). The goal of this study is ",
+   "groups": [
+    "outcomes"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2142563589",
+   "doi": null,
+   "title": "Teachers' Beliefs and Teaching Mathematics with Manipulatives.",
+   "year": 2013,
+   "cited_by": 130,
+   "authors": [
+    "Nahid Golafshani"
+   ],
+   "venue": "DOAJ (DOAJ: Directory of Open Access Journals)",
+   "type": "article",
+   "abstract": "To promote the implementation of manipulatives into mathematics instruction, this research project examined the instructional practices of four grade 9 Applied Mathematics teachers related to their use of manipulatives in teaching mathematics and how it affects students learning. Two instruments were used to collect data: The Teacher Questionnaire and Observation field Notes. The methods were used to collect data on how effectively teachers incorporated manipulatives into their instructional practices, after participating in training and practising their pilot lesson plans over the course of more than twenty weeks, as well as the effect of the use of manipulatives on their students learning. Results showed that the teachers were able to incorporate manipulatives in their daily lesson plans relative to what they practiced while delivering the model lessons. Teachers reported the use of more virtual manipulatives than physical manipulatives after the project. The use of manipulatives in the observed mathematics classrooms had some direct effects on the students learning, in particular, on the struggling students, however, its major effect was on creating an environment that facilitated students learning through different methods of engagement. The learning of mathematics took place through knowledge negotiation among the students.",
+   "groups": [
+    "outcomes"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2558811055",
+   "doi": "https://doi.org/10.1155/2016/6068930",
+   "title": "Pedagogical Content Knowledge-Guided Lesson Study: Effects on Teacher Competence and Students’ Achievement in Chemistry",
+   "year": 2016,
+   "cited_by": 128,
+   "authors": [
+    "John Lou S. Lucenario",
+    "Rosanelia T. Yangco",
+    "Amelia E. Punzalan",
+    "Allen A. Espinosa"
+   ],
+   "venue": "Education Research International",
+   "type": "article",
+   "abstract": "This study aimed to investigate the effectiveness of Pedagogical Content Knowledge-Guided Lesson Study (PCKLS) as an intervention to develop PCK competencies among teachers and consequently enhance student achievement in terms of conceptual understanding and problem-solving skills. Using quasi-experimental design, teacher competencies and student achievement in the PCKLS group and the conventional group were compared. In the PCKLS group, the intervention involved planning the lesson by the research team, teaching the planned lesson while PCK observations were made by the researcher and another teacher from the group, including a feedback meeting, implementing the improvements in the reteach stage of the lesson study cycle by another teacher from the research team, and, finally, revising lesson plans based on the consolidated suggestions for improvement. Analyses of data showed that there was a significant difference in the science teacher competencies of the PCKLS group teacher respondents compared to those of the conventional group. Also, student respondents showed a significant increase on mean scores in terms of conceptual understanding and problem-solving skills. Therefore, it was concluded that PCKLS was an effective method to develop the teachers’ PCK competencies and student achievement in terms of conceptual understanding and problem solving. This study recommends that this intervention be used across chemistry topics and in other science classes such as Biology, Earth and Environmental Science, Physics, and Mathematics.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5c4cab15fb6963b1489b8ecd4faa00d4ade8a362",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://downloads.hindawi.com/journals/edri/2016/6068930.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2609661575",
+   "doi": "https://doi.org/10.1187/cbe.16-12-0352",
+   "title": "A Call to Develop Course-Based Undergraduate Research Experiences (CUREs) for Nonmajors Courses",
+   "year": 2017,
+   "cited_by": 114,
+   "authors": [
+    "Cissy J. Ballen",
+    "Jessamina E. Blum",
+    "Sara E. Brownell",
+    "Sadie L. Hebert",
+    "James A. Hewlett",
+    "Joanna R. Klein",
+    "Erik A. McDonald",
+    "Denise L. Monti",
+    "Stephen C. Nold",
+    "Krista E. H. Slemmons",
+    "Paula A. G. Soneral",
+    "Sehoya Harris Cotner"
+   ],
+   "venue": "CBE—Life Sciences Education",
+   "type": "article",
+   "abstract": "Course-based undergraduate research experiences (CUREs) for non-science majors (nonmajors) are potentially distinct from CUREs for developing scientists in their goals, learning objectives, and assessment strategies. While national calls to improve science, technology, engineering, and mathematics education have led to an increase in research revealing the positive effects of CUREs for science majors, less work has specifically examined whether nonmajors are impacted in the same way. To address this gap in our understanding, a working group focused on nonmajors CUREs was convened to discuss the following questions: 1) What are our laboratory-learning goals for nonmajors? 2) What are our research priorities to determine best practices for nonmajors CUREs? 3) How can we collaborate to define and disseminate best practices for nonmajors in CUREs? We defined three broad student outcomes of prime importance to the nonmajors CURE: improvement of scientific literacy skills, proscience attitudes, and evidence-based decision making. We evaluated the state of knowledge of best practices for nonmajors, and identified research priorities for the future. The report that follows is a summary of the conclusions and future directions from our discussion.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/001fd90694184ba92e058b862d3be2a488655b01",
+   "tldr": "A discussion of course-based undergraduate research experiences (CUREs) for non–science majors (nonmajors) that summarizes the state of knowledge of best practices, identifies future research priorities, and recommends tools to align research questions with student outcomes is discussed.",
+   "influential": 7,
+   "oa_pdf": "https://www.lifescied.org/doi/pdf/10.1187/cbe.16-12-0352"
+  },
+  {
+   "openalex": "https://openalex.org/W4405641226",
+   "doi": "https://doi.org/10.29333/ejmste/15739",
+   "title": "Unveiling the potential: A systematic review of ChatGPT in transforming mathematics teaching and learning",
+   "year": 2024,
+   "cited_by": 108,
+   "authors": [
+    "Hanan Shaher Almarashdi",
+    "Adeeb M. Jarrah",
+    "Othman Abu Khurma",
+    "Serigne Mbaye Gningue"
+   ],
+   "venue": "Eurasia Journal of Mathematics, Science and Technology Education",
+   "type": "review",
+   "abstract": "The following systematic review strives to explore the mere integration of ChatGPT within mathematics education, analyzing its impact on teacher assistance and student learning. Google Scholar was utilized as the primary database due to its extensive coverage of academic articles and journals in various disciplines. Through the following preferred reporting items for systematic reviews and meta-analysis (PRISMA) framework, thirty-one studies are evaluated through thematic analysis table. The findings revealed that ChatGPT’s potential is dynamic and versatile when it comes to improving personalized learning, and student engagement. Specifically, the findings suggest that the incorporation of ChatGPT offers diversified responses, facilitating lesson planning, student support and answering questions. Additional findings indicate that ChatGPT lead to improvements in learning motivations among students, however, it does struggle to answer complicated or difficult mathematical questions which showcase limitations in specific topics such as spatial geometry and derivatives.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/373acb7c7c433bf0c14606a275c965ede3b0aa15",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": "https://www.ejmste.com/download/unveiling-the-potential-a-systematic-review-of-chatgpt-in-transforming-mathematics-teaching-and-15739.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W1990680523",
+   "doi": "https://doi.org/10.1007/s11858-009-0174-8",
+   "title": "Mathematics teachers’ practices and thinking in lesson plan development: a case of teaching fraction division",
+   "year": 2009,
+   "cited_by": 106,
+   "authors": [
+    "Yeping Li",
+    "Xi Chen",
+    "Gerald Kulm"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6f016c52fa39a4bc74e4fbb3d51a0fffa7794677",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3004570573",
+   "doi": "https://doi.org/10.1017/9781108235631",
+   "title": "The Cambridge Handbook of Cognition and Education",
+   "year": 2019,
+   "cited_by": 105,
+   "authors": [
+    "John T. Dunlosky",
+    "Katherine A. Rawson"
+   ],
+   "venue": "Cambridge University Press eBooks",
+   "type": "book",
+   "abstract": "This Handbook reviews a wealth of research in cognitive and educational psychology that investigates how to enhance learning and instruction to aid students struggling to learn and to advise teachers on how best to support student learning. The Handbook includes features that inform readers about how to improve instruction and student achievement based on scientific evidence across different domains, including science, mathematics, reading and writing. Each chapter supplies a description of the learning goal, a balanced presentation of the current evidence about the efficacy of various approaches to obtaining that learning goal, and a discussion of important future directions for research in this area. It is the ideal resource for researchers continuing their study of this field or for those only now beginning to explore how to improve student achievement.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c630b2173a91d0ec13da08a3f177578b3ba06f69",
+   "tldr": null,
+   "influential": 7,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2132847233",
+   "doi": "https://doi.org/10.1080/00220670309597513",
+   "title": "Effects of Classroom Structure on Student Achievement Goal Orientation",
+   "year": 2003,
+   "cited_by": 99,
+   "authors": [
+    "Shannon Self‐Brown",
+    "Samuel R. Mathews"
+   ],
+   "venue": "The Journal of Educational Research",
+   "type": "article",
+   "abstract": "The authors assessed how classroom structure influenced student achievement goal orientation for mathematics. Three elementary school classes were assigned randomly to 1 classroom structure condition: token economy, contingency contract, or control. Students in each condition were required to set individual achievement goals on a weekly basis. The authors assessed differences in goal orientation by comparing the number of learning vs. performance goals that students set within and across classroom structure conditions. Results indicated that students in the contingency-contract condition set significantly more learning goals than did students in other classroom structure conditions. No significant differences were found for performance goals across classroom structure conditions. Within classroom structure conditions, students in the contingency-contract group set significantly more learning goals than performance goals, whereas students in the token-economy condition set significantly more performance goals than learning goals.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3bc0160f521ec6e092edb46a25ffdb480b025beb",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4220798072",
+   "doi": "https://doi.org/10.5539/jel.v11n3p40",
+   "title": "Development of the Mathematical Problem-Solving Ability Using Applied Cooperative Learning and Polya’s Problem-Solving Process for Grade 9 Students",
+   "year": 2022,
+   "cited_by": 98,
+   "authors": [
+    "Lalita Yapatang",
+    "Titiworada Polyiem"
+   ],
+   "venue": "Journal of Education and Learning",
+   "type": "article",
+   "abstract": "The purposes of the study were 1) to investigate the effectiveness of the applied cooperative learning and Polya’s problem-solving process on grade 9 students’ mathematical problem-solving ability, 2) to compare grade 9 students’ learning achievement before and after learning through the applied cooperative learning and Polya’s problem-solving process, and 3) to study the students’ satisfaction toward learning through the applied cooperative learning and Polya’s problem-solving process. The participants were 18 grade 9 students in a Thai secondary school selected by the stratified random sampling method. The instruments were 1) an applied cooperative learning and Polya’s problem-solving process learning management, 2) a mathematical problem-solving test, 3) a learning achievement test, and 4) a satisfaction questionnaire. The data were analyzed using percentage, mean score, standard deviation, one-sample t-test, paired-samples t-test, and effectiveness test with the criteria of 70. The results of the study indicate that 1) the learning management designed using the applied cooperative learning and Polya’s problem-solving process was effective in developing students’ mathematic problem-solving ability, 2) the students’ learning achievement of surface area and volume in the posttest was higher, and 3) the students were satisfied with learning with the lesson plans using the applied cooperative learning and Polya’s problem-solving process. The results could be applied in both mathematics classrooms and similar research studi area of mathematics instruction.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/09ce5fe8ce08fa59a3340c81c8511b8d04ef6f72",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://ccsenet.org/journal/index.php/jel/article/download/0/0/46937/50194"
+  },
+  {
+   "openalex": "https://openalex.org/W4210491241",
+   "doi": "https://doi.org/10.1155/2022/3300363",
+   "title": "Developing Students’ Mathematical Critical Thinking Skills Using Open-Ended Questions and Activities Based on Student Learning Preferences",
+   "year": 2022,
+   "cited_by": 98,
+   "authors": [
+    "Natthanon Monrat",
+    "Mingkhuan Phaksunchai",
+    "Ratchanikorn Chonchaiya"
+   ],
+   "venue": "Education Research International",
+   "type": "article",
+   "abstract": "This study has two parts: phase I designed activities to support all students’ learning preferences, and phase II used open-ended questions and activities based on these preferences to develop students’ mathematical critical thinking skills in polynomials at all performance levels (i.e., high-achieving, fair-achieving, and low-achieving students). This research used an embedded mixed-method design. The subjects selected were 28 out of 98 seventh graders at a boys’ junior high school in Bangkok, Thailand, who were chosen by cluster random sampling technique. The instruments, which were validated by five experts, included a questionnaire, lesson plans, exit tickets, interview protocols, and tests of critical thinking skills in polynomials. The content validity was assessed via expert judgment, and reliability was assessed by item analysis. The quality and effectiveness of the instruments were acceptable. The research results showed the following: (1) most students at all performance levels prefer activities in which they can learn from participating in classroom activities, such as games, activities with real-life applications, and activities involving listening instead of reading and writing, and (2) critical thinking skills in high-achieving and fair-achieving students were at the fair level, while those of low-achieving students were poor. Analysis was the highest critical thinking subskill among high-achieving and low-achieving students, while interpretation was the highest subskill in among fair-achieving students. Open-ended questions and activities based on students’ preferences appear to be practical for developing critical thinking skills among students of all achievement levels.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8b461c1e83a6ffbede7a58fdd85ef9a9f53f2137",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://downloads.hindawi.com/journals/edri/2022/3300363.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W365508872",
+   "doi": null,
+   "title": "Interdisciplinary Teaching Through Physical Education",
+   "year": 1998,
+   "cited_by": 97,
+   "authors": [
+    "Theresa Purcell Cone",
+    "Stephen Leonard Cone",
+    "Peter H. Werner"
+   ],
+   "venue": null,
+   "type": "book",
+   "abstract": "Interdisciplinary Teaching Through Physical Education includes 20 complete, ready-to-use learning experiences and more than 150 additional ideas for developing learning experiences that integrate physical education with mathematics, science, language arts, social studies, and the arts. Filled with theory and practical applications, the book makes learning more meaningful, fun, and rewarding for students by bridging the gap between physical education and other subjects. Teachers need to take advantage of opportunities to establish relationships between subject areas, and this book provides everything you need to engage students in active learning across the elementary school curriculum. Part I presents the fundamentals of interdisciplinary programs. It identifies three interdisciplinary teaching models-connected, shared, and partnership-that you can use as guides for organizing your content, collaborating with others, and creating meaningful activities that impact student learning. You'll also find strategies for implementation, including ideas for getting started, selecting a teaching model, developing lesson plans, assessing interdisciplinary learning using alternative strategies, and building a support network. Part II explains how to integrate physical education with five subject areas. For each subject area, you'll find a K-6 scope and sequence as well as detailed descriptions of four complete learning experiences. Teachers can use them exactly as they're presented or modify them to meet the unique needs of their students. Each learning experience provides the following information: - Suggested grade level- Interdisciplinary teaching model used- Objectives- Equipment needed- Organization (individual, partner, small group, large group)- Lesson description- Assessment suggestions- Key points to keep in mind when observing students' progress- Ideas for changing the lesson - Suggestions for teachable momentsYou'll also find more than 150 ideas that you can use as starting points for developing your own learning experiences and a listing of valuable references for interdisciplinary teaching.",
+   "groups": [
+    "outcomes"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2072786914",
+   "doi": "https://doi.org/10.1080/19415257.2014.938355",
+   "title": "School-based professional development in a developing context: lessons learnt from a case study in Zambia",
+   "year": 2014,
+   "cited_by": 88,
+   "authors": [
+    "Björn Haßler",
+    "Sara Hennessy",
+    "Andrew Cross",
+    "Eness Chileshe",
+    "Brian Machiko"
+   ],
+   "venue": "Professional Development in Education",
+   "type": "article",
+   "abstract": "This paper reports on the development and outcomes of the second phase of OER4Schools, a school-based professional development programme supporting interactive forms of subject teaching in conjunction with Open Educational Resources (OER) and technology in Zambian primary schools. We worked with partners to identify the needs of school-based continuing professional development adapted to the local context; the programme was based on participatory, collaborative and inquiry-based pedagogies for both classroom learning and teacher development. We worked over a one-year period with four experienced teachers in two basic (primary) schools serving disadvantaged communities. Data were collected from observations, interviews, surveys, lesson planning/review meetings and team workshops. All participants integrated OER and technology into mathematics and science lessons and developed more interactive practices, including collaborative learning. Professional dialogue, quality conversations, reflective practice, cultural sensitivity, peer learning and cooperation were pivotal mechanisms through which teachers shifted their focus from teaching (and teacher exposition) to student learning. Seeing students as capable individuals, teachers raised their expectations and developed insight into interactive practices such as group work, providing meaningful opportunities for student collaboration and active learning by all.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/afb6dd0245d0058c709a4c72ccbfa98d9978ae7c",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://www.repository.cam.ac.uk/bitstreams/91c2d081-d229-48a4-b5c9-634df7dd2204/download"
+  },
+  {
+   "openalex": "https://openalex.org/W2624306448",
+   "doi": "https://doi.org/10.1007/s13394-017-0211-9",
+   "title": "Reflection-for-action and the choice or design of examples in the teaching of mathematics",
+   "year": 2017,
+   "cited_by": 84,
+   "authors": [
+    "Constanta Olteanu"
+   ],
+   "venue": "Mathematics Education Research Journal",
+   "type": "article",
+   "abstract": "A qualitative study documented the use of examples in connection with reflection-for-action by mathematics educators. This article focuses on the use of mathematical examples that were chosen or designed by the teachers during lesson planning. The data are drawn from a 3-year project intended to make educational research in mathematics more useful to teachers. The focus in the present article was on how teachers reflected about students’ learning as they prepared lessons. Analysis of the data showed that reflection-for-action was an effective teacher practice and useful for increasing the quality of the content the teacher intended to cover in a teaching situation. However, at the beginning of the study the teachers could not provide a proper explanation of what reflection was about. Their reflections were limited to preparing for the lessons in relation to the actual curriculum in Sweden. During the study, the teachers’ reflection-for-action improved as a consequence of using patterns of variation in designing examples connected to the object of learning.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8acac99966f0f856f39c209579768b39e0c151a5",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s13394-017-0211-9.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4292573412",
+   "doi": "https://doi.org/10.3389/feduc.2022.981910",
+   "title": "Toward learning progression analytics — Developing learning environments for the automated analysis of learning using evidence centered design",
+   "year": 2022,
+   "cited_by": 83,
+   "authors": [
+    "Marcus Kubsch",
+    "Berrit Katharina Czinczel",
+    "Jannik Lossjew",
+    "Tobias Wyrwich",
+    "David Bednorz",
+    "Sascha Bernholt",
+    "Daniela Fiedler",
+    "Sebastian Strauß",
+    "Ulrike Creß",
+    "Hendrik Drachsler",
+    "Knut Neumann",
+    "Nikol Rummel"
+   ],
+   "venue": "Frontiers in Education",
+   "type": "article",
+   "abstract": "National educational standards stress the importance of science and mathematics learning for today’s students. However, across disciplines, students frequently struggle to meet learning goals about core concepts like energy. Digital learning environments enhanced with artificial intelligence hold the promise to address this issue by providing individualized instruction and support for students at scale. Scaffolding and feedback, for example, are both most effective when tailored to students’ needs. Providing individualized instruction requires continuous assessment of students’ individual knowledge, abilities, and skills in a way that is meaningful for providing tailored support and planning further instruction. While continuously assessing individual students’ science and mathematics learning is challenging, intelligent tutoring systems show that it is feasible in principle. However, the learning environments in intelligent tutoring systems are typically not compatible with the vision of how effective K-12 science and mathematics learning looks like. This leads to the challenge of designing digital learning environments that allow for both – meaningful science and mathematics learning and the reliable and valid assessment of individual students’ learning. Today, digital devices such as tablets, laptops, or digital measurement systems increasingly enter science and mathematics classrooms. In consequence, students’ learning increasingly produces rich product and process data. Learning Analytics techniques can help to automatically analyze this data in order to obtain insights about individual students’ learning, drawing on general theories of learning and relative to established domain specific models of learning, i.e., learning progressions. We call this approach Learning Progression Analytics (LPA). In this manuscript, building of evidence-centered design (ECD), we develop a framework to guide the development of learning environments that provide meaningful learning activities and data for the automated analysis of individual students’ learning – the basis for LPA and scaling individualized instruction with artificial intelligence.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c639ccbe214adf81fe3351aeacc62f1e726fc467",
+   "tldr": "A framework to guide the development of learning environments that provide meaningful learning activities and data for the automated analysis of individual students’ learning is developed – the basis for LPA and scaling individualized instruction with artificial intelligence.",
+   "influential": 0,
+   "oa_pdf": "https://www.frontiersin.org/articles/10.3389/feduc.2022.981910/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3126731189",
+   "doi": "https://doi.org/10.31980/mosharafa.v10i1.636",
+   "title": "Kemandirian Belajar Mahasiswa dalam Pembelajaran Jarak Jauh Selama Masa Pandemi",
+   "year": 2021,
+   "cited_by": 82,
+   "authors": [
+    "Alberta Parinters Makur",
+    "Emilianus Jehadus",
+    "Sebastianus Fedi",
+    "Silfanus Jelatu",
+    "Viviana Murni",
+    "Polikarpus Raga"
+   ],
+   "venue": "Mosharafa: Jurnal Pendidikan Matematika",
+   "type": "article",
+   "abstract": "AbstrakPenelitian ini dilakukan untuk melihat kemandirian belajar mahasiswa pada mata kuliah Matematika Dasar dalam mengikuti pembelajaran jarak jauh khususnya pembelajaran dalam jaringan selama masa Pandemi Covid-19. Merupakan penelitian kuantitatif-deskriptif dengan 85 orang mahasiswa tahun pertama Prodi Sosial Ekonomi Pertanian Universitas Katolik Indonesia Santu Paulus Ruteng dengan fokus untuk mempelajari kemandirian belajar mahasiswa yang mengikuti pembelajaran dalam jaringan karena situasi Pandemi Covid-19. Hasil penelitian menunjukkan 18.82% mahasiswa yang memiliki kemandirian belajar rendah, sedangkan 81.18% mahasiswa memiliki kemandirian belajar yang tinggi. Selanjutnya, dalam wawancara semi terstruktur ditemukan bahwa mahasiswa pada awalnya mengalami kesulitan dalam beradaptasi perubahan kebiasaan belajar, keterbatasan sumber daya belajar dalam jaringan, dan kurangnya interaksi baik sesama mahasiswa maupun dengan dosen. Keterbatasan ini mendorong mahasiswa semakin mandiri dalam belajar yang terlihat dari lebih dari 70% mahasiswa sudah menetapkan tujuan belajar, strategi belajar, mampu mengatur waktu belajar, dan melakukan evaluasi diri terhadap proses pembelajaran yang telah diikuti. Lebih dari 80% mahasiswa menentukan lingkungan belajar yang mendukung suasana belajar dan mencari bantuan dari rekan sekelas apabila mengalami kesulitan dalam belajar. Kata Kunci: kemandirian belajar, pandemic Covid-19, pembelajaran jarak jauh. AbstractThis research was conducted to see the independence of student learning in the Basic Mathematics course in participating in distance learning, especially online learning during the Covid-19 Pandemic. This is a quantitative-descriptive study with 85 first-year students of the Agricultural Socio-Economic Study Program of the Indonesian Catholic University, Santu Paulus Ruteng, with a focus on studying the learning independence of students who take online learning due to the Covid-19 Pandemic situation. The results showed 18.82% of students had low learning independence, while 81.18% of students had high learning independence. Furthermore, in semi-structured interviews, it was found that students initially experienced difficulties in adapting to changes in learning habits, limited learning resources in the network, and a lack of interaction between students and lecturers. This limitation encourages students to be more independent in learning, which can be seen from more than 70% of students who have set learning goals, l",
+   "groups": [
+    "outcomes"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2935293426",
+   "doi": "https://doi.org/10.1007/978-3-030-04031-4",
+   "title": "Theory and Practice of Lesson Study in Mathematics: An International Perspective",
+   "year": 2019,
+   "cited_by": 73,
+   "authors": [
+    "Peter Dudley",
+    "Paul Warwick",
+    "Maria Vrikki",
+    "Jan D. H. M. Vermunt",
+    "Neil Mercer",
+    "Nicolette van Halem",
+    "Anne Mette Færøyvik Karlsen"
+   ],
+   "venue": "Advances in mathematics education",
+   "type": "book",
+   "abstract": "Drawing on research in mathematics initial teacher education (ITE) in England, this chapter explores the potential of lesson study to support pre-service mathematics teachers’ pedagogical development. We draw attention to ways in which lesson study can be highly transformative of beginning mathematics teachers’ pedagogical learning. We consider the current ITE context in England and analyse potential opportunities and challenges for incorporating lesson study into mathematics ITE courses. We conclude by proposing a theoretical model for using lesson study in mathematics ITE that takes account of these contextual issues and offers ways to make the most of the opportunities available. We particularly highlight the importance of a productive partnership between university and school, the need to focus both collaborative lesson planning and observation on a clear research question that relates to student learning of mathematics, and the necessity of a tight protocol for post-lesson discussions.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8505a29f00401645f1db99a1dcdcb0ad7c6e68a8",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.1007/978-3-030-04031-4"
+  },
+  {
+   "openalex": "https://openalex.org/W3137211091",
+   "doi": "https://doi.org/10.1016/j.heliyon.2021.e06417",
+   "title": "Indigenous artifacts from remote areas, used to design a lesson plan for preservice math teachers regarding sustainable education",
+   "year": 2021,
+   "cited_by": 66,
+   "authors": [
+    "Niken Wahyu Utami",
+    "Suminto Ahmad Sayuti",
+    "Jailani Jailani"
+   ],
+   "venue": "Heliyon",
+   "type": "article",
+   "abstract": "In the context of sustainable education, remote areas require special treatment. However, teachers are not evenly distributed in terms of quantity and quality. Adaptable, creative, and innovative teachers are needed in remote areas. Therefore, universities must prepare preservice teachers to teach in these places. This study explores indigenous artifacts from local communities related to mathematical content that preservice teachers can adopt to design lesson plans using available resources. Data were collected through the artifacts of indigenous people in a mountainous region on the border of Yogyakarta and Central Java, Indonesia, and the math curriculum content was examined. The relational ideas of the artifacts and the math curriculum content were analyzed. Based on the results, this study shows that artifacts can be incorporated into math learning materials. Elaborating on the artifacts can potentially relate culture and math in the classroom. The artifacts contain mathematical value and are close to students' thoughts. Hence, preservice math teachers can use them to design lesson plans, particularly for math learning. By understanding artifacts in remote areas, preservice teachers will have a particular capability for preparing lesson plans relevant to students' environment for sustainable education.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/10f5c7025f636f5c76af9d602b1b3503b9495e5d",
+   "tldr": "This study explores indigenous artifacts from local communities related to mathematical content that preservice teachers can adopt to design lesson plans using available resources and shows that artifacts can be incorporated into math learning materials.",
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.1016/j.heliyon.2021.e06417"
+  },
+  {
+   "openalex": "https://openalex.org/W4297183734",
+   "doi": "https://doi.org/10.1155/2022/2896860",
+   "title": "Learning Obstacles in the Making of Lesson Plans by Prospective Mathematics Teacher Students",
+   "year": 2022,
+   "cited_by": 63,
+   "authors": [
+    "Ardhi Prabowo",
+    "Didi Suryadi",
+    "Dadan Dasari",
+    "Dadang Juandi",
+    "Iwan Junaedi"
+   ],
+   "venue": "Education Research International",
+   "type": "article",
+   "abstract": "Prospective mathematics teachers’ students must be able to build didactic situations that encourage students to actively learn. They must also be able to develop lesson plans independently. The facts found include lesson plans in the form of drill activities and the activity of downloading lesson plans from the Internet rather than compiling the lesson plans themselves, which are problems that need to be resolved. This study aims to analyse the learning obstacles experienced by prospective mathematics teacher students in preparing lesson plans. This research was a qualitative didactic design research with a focus on the analysis of didactic and metadidactic situations. The research subjects were three easily accessible prospective teachers, lecture administrators, lecturers from certain courses, and program administrators. Lecturers were chosen through the snowball method. The analysis of prospective teachers learning obstacles was conducted by analysing their actions, formulations, and validations during courses on curriculum analysis, media, and microteaching. The results showed that there were (1) ontogenic obstacles, namely, the readiness of students to attend lectures; (2) didactic obstacles, namely, imperfect learning materials and SLPs (semester lecture plans) that did not include elaborating and studying basic competence as indicators; and (3) epistemological obstacles, namely, the lack of opportunities for students to practise in the field, confirm, and validate the work they had produced with practitioners (i.e., school mathematics teachers). The results showed that there were ontogenic obstacles to student readiness, a didactic obstacle to learning materials used in lectures, and epistemological obstacles to the absence of interaction with schoolteachers. After knowing the learning obstacle of mathematics learning planning lectures, this research has implications for the development of lecture designs that encourage students to produce lesson plans. The lesson plans produced by students make school students learn actively.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f427d9fca526b755404b06dacf0365bdab2ef065",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://downloads.hindawi.com/journals/edri/2022/2896860.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4410339588",
+   "doi": "https://doi.org/10.33902/jpr.202533163",
+   "title": "Integrating artificial intelligence in education: How pre-service mathematics teachers use ChatGPT for 5E lesson plan design",
+   "year": 2025,
+   "cited_by": 61,
+   "authors": [
+    "Amine Nur Yanar",
+    "Özkan Ergene"
+   ],
+   "venue": "Journal of Pedagogical Research",
+   "type": "article",
+   "abstract": "This study examines the utilization of ChatGPT by pre-service mathematics teachers during the 5E lesson planning process, focusing on its affordances, constraints, and potential as a supportive tool in education. Twenty-one pre-service mathematics teachers, selected through purposive sampling, participated in the study. Data collection included 5E lesson plans, ChatGPT interaction transcripts, and participant interview responses, which were analyzed using content analysis within the framework of the instrumental approach. ChatGPT was utilized for lesson planning across categories addressing instructional and pedagogical content, encompassing fourteen distinct purposes distributed across the stages of the 5E lesson plan design: five for the engagement stage, five for exploration, six for explanation, five for elaboration, and four for evaluation. Interviews revealed both the affordances and constraints of ChatGPT, noting that while it provided creative and practical ideas, it often required well-structured prompts to yield relevant results. Despite its challenges, participants expressed their intention to use ChatGPT professionally to enhance lesson planning and instructional practices. ChatGPT is a valuable yet evolving tool for fostering innovation and efficiency in mathematics education, with implications for teacher training and future research on AI integration.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1fdd4a63409597011c201ce2e31b7b4ef5895c13",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.ijopr.com/download/integrating-artificial-intelligence-in-education-how-pre-service-mathematics-teachers-use-chatgpt-16365.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3195666027",
+   "doi": null,
+   "title": "Differentiated Instruction to Teach Mathematics: Through the Lens of Responsive Teaching",
+   "year": 2021,
+   "cited_by": 58,
+   "authors": [
+    "Leah Herner-Patnode",
+    "Hea-Jin Lee"
+   ],
+   "venue": "Mathematics teacher education and development",
+   "type": "article",
+   "abstract": "Preparing future teachers to be responsive to the needs of all students in their classrooms is the goal of any excellent teacher preparation program. How to prepare the preservice teachers (PTs) to be responsive to their students can be challenging. The study followed eight preservice teachers for two years and investigated their differentiation strategies and approaches for responding to their students’ academic and cultural needs. Two data sources - lesson plans and reflective commentary about their lessons - were analysed through document analysis. There was an overall improvement in differentiation and responsiveness from third to fourth year. Results indicate some skill in process differentiation and responding to community culture, but more skills are necessary in the practice of teaching. Preparing future teachers to be responsive to the needs of all students in their classrooms is the goal of any excellent teacher preparation program. How to prepare the preservice teachers (PTs) to be responsive to their students can be challenging. The study followed eight preservice teachers for two years and investigated their differentiation strategies and approaches for responding to their students’ academic and cultural needs. Two data sources - lesson plans and reflective commentary about their lessons - were analysed through document analysis. There was an overall improvement in differentiation and responsiveness from third to fourth year. Results indicate some skill in process differentiation and responding to community culture, but more skills are necessary in the practice of teaching.",
+   "groups": [
+    "recent"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3094042432",
+   "doi": "https://doi.org/10.1111/ssm.12433",
+   "title": "Elementary preservice teachers' integration of engineering into STEM lesson plans",
+   "year": 2020,
+   "cited_by": 51,
+   "authors": [
+    "Cathrine Maiorca",
+    "Margaret J. Mohr‐Schroeder"
+   ],
+   "venue": "School Science and Mathematics",
+   "type": "article",
+   "abstract": "Science, technology, engineering, and mathematics (STEM) integration is a desired outcome according to Next Generation Science Standards. However, learning to teach integrated STEM content has been challenging for teachers. Consequently, the purpose of this qualitative study was to describe how 16 preservice teachers enrolled in a mathematics methods course created integrated STEM lesson plans that incorporated an authentic engineering problem. Content analysis of the completed integrated STEM lesson plans used the Quality K‐12 Engineering Education Framework to identify any characteristics of engineering. We found that 15 of 16 preservice teachers demonstrated at least an emerging ability to create an integrated STEM lesson that contained an engineering problem, constraints, a prototype or model, model testing, and data collection and analysis related to the model. We concluded that giving preservice teachers opportunities to experience engineering design problems could better prepare them to design and implement integrated STEM education in their classrooms. The findings from this study have practical implications for mathematics methods teacher educators who teach the pedagogy behind STEM education. This study also has theoretical implications because socially situated learning theory was extended to Model‐Eliciting Activities and connected them to the K‐12 Framework for Quality Engineering Education.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/accf8afe8c884708be9c6f901b71692ddb8528d2",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4307129689",
+   "doi": "https://doi.org/10.1007/s10639-022-11381-1",
+   "title": "TPACK development model for pre-service mathematics teachers",
+   "year": 2022,
+   "cited_by": 50,
+   "authors": [
+    "Ruhşen ALDEMİR ENGİN",
+    "Derya Karakuş",
+    "Margaret L. Niess"
+   ],
+   "venue": "Education and Information Technologies",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d713fc13a627757e26d76a6f0a51334e12a31a24",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4396513141",
+   "doi": "https://doi.org/10.53478/yuksekogretim.1347061",
+   "title": "Exploring Mathematics Teacher Candidates' Instrumentation Process of Generative Artificial Intelligence for Developing Lesson Plans",
+   "year": 2023,
+   "cited_by": 48,
+   "authors": [
+    "Menekse Seden Tapan-Broutin"
+   ],
+   "venue": "Yuksekogretim Dergisi",
+   "type": "article",
+   "abstract": "The interaction between humans and technologies has a long historical lineage. Presently, generative artificial intelligence tools such as ChatGPT are being employed for various purposes, especially in education and across diverse domains. These artificial intelligence tools carry significant potential to induce profound transformations in the overarching mission and vision of higher education institutions, thereby exerting a considerable influence on higher education institutions dedicated to training teaching professionals. In fact, tools influence and guide human activities through the genesis or development of “utilization schemes”. This study aims to explore mathematics teacher candidates' instrumentation process of ChatGPT for developing lesson plans with particular attention to the utilization purposes and utilization schemes. The research was designed as a case study conducted during the spring semester of the 2022-2023 academic year. The participants included ten mathematics teacher candidates. The study lasted for eight weeks. The data collection tools used in the study included journals filled out by the participants at least once a week when they interacted with artificial intelligence, screenshots of the conversations between the participants and ChatGPT, and the lesson plans prepared by the participants. The collected data was analyzed within the framework of the instrumental approach. The content analysis results revealed that during the lesson planning process, teacher candidates used ChatGPT in six different utilization types associated with six distinct utilization purposes.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/59e7474d1a07141d1e938cf47a35cc173bd5fd33",
+   "tldr": "This study aims to explore mathematics teacher candidates' instrumentation process of ChatGPT for developing lesson plans with particular attention to the utilization purposes and utilization schemes.",
+   "influential": 0,
+   "oa_pdf": "https://dergipark.org.tr/en/download/article-file/3349739"
+  }
+ ]
+}

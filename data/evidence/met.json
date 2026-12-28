@@ -1,0 +1,130 @@
+{
+  "id": "met",
+  "title": "The Measures of Effective Teaching (MET) project: what it found about measuring teaching",
+  "lede": "MET, funded by the Gates Foundation and led by Thomas Kane and Douglas Staiger, studied nearly 3,000 volunteer teachers to test how well classroom observations, student surveys and achievement gains identify effective teaching. Its random-assignment year gave the strongest test so far of whether these measures predict student learning. Its public data, analyzed by dozens of research teams, are also the main source of evidence on how observation protocols behave: how reliable they are, how they differ, and what else besides teaching they pick up.",
+  "sections": [
+    {
+      "heading": "Design",
+      "paragraphs": [
+        "With nearly 3,000 teacher volunteers, MET recorded lessons on video and scored them with five observation instruments: the Framework for Teaching (FFT), the Classroom Assessment Scoring System (CLASS), the Protocol for Language Arts Teaching Observations (PLATO), the Mathematical Quality of Instruction (MQI) and the UTeach Teacher Observation Protocol (UTOP) (W1862185716). Each instrument was meant to focus observers on specific aspects of practice and to set common evidence standards for each score level (W1862185716). Students completed the Tripod survey, and teachers' value-added was estimated on state tests and on supplemental tests (W2724539252, W2133352432). Teachers also took content knowledge for teaching (CKT) tests developed by ETS. In mathematics there were three forms: grades 4–5, grades 6–8 and Algebra I (W1515933309).",
+        "In 2009–10 the project built a composite measure from the three data sources. In 2010–11 it randomly assigned a class of students to each participating teacher to test whether the composite predicted achievement with a new group of students (W2724539252, W3038127753). MET's guidance for districts was later collected in an edited volume (W4237455564) and a practitioner guide to observation systems (W3088852397). The data are archived for researchers (W4255103603, W4256359889)."
+      ]
+    },
+    {
+      "heading": "Headline findings from the MET reports",
+      "paragraphs": [
+        "The observation study scored 7,491 videos of lessons from 1,333 teachers in grades 4–8 in six districts (Charlotte-Mecklenburg, Dallas, Denver, Hillsborough County, New York City and Memphis), using about 900 trained raters. All five instruments (FFT, CLASS, PLATO, MQI and UTOP) were positively associated with student achievement gains. The same teacher was often rated differently depending on who observed and which lesson was observed, so characterizing a teacher reliably required averaging over multiple observations (W1675381551).",
+        "Across instruments, most scores fell in the middle of the scale. Classroom management drew more high scores than complex aspects of instruction such as questioning and discussion, a pattern the report shows for the FFT and describes as similar for the other four instruments (W1675381551). For mathematics teacher educators, this suggests that the practices novices most need to develop are also the ones observers rate lowest and agree on least.",
+        "Observations alone, even averaged across several lessons, were less reliable and less predictive of a teacher's achievement gains with another group of students than a measure that combined observations, student surveys and achievement gains. The combined measure also beat master's degrees and years of experience at identifying teachers whose students did well on a test of conceptual understanding in mathematics, and whose students reported more effort and enjoyment (W1675381551).",
+        "The culminating brief ('Ensuring Fair and Reliable Measures of Effective Teaching', 2013, ERIC ED540958) summarizes the reliability study of school personnel (W107466015). Scores varied more from observer to observer than from lesson to lesson. Adding a second observer increased reliability much more than having the same observer score another lesson, and shorter observations by additional observers were a cost-effective way to add perspectives. Administrators rated their own teachers somewhat higher than outside observers did, but ranked them very similarly.",
+        "In the random-assignment year, the measures built in 2009–10 identified teachers whose randomly assigned students made larger gains in 2010–11, and the size of the gains matched predictions (W2724539252, W3038127753). According to the brief, more effective teachers also raised scores on more cognitively challenging assessments. Composites that put 33 to 50 percent of the weight on state-test gains gave the best mix of year-to-year stability and prediction across assessments, and multiple-measure composites were more stable than achievement gains alone."
+      ]
+    },
+    {
+      "heading": "Observation reliability: raters and lessons",
+      "paragraphs": [
+        "Secondary analyses show how hard rater accuracy is to verify. Using two MET datasets, White and Ronfeldt found that rater error is complex and cannot be estimated precisely from a few scoring occasions. They conclude that typical certification and calibration checks probably cannot show that raters can distinguish the levels of teaching quality usually observed (W4398225034). Outside MET, Hill, Charalambous and Kraft argued that rater agreement is not enough: observation systems need scoring designs, informed by generalizability studies, that specify how many lessons and raters produce reliable scores (W2144706796). They also showed that an MQI validity argument held up differently depending on the rater pool, observation procedure and district (W2027375110).",
+        "Scores also move from year to year. FFT scores had only a modest year-to-year correlation (W2143685597). Observation and student-survey measures were somewhat more stable than value-added, but less stable than comparable measures in higher education, and many teachers changed rating category from one year to the next, especially when criterion-referenced cut scores were used (W1973660751)."
+      ]
+    },
+    {
+      "heading": "How the instruments compared",
+      "paragraphs": [
+        "A Regional Educational Laboratory study of the five MET instruments found that eight of ten dimensions of practice were common to all of them. All seven dimensions with quantitative data were modestly but significantly related to value-added, and classroom management was the most consistently and strongly related across instruments, subjects and grades (W2567017912). The same study examined how much student characteristics affected scores.",
+        "General and subject-specific tools overlap but are not interchangeable. In more than 2,000 upper-elementary mathematics lessons scored with both CLASS and MQI, the best-fitting factor structures included both general and mathematics-specific dimensions (W2600654447, W2270005778). Hill and Grossman argue that if observation is to improve practice it must be subject-specific and involve content experts (W2193879156). The test used to judge an instrument also matters. PLATO was more strongly related to value-added on the more demanding supplemental test than on state tests, especially for its Cognitive and Disciplinary Demand factor (W2133352432). In a separate five-district study, the relationship between MQI scores and achievement varied by district and by test (W2637726946). For mathematics teacher educators choosing tools, Boston and colleagues compare RTOP, IQA and MQI (W2755553157).",
+        "Other analyses question the global, whole-lesson design that all five instruments share. Kelly and colleagues used MET data to describe five limitations of such protocols and argue for finer-grained and automated measures (W3016049873). Halpin and Kieffer showed that latent class analysis of observation scores can give profiles of strengths and weaknesses with error estimates for individual teachers (W1923835681). In elementary classrooms, teachers' CLASS scores were only moderately consistent across subjects (r from 0.25 to 0.55), while Tripod scores were more consistent (r from 0.55 to 0.73). The authors conclude that teaching quality is not uniform across subjects (W2888698557)."
+      ]
+    },
+    {
+      "heading": "Student surveys",
+      "paragraphs": [
+        "Using MET data on more than 1,000 middle-school mathematics sections and 25,423 students, Wallace, Kelcey and Ruzek found that a bifactor structure fit the Tripod items best. Both the general responsivity factor and the classroom-management factor were positively associated with value-added (W2548512122). Kuhfeld found two dimensions, Control and Support, that were fairly reliable and correlated with observation ratings and value-added. She urged caution about using them for high-stakes evaluation (W2767094318). Ferguson and Danielson showed that FFT components and the Tripod 7Cs are compatible conceptually and empirically, and that comparing the two can help detect implementation problems (W2108639563). Student perceptions of teaching were worse in high-need schools, while value-added was not significantly different (W2472953932)."
+      ]
+    },
+    {
+      "heading": "Predictive validity and the random-assignment test",
+      "paragraphs": [
+        "In MET's central finding, the 2009–10 composite identified teachers whose students achieved more after random assignment in 2010–11. The size of the differences was consistent with the project's predictions (W2724539252, W3038127753). For observation scores alone, Garrett and Steinberg found that FFT scores were correlated with achievement under randomization, but noncompliance with the random assignment and modest year-to-year stability limited causal conclusions (W2143685597). Associations between CLASS-type interactional quality and fourth- and fifth-grade mathematics achievement appeared in the business-as-usual year but not in the randomized year (W2605963627).",
+        "Predicting state-test gains is not the same as capturing all of teaching. Kraft used the randomized rosters to estimate teacher effects on complex open-ended tasks, growth mindset, grit and effort. He found large teacher effects on these outcomes but only weak relationships with the measures used in evaluation systems, including value-added on state tests (W2752698760). Teachers' alignment of instruction to standards and tests was only weakly related to value-added and to the composite (W2169075607). Hill and colleagues noted that MET found low correlations between value-added and observation scores, and they asked whether expert observers could tell high- and low-value-added mathematics instruction apart (W854551410)."
+      ]
+    },
+    {
+      "heading": "Combining measures",
+      "paragraphs": [
+        "Mihály and colleagues found a common component of effective teaching shared by all indicators, along with substantial differences across measurement types. Composites with roughly equal weights capture the common component, and the best weights depend on what outcome the composite is meant to predict (W13051759). Martínez, Schweig and Goldschmidt compared conjunctive, disjunctive and weighted rules. Accuracy and consistency were greatest when composites maximized reliability and lowest when they were built to predict test scores. Rules with similar accuracy could still classify individual teachers differently (W2521115177). Steinberg and Kraft's simulations showed that measure weights and rating cut-points largely determine teachers' summative ratings and how many are rated proficient (W2749611138)."
+      ]
+    },
+    {
+      "heading": "Critiques and cautions",
+      "paragraphs": [
+        "Observation scores reflect the classroom as well as the teacher. Steinberg and Garrett found that students' incoming achievement strongly shaped teachers' observation scores, and that sorting of teachers to students mattered (W2276065988). Campbell and Ronfeldt found lower ratings for men and for teachers whose classes had more Black, Hispanic, male or low-performing students. Using the randomly assigned subsample, they showed these gaps were unlikely to reflect real differences in teaching quality (W2556979109). Tennessee data show similar race and gender gaps in high-stakes observation ratings, which persist after controlling for value-added (W4200031854).",
+        "The instruments may also miss important practices. A review of 68 MET classroom videos found culturally responsive practices largely absent and noted that the field lacks a systematic video-based way to observe them (W4309756588). Researchers using MET's CKT data could not separate the hypothesized components of MKT (W2792647118). State efforts to check the reliability and validity of their own observation systems were uneven in the early years of the new evaluation systems (W1017076799). MET studied practicing volunteer teachers. The one harvested study of mathematics student teachers that may draw on MET-related instruments has no available abstract (W2594763387)."
+      ]
+    }
+  ],
+  "implications": [
+    "Do not judge a mathematics candidate from one observed lesson or one observer. Year-to-year and lesson-to-lesson variation is large, and rater error is hard to pin down, so base decisions on several lessons scored by supervisor and mentor (W1973660751, W2143685597, W4398225034).",
+    "Pair a general protocol (TEAM/FFT or CLASS) with a mathematics-specific one such as MQI. They capture overlapping but distinct dimensions, and observation aimed at improving practice works best when content experts are involved (W2600654447, W2193879156, W2567017912).",
+    "Invest in observer training and calibration for university supervisors and mentors, and check agreement against master-coded video. Treat calibration data as approximate rather than proof of accuracy (W3088852397, W4398225034).",
+    "Read candidates' scores in light of their placement classroom. Observation ratings are lower in classes with more low-achieving students and students of color, for reasons that are not about teaching quality (W2276065988, W2556979109).",
+    "Collect student perception surveys in placement classrooms as formative feedback. Tripod-type scales were reliable and related to other measures, but are not ready for high-stakes use with candidates (W2548512122, W2767094318).",
+    "When combining measures into a candidate rating, prefer reliability-oriented, roughly equal weights, and examine how cut-scores change who passes (W13051759, W2521115177, W2749611138)."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W1862185716",
+      "why": "Main MET report on the five observation instruments with surveys and achievement gains"
+    },
+    {
+      "openalex": "https://openalex.org/W2724539252",
+      "why": "Random-assignment validation of the composite measure"
+    },
+    {
+      "openalex": "https://openalex.org/W107466015",
+      "why": "MET study of observations by school personnel (reliability of raters and lessons)"
+    },
+    {
+      "openalex": "https://openalex.org/W2567017912",
+      "why": "Comparison of content, predictive power and potential bias of the five instruments"
+    },
+    {
+      "openalex": "https://openalex.org/W2600654447",
+      "why": "General (CLASS) and math-specific (MQI) dimensions are distinct"
+    },
+    {
+      "openalex": "https://openalex.org/W1973660751",
+      "why": "Year-to-year stability and reclassification of observation and survey measures"
+    },
+    {
+      "openalex": "https://openalex.org/W13051759",
+      "why": "How to weight multiple measures into a composite"
+    },
+    {
+      "openalex": "https://openalex.org/W2521115177",
+      "why": "Reliability and accuracy of different ways to combine measures"
+    },
+    {
+      "openalex": "https://openalex.org/W2556979109",
+      "why": "Observation ratings pick up classroom composition and teacher gender"
+    },
+    {
+      "openalex": "https://openalex.org/W2548512122",
+      "why": "Structure and validity of the Tripod student survey"
+    },
+    {
+      "openalex": "https://openalex.org/W2752698760",
+      "why": "Teacher effects on complex skills and social-emotional outcomes are weakly related to evaluation measures"
+    },
+    {
+      "openalex": "https://openalex.org/W4398225034",
+      "why": "Rater error in MET is hard to estimate from typical monitoring"
+    }
+  ],
+  "verify": [
+    "The headline findings were read from the full text of the MET reports on ERIC: the Gathering Feedback policy summary (ED540961) and the 'Ensuring Fair and Reliable Measures' brief (ED540958). The brief has no OpenAlex record, so its reliability and weighting findings are cited to the underlying MET reports in the harvest.",
+    "Grades covered (commonly 4–9 plus selected high-school courses) and number of districts (six, per W1515933309) should be confirmed against the study information file (W4255103603).",
+    "Gill et al. (W2567017912): the abstract is truncated before the finding on student characteristics; check the direction before quoting it.",
+    "Lynch, Chin and Blazar (W2637726946) used five districts' data from a separate NCTE study, not MET; confirm before grouping it with MET findings.",
+    "How W2594763387 (student teachers in the US and Japan) relates to MET is unknown; its abstract is missing."
+  ]
+}

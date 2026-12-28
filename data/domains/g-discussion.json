@@ -1,0 +1,173 @@
+{
+ "id": "g-discussion",
+ "overview": [
+  "Leading discussion and asking questions is one of the most studied parts of classroom interaction. In a study of six second-grade classrooms, students whose teachers asked more questions requesting them to describe and explain alternative strategies talked more, gave longer responses, and showed higher performance or larger gains by the end of the year (W2021767963). Early meta-analyses of experiments on question level disagreed about size: one found gains when higher cognitive questions predominated (W2157701313), and a later synthesis found only a small positive median effect (W2201950419). Studies of middle school science treat whole-class discussion as an 'assessment conversation' and report that teachers whose questioning followed complete elicit–respond–recognize–use cycles had students who performed better on embedded assessments (W2151558538, W2030029871). Observational work also links questioning level and complexity to students' cognitive engagement (W1965639766).",
+  "For teacher education, the consistent finding is that leading discussion is complex and hard for novices to learn. Practice-based programs decompose it into smaller pieces that can be rehearsed and assessed (W290784876), and frameworks for facilitating discussion highlight the specific places where candidates struggle (W2622116900). Teacher educators across institutions have also worked on a shared language for discussion as a core practice, which any shared rubric depends on (W2913894053). For mathematics pre-service teachers, this generic work supplies the talk moves and participation structures, while the mathematics counterpart page covers how discussions build on students' mathematical strategies."
+ ],
+ "measured": [
+  {
+   "tool": "class",
+   "how": "The Instructional Support domain, rated by certified observers on roughly 20-minute live or video segments, is the part of CLASS closest to this domain. In pre-service studies Instructional Support scores stayed low and did not rise across a long internship (W3010984600, W3201741225), while CLASS-S scores that included a focus on analysis and problem solving predicted secondary students' achievement (W2161513722).",
+   "cites": [
+    "W3010984600",
+    "W3201741225",
+    "W2161513722"
+   ]
+  },
+  {
+   "tool": "rtop",
+   "how": "The Classroom Culture: Communicative Interactions items rate, on a 0–4 scale for a whole lesson, how much students talk and how ideas are exchanged. The developers report very high interrater reliability with trained observers and describe the protocol as mostly measuring a single construct of inquiry-oriented teaching (W1990731512, W1575656879).",
+   "cites": [
+    "W1990731512",
+    "W1575656879"
+   ]
+  },
+  {
+   "tool": "hlp",
+   "how": "The 2026 list names 'Leading a group discussion', 'Implementing norms and routines for discourse' and 'Setting up and managing small group work', but attaches no scoring rule. Programs build their own rubrics or simulation tasks; for example, digital simulations of whole-class discussions of controversial issues were used to practice the teacher moves of discussion leading (W3150020007).",
+   "cites": [
+    "W3150020007"
+   ]
+  },
+  {
+   "tool": "corepractices",
+   "how": "Facilitating discussion is a common core practice, rehearsed and coached in methods courses. Candidates took up practiced talk moves extensively in their classrooms but took up framing and closing discussions less (W2914202406), and a systematic review found that assessment of candidates' learning of core practices is still 'incipient' (W3166900434).",
+   "cites": [
+    "W2914202406",
+    "W3166900434"
+   ]
+  },
+  {
+   "tool": "team",
+   "how": "The Questioning and Grouping Students indicators are rated 1–5 from observed lessons. Their descriptors focus on question types, frequency, wait time, the balance of students called on and group structures, rather than on how a discussion builds on students' contributions.",
+   "cites": []
+  },
+  {
+   "tool": "fft",
+   "how": "The Learning Experiences domain (Instruction in earlier editions) includes a component on questioning and discussion, judged from observed lessons against a leveled rubric. FFT scores are modestly related to student achievement in MET's random-assignment data (W2143685597), and in kindergarten the Instruction score needed more raters and lessons than Classroom Environment to be reliable, especially in mathematics (W3010977500).",
+   "cites": [
+    "W2143685597",
+    "W3010977500"
+   ]
+  },
+  {
+   "tool": "mixedreality",
+   "how": "Simulations with avatar or AI-driven students let candidates lead a discussion under controlled conditions; performance is coded with project-specific schemes, such as sequences of talk moves (W4402484204). Expert human mentors gave more nuanced feedback than large language models on missed opportunities and on balancing discussion (W4411015105).",
+   "cites": [
+    "W4402484204",
+    "W4411015105"
+   ]
+  },
+  {
+   "tool": null,
+   "name": "Formative assessment of leading mathematics discussions (Shaughnessy and colleagues)",
+   "how": "A decomposition of discussion leading was used to design a performance assessment and tools for making sense of what it shows. With nine first-year teachers from different programs, the assessment gathered usable information about their discussion skills (W3174297554).",
+   "cites": [
+    "W3174297554"
+   ]
+  },
+  {
+   "tool": null,
+   "name": "Coding of candidates' video clips for dialogic instruction",
+   "how": "English candidates' five-minute video clips, plans and transcripts were coded for student participation and discourse variables, including the ratio of student to teacher utterances. Candidates who planned with dialogic tools had higher student-to-teacher talk ratios (W2158802742).",
+   "cites": [
+    "W2158802742"
+   ]
+  },
+  {
+   "tool": null,
+   "name": "ESRU coding of assessment conversations",
+   "how": "Transcripts of whole-class talk are coded for complete cycles in which the teacher Elicits, the Student responds, and the teacher Recognizes and Uses the response. Completeness of cycles distinguished teachers and tracked student performance (W2030029871, W2151558538).",
+   "cites": [
+    "W2030029871",
+    "W2151558538"
+   ]
+  },
+  {
+   "tool": null,
+   "name": "Automated measures of question authenticity and uptake",
+   "how": "Speech recognition and machine learning detect authentic teacher questions (computer-human correlation of about .60 at the classroom level) and teachers' uptake of student contributions; the uptake measure correlated with instructional quality in three datasets (W2809787282, W3169947649). These are research tools and have not been validated with pre-service teachers.",
+   "cites": [
+    "W2809787282",
+    "W3169947649"
+   ]
+  }
+ ],
+ "pst_research": [
+  {
+   "heading": "Decomposing and rehearsing discussion in methods courses",
+   "paragraphs": [
+    "The main design approach breaks discussion leading into nested practices that novices rehearse in increasingly authentic settings. In an elementary mathematics methods course, Boerst and colleagues argued that decompositions and approximations must be built so that they also support assessment (W290784876). Reisman and colleagues built a framework for text-based history discussions from videos of candidates leading them in K–12 classrooms, which named where novices struggle (W2622116900). Coaching during rehearsals by asking questions increased student teachers' participation and helped them co-construct strategies for orchestrating mathematical discussion (W2313200263).",
+    "Evidence on transfer to the classroom is limited. In secondary science, candidates took up talk moves practiced in rehearsals extensively in their own classrooms but took up framing and closing discussions less (W2914202406). Most studies are design studies or case studies in a single program, and they rarely measure discussion skill with a common instrument."
+   ]
+  },
+  {
+   "heading": "Simulations as approximations of discussion",
+   "paragraphs": [
+    "Digital and mixed-reality simulations are now common practice spaces. Social studies candidates who practiced discussions of controversial issues in a simulation developed more fluency with the moves they practiced and more confidence (W3150020007). Howell and Mikeska describe small-group discussions with simulated fifth graders and argue that authenticity is a design choice rather than a goal in itself (W3133499335).",
+    "Newer simulations use AI-driven students. When 24 PSTs tried to orchestrate a responsive discussion with AI students, they did use responsive talk moves but had difficulty moving away from an authoritative, teacher-centered approach (W4402484204). A pilot AI simulator for science methods gave automated feedback on question types and supported PSTs' reflection (W7214027752). These studies report PSTs' talk in the simulation, not later classroom practice."
+   ]
+  },
+  {
+   "heading": "Field experience, video and discourse analysis",
+   "paragraphs": [
+    "Several studies analyze candidates' own classroom talk. Across a 16-week practicum, 95 interns developed their oral-questioning skills, though the author suggests program changes to strengthen this (W134578203). In a year-long English internship, candidates who planned with dialogic tools had higher ratios of student talk (W2158802742). A case study of one pre-service mathematics teacher using a discourse-visualization platform found gains in lower-order talk moves (W4408241215).",
+    "Comparisons with experienced teachers show what is still developing. An LLM-based coding of junior-secondary mathematics lessons found that expert teachers orchestrated dialogue more strategically and elicited more higher-order thinking than pre-service teachers (W4417413019). In physical education, CLASS Instructional Support stayed low across a five-month internship, and candidates' written reflections paid little attention to it, partly because mentors did not emphasize it (W3010984600, W3201741225)."
+   ]
+  }
+ ],
+ "outcomes": [
+  "The links to student learning come mostly from studies of practicing teachers. Higher-level questioning has a small positive effect on achievement in experimental syntheses (W2157701313, W2201950419), and fuller assessment conversations were associated with better student performance in middle school science (W2151558538). In a randomized trial of video-based professional development with a discourse-visualization tool, teachers increased their use of productive talk moves and their students scored higher in mathematics (d = 0.24) (W3043864305). CLASS-S interactions that included a focus on analysis and problem solving predicted secondary achievement (W2161513722).",
+  "Generic observation tools capture discussion unevenly. Using MET video, Cohen found that scores for orchestrating classroom discourse were low and skewed and were unrelated to value-added on either a high-stakes or a low-stakes mathematics test (W3107283966). PLATO scores were more strongly related to a test of more ambitious outcomes than to state tests (W2133352432), so the choice of outcome measure shapes whether discussion looks effective.",
+  "For pre-service teachers the gaps are large. No harvested study followed candidates' measured discussion skill from preparation into their later classrooms and then to student learning. The closest evidence is uptake of rehearsed moves during student teaching (W2914202406) and a formative assessment piloted with first-year teachers (W3174297554)."
+ ],
+ "key_papers": [
+  {
+   "openalex": "https://openalex.org/W290784876",
+   "why": "Decomposing discussion leading for a methods course, and why assessment must be designed in"
+  },
+  {
+   "openalex": "https://openalex.org/W3174297554",
+   "why": "A formative assessment of novices' discussion-leading skill"
+  },
+  {
+   "openalex": "https://openalex.org/W2914202406",
+   "why": "Which rehearsed discussion moves candidates carry into classrooms"
+  },
+  {
+   "openalex": "https://openalex.org/W2622116900",
+   "why": "Framework for candidates facilitating whole-class discussion, with where they struggle"
+  },
+  {
+   "openalex": "https://openalex.org/W2158802742",
+   "why": "Coding candidates' video for dialogic instruction; planning tools raise student talk"
+  },
+  {
+   "openalex": "https://openalex.org/W4402484204",
+   "why": "PSTs' talk moves in an AI-supported discussion simulation"
+  },
+  {
+   "openalex": "https://openalex.org/W2151558538",
+   "why": "Assessment conversations linked to student learning"
+  },
+  {
+   "openalex": "https://openalex.org/W2201950419",
+   "why": "Synthesis of question level and achievement: small positive effect"
+  },
+  {
+   "openalex": "https://openalex.org/W3043864305",
+   "why": "RCT: discourse-focused PD raised talk moves and student achievement"
+  },
+  {
+   "openalex": "https://openalex.org/W3107283966",
+   "why": "MET: discourse scores low, skewed and unrelated to value-added"
+  }
+ ],
+ "verify": [
+  "The 2022 FFT name of the questioning-and-discussion component (2013: 3b 'Using Questioning and Discussion Techniques') and its current letter.",
+  "The TEAM Questioning and Grouping Students descriptors as summarized here (question types, wait time, calling-on balance, group roles) come from the site's TEAM alignment page, not from a harvested paper; check against the official rubric.",
+  "The claim that CLASS Instructional Support is the CLASS domain closest to discussion is general knowledge; the specific dimension names (e.g., Concept Development, Quality of Feedback, Instructional Dialogue) are not stated in the harvested abstracts.",
+  "The RTOP subscale name 'Classroom Culture: Communicative Interactions' and what its items address come from the catalog entry, not from an abstract.",
+  "Several key studies (W2061439378 on mentoring beginning teachers to lead discussions, W2079403177, W2128668249, W2073086741) have no abstract in the harvest and were not used for findings."
+ ]
+}

@@ -1,0 +1,164 @@
+{
+  "id": "m-representations",
+  "overview": [
+    "This domain is about the mathematics students actually meet in a lesson: whether representations are used and connected, whether explanations make the meaning of procedures visible, and whether language and notation are precise. The MQI makes these features explicit, rating the Richness of the Mathematics (linking representations, explanations, sense-making, multiple procedures, generalizations and mathematical language) and Errors and Imprecision (W4254999541, W2973303809). In a mixed-methods study of third-grade classrooms, potential misconceptions were often conveyed through representations and language, mostly through a lack of clarity or overgeneralization, and teachers with more such instances had lower MKT and M-Scan composites (W2768444262). Hill and colleagues likewise found a strong positive association between teachers' MKT and the mathematical quality of their instruction, with other factors supporting or hindering how knowledge showed up in practice (W2115565953).",
+    "Research on how teachers work with representations in the moment is newer. Leinhardt and Steele traced how Lampert's instructional dialogues built co-constructed explanations, flagging central questions and making potential errors public (W1979900255). Post and Prediger found that simply translating between representations may suffice for advanced students, while others need the teacher to unfold compact concepts and explicitly connect the elements across representations (W4292834528). Dreher's work with pre-service and in-service teachers suggests that many do not fully understand the key role of multiple representations in learning mathematics (W2215703590). This domain also overlaps with general 'clarity' items in generic protocols, but factor analyses of more than 2,000 lessons scored with CLASS and MQI favored structures that keep general and mathematics-specific dimensions separate (W2600654447)."
+  ],
+  "measured": [
+    {
+      "tool": "mqi",
+      "how": "The Richness of the Mathematics and Errors and Imprecision dimensions are coded segment by segment from lesson video by trained raters. Methods courses also use the Richness codes as a lens for PSTs' own video analysis, and a small study scored pre-service and in-service lessons with a revised MQI.",
+      "cites": [
+        "W4254999541",
+        "W2973303809",
+        "W2602923306"
+      ]
+    },
+    {
+      "tool": "mscan",
+      "how": "Observers rate the Multiple Representations, Explanation and Justification, and Connections and Applications dimensions from live or video lessons. A dissertation used the M-Scan to document gains in eight pre-service secondary teachers' instruction over a two-semester pedagogy course.",
+      "cites": [
+        "W2080472970",
+        "W2768444262",
+        "W2465104287"
+      ]
+    },
+    {
+      "tool": "tedsinstruct",
+      "how": "Trained raters score lesson video on high-inference items; the mathematics-specific dimension sits beside generic dimensions so that the mathematical quality of instruction can be linked to teacher competence. No harvested study uses it with PSTs.",
+      "cites": [
+        "W3002372465",
+        "W4407542532"
+      ]
+    },
+    {
+      "tool": "mkt",
+      "how": "Multiple-choice items in classroom scenarios include choosing representations, evaluating unusual student methods and explaining why procedures work; scores are scaled with IRT. MKT measured this way predicted student achievement gains in first and third grade.",
+      "cites": [
+        "W2122081458",
+        "W2115565953",
+        "W2021333352"
+      ]
+    },
+    {
+      "tool": "ckt",
+      "how": "Selected-response items set in teaching scenarios, built for the MET project as an assessment of teachers' pedagogical content knowledge. The harvest has little use of the mathematics forms with PSTs.",
+      "cites": [
+        "W1675381551",
+        "W2132870490"
+      ]
+    },
+    {
+      "tool": null,
+      "name": "Instructional Video Evaluation Scale (IVES)",
+      "how": "Rates PST-made instructional videos on establishing context, explanation heuristics, minimizing cognitive load and engagement; used before and after feedback with 37 PSTs.",
+      "cites": [
+        "W3176702282"
+      ]
+    },
+    {
+      "tool": null,
+      "name": "Vignette-based noticing of representation changes (Dreher and Kuntze)",
+      "how": "A questionnaire on knowledge and views of multiple representations, plus vignette questions that ask teachers to notice changes of representation in student-teacher interaction; used with English and German PSTs and with in-service teachers.",
+      "cites": [
+        "W2215703590",
+        "W2003890237",
+        "W92755557"
+      ]
+    },
+    {
+      "tool": null,
+      "name": "Coding of PSTs' written explanations and critiques",
+      "how": "Written responses are coded for the quality of PSTs' own explanations and of their critiques of student explanations.",
+      "cites": [
+        "W3013535039"
+      ]
+    },
+    {
+      "tool": null,
+      "name": "Explain-as-if-to-students exam items",
+      "how": "Course exam items ask PSTs to explain a procedure to children with a specified representation (for example, a place value table for long division) and are scored for content knowledge and pedagogical explanation.",
+      "cites": [
+        "W2125236590"
+      ]
+    }
+  ],
+  "pst_research": [
+    {
+      "heading": "Learning to give instructional explanations",
+      "paragraphs": [
+        "Charalambous, Hill and Ball studied how prospective teachers learn to provide instructional explanations and what it might take (W2088986134; title only in the harvest). Other studies document the starting point. Of 228 Turkish elementary PSTs asked to explain 4057 ÷ 15 to children using a place value table, about a third did the division incorrectly, and the analysis looked beyond correctness at their explanations (W2125236590). Flemish PSTs' knowledge of fractions, including explaining the rationale for procedures, was limited, and final-year PSTs did not outperform first-year PSTs (W1970711379). Magiera and Zambak found PSTs' explanations in critiques of student work were weaker than explanations of their own solutions, but PSTs who explained well also critiqued better (W3013535039).",
+        "Feedback on explanations can produce change over short spans. When 37 PSTs made instructional math videos, initial problems included unclear problem labels, few visual supports and no mention of likely errors; after detailed feedback based on the IVES, ratings on these areas rose significantly (W3176702282). Whether such gains carry over to live classroom explanations was not studied."
+      ]
+    },
+    {
+      "heading": "Using and connecting multiple representations",
+      "paragraphs": [
+        "Özmantar and colleagues followed PSTs in a technology-integration program on the derivative and argued that preparation must focus explicitly on the functions of multiple representations together with the mathematical content (W2157556922). Dreher and colleagues compared English and German PSTs' views of why multiple representations matter and studied their noticing of representation changes (W2045302146, W2215703590). In a Turkish linear algebra course, multiple-representations-based and problem-based instruction improved PSTs' understanding and self-efficacy compared with formalism-based instruction, which shows that content courses can model this practice (W4410918529). For language, a secondary PST's rehearsals of mathematics language routines in a methods course show multilingual learner practices can be approximated (W4387164374), and Zazkis describes code-switching between informal and formal language in a number theory course for elementary PSTs (W275932935)."
+      ]
+    },
+    {
+      "heading": "Analyzing the mathematics of lessons with MQI-based lenses",
+      "paragraphs": [
+        "Several methods courses use the MQI's Richness codes to structure video analysis. Sixteen teacher candidates in a professional development school model, analyzing a clinical faculty member, peers and themselves, focused mostly on mathematical language and explanations and least on patterns and generalizations and linking between representations (W2973303809). Suh and Gallagher describe a clinically embedded methods course where PSTs used the MQI in collaborative planning and structured observation of a summer math lab (W4232840216). When a revised MQI was used to score two pre-service and four in-service teachers, all scored well on teacher explanations but lower on linking and connections, multiple procedures and generalizations (W2602923306). A Turkish adaptation of the MQI was framed as a feedback tool for PSTs (W3217154576), and M-Scan scores documented gains in pre-service secondary teachers' instruction across a pedagogy course (W2465104287). Across these studies, linking representations and generalizing are consistently the weakest areas."
+      ]
+    }
+  ],
+  "outcomes": [
+    "The best-known evidence on student learning runs through teacher knowledge: teachers' MKT was significantly related to first and third graders' achievement gains (W2122081458), and MKT was strongly associated with MQI scores (W2115565953). Links from observed mathematical quality to test scores are less consistent. Relationships between MQI scores and student achievement in 298 teachers' classrooms differed across five districts (W2637726946). Web-based coaching produced sizable and lasting gains on the MQI without matching gains in state or interim test scores (W2951916440). In a reanalysis of MET data, all seven dimensions with quantitative data were modestly related to value-added, with classroom management most consistently related (W2567017912). In a language-responsive curriculum study, Mathematical Richness was high across classes and its variation had no additional relation with achievement, unlike interaction-based dimensions (W4225161380).",
+    "For novices, the picture is mixed. Santagata and Lee studied MKT and MQI in novice elementary teachers, including longitudinally (W2989433414, W2997525599; titles only in the harvest). Desimone and colleagues found no direct relationship between beginning middle school teachers' MKT and IQA-rated instructional quality (W2469390846), and in a randomized trial with 88 third-grade teachers, MKT had no direct or indirect link to achievement, though standards-based practices predicted gains in one condition (W2167426512). No harvested study connects PSTs' measured skill with explanations or representations to their later students' learning."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W2115565953",
+      "why": "MKT and the mathematical quality of instruction"
+    },
+    {
+      "openalex": "https://openalex.org/W2122081458",
+      "why": "MKT predicts student achievement gains"
+    },
+    {
+      "openalex": "https://openalex.org/W2768444262",
+      "why": "Representation and language errors linked to MKT and M-Scan"
+    },
+    {
+      "openalex": "https://openalex.org/W2088986134",
+      "why": "PSTs learning to give instructional explanations"
+    },
+    {
+      "openalex": "https://openalex.org/W2973303809",
+      "why": "What candidates notice using MQI richness codes"
+    },
+    {
+      "openalex": "https://openalex.org/W2602923306",
+      "why": "MQI scores of pre-service vs in-service teachers"
+    },
+    {
+      "openalex": "https://openalex.org/W4292834528",
+      "why": "Teaching practices for connecting representations"
+    },
+    {
+      "openalex": "https://openalex.org/W2215703590",
+      "why": "Knowledge, views and noticing about multiple representations"
+    },
+    {
+      "openalex": "https://openalex.org/W3176702282",
+      "why": "Rubric and feedback for PST explanations"
+    },
+    {
+      "openalex": "https://openalex.org/W2600654447",
+      "why": "General vs math-specific dimensions are distinct"
+    },
+    {
+      "openalex": "https://openalex.org/W2951916440",
+      "why": "MQI gains without test-score gains"
+    }
+  ],
+  "verify": [
+    "Charalambous, Hill and Ball (W2088986134), Santagata and Lee (W2989433414, W2997525599), Mitchell et al. (W2021333352) and Dreher and Kuntze (W2003890237, W92755557) have no abstract in the harvest; check findings before summarizing them.",
+    "TEDS-Instruct: confirm that its mathematics-specific dimension covers representations and explanation, not only lesson structuring, before relying on it for this domain.",
+    "CKT (ETS): the MET forms' item content on representations is assumed from the catalog summary; W2132870490 likely refers to the Michigan LMT instrument rather than ETS forms (see catalog).",
+    "W2125236590 is in Turkish; the summary of W2125236590 was translated from the Turkish abstract.",
+    "Merritt et al. (W1559821202) on M-Scan and achievement: the abstract gives hypotheses only, so it was not cited for findings."
+  ]
+}

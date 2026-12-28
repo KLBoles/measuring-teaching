@@ -1,0 +1,171 @@
+{
+ "id": "g-planning",
+ "overview": [
+  "Planning covers setting learning goals, designing coherent lessons from instructional materials, and adapting plans to the students in the room. Classic expert–novice studies show what is hard for beginners. Student teachers planned in more time-consuming, less efficient ways than their cooperating teachers and ran into trouble when responding to students pulled them off scripted plans (W2086885113). Expert elementary teachers analyzed tasks from the student's perspective while planning and adapted during teaching, whereas novices wrote structured plans around objectives and did not adapt them (W2138383728).",
+  "Researchers have questioned the standard lesson-plan format that dominates teacher preparation. John argues that a rationalistic, objectives-first model gives student teachers a limited view of teaching and proposes a dialogic model that treats planning as a practice (W2109090846). A systematic review of 20 studies on mathematics lesson planning found that novices have difficulty planning and that planning competence is below expert level but can be developed (W4367179938). For mathematics pre-service teachers, generic planning tools capture structure and adaptivity, while the mathematics counterpart page covers choosing mathematical goals and anticipating student strategies."
+ ],
+ "measured": [
+  {
+   "tool": "cpast",
+   "how": "The supervisor and cooperating teacher rate a Pedagogy section that includes planning, based on observations during student teaching. In one program, CPAST planning, instruction and assessment scores did not correlate with edTPA scores for the same 76 candidates (W4296496473).",
+   "cites": [
+    "W4296496473"
+   ]
+  },
+  {
+   "tool": "team",
+   "how": "Standards and Objectives and Lesson Structure and Pacing are rated 1–5 from observed lessons. The Planning domain (Instructional Plans, Student Work, Assessment) is rated from lesson plans and student assignments, so it is one of the few observation rubrics that formally scores the plan itself.",
+   "cites": []
+  },
+  {
+   "tool": "fft",
+   "how": "The Planning and Preparation domain is judged mainly from artifacts such as lesson plans and conferences rather than from the observed lesson. A study of EFL pre-service teachers rated practicum videos on planning and preparation, classroom environment and instruction, and most candidates were rated 'basic' (W3097975254).",
+   "cites": [
+    "W3097975254"
+   ]
+  },
+  {
+   "tool": "rtop",
+   "how": "The Lesson Design and Implementation subscale rates, from an observed lesson on a 0–4 scale, whether the lesson was designed to build on students' ideas and engage them in inquiry. Its evidence comes mainly from the developers' work (W1990731512).",
+   "cites": [
+    "W1990731512"
+   ]
+  },
+  {
+   "tool": "stemop",
+   "how": "Items such as relating content to students' lives and developing multiple solutions describe lesson design for integrated STEM. Secondary science teachers found the protocol useful for reflecting on and planning their integrated STEM teaching (W4410084810); no harvested study used it with PSTs.",
+   "cites": [
+    "W4410084810"
+   ]
+  },
+  {
+   "tool": "hlp",
+   "how": "The 2026 list includes 'Setting learning goals' and 'Preparing for teaching using instructional materials'. There is no scoring; programs turn these into planning assignments or rubrics.",
+   "cites": []
+  },
+  {
+   "tool": "lessonplan",
+   "how": "This catalog entry groups rubrics and coding schemes for written plans. Examples include a TPACK performance assessment applied to 138 preservice mathematics teachers' plans (W2808190467) and an MKT-based analysis of plans across lesson study, in which 16 categories of problems fell to 6 (W4322628604).",
+   "cites": [
+    "W2808190467",
+    "W4322628604"
+   ]
+  },
+  {
+   "tool": null,
+   "name": "Pedagogical adaptivity in written plans (König and colleagues)",
+   "how": "Content-analysis criteria score how well the main task of a demonstration lesson fits learners' cognitive level. The method measured planning reliably, showed subject-specific decisions were harder than generic ones, and detected growth during induction (W2981625169, W3017508431).",
+   "cites": [
+    "W2981625169",
+    "W3017508431"
+   ]
+  },
+  {
+   "tool": null,
+   "name": "CODE-PLAN model",
+   "how": "Plans are coded for six cognitive demands: content transformation, task creation, adaptation to student learning dispositions, clarity of learning objectives, unit contextualization and phasing. It was applied to 337 candidates' plans with evidence on construct, curricular and predictive validity (W3173382873).",
+   "cites": [
+    "W3173382873"
+   ]
+  },
+  {
+   "tool": null,
+   "name": "Collaborative-learning lesson plan rubric",
+   "how": "A 17-criterion rubric in three domains (instruction, organization, evaluation) scored 323 second-year PSTs' plans, showing strengths in tasks and materials and weaknesses in social objectives and group rules (W2080475746).",
+   "cites": [
+    "W2080475746"
+   ]
+  },
+  {
+   "tool": null,
+   "name": "Criterion-based lesson plan analysis",
+   "how": "PSTs critique and adapt existing curriculum materials against stated criteria. In elementary science, their PCK improved when they applied the same criterion several times (W1983449048).",
+   "cites": [
+    "W1983449048"
+   ]
+  },
+  {
+   "tool": null,
+   "name": "Lesson plays",
+   "how": "Candidates write part of a lesson as a scripted dialogue between teacher and students, as an alternative to a standard lesson-plan template (W177223955). It is a planning task rather than a scored instrument.",
+   "cites": [
+    "W177223955"
+   ]
+  }
+ ],
+ "pst_research": [
+  {
+   "heading": "Measuring planning competence from written plans",
+   "paragraphs": [
+    "Written plans are the most common evidence of planning in teacher preparation, and recent work treats them as data that can be scored reliably. König and colleagues' studies of German demonstration-lesson plans found that planning skill could be measured reliably, rose substantially during induction, and was predicted by general pedagogical knowledge (W2981625169, W3017508431). The CODE-PLAN model extends this to six cognitive demands of planning (W3173382873). A rubric for collaborative-learning lessons showed that PSTs designed suitable tasks and materials but often left out social objectives and group norms (W2080475746).",
+    "Training can change what appears in plans. After UDL training, 45 candidates' plans included more differentiated options and varied strategies, though the authors note that implementation was not tested (W2168095848). Plans do not always reflect coursework: 309 student-teaching plans omitted many assessment practices taught in a measurement course (W2037736333)."
+   ]
+  },
+  {
+   "heading": "Mentoring, coaching and lesson study",
+   "paragraphs": [
+    "A meta-analysis of experimental and quasi-experimental studies found a small, significant effect of coaching, mentoring or supervision on PSTs' planning and clarity of instruction (d = 0.41), and a much larger effect when cooperating teachers or supervisors used cognitive modeling of planning (d = 0.90) (W3162864521). A field experiment randomly assigned 59 cooperating teachers to training in Content-Focused Coaching elements such as pre-lesson planning conferences and measured effects on student teachers' competency and pupils' reports of instructional quality (W2937752623).",
+    "In mathematics, lesson study within a school–university partnership reduced the problems in prospective teachers' plans (W4322628604). A Norwegian intervention found that reform-oriented textbooks alone were not enough for PSTs to plan lessons on reasoning and proving; they also needed support in planning objectives, assessment, pupil thinking and the teacher's role (W4410207987). Criterion-based critique of curriculum materials improved elementary PSTs' PCK over time (W1983449048)."
+   ]
+  },
+  {
+   "heading": "Planning with generative AI",
+   "paragraphs": [
+    "Studies have begun to examine PSTs using ChatGPT as a planning assistant. Secondary mathematics PSTs judged the pedagogy of ChatGPT's lesson suggestions fairly accurately, noting they were teacher-centered and repetitive, but they often accepted incorrect mathematics as 'a different approach' (W4403656925). Elementary PSTs' science plans that integrated ChatGPT have also been analyzed (W4396941333). This work is new and descriptive, and no rubric for AI-assisted planning has been validated."
+   ]
+  }
+ ],
+ "outcomes": [
+  "Links from planning to teaching are beginning to be tested, mostly through self-report. Pedagogical adaptivity in written plans predicted candidates' self-reported practice when teaching the lesson (W3017508431), and the CODE-PLAN study reports evidence of predictive validity (W3173382873). The mathematics lesson-planning review identifies the relation between planning skills and implementation as a research theme but finds the evidence limited (W4367179938).",
+  "No harvested study links the quality of PSTs' plans to student learning. Several authors caution that plans may not show how teachers actually prepare (W177223955, W2109090846), and expert–novice studies show that the challenge for beginners is adapting plans during teaching, which a written plan cannot show (W2086885113, W2138383728). TEAM and FFT score planning from artifacts, but the harvest contains no study of how well those planning ratings predict later teaching."
+ ],
+ "key_papers": [
+  {
+   "openalex": "https://openalex.org/W2086885113",
+   "why": "Expert and novice planning and improvisation in mathematics"
+  },
+  {
+   "openalex": "https://openalex.org/W2138383728",
+   "why": "Expert and novice decision making before, during and after teaching"
+  },
+  {
+   "openalex": "https://openalex.org/W4367179938",
+   "why": "Systematic review of mathematics lesson planning competence"
+  },
+  {
+   "openalex": "https://openalex.org/W3017508431",
+   "why": "Scoring adaptivity in PSTs' written plans and linking it to practice"
+  },
+  {
+   "openalex": "https://openalex.org/W3173382873",
+   "why": "CODE-PLAN model of the cognitive demands of planning"
+  },
+  {
+   "openalex": "https://openalex.org/W3162864521",
+   "why": "Meta-analysis: coaching and cognitive modeling improve planning"
+  },
+  {
+   "openalex": "https://openalex.org/W2080475746",
+   "why": "Rubric for PSTs' collaborative-learning lesson plans"
+  },
+  {
+   "openalex": "https://openalex.org/W2109090846",
+   "why": "Critique of the objectives-first lesson-plan model"
+  },
+  {
+   "openalex": "https://openalex.org/W177223955",
+   "why": "Lesson plays as an alternative to lesson-plan templates"
+  },
+  {
+   "openalex": "https://openalex.org/W4403656925",
+   "why": "Mathematics PSTs planning with ChatGPT"
+  }
+ ],
+ "verify": [
+  "The RTOP Lesson Design and Implementation subscale description (building on students' ideas, inquiry) is from the catalog entry and general knowledge, not from an abstract.",
+  "The assignment of TEAM's Planning indicators (Instructional Plans, Student Work, Assessment) to artifact-based rating, as given in the catalog entry.",
+  "FFT 2022 names for the Planning and Preparation components (for example knowledge of content, students and resources; designing instruction).",
+  "The results of the Content-Focused Coaching field experiment (W2937752623); the abstract gives the design but not the findings.",
+  "lessonplan is not in domains.json's tool list for g-planning but was added because it is the catalog's planning-specific entry."
+ ]
+}

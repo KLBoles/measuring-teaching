@@ -1,0 +1,141 @@
+{
+  "id": "m-equity",
+  "overview": [
+    "Equity in this domain is about who gets access to rich mathematics and to public mathematical talk, and how students are positioned as mathematical thinkers. Esmonde defines equity in cooperative mathematics learning as the fair distribution of opportunities to learn and argues that identity-related processes are as central to mathematical development as content learning (W2101188116). Gutiérrez argues against a single list of best practices, describing instead tensions that teachers must navigate in developing an equity stance (W51110141). Rubel's synthesis of four equity-directed practices (standards-based instruction, complex instruction, culturally relevant pedagogy and teaching mathematics for social justice) found that urban teachers who excelled at the first two often struggled with connecting to students' experiences and with critical mathematics (W2784256324). Horn showed how teachers' talk about 'fast,' 'slow' and 'lazy' kids frames what they think students can do and shapes the curriculum they offer (W2122691097).",
+    "This matters for measurement because general measures of high-quality mathematics instruction capture only part of equitable teaching. Analyzing lessons with both culturally relevant pedagogy and the M-Scan, Thomas, Berry and colleagues found strong overlap in strengths and weaknesses, but the M-Scan missed linguistic support, high expectations, critical consciousness and nuances of cultural competence (W4399363008). Participation patterns can also be invisible without data: EQUIP analysis of an experienced, equity-committed teacher's discussions found participation mostly balanced by race and gender, but an intersectional analysis revealed significant inequities for Latino boys (W2886245094)."
+  ],
+  "measured": [
+    {
+      "tool": "equip",
+      "how": "Each student contribution in a whole-class discussion is coded with low-inference indicators and cross-tabulated by race, gender and other markers, producing charts of who participates and how. In a secondary methods course, PSTs coded their own field-based Number Talks with EQUIP.",
+      "cites": [
+        "W2886245094",
+        "W4379653170",
+        "W4386366706"
+      ]
+    },
+    {
+      "tool": "tru",
+      "how": "The Equitable Access to Mathematics and the Agency, Ownership, and Identity dimensions are rated on video episodes with a research rubric, or discussed using non-evaluative observation and planning guides. L-TRU adapts these dimensions for language-responsive classrooms and adds Discursive Demand and Connecting Registers.",
+      "cites": [
+        "W2781949442",
+        "W3083209630",
+        "W4408511814"
+      ]
+    },
+    {
+      "tool": "crmt",
+      "how": "A lesson-analysis rubric rates a planned or taught lesson on mathematical thinking, language, culture and social justice; PSTs self-rate their lessons and write reflections. A modified version (CRMT-M) emerged from work with secondary PSTs designing social justice lessons.",
+      "cites": [
+        "W2066391064",
+        "W1547613820",
+        "W4220660262"
+      ]
+    },
+    {
+      "tool": "practical",
+      "how": "Equity-focused practical measures include a short self-report measure of teacher candidates' equity dispositions (social awareness, meekness and advocacy) designed for practicality, and proposed routines for using frequent measures to examine equity and student ownership.",
+      "cites": [
+        "W4386233001",
+        "W4406047784"
+      ]
+    },
+    {
+      "tool": "gai",
+      "how": "A structured observation guide PSTs complete in field placements, prompting them to notice students' language use, how teacher questioning relates to who participates, messages of the classroom environment and students' interests. It scaffolds noticing and is not scored.",
+      "cites": [
+        "W2292599487"
+      ]
+    },
+    {
+      "tool": null,
+      "name": "Culturally Responsive Teaching Self-Efficacy Scale",
+      "how": "A self-report scale of confidence in culturally responsive teaching tasks, administered to 104 elementary PSTs; it measures beliefs, not practice.",
+      "cites": [
+        "W2031252740"
+      ]
+    },
+    {
+      "tool": null,
+      "name": "Culturally Responsive Instruction Observation Protocol (CRIOP)",
+      "how": "A general (not mathematics-specific) observation and PD tool with seven elements, including discourse/instructional conversation and sociopolitical consciousness; studied with in-service teachers.",
+      "cites": [
+        "W2260741427"
+      ]
+    }
+  ],
+  "pst_research": [
+    {
+      "heading": "Noticing participation and positioning in field experiences",
+      "paragraphs": [
+        "Byun, Shah and Reinholz introduced 'EQUIP-ing' in a secondary methods course: 25 White prospective teachers recorded and coded their own field-based Number Talks and used EQUIP charts to connect their moves to racialized and gendered participation patterns (W4379653170, W4386366706). PSTs began to reconsider taken-for-granted practices, but some attributed marginalizing patterns to minoritized students without plans to address them, so the authors call for explicit support for asset-based noticing. The GAIn takes a similar approach with a structured observation guide; with 14 mathematics and 5 science PSTs it scaffolded awareness of students, their own attitudes and several elements of culturally responsive pedagogy, but some key areas were neither prompted nor raised (W2292599487). De Freitas had 12 secondary PSTs complete a classroom discourse analysis and a self-study narrative, and concluded that attention to identity construction can be embedded in methods courses (W2027139630)."
+      ]
+    },
+    {
+      "heading": "Designing and analyzing culturally responsive and social justice lessons",
+      "paragraphs": [
+        "In a K-8 methods course, 40 PSTs analyzed their own lessons with the CRMT tool; self-ratings were highest for children's mathematical thinking and most variable for language, culture and social justice (W1547613820). Ten middle and high school PSTs who designed social justice lessons with the tool mostly picked appropriate topics, but not all integrated mathematics and social justice throughout, and most needed more experience with mathematization, controversial discussions and transformative student action (W4220660262). The Flint Water Task shows how a modeling task can engage teachers in both mathematical modeling and critical discussion of social and environmental justice (W2917754754). Turner and colleagues offer a framework for advancing PSTs' learning about children's multiple mathematical knowledge bases (W2005130563; title only).",
+        "Self-report and field studies add context. Elementary PSTs were more confident about general methods and building trusting relationships than about communicating with English learners or addressing cultural mismatch (W2031252740). Four secondary PSTs struggled to enact culturally responsive practices in schools focused on meeting accountability targets (W2973489159). These are small samples, and most measure PSTs' plans, ratings or beliefs rather than what happens with students."
+      ]
+    },
+    {
+      "heading": "PSTs' own mathematical identities",
+      "paragraphs": [
+        "A further strand treats PSTs' identities as part of the domain. Lutovac and Kaasila used narrative rehabilitation and bibliotherapy to address one elementary PST's negative experiences with mathematics and describe how this changed her view of mathematics and her teaching (W2101238501). McGee's phenomenological study of 13 Black elementary education majors shows that their experiences as mathematics learners were racialized, which matters for how they approach teaching mathematics (W3120368740). Ma and Singer-Gabella describe how approximations in a methods course offered PSTs new 'teacher' and 'child' positions in the figured world of reform mathematics, which they took up in varying ways (W2115697568). This work is qualitative and does not yet connect to measures of practice."
+      ]
+    }
+  ],
+  "outcomes": [
+    "Direct evidence on student outcomes is limited and comes from in-service settings. In a German video study of 18 seventh-grade classes using the same language-responsive curriculum, the dimensions enacted in teacher-student interaction, including Equitable Access, Agency and Use of Student Contributions, had a significant additional effect on achievement after controlling for prior knowledge and language proficiency (W4225161380). Five teacher leaders who used EQUIP twice in their classrooms became more aware of hidden participation patterns and reported more balanced participation and engagement afterward (W7162726964). CRIOP research is described as a response to the paucity of evidence on whether culturally responsive instruction closes achievement gaps (W2260741427).",
+    "Follow-up into teaching is also thin. Three practicing mathematics teachers observed after a graduate course on culturally responsive teaching showed sociopolitical consciousness and affirming views of students, but other aspects of culturally responsive teaching were partial or absent (W4200568469). An induction program both supported and constrained two beginning science and mathematics teachers' efforts to teach equitably (W2085754368). No harvested study follows PSTs' measured equity practice, such as EQUIP participation patterns or CRMT ratings, into their later classrooms or their students' learning."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W4379653170",
+      "why": "EQUIP-ing PSTs to notice inequitable participation"
+    },
+    {
+      "openalex": "https://openalex.org/W2886245094",
+      "why": "EQUIP: quantifying participation by race and gender"
+    },
+    {
+      "openalex": "https://openalex.org/W2066391064",
+      "why": "The CRMT lesson analysis tool"
+    },
+    {
+      "openalex": "https://openalex.org/W1547613820",
+      "why": "40 PSTs analyze their lessons with CRMT"
+    },
+    {
+      "openalex": "https://openalex.org/W2292599487",
+      "why": "GAIn structured observation for PSTs"
+    },
+    {
+      "openalex": "https://openalex.org/W2101188116",
+      "why": "Equity and identity in cooperative math learning"
+    },
+    {
+      "openalex": "https://openalex.org/W2784256324",
+      "why": "Four equity-directed practices and where teachers struggle"
+    },
+    {
+      "openalex": "https://openalex.org/W4399363008",
+      "why": "What a math observation tool misses about CRP"
+    },
+    {
+      "openalex": "https://openalex.org/W4225161380",
+      "why": "Equitable access and agency linked to achievement"
+    },
+    {
+      "openalex": "https://openalex.org/W4220660262",
+      "why": "PSTs designing social justice lessons (CRMT-M)"
+    }
+  ],
+  "verify": [
+    "TRU: the TRU-specific PST study (W4408511814) is about noticing, not rated practice; check Schoenfeld's TRU rubric papers (W2781949442, no abstract) for how the equity dimensions are scored.",
+    "Practical measures: the student-survey discussion measures are described in the catalog; no harvested abstract shows them used with PSTs for equity.",
+    "The Flint Water Task study (W2917754754) says 'teachers'; confirm whether participants were pre-service or in-service.",
+    "EQUIP teacher-leader outcomes (W7162726964) appear to be based on the teachers' own data and reports; confirm design before treating as an effect.",
+    "Turner et al. (W2005130563) has no abstract in the harvest and is cited by title only; check the full text before describing the framework."
+  ]
+}

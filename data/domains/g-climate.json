@@ -1,0 +1,163 @@
+{
+  "id": "g-climate",
+  "overview": [
+    "This domain is about the emotional and relational side of classrooms: warm, respectful teacher–student relationships, sensitivity to students' needs and a climate in which students feel safe to try things. It appears as Emotional Support in CLASS, student support in the three basic dimensions, and Care in the Tripod survey. The relationship evidence is large. A meta-analysis of 189 studies found that both positive and negative aspects of affective teacher–student relationships are associated with achievement, partly through student engagement (W2766134982). Another meta-analysis found a small-to-medium correlation between perceived teacher support and achievement, with emotional support showing a larger effect than autonomy or academic support (W4213022538). In first grade, at-risk children placed in classrooms with strong instructional and emotional support achieved at levels close to their low-risk peers (W2114816869).",
+    "Self-determination theory adds a more instructional view of support: autonomy-supportive teaching is something teachers can learn, and across 51 interventions, 38 of them randomized trials, it improved a wide range of student, teacher and classroom-climate outcomes (W3127734604). Supportive climate is distinct from lowering demands; teachers engage students most when they offer both autonomy support and structure (W2151153777). For mathematics pre-service teachers, this domain shows up in how they respond to wrong answers, whose ideas they treat as competent and whether students feel safe to share partial reasoning. The mathematics counterpart, Equitable participation and mathematical identity (m-equity), takes up the subject-specific side: who gets to be seen as good at mathematics."
+  ],
+  "measured": [
+    {
+      "tool": "class",
+      "how": "The Emotional Support domain (for example positive climate, teacher sensitivity and regard for student perspectives) is rated by certified observers from live or video segments. CLASS-S ratings with student teachers showed an inverted-U pattern in emotional support across the teacher-education year and first two years of practice (W2045944309).",
+      "cites": [
+        "W2045944309",
+        "W2161513722"
+      ]
+    },
+    {
+      "tool": "icalt",
+      "how": "'Safe and stimulating learning climate' is one of ICALT's six scales and one of the more basic levels in its developmental ordering, observed live or on video (W2571205566).",
+      "cites": [
+        "W2571205566",
+        "W2102261514"
+      ]
+    },
+    {
+      "tool": "basicdims",
+      "how": "Student support (supportive climate) is one of the three basic dimensions, measured with high-inference video ratings or student surveys. In Norwegian TIMSS data it was more comparable across grades and subjects than cognitive activation, though its links to achievement were mixed (W4377861844).",
+      "cites": [
+        "W4377861844",
+        "W2788963943"
+      ]
+    },
+    {
+      "tool": "tripod",
+      "how": "Students rate Care and related relational items. MET analyses found a general responsivity factor and a separate management factor rather than seven distinct Cs, and a two-dimensional Control/Support structure (W2548512122, W2767094318). No harvested study used Tripod with PSTs.",
+      "cites": [
+        "W2548512122",
+        "W2767094318"
+      ]
+    },
+    {
+      "tool": "team",
+      "how": "The Environment domain rates Respectful Culture and Expectations, and the Instruction domain rates Motivating Students, on a 1–5 scale from observed lessons. Tennessee completers' TEAM ratings have been used to compare preparation programs (W2430101341).",
+      "cites": [
+        "W2430101341"
+      ]
+    },
+    {
+      "tool": "fft",
+      "how": "Respect, rapport and a culture for learning are rated in the environment domain (Learning Environments in the 2022 edition, whose first component concerns respectful and affirming environments). FFT and Tripod evidence on these components fit together conceptually and empirically in MET data (W2108639563).",
+      "cites": [
+        "W2108639563",
+        "W3010977500"
+      ]
+    },
+    {
+      "tool": "gai",
+      "how": "The GAIn is not a rating scale. It guides mathematics and science PSTs to notice what the classroom environment communicates and how participation is distributed during field observations, and then to use those notes in planning (W2292599487).",
+      "cites": [
+        "W2292599487"
+      ]
+    },
+    {
+      "tool": null,
+      "name": "TRUST situational judgment test of teachers' social-emotional competence",
+      "how": "Teachers choose strategies for emotion regulation and relationship management in challenging classroom situations. It was validated with in-service and 107 pre-service teachers, and its two subtests were supported by factor analysis (W3032409938).",
+      "cites": [
+        "W3032409938"
+      ]
+    },
+    {
+      "tool": null,
+      "name": "Student questionnaires on teacher interpersonal behavior (influence and affiliation)",
+      "how": "Students rate the teacher–student relationship on influence and affiliation. With 120 pre-service secondary teachers, discipline strategies, not personality or self-efficacy, predicted students' relationship ratings (W2140315572).",
+      "cites": [
+        "W2140315572"
+      ]
+    },
+    {
+      "tool": null,
+      "name": "Teacher and student reports of relationship quality",
+      "how": "Teacher and student reports of support and conflict correspond weakly and predict different outcomes, so a single informant gives a partial picture (W2112396146).",
+      "cites": [
+        "W2112396146"
+      ]
+    }
+  ],
+  "pst_research": [
+    {
+      "heading": "How PSTs' relational practice changes during preparation",
+      "paragraphs": [
+        "Observation studies of student teachers suggest that relational quality does not simply rise with experience. Following 17 teachers with CLASS-S from the teacher-education year through two years of practice, emotional support followed an inverted-U pattern while classroom organization rose steadily (W2045944309). In a five-month internship, licensed CLASS observers found no significant rise in pre-service PE teachers' scores on any domain (W3010984600). A study of pre-service teachers' dispositional traits, emotional states and the quality of their interactions with students during student teaching asked whether such qualities predict interaction quality (W1575697260); its abstract does not report the results. Among 120 pre-service secondary teachers, students' views of the relationship depended on the PSTs' discipline strategies rather than on their personality or self-efficacy (W2140315572)."
+      ]
+    },
+    {
+      "heading": "Building relational competence in coursework",
+      "paragraphs": [
+        "Fewer studies test interventions on climate with PSTs than with practicing teachers. A Swedish pilot set out a concept of relational competence (communicative, differentiation and socio-emotional) and used PSTs' written analyses of teacher–student relationships to identify where they needed to develop (W2916009831). A program that integrated mindfulness and connection practices into preservice education reported improved classroom practices (W2998027625); its abstract was not available. With practicing teachers, a randomized trial of the CARE mindfulness program improved CLASS Emotional Support (W2588419425), and a randomized course built around CLASS videos improved early-childhood teachers' detection and enactment of effective interactions (W2128581962). Both are models that methods courses could adapt, but neither was tested with PSTs. Autonomy-supportive teaching has a strong intervention record with teachers (W3127734604), and PSTs' perceptions of their teacher educators' clarity, feedback and support for autonomy were associated with their own motivation and teaching self-efficacy (W3161855036)."
+      ]
+    },
+    {
+      "heading": "Measuring social-emotional competence directly",
+      "paragraphs": [
+        "Because self-reports dominate, some researchers have built performance-like measures. The TRUST situational judgment test assesses knowledge of emotion regulation and relationship management and was validated with pre-service teachers (W3032409938). A systematic review found no consistent evidence that teachers' empathy relates to the emotional support they give, to classroom management or to student outcomes, and noted that most studies relied on teachers' self-evaluations (W4220934391). For teacher educators, this means a candidate's reported warmth or empathy is a weak proxy for observed climate."
+      ]
+    }
+  ],
+  "outcomes": [
+    "Links between supportive relationships and student outcomes are among the most consistent in this site's content-general domains. Meta-analytic evidence connects affective relationships with engagement and achievement (W2766134982), and perceived teacher support with achievement, with the strongest effects for emotional support (W4213022538). In secondary classrooms, CLASS-S ratings of a positive emotional climate and sensitivity to adolescents predicted end-of-year achievement after controlling for prior scores (W2161513722). Upper-elementary teachers' emotional support predicted students' self-efficacy in math, happiness and behavior in class, but teachers who raised test scores were often not the same as those who improved these attitudes (W2528543628). In MET's random-assignment data, teachers also had sizeable effects on grit, growth mindset and effort that were only weakly related to evaluation measures (W2752698760).",
+    "What is less clear is how PSTs' climate scores during preparation predict their later practice or their students' outcomes; the harvest contains descriptive longitudinal work (W2045944309) but no study linking a preparation intervention on climate to student learning. Measures also disagree: teacher and student reports of relationship quality correspond weakly (W2112396146), and observation ratings in MET varied with classroom composition in ways unlikely to reflect true differences in teacher quality (W2556979109), a concern for climate ratings of candidates placed in very different classrooms."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W2766134982",
+      "why": "Meta-analysis: affective teacher–student relationships, engagement and achievement"
+    },
+    {
+      "openalex": "https://openalex.org/W4213022538",
+      "why": "Meta-analysis: perceived teacher support and achievement; emotional support strongest"
+    },
+    {
+      "openalex": "https://openalex.org/W2114816869",
+      "why": "Emotional and instructional support moderate first-graders' risk of school failure"
+    },
+    {
+      "openalex": "https://openalex.org/W3127734604",
+      "why": "Review of 51 autonomy-supportive teaching interventions"
+    },
+    {
+      "openalex": "https://openalex.org/W2045944309",
+      "why": "CLASS-S emotional support of student teachers through early practice"
+    },
+    {
+      "openalex": "https://openalex.org/W2161513722",
+      "why": "CLASS-S emotional climate predicts secondary achievement"
+    },
+    {
+      "openalex": "https://openalex.org/W2528543628",
+      "why": "Emotional support predicts students' math self-efficacy and behavior"
+    },
+    {
+      "openalex": "https://openalex.org/W3032409938",
+      "why": "Situational judgment test of social-emotional competence, validated with PSTs"
+    },
+    {
+      "openalex": "https://openalex.org/W2140315572",
+      "why": "Predictors of pre-service teachers' relationships with students"
+    },
+    {
+      "openalex": "https://openalex.org/W2588419425",
+      "why": "Randomized trial improving CLASS Emotional Support (in-service model)"
+    },
+    {
+      "openalex": "https://openalex.org/W4220934391",
+      "why": "Review: teacher empathy and interaction quality; limits of self-report"
+    }
+  ],
+  "verify": [
+    "CLASS Emotional Support dimension names (positive climate, teacher sensitivity, regard for student perspectives) are from general knowledge, not the harvested abstracts.",
+    "The FFT 2022 first component name is taken from the catalog entry; confirm other Learning Environments component names against the current rubric.",
+    "W1575697260's results are not stated in its abstract; check the paper before citing any finding.",
+    "W2998027625 has no abstract; the 'improved classroom practices' wording is from its title only."
+  ]
+}

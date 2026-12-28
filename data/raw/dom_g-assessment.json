@@ -1,0 +1,1860 @@
+{
+ "id": "g-assessment",
+ "query": "((\"formative assessment\" OR \"assessment for learning\" OR \"checking for understanding\" OR \"teacher feedback\" OR \"feedback to students\")) AND (teacher OR teachers OR teaching)",
+ "harvested": "2026-12-28",
+ "counts": {
+  "pst": 2477,
+  "pst_measure": 2068,
+  "outcomes": 4964,
+  "recent": 1534
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W2055795362",
+   "doi": "https://doi.org/10.3102/0002831214531321",
+   "title": "Modeling and Measuring the Structure of Professional Vision in Preservice Teachers",
+   "year": 2014,
+   "cited_by": 830,
+   "authors": [
+    "Tina Seidel",
+    "Kathleen Stürmer"
+   ],
+   "venue": "American Educational Research Journal",
+   "type": "article",
+   "abstract": "Professional vision has been identified as an important element of teacher expertise that can be developed in teacher education. It describes the use of knowledge to notice and interpret significant features of classroom situations. Three aspects of professional vision have been described by qualitative research: describe, explain, and predict classroom situations. We refer to these aspects in order to model professional vision. We developed a video-based instrument to empirically test the model. The results show that our measure to assess aspects of professional vision differentiates between description, explanation, and prediction. The study provides insight into the structure of professional vision, allowing us to conceptualize it theoretically and discuss the targeted use for teaching and formative assessment of preservice teachers.",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7925ca59d220a19a59c65b9daa34952d6ba2f11b",
+   "tldr": null,
+   "influential": 46,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2048875868",
+   "doi": "https://doi.org/10.1080/09500690600621100",
+   "title": "Classroom Interaction in Science: Teacher questioning and feedback to students’ responses",
+   "year": 2006,
+   "cited_by": 824,
+   "authors": [
+    "Christine Chin"
+   ],
+   "venue": "International Journal of Science Education",
+   "type": "article",
+   "abstract": "The purpose of this study was to (a) develop an analytical framework that represents classroom talk and questioning in science, (b) find out how teachers use questioning to engage their students in thinking about conceptual content that enables the construction of knowledge, and (c) identify the various forms of feedback provided by teachers in the follow‐up move of the initiation–response–follow‐up format of teaching exchange. Several lessons from Year 7 classes were observed across a variety of lesson structures such as expository teaching, whole‐class discussions, laboratory demonstration, and hands‐on practical work. The lessons were audiotaped and videotaped. Transcripts of the lessons were made and analysed, with particular attention paid to interactions that involved questions. Using the “Questioning‐based Discourse” analytical framework developed in this study, four different types of feedback were identified. Interactional issues related to ways of speaking and questioning that encourage student responses and thinking are addressed. This information provides a description of what constitutes effective discourse in science teaching and learning, and will also be useful for both teachers and teacher‐educators in identifying an appropriate repertoire of skills for subsequent teacher education and professional development.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ac64d04fbcabeb87157525bce74e3de3d832931f",
+   "tldr": null,
+   "influential": 105,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3036375580",
+   "doi": "https://doi.org/10.1016/j.ijer.2020.101602",
+   "title": "Formative assessment: A systematic review of critical teacher prerequisites for classroom practice",
+   "year": 2020,
+   "cited_by": 703,
+   "authors": [
+    "Kim Schildkamp",
+    "Fabienne Michelle Van der Kleij",
+    "Maaike Christine Heitink",
+    "Wilma Berdien Kippers",
+    "Bernard P. Veldkamp"
+   ],
+   "venue": "International Journal of Educational Research",
+   "type": "review",
+   "abstract": "Formative assessment has the potential to support teaching and learning in the classroom. This study reviewed the literature on formative assessment to identify prerequisites for effective use of formative assessment by teachers. The review sought to address the following research question: What teacher prerequisites need to be in place for using formative assessment in their classroom practice? The review was conducted using a systematic approach. A total of 54 studies were included in this review. The results show that (1) knowledge and skills (e.g., data literacy), (2), psychological factors (e.g., social pressure), and (3) social factors (e.g., collaboration) influence the use of formative assessment. The prerequisites identified can inform professional development initiatives regarding formative assessment, as well as teacher education programs.",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4c1363f498538a87a3901b17d1495f2e43a2a904",
+   "tldr": null,
+   "influential": 13,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S0883035520300082/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2920295453",
+   "doi": "https://doi.org/10.1016/j.compedu.2019.02.015",
+   "title": "Comparing success and engagement in gamified learning experiences via Kahoot and Quizizz",
+   "year": 2019,
+   "cited_by": 654,
+   "authors": [
+    "Derya Orhan Göksün",
+    "Gülden Gürsoy"
+   ],
+   "venue": "Computers & Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/323f84aea86db104513a55567ce8e2dd382141e0",
+   "tldr": "The study findings demonstrated that the scientific research methods academic achievement x student engagement x group interaction model (Wilks's lambda = . × group interaction model ) led to a difference in academic achievement and student engagement.",
+   "influential": 22,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2601200092",
+   "doi": "https://doi.org/10.1007/978-981-10-3924-9",
+   "title": "Classroom Writing Assessment and Feedback in L2 School Contexts",
+   "year": 2017,
+   "cited_by": 599,
+   "authors": [
+    "Icy Lee"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e5b90f16015aa75619226e6756beac79cb085290",
+   "tldr": null,
+   "influential": 29,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4233552376",
+   "doi": "https://doi.org/10.1787/9789264086487-en",
+   "title": "The Nature of Learning: Using Research to Inspire Practice",
+   "year": 2010,
+   "cited_by": 544,
+   "authors": [
+    "OECD"
+   ],
+   "venue": "Educational research and innovation",
+   "type": "book",
+   "abstract": "What do we know about how people learn? How do young people’s motivations and emotions influence their learning? What does research show to be the benefits of group work, formative assessments, technology applications, or project-based learning and when are they most effective? How is learning affected by family background? These are among the questions addressed for the OECD by leading researchers from North America and Europe. This book brings together the lessons of research on both the nature of learning and different educational applications, and it summarises these as seven key concluding principles. Among the contributors are Brigid Barron, Monique Boekaerts, Erik de Corte, Linda Darling-Hammond, Kurt Fischer, Andrew Furco, Richard Mayer, Lauren Resnick, Barbara Schneider, Robert Slavin, James Spillane, Elsbeth Stern and Dylan Wiliam. The Nature of Learning: Using Research to Inspire Practice is essential reading for all those interested in knowing what research has to say about how to optimise learning in classrooms, schools and other settings. It aims, first and foremost, to inform practice and educational reform. It will be of particular interest to teachers, education leaders, teacher educators, advisors and decision makers, as well as the research community",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/47e59ad3b6589d82e280bd77dc6447b122a3031d",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2004352033",
+   "doi": "https://doi.org/10.1016/j.stueduc.2012.04.001",
+   "title": "Formative assessment and feedback: Making learning visible",
+   "year": 2012,
+   "cited_by": 479,
+   "authors": [
+    "Anton Havnes",
+    "Kari Smith",
+    "Olga Dysthe",
+    "Kristine Horseng Ludvigsen"
+   ],
+   "venue": "Studies In Educational Evaluation",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0dc433a535dd18bd8b9b6533874ef19e3800d0c3",
+   "tldr": null,
+   "influential": 12,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W333991843",
+   "doi": "https://doi.org/10.1177/016146811511700401",
+   "title": "Building a Conceptual Framework for Data Literacy",
+   "year": 2015,
+   "cited_by": 399,
+   "authors": [
+    "Edith S. Gummer",
+    "Ellen Beth Mandinach"
+   ],
+   "venue": "Teachers College Record: The Voice of Scholarship in Education",
+   "type": "article",
+   "abstract": "Background The increasing focus on education as an evidence-based practice requires that educators can effectively use data to inform their practice. At the level of classroom instructional decision making, the nature of the specific knowledge and skills teachers need to use data effectively is complex and not well characterized. Being able to characterize this requisite knowledge and skills supports definition and measurement of data literacy. Evolving from empirical analyses, an emergent conceptual framework of knowledge and skills is proposed for the construct, data literacy for teaching. The framework is based on a domain analysis, which is the first step of an evidence-centered design process for data literacy. The framework is contextualized in existing research, with an objective of having it ground future work in the development of instruments to measure data literacy. Purpose This article reports on work to develop a conceptual framework to undergird research, development, and capacity building around data literacy for teaching. The emergent nature of the framework is intended to inform the discussions around data literacy so that continued refinement of operational definitions of the construct will emerge. Without such operational definitions, measurement of progress toward teacher data literacy is not possible. Research Design The conceptual framework is based on a sequence of qualitative studies that sought to determine the nature of knowledge and skills that are required for teachers to be considered data literate. A first study examined the ways that the knowledge and skills around the use of data were characterized in practical guides, books, and manuals on data use, formative assessment, and related topics. These characteristics were integrated with definitions of data literacy elicited from experts. A second study examined the licensure and certification documents required by states for teacher candidates for their treatment of data- and assessment-related knowledge and skills. The synthesis of these studies and their components have yielded an evolving conceptual framework for a new construct: data literacy for teachers. Conclusions The conceptual framework described in this article reflects an evolving effort to understand what it means for teachers to be data literate—that is, what knowledge and skills are required for teachers to use data effectively and responsibly set within an iterative inquiry cycle. The work posits that the constr",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/918eb3fb8a002343874a4aaaa1c941e19fd40fe9",
+   "tldr": "An evolving conceptual framework is developed to undergird research, development, and capacity building around data literacy for teachers and reflects an evolving effort to understand what it means for teachers to be data literate.",
+   "influential": 16,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2163368327",
+   "doi": "https://doi.org/10.1111/j.1365-2923.2010.03628.x",
+   "title": "Concept maps in medical education: an analytical literature review",
+   "year": 2010,
+   "cited_by": 385,
+   "authors": [
+    "Barbara J. Daley",
+    "Dario M. Torre"
+   ],
+   "venue": "Medical Education",
+   "type": "review",
+   "abstract": "OBJECTIVES As the medical profession continues to change, so do the educational methods by which medical students are taught. Various authors have acknowledged the need for alternative teaching and learning strategies that will enable medical students to retain vast amounts of information, integrate critical thinking skills and solve a range of complex clinical problems. Previous research has indicated that concept maps may be one such teaching and learning strategy. This article aims to: (i) review the current research on concept maps as a potential pedagogical approach to medical student learning, and (ii) discuss implications for medical student teaching and learning, as well as directions for future research. METHODS The literature included in this review was obtained by searching library databases including ACADEMIC SEARCH, ERIC, EBSCOHost, PsychINFO, PsychARTICLES, PubMed/MEDLINE, CINAHL and EMBASE. This literature review is a summary of both conceptual and empirically published literature on the uses of concept mapping in medical education. RESULTS The 35 studies reviewed here indicate that concept maps function in four main ways: (i) by promoting meaningful learning; (ii) by providing an additional resource for learning; (iii) by enabling instructors to provide feedback to students, and (iv) by conducting assessment of learning and performance. CONCLUSIONS This review provides ideas for medical school faculty staff on the use of concept maps in teaching and learning. Strategies such as fostering critical thinking and clinical reasoning, incorporating concept mapping within problem-based learning, and using concept mapping in group and collaborative learning are identified. New developments in medical education include the use of serial concept maps, concept maps as a methodology to assist learners with lower cognitive competence, and the combination of group concept maps with structured feedback.",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0c7caeb3b768192ed353fdb91852eafc789c853d",
+   "tldr": null,
+   "influential": 12,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4396941333",
+   "doi": "https://doi.org/10.1109/tlt.2024.3401457",
+   "title": "Using ChatGPT for Science Learning: A Study on Pre-service Teachers' Lesson Planning",
+   "year": 2024,
+   "cited_by": 373,
+   "authors": [
+    "Gyeong-Geon Lee",
+    "Xiaoming Zhaı"
+   ],
+   "venue": "IEEE Transactions on Learning Technologies",
+   "type": "article",
+   "abstract": "While ongoing efforts have continuously emphasized the integration of ChatGPT with science teaching and learning, there are limited empirical studies exploring its actual utility in the classroom. This study aims to fill this gap by analyzing the lesson plans developed by 29 pre-service elementary teachers and assessing how they integrated ChatGPT into science learning activities. We first examined how ChatGPT was integrated with the subject domains, teaching methods/strategies and then evaluated the lesson plans using a GenAI-TPACK-based rubric. We further examined pre-service teachers' perceptions and concerns about integrating ChatGPT into science learning. Results show a diverse number of ChatGPT applications in different science domains—e.g., Biology (9/29), Chemistry (7/29), and Earth Science (7/29). Fourteen types of teaching methods/strategies were identified in the lesson plans. On average, the pre-service teachers' lesson plans scored high on the modified TPACK-based rubric (M = 3.29; SD = .91; on a 1-4 scale), indicating a reasonable envisage of integrating ChatGPT into science learning, particularly in ‘instructional strategies & ChatGPT’ (M = 3.48; SD = .99). However, they scored relatively lower on exploiting ChatGPT's functions toward its full potential (M = 3.00; SD = .93), compared to other aspects. We also identified several inappropriate use cases of ChatGPT in lesson planning (e.g., as a source of hallucinated internet material and technically unsupported visual guidance). Pre-service teachers anticipated ChatGPT to afford high-quality questioning, self-directed learning, individualized learning support, and formative assessment. Meanwhile, they also expressed concerns about its accuracy and the risks that students may be overly dependent on ChatGPT. They further suggested solutions to systemizing classroom dynamics between teachers and students. The study underscores the need for more research on the roles of generative AI in actual classroom settings and provides insights for future AI-integrated science learning.",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7223eb86633616cecf484006cad2584655fed90b",
+   "tldr": "The study analyzes the lesson plans developed by 29 pre-service elementary teachers and assesses how ChatGPT was integrated with the subject domains, teaching methods/strategies, and evaluated the lesson plans using a generative artificial intelligence (AI)-technological pedagogical and content knowledge (TPACK)-based rubric.",
+   "influential": 21,
+   "oa_pdf": "https://arxiv.org/pdf/2402.01674"
+  },
+  {
+   "openalex": "https://openalex.org/W3209159544",
+   "doi": "https://doi.org/10.1016/j.stueduc.2021.101094",
+   "title": "A scoping review on the notions of Assessment as Learning (AaL), Assessment for Learning (AfL), and Assessment of Learning (AoL)",
+   "year": 2021,
+   "cited_by": 360,
+   "authors": [
+    "Lonneke H. Schellekens",
+    "Harold G. J. Bok",
+    "Lubberta H. de Jong",
+    "Marieke F. van der Schaaf",
+    "Wim D. J. Kremer",
+    "Cees P. M. van der Vleuten"
+   ],
+   "venue": "Studies In Educational Evaluation",
+   "type": "review",
+   "abstract": "Associations between assessment and learning are widely studied and often organized around the notions of Assessment as Learning (AaL), Assessment for Learning (AfL), and Assessment of Learning (AoL). Although these notions are appealing in theory, the notions are unclear constructs to comprehend, as both their definitions and their practice are used inconsistently in educational research. We present a synthesis of common characteristics among these notions, based on a scoping review on definitions and descriptions of AaL, AfL, and AoL (131 studies). The synthesis of common characteristics consists of nine themes that refer to how educational assessment relates to learning. The themes are grouped into: 1) Student-teacher roles and relationships within assessment; 2) Assessment learning environment; and 3) Educational outcomes of assessment. Then, we used the themes within the synthesis to analyze the results of the included empirical studies on their contributions to practice (84 studies). The synthesis provides stakeholders with a clear and integrative view of how educational assessment relates to learning and may be beneficial to educators to support and design their assessment practices. We argue that the notions of AaL, AfL, and AoL should be seen in coherence with one another in order to establish an assessment culture that facilitates students’ learning maximally.",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e482aeb300e30a26296b9441eb713af104be49e2",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S0191491X21001206/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2118646249",
+   "doi": "https://doi.org/10.1177/0265532214554321",
+   "title": "Language assessment training in Hong Kong: Implications for language assessment literacy",
+   "year": 2014,
+   "cited_by": 347,
+   "authors": [
+    "Ricky Lam"
+   ],
+   "venue": "Language Testing",
+   "type": "article",
+   "abstract": "Despite the call for using assessment to promote effective learning, most language teachers remain underprepared to conduct classroom-based formative assessment and interpret the summative assessment information for improving instruction as well as learning. Drawing upon a survey of programme and government documents, interviews, student assessment tasks, and teaching evaluation, this paper aims to explore the overall language assessment training landscape in five Hong Kong teacher education institutions against the backdrop of assessment reforms in primary/secondary school contexts. It specifically attempts to investigate the extent to which two assessment courses may facilitate and/or inhibit the development of pre-service teachers’ language assessment literacy in one teacher education institution. Findings indicate that language assessment training in Hong Kong remains inadequate and selected language assessment courses are still unable to bridge the theory-practice gap within the assessment reform context. Implications and recommendations for promoting language assessment literacy are discussed.",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1eacc72fb0e7e73d1cbbcc2ba71e679e818c6670",
+   "tldr": null,
+   "influential": 25,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2094115717",
+   "doi": "https://doi.org/10.2307/40264509",
+   "title": "TESOL at Forty: What Are the Issues?",
+   "year": 2006,
+   "cited_by": 312,
+   "authors": [
+    "Suresh Canagarajah"
+   ],
+   "venue": "TESOL Quarterly",
+   "type": "article",
+   "abstract": "This overview delineates the direction of pedagogical developments since the 25th anniversary issue of TESOL Quarterly. Three tendencies characterize our professional practice: (a) a continuation along the earlier lines of progression (i.e., in opening up the classroom to learning opportunities, integrating skills, and teaching for specific purposes); (b) a radical reorientation along new paradigms (i.e., in understanding motivation and acquisition in terms of social participation and identity construction; in developing methods from the ground up, based on generative heuristics; in widening testing to include formative assessment; in accommodating subjective knowledge and experience in teacher expertise); (c) unresolved debates and questions about the direction in certain domains (i.e., when and how to teach grammar; whether to adopt cognitivist or social orientations in SLA, testing, and teacher education). Our professional knowledge gets further muddled by the new movements of globalization, digital communication, and World Englishes, which pose fresh questions that are yet to be addressed. However, grappling with these concerns has engendered realizations on the need for local situatedness, global inclusiveness, and disciplinary collaboration that are of more lasting value.",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9f56a1eac5e5cbd1e5d90e357ba07898c1ec31f6",
+   "tldr": null,
+   "influential": 25,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1973959393",
+   "doi": "https://doi.org/10.1080/0260293042000160401",
+   "title": "Integrating alternative assessment in a project-based learning course for pre-service science and technology teachers",
+   "year": 2004,
+   "cited_by": 295,
+   "authors": [
+    "Moti Frank",
+    "Abigail Barzilai"
+   ],
+   "venue": "Assessment & Evaluation in Higher Education",
+   "type": "article",
+   "abstract": "This paper deals with a required methods course, based on the national curriculum of science and technology for junior high schools. The course participants are pre-service teachers who study towards a B.Sc. degree in education in science and technology parallel to their studies in one of the faculties of sciences or engineering. Working in small teams, the students carry out a project in a Project-Based Learning (PBL) environment. The final outcomes of the project are group and individual written reports, a portfolio, a multimedia presentation and a physical model. The research question was: what implementation issues and processes do higher education students encounter in a Project-Based Learning environment which involves an alternative assessment approach? Qualitative and quantitative tools for collecting data included ‘the participant as observer’ observations at the classroom, semi-structured interviews with students, questionnaire, and analysis of students' reports and products. The findings relate to the advantages of PBL from the students' point of view, the challenges students experienced and perceived while conducting their projects, and the benefits students may gain from formative assessment.",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/98f8808e6105914981cb04865b72c2738d1a1bdf",
+   "tldr": null,
+   "influential": 13,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2898231243",
+   "doi": "https://doi.org/10.1016/j.compedu.2018.10.015",
+   "title": "Classroom simulations in teacher education to support preservice teachers’ interpersonal competence: A systematic literature review",
+   "year": 2018,
+   "cited_by": 259,
+   "authors": [
+    "Hanneke Theelen",
+    "Antoine van den Beemt",
+    "Perry J. Den Brok"
+   ],
+   "venue": "Computers & Education",
+   "type": "review",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/efd450f223e06167ec49d0a4e828b3b1d60fe5b3",
+   "tldr": "Suggestions for future research on how computer-based simulations in teacher education could contribute to preservice teachers' interpersonal competence and well-being are provided.",
+   "influential": 9,
+   "oa_pdf": "https://research.tue.nl/en/publications/08d9cd37-20f2-4a20-8d49-8e066c2bd494"
+  },
+  {
+   "openalex": "https://openalex.org/W2038676985",
+   "doi": "https://doi.org/10.1177/003172170909000907",
+   "title": "Maximizing the Power of Formative Assessments",
+   "year": 2009,
+   "cited_by": 217,
+   "authors": [
+    "Rick Stiggins",
+    "Rick DuFour"
+   ],
+   "venue": "Phi Delta Kappan",
+   "type": "article",
+   "abstract": "Formative assessment, done well, represents one of the most powerful instructional tools available to a teacher or a school for promoting student achievement. Teachers and schools can use formative assessment to identify student understanding, clarify what comes next in their learning, trigger and become part of an effective system of intervention for struggling students, inform and improve the instructional practice of individual teachers or teams, help students track their own progress toward attainment of standards, motivate students by building confidence in themselves as learners, fuel continuous improvement processes across faculties, and, thus, drive a school's transformation. Common assessments--those created collaboratively by teams of teachers who teach the same course or grade level--also represent a powerful tool in effective assessment in professional learning communities. Put the two together and the result can redefine the role of assessment in school improvement. But this synergy can be achieved only if certain conditions are satisfied. Three specific questions: How can common formative assessments contribute to productive instructional decision making? How can we make sure those assessments are of high quality? How can we ensure they are used in ways that benefit student learning? Our driving purpose is to maximize the positive impact of common assessments used to promote both student and teacher success. ASSESSMENT AND INSTRUCTIONAL DECISION MAKING If assessment is, at least in part, the process of gathering information to inform instructional decisions, then the starting place for the creation of any particular assessment is seeking clear answers to some key questions (Stiggins 2008): * What is (are) the instructional decision(s) to be made? * Who will be making the decision(s)? * What information will help them make good decisions? Answers will differ depending on the assessment's purpose. To be truly productive, a local district assessment system must provide different kinds of information to various decision makers in different forms and at different times. THREE LEVELS OF ASSESSMENTS Consider how assessments provide information for three different levels--the classroom level, the program level, and the institutional or accountability levels. Classroom assessments. At the classroom level, students, teachers, and sometimes parents need information about what comes next in the learning process and continuous evidence about a student's l",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3b7b2c5e22b287ebdd5ddb252d5e3669f97850d2",
+   "tldr": null,
+   "influential": 16,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4381930693",
+   "doi": "https://doi.org/10.1002/tea.21885",
+   "title": "AI and formative assessment: The train has left the station",
+   "year": 2023,
+   "cited_by": 212,
+   "authors": [
+    "Xiaoming Zhaı",
+    "Ross H. Nehm"
+   ],
+   "venue": "Journal of Research in Science Teaching",
+   "type": "article",
+   "abstract": "In response to Li, Reigh, He, and Miller's commentary, Can we and should we use artificial intelligence for formative assessment in science, we argue that artificial intelligence (AI) is already being widely employed in formative assessment across various educational contexts. While agreeing with Li et al.'s call for further studies on equity issues related to AI, we emphasize the need for science educators to adapt to the AI revolution that has outpaced the research community. We challenge the somewhat restrictive view of formative assessment presented by Li et al., highlighting the significant contributions of AI in providing formative feedback to students, assisting teachers in assessment practices, and aiding in instructional decisions. We contend that AI‐generated scores should not be equated with the entirety of formative assessment practice; no single assessment tool can capture all aspects of student thinking and backgrounds. We address concerns raised by Li et al. regarding AI bias and emphasize the importance of empirical testing and evidence‐based arguments in referring to bias. We assert that AI‐based formative assessment does not necessarily lead to inequity and can, in fact, contribute to more equitable educational experiences. Furthermore, we discuss how AI can facilitate the diversification of representational modalities in assessment practices and highlight the potential benefits of AI in saving teachers’ time and providing them with valuable assessment information. We call for a shift in perspective, from viewing AI as a problem to be solved to recognizing its potential as a collaborative tool in education. We emphasize the need for future research to focus on the effective integration of AI in classrooms, teacher education, and the development of AI systems that can adapt to diverse teaching and learning contexts. We conclude by underlining the importance of addressing AI bias, understanding its implications, and developing guidelines for best practices in AI‐based formative assessment.",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/91e5f77fbab44564cd9842dc1f9da4161dea87fe",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/tea.21885"
+  },
+  {
+   "openalex": "https://openalex.org/W2068268929",
+   "doi": "https://doi.org/10.1007/s10972-011-9231-6",
+   "title": "Preparing for the Plunge: Preservice Teachers’ Assessment Literacy",
+   "year": 2011,
+   "cited_by": 210,
+   "authors": [
+    "Marcelle A. Siegel",
+    "Cathy Wissehr"
+   ],
+   "venue": "Journal of Science Teacher Education",
+   "type": "article",
+   "abstract": "Using a framework of assessment literacy that included principles, tools, and purposes, this study explored the assessment literacy of 11 secondary preservice teachers. Participants’ journals, teaching philosophies, and inquiry-based science units served as data sources. We examined how the preservice teachers understood assessment tools as well as their reasons for using assessment. Additionally, we investigated how the preservice teachers incorporated assessments into inquiry-based science units. Analysis of these documents indicated that preservice teachers recognize the need to align assessments with learning goals and instructional strategies and are using a variety of assessments. They understood several ways to use assessment for learning. However, the inclusion of assessments contained within the science units did not fully align with the views of assessment the preservice teachers presented in their teaching philosophies or journals. Instead of using a variety of assessments that reflect science reforms, the preservice teachers reverted to traditional forms of assessment in their science units. Teacher education programs need to place more emphasis on developing preservice teachers’ assessment literacy so that they are better able to select and implement a variety of appropriate assessments to foster student learning.",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7be81ec6433aff3b2218b34092f0464d9a75618b",
+   "tldr": null,
+   "influential": 7,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2318092600",
+   "doi": "https://doi.org/10.1515/jelf-2014-0019",
+   "title": "ELF awareness as an opportunity for change: a transformative perspective for ESOL teacher education",
+   "year": 2014,
+   "cited_by": 204,
+   "authors": [
+    "Nicos C. Sifakis"
+   ],
+   "venue": "Journal of English as a Lingua Franca",
+   "type": "article",
+   "abstract": "The paper discusses the challenges and opportunities that the English as a lingua franca (ELF) paradigm raises for ESOL teacher education. I argue that one of the prominent implications of the ELF paradigm for ESOL teachers is the need to review and ultimately change their convictions about key aspects of foreign language teaching, such as normativity, the role of native/non-native speakers, and the function of teacher feedback in the foreign language classroom. I review evidence from the ELF literature that supports such a perspective and discuss the kind of reflective reviewing that teachers need to engage in. I argue that, while the critical approach is certainly the right way to go, it is not enough. What is necessary is a more rigorous approach that would go beyond merely exposing teachers to the principles and criteria of ELF and prompt them to critically consider and ultimately transform their deeper convictions about these issues. I present a framework for such a transformative perspective that aims at educating the ELF-aware teacher.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/77ece9aa9fa020905eee398342be4c48ad355f38",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2762845590",
+   "doi": "https://doi.org/10.3916/c52-2017-07",
+   "title": "Formative assessment, communication skills and ICT in Initial teacher education",
+   "year": 2017,
+   "cited_by": 184,
+   "authors": [
+    "Rosario Romero-Martín",
+    "Francisco Javier Castejón Oliva",
+    "Víctor Manuel López Pastor",
+    "Antonio Fraile-Aranda"
+   ],
+   "venue": "Comunicar",
+   "type": "article",
+   "abstract": "The purpose of this study is to analyze the perception of students, graduates, and lecturers in relation to systems of formative and shared assessment and to the acquisition of teaching competences regarding communication and the use of Information and Communications Technology (ICT) in initial teacher education (ITE) on degrees in Primary Teaching Physical Education (PTPE) and Physical Education and Sports Science (PESS). An ad hoc questionnaire was applied to a total sample of 1,243 students, 487 graduates and 345 lecturers from 24 Spanish universities that cover most of Spain’s Regional Autonomous Communities. The results from the questionnaires indicate that for all three groups the most relevant element in the assessment process is the teacher-student interaction, and the second most relevant are the competences in interpersonal relationships. Significant differences are also found in practically all the items in the questionnaire between the responses of lecturers and students and between those of students and graduates. In our detailed study of the perceptions of students regarding their competence in ICT, those taking the degree in PTPE perceive a greater use of ICT than those taking the degree in PESS. The same difference was found with students under 22 years of age in relation to the older students. No gender differences were found. La finalidad de este estudio es analizar la percepción del profesorado, alumnado y egresados en relación a los sistemas de evaluación formativa y compartida y a la adquisición de competencias docentes respecto a la comunicación y al uso de las TIC, en la formación inicial en el Grado de Maestro de Primaria (Educación Física) y en el Grado en Ciencias de la Actividad Física y el Deporte (CCAFD). Se ha aplicado una escala diseñada «ad hoc» en una muestra total de 1.243 estudiantes, 487 egresados y 345 profesores de 24 Universidades españolas que abarcan la mayoría de las Comunidades Autónomas. Los resultados indican que para los tres colectivos el elemento más relevante en el proceso de evaluación es la interacción profesores-estudiantes y, en segundo lugar, las competencias en relaciones interpersonales. También que existen diferencias significativas en prácticamente todos los ítems entre los profesores y los estudiantes y entre estos y los egresados. En el estudio pormenorizado de la percepción de las competencias TIC por parte de los estudiantes, los procedentes del Grado de Maestro de Primaria perciben una mayor ut",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/772b1bda960a518fcd6f63a1520d8ab80886e695",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://www.revistacomunicar.com/verpdf.php?numero=52&articulo=52-2017-07"
+  },
+  {
+   "openalex": "https://openalex.org/W2581583415",
+   "doi": "https://doi.org/10.1080/02619768.2017.1281909",
+   "title": "If I experience formative assessment whilst studying at university, will I put it into practice later as a teacher? Formative and shared assessment in Initial Teacher Education (ITE)",
+   "year": 2017,
+   "cited_by": 180,
+   "authors": [
+    "Carolina Hamodi Galán",
+    "Víctor Manuel López Pastor",
+    "Ana Teresa López Pastor"
+   ],
+   "venue": "European Journal of Teacher Education",
+   "type": "article",
+   "abstract": "The aim of this article is to analyse whether having experience of formative assessment during their initial teacher education courses (ITE) influences graduates’ subsequent practice as teachers. That is, if the assessment methods that university students are subject to during their learning process are then actually employed by them during their professional practice as schoolteachers. To address this issue, questionnaires were issued and focus groups were held with a sample of ITE graduates. The main results of the study are that: (1) formative and shared assessment (FSA) is not used a great deal during ITE, but is highly valued; (2) some graduates have implemented FSA in their practice as teachers, following their experience on their ITE course; and (3) significant variables are found regarding the implementation of FSA in schools (possible resistance from colleagues and/or pupils’ parents, etc.).",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1c82e60c13223e50568c98c176852614ef5f6b8f",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": "https://uvadoc.uva.es/bitstream/handle/10324/44611/2017IF~1.PDF?sequence=1"
+  },
+  {
+   "openalex": "https://openalex.org/W2539012389",
+   "doi": "https://doi.org/10.1080/2331186x.2016.1225380",
+   "title": "The impact of conceptions of assessment on assessment literacy in a teacher education program",
+   "year": 2016,
+   "cited_by": 180,
+   "authors": [
+    "Christopher Charles Deneen",
+    "Gavin T. L. Brown"
+   ],
+   "venue": "Cogent Education",
+   "type": "article",
+   "abstract": "Assessment literacy is considered essential to modern teaching. Over time, assessment literacy has evolved to include both measurement and assessment for learning perspectives. At the same time, research into teachers’ conceptions of the purpose and role of assessment demonstrates increasing evidence of the impact of teachers’ conceptions on assessment practices. The conjunction of these two factors, assessment literacy and conceptions of assessment has not been adequately explored. This study addresses this need by examining the impact of a master’s level teacher education course in educational assessment on student teachers’ expressed literacy in and conceptions of assessment. Achievement data were collected and interviews conducted in a class of 32 pre-service and practicing teachers. Inferential analysis and qualitative coding were applied to the data. Analytical results included a strong, polarized affective component. These positive and negative affective conceptions appeared independent of level of academic achievement. Academic achievement appeared to play a role in allowing deeper articulation of conceptions, but did not accompany particular conceptual changes. These findings suggest that while fluency in factual knowledge (i.e. assessment literacy) was enhanced; conceptions of assessment that may influence application of assessment literacy were not changed through the mediating influence of the assessment course. Implications of the results and this apparent disconnection between assessment literacy, teacher education and practice are explored.",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/45e2cb371837493569aff5dbd5b1f66d58374f21",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://www.tandfonline.com/doi/epdf/10.1080/2331186X.2016.1225380?needAccess=true&role=button"
+  },
+  {
+   "openalex": "https://openalex.org/W2073802466",
+   "doi": "https://doi.org/10.1016/j.jslw.2014.11.001",
+   "title": "“I just want to do it right, but it's so hard”: A novice teacher's written feedback beliefs and practices",
+   "year": 2014,
+   "cited_by": 176,
+   "authors": [
+    "Luciana Junqueira",
+    "Caroline Payant"
+   ],
+   "venue": "Journal of Second Language Writing",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ee69bd149226bfb0fc1823fb9ff8e11134437381",
+   "tldr": null,
+   "influential": 12,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2069163696",
+   "doi": "https://doi.org/10.1080/13664530.2010.494495",
+   "title": "An investigation of the nature of feedback given to pre‐service English teachers during their practice teaching experience",
+   "year": 2010,
+   "cited_by": 174,
+   "authors": [
+    "Sumru Akcan",
+    "Sibel Tatar"
+   ],
+   "venue": "Teacher Development",
+   "type": "article",
+   "abstract": "This study seeks to understand how university supervisors and cooperating teachers approach giving feedback during the practice teaching experience to pre‐service English language teachers and the nature of feedback they give through post‐lesson conferences and written evaluations. The data for the study come from field notes of classroom observations, post‐lesson conferences between student teachers and university supervisors, and student teachers and cooperating teachers, written evaluation sheets and documents. The findings indicated that the university supervisors encouraged reflection during their post‐lesson conferences and helped the student teachers to evaluate their lessons more critically. The cooperating teachers’ feedback was found to be more situation specific by focusing on certain instances about the classroom. This study also discussed different modes of giving feedback (oral feedback through post‐lesson conferences and written feedback through evaluation sheets) to teacher candidates during practice teaching. Finally, this study makes suggestions for the supervisors and cooperating teachers about providing constructive feedback for the student teachers during practice teaching.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/008145940c0353476d61641a8f2fca6c6a1b71f6",
+   "tldr": null,
+   "influential": 11,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1550194778",
+   "doi": null,
+   "title": "Do Differing Types of Field Experiences Make a Difference in Teacher Candidates' Perceived Level of Competence?",
+   "year": 2010,
+   "cited_by": 172,
+   "authors": [
+    "Mary Margaret Caprano",
+    "Robert M. Caprano",
+    "Jack P. Helfeldt"
+   ],
+   "venue": "Teacher education quarterly (Claremont, Calif.)",
+   "type": "article",
+   "abstract": "Little research has been conducted to directly compare the effectiveness of different models of field-based learning experiences and little has been reported on the use of the Interstate New Teacher Assessment and Support Consortium (INTASC) standards in establishing a formative assessment for teacher candidates (TCs). The current study used the INTASC standards as a benchmark, to measure TCs' self-perceptions of their preparation and competence to teach. This study examined the perceived level of competence of TCs completing three different field-based experiences within the same teacher preparation program at a research-intensive university. More specifically, this study attempted to answer the following questions: (1) Do different field-based experiences affect TCs' self perception of their professional competence as defined by selected INTASC standards? (2) Do TCs completing different field experiences rate themselves differently on knowledge, disposition, and performance as measured by latent variables? Findings, limitations and implications of this study are discussed. (Contains 1 table and 2 figures.)",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2140654065",
+   "doi": null,
+   "title": "Formative Assessment and the Contemporary Classroom: Synergies and Tensions between Research and Practice.",
+   "year": 2011,
+   "cited_by": 162,
+   "authors": [
+    "Louis Volante",
+    "Danielle Beckett"
+   ],
+   "venue": "DOAJ (DOAJ: Directory of Open Access Journals)",
+   "type": "article",
+   "abstract": "Twenty teachers working in elementary and secondary schools were interviewed from 2 school districts in southern Ontario, Canada about their understanding and use of particular formative assessment strategies. Analysis of the interviews followed a constant comparison method and revealed a variety of emerging themes. Results suggested an imbalance in the use of formative assessment methods associated with improvements in student learning and achievement. Many teachers noted tensions in utilizing particular formative assessment strategies such as peer assessment and self-assessment. The discussion focuses on the implications for teacher education reform and in-service professional development so that greater synergy between formative assessment research and practice can be obtained in contemporary classrooms. Descriptors: Formative assessment; teacher knowledge; professional development.",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W1972087783",
+   "doi": "https://doi.org/10.1145/2566486.2568023",
+   "title": "Codewebs: scalable homework search for massive open online programming courses",
+   "year": 2014,
+   "cited_by": 161,
+   "authors": [
+    "Andy Nguyen",
+    "Chris Piech",
+    "Jonathan Huang",
+    "Leonidas J. Guibas"
+   ],
+   "venue": "International World Wide Web Conference (WWW)",
+   "type": "conference-paper",
+   "abstract": "Massive open online courses (MOOCs), one of the latest internet revolutions have engendered hope that constant iterative improvement and economies of scale may cure the ``cost disease\" of higher education. While scalable in many ways, providing feedback for homework submissions (particularly open-ended ones) remains a challenge in the online classroom. In courses where the student-teacher ratio can be ten thousand to one or worse, it is impossible for instructors to personally give feedback to students or to understand the multitude of student approaches and pitfalls. Organizing and making sense of massive collections of homework solutions is thus a critical web problem. Despite the challenges, the dense solution space sampling in highly structured homeworks for some MOOCs suggests an elegant solution to providing quality feedback to students on a massive scale. We outline a method for decomposing online homework submissions into a vocabulary of \"code phrases\", and based on this vocabulary, we architect a queryable index that allows for fast searches into the massive dataset of student homework submissions. To demonstrate the utility of our homework search engine we index over a million code submissions from users worldwide in Stanford's Machine Learning MOOC and (a) semi-automatically learn shared structure amongst homework submissions and (b) generate specific feedback for student mistakes. Codewebs is a tool that leverages the redundancy of densely sampled, highly structured homeworks in order to force-multiply teacher effort. Giving articulate, instant feedback is a crucial component of the online learning process and thus by building a homework search engine we hope to take a step towards higher quality free education.",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/67625627aee737106432d7c93fc58d54b2af42eb",
+   "tldr": "A method for decomposing online homework submissions into a vocabulary of \"code phrases\", and based on this vocabulary, a queryable index that allows for fast searches into the massive dataset of student homework submissions is designed.",
+   "influential": 10,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W112097003",
+   "doi": "https://doi.org/10.1016/b978-0-08-044894-7.00362-6",
+   "title": "Assessment and the Regulation of Learning",
+   "year": 2010,
+   "cited_by": 157,
+   "authors": [
+    "Linda K. Allal"
+   ],
+   "venue": "Elsevier eBooks",
+   "type": "reference-entry",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/83ecb4a9871a2e7d5a51bfda519a58672e68fa1f",
+   "tldr": null,
+   "influential": 19,
+   "oa_pdf": "https://archive-ouverte.unige.ch/unige:181803"
+  },
+  {
+   "openalex": "https://openalex.org/W1980355796",
+   "doi": "https://doi.org/10.1016/j.stueduc.2014.09.003",
+   "title": "Teaching skills of student teachers: Calibration of an evaluation instrument and its value in predicting student academic engagement",
+   "year": 2014,
+   "cited_by": 156,
+   "authors": [
+    "Wim J.C.M. van de Grift",
+    "Michelle Helms‐Lorenz",
+    "Ridwan Maulana"
+   ],
+   "venue": "Studies In Educational Evaluation",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a4768135a435ab50ebd8ef19c64db0f38915d720",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S0191491X14000595"
+  },
+  {
+   "openalex": "https://openalex.org/W2072854416",
+   "doi": "https://doi.org/10.1177/0022487105285963",
+   "title": "Moving Beyond the “Get it or Don’t” Conception of Formative Assessment",
+   "year": 2006,
+   "cited_by": 153,
+   "authors": [
+    "Valerie K. Otero"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "This article proposes a model of formative assessment grounded in Vygotsky’s theory of concept formation and argues that this model can provide a useful framework for facilitating a beginning teacher’s continued learning. The model is used to argue that beginning teachers need to know how to recognize, describe, and use students’ prior knowledge not only in terms of whether students get the academic concept but also in terms of the valuable, experience-based aspects of what students do know. The author demonstrates the model’s utility by describing the results of a 3-year classroom research study on preservice teachers’ conceptions of students’ prior knowledge and formative assessment. A “get it or don’t” conception was commonly used by preservice teachers and was found to have serious impacts on their instructional practices. The article concludes by exploring the potential of a theory-enhanced model of formative assessment for teacher educators’ own instructional practices.",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0dd015781eb95b9e0a381effac4581e0cbf595d5",
+   "tldr": null,
+   "influential": 17,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2005694697",
+   "doi": "https://doi.org/10.1080/14703290600973836",
+   "title": "Enhancing the teaching experience of pre‐service teachers through the use of videos in web‐based computer‐mediated communication (CMC)",
+   "year": 2006,
+   "cited_by": 152,
+   "authors": [
+    "Greg C. Lee",
+    "Cheng‐Chih Wu"
+   ],
+   "venue": "Innovations in Education and Teaching International",
+   "type": "article",
+   "abstract": "The provision of feedback to students is an important aspect of teaching and learning processes. It is often a necessary requirement for the stimulation of self‐reflection. This paper describes the use of video‐enabled, web‐based computer‐mediated communication (CMC) for the provision of feedback to pre‐service, trainee teachers who were involved in a Teaching Practicum course within a teacher‐education programme. Pre‐service teachers’ micro‐teaching and field‐teaching performances were videotaped and made available for viewing within the CMC system. Experienced high‐school teachers were asked to critique the pre‐service teachers’ performances and to lead the discussions using the CMC system. The results of questionnaires that were administered to all participants of the study indicated that the system effectively enhanced pre‐service teachers’ teaching experience. Five reasons cited for the success were: easy access to taped teaching sessions; better assessment of personal teaching style; more sharing of one’s teaching and more learning from peer teaching; more concrete feedback; and more effective involvement of experienced teachers.",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8fd9be4ef594942cd464f6f0aa9d8ffdecf43b50",
+   "tldr": "Five reasons were cited for the success of the CMC system: easy access to taped teaching sessions; better assessment of personal teaching style; more sharing of one’s teaching and more learning from peer teaching; more concrete feedback; and more effective involvement of experienced teachers.",
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W649299009",
+   "doi": "https://doi.org/10.1177/1356336x15590352",
+   "title": "Student teachers’ understanding and application of assessment for learning during a physical education teacher education course",
+   "year": 2015,
+   "cited_by": 144,
+   "authors": [
+    "Eloísa Lorente Catalán",
+    "David Kirk"
+   ],
+   "venue": "European Physical Education Review",
+   "type": "article",
+   "abstract": "There is widespread consensus on the need for assessment for learning (AfL) in both university courses and school programmes. Given the prevalence of traditional practices in school physical education where assessment is basic or non-existent, we might ask whether AfL is present in physical education teacher education (PETE) courses. Where it is, we may wonder whether the student teachers’ concept of AfL is consistent with the concept advocated for and developed in the literature and in policy. This paper draws on a qualitative study that was conducted on a core unit within a PETE course delivered by a university in England. Despite the fact that the students lacked a voice in framing their understanding and uses of AfL, we found that most students appeared to have grasped the concept, not just as a theoretical framework but also in terms of applying different strategies during their practice in schools. They reported that they found this knowledge relevant and useful, they recognised the need to learn more about it, and they also had the intention to incorporate this knowledge into their future professional practice. Given these findings, we conclude this paper with a brief discussion of why traditional approaches to assessment in school physical education appear to persist.",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d04f48bef2878f49832cd336f2866bd26ab493d1",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": "https://strathprints.strath.ac.uk/54648/1/Lorente_Catal_n_Kirk_EPER_2015_Student_teachers_understanding_and_application_of_assessment_for_learning.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W49844153",
+   "doi": null,
+   "title": "Professional Learning Communities: Practices for Successful Implementation",
+   "year": 2012,
+   "cited_by": 144,
+   "authors": [
+    "Roberta A. Linder",
+    "Gina Post",
+    "Kathryn Calabrese"
+   ],
+   "venue": "The Delta Kappa Gamma bulletin",
+   "type": "article",
+   "abstract": "Professional Learning Communities (PLCs) involve teachers in site-based, ongoing, collaborative professional development. Three education department faculty members, interested in developing university-school partnerships, undertook this study in order to identify the factors that led to the successful establishment of PLCs with community schools, to determine how university faculty can facilitate the formation of the PLCs, and to understand how PLCs can help develop positive relationships between university and school personnel. Three PLCs were formed around the topics of formative assessment, developing math sense, and the effects of poverty on teaching and learning. The participants provided feedback related to the elements of the PLCs that they valued most highly, and the researchers identified factors that supported and challenged the implementation of PLCs, as well as the ways positive relationships could be developed. The Professional Learning Community (PLC) is gaining recognition as an effective strategy for promoting long-term professional development for educators (Dallas, 2006; Schmoker, 2005; Stoll, Bolam, McMahon, Wallace, & Thomas, 2006). In contrast to the traditional paradigm of professional development in which teachers attend off-site workshops and conferences that may or may not inspire them to change their thinking or instruction, the PLC involves teachers in site -based, ongoing, collaborative professional development. According to DuFour (2005), PLCs are groups of educators working together with a shared vision, beliefs, or values. Little (2003) suggested that PLCs are groups in which new knowledge about instruction and content is constructed, but also places where existing beliefs and assumptions about education, community, teaching, and learning are challenged and critiqued. According to Hargreaves (1994), collaborative cultures are spontaneous, voluntary, and task- or development-oriented, whereas contrived collegiality is often regulated, compulsory, and used to implement system initiatives. PLCs should embody the characteristics of collaborative cultures. During the 2010-2011 school year, as three members of the Education Department of a small, liberal arts college in the Midwest, we utilized funds from a Congressional Appropriations grant in order to initiate and guide the development of PLCs in three community schools. The goals for the establishment of the PLCs included (a) to develop relationships with local schools as learn",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3149183006",
+   "doi": "https://doi.org/10.1016/j.compedu.2021.104194",
+   "title": "The power of feedback and reflection: Testing an online scenario-based learning intervention for student teachers",
+   "year": 2021,
+   "cited_by": 140,
+   "authors": [
+    "Lisa Bardach",
+    "Robert M. Klassen",
+    "Tracy L. Durksen",
+    "Jade V. Rushby",
+    "Keiko C. P. Bostwick",
+    "Lynn Sheridan"
+   ],
+   "venue": "Computers & Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f53f1f3f325cf216757842ca1f89605a6d7f3ad0",
+   "tldr": "The research demonstrates the potential of an easy-to-implement online intervention in enhancing self-efficacy and classroom readiness and points towards the importance of combining feedback and reflection within online scenario-based learning activities.",
+   "influential": 2,
+   "oa_pdf": "https://eprints.whiterose.ac.uk/160983/1/TSP_Working_paper_SBL1.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4402325584",
+   "doi": "https://doi.org/10.28945/5370",
+   "title": "Enhancing L2 Writing Skills: ChatGPT as an Automated Feedback Tool",
+   "year": 2024,
+   "cited_by": 138,
+   "authors": [
+    "Gökçe Kurt",
+    "Yavuz Kurt"
+   ],
+   "venue": "Journal of Information Technology Education: Research",
+   "type": "article",
+   "abstract": "Aim/Purpose: The present study explores the use of AI-powered ChatGPT as a feedback tool for automated writing evaluation in a higher education context. Background: Artificial intelligence (AI) is increasingly applied in the field of education, offering new opportunities with its evolving capabilities. One area where AI tools have promising potential is the field of second/foreign language (L2) writing. Methodology: Participants, Turkish pre-service teachers of English enrolled in an academic writing course, received feedback from ChatGPT, peers, and the course instructor. Data came from focus-group interviews focusing on the participants’ perceptions of ChatGPT as a feedback tool in comparison to peer and teacher feedback. Thematic analysis was conducted on the transcribed interview data. Contribution: Students can benefit from AI feedback by independently refining their writing. They should develop critical thinking skills when using AI tools like ChatGPT for feedback. Findings: Thematic analysis revealed that participants thought ChatGPT had several affordances, such as practicality, interactivity, and adaptability; however, it also had certain constraints, such as occasional inconsistencies and dependence on the quality of prompts. Overall, the study highlights that ChatGPT could be a valuable feedback tool for L2 writing. Recommendations for Practitioners: The findings suggest that ChatGPT can significantly facilitate the L2 writing process but cannot fully replace feedback from peers or teachers. Teachers should provide initial training and ongoing support to students in using AI effectively for feedback. Policymakers should consider the advancements in AI and their implications for L2, anticipate students’ increasing access to advanced writing assistance, and seek ways to offer suitable guidance. Future Research: This study tapped into students’ experiences as a snapshot. Future research may focus on the long-term influence of ChatGPT feedback on L2 writing and how to combine it with other types of feedback to optimize learning.",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ed63f63365554214069f56ee75cc238442bedf6b",
+   "tldr": "The study highlights that ChatGPT could be a valuable feedback tool for L2 writing and suggests that ChatGPT can significantly facilitate the L2 writing process but cannot fully replace feedback from peers or teachers.",
+   "influential": 6,
+   "oa_pdf": "https://www.jite.org/documents/Vol23/JITE-Rv23Art024Kurt10606.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2912734493",
+   "doi": "https://doi.org/10.47197/retos.v36i36.66478",
+   "title": "¿Por qué hago evaluación formativa y compartida y/o evaluación para el aprendizaje en EF? La influencia de la formación inicial y permanente del profesorado (Why do I do Formative and Share Assessment and/or Assessment For Learning in Physical Education?)",
+   "year": 2019,
+   "cited_by": 138,
+   "authors": [
+    "Emilio José Barrientos Hernán",
+    "Víctor Manuel López Pastor",
+    "Dario Pérez-Brunicardi"
+   ],
+   "venue": "Retos",
+   "type": "article",
+   "abstract": "La finalidad de este artículo es analizar si una muestra intencionada de profesores y maestros de educación física (EF) utilizan sistemas de evaluación formativa y compartida (EFyC) y/o de evaluación para el aprendizaje (EPA) en sus clases y la influencia que ha podido tener su formación inicial y permanente (FIP y FPP) en el sistema de evaluación que realizan actualmente. Se llevan a cabo entrevistas en profundidad a una muestra de 3 maestros de Primaria y 1 profesor de Secundaria, seleccionados en base a tres criterios. Los resultados señalan que la aplicación de sistemas de EFyC y/o EPA mejora la implicación y participación del alumnado en su propio aprendizaje y favorecen la regulación del proceso de enseñanza y aprendizaje; los alumnos se toman más en serio el área de EF y los maestros organizan mejor el proceso de enseñanza. Por otro lado, la FIP y FPP parecen ayudar a ir modificando las prácticas evaluativas del profesorado que busca un sistema de evaluación más coherente con sus creencias educativas, valorando especialmente la participación en actividades de FPP que les aporten experiencias útiles y aplicables en su práctica. Abstract. The study main goal is to analyze if an intentional sample of Physical Education (PE) teachers use Formative and Share Assessment (F&SA) and/or Assessment For Learning (AFL) in their lessons and, and if they have been influenced by their Teacher Education (TE) to carry out their current assessment systems. In-depth interviews were conducted with four PE teachers: three from Primary Education and one from Secondary Education, the four having been selected through three criteria. On one hand, the application of F&SA and/or AFL improves students’ involvement and participation in their own learning and regulate the teaching and learning processes; students give PE subject more importance and teachers organize the teaching process better. On the other hand, the TE seems to modify the assessment practices of the teachers. They look for an assessment system more coherent with their educational beliefs, assessing in a very positive way, the participation in in-service TE that provides them with useful and applicable experiences to their practice.",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/88dc3881b16c4c2538638798e6f95b07f47179dd",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://recyt.fecyt.es/index.php/retos/article/download/66478/42189"
+  },
+  {
+   "openalex": "https://openalex.org/W2104743656",
+   "doi": "https://doi.org/10.1177/0022487108330551",
+   "title": "Assessment for Learning to Teach: Appraisal of Practice Teaching Lessons by Mentors, Supervisors, and Student Teachers",
+   "year": 2009,
+   "cited_by": 137,
+   "authors": [
+    "Harm H. Tillema"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "Supporting student teachers in learning to teach is a collaborative effort by mentor teachers, teacher education supervisors, and student teachers. Each of the participants appraises effort and progress in learning to teach from different perspectives, however. This study explores how practice lessons are assessed by multiple raters. Teacher educators, mentor teachers, and student teachers (51 participants in total) were asked to appraise a practice lesson given by the mentored student. Alignment in rating was analyzed in 17 triads and compared with respect to purpose of assessment, object of appraisal, preferred methods, and focus of the appraisal as well as on the criteria used by the various assessors. Shared problems encountered during the appraisal were also gauged. Our findings indicate considerable variation in purposes and multiple perspectives in criteria among the different assessors. Differences and similarities among the stakeholders were interpreted as contributing to a multifaceted appraisal of accomplishments. Nevertheless, a shared, common ground is also needed to value the different aspects that should be included in an integrated or encompassing approach for assessment of learning to teach.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a9f42ad31240fe0ac6690ade3c489cb4bca624b2",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": "https://scholarlypublications.universiteitleiden.nl/download/1887/14997/1?col=81522199300002711"
+  },
+  {
+   "openalex": "https://openalex.org/W2086749534",
+   "doi": "https://doi.org/10.1080/13573322.2012.713859",
+   "title": "Alternative democratic assessment in PETE: an action-research study exploring risks, challenges and solutions",
+   "year": 2012,
+   "cited_by": 134,
+   "authors": [
+    "Eloísa Lorente Catalán",
+    "David Kirk"
+   ],
+   "venue": "Sport, Education and Society",
+   "type": "article",
+   "abstract": "Assessment is an integral feature of the work of all Higher Education institutions. It is, moreover, a process that makes transparent the power relations and hierarchical structures that are part of the fabric of academic fields and disciplines. The importance of assessment as a high stakes practice is increasingly being recognised, with a movement towards alternative practices driven by a broad range of forces, including perversely the corporatisation of the university. In recognition of these powerful trends towards alternative assessment and the marked absence of published research on this topic in physical education teacher education (PETE), the purpose of this study is to reveal some lessons learned through action research by a teacher educator as she sought to apply alternative, democratic assessment practices in a PETE programme. The study aimed to reflect on and deconstruct current educational assessment processes and principles and to investigate what happens in a pedagogical process that is not only based on teacher–student agreement, dialogue, mutual respect, shared decision-making and personal responsibility, but also is accompanied by forms of assessment that are consistent with these democratic principles. We consider briefly some of the literature that has informed our thinking about alternative forms of assessment in Higher Education, with a particular focus on student participation in assessment. In this context we consider some strategies for participative assessment and some of the benefits, risks and challenges that have been proposed by researchers. We outline the methodology of the study, noting that this long-term action research project was carried out within the context of the Shared and Formative Assessment Network before presenting the main findings and discussion, and some lessons learned from reflecting on this study. We conclude that exploration and implementation of alternative forms of assessment is one crucially important site for challenging the process of corporatisation of the university and its undesirable and often unintended effects.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d434c60d603ed77c085ad612d0a32957efa9a4c4",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2998965606",
+   "doi": "https://doi.org/10.4324/9781315166933",
+   "title": "Handbook of Formative Assessment in the Disciplines",
+   "year": 2019,
+   "cited_by": 133,
+   "authors": [
+    "Heidi L. Andrade",
+    "Randy Elliot Bennett",
+    "Gregory J. Cizek"
+   ],
+   "venue": "Routledge eBooks",
+   "type": "book",
+   "abstract": "The Handbook of Formative Assessment in the Disciplines meaningfully addresses current developments in the field, offering a unique and timely focus on domain dependency. Building from an updated definition of formative assessment, the book covers the integration of measurement principles into practice; the operationalization of formative assessment within specific domains, beyond generic strategies; evolving research directions including student involvement and self-regulation; and new approaches to the challenges of incorporating formative assessment training into pre-service and in-service educator training. As supporters of large-scale testing programs increasingly consider the potential of formative assessments to improve teaching and learning, this handbook advances the subject through novel frameworks, intersections of theory, research, and practice, and attention to discernible disciplines. Written for instructors, graduate students, researchers, and policymakers, each chapter provides expert perspectives on the procedures and evaluations that enable teachers to adapt teaching and learning in-process toward student achievement.",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b1ec680a6202b80b47b8a2dbde0a318544fa6fd0",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2125468599",
+   "doi": "https://doi.org/10.1002/tea.20344",
+   "title": "Making formative assessment discernable to pre‐service teachers of science",
+   "year": 2009,
+   "cited_by": 131,
+   "authors": [
+    "Gayle Anne Buck",
+    "Amy Trauth",
+    "Juliann M. Kaftan"
+   ],
+   "venue": "Journal of Research in Science Teaching",
+   "type": "article",
+   "abstract": "The purpose of this pragmatic action research study was to explore our re‐conceptualization efforts in preparing pre‐service teachers to guide the inquiry process with formative assessment and subsequently use the understandings to improve our teacher preparation program. The process was guided by two questions: to what extent did course re‐conceptualization efforts lead to a more informed understanding of formative assessment by pre‐service teachers and did strategies enacted in the re‐conceptualized methods course foster or hinder pre‐service teachers' understanding of formative assessment? Data from this study support the following findings: (1) a substantial pre‐ to post‐methods course difference was realized in the pre‐service teachers' understanding of formative assessment; (2) explicit and contextualized approaches to formative assessment in the methods course led to increased understandings by pre‐service teachers; (3) an implicit approach led to improvements in course structure but did not foster pre‐service teachers' understanding of the reflexive nature of formative assessment; and (4) a field‐based case study on elementary science teaching both hindered and fostered our efforts with formative assessment. This study yields implications for pre‐service teacher education on formative assessment. To foster pre‐service teachers' knowledge and skills, we suggest explicit instruction on formative assessment combined with case studies, field experiences, and ongoing reflection. © 2009 Wiley Periodicals, Inc. J Res Sci Teach 47: 402–421, 2010",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bf39a7ada8076b5c4c2f85b3eae0e6543c908583",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1967555382",
+   "doi": "https://doi.org/10.1080/0969595980050102",
+   "title": "Assessment and Classroom Learning",
+   "year": 1998,
+   "cited_by": 16304,
+   "authors": [
+    "Paul Black",
+    "Dylan Wiliam"
+   ],
+   "venue": "Assessment in Education Principles Policy and Practice",
+   "type": "article",
+   "abstract": "This article is a review of the literature on classroom formative assessment. Several studies show firm evidence that innovations designed to strengthen the frequent feedback that students receive about their learning yield substantial learning gains. The perceptions of students and their role in self‐assessment are considered alongside analysis of the strategies used by teachers and the formative strategies incorporated in such systemic approaches as mastery learning. There follows a more detailed and theoretical analysis of the nature of feedback, which provides a basis for a discussion of the development of theoretical models for formative assessment and of the prospects for the improvement of practice.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/16141e08389aff8546421d3276c4c33a65c69944",
+   "tldr": null,
+   "influential": 699,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4389437528",
+   "doi": "https://doi.org/10.61969/jai.1337500",
+   "title": "Education in the Era of Generative Artificial Intelligence (AI): Understanding the Potential Benefits of ChatGPT in Promoting Teaching and Learning",
+   "year": 2023,
+   "cited_by": 5356,
+   "authors": [
+    "David Baidoo-Anu",
+    "Leticia Owusu Ansah"
+   ],
+   "venue": "Journal of AI",
+   "type": "article",
+   "abstract": "Since its maiden release into the public domain on November 30, 2022, ChatGPT garnered more than one million subscribers within a week. The generative AI tool ⎼ChatGPT took the world by surprise with it sophisticated capacity to carry out remarkably complex tasks. The extraordinary abilities of ChatGPT to perform complex tasks within the field of education has caused mixed feelings among educators, as this advancement in AI seems to revolutionize existing educational praxis. This is an exploratory study that synthesizes recent extant literature to offer some potential benefits and drawbacks of ChatGPT in promoting teaching and learning. Benefits of ChatGPT include but are not limited to promotion of personalized and interactive learning, generating prompts for formative assessment activities that provide ongoing feedback to inform teaching and learning etc. The paper also highlights some inherent limitations in the ChatGPT such as generating wrong information, biases in data training, which may augment existing biases, privacy issues etc. The study offers recommendations on how ChatGPT could be leveraged to maximize teaching and learning. Policy makers, researchers, educators and technology experts could work together and start conversations on how these evolving generative AI tools could be used safely and constructively to improve education and support students’ learning.",
+   "groups": [
+    "outcomes"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2136326226",
+   "doi": "https://doi.org/10.1177/003172170408600105",
+   "title": "Working inside the Black Box: Assessment for Learning in the Classroom",
+   "year": 2004,
+   "cited_by": 1796,
+   "authors": [
+    "Paul Black",
+    "Christine A. Harrison",
+    "Clare Lee",
+    "Bethan Marshall",
+    "Dylan Wiliam"
+   ],
+   "venue": "Phi Delta Kappan",
+   "type": "article",
+   "abstract": "'Inside the Black Box' (Phi Delta Kappan, October 1998) summarized research evidence that showed that improving the quality of teachers' day-to-day classroom assessment could have substantial impact on students' learning. Here we report on one study that has attempted to put this into practice with 24 secondary school mathematics and science teachers in England. Through the use of improved questioning techniques, feedback focusing on how to improve rather than grading, and involving students in peer-assessment and self-assessment, teachers found that the motivation and attitudes of their students improved, and the students achieved higher scores on externally set tests and examinations than other students at the same schools.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ba105d82340acd8b59673b18f77ae2de564cbd89",
+   "tldr": null,
+   "influential": 93,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2144924867",
+   "doi": "https://doi.org/10.1177/003172170208301010",
+   "title": "Assessment Crisis: The Absence of Assessment for Learning",
+   "year": 2002,
+   "cited_by": 1641,
+   "authors": [
+    "Richard J. Stiggins"
+   ],
+   "venue": "Phi Delta Kappan",
+   "type": "article",
+   "abstract": "A real voyage of discovery consists not of seeking new landscapes but of seeing through new eyes. - Marcel Proust IF WE ARE finally to connect assessment to school improvement in meaningful ways, we must come to see assessment through new eyes. Our failure to find a potent connection has resulted in a deep and intensifying crisis in assessment in American education. Few elected officials are aware of this crisis, and almost no school officials know how to address it. Our current assessment systems are harming huge numbers of students for reasons that few understand. And that harm arises directly from our failure to balance our use of standardized tests and classroom assessments in the service of school improvement. When it comes to assessment, we have been trying to find answers to the wrong questions. Politicians routinely ask, How can we use assessment as the basis for doling out rewards and punishments to increase teacher and student effort? They want to know how we can intensify the intimidation associated with annual testing so as to force greater achievement. How we answer these questions will certainly affect schools. But that impact will not always be positive. Moreover, politicians who ask such questions typically look past a far more important pair of prior questions: How can we use assessment to help all our students want to learn? How can we help them feel able to learn? Without answers to these questions, there will be no school improvement. I explain why below. School administrators in federal, state, and local education agencies contribute to our increasingly damaging assessment crisis when they merely bow to politicians' beliefs and focus unwaveringly on the question of how to make our test scores go up. To be sure, accountability for student learning is important. I am not opposed to high-stakes testing to verify school quality -- as long as the tests are of sound quality.1 However, our concern for test scores must be preceded by a consideration of more fundamental questions: Are our current approaches to assessment improving student learning? Might other approaches to assessment have a greater impact? Can we design state and district assessment systems that have the effect of helping our students want to learn and feel able to learn? Furthermore, the measurement community, of which I am a member, also has missed an essential point. For decades, our priorities have manifested the belief that our job is to discover ever more sophisticated a",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/edcd92bf74767146b3d51f1a0e44ea0260caf7c5",
+   "tldr": null,
+   "influential": 105,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W399421943",
+   "doi": null,
+   "title": "How to create and use rubrics for formative assessment and grading",
+   "year": 2013,
+   "cited_by": 1430,
+   "authors": [
+    "Susan M. Brookhart"
+   ],
+   "venue": "ASCD eBooks",
+   "type": "book",
+   "abstract": "A rubric is a coherent set of criteria for student work that describes levels of performance quality. Sounds simple enough, right? Unfortunately, rubrics are commonly misunderstood and misused. The good news is that when rubrics are created and used correctly, they are strong tools that support and enhance classroom instruction and student learning. In this comprehensive guide, author Susan M. Brookhart identifies two essential components of effective rubrics: (1) criteria that relate to the learning (not the “tasks”) that students are being asked to demonstrate and (2) clear descriptions of performance across a continuum of quality. She outlines the difference between various kinds of rubrics (for example, general versus taskspecific and analytic versus holistic), explains when using each type of rubric is appropriate and highlights examples from all grade levels and assorted content areas. In addition, Brookhart addresses: • common misconceptions about rubrics; • important differences between rubrics and other assessment tools such as check lists and rating scales and when such alternatives can be useful; and • how to use rubrics for formative assessment and grading, including standard-based grading and report card grades. Intended for educators who are already familiar with rubrics as well as those who are not, this book is a complete resource for writing effective rubrics and for choosing wisely from among the many rubrics that are available on the Internet and from other sources. And it makes the case that rubrics, when used appropriately, can improve outcomes by helping teachers teach and helping students learn.",
+   "groups": [
+    "outcomes"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W1537158392",
+   "doi": null,
+   "title": "Learner-centered assessment on college campuses : shifting the focus from teaching to learning",
+   "year": 2000,
+   "cited_by": 1298,
+   "authors": [
+    "Mary E. Huba",
+    "Jann E. Freed"
+   ],
+   "venue": "Allyn and Bacon eBooks",
+   "type": "book",
+   "abstract": "Most chapter include Looking Ahead, Try Something New, and References. I.DEVELOPING A LEARNER-CENTERED PERSPECTIVE. 1. Experiencing a Paradigm Shift Through Assessment. Teacher-Centered and Learner-Centered Paradigms of Instruction. A Systems Perspective on Learner-Centered Teaching. Definition of Assessment. Elements of the Assessment Process. A Brief History of the Assessment Movement in Higher Education. Assessment and the Improvement of Undergraduate Education. Learner-Centered Assessment and Time. Figure 1-1: Importance of Learner-Centered Teaching from the Viewpoint of Prominent Leaders in Higher Education. Figure 1-2: Comparison of Teacher-Centered and Learner-Centered Paradigms. Figure 1-3: The Assessment Process. Figure 1-4: Abbreviated Statement of W. Edwards Deming's Fourteen Points for Continuous Improvement. Figure 1-5: Deming's Fourteen Points Adapted for Education. Figure 1-6: Attributes of Quality Undergraduate Education: What the Research Says. Figure 1-7: Allocation of Professor's Time/Effort/Emphasis in Teacher-Centered and Learner-Centered Paradigms. 2. Understanding Hallmarks of Learner-Centered Teaching and Assessment. Learners Are Actively Involved and Receive Feedback. Learners Apply Knowledge to Enduring and Emerging Issues and Problems. Learners Integrate Discipline-Based Knowledge and General Skills. Pause for an Example: Differences between Typical Teaching Practice and the First Three Hallmarks. Learners Understand the Characteristics of Excellent Work. Learners Become Increasingly Sophisticated Learners and Knowers. Professors Coach and Facilitate, Intertwining Teaching and Assessing. Professors Reveal That They Are Learners, Too. Learning Is Interpersonal, and All Learners - Students and Professors - Are Respected and Valued. Figure 2-1: Hallmarks of Learner-Centered Teaching. Figure 2-2: A Learner-Centered Example from Business Management. Figure 2-3: A Learner-Centered Example from Construction Engineering. Figure 2-4: A Learner-Centered Example from Forestry. Figure 2-5: A Learner-Centered Example from Mathematics. Figure 2-6: A Learner-Centered Example from Sociology. 3. Applying Principles of Good Practice in Learner-Centered Assessment. Principles of Good Assessment Practice. Key Questions to Consider When Establishing or Evaluating an Assessment Program. Figure 3-1: Principles of Good Practice for Assessing Student Learning. Figure 3-2: Hallmarks of Successful Assessment Programs to Assess Student Academic Achievement.",
+   "groups": [
+    "outcomes"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2257380876",
+   "doi": "https://doi.org/10.1080/0969594042000208994",
+   "title": "Teachers developing assessment for learning: impact on student achievement",
+   "year": 2004,
+   "cited_by": 1025,
+   "authors": [
+    "Dylan Wiliam",
+    "Clare Lee",
+    "Christine A. Harrison",
+    "Paul Black"
+   ],
+   "venue": "Assessment in Education Principles Policy and Practice",
+   "type": "article",
+   "abstract": "While it is generally acknowledged that increased use of formative assessment (or assessment for learning) leads to higher quality learning, it is often claimed that the pressure in schools to improve the results achieved by students in externally‐set tests and examinations precludes its use. This paper reports on the achievement of secondary school students who worked in classrooms where teachers made time to develop formative assessment strategies. A total of 24 teachers (2 science and 2 mathematics teachers, in each of six schools in two LEAs) were supported over a six‐month period in exploring and planning their approach to formative assessment, and then, beginning in September 1999, the teachers put these plans into action with selected classes. In order to compute effect sizes, a measure of prior attainment and at least one comparison group was established for each class (typically either an equivalent class taught in the previous year by the same teacher, or a parallel class taught by another teacher). The mean effect size in favour of the intervention was 0.32.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/de71d29493d56160cca43d8b34e6729685c10f58",
+   "tldr": null,
+   "influential": 28,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/0969594042000208994?needAccess=true"
+  },
+  {
+   "openalex": "https://openalex.org/W2951965635",
+   "doi": "https://doi.org/10.1080/00131881.2019.1625716",
+   "title": "Data-based decision-making for school improvement: Research insights and gaps",
+   "year": 2019,
+   "cited_by": 928,
+   "authors": [
+    "Kim Schildkamp"
+   ],
+   "venue": "Educational Research",
+   "type": "article",
+   "abstract": "Background: Data-based decision-making in education often focuses on the use of summative assessment data in order to bring about improvements in student achievement. However, many other sources of evidence are available across a wide range of indicators. There is potential for school leaders, teachers and students to use these diverse sources more fully to support their work on a range of school improvement goals. Purpose and sources of evidence: To explore data-based decision-making for school improvement, this theoretical paper discusses recent research and literature from different areas of data use in education. These areas include the use of formative assessment data, educational research study findings and ‘big data’. In particular, the discussion focuses on how school leaders and teachers can use different sources of data to improve the quality of education. Main argument: Based on the literature reviewed, an iterative model of data use for school improvement is described, consisting of defining goals for data use, collecting different types of data or evidence (e.g. formal data, informal data, research evidence and ‘big data’), sense-making, taking improvement actions and evaluation. Drawing on the literature, research insights are discussed for each of these components, as well as identification of the research gaps that still exist. It is noted that the process of data use does not happen in isolation: data use is influenced by system, organisation and team/individual level factors. Conclusions: When it comes to using data to improve the quality of teaching and learning, it is evident that some of the most important enablers and barriers include data literacy and leadership. However, what is less well understood is how we can promote the enablers and remove the barriers to unlock, more fully, the potential of data use. Only then can data use lead to sustainable school improvement.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6447f3682ca84d4c884d4fb535ab18ef49806b00",
+   "tldr": null,
+   "influential": 41,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/00131881.2019.1625716?needAccess=true"
+  },
+  {
+   "openalex": "https://openalex.org/W2043975518",
+   "doi": "https://doi.org/10.1016/j.compedu.2013.02.018",
+   "title": "EcoMOBILE: Integrating augmented reality and probeware with environmental education field trips",
+   "year": 2013,
+   "cited_by": 733,
+   "authors": [
+    "Amy M. Kamarainen",
+    "Shari Metcalf",
+    "Tina A. Grotzer",
+    "Allison Browne",
+    "Diana Mazzuca",
+    "Michael Shane Tutwiler",
+    "Chris Dede"
+   ],
+   "venue": "Computers & Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1dd10672f61252d1830d247f51de57631bc42da5",
+   "tldr": "Results of the students' surveys and teacher feedback suggest that there are multiple benefits to using this suite of technologies for teaching and for learning, including deeper understanding of the principles of water quality measurement.",
+   "influential": 29,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2113028118",
+   "doi": "https://doi.org/10.1002/sce.1022",
+   "title": "The characteristics of formative assessment in science education",
+   "year": 2001,
+   "cited_by": 733,
+   "authors": [
+    "Beverley F. Bell",
+    "Bronwen Cowie"
+   ],
+   "venue": "Science Education",
+   "type": "article",
+   "abstract": "Formative assessment, in this article, is defined as “the process used by teachers and students to recognize and respond to student learning in order to enhance that learning, during the learning.” The findings of a two-year research project in New Zealand indicate that formative assessment has the following characteristics: responsiveness, sources of evidence, a tacit process, using professional knowledge and experiences, an integral part of teaching and learning, formative assessment is done by both teachers and students, the purposes for formative assessment, the contextualized nature of the process, dilemmas, and student disclosure. © 2001 John Wiley & Sons, Inc. Sci Ed 85:536–553, 2001.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7b4d2b2274a09fd5c66350214d53146fdaab3d5c",
+   "tldr": null,
+   "influential": 36,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1990118139",
+   "doi": "https://doi.org/10.1080/09695949993026",
+   "title": "A Model of Formative Assessment in Science Education",
+   "year": 1999,
+   "cited_by": 692,
+   "authors": [
+    "Bronwen Cowie",
+    "Beverley F. Bell"
+   ],
+   "venue": "Assessment in Education Principles Policy and Practice",
+   "type": "article",
+   "abstract": "This paper reports on the findings of a 2-year research project into the process of formative assessment in the science classrooms of 10 teachers. Formative assessment is defined as the process used by teachers and students to recognise and respond to student learning in order to enhance that learning, during the learning. The findings indicate that the teachers used two kinds of formative assessment, planned and interactive. Planned formative assessment involved the teachers eliciting and interpreting assessment information and then taking action. It tended to be carried out with the whole class. Interactive formative assessment involved the teachers in noticing, recognising and responding, and tended to be carried out with some individual students or small groups. This paper discusses these two types of formative assessment, how they are related, how they are integral to teaching and learning processes, and how they are dependent on teachers' pedagogical knowledge.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1f5a118ab7a3aab58a5660cebe6e121af5f3f410",
+   "tldr": null,
+   "influential": 23,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2030029871",
+   "doi": "https://doi.org/10.1002/tea.20163",
+   "title": "Exploring teachers' informal formative assessment practices and students' understanding in the context of scientific inquiry",
+   "year": 2006,
+   "cited_by": 652,
+   "authors": [
+    "Maria Araceli Ruiz‐Primo",
+    "Erin Marie Furtak"
+   ],
+   "venue": "Journal of Research in Science Teaching",
+   "type": "article",
+   "abstract": "This study explores teachers' informal formative assessment practices in three middle school science classrooms. We present a model for examining these practices based on three components of formative assessment (e liciting, r ecognizing, and u sing information) and the three domains linked to scientific inquiry (epistemic frameworks, conceptual structures, and social processes). We describe the informal assessment practices as ESRU cycles—the teacher E licits a question; the S tudent responds; the teacher R ecognizes the student's response; and then U ses the information collected to support student learning. By tracking the strategies teachers used in terms of ESRU cycles, we were able to capture differences in assessment practices across the three teachers during the implementation of four investigations of a physical science unit on buoyancy. Furthermore, based on information collected in a three‐question embedded assessment administered to assess students' learning, we linked students' level of performance to the teachers' informal assessment practices. We found that the teacher who more frequently used complete ESRU cycles had students with higher performance on the embedded assessment as compared with the other two teachers. We conclude that the ESRU model is a useful way of capturing differences in teachers' informal assessment practices. Furthermore, the study suggests that effective informal formative assessment practices may be associated with student learning in scientific inquiry classrooms. © 2006 Wiley Periodicals, Inc. J Res Sci Teach",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8939cd488bfc5a0562f977f2cda003e9ef46bb26",
+   "tldr": null,
+   "influential": 39,
+   "oa_pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/tea.20163"
+  },
+  {
+   "openalex": "https://openalex.org/W600941897",
+   "doi": "https://doi.org/10.4324/9780203874851",
+   "title": "Handbook of Formative Assessment",
+   "year": 2009,
+   "cited_by": 579,
+   "authors": [
+    "Heidi L. Andrade"
+   ],
+   "venue": "Routledge eBooks",
+   "type": "book",
+   "abstract": "Formative assessment has recently become a focus of renewed research as state and federal policy-makers realize that summative assessments have reached a point of diminishing returns as a tool for increasing student achievement. Consequently, supporters of large-scale testing programs are now beginning to consider the potential of formative assessments to improve student achievement. The mission of this handbook is to comprehensively profile this burgeoning field of study. Written by leading international scholars and practitioners, each chapter includes a discussion of key issues that dominate formative assessment policy and practice today, as well as those that are likely to affect research and practice in the coming years. Key features include: Comprehensive – nineteen chapters cover all aspects of formative assessment including classroom assessment, large-scale applications, technological applications, applications for special needs students, K-12 and post-secondary applications, psychometric considerations, case studies, and discussion of alternative assessment formats such as portfolios and performance assessments. Integrative – thoughtful attention is given to the integration of large-scale and classroom assessments. Practical – provides practical guidance on how to conduct formative assessments that generate credible information to guide instruction. Global – provides perspectives from leading international scholars and practitioners whose expertise spans diverse settings, student populations, and educational systems. Accessible Style – although grounded in the latest research, the book’s style and tone has been carefully crafted to make it accessible to both the textbook and professional markets. It will also be a critical reference book for researchers in teacher preparation, educational administration, and educational policy studies.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/45e1c5a9401837f26aec84c57c89371339925dea",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2186563495",
+   "doi": "https://doi.org/10.14288/1.0073641",
+   "title": "Student perceptions of the Flipped Classroom",
+   "year": 2013,
+   "cited_by": 515,
+   "authors": [
+    "Graham Brent Johnson"
+   ],
+   "venue": "cIRcle (University of British Columbia)",
+   "type": "dissertation",
+   "abstract": "The Flipped Classroom is an instructional strategy that can provide educators with a way of minimizing the amount of direct-instruction in their teaching practice while maximizing one-to-one interaction. This strategy leverages technology providing additional supporting instructional material for students that can be accessed online. This frees up classroom time that had previously been used for lecturing. Students in three high school math classrooms where instruction was “flipped” were surveyed to examine their perceptions of the Flipped Classroom and to assess the role social media, educational technology, mastery learning, and self-pacing played in Flipped Classroom environments. The survey also addressed how the Flipped Classroom could support student learning and what could be done to improve Flipped Classroom implementations. The survey utilized both qualitative and quantitative research measures which provided a broader understanding of how students responded as a group and as individuals. The results revealed three major findings: students are doing less homework in a Flipped Classroom than in a traditional lecture-based classroom, students enjoyed learning in a Flipped Classroom environment, and students benefited from watching their lectures in condensed lesson videos. This research has implications for instructional delivery in 21st century classrooms. The findings of this study illustrate that technology can provide a self-paced instructional setting that can effectively support mastery learning for students. Additionally, educators who use the Flipped Classroom can add additional supporting elements like assessment for learning, problem-based inquiry, strategies for differentiation, and can create, overall, an environment for instruction that is more flexible than traditional classroom settings. Recommendations that emerged from the findings for improving Flipped Classroom implementation included: interactive instructional videos, increased in-class learning activities, and alterations to assessment.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/52d5a12344cfe0466c57e378fedc011f16f2b09c",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2114341527",
+   "doi": "https://doi.org/10.1080/10627197.2006.9652993",
+   "title": "Formative Assessment: Getting the Focus Right",
+   "year": 2006,
+   "cited_by": 479,
+   "authors": [
+    "Dylan Wiliam"
+   ],
+   "venue": "Educational Assessment",
+   "type": "article",
+   "abstract": "Formative assessment: getting the focus right Dylan Wiliam, ETS Writing in 1967, Michael Scriven suggested two roles that evaluation might play. On the one hand, \" it may have a role in the on-going improvement of the curriculum\" (Scriven, 1967 p.41) while in another role, \" the evaluation process may serve to enable administrators to decide whether the entire finished curriculum, refined by use of the evaluation process in its first role, represents a sufficiently significant advance on the available alternatives to justify the expense of adoption by a school system\" (pp.41-42). He then proposed \"to use the terms 'formative' and 'summative' evaluation to qualify evaluation in these roles.\"(p.43). Two years later, Benjamin Bloom suggested that the same distinction might be applied to the evaluation of student learning-what we today would tend to call \"assessment\". He acknowledged the traditional role that tests played in judging and classifying students, but noted that there was another role for evaluation: Quite in contrast is the use of \"formative evaluation\" to provide feedback and correctives at each stage in the teaching-learning process. By formative evaluation we mean evaluation by brief tests used by teachers and students as aids in the learning process. While such tests may be graded and used as part of the judging and classificatory function of evaluation, we see much more effective use of formative evaluation if it is separated from the grading process and used primarily as an aid to teaching (Bloom 1969, p.48)",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7224318accb6e17c5bcf503dfd09c14d42de516b",
+   "tldr": null,
+   "influential": 27,
+   "oa_pdf": "https://www.tandfonline.com/doi/abs/10.1080/10627197.2006.9652993"
+  },
+  {
+   "openalex": "https://openalex.org/W2206664497",
+   "doi": "https://doi.org/10.1016/j.edurev.2015.12.002",
+   "title": "A systematic review of prerequisites for implementing assessment for learning in classroom practice",
+   "year": 2015,
+   "cited_by": 456,
+   "authors": [
+    "Maaike Christine Heitink",
+    "Fabienne Michelle Van der Kleij",
+    "Bernard P. Veldkamp",
+    "Kim Schildkamp",
+    "Wilma Berdien Kippers"
+   ],
+   "venue": "Educational Research Review",
+   "type": "review",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/95eb99abdef75c7ad0afa98bb7aff5335809fc41",
+   "tldr": null,
+   "influential": 13,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S1747938X15000652"
+  },
+  {
+   "openalex": "https://openalex.org/W2737393396",
+   "doi": "https://doi.org/10.1080/0969594x.2017.1319337",
+   "title": "Assessment and learning: fields apart?",
+   "year": 2017,
+   "cited_by": 455,
+   "authors": [
+    "Jo‐Anne Baird",
+    "David Andrich",
+    "Therese Nerheim Hopfenbeck",
+    "Gordon Stobart"
+   ],
+   "venue": "Assessment in Education Principles Policy and Practice",
+   "type": "article",
+   "abstract": "Educational assessments define what aspects of learning will formally be given credit and therefore have a huge impact upon teaching and learning. Although the impact of high-stakes national and international assessments on teaching and learning is considered in the literature, remarkably, there is little research on the connection between theories of learning and educational assessments. Given the voluminous assessment that takes place annually in systematic ways in most many nations, it is surprising that more has not been gained from these assessments in the development of theories of learning and vice versa. In this article, we consider both theories of learning and assessment and draw the main message of the article, that if assessments are to serve the goals of education, then theories of learning and assessment should be developing more closely with each other. We consider fundamental aspects of assessment theory, such as constructs, unidimensionality, invariance and quantifiability, and in doing so, we distinguish between educational and psychological assessment. Second, we show how less traditionally considered cases of (a) international assessments and (b) Assessment for Learning affect student learning. Through these cases we illustrate the otherwise somewhat theoretical discussion in the article. We argue that if assessment is to serve the learning goals of education, then this discussion on the relationship between assessment and learning should be developed further and be at the forefront of high-stakes, large-scale educational assessments.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/11e2ebd0b07e1390238514a8e78dc19d960217ef",
+   "tldr": null,
+   "influential": 12,
+   "oa_pdf": "https://ora.ox.ac.uk/objects/uuid:d7a1a21e-8b70-47be-ac5c-1e0629bc0d18/files/m70e631260d63dc6e85866a67fa92c170"
+  },
+  {
+   "openalex": "https://openalex.org/W3213434080",
+   "doi": "https://doi.org/10.1016/j.asw.2021.100586",
+   "title": "Fostering student engagement with feedback: An integrated approach",
+   "year": 2021,
+   "cited_by": 449,
+   "authors": [
+    "Zhe Zhang",
+    "Ken Hyland"
+   ],
+   "venue": "Assessing Writing",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bfa11027438e1bea4422c432419354ae91a53011",
+   "tldr": null,
+   "influential": 20,
+   "oa_pdf": "https://ueaeprints.uea.ac.uk/id/eprint/82259/1/Integrated_engagement_final.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W1488905287",
+   "doi": "https://doi.org/10.4324/9780203934333",
+   "title": "Enhancing Learning through Formative Assessment and Feedback",
+   "year": 2007,
+   "cited_by": 448,
+   "authors": [
+    "Alastair D. Irons"
+   ],
+   "venue": "Routledge eBooks",
+   "type": "book",
+   "abstract": "This book is based on the argument that detailed and developmental formative feedback is the single most useful thing teachers can do for students. It helps to clarify the expectations of higher education and assist all students to achieve their potential. This book promotes student learning through formative assessment and feedback, which: enables self-assessment and reflection in learning encourages teacher-student dialogue helps clarify what is good performance provides students with quality information to help improve their learning encourages motivation and self-confidence in students aids the teacher in shaping teaching Underpinned by the relevant theory, the practical advice and examples in this book directly address the issues of how to motivate students to engage in formative assessment effectively and shows teachers how they can provide further useful formative feedback.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/71cc43310e5672ba7ea6bd1f7204f134862495c2",
+   "tldr": "This chapter discusses using Formative Assessment and Formative Feedback in Learning and Teaching, and the benefits of using ICTs for Formative feedback for Academic Staff.",
+   "influential": 36,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2996083813",
+   "doi": "https://doi.org/10.1016/j.learninstruc.2019.101296",
+   "title": "Self-fulfilling prophecies in the classroom: Teacher expectations, teacher feedback and student achievement",
+   "year": 2020,
+   "cited_by": 430,
+   "authors": [
+    "Sarah Gentrup",
+    "Georg Lorenz",
+    "Cornelia Kristen",
+    "Irena Kogan"
+   ],
+   "venue": "Learning and Instruction",
+   "type": "article",
+   "abstract": "This study investigated the link between teacher expectations and student learning, relying on longitudinal data from 64 classrooms and 1026 first-grade students in Germany. Further, based on a subsample of 19 classrooms with 354 students, we explored the mediating role of three characteristics of teacher feedback rated in video-recorded school lessons. The results showed that teacher expectations were inaccurate to some extent; that is, they did not entirely agree with students' current achievement, general cognitive abilities and motivations. In addition, this inaccuracy in teacher expectations significantly predicted students’ end-of-year achievement, even after prior achievement, general cognitive abilities, motivation, and student background characteristics were considered. Specifically, inaccurately high teacher expectations were associated with greater achievement in reading and mathematics, whereas inaccurately low teacher expectations were associated with lower achievement in reading only. Furthermore, teacher feedback varied significantly with inaccurate teacher expectations but did not substantially mediate teacher expectancy effects.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/dc9734167c2c1f5180d1089f41c3f4438b9c19e8",
+   "tldr": null,
+   "influential": 14,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S095947521930177X/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3130618857",
+   "doi": "https://doi.org/10.1080/0969594x.2021.1884042",
+   "title": "A systematic review on factors influencing teachers’ intentions and implementations regarding formative assessment",
+   "year": 2021,
+   "cited_by": 418,
+   "authors": [
+    "Zi Yan",
+    "Ziqi Li",
+    "Ernesto Panadero",
+    "Min Yang",
+    "Lan Yang",
+    "Hongling Lao"
+   ],
+   "venue": "Assessment in Education Principles Policy and Practice",
+   "type": "review",
+   "abstract": "Teachers are playing crucial roles in the implementation of formative assessment, which has been widely recognised as a valuable strategy in enhancing students’ learning outcomes. However, systematic analysis on factors that might facilitate or hinder teachers’ intentions and implementations regarding formative assessment is scarce. This review covers 52 eligible studies and identifies factors, which have been categorised into personal and contextual factors, that influence teachers’ intentions and implementations regarding formative assessment. The results of this review may benefit researchers, school leaders, and policy makers when they aspire to facilitate the implementation of formative assessment.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6541f452126bb638003649a49ee4f2f1f1394201",
+   "tldr": null,
+   "influential": 11,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/0969594X.2021.1884042"
+  },
+  {
+   "openalex": "https://openalex.org/W2784565404",
+   "doi": "https://doi.org/10.1080/02602938.2018.1427698",
+   "title": "Formative self-and peer assessment for improved student learning: the crucial factors of design, teacher participation and feedback",
+   "year": 2018,
+   "cited_by": 398,
+   "authors": [
+    "Thomas Wanner",
+    "Edward Palmer"
+   ],
+   "venue": "Assessment & Evaluation in Higher Education",
+   "type": "article",
+   "abstract": "Self and peer-assessment are becoming central aspects of student-centred assessment processes in higher education. Despite increasing evidence that both forms of assessment are helpful for developing key capabilities in students, such as taking more responsibility for their own learning, developing a better understanding of the subject matter, assessment criteria and their own values and judgements, and developing critical reflection skills, both forms of assessment are still not the norm at universities. This paper provides the findings of a two-year study of formative self and peer-assessment at an Australian university. The study supports other research showing that students tend to regard formative self and peer-assessment as beneficial for gaining more insights about the assessment process and for improving their own work. We argue that self and peer-assessment requires careful design and implementation for it to be an effective tool for formative assessment processes; and that the development of students’ capacities for giving feedback, and the continuous and timely involvement of the teacher, are central aspects for successful self and peer-assessment. The move to self and peer-assessment is not simple for teachers and students but is worthwhile and necessary for twenty-first century higher education.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f13ff95f326a05b31de985c3497cf5c1b2ee2221",
+   "tldr": null,
+   "influential": 17,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1973301683",
+   "doi": "https://doi.org/10.1016/j.stueduc.2011.04.003",
+   "title": "Informal formative assessment: The role of instructional dialogues in assessing students’ learning",
+   "year": 2011,
+   "cited_by": 396,
+   "authors": [
+    "Maria Araceli Ruiz‐Primo"
+   ],
+   "venue": "Studies In Educational Evaluation",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d5b74b22a2f126445b0f5d63e0769d8b4b73d802",
+   "tldr": null,
+   "influential": 18,
+   "oa_pdf": "https://doi.org/10.1016/j.stueduc.2011.04.003"
+  },
+  {
+   "openalex": "https://openalex.org/W2114212198",
+   "doi": "https://doi.org/10.1080/08957340802347647",
+   "title": "On the Impact of Curriculum-Embedded Formative Assessment on Learning: A Collaboration between Curriculum and Assessment Developers",
+   "year": 2008,
+   "cited_by": 394,
+   "authors": [
+    "Richard J. Shavelson",
+    "Donald B. Young",
+    "Carlos Cuauhtémoc Ayala",
+    "Paul R. Brandon",
+    "Erin Marie Furtak",
+    "Maria Araceli Ruiz‐Primo",
+    "Miki K. Tomita",
+    "Yue Yin"
+   ],
+   "venue": "Applied Measurement in Education",
+   "type": "article",
+   "abstract": "Assessment of and for learning has occupied center stage in education reform, especially with the advent of the No Child Left Behind Federal legislation. This study examined the formative function of assessment—assessment for learning—recognizing that such assessment needs to be aligned, at least in part, with the summative function of assessment—indexing achievement against standards and progress. CitationBlack and Wiliam (1998) suggested that formative assessment might very well improve student learning. Based on these ideas and our own experience with reform science education, we hypothesized that for a small investment of resources we might have a major impact on achievement by embedding formative assessments in a nationally used curriculum. To this end we created a collaboration, described here, between curriculum and assessment developers, created embedded, formative assessments, and studied the impact of science teachers teaching with these materials on middle-school students' motivation, achievement, and conceptual change in a small randomized trial. We also studied the collaboration itself with the intent of informing others who might wish to enter into such collaboration about the potential strengths and challenges experienced. The articles that follow in this special issue report in detail what we did and found out; this article provides a rationale and overview for the study.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/970397f8441eee6a2f761f6c42895e16195cfa45",
+   "tldr": null,
+   "influential": 15,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/08957340802347647?needAccess=true"
+  },
+  {
+   "openalex": "https://openalex.org/W1569818041",
+   "doi": null,
+   "title": "Classroom Assessment for Learning.",
+   "year": 2002,
+   "cited_by": 392,
+   "authors": [
+    "Stephen Chappuis",
+    "Richard J. Stiggins"
+   ],
+   "venue": "Educational leadership",
+   "type": "article",
+   "abstract": "Imagine classroom assessment as a healthy part of effective teaching and successful learning. At a time when large-scale, external assessments of learning gain political favor and attention, many teachers are discovering how to engage and motivate students using day-to-day classroom assessment for purposes beyond measurement. By applying the principles of what is called assessment for learning, teachers have followed clear research findings of the effects that high-quality, formative assessment can have on student achievement. We typically think of assessment as an index of school success rather than as the cause of that success. Unfortunately, largely absent from the traditional classroom assessment environment is the use of assessment as a tool to promote greater student achievement (Shepard, 2000). In general, the teacher teaches and then tests. The teacher and class move on, leaving unsuccessful students, those who might not learn at the established pace and within a fixed time frame, to finish low in the rank order. This assessment model is founded on two outdated beliefs: that to increase learning we should increase student anxiety and that comparison with more successful peers will motivate low performers to do better. By contrast, assessment for learning occurs during the teaching and learning process rather than after it and has as its primary focus the ongoing improvement of learning for all students (Assessment Reform Group, 1999; Crooks, 2001; Shepard, 2000). Teachers who assess for learning use day-to-day classroom assessment activities to involve students directly and deeply in their own learning, increasing their confidence and motivation to learn by emphasizing progress and achievement rather than failure and defeat (Stiggins, 1999; 2001). In the assessment for learning model, assessment is an instructional tool that promotes learning rather than an event designed solely for the purpose of evaluation and assigning grades. And when students become involved in the assessment process, assessment for learning begins to look more like teaching and less like testing (Davies, 2000).",
+   "groups": [
+    "outcomes"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2022108736",
+   "doi": "https://doi.org/10.1016/j.asw.2010.05.004",
+   "title": "Feedback to writing, assessment for teaching and learning and student progress",
+   "year": 2010,
+   "cited_by": 381,
+   "authors": [
+    "Judy M. Parr",
+    "Helen S. Timperley"
+   ],
+   "venue": "Assessing Writing",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/840d92193069f8619cc3c67dbf5fbcebacdb813a",
+   "tldr": "This paper locates written response within an assessment for learning framework in the writing classroom and defines quality of response in terms of providing information about where students were positioned relative to the performance desired and what was needed to achieve the desired performance.",
+   "influential": 12,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4392394652",
+   "doi": "https://doi.org/10.9781/ijimai.2024.02.011",
+   "title": "Generative Artificial Intelligence in Education: From Deceptive to Disruptive.",
+   "year": 2024,
+   "cited_by": 378,
+   "authors": [
+    "Marc Alier",
+    "Francisco José García‐Peñalvo",
+    "Jorge Dorribo Camba"
+   ],
+   "venue": "International Journal of Interactive Multimedia and Artificial Intelligence",
+   "type": "article",
+   "abstract": "Generative Artificial Intelligence (GenAI) has emerged as a promising technology that can create original content, such as text, images, and sound. The use of GenAI in educational settings is becoming increasingly popular and offers a range of opportunities and challenges. This special issue explores the management and integration of GenAI in educational settings, including the ethical considerations, best practices, and opportunities. The potential of GenAI in education is vast. By using algorithms and data, GenAI can create original content that can be used to augment traditional teaching methods, creating a more interactive and personalized learning experience. In addition, GenAI can be utilized as an assessment tool and for providing feedback to students using generated content. For instance, it can be used to create custom quizzes, generate essay prompts, or even grade essays. The use of GenAI as an assessment tool can reduce the workload of teachers and help students receive prompt feedback on their work. Incorporating GenAI in educational settings also poses challenges related to academic integrity. With availability of GenAI models, students can use them to study or complete their homework assignments, which can raise concerns about the authenticity and authorship of the delivered work. Therefore, it is important to ensure that academic standards are maintained, and the originality of the student's work is preserved. This issue highlights the need for implementing ethical practices in the use of GenAI models and ensuring that the technology is used to support and not replace the student's learning experience.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/08ff8980b5135bb6b8da9f0022001aad1d400d15",
+   "tldr": "The need for implementing ethical practices in the use of GenAI models and ensuring that the technology is used to support and not replace the student's learning experience is highlighted.",
+   "influential": 16,
+   "oa_pdf": "https://www.ijimai.org/journal/bibcite/reference/3436"
+  },
+  {
+   "openalex": "https://openalex.org/W3024295485",
+   "doi": "https://doi.org/10.1080/02602938.2020.1765228",
+   "title": "Formative assessment as practice: the role of students’ motivation",
+   "year": 2020,
+   "cited_by": 376,
+   "authors": [
+    "Martijn J. M. Leenknecht",
+    "Lisette Wijnia",
+    "Martine Köhlen",
+    "Luke Kutszik Fryer",
+    "Remy M. J. P. Rikers",
+    "Sofie M. M. Loyens"
+   ],
+   "venue": "Assessment & Evaluation in Higher Education",
+   "type": "article",
+   "abstract": "Formative assessment can be seen as an integral part of teaching and learning, as formative assessment affects students’ learning and vice versa. Students’ motivation can theoretically be placed at the centre of this reciprocal relationship, as formative assessment is assumed to affect students’ need satisfaction of autonomy, competence and relatedness, and consequently their autonomous motivation. In the current study, two assumptions were tested empirically: formative assessment contributes to students’ autonomous motivation and students’ need satisfaction functions as a mediator in this relationship. The results provided support for those assumptions and indicated that more perceived use of formative assessment is associated with more feelings of autonomy and competence, and more autonomous motivation. The current study demonstrated the benefits of studying formative assessment as practice and provides encouragement for teachers to start applying formative assessment in their classroom. The theoretical model provides teachers with guidelines for an optimal implementation of formative assessment and provides researchers with a framework to study the phenomenon of ‘formative assessment as practice’ in more depth.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e2fd047e2443fe3b8d4f8701134a8356e9c75809",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "http://repub.eur.nl/pub/127502"
+  },
+  {
+   "openalex": "https://openalex.org/W3194535956",
+   "doi": "https://doi.org/10.1080/14623943.2021.1968818",
+   "title": "Reflective practices in micro teaching from the perspective of preservice teachers: teacher feedback, peer feedback and self-reflection",
+   "year": 2021,
+   "cited_by": 130,
+   "authors": [
+    "Nihan Erdemir",
+    "Sabahattin Yeşilçınar"
+   ],
+   "venue": "Reflective Practice",
+   "type": "article",
+   "abstract": "Teacher feedback has been often appreciated over the years; however, the current paradigms in teacher education have introduced further reflective practices such as peer feedback and self-reflection. For this purpose, this study aims to explore what reflective practices among teacher feedback, peer feedback and self-reflection could help preservice teachers (PSTs) improve their practice skills in classroom. The study lasted 13 weeks and was conducted with 48 PSTs. Comparison of the usefulness of these reflective practices revealed that teacher feedback and self-reflection were considered useful, respectively. On the other hand, peer feedback was criticized for its undetailed, inefficient and subjective nature. Despite the criticism for peer feedback, PSTs highlighted the importance of using three reflective practices. In consideration of PSTs’ negative comments on peer feedback, this study, therefore, suggests that the classroom context should be improved by allocating increased time on peer feedback instruction alleviating anxiety and social barriers among PSTs, and raising peer awareness about the value of their reflective returns. To conclude, the study is expected to provide insights to teacher trainers how to model reflective practices in micro teaching in accordance with sociocultural approach to teacher education.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1b594f5aa6fae7f32d08bfa39391820f769181c2",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": "https://akademikarsiv.alparslan.edu.tr/bitstreams/82f46f86-90b7-4cb0-9c2d-d0af36e21a52/download"
+  },
+  {
+   "openalex": "https://openalex.org/W3094019060",
+   "doi": "https://doi.org/10.1080/17408989.2020.1834528",
+   "title": "Aligning the principles of assessment for learning to learning in physical education: A review of literature",
+   "year": 2020,
+   "cited_by": 125,
+   "authors": [
+    "André Moura",
+    "Amândio Graça",
+    "Ann MacPhail",
+    "Paula Batista"
+   ],
+   "venue": "Physical Education and Sport Pedagogy",
+   "type": "article",
+   "abstract": "Background: A comprehensive international literature review on alternative assessment in physical education has been provided by López-Pastor et al. ([2013]. “Alternative Assessment in Physical Education: A Review of International Literature.” Sport, Education & Society 18 (1): 57–76). The authors remarked that while more authentic forms of assessment in physical education have been evidenced over the last three decades, the extent to which alternative assessment practices have become common practice in the teaching of physical education is yet to be established. Purpose: This review provides an updated perspective on the prevalence of assessment for learning (AfL) principles in physical education discourse since the 2013 publication. The intent is to inform and consider future AfL practices in school physical education and physical education teacher education (PETE) programmes. Methods: Eligibility criteria for the review required full-text articles written in English or Spanish; published (open access and/or in print) in peer-reviewed, academic and professional journals; and limited to the period 2013–2019. Inclusion criteria required articles to report assessment being used to promote learning in physical education, regardless of making reference to ‘assessment for learning’. Findings: Fifty-two articles met the inclusion criteria. A thematic analysis of these articles resulted in four themes: i) traditional positioning of assessment in physical education; ii) AfL and physical education; iii) the constraints in enacting AfL in physical education; and iv) how to most effectively embed AfL in daily physical education practices. Conclusions: The main conclusions of this review are that i) AfL is a learning-oriented assessment based on socio constructivist theories and integrated into the teaching-learning process, ii) physical education teachers continue to use assessment solely to grade students; iii) physical education teachers do not have the necessary skillset to use AfL in physical education successfully; iv) physical education teachers need to be supported to implement AfL; and v) it is necessary to consider how best PETE programmes can infuse AfL across the programme.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b44b4098a7445004ad9fed43d69c41d1e0f904b3",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://hdl.handle.net/10344/9523"
+  },
+  {
+   "openalex": "https://openalex.org/W3082398345",
+   "doi": "https://doi.org/10.1016/j.system.2020.102302",
+   "title": "Second language writing instructors’ feedback practice in response to automated writing evaluation: A sociocultural perspective",
+   "year": 2020,
+   "cited_by": 122,
+   "authors": [
+    "Lianjiang George Jiang",
+    "Shulin Yu",
+    "Chuang Wang"
+   ],
+   "venue": "System",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b3b1c3b84e5945466903acfdc13bb657cd17ab8e",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2968981890",
+   "doi": "https://doi.org/10.1016/j.chb.2019.08.011",
+   "title": "Effects of digital video-based feedback environments on pre-service teachers’ feedback competence",
+   "year": 2019,
+   "cited_by": 121,
+   "authors": [
+    "Christopher Neil Prilop",
+    "Kira Elena Weber",
+    "Marc Kleinknecht"
+   ],
+   "venue": "Computers in Human Behavior",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/240b6a21ae9278a9f1410e7897d352a61f31f373",
+   "tldr": "It is demonstrated that digital video-based environments can elicit stronger effects than traditional face-to-face settings, especially when combined with expert feedback.",
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4393071056",
+   "doi": "https://doi.org/10.3389/feduc.2024.1366215",
+   "title": "Formative assessment in higher education: an exploratory study within programs for professionals in education",
+   "year": 2024,
+   "cited_by": 116,
+   "authors": [
+    "Davide Parmigiani",
+    "Elisabetta Nicchia",
+    "Emiliana Murgia",
+    "Marcea Ingersoll"
+   ],
+   "venue": "Frontiers in Education",
+   "type": "article",
+   "abstract": "This study explores how prospective professionals in higher education can learn about and apply formative assessment methods relevant to their future educational workplaces. In the academic year 2022–23, 156 pre-service teachers, social workers, and heads of social services took part in a three-stage mixed-method study on university learning experiences involving formative assessment practices. They were exposed to self-, peer-, and group-assessment strategies. Data collected after each stage revealed participants’ perspectives on each method. Findings show that students who engaged in formative assessment comprehended assessment complexity and were motivated to use diverse assessment forms. Formative assessment proves effective for both evaluation and development, supporting higher education students in honing assessment competencies for future professional roles in educational and social sectors.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e2a4df1efb4ebf7f13663c0ce2ad6c43bd847485",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://www.frontiersin.org/articles/10.3389/feduc.2024.1366215/pdf?isPublishedV2=False"
+  },
+  {
+   "openalex": "https://openalex.org/W2940924927",
+   "doi": "https://doi.org/10.15366/10.15366/riee2019.12.1.004",
+   "title": "Percepciones de Estudiantes y Docentes: Evaluación Formativa en Proyectos de Aprendizaje Tutorados",
+   "year": 2019,
+   "cited_by": 100,
+   "authors": [
+    "Lurdes Martínez Mínguez",
+    "Laura Moya Prados",
+    "Carolina Nieva Boza",
+    "Dolors Cañabate Ortíz"
+   ],
+   "venue": "Revista Iberoamericana de Evaluación Educativa",
+   "type": "article",
+   "abstract": "This article presents the results of some educational research about connecting the academic and professional environments in the education degree within two Catalan universities (UAB, UdG). The goal of this study is to analyse perceptions of faculty members, psychomotricity teachers and students about formative assessment in Project of Oriented Learning (POL) to facilitate the acquisition of psychomotor professional skills in pre-service education. This research has been developed in two obligatory subjects in two Spanish university degrees, with a sample of 170 students, 2 lecturers and 7 psychomotricity teachers. Both subjects have developed an assessment and learning activity called: documentation psychomotor session in groups, in POL format. This study is conceived within the interpretative approach, also called qualitative, naturalist or humanist. Two research techniques are used; a Likert scale questionnaire and two focus groups. Statistical analysis was carried out through arithmetic mean and the standard deviation. The qualitative analysis of the focus groups has been done using the categorical analysis. The resulting data and the conclusions reveal that students: a) are generally satisfied with the assessment and shared or co-assessment developed in the POL; b) this assessment has benefited their acquisition of professional skills; c) feedback allows students to be more aware of their process and their mistakes; and d) students, lecturers and teachers agree on the need to review the POL assessment instruments and assess them through rubrics.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/10bbf403920ebe66538218ab40b9909614f45a53",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://doi.org/10.15366/10.15366/riee2019.12.1.004"
+  },
+  {
+   "openalex": "https://openalex.org/W2909467827",
+   "doi": "https://doi.org/10.1080/02602938.2018.1564811",
+   "title": "Student perspectives on formative feedback as part of writing portfolios",
+   "year": 2019,
+   "cited_by": 100,
+   "authors": [
+    "Monika Bader",
+    "Tony Burner",
+    "Sarah Hoem Iversen",
+    "Zoltan Varga"
+   ],
+   "venue": "Assessment & Evaluation in Higher Education",
+   "type": "article",
+   "abstract": "Despite the crucial role that students play in formative assessment practices, student perspectives on such practices are relatively under-researched. Through a qualitative analysis of 128 reflection notes written by student teachers of English, this article investigates the students’ perceptions of formative feedback as part of portfolio assessment at two teacher education institutions in Norway. As such, it contributes to bridging the gap between research and practice. Students received peer and teacher feedback on assignments and wrote reflection notes during the semester. Findings show that students are positive towards teacher feedback and highlight the significance of teacher praise. Main objections raised against peer feedback concern the lack of constructive criticism. However, positive attitudes towards peer discussion groups suggest that they may be a more effective way of implementing peer assessment than formalised written peer commentary. Student reflections suggest that a failure to understand the task and the feedback is a possible hindrance to successfully revising assignments. Overall, students’ positive attitudes towards the portfolio process, which includes multiple drafting, suggest that students in higher education would benefit from more opportunities to revise and resubmit their work, yet they need adequate practice in providing peer feedback, and interpreting and implementing feedback in general.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/de8ab6c2b9b2fb81e9b19ded21fe4b685177ed28",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://nva.sikt.no/registration/0198cc5d8d8f-c18ae055-8e84-4c81-8848-b89b670b09f8"
+  },
+  {
+   "openalex": "https://openalex.org/W3022950994",
+   "doi": "https://doi.org/10.47197/retos.v38i38.75540",
+   "title": "Ventajas e Inconvenientes de la Evaluación Formativa, y su Influencia en la Autopercepción de Competencias en alumnado de Formación Inicial del Profesorado en Educación Física (Advantages and Issues of Formative Assessment and its Influence on Self-Perce",
+   "year": 2020,
+   "cited_by": 98,
+   "authors": [
+    "Francisco Gallardo-Fuentes",
+    "Víctor Manuel López Pastor",
+    "Bastian Ignacio Carter-Thuillier"
+   ],
+   "venue": "Retos",
+   "type": "article",
+   "abstract": "Resumen. A juicio de múltiples autores la evaluación es una herramienta fundamental para que el profesor logre sus propósitos en el proceso de Enseñanza-Aprendizaje (E-A), ya que le permite constatar los avances del proceso. Pero además, la evaluación permite al maestro establecer un vínculo con el actor fundamental del proceso educativo: “el alumnado”. Los objetivos del estudio son: a- analizar la percepción del alumnado sobre las competencias adquiridas y si varia por la aplicación de un sistema de evaluación formativa y compartida en una asignatura de formación del profesorado de educación física (FIPEF) de una universidad pública chilena. b- conocer la valoración del alumnado sobre dicho sistema de evaluación. Para ello se aplicaron cuestionarios antes y después de haber utilizado un sistema de evaluación formativa y compartida (EFyC) en una asignatura de formación inicial del profesorado en educación física de una universidad pública chilena. El estudio se llevó a cabo bajo diseño pretest-postest con la totalidad del alumnado que cursaba la asignatura, en una muestra de 25 alumnos y alumnas (Edad 23±1.9). Los principales resultados muestran una valoración positiva hacia el sistema de EFyC, con medias muy altas en los ítems que hacen referencia a las “ventajas” del mismo, mientras que la mayoría de los posibles “inconvenientes” tienen valoraciones bajas o muy bajas. Sólo algunas de estas características (asistencia continua, comprensión previa, continuidad del sistema de evaluación, esfuerzo que exige, trabajo que se puede acumular al final y desproporción trabajo/créditos) son apreciadas como posibles inconvenientes por algunos estudiantes. Además, el sistema de EFyC parece influir positivamente en la percepción de mejora en competencias “transversales”; “docentes generales” y “específicas docentes de educación física”. Abstract. In the opinion of many authors, assessment is a fundamental tool for teachers to achieve their purposes in the Teaching-Learning process, since it allows them to verify the progress of the process. In addition, evaluation allows teachers to establish a link with the fundamental actor of the educational process: \"The Student\". The objectives of the study are: a- to analyze students' perception of the competencies acquired and whether it varies with the application of a formative and shared evaluation system in a physical education teacher training course (FIPEF) in a Chilean public university. b- to gain knowledge on the asses",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f09fe648594ef8c83a6e47f302d3395ebedc5662",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://recyt.fecyt.es/index.php/retos/article/download/75540/49462"
+  },
+  {
+   "openalex": "https://openalex.org/W4410312467",
+   "doi": "https://doi.org/10.1007/s10639-025-13606-5",
+   "title": "Microlearning and generative AI for pre-service teacher education: a qualitative case study",
+   "year": 2025,
+   "cited_by": 96,
+   "authors": [
+    "Lucas Kohnke",
+    "Di Zou",
+    "Haoran Xie"
+   ],
+   "venue": "Education and Information Technologies",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/34c2c88fa122e0b6715c92017150bd0abb879b9e",
+   "tldr": "Investigating the use of microlearning modules to enhance pre-service teachers’ TPACK and SRL in English language teaching (ELT) highlights microlearning’s potential to bridge AI literacy and pedagogical applications of AI, offering a scalable model for teacher education.",
+   "influential": 7,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3178771225",
+   "doi": "https://doi.org/10.1080/02619768.2021.1950684",
+   "title": "Contribution of formative assessment for developing teaching competences in teacher education",
+   "year": 2021,
+   "cited_by": 96,
+   "authors": [
+    "Laura Cañadas"
+   ],
+   "venue": "European Journal of Teacher Education",
+   "type": "article",
+   "abstract": "The employment of formative assessment during teacher education contributes to the development of competencies of future educators and promotes their assessment competence. Thus, the aim of this research is to explore graduates working as teachers and their impressions about the assessment practices during teacher education and how they contribute to competence development; it also aims to analyse university teachers’ subjective beliefs about this process as a basis for recommendations regarding its use during this period. We examined four Spanish graduates teaching in primary and secondary schools and three university teachers. Information was collected through semi-structured interviews, non-participant observations, and documentary analysis. We found that formative assessment during teacher education will contribute to the development of teaching competences if it is performed with clear criteria known to students and evidence is collected throughout the training period, giving proper feedback on the students’ performance and promoting their participation in the assessment process.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/795e175ff65d4f64bb5ff92b702f3c6b51c87ba3",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://repositorio.uam.es/bitstream/10486/713241/1/8981444.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2921715090",
+   "doi": "https://doi.org/10.1002/sce.21508",
+   "title": "Language ideologies in science education",
+   "year": 2019,
+   "cited_by": 93,
+   "authors": [
+    "Catherine Lemmi",
+    "Bryan A. Brown",
+    "Andrew Wild",
+    "Lynne M. Zummo",
+    "Quentin Charles Sedlacek"
+   ],
+   "venue": "Science Education",
+   "type": "article",
+   "abstract": "Drawing on sociolinguistics research regarding common beliefs and justifications about language, we applied notions of language ideology to an analysis of the formative assessment practices of secondary science teachers from linguistically diverse schools. We identified two language ideologies that were demonstrated by teachers as they engaged in the formative assessment of student work. Here, we introduce the terms language‐exclusive ideology and language‐inclusive ideology. A language‐exclusive ideology holds that certain forms of language are expected in a science class, and others are not appropriate. What we have termed a language‐inclusive ideology suggests that multiple forms of language use are acceptable in science classrooms, and this approach finds synergies with the literature on translanguaging, or the integration of multiple languages for complex communicative purposes. We argue that science teacher educators should consider teachers’ language ideologies as they prepare professional development and preservice teacher education curriculum materials, and we discuss potential implications for science education and teacher education. Finally, we call for more explicit consideration of issues of language ideology within the science education community to understand how various approaches to language can provide affordances or barriers to content learning and language development.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/af9f5eebd11cc341f26198583b02860b30ab6e30",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3128346143",
+   "doi": "https://doi.org/10.3390/educsci11020066",
+   "title": "Teachers and Teacher Education: Limitations and Possibilities of Attaining SDG 4 in South Africa",
+   "year": 2021,
+   "cited_by": 88,
+   "authors": [
+    "Toyer Nakidien",
+    "Marcina Singh",
+    "Yusuf Mohamed Sayed"
+   ],
+   "venue": "Education Sciences",
+   "type": "article",
+   "abstract": "As we enter the last ten years leading to the realisation of the Sustainable Development Goals in 2030, African countries are still plagued with poverty and underdevelopment. For most children in Africa, the attainment of Sustainable Development Goal (SDG) 4 will remain elusive. Drawing from two interrelated empirical studies, one focusing on citizenship and social cohesion at high school level and the other on the implementation of assessment for learning at primary school level, it was found that not only are schools not equipped to provide the quality education as set out in SDG 4, but teachers need additional training to give expression to the ideals of SDG 4. In order for this to be adequately addressed, all interested stakeholders—government, business, and NGOs—need to be involved.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3b87da4d7e39c542ec64074e07c682d6348ebfbd",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://www.mdpi.com/2227-7102/11/2/66/pdf?version=1613613694"
+  },
+  {
+   "openalex": "https://openalex.org/W3001322452",
+   "doi": "https://doi.org/10.1111/bjet.12904",
+   "title": "Semiotics, memory and augmented reality: History education with learner‐generated augmentation",
+   "year": 2020,
+   "cited_by": 87,
+   "authors": [
+    "Kenneth Y. T. Lim",
+    "Ryan Lim"
+   ],
+   "venue": "British Journal of Educational Technology",
+   "type": "article",
+   "abstract": "This study describes an approach to history education which leverages augmented reality (AR). Currently, most learning interventions with AR are designed from the paradigm of an expert‐led model of teaching, where the AR artefact is created by a domain expert; under such a paradigm, the learner has limited ownership of the process of artefact production. The project reported in this paper aimed to broaden the application of AR in education, specifically to history education, by exploring the affordances of such technology in mediating student‐led learning activities, using an approach known as learner‐generated augmentation. The current Singapore Secondary History syllabus adopts an inquiry‐based approach. The need to memorize key facts is still an important part in formulating historical arguments. The study involved the design of a learning activity to help students memorize historical information more effectively by building upon the established memory technique of Memory Palace/method of loci. In this activity, students used a free AR mobile application— Just a Line —to sketch out memory palaces of key information from a prose passage. This activity was trialled on student‐teachers who are majoring in History at the National Institute of Education, Singapore. After they had sketched their memory palaces in three dimensions, they were interviewed on their experience. Samples of their learning artefacts (their sketches) and analyses of their comments, are reported. No claim is made with respect to the absolute efficacy of the approach, given the limited number of participants in the study. The intent of this paper is instead to invite exploration and debate around the wider affordances of AR for learning. Practitioner Notes What is already known about this topic So far, initiatives which use augmented reality (AR) in learning have been designed from the paradigm of an expert‐led, rather than student‐centred, model of teaching. The learner‐generated augmentation approach offers a possible way of designing student‐centred learning interventions with AR technology. One of the known challenges of learning history is the accurate recall of historical facts. Memory palace/method of loci is one strategy that can be used to aid memorization, but it suffers from certain limitations. What this paper adds The study described in this paper aims to address the challenges of accurately recalling historical facts, through the use of freely‐available cross‐platform AR s",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/dced5f0bd96e9cd20fbaffb63f0af961e26c0585",
+   "tldr": "The study involves the design of a learning activity to help students memorize historical information more effectively by building upon the established memory technique of Memory Palace/method of loci, and demonstrates the feasibility of applying the Learner-Generated Augmentation approach to subject disciplines such as the Social Sciences, which emphasize the socially-constructed interpretation of events.",
+   "influential": 0,
+   "oa_pdf": "https://repository.nie.edu.sg/bitstreams/341a500e-616f-433c-af74-2fd385895e32/download"
+  },
+  {
+   "openalex": "https://openalex.org/W4220663641",
+   "doi": "https://doi.org/10.1016/j.ijme.2022.100635",
+   "title": "Students’ attitude: Key to understanding the improvement of their academic RESULTS in a flipped classroom environment",
+   "year": 2022,
+   "cited_by": 83,
+   "authors": [
+    "Carmen Ruíz Jiménez",
+    "Rocío Martínez Jiménez",
+    "Ana Licerán Gutiérrez",
+    "Elia García Martí"
+   ],
+   "venue": "The International Journal of Management Education",
+   "type": "article",
+   "abstract": "The flipped classroom model has been shown in recent years to have a positive effect on students' motivation and academic performance. In this paper, we analyze the perception that students of six undergraduate subjects at University of Jaén (Spain) have of the subjects’ formative assessment and their attitude towards this new teaching-learning model. In addition, we analyze whether both variables influence their perception of achieving better academic results. The results of our study show that both aspects (formative assessment perception and attitude) explain students' perception of outcomes. It leads us to conclude that students' attitude is a key element of fostering more and better learning that improves their performance. In this way, our results provide further evidence for the literature on the positive effects of the flipped classroom on the teaching-learning process at the university level for students, teachers and scholars.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bfd5df3118378fa10e0e40522a8700d61b84e731",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S1472811722000374/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4226143743",
+   "doi": "https://doi.org/10.1016/j.ijer.2022.101964",
+   "title": "Rubrics and formative assessment in K-12 education: A scoping review of literature",
+   "year": 2022,
+   "cited_by": 83,
+   "authors": [
+    "Narelle English",
+    "Pamela Robertson",
+    "Shelley Gillis",
+    "Lorraine E. Graham"
+   ],
+   "venue": "International Journal of Educational Research",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d184b32e69c663f2f2c7bf886d81909bba6c696a",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4406482657",
+   "doi": "https://doi.org/10.1111/jcal.13123",
+   "title": "AI ‐Based Adaptive Feedback in Simulations for Teacher Education: An Experimental Replication in the Field",
+   "year": 2025,
+   "cited_by": 82,
+   "authors": [
+    "Elisabeth Bauer",
+    "Michael Sailer",
+    "Frank Niklas",
+    "Samuel Greiff",
+    "Sven Sarbu‐Rothsching",
+    "Jan M. Zottmann",
+    "Jan Kiesewetter",
+    "Matthias J. Stadler",
+    "Martin Rudolf Fischer",
+    "Tina Seidel",
+    "Detlef Urhahne",
+    "Maximilian Sailer",
+    "Frank Fischer"
+   ],
+   "venue": "Journal of Computer Assisted Learning",
+   "type": "article",
+   "abstract": "Background Artificial intelligence, particularly natural language processing (NLP), enables automating the formative assessment of written task solutions to provide adaptive feedback automatically. A laboratory study found that, compared with static feedback (an expert solution), adaptive feedback automated through artificial neural networks enhanced preservice teachers' diagnostic reasoning in a digital case‐based simulation. However, the effectiveness of the simulation with the different feedback types and the generalizability to field settings remained unclear. Objectives We tested the generalizability of the previous findings and the effectiveness of a single simulation session with either feedback type in an experimental field study. Methods In regular online courses, 332 preservice teachers at five German universities participated in one of three randomly assigned groups: (1) a simulation group with NLP‐based adaptive feedback, (2) a simulation group with static feedback and (3) a no‐simulation control group. We analysed the effect of the simulation with the two feedback types on participants' judgement accuracy and justification quality. Results and Conclusions Compared with static feedback, adaptive feedback significantly enhanced justification quality but not judgement accuracy. Only the simulation with adaptive feedback significantly benefited learners' justification quality over the no‐simulation control group, while no significant differences in judgement accuracy were found. Our field experiment replicated the findings of the laboratory study. Only a simulation session with adaptive feedback, unlike static feedback, seems to enhance learners' justification quality but not judgement accuracy. Under field conditions, learners require adaptive support in simulations and can benefit from NLP‐based adaptive feedback using artificial neural networks.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/05c96264711aa57d32c2d30d3540e589a2b73a10",
+   "tldr": "A field experiment analysed the effect of the simulation with the two feedback types on participants' judgement accuracy and justification quality and found that only a simulation session with adaptive feedback, unlike static feedback, seems to enhance learners' justification quality but not judgement accuracy.",
+   "influential": 1,
+   "oa_pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jcal.13123"
+  }
+ ]
+}

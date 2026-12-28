@@ -1,0 +1,225 @@
+{
+  "id": "m-discourse",
+  "overview": [
+    "Leading a mathematics discussion means more than letting students share answers. Stein and colleagues point out that cognitively demanding tasks lead students down varied and often unanticipated paths, and that teachers must make sense of those approaches and connect them to the mathematics the lesson is meant to develop, which research suggests is difficult for most teachers (W1983811012). Their five practices (anticipating, monitoring, selecting, sequencing and connecting) break that work into parts a novice can plan for (W593054344). Hufferd-Ackles, Fuson and Sherin describe a parallel trajectory for the classroom community itself, tracing growth in questioning, explaining mathematical thinking, the sources of mathematical ideas and responsibility for learning (W2081999062). Boerst, Sleep and Ball show how leading a discussion can be decomposed so that prospective elementary teachers can study and rehearse its parts in a methods course (W290784876).",
+    "Questioning sits inside this practice. In four urban elementary classrooms, Webb and colleagues found that of the many moves teachers used, only probing students' explanations to uncover details of their thinking was strongly related to how much students explained in small groups (W2060788913). Observation studies suggest that high-quality discussion is uncommon: IQA ratings in one district found well-chosen tasks but little high-quality whole-group discussion (W2131855198), and beginning middle school teachers in a two-year study showed low levels of discussion quality (W2469390846). Discussion quality also depends on what comes before it; in 165 middle-grades classrooms, lessons whose task setup built common language and kept cognitive demand had higher-quality concluding discussions (W2409015857)."
+  ],
+  "measured": [
+    {
+      "tool": "iqa",
+      "how": "The Accountable Talk rubrics rate the quality of whole-class discussion from live or video observation, alongside the Academic Rigor rubrics for tasks. A single-case study used IQA ratings and descriptors to structure feedback to a preservice teacher, and reliability work suggests about three observations can be enough under some conditions.",
+      "cites": [
+        "W2131855198",
+        "W2346644144",
+        "W2995749244"
+      ]
+    },
+    {
+      "tool": "mcop2",
+      "how": "Observers rate 16 items on Teacher Facilitation and Student Engagement subscales from a live or video lesson; a comparison of instruments found discourse-related practices represented to a similar degree in MCOP2, RTOP and MQI. One study scored PSTs' teaching video with the MCOP2 to see how they engaged students in the Standards for Mathematical Practice.",
+      "cites": [
+        "W2663355466",
+        "W4296495534",
+        "W4296874611"
+      ]
+    },
+    {
+      "tool": "mqi",
+      "how": "The Student Participation in Meaning-Making and Reasoning dimension rates whether students explain, justify and reason, and Working with Students and Mathematics rates how the teacher responds to student ideas; both are coded segment by segment from video. A small study used a revised MQI to compare pre-service and in-service teachers on these dimensions.",
+      "cites": [
+        "W4254999541",
+        "W2602923306",
+        "W2600654447"
+      ]
+    },
+    {
+      "tool": "fivepractices",
+      "how": "Not a rating scale: programs build local rubrics or coding schemes from the five practices to score lesson plans, rehearsals and discussion transcripts. Studies have coded PSTs' plans and enactments for each practice, and coded the connections they make as superficial, procedural or conceptual.",
+      "cites": [
+        "W593054344",
+        "W4323644658",
+        "W3011737708"
+      ]
+    },
+    {
+      "tool": "talkmoves",
+      "how": "Lesson audio is transcribed and each utterance is classified automatically into ten teacher and student talk moves drawn from accountable talk theory, with a private report returned to the teacher. Related models detect funneling versus focusing questions.",
+      "cites": [
+        "W3203068943",
+        "W3164182456",
+        "W4287890998",
+        "W4391491233"
+      ]
+    },
+    {
+      "tool": "practical",
+      "how": "Brief student surveys given at the end of a lesson ask about students' experience of the whole-class discussion and are returned quickly to teachers and coaches. Harvested work on how mathematics teachers interpret such student-perception data appears only by title.",
+      "cites": [
+        "W4412673449",
+        "W4406047784"
+      ]
+    },
+    {
+      "tool": "equip",
+      "how": "An observer or the teacher codes each student contribution to a discussion (for example, its length and type) and the web app disaggregates the results by race, gender and other markers. It shows who gets to talk, not the mathematical quality of the talk.",
+      "cites": [
+        "W2886245094",
+        "W4379653170"
+      ]
+    },
+    {
+      "tool": "rehearsal",
+      "how": "Coached rehearsals of discussions are not scored instruments, but they let teacher educators see and coach discussion moves in the moment. Designs include coaching through questions and planted student errors to practice responding to errors in whole-class discussion.",
+      "cites": [
+        "W2102143840",
+        "W2313200263",
+        "W3049496651"
+      ]
+    },
+    {
+      "tool": "spt",
+      "how": "Standardized performance tasks in an avatar-based simulated classroom ask PSTs to lead an argumentation-focused discussion with student avatars voiced by a trained person following set profiles; performances are scored and compared over time.",
+      "cites": [
+        "W3080615502",
+        "W4313364577"
+      ]
+    },
+    {
+      "tool": "mscan",
+      "how": "Trained observers rate the Mathematical Discourse Community and Explanation and Justification dimensions, among others, from video or live lessons. A study of beginning teachers' number talks used M-Scan scores to judge how ambitious the lessons were.",
+      "cites": [
+        "W2080472970",
+        "W4387672382"
+      ]
+    },
+    {
+      "tool": null,
+      "name": "Formative assessment of leading mathematics discussions (Shaughnessy, Garcia and O'Neill)",
+      "how": "A decomposition of leading problem-based discussions was used to design an assessment, with tools for making sense of the evidence; it was tried with nine first-year teachers from different programs.",
+      "cites": [
+        "W3174297554"
+      ]
+    },
+    {
+      "tool": null,
+      "name": "Math-Talk Learning Community levels",
+      "how": "Developmental levels for teacher and student roles in questioning, explaining, sources of ideas and responsibility for learning, derived from a year-long case study; usable as a descriptive rubric.",
+      "cites": [
+        "W2081999062"
+      ]
+    },
+    {
+      "tool": null,
+      "name": "Conversational uptake measure (M-Powering Teachers)",
+      "how": "A natural language processing measure of how often a teacher builds on student contributions, validated on math classroom transcripts and used to give automated feedback.",
+      "cites": [
+        "W3169947649",
+        "W3208686870"
+      ]
+    },
+    {
+      "tool": null,
+      "name": "Classroom Discourse Analyzer",
+      "how": "A visualization tool that codes talk moves in lesson video and displays discourse patterns for reflection; used in a randomized trial of video-based PD and with a preservice teacher.",
+      "cites": [
+        "W3043864305",
+        "W4408241215"
+      ]
+    },
+    {
+      "tool": null,
+      "name": "Coding schemes for PSTs' questions",
+      "how": "Researchers have built category systems for the questions PSTs ask in diagnostic interviews and lessons, including subtypes of probing questions coded from video of 29 student teachers' lessons.",
+      "cites": [
+        "W1480969899",
+        "W2620052421"
+      ]
+    }
+  ],
+  "pst_research": [
+    {
+      "heading": "Decomposing and rehearsing discussion in methods courses",
+      "paragraphs": [
+        "Much of the PST work uses Grossman and colleagues' pedagogies of practice. Boerst, Sleep and Ball analyzed a methods course in which leading a discussion was decomposed into smaller tasks that novices could articulate, study and rehearse while also learning why the work is done (W290784876). Ghousseini and Herbst examined the opportunities such pedagogies create for learning about classroom discussions (W2079403177), and Tyminski and colleagues used representations, decompositions and approximations to support prospective elementary teachers in organizing discussions (W2025182842); both are in the harvest without abstracts.",
+        "Rehearsals are the most common approximation. Lampert and colleagues analyzed what teacher educators and novices do during rehearsals and where those interactions create opportunities to learn ambitious teaching (W2102143840), building on earlier design work in elementary mathematics methods (W305071837). Averill and colleagues found that coaching through questions during rehearsals enhanced student teachers' participation and helped them reflect and try strategies, especially for orchestrating discussion, although it lengthened rehearsals (W2313200263). Campbell, Baldinger and Graif used planted errors so that secondary candidates could practice responding to errors in discussion, and showed how the design of the planted errors affected how authentic the student voice felt (W3049496651). A 2026 course design sequences number talks and then microteaches as a three-stage rehearsal arc for eliciting thinking, using the five practices and talk moves (W7138135578). These studies describe what happens in rehearsals; few measure how individual PSTs' discussion skill changes."
+      ]
+    },
+    {
+      "heading": "Planning and connecting with the five practices",
+      "paragraphs": [
+        "Studies that follow PSTs through planning and teaching with the five practices agree that the later practices are hardest. Gil and colleagues noticed that after strategies were presented, many PSTs did not know how to move the lesson forward; in an action research course focused on connecting, they coded PSTs' connections and found fewer superficial and more procedural and conceptual connections as the course went on (W3011737708). Three Turkish middle school PSTs in lesson study did not include all five practices at first and added most of them over three cycles, but sequencing remained difficult (W4323644658). Rupe and Borowski describe a three-part lesson-planning sequence for elementary PSTs built on the framework (W4226217836), and Larsson proposes broadening the connecting practice to include arguing (W2194218220). The evidence is mostly small qualitative studies using local coding schemes, so there is no common measure of growth."
+      ]
+    },
+    {
+      "heading": "Simulations and automated feedback on discussion",
+      "paragraphs": [
+        "Simulated classrooms let every candidate face the same students. Mikeska and Howell built four performance tasks in which elementary PSTs led argumentation-focused discussions with five student avatars (W3080615502), and a later study found statistically significant growth in PSTs' ability to facilitate argumentation-focused discussions when simulations were integrated into methods courses (W4313364577). Webel and Conner used web-based storyboard simulations so that 54 PSTs could construct, select and analyze questions in response to student thinking, and describe how different scenarios prompted different revisions to their ideas about questioning (W2753452968).",
+        "AI-driven tools are newer. In a randomized pre/post study with 50 PSTs, Lee, Son and Yeo compared a responsive chatbot 'student' with a non-responsive one; the authors conclude such chatbots hold promise for responsive teaching but call for research on long-term effects (W4404208805). In an AI-supported virtual reality simulation, PSTs used responsive talk moves but struggled to move from authoritative, teacher-centered talk to responsive discussion (W4402484204). A single-case study found that video-based PD with a discourse analyzer improved one PST's use of lower-order talk moves (W4408241215), and a fine-tuned language model has been used to compare PSTs' and expert teachers' dialogue patterns in secondary mathematics (W4417413019). Most automated discourse tools were validated with in-service teachers, so their accuracy and usefulness for novices is largely untested."
+      ]
+    },
+    {
+      "heading": "Questioning in interviews and field lessons",
+      "paragraphs": [
+        "An older strand studies PSTs' questions in one-on-one diagnostic interviews, which isolate questioning from classroom management (W1480969899, W1995228301). In a Turkish study, 39 third-year PSTs prepared and conducted clinical interviews with a student, and their questioning skills and the knowledge of students they gained were generally judged not adequate (W4416239925). In field lessons, Hähkiöniemi coded the probing questions of 29 Finnish student teachers and found those using GeoGebra asked slightly more conceptual probing questions during the explore phase (W2620052421). Observation protocols are also used with individual candidates: IQA-based feedback over three cycles was followed by higher Academic Rigor and Accountable Talk ratings for one preservice teacher (W2995749244), and MCOP2 scoring of secondary PSTs' teaching video pointed to Standards for Mathematical Practice that methods courses could support more (W4296874611)."
+      ]
+    }
+  ],
+  "outcomes": [
+    "Links between discussion practice and student learning come mostly from in-service studies. Probing students' explanations was the teacher practice most strongly related to students' explaining in small groups (W2060788913), and Ing, Webb and Franke examined student participation as a possible link between teacher practices and achievement (W1055149762, W2751819791; titles only in the harvest). In a randomized trial, a year-long video-based PD program using the Classroom Discourse Analyzer increased teachers' productive talk moves, and their 882 students had higher mathematics achievement than comparison students (d = 0.24) (W3043864305). Teachers' uptake of student contributions has been linked to higher student achievement (W3169947649), and automated uptake feedback raised instructors' uptake by 13% in a large online computer science course, with suggestive effects on student satisfaction (W3208686870). In a German video study of 18 classes, the quality dimensions enacted through teacher-student interaction, including Use of Student Contributions, Agency, Equitable Access and Discursive Demand, had an additional effect on students' achievement (W4225161380).",
+    "Evidence that connects preparation to later discussion practice is thin. In a two-year study of 45 beginning middle school teachers, discussion quality was low, but more weeks of mathematics student teaching was consistently related to more rigorous instruction (W2469390846). Among beginning teachers' number talks, the more ambitious lessons on the M-Scan were those in which teachers supported several students to engage with another student's strategy rather than simply share their own (W4387672382). The formative assessment of leading discussions was piloted with first-year teachers, not tied to student outcomes (W3174297554). No harvested study follows PSTs' measured discussion skill from a program into their students' learning."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W1983811012",
+      "why": "The five practices model for orchestrating discussions"
+    },
+    {
+      "openalex": "https://openalex.org/W290784876",
+      "why": "Decomposing discussion leading for a PST methods course"
+    },
+    {
+      "openalex": "https://openalex.org/W2102143840",
+      "why": "How rehearsals support novice learning of ambitious teaching"
+    },
+    {
+      "openalex": "https://openalex.org/W2081999062",
+      "why": "Math-Talk Learning Community levels"
+    },
+    {
+      "openalex": "https://openalex.org/W2060788913",
+      "why": "Probing explanations linked to student explaining"
+    },
+    {
+      "openalex": "https://openalex.org/W3174297554",
+      "why": "A formative assessment of leading discussions"
+    },
+    {
+      "openalex": "https://openalex.org/W4313364577",
+      "why": "Simulations produced growth in PSTs' discussion facilitation"
+    },
+    {
+      "openalex": "https://openalex.org/W3011737708",
+      "why": "PSTs' connections after presenting strategies"
+    },
+    {
+      "openalex": "https://openalex.org/W3043864305",
+      "why": "RCT: discourse PD raised talk moves and achievement"
+    },
+    {
+      "openalex": "https://openalex.org/W3203068943",
+      "why": "TalkMoves dataset behind automated feedback"
+    },
+    {
+      "openalex": "https://openalex.org/W2469390846",
+      "why": "Beginning teachers' discussion quality and student teaching"
+    }
+  ],
+  "verify": [
+    "Exact IQA Accountable Talk rubric names and levels were not in the harvested abstracts; check the toolkit before naming them.",
+    "MCOP2 item wording on discourse was not in the abstracts; check the validation article.",
+    "Practical measures of whole-class discussion (student surveys) are described from the catalog entry; the harvested papers on them (W4412673449) have no abstract. Confirm items and the project name before citing details.",
+    "Lee, Son and Yeo (W4404208805): the abstract excerpt and TLDR do not report effect sizes; check results before stating effects.",
+    "Ing, Webb and Franke (W1055149762) and Webb et al. 2017 (W2751819791) are cited by title only; check findings before summarizing.",
+    "The uptake RCT (W3208686870) was in an online computer science course, not K-12 mathematics."
+  ]
+}

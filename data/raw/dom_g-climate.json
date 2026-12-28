@@ -1,0 +1,1956 @@
+{
+ "id": "g-climate",
+ "query": "((\"emotional support\" OR \"teacher-student relationships\" OR \"teacher–student relationships\" OR \"classroom climate\" OR \"student support\" OR \"supportive climate\")) AND (teacher OR teachers OR teaching)",
+ "harvested": "2026-12-28",
+ "counts": {
+  "pst": 2579,
+  "pst_measure": 929,
+  "outcomes": 2716,
+  "recent": 1566
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W2114816869",
+   "doi": "https://doi.org/10.1111/j.1467-8624.2005.00889.x",
+   "title": "Can Instructional and Emotional Support in the First-Grade Classroom Make a Difference for Children at Risk of School Failure?",
+   "year": 2005,
+   "cited_by": 2558,
+   "authors": [
+    "Bridget K. Hamre",
+    "Robert C. Pianta"
+   ],
+   "venue": "Child Development",
+   "type": "article",
+   "abstract": "This study examined ways in which children's risk of school failure may be moderated by support from teachers. Participants were 910 children in a national prospective study. Children were identified as at risk at ages 5-6 years on the basis of demographic characteristics and the display of multiple functional (behavioral, attention, academic, social) problems reported by their kindergarten teachers. By the end of first grade, at-risk students placed in first-grade classrooms offering strong instructional and emotional support had achievement scores and student-teacher relationships commensurate with their low-risk peers; at-risk students placed in less supportive classrooms had lower achievement and more conflict with teachers. These findings have implications for understanding the role that classroom experience may play in pathways to positive adaptation.",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e9726bf04e16e6e8d28f25790a129a0fac7c4864",
+   "tldr": "Analysis of ways in which children's risk of school failure may be moderated by support from teachers found at-risk students placed in first-grade classrooms offering strong instructional and emotional support had achievement scores and student-teacher relationships commensurate with their low-risk peers.",
+   "influential": 124,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W103971623",
+   "doi": "https://doi.org/10.1007/978-1-4614-2018-7_17",
+   "title": "Teacher-Student Relationships and Engagement: Conceptualizing, Measuring, and Improving the Capacity of Classroom Interactions",
+   "year": 2012,
+   "cited_by": 1897,
+   "authors": [
+    "Robert C. Pianta",
+    "Bridget K. Hamre",
+    "Joseph P. Allen"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/530dec0c538bef5671ae51c152a7ebe5388cc2cf",
+   "tldr": null,
+   "influential": 57,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2151153777",
+   "doi": "https://doi.org/10.1086/501484",
+   "title": "Teachers as Facilitators: What Autonomy‐Supportive Teachers Do and Why Their Students Benefit",
+   "year": 2006,
+   "cited_by": 1536,
+   "authors": [
+    "Johnmarshall Reeve"
+   ],
+   "venue": "The Elementary School Journal",
+   "type": "article",
+   "abstract": "Students are sometimes proactive and engaged in classroom learning activities, but they are also sometimes only reactive and passive. Recognizing this, in this article I argue that students’ classroom engagement depends, in part, on the supportive quality of the classroom climate in which they learn. According to the dialectical framework within self‐determination theory, students possess inner motivational resources that classroom conditions can support or frustrate. When teachers find ways to nurture these inner resources, they adopt an autonomy‐supportive motivating style. After articulating what autonomy‐supportive teachers say and do during instruction, I discuss 3 points: teachers can learn how to be more autonomy supportive toward students; teachers most engage students when they offer high levels of both autonomy support and structure; and an autonomy‐supportive motivating style is an important element to a high‐quality teacher‐student relationship.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3d01270ddf392a3cae403f248e3cab1b537b1cc9",
+   "tldr": null,
+   "influential": 123,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3127734604",
+   "doi": "https://doi.org/10.1080/00461520.2020.1862657",
+   "title": "Autonomy-supportive teaching: Its malleability, benefits, and potential to improve educational practice",
+   "year": 2021,
+   "cited_by": 1275,
+   "authors": [
+    "Johnmarshall Reeve",
+    "Sung Hyeon Cheon"
+   ],
+   "venue": "Educational Psychologist",
+   "type": "article",
+   "abstract": "Autonomy-supportive teaching is the adoption of a student-focused attitude and an understanding interpersonal tone that enables the skillful enactment of seven autonomy-satisfying instructional behaviors to serve two purposes—support intrinsic motivation and support internalization. Using self-determination theory principles and empirical findings, researchers have developed and implemented numerous teacher-focused and methodologically-rigorous interventions to provide teachers with the professional developmental experience they need to learn how to become more autonomy supportive. The findings from 51 autonomy-supportive teaching interventions (including 38 randomized control trials) collectively show that (1) teachers can learn how to become more autonomy supportive during instruction (autonomy-supportive teaching is malleable) and, once learned, (2) this greater autonomy-supportive teaching produces a wide range of educationally important student, teacher, and classroom climate benefits (autonomy-supportive teaching is beneficial). Recognizing this, the article shows how the recent surge in autonomy-supportive intervention research has advanced the conceptual understanding of the nature of autonomy-supportive teaching and clarified its potential to improve educational practice.",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/cfd1067519f6e0be628b63656546027cd9d2ebe2",
+   "tldr": null,
+   "influential": 61,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1635903853",
+   "doi": "https://doi.org/10.4324/9781315885025",
+   "title": "Visible Learning and the Science of How We Learn",
+   "year": 2013,
+   "cited_by": 1256,
+   "authors": [
+    "John A. C. Hattie",
+    "Gregory C. R. Yates"
+   ],
+   "venue": "Routledge eBooks",
+   "type": "book",
+   "abstract": "On publication in 2009 John Hattie’s Visible Learning presented the biggest ever collection of research into what actually work in schools to improve children’s learning. Not what was fashionable, not what political and educational vested interests wanted to champion, but what actually produced the best results in terms of improving learning and educational outcomes. It became an instant bestseller and was described by the TES as revealing education’s ‘holy grail’. Now in this latest book, John Hattie has joined forces with cognitive psychologist Greg Yates to build on the original data and legacy of the Visible Learning project, showing how it’s underlying ideas and the cutting edge of cognitive science can form a powerful and complimentary framework for shaping learning in the classroom and beyond. Visible Learning and the Science of How We Learn explains the major principles and strategies of learning, outlining why it can be so hard sometimes, and yet easy on other occasions. Aimed at teachers and students, it is written in an accessible and engaging style and can be read cover to cover, or used on a chapter-by-chapter basis for essay writing or staff development. The book is structured in three parts – ‘learning within classrooms’, ‘learning foundations’, which explains the cognitive building blocks of knowledge acquisition and ‘know thyself’ which explores, confidence and self-knowledge. It also features extensive interactive appendices containing study guide questions to encourage critical thinking, annotated bibliographic entries with recommendations for further reading, links to relevant websites and YouTube clips. Throughout, the authors draw upon the latest international research into how the learning process works and how to maximise impact on students, covering such topics as: teacher personality; expertise and teacher-student relationships; how knowledge is stored and the impact of cognitive load; thinking fast and thinking slow; the psychology of self-control; the role of conversation at school and at home; invisible gorillas and the IKEA effect; digital native theory; myths and fallacies about how people learn. This fascinating book is aimed at any student, teacher or parent requiring an up-to-date commentary on how research into human learning processes can inform our teaching and what goes on in our schools. It takes a broad sweep through findings stemming mainly from social and cognitive psychology and presents them in a useable format f",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/44d67037e838f65f41dab2b55ca0c8d5db5730e7",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2588419425",
+   "doi": "https://doi.org/10.1037/edu0000187",
+   "title": "Impacts of the CARE for Teachers program on teachers’ social and emotional competence and classroom interactions.",
+   "year": 2017,
+   "cited_by": 1028,
+   "authors": [
+    "Patricia A. Jennings",
+    "Joshua L. Brown",
+    "Jennifer L. Frank",
+    "Sebrina L. Doyle Fosco",
+    "Yoonkyung Oh",
+    "Regin Davis",
+    "Damira S. Rasheed",
+    "Anna DeWeese",
+    "Anthony A. DeMauro",
+    "Heining Cham",
+    "Mark T. Greenberg"
+   ],
+   "venue": "Journal of Educational Psychology",
+   "type": "article",
+   "abstract": "Understanding teachers’ stress is of critical importance to address the challenges in today’s educational climate. Growing numbers of teachers are reporting high levels of occupational stress, and high levels of teacher turnover are having a negative impact on education quality. Cultivating Awareness and Resilience in Education (CARE for Teachers) is a mindfulness-based professional development program designed to promote teachers’ social and emotional competence and improve the quality of classroom interactions. The efficacy of the program was assessed using a cluster randomized trial design involving 36 urban elementary schools and 224 teachers. The CARE for Teachers program involved 30 hr of in-person training in addition to intersession phone coaching. At both pre- and postintervention, teachers completed self-report measures and assessments of their participating students. Teachers’ classrooms were observed and coded using the Classroom Assessment Scoring System (CLASS). Analyses showed that CARE for Teachers had statistically significant direct positive effects on adaptive emotion regulation, mindfulness, psychological distress, and time urgency. CARE for Teachers also had a statistically significant positive effect on the emotional support domain of the CLASS. The present findings indicate that CARE for Teachers is an effective professional development both for promoting teachers’ social and emotional competence and increasing the quality of their classroom interactions. (PsycINFO Database Record (c) 2017 APA, all rights reserved)",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/baa7569720a199298f0f0d4582e35d1e87a7c656",
+   "tldr": null,
+   "influential": 48,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2053664094",
+   "doi": "https://doi.org/10.1016/j.tate.2006.07.011",
+   "title": "Preservice teachers’ culturally responsive teaching self-efficacy and outcome expectancy beliefs",
+   "year": 2006,
+   "cited_by": 884,
+   "authors": [
+    "Kamau Oginga Siwatu"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0f76e85b9211da9f48497ace3cab0f88c6b0d899",
+   "tldr": null,
+   "influential": 102,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2100333175",
+   "doi": "https://doi.org/10.1111/j.1750-8606.2012.00238.x",
+   "title": "Mindfulness Training and Teachers' Professional Development: An Emerging Area of Research and Practice",
+   "year": 2012,
+   "cited_by": 834,
+   "authors": [
+    "Robert W. Roeser",
+    "Ellen A. Skinner",
+    "Jeffry Beers",
+    "Patricia A. Jennings"
+   ],
+   "venue": "Child Development Perspectives",
+   "type": "article",
+   "abstract": "This article focuses on how mindfulness training (MT) programs for teachers, by cultivating mindfulness and its application to stress management and the social-emotional demands of teaching, represent emerging forms of teacher professional development (PD) aimed at improving teaching in public schools. MT is hypothesized to promote teachers' “habits of mind,” and thereby their occupational health, well-being, and capacities to create and sustain both supportive relationships with students and classroom climates conducive to student engagement and learning. After defining mindfulness and its potential applications in teacher education and PD, this article discusses emerging MT programs for teachers, a logic model outlining potential MT program effects in educational settings, and directions for future research.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/dad42be9bf7b20ab769e40dcbd89c6c9b515605f",
+   "tldr": null,
+   "influential": 33,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1567048252",
+   "doi": null,
+   "title": "The Classroom Climate: A Chilly One for Women?",
+   "year": 1982,
+   "cited_by": 749,
+   "authors": [
+    "Roberta M. Hall",
+    "Bernice R. Sandler"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "report",
+   "abstract": "The subtle or overt ways in which women and men students are often treated differently are discussed, and actions that can be taken to create a learning climate that fosters the intellectual growth of all students are identified. Information was obtained from several kinds of sources, including empirical studies of postsecondary and other classrooms, reports and surveys, and responses to requests for information. Topics include the following: how a \"chilly\" climate for women affects all students and can interfere with the educational process; devaluation and the postsecondary learning climate; experiences in early schooling; experiences in society and everyday inequities; everyday inequities in the postsecondary setting and in individual student-teacher interchange; the power of words and the classroom's silent language; everyday inequities in talk that may be carried into the classroom; ways of conducting discussion that can discourage women students; groups of women who may be especially affected, including women graduate students, women in traditionally \"masculine\" fields, women minority students, and older women students. Policy and general recommendations are offered along with recommendations for the following parties: presidents, deans, department chairs, student affairs personnel, faculty, women students and special groups of women students, and professional associations and organizations. Recommendations regarding curriculum, promotion of institutional research, faculty development programs, and classroom climate issues are also presented. A selected list of areas for further research, a student-faculty communication checklist, and a student perception questionnaire are appended.",
+   "groups": [
+    "pst"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2081278417",
+   "doi": "https://doi.org/10.1111/1467-9507.00119",
+   "title": "Social‐emotional Classroom Climate in Child Care, Child‐Teacher Relationships and Children’s Second Grade Peer Relations",
+   "year": 2000,
+   "cited_by": 734,
+   "authors": [
+    "Carollee H. Howes"
+   ],
+   "venue": "Social Development",
+   "type": "article",
+   "abstract": "We used a five‐year longitudinal study of children’s teacher‐child relationships and social‐emotional competence to examine the relative contributions of preschool social‐emotional climate and early individual child‐teacher relationships and behavior problems in predicting second grade social competence with peers. Three hundred and seven children (152 girls) had complete second grade data on peer social competence. We used the Peer Play Scale to measure the climate of peer social competence in preschool classrooms. We used the Classroom Behavior Inventory to measure behavior problems and the Student‐Teacher Relationship Scale to measure child‐teacher relationship quality at both the classroom and individual level. Children’s second grade social competence with peers could be predicted by preschool classroom social‐emotional climate, four‐year‐old behavior problems and child‐teacher relationship quality, and contemporary child‐teacher relationship quality. The particular pattern of these predictors differed by aspect of social competence with peers.",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/fad10179d6cb72e932745af572bff56b3f5bb8b8",
+   "tldr": null,
+   "influential": 65,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2007687240",
+   "doi": "https://doi.org/10.2224/sbp.2002.30.5.485",
+   "title": "TEACHER CHARACTERISTICS AS PREDICTORS OF TEACHER-STUDENT RELATIONSHIPS: STRESS, NEGATIVE AFFECT, AND SELF-EFFICACY",
+   "year": 2002,
+   "cited_by": 604,
+   "authors": [
+    "Jina S. Yoon"
+   ],
+   "venue": "Social Behavior and Personality: An International Journal",
+   "type": "article",
+   "abstract": "Students' misbehavior has been consistently linked to teachers' reports of stress. The purpose of this study was to investigate whether or not teacher stress, negative affect, and self-efficacy predict the quality of student-teacher relationships. Participants included 113 elementary (K-5th) teachers in a metropolitan area in the United States. A survey method was used to measure teacher perceptions in working with difficult students and their relationships with students. Negative teacher-student relationships were predicted by teacher stress. Significant correlations were found among negative affect, teacher stress and negative relationships. Implications for teacher support and continuing education issues are discussed.",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8232ea3fdf65ce3c3d1913f78fff2d45545fa20f",
+   "tldr": null,
+   "influential": 34,
+   "oa_pdf": "https://doi.org/10.2224/sbp.2002.30.5.485"
+  },
+  {
+   "openalex": "https://openalex.org/W2028113924",
+   "doi": "https://doi.org/10.1177/002248702237397",
+   "title": "The Role of Empathy in Teaching Culturally Diverse Students: A Qualitative Study of Teachers’ Beliefs",
+   "year": 2002,
+   "cited_by": 559,
+   "authors": [
+    "Gretchen McAllister",
+    "Jacqueline Jordan Irvine"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "This study provides a description of 34 practicing teachers’ beliefs regarding the role of empathy as an attribute in their effectiveness with culturally diverse students. Empathy involves cognitive, affective, and behavioral components that teachers believed were manifested in their practice. All of these teachers had participated in a multicultural professional development program geared to fostering culturally responsive practice. Through a content analysis of more than 125 documents, three themes in teachers’practices emerged: more positive interactions with culturally diverse students, more supportive classroom climates, and more student-centered practices. In addition, teachers discussed their most valuable learning experiences in the professional development course. These included a cross-cultural simulation, cultural immersion trips, and their own experiences as minorities. The results from this study underscore the importance of creating contexts in teacher education and professional development programs in which teachers and preservice teachers use and nurture empathetic dispositions and behaviors.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a76304354a8e42f481d6d516e6eff2d493c9b71b",
+   "tldr": null,
+   "influential": 20,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W16440493",
+   "doi": null,
+   "title": "Components of a Good Practicum Placement: Student Teacher Perceptions.",
+   "year": 2002,
+   "cited_by": 549,
+   "authors": [
+    "Clive M. Beck",
+    "Clare Kosnik"
+   ],
+   "venue": "Teacher education quarterly (Claremont, Calif.)",
+   "type": "article",
+   "abstract": "Investigated student teachers' beliefs about components of good practicum placements. Data from interviews and observations highlighted seven components (e.g., emotional support from, peer relationship with, and collaboration with the associate teacher; flexibility in teaching content and method; feedback from the associate teacher; and heavy but not excessive workload during the practicum).",
+   "groups": [
+    "pst"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2118615626",
+   "doi": null,
+   "title": "Öğretmenlik Mesleğine Yönelik Tutum Ölçeğinin Geçerlik ve Güvenirlik Çalışması",
+   "year": 2006,
+   "cited_by": 519,
+   "authors": [
+    "Mehmet Üstüner"
+   ],
+   "venue": "Educational Administration Theory and Practice journal",
+   "type": "article",
+   "abstract": "The aim of this study was to develop an attitude scale for professional attitude, an important factor in studying organizational behavior in educational organizations. The scale was developed to determine the attitudes of the university students, pursuing a degree in Educational faculty, towards teaching profession. It is a Likert-type scale yielding one factor. A trial scale was initially formed, and was applied to 449 students coming from 11 different teaching programs. According to the Principal Components Analysis, performed for the Construct Validity of the scale, factor loadings of the first factor which was made up of 34 items were varied between .74 and .41, and explained the 30% of the varience. Having examined the total score of the test, and the item-test correlations for each item, the item-test correlation was found to be varying between .42 and .74. The criterion validity value of the scale was found as .89. For the test-retest reliability of the scale, it was given to 116 subjects twice in a 4-week interval, and the correlation between these two test applications was .72. The internal consistency coefficient (Cronbach Alpha) of the scale was .93. Summary The purpose of this research was to develop an attitude scale about vocational attitude which is an important factor in studying organizational behavior in educational settings. The scale was developed in order to measure the attitudes of the students who were already attending a teaching program in university toward teaching profession. Teaching is a term that constitutes a position in educational organizations and a set of behaviors required by the position, and describes the status, duties and relations of this position. When a study is done about being a teacher and teaching profession in regard to organizational behaviors, essentially organizational behaviors of an employee in an educational setting is being searched. As the variables that define teacher's acts in classroom is taken into consideration in the scope of organizational behavior, it would be seen that one of the factors that determine teacher's acts is the aspects of his/her attitudes toward teaching. The concept of attitude is one of the basic topics in studying organizational behavior, because behavior is very much related to attitude. As cited in Kağıtçıbaşı (1999), there are some studies which indicate that attitude shapes behavior by interacting with situational factors (La Piere, 1934; Kunter, Wilkins and Yarrow, 1952)",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4395452762",
+   "doi": "https://doi.org/10.1111/jcal.12988",
+   "title": "AI in teacher education: Unlocking new dimensions in teaching support, inclusive learning, and digital literacy",
+   "year": 2024,
+   "cited_by": 508,
+   "authors": [
+    "Jia Zhang",
+    "Zhuo Zhang"
+   ],
+   "venue": "Journal of Computer Assisted Learning",
+   "type": "article",
+   "abstract": "Background AI can positively influence teaching by offering support for classroom management, creating inclusive learning environments, enhancing digital skills, personalizing teaching methods, and strengthening teacher‐student relationships. Objectives This quantitative research study investigates the opportunities, difficulties, and consequences of incorporating AI into teacher education. Methods Data were collected through structured questionnaires from 202 college students and 68 staff members. The analysis was conducted using SPSS software. Results The study provides a novel contribution by its thorough investigation of the diverse effects of AI on teacher education. It offers beneficial perspectives on the possible benefits and challenges, illuminating the far‐reaching changes that AI could bring to the terrain of learning and instruction and teaching methods in the time yet to come. The research sought to assess the effect of AI adoption in teacher education across five main dimensions: (i) its influence on teaching support and classroom management, (ii) its role in creating inclusive and accessible learning environments, (iii) its contribution to improving teachers' digital literacy and computer skills, and enhancing access to digital teaching resources, (iv) its positive influence on identifying students' learning styles and facilitating the adoption of diverse teaching methods, and (v) its role in strengthening teacher‐student relationships through improved interactions. Conclusion The findings elucidate the promising opportunities that AI presents in the field of teacher education, along with the obstacles that require resolution for the effective fusion of AI educational settings.",
+   "groups": [
+    "pst",
+    "outcomes",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/73e48da5524205dccaf7aef2dcc19709cdb027f5",
+   "tldr": "The findings elucidate the promising opportunities that AI presents in the field of teacher education, along with the obstacles that require resolution for the effective fusion of AI educational settings.",
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2112396146",
+   "doi": "https://doi.org/10.1086/660686",
+   "title": "Longitudinal Effects of Teacher and Student Perceptions of Teacher-Student Relationship Qualities on Academic Adjustment",
+   "year": 2011,
+   "cited_by": 491,
+   "authors": [
+    "Jan N. Hughes"
+   ],
+   "venue": "The Elementary School Journal",
+   "type": "article",
+   "abstract": "The shared and unique effects of teacher and student reports of teacher student relationship quality (TSRQ) in second and third grade on academic self views, behavioral engagement, and achievement the following year were investigated in a sample of 714 academically at-risk students. Teacher and student reports of teacher-student support and conflict showed low correspondence. As a block, teacher and student reports of TSRQ predicted all outcomes, above prior performance on that outcome and background variables. Student reports uniquely predicted school belonging, perceived academic competence, and math achievement. Teacher reports uniquely predicted behavioral engagement and child perceived academic competence. Teacher and student reports of the teacher-student relationship assess largely different constructs that predict different outcomes. Implications of findings for practice and research are discussed.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1febf98e735ea0cf8b9f16f2d16ab6da93ceef94",
+   "tldr": "The shared and unique effects of teacher and student reports of teacher-student relationship quality (TSRQ) in second and third grade on academic self-views, behavioral engagement, and achievement the following year were investigated.",
+   "influential": 48,
+   "oa_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3187925/pdf/nihms220288.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2052211460",
+   "doi": "https://doi.org/10.1016/j.appdev.2010.03.005",
+   "title": "Reciprocal effects of student–teacher and student–peer relatedness: Effects on academic self efficacy",
+   "year": 2010,
+   "cited_by": 444,
+   "authors": [
+    "Jan N. Hughes",
+    "Qi Chen"
+   ],
+   "venue": "Journal of Applied Developmental Psychology",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4240f64a045fbe8bae3e4fc99fd968f64f32aea9",
+   "tldr": "As expected, peer liking and TSRQ exhibited bidirectional effects across the three years and the effect of both T SRQ and the peer relatedness dimensions on academic self efficacy was found to be significant.",
+   "influential": 19,
+   "oa_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3173774/pdf/nihms-193773.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2566005336",
+   "doi": "https://doi.org/10.3389/fpsyg.2016.01988",
+   "title": "Student-Teacher Relationships As a Protective Factor for School Adjustment during the Transition from Middle to High School",
+   "year": 2016,
+   "cited_by": 413,
+   "authors": [
+    "Claudio Longobardi",
+    "Laura Elvira Prino",
+    "Davide Marengo",
+    "Michele Settanni"
+   ],
+   "venue": "Frontiers in Psychology",
+   "type": "article",
+   "abstract": "A robust body of research has identified school transitions during adolescence, and in particular the transition from middle to high school, as one of the riskiest phases for school failure, being characterized by significant social, emotional and behavioral changes. This transition is critical even with respect to academic achievement: in Italy, the highest frequency of school dropout can be observed in the 9th and 10th grades, partly as a consequence of poor adjustment to the new school context. The impact of students' relationships with their teachers may be particularly relevant during critical developmental periods. Indeed, student-teacher relationships have been widely recognized as protective factors in school adjustment and, in case of negative relationships, also as a factor that increases the risk of maladjustment. Positive and affective student-teacher relationships may play an important role in students' adaptation to the school environment, favoring both academic achievement and adaptive behaviors. The aim of this study was to investigate the effects of the quality of teacher-student relationships, as perceived by pupils, on academic achievement, and problem and prosocial behaviors during the relevant school transition. The sample consisted of 122 students (55% female). We employed a self-report questionnaire to collect information on: demographic characteristics, quality of the relationship with teachers, problem and prosocial behaviors, and academic achievement. Students filled in the questionnaires twice: once during the 8th grade and 1 year later, during their first year of high school (9th grade). Regression analyses indicated that both average and varying levels of closeness with teachers significantly predicted changes in academic achievement: A perceived increase in closeness in 9th grade, as well as a higher mean closeness level, was associated with an increase in academic achievement. In turn, an increase in the level of perceived conflict with teachers significantly predicted an increase in conduct problems and hyperactive behaviors. This study supports the significance of student-teacher relationships as a protective factor during students' transition to high-school. Our findings also highlight the importance of relationship quality in preventing students' risk of school failure.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d9821363ca8eb9d7b8564ff43c5e8904a1113e4f",
+   "tldr": "Regression analyses indicated that both average and varying levels of closeness with teachers significantly predicted changes in academic achievement: a perceived increase in closeness in 9th grade, as well as a higher mean closeness level, was associated with an increase in academic Achievement.",
+   "influential": 7,
+   "oa_pdf": "https://www.frontiersin.org/articles/10.3389/fpsyg.2016.01988/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4248629195",
+   "doi": "https://doi.org/10.1093/acprof:oso/9780195157802.001.0001",
+   "title": "School Violence in Context",
+   "year": 2005,
+   "cited_by": 395,
+   "authors": [
+    "Rami Benbenishty",
+    "Ron Avi Astor"
+   ],
+   "venue": "Oxford University Press eBooks",
+   "type": "book",
+   "abstract": "The book explores and differentiates the many manifestations of school violence, such as verbal, social, threats, bullying, physical, sexual harassment, and weapons possession, as well as staff-initiated violence against students. It presents a socio-ecological model of school violence in context, and explores the role of culture, religion, neighborhood, family, school characteristics (such as size), age, and gender. The model outlines how aspects of school climate, including anti-violence policies, teacher-student relationships and student participation mediate the effects of the outside context and influence levels of victimization, feelings of safety and fear. The book presents a large scale nationally representative study of school violence conducted among Jewish and Arab students in Israel. A nested design (students within schools) was used to gather data from the multiple perspectives of students, teachers, and principals. Hierarchical regressions, multi-level analyses (HLM), and structural equation models (EQS) are used to assess the relative impact of culture, religion, poverty, school characteristics, and student gender and age. Finally, the book outlines a series of detailed recommendations to advance theory, research, monitoring of schools, and violence prevention policies and interventions.",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2017719852",
+   "doi": "https://doi.org/10.1086/461916",
+   "title": "The Relation of School Structure and Social Environment to Parent Involvement in Elementary Schools",
+   "year": 1998,
+   "cited_by": 334,
+   "authors": [
+    "James E. Griffith"
+   ],
+   "venue": "The Elementary School Journal",
+   "type": "article",
+   "abstract": "Employing a sample of 122 public elementary schools, the present study used results of parent and student surveys to examine relations among school structure, school population composition, parent involvement, and parent perceptions of school safety, school climate, the school facility, the helpfulness of school staff, the academic instruction, teacher-student relationships, and student recognition. At the individual parent level, characteristics associated with higher participation in school activities included having a child enrolled in the gifted and talented program, a child in the second grade, multiple children enrolled in the public schools, and perceptions of a safe, empowering, and positive school climate. In contrast, characteristics associated with lower parent participation in school activities included being Hispanic, African American, or Asian American; being of lower-socioeconomic status; having a child enrolled in either special education or the English-as-a-second-language program. At the school level, higher parent participation was reported in schools having larger classes and larger student-teacher ratios, and in schools where parents said they were less informed about their children's education and perceived a lower quality of academic instruction and not enough student recognition. Lower parent participation was reported in schools with more student newcomers and with greater percentages of students enrolled in the free and reduced meals program. Results are summarized in relation to past research on parent involvement, with an emphasis on how results reveal possible underlying social-psychological processes of parent involvement, both at the individual and school levels, and their implications for improving parent involvement in public education.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5c352ffaefe7d7c49e1ea2a6b13bf3b9dd330857",
+   "tldr": null,
+   "influential": 44,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4206408419",
+   "doi": "https://doi.org/10.3389/fpsyg.2021.796728",
+   "title": "Fostering Students’ Well-Being: The Mediating Role of Teacher Interpersonal Behavior and Student-Teacher Relationships",
+   "year": 2022,
+   "cited_by": 328,
+   "authors": [
+    "Zheng Fang"
+   ],
+   "venue": "Frontiers in Psychology",
+   "type": "review",
+   "abstract": "Well-being has become extensively viewed as apprehension for administrations in the last decades and schools have been progressively realized as locations for encouraging well-being which is a considerable development in inquiries on mediations connected to learner well-being. In this way, the function of teachers has got specific consideration regarding students' well-being, given the merits of teacher-student interactions. High-quality educator-learner relationships offer a support base for long-term learners' education. Educator interpersonal behavior that makes learners feel supported and cared for is known as emotional support. These behaviors can help learners' emotional and social needs; meet learners' families, and being available when learners need additional help. This review attempts to consider the eminence of teacher interpersonal behavior and learner-teacher relations in the classroom and indeed illustrate their relationship and influence on students' well-being. As a final point, this review can provide suggestions and recommendations for teaching participants in the scholastic context.",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b58ff9b7236864951605d7307ec849c8bac17f6c",
+   "tldr": "This review attempts to consider the eminence of teacher interpersonal behavior and learner-teacher relations in the classroom and indeed illustrate their relationship and influence on students’ well-being.",
+   "influential": 9,
+   "oa_pdf": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.796728/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2971921145",
+   "doi": "https://doi.org/10.1080/02673843.2019.1660998",
+   "title": "The teacher–student relationship and adolescents’ sense of school belonging",
+   "year": 2019,
+   "cited_by": 311,
+   "authors": [
+    "Ali S. Ibrahim",
+    "Wafaa El Zaatari"
+   ],
+   "venue": "International Journal of Adolescence and Youth",
+   "type": "article",
+   "abstract": "In adolescence, humans begin to establish their adult identities. Their teachers are important in this development, but increasing work and accountability demands on teachers mean teacher–student relations suffer, negatively impacting adolescents’ sense of school belonging and behavioural, psychological, and academic development. We used ecological systems theory to study affect, power, and reciprocity dimensions of the student–teacher relationship at school level in the United Arab Emirates. Observations and semi-structured interviews with female eleventh-graders and their teachers showed that adolescents believed teachers tried their best, but their lecture-based teaching style was boring, and that teachers rarely engaged students in group work or considered their opinions. Additionally, not all teachers supported or respected students. Teacher–student power imbalance exacerbated these issues and led students to disobey or skip classes. Relationships based on care, trust, respect, affect, openness, and cooperation can foster student achievement, identity development, and school belonging and teacher accountability.",
+   "groups": [
+    "pst",
+    "outcomes",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a21ebe0bb25e2471b2a8c6d325cdac11e818baa1",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/02673843.2019.1660998"
+  },
+  {
+   "openalex": "https://openalex.org/W2765246698",
+   "doi": "https://doi.org/10.1016/j.tate.2017.10.003",
+   "title": "General pedagogical knowledge, self-efficacy and instructional practice: Disentangling their relationship in pre-service teacher education",
+   "year": 2017,
+   "cited_by": 298,
+   "authors": [
+    "Fien Depaepe",
+    "Johannes König"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/fde81077f0b267b52c246036eef6991f9ae43419",
+   "tldr": null,
+   "influential": 13,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3085369717",
+   "doi": "https://doi.org/10.1111/bjep.12378",
+   "title": "Student–teacher relationship quality and prosocial behaviour: The mediating role of academic achievement and a positive attitude towards school",
+   "year": 2020,
+   "cited_by": 295,
+   "authors": [
+    "Claudio Longobardi",
+    "Michele Settanni",
+    "Shanyan Lin",
+    "Matteo Angelo Fabris"
+   ],
+   "venue": "British Journal of Educational Psychology",
+   "type": "article",
+   "abstract": "BACKGROUND: The current research investigated the association between teacher-student relationship (both teacher-perceived and student-perceived relationship quality) and students' prosocial behaviours, as well as the mediating roles of students' attitudes towards school and perceived academic competence in this association. SAMPLE: Four hundred and fifty-nine Italian primary students (aged 4-9, Mage = 7.05, SDage = 1.37) and 47 teachers (aged 26-60, Mage = 48.35, SDage = 8.13) participated and finished all the questionnaires and scales. METHODS: Multiple regression analyses and bootstrapping analyses were employed to test the direct and the mediating effects between the teacher/student-perceived relationship and students' prosocial behaviours. RESULTS: Results indicated that (1) teacher-student relationship was positively associated with students' prosocial behaviour; and (2) students' attitudes towards school could significantly mediate the association between teacher/student-perceived relationship and students' prosocial behaviours. CONCLUSIONS: Our understanding of how teacher-student relationship helps to enhance students' prosocial behaviours, as well as the intervention programmes that aim to enhance students' prosocial behaviours, may benefit from these findings.",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f50ce72ed2981b4763fe65ae8bb5af5af09ee7d0",
+   "tldr": "It is indicated that teacher-student relationship was positively associated with students' prosocial behaviour; and students' attitudes towards school could significantly mediate the association between teacher/student-perceived relationship and students’ prosocial behaviours.",
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3032409938",
+   "doi": "https://doi.org/10.3389/fpsyg.2020.00892",
+   "title": "Measuring Teachers’ Social-Emotional Competence: Development and Validation of a Situational Judgment Test",
+   "year": 2020,
+   "cited_by": 295,
+   "authors": [
+    "Karen Aldrup",
+    "Bastian Carstensen",
+    "Michaela M. Köller",
+    "Uta Klusmann"
+   ],
+   "venue": "Frontiers in Psychology",
+   "type": "article",
+   "abstract": "Teachers' social-emotional competence is considered important in order to master the social and emotional challenges inherent in their profession and to build positive teacher-student relationships. In turn, this is key to both teachers' occupational well-being and positive student development. Nonetheless, an instrument assessing the profession-specific knowledge and skills that teachers need to master the social and emotional demands in the classroom is still lacking. Therefore, we developed the Test of Regulation in and Understanding of Social Situations in Teaching (TRUST), which is a theory-based situational judgment test measuring teachers' knowledge about strategies for emotion regulation and relationship management in emotionally and socially challenging situations with students. Results from three studies (N = 166 in-service teachers, N = 73 in-service teachers, N = 107 pre-service teachers) showed satisfactory internal consistency for both the emotion regulation and relationship management subtests. Furthermore, confirmatory factor analyses supported the differentiation between the two facets of social-emotional competence. Regarding convergent validity, results from Study 3 revealed a positive association between the profession-specific TRUST and pre-service teachers' general emotional intelligence. Furthermore, small to moderate correlations with the Big Five personality traits provided evidence for the discriminant validity of TRUST. In Studies 1 and 2, we found evidence for a correlation with external criteria, that is, teachers with higher test scores reported providing more emotional support for students and having better teacher-student relationships. For teachers' occupational well-being, we found a link with symptoms of depersonalization and job satisfaction, but none for emotional exhaustion. We will discuss the use of TRUST in research, for the evaluation of interventions, in teacher education, and professional development and will illustrate ideas for enhancing the tool.",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1975b97cdae98968a64d8bd65b5cea65ea24d9cc",
+   "tldr": "The Test of Regulation in and Understanding of Social Situations in Teaching (TRUST), which is a theory-based situational judgment test measuring teachers’ knowledge about strategies for emotion regulation and relationship management in emotionally and socially challenging situations with students, is developed.",
+   "influential": 14,
+   "oa_pdf": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00892/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2109191015",
+   "doi": "https://doi.org/10.1086/590678",
+   "title": "The Professional Practice of Mentoring",
+   "year": 2008,
+   "cited_by": 293,
+   "authors": [
+    "Sharon A. Schwille"
+   ],
+   "venue": "American Journal of Education",
+   "type": "article",
+   "abstract": "Mentoring of novice teachers has become a prevalent component of programs that help beginning teachers. A conceptualization of mentoring practice that rests on a shared vision of good mentoring, however, needs to be developed so that novice teachers receive more than emotional support or professional socialization. Knowing how to be a good mentor is not necessarily inherent in being a good teacher. How should good mentoring be conceptualized, and what images help shape that conceptualization? This article draws on data from a cross‐national study of preservice and beginning teachers and their mentors to examine these questions. It concludes that, much like teaching, mentoring that is aimed at helping novices learn to teach is a professional practice with a repertoire of skill sets that must be learned over time.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e59484e8bca23d2da3b620f849273ca6a149484d",
+   "tldr": null,
+   "influential": 48,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2938907322",
+   "doi": "https://doi.org/10.1080/13632752.2019.1597562",
+   "title": "ADHD symptoms and the teacher–student relationship: a systematic literature review",
+   "year": 2019,
+   "cited_by": 279,
+   "authors": [
+    "Linda Plantin Ewe"
+   ],
+   "venue": "Emotional and Behavioural Difficulties",
+   "type": "review",
+   "abstract": "This systematic review integrates the existing literature regarding relationships that students with attention-deficit/hyperactivity disorder (ADHD) have with their teachers, in mainstream inclusive primary, secondary and high school settings. Theoretical approaches and methodical choices were considered in understanding the literature and considering possible research areas. The methods used in the reviewed literature show that investigations in this research field have predominantly used quantitative surveys. Several theoretical approaches have been used, with attachment theory the most-prominent. The findings indicate students with ADHD generally feel less close to their teacher than do their non-ADHD peers, which agrees with the teachers’ perceptions. Thus, teachers experience less emotional closeness, less co-operation and more conflicts in their relations with their students with ADHD than with other students. Teachers’ rejection of ADHD students poses a risk factor for not only school failure, but also peer exclusion and rejection, leading to low self-esteem and loneliness.",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/926230032b18dcdf87dfd0377842c78648491f56",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/13632752.2019.1597562?needAccess=true"
+  },
+  {
+   "openalex": "https://openalex.org/W2172104956",
+   "doi": "https://doi.org/10.1016/j.jsp.2011.12.002",
+   "title": "Are boys better off with male and girls with female teachers? A multilevel investigation of measurement invariance and gender match in teacher–student relationship quality",
+   "year": 2012,
+   "cited_by": 271,
+   "authors": [
+    "Jantine L. Spilt",
+    "Helma M. Y. Koomen",
+    "Suzanne Jak"
+   ],
+   "venue": "Journal of School Psychology",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7c2e5bc0eef556ccd2fb93b68bba40d4edd2df48",
+   "tldr": "The findings challenge society's presumption that male teachers have better relationships with boys than women teachers and control for possible measurement non-invariance across student and teacher gender.",
+   "influential": 7,
+   "oa_pdf": "https://lirias.kuleuven.be/retrieve/df0ba5ad-1ca0-4e8c-a529-1e6f0d70a7d2"
+  },
+  {
+   "openalex": "https://openalex.org/W2134537962",
+   "doi": "https://doi.org/10.1080/08878730701838983",
+   "title": "TEACHING MORAL CHARACTER: TWO ALTERNATIVES FOR TEACHER EDUCATION",
+   "year": 2008,
+   "cited_by": 264,
+   "authors": [
+    "Darcia F. Narvaez",
+    "Daniel K. Lapsley"
+   ],
+   "venue": "The Teacher Educator",
+   "type": "article",
+   "abstract": "Debating whether or not teachers should teach values addresses the wrong question. Education already is a values-infused enterprise. The larger question is how to train teachers for positive character formation. Two teacher education strategies are presented in this article. A “minimalist” strategy requires teacher educators to make explicit the hidden moral education curriculum and to reveal the inextricable linkage between best practice instruction and moral character outcomes. The “maximalist” approach requires preservice teachers to master a tool kit of pedagogical strategies that target moral character directly as a curricular goal. To this end, the Integrative Ethical Education model outlines five steps for moral character development: supportive climate, ethical skills, apprenticeship instruction, self-regulation, and adopting a developmental systems approach.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b0a480674f65a4cb27d966aaf826e1900290a2e7",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": "http://www3.nd.edu/~dnarvaez/documents/NarvaezLapsleyTeacherEducator08.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2081042498",
+   "doi": "https://doi.org/10.1007/bf00289859",
+   "title": "Gender in the college classroom: An assessment of the ?chilly climate? for women",
+   "year": 1990,
+   "cited_by": 261,
+   "authors": [
+    "Mary Crawford",
+    "Margo MacLeod"
+   ],
+   "venue": "Sex Roles",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5281283a0b7949e9a8daa7a55d2cbe29f3cb1485",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2529552302",
+   "doi": "https://doi.org/10.1080/00220671.2015.1129595",
+   "title": "Positive teacher–student relationships go beyond the classroom, problematic ones stay inside",
+   "year": 2016,
+   "cited_by": 248,
+   "authors": [
+    "Luce C. A. Claessens",
+    "Jan van Tartwijk",
+    "Anna van der Want",
+    "Helena J. M. Pennings",
+    "Nico Verloop",
+    "Perry J. Den Brok",
+    "Theo Wubbels"
+   ],
+   "venue": "The Journal of Educational Research",
+   "type": "article",
+   "abstract": "The authors voice teachers' perceptions of their interpersonal experiences with students in both positive and problematic relationships. Interview data from 28 teachers were examined by coding utterances on teacher and student interactions. Results indicate that teachers defined the quality of the relationship mostly by the level of communion (friendly vs. hostile), instead of by the level of agency (in control vs. powerless). Analyses of mentioned teacher and student behavior show a friendly interactional pattern for positive relationships and a hostile pattern for problematic ones. In teachers' perceptions, positive and problematic relationships also differed in context where encounters take place and topic of talk. Contrary to interactions in problematic relationships, encounters in positive relationships were mostly situated outside the classroom context and conversations during these encounters covered a wide range of topics. Implications for teacher education programs are discussed.",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7dc97111466446e77991651c1c54fa3880996943",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/00220671.2015.1129595?needAccess=true"
+  },
+  {
+   "openalex": "https://openalex.org/W4394758593",
+   "doi": "https://doi.org/10.1007/s10648-024-09881-2",
+   "title": "Correlates of teachers’ classroom management self-efficacy: A systematic review and meta-analysis",
+   "year": 2024,
+   "cited_by": 233,
+   "authors": [
+    "Siyu Duan",
+    "Kerry A. Bissaker",
+    "Zhan Xu"
+   ],
+   "venue": "Educational Psychology Review",
+   "type": "review",
+   "abstract": "This meta-analysis examined literature from the last two decades to identify factors that correlate with teachers’ classroom management self-efficacy (CMSE) and to estimate the effect size of these relationships. Online and reference list searches from international and Chinese databases yielded 1085 unique results. However, with a focus on empirical research the final sample consisted of 87 studies and 22 correlates. The findings cluster the correlates of CMSE into three categories: teacher-level factors (working experience, constructivist beliefs, teacher stress, job satisfaction, teacher commitment, teacher personality, and teacher burnout), classroom-level factors (classroom climate, classroom management, students’ misbehaviour, students’ achievement, classroom interaction, and student-teacher relationship), and school-level factors (principal leadership and school culture). The results of this meta-analysis show small to large correlations between these 15 factors with CMSE. How these factors are associated with teachers’ CMSE and recommendations for future CMSE research are discussed.",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b176041d5ecaa0285ef4007b7e84180398bddbdd",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10648-024-09881-2.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4408388648",
+   "doi": "https://doi.org/10.3390/bs15030359",
+   "title": "Teacher Emotional Competence for Inclusive Education: A Systematic Review",
+   "year": 2025,
+   "cited_by": 225,
+   "authors": [
+    "Emanuela Calandri",
+    "Sofia Mastrokoukou",
+    "Cecilia Maria Marchisio",
+    "Alessandro Monchietto",
+    "Federica Graziano"
+   ],
+   "venue": "Behavioral Sciences",
+   "type": "review",
+   "abstract": "Although many studies have examined which teaching strategies are effective in achieving inclusive education, less attention has been paid to the role of teachers' emotional competence. This study aimed to systematically review the literature on the relationship between teachers' emotional competence and inclusive education through the following research questions: (1) What aspects of teachers' emotional competence have been studied in relation to inclusive education? (2) How does teachers' emotional competence influence different aspects of inclusive education? Five electronic databases were searched for all peer-reviewed empirical studies published from 2010 to February 2025. Studies were selected if they focused on K-12 teachers' emotional competence in relation to inclusive education and were based on empirical designs. The CASP (Critical Appraisal Skills Programme) checklist was used to assess the quality of included studies. Eighteen studies were included. They drew on partially overlapping definitions of emotional competence (i.e., emotional intelligence, emotional awareness, empathy, and emotion regulation) and considered multiple indicators of inclusion that focused on student (engagement, motivation, emotional self-regulation, emotional development, and academic outcomes) and contextual variables (classroom management, teacher-student relationships, and classroom climate). Outcomes differed across various disabilities and special educational needs (SENs). The role of emotional competence should be considered both in improving teachers' skills in professional practice and in providing adequate and comprehensive training for future teachers. These findings highlight the need to integrate emotional competence training into teacher education programs and inform education policy aimed at fostering more inclusive learning environments.",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8c3afa37209f9959e398c7ca1be0529f9447cbd3",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": "https://www.mdpi.com/2076-328X/15/3/359/pdf?version=1741876200"
+  },
+  {
+   "openalex": "https://openalex.org/W2495582704",
+   "doi": "https://doi.org/10.1080/02619768.2016.1214128",
+   "title": "Is teacher knowledge associated with performance? On the relationship between teachers’ general pedagogical knowledge and instructional quality",
+   "year": 2016,
+   "cited_by": 221,
+   "authors": [
+    "Johannes König",
+    "Barbara Pflanzl"
+   ],
+   "venue": "European Journal of Teacher Education",
+   "type": "article",
+   "abstract": "Researchers have identified general pedagogical knowledge (GPK) as a relevant category of teacher knowledge. However, hardly any study has examined the relationship between GPK of teachers and the instructional quality delivered to their students. This article therefore investigates the relationship between teachers’ GPK assessed via a standardised paper–pencil test and the quality of their instruction rated by their students. A sample of 246 in-service teachers at vocational schools in Austria is used. Teachers’ GPK positively correlates with students’ perceptions of effective classroom management, generic teaching methods/teacher clarity and teacher–student relationships. Regression analysis shows that GPK is a significant predictor for instructional quality even when controlled for teacher education grades, teacher personality (Big-Five) and teaching experience. Implications of teachers’ GPK as a resource for their teaching, limitations of the study and perspectives for future research are discussed.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4bd951f49139a8ce250c765af6c85bb22e695654",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2789026796",
+   "doi": "https://doi.org/10.1086/428746",
+   "title": "A Day in Third Grade: A Large‐Scale Study of Classroom Quality and Teacher and Student Behavior",
+   "year": 2005,
+   "cited_by": 219,
+   "authors": [
+    "National Institute of Child Health and Human Development Early Child Care Research Network"
+   ],
+   "venue": "The Elementary School Journal",
+   "type": "article",
+   "abstract": "Observations of 780 third‐grade classrooms described classroom activities, child‐teacher interactions, and dimensions of the global classroom environment, which were examined in relation to structural aspects of the classroom and child behavior. 1 child per classroom was targeted for observation in relation to classroom quality and teacher and child behavior. These children were enrolled in the ongoing NICHD Study of Early Child Care and Youth Development: 80% of the sample was Caucasian, 22% had a family income‐to‐needs ratio of 2.0 or less, and 26% of mothers had a high school education or less. Classrooms were observed for a minimum of eight, 30‐minute cycles over the course of the day, beginning at the start of the school day, with an intention of observing during academic instruction time. Time samplings of activities, teacher behaviors, and child behaviors as well as global ratings of the classroom environment were obtained. The most frequently observed forms of activity were whole‐group instruction or individual seatwork. As expected, the largest portion of time was allocated to literacy‐related activities. By a ratio of nearly 11:1, instructional activities (across any content area) were basic‐skill‐focused versus focused on analysis/inference or synthesis of information. There was wide variation in the frequency of most activities across classrooms. Global ratings also demonstrated significant variability across classrooms. Global and time‐sampled codes of teacher behavior and classroom climate were only slightly related to a range of structural factors, such as class size, child‐teacher ratio, or teacher experience. Students’ engagement in academic activities was higher when classrooms provided more instructional and emotional support. From first to third grade, global aspects of the classroom, such as positive climate or teacher sensitivity, had significant but low stability; time devoted to literacy or math activities was uncorrelated across the two grade levels. These findings suggest that third grade is a highly variable context for children in the United States with a strong emphasis on learning basic skills and that structural factors, such as class size and teacher education and experience, show little relation to the experiences of children in classrooms.",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8542c233b4dbff633edb59d30545b46f6a0b0609",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2000586872",
+   "doi": "https://doi.org/10.1080/01626620.2012.717012",
+   "title": "Conceptualizing the Roles of Mentor Teachers During Student Teaching",
+   "year": 2012,
+   "cited_by": 216,
+   "authors": [
+    "Brandon M. Butler",
+    "Alexander Cuenca"
+   ],
+   "venue": "Action in Teacher Education",
+   "type": "article",
+   "abstract": "The field-based mentoring of student teachers is often an idiosyncratic and nuanced practice in which mentors' conceptualizations of their interactions with student teachers are generated through personal experiences with teacher education. If teacher educators and programs are to strengthen the tie between campus and field-based teacher education, in effect bridging the perceived disconnect of campus-based learning and the “realities” of the classroom, acknowledging these divergent perspectives is a first step in providing transformative learning experiences for student teachers. To that end, in this article the authors use recent empirical research into the school-based mentoring of student teachers to describe three conceptions of mentor teacher roles and responsibilities. Centered in the notion that mentoring is often a socially constructed practice, these roles include a consideration of the mentor teacher as (1) instructional coach, (2) emotional support system, and (3) socializing agent. Through a discussion of these conceptions, the hope is to further the conversation about ways to provide a common language between university and field-based teacher educators.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6877d4551b087991581b0dccc3bb4186d9958057",
+   "tldr": null,
+   "influential": 21,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1991752649",
+   "doi": "https://doi.org/10.1007/s12144-008-9034-x",
+   "title": "Teacher Efficacy In the Context of Teaching Low Achieving Students",
+   "year": 2008,
+   "cited_by": 209,
+   "authors": [
+    "Lay See Yeo",
+    "Rebecca Pei-Hui Ang",
+    "Wan Har Chong",
+    "Vivien Swee Leng Huan",
+    "Choon Lang Quek"
+   ],
+   "venue": "Current Psychology",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/664037810a3044f051747f176b9fcf2c1e3aded0",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2093151073",
+   "doi": "https://doi.org/10.1598/rrq.31.2.4",
+   "title": "“I teach students, not subjects”: Teacher‐student relationships as contexts for secondary literacy",
+   "year": 1996,
+   "cited_by": 207,
+   "authors": [
+    "Elizabeth Birr Moje"
+   ],
+   "venue": "Reading Research Quarterly",
+   "type": "article",
+   "abstract": "ABSTRACTS This ethnography focused on how and why a high school content area teacher and her students engaged in literacy activities. Based on analysis of data collected over a 2‐year period, the author argues that the relationship established between the teacher and her students motivated them to engage in literacy activities. Because the teacher cared deeply about her students' success, she searched for pedagogical strategies, in particular, literacy strategies, that she felt would ensure such success. Students sensed and appreciated the teacher's caring for them and responded positively to the strategies she taught, although they did not always use the strategies in the same way, nor did they transfer the strategies to other content classes. In this article, the author provides details of literacy uses in this classroom, and interprets the participants' experiences and beliefs about teaching and learning, the meanings they made from their classroom interactions, and how these interactions led to the development of relationships that contextualized their literacy practices. The power of this teacher‐student relationship illustrates how literacy practices and strategies are socially constructed and constituted. As a result, the author raises questions about the implications of these findings for literacy teacher education, research, and reform. Specifically, she argues that we need to conduct more research on literacy practices, rather than isolated literacy events, in actual content area classrooms so that we can better understand how secondary literacy teaching and learning are shaped by the unique contexts of secondary schools and classrooms. Moreover, the author asserts that research on teachers' beliefs and practices about content area literacy must be reconceptualized so that we examine not only teachers' beliefs about literacy, but also their beliefs about their content areas, their students, and the social and political contexts in which they work. ESTE ESTUDIO etnográfico se ocupa de cómo y porqué una docente de escuela secundaria de un área de contenido y sus estudiantes abordaron actividades de lectoescritura. Basándome en el análisis de datos recogidos durante dos años, argumento que la relación establecida entre la docente y sus estudiantes los motivó a involucrarse en actividades de lectoescritura. A causa de que la docente tenía un interés profundo en el éxito de sus estudiantes, buscó estrategias pedagógicas, en particular, estrategias de ",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0e86e8cb7a6ef6ff5409783ee26efeba56b8c10b",
+   "tldr": null,
+   "influential": 26,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4321368366",
+   "doi": "https://doi.org/10.1016/j.compedu.2023.104761",
+   "title": "Teacher-reported instructional quality in the context of technology-enhanced teaching: The role of teachers’ digital competence-related beliefs in empowering learners",
+   "year": 2023,
+   "cited_by": 206,
+   "authors": [
+    "Isabell Runge",
+    "Rebecca Lazarides",
+    "Charlott Rubach",
+    "Dirk Richter",
+    "Katharina Scheiter"
+   ],
+   "venue": "Computers & Education",
+   "type": "article",
+   "abstract": "Teachers' competence-related beliefs are crucial in determining teachers' professional competence and instructional quality. However, in the context of technology-enhanced teaching, studies regarding competence-related beliefs, specifically competence dimensions and their relations to instructional quality, are limited. Against this backdrop, the purpose of the present study is twofold: The first is to test the factorial structure of a measure that assesses teachers' competence-related beliefs in the dimension of empowering learners with its subdimensions of differentiation and actively engaging learners based on the European Framework for the Digital Competence of Educators (DigCompEdu). The second is to examine the relations between competence-related beliefs and teachers' reported use of digital technologies to enhance classroom management, cognitive activation, and supportive climate. Based on data from 145 teachers (73.1% female), both the factorial structure and the relations were analyzed using various approaches of structural equation modeling. The results supported the bifactor confirmatory factor analysis model with a general factor defined as empowering learners as well as two subdimensions representing differentiation and actively engaging learners. Teachers' competence-related beliefs regarding differentiation and empowering learners are positively related to the teacher-reported use of technologies to enhance instructional quality. Understanding the structure of teachers' competence-related beliefs about empowering learners and their relations to instructional quality in technology-enhanced teaching is relevant for teacher education to address learners’ diverse learning needs, as well as to promote active and creative engagement.",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/938fc5d895d8097e6f15d3dce58c236724dd6710",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S0360131523000386/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2924431079",
+   "doi": "https://doi.org/10.1080/03075079.2019.1586331",
+   "title": "Critical thinking practices in teacher education programmes: a systematic review",
+   "year": 2019,
+   "cited_by": 206,
+   "authors": [
+    "Hana Lorencová",
+    "Eva Jarošová",
+    "Sofia Avgitidou",
+    "Catherine Dimitriadou"
+   ],
+   "venue": "Studies in Higher Education",
+   "type": "review",
+   "abstract": "Promoting students’ critical thinking is an important task of Teacher Education. This is a review paper of 39 research papers regarding the critical thinking practices that are utilised in Teacher Education programmes, including instructional approaches and strategies, ways of assessment, their results, and the factors that affect their success. Both the description and the results of the studies, as well as researchers’ interpretations/discussion of their findings, are content analysed based on the construction of an analysis chart. A critical analysis of the characteristics of interventions according to the results and researchers’ opinions shows that a variety of factors affect their success. Thus, the personal (i.e. students’ learning style and motivation), methodological (i.e. methods, tools, duration, feedback), and contextual (i.e. classroom climate, supportive initiatives) features of the intervention are important for effective CT instruction and the improvement of student teachers’ CT skills and dispositions.",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0c507285467f7c1dafe7efebfff2d6f48e0c754c",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4317663840",
+   "doi": "https://doi.org/10.1002/berj.3851",
+   "title": "Satisfied teachers are good teachers: The association between teacher job satisfaction and instructional quality",
+   "year": 2023,
+   "cited_by": 183,
+   "authors": [
+    "Mark Gregory Harrison",
+    "Ronnel Bornasal King",
+    "Hui Wang"
+   ],
+   "venue": "British Educational Research Journal",
+   "type": "article",
+   "abstract": "Instructional quality is associated with better academic outcomes for students. This study aimed to investigate how teachers' job satisfaction was associated with clarity of instruction and cognitive activation as measures of instructional quality. In addition, we investigated whether this association between teachers' job satisfaction and instructional quality was mediated by teacher–student relationships. Drawing on the 2018 Teaching and Learning International Survey (TALIS), we compared participants from both Eastern (N = 27,106; Japan, Taipei, Korea, Shanghai) and Western sociocultural contexts (N = 20,209; Canada, Australia, New Zealand, United States, United Kingdom). Multilevel structural equation modelling results indicated that teachers' job satisfaction was positively associated with instructional quality across Eastern and Western settings. The relationship between teachers' job satisfaction and instructional quality was partially mediated by better student–teacher relationships. There were some differences between the cultural settings in how job satisfaction correlated with clarity of instruction and cognitive activation. We suggest that these differences may be accounted for by cultural characteristics leading to different approaches to teaching. Our results suggest that teachers' job satisfaction and the quality of classroom‐level relationships may be important indicators of positive instructional outcomes. While schools focus on student outcomes, they should also address teachers' job satisfaction and prioritise the importance of relationships between teachers and students in classrooms.",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4b8f0e84fe189053e38bd947ddc5df486b96a40f",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3004324511",
+   "doi": "https://doi.org/10.1177/0022429419897611",
+   "title": "Teaching Music to Support Students: How Autonomy-Supportive Music Teachers Increase Students’ Well-Being",
+   "year": 2020,
+   "cited_by": 182,
+   "authors": [
+    "Arielle Bonneville‐Roussy",
+    "Emese Hruska",
+    "Hayley Trower"
+   ],
+   "venue": "Journal of Research in Music Education",
+   "type": "article",
+   "abstract": "According to self-determination theory (SDT), the learning experiences of music students can be explained partly by the autonomy-supportive style adopted by their music teachers. To provide the first in-depth understanding of how music performance teachers support the autonomy of their students and how this support is related to students’ well-being, we adopted SDT and the PERMA model of well-being. We provide answers to three fundamental questions about teacher-student relationships in music: (1) Do music performance teachers support the autonomy of their students in higher music education? (2) How do students perceive this support? and (3) How does autonomy support affect music students’ well-being? Music performance teachers ( n = 35) and students ( n = 190) were recruited from higher music education institutions in the United Kingdom. Analyses included mean comparisons of teachers’ and students’ answers to survey questions, correlational analyses of teacher-student dyads’ responses on measures, and qualitative analyses of open-ended questions. Results showed that teachers and students mostly agreed that teachers provide autonomy support to their students. Teachers’ transmission of passion for music and autonomy-supportive behaviors were related to students’ well-being, whereas controlling behaviors hindered well-being. Qualitative results showed that although students put well-being at the core of their concerns, music teachers seemed unaware or ill-prepared to face those concerns.",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9ec2cf81063564d09116092ecb23272b773b35f4",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2140315572",
+   "doi": "https://doi.org/10.1111/bjep.12025",
+   "title": "How pre‐service teachers' personality traits, self‐efficacy, and discipline strategies contribute to the teacher–student relationship",
+   "year": 2013,
+   "cited_by": 170,
+   "authors": [
+    "Romi de Jong",
+    "Tim Mainhard",
+    "Jan van Tartwijk",
+    "Ietje Veldman",
+    "Nico Verloop",
+    "Theo Wubbels"
+   ],
+   "venue": "British Journal of Educational Psychology",
+   "type": "article",
+   "abstract": "BACKGROUND: Although the teacher-student relationship is a well-documented phenomenon, few attempts have been made to identify its predictors. Research has mainly focused on in-service teachers, less is known about characteristics of pre-service teachers in relation to the teacher-student relationship. AIMS: The purpose of this study was to identify the predictors of pre-service secondary teachers' relationships with their students. It was hypothesized that friendliness and extraversion, self-efficacy in classroom management and in student engagement, and various discipline strategies would contribute to the teacher-student relationship in terms of influence and affiliation. SAMPLE: A total of 120 pre-service teachers in teacher education programmes participated. METHOD: Data on pre-service teachers' background (e.g., gender and age), personality traits, and self-efficacy were gathered with teacher questionnaires; data on teachers' discipline strategies and the teacher-student relationship with student questionnaires. RESULTS: The two personality traits and self-efficacy appeared not to be related to the teacher-student relationship in terms of affiliation or influence. However, significant relationships were found between the different discipline strategies and the teacher-student relationship in terms of influence and affiliation. There were differential effects for gender on the relationship between discipline strategies on the one hand and influence and affiliation on the other. CONCLUSION: This study provides relevant new insights into the research fields of classroom management and interpersonal relationships in education. It contributes to our understanding of discipline strategies by fine tuning an existing instrument and revealing interesting connections with the teacher-student relationship. Specific gender effects on this connection are discussed, as are implications for practice.",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/cf905a9818aa74284a87ece3d1307896a8ce7f61",
+   "tldr": "This study contributes to the understanding of discipline strategies by fine tuning an existing instrument and revealing interesting connections with the teacher-student relationship by identifying the predictors of pre-service secondary teachers' relationships with their students.",
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3047771792",
+   "doi": "https://doi.org/10.1016/j.cedpsych.2020.101904",
+   "title": "Developmental relationships and school success: How teachers, parents, and friends affect educational outcomes and what actions students say matter most",
+   "year": 2020,
+   "cited_by": 163,
+   "authors": [
+    "Jenna Sethi",
+    "Peter C. Scales"
+   ],
+   "venue": "Contemporary Educational Psychology",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d9f4eb6414acb6fd8a84415730efd9dd1dd73cd6",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/am/pii/S0361476X20300692"
+  },
+  {
+   "openalex": "https://openalex.org/W4313357303",
+   "doi": "https://doi.org/10.1002/jee.20503",
+   "title": "Collaborative construction of artificial intelligence curriculum in primary schools",
+   "year": 2022,
+   "cited_by": 161,
+   "authors": [
+    "Yun Dai",
+    "Ang Liu",
+    "Jianjun Qin",
+    "Yanmei Guo",
+    "Morris Siu–Yung Jong",
+    "Ching Sing Chai",
+    "Ziyan Lin"
+   ],
+   "venue": "Journal of Engineering Education",
+   "type": "article",
+   "abstract": "Background The recent discussion of introducing artificial intelligence (AI) knowledge to K–12 students, like many engineering and technology education topics, has attracted a wide range of stakeholders and resources for school curriculum development. While teachers often have to directly interact with external stakeholders out of the public schooling system, few studies have scrutinized their negotiation process, especially teachers' responses to external influences, in such complex environments. Purpose Guided by an integrated theoretical framework of social constructionism, this research examined the process of how a teacher‐initiated AI curriculum was constructed with external influences. The research focused on teachers' perspectives and responses in mediating external influences into local schools and classrooms. Methods A 3‐year ethnographic study was conducted in relation to an AI curriculum project among 23 Computer Science (CS) teachers from primary schools. Data collected from ethnographic observation, teacher interviews, and artifacts, were analyzed using open coding and triangulation rooted in the ethnographic, interpretivist approach. Results Three sets of external influences were found salient for teachers' curriculum decisions, including the orientation of state‐level educational policies, AI faculty at a partner university, and students' media and technology environments. The teachers' situational logics and strategic actions were reconstructed with thick descriptions to uncover how they navigated and negotiated the external influences to fulfill local challenges and expectations in classrooms and schools. Conclusions The ethnographic study uncovered the dynamic and multifaceted negotiation involved in the collaborative curriculum development, and offers insights to inform policymaking, teacher education, and student support in engineering education.",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a49abeac96c45083a8e420dc91f5557d67ab1ad6",
+   "tldr": "The recent discussion of introducing artificial intelligence knowledge to K–12 students has attracted a wide range of stakeholders and resources for school curriculum development, but few studies have scrutinized their negotiation process, especially teachers' responses to external influences, in such complex environments.",
+   "influential": 2,
+   "oa_pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jee.20503"
+  },
+  {
+   "openalex": "https://openalex.org/W3044293058",
+   "doi": "https://doi.org/10.1080/10409289.2020.1785265",
+   "title": "Relations between Kindergarten Teachers’ Occupational Well-being and the Quality of Teacher-child Interactions",
+   "year": 2020,
+   "cited_by": 160,
+   "authors": [
+    "Viola Penttinen",
+    "Eija Pakarinen",
+    "Antje von Suchodoletz",
+    "Marja‐Kristiina Lerkkanen"
+   ],
+   "venue": "Early Education and Development",
+   "type": "article",
+   "abstract": "Research Findings: The aim of this study was to examine associations between two aspects of teachers’ occupational well-being, i.e., teaching-related stress and work engagement, and the quality of teacher–child interactions in Finnish kindergarten classrooms. Participants were 47 kindergarten teachers with their classrooms of 6-year-old children. Teacher–child interactions (i.e., emotional support, classroom organization, and instructional support) were observed twice during the kindergarten year (fall and spring), using the Classroom Assessment Scoring System (CLASS). In addition, teachers completed questionnaires on stress and work engagement. The results indicated that teaching-related stress negatively predicted the quality of emotional support and classroom organization while teacher’s work engagement was positively associated with the quality of instructional support. Practice or Policy: The findings can be used to inform teacher education and professional development in order to promote in- and pre-service teachers’ occupational well-being and support them in their work with children in the classroom.",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a8365016b595ddeca7e5f3d43b77179d42c90c55",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://jyx.jyu.fi/bitstreams/505a79ed-4b63-4584-9c1e-bbe936a40711/download"
+  },
+  {
+   "openalex": "https://openalex.org/W2418148236",
+   "doi": "https://doi.org/10.1007/s10643-016-0800-3",
+   "title": "Social and Emotional Learning and Teacher–Student Relationships: Preschool Teachers’ and Students’ Perceptions",
+   "year": 2016,
+   "cited_by": 154,
+   "authors": [
+    "Maria S. Poulou"
+   ],
+   "venue": "Early Childhood Education Journal",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/102aa3cb115fbb0c4bd980acf647a98e504211ed",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2492145488",
+   "doi": "https://doi.org/10.1080/21683603.2016.1203851",
+   "title": "An examination of the relationship among teachers' perceptions of social-emotional learning, teaching efficacy, teacher-student interactions, and students' behavioral difficulties",
+   "year": 2016,
+   "cited_by": 153,
+   "authors": [
+    "Maria S. Poulou"
+   ],
+   "venue": "International Journal of School & Educational Psychology",
+   "type": "article",
+   "abstract": "The study investigated how teachers' perceptions of emotional intelligence (EI), social and emotional learning (SEL) skills, and teaching efficacy relate to perceptions of teacher-student relationships and students' emotional and behavioral difficulties. Ninety-eight elementary teachers from public schools in central Greece completed the Self-Rated Emotional Intelligence Scale (SREIS), the Teacher SEL Beliefs Scale, the Teachers' Sense of Efficacy Scale (TSES), the Student–Teacher Relationships Scale–Short Form (STRS-SF), and the Strengths and Difficulties Questionnaire (SDQ) for 617 of their students, aged 6–11 years old. Structural equation modeling was used to examine an exploratory model of the variables. It was demonstrated that teachers' perceptions of EI, SEL, and teaching efficacy were significantly related to teacher-student relationships, but they were not related to students' emotional and behavioral difficulties. Rather, teachers' perceptions of teacher-student relationships were significantly related to these difficulties. These findings, and their implications for research and practice, are discussed.",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3ce04b4e3338dc6ee61b4ad9354c13e25bf0f599",
+   "tldr": null,
+   "influential": 7,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2045944309",
+   "doi": "https://doi.org/10.1037/a0020920",
+   "title": "Observed classroom quality during teacher education and two years of professional practice.",
+   "year": 2010,
+   "cited_by": 125,
+   "authors": [
+    "Lars‐Erik Malmberg",
+    "Hazel Hagger",
+    "Katharine Burn",
+    "Trevor Mutton",
+    "Helen Colls"
+   ],
+   "venue": "Journal of Educational Psychology",
+   "type": "article",
+   "abstract": "The aims of the present study are to investigate whether and how teachers change in their observed classroom quality (emotional and instructional support, classroom organization, and students' engagement; measured with the Classroom Assessment Scoring System observation measure for secondary school [CLASS-S]; Pianta, La Paro, & Hamre, 2006) during their teacher education year and the first 2 years of professional practice, as well as the effects of personal characteristics and contextual factors on observed classroom quality. Confirmatory factor analyses (CFAs) with a reduced number of indicators per a priori construct fitted the data well. Using factor scores in 3-level multilevel models for change (376 lesson segments 20 min in duration nested within 10 time points, within 17 teachers), we found more variability over time than within lessons and the least variability between teachers. Emotional support showed an inverted U-shaped change over time, whereas classroom organization increased linearly over time. Emotional support was lower for older students, and students were more engaged in larger classes. A higher level of classroom organization during lessons was related to less variability in student engagement, but variability of instructional support was unrelated to variability of student engagement within each lesson. The findings are discussed within the context of teachers' supported transitions into professional practice.",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2f1b7280de1acbd24ed51b5646fe759a8fb45140",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2802558528",
+   "doi": "https://doi.org/10.1007/s11218-018-9449-7",
+   "title": "Deliberation in citizenship education: how the school context contributes to the development of an open classroom climate",
+   "year": 2018,
+   "cited_by": 123,
+   "authors": [
+    "Lies Maurissen",
+    "Ellen Claes",
+    "Carolyn Henry Barber"
+   ],
+   "venue": "Social Psychology of Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e9f9bad408fb9eb8e71a8f63de14a31bf66ff211",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://lirias.kuleuven.be/retrieve/2da6cd66-6ccf-4c9b-9892-66fa06196c87"
+  },
+  {
+   "openalex": "https://openalex.org/W1207182298",
+   "doi": "https://doi.org/10.1007/s10802-015-0074-z",
+   "title": "Social Risk and Peer Victimization in Elementary School Children: The Protective Role of Teacher-Student Relationships",
+   "year": 2015,
+   "cited_by": 122,
+   "authors": [
+    "Lawrence Christian Elledge",
+    "Allison R. Elledge",
+    "Rebecca A. Newgent",
+    "Timothy A. Cavell"
+   ],
+   "venue": "Research on Child and Adolescent Psychopathology",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6e1313b211d9957b82eb41c3cb1f96e356045708",
+   "tldr": "Preliminary support is offered for the notion that teacher-student relationship quality can buffer children at social risk for continued peer victimization, particularly for those children with relatively poor student-teacher relationships.",
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2998027625",
+   "doi": "https://doi.org/10.1016/j.learninstruc.2019.101298",
+   "title": "Integrating mindfulness and connection practices into preservice teacher education improves classroom practices",
+   "year": 2019,
+   "cited_by": 121,
+   "authors": [
+    "Matthew James Hirshberg",
+    "Lisa Flook",
+    "Robert D. Enright",
+    "Richard J. Davidson"
+   ],
+   "venue": "Learning and Instruction",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6ebc76c6244fdd994b398252430530a57d9b1ef4",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2770717476",
+   "doi": "https://doi.org/10.1186/s41039-017-0062-8",
+   "title": "Exploring the impact of artificial intelligence on teaching and learning in higher education",
+   "year": 2017,
+   "cited_by": 4028,
+   "authors": [
+    "Ştefan Popenici",
+    "Sharon Kerr"
+   ],
+   "venue": "Research and Practice in Technology Enhanced Learning",
+   "type": "article",
+   "abstract": "This paper explores the phenomena of the emergence of the use of artificial intelligence in teaching and learning in higher education. It investigates educational implications of emerging technologies on the way students learn and how institutions teach and evolve. Recent technological advancements and the increasing speed of adopting new technologies in higher education are explored in order to predict the future nature of higher education in a world where artificial intelligence is part of the fabric of our universities. We pinpoint some challenges for institutions of higher education and student learning in the adoption of these technologies for teaching, learning, student support, and administration and explore further directions for research.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/117d8f1b33bfbedea1070a2df11b3b0bdda848d8",
+   "tldr": "The phenomena of the emergence of the use of artificial intelligence in teaching and learning in higher education is explored and educational implications of emerging technologies on the way students learn and how institutions teach and evolve are investigated.",
+   "influential": 68,
+   "oa_pdf": "https://doi.org/10.1186/s41039-017-0062-8"
+  },
+  {
+   "openalex": "https://openalex.org/W2766134982",
+   "doi": "https://doi.org/10.17105/spr-2017-0035.v46-3",
+   "title": "Affective Teacher–Student Relationships and Students' Engagement and Achievement: A Meta-Analytic Update and Test of the Mediating Role of Engagement",
+   "year": 2017,
+   "cited_by": 1027,
+   "authors": [
+    "Debora L. Roorda",
+    "Suzanne Jak",
+    "Marjolein Zee",
+    "Frans Jeroen Oort",
+    "Helma M. Y. Koomen"
+   ],
+   "venue": "School Psychology Review",
+   "type": "article",
+   "abstract": "The present study took a meta-analytic approach to investigate whether students' engagement acts as a mediator in the association between affective teacher–student relationships and students' achievement. Furthermore, we examined whether results differed for primary and secondary school and whether similar results were found in a longitudinal subsample. Our sample consisted of 189 studies (249,198 students in total) that included students from preschool to high school. A distinction was made between positive relationship aspects (e.g., closeness) and negative relationship aspects (e.g., conflict). Meta-analytic structural equation modeling showed that, overall, the associations between both positive relationships and achievement and negative relationships and achievement were partially mediated by student engagement. Subsequent analyses revealed that mediation is applicable to both primary and secondary school. Only the direct association between positive relationships and engagement was stronger in secondary school than in primary school. Finally, partial mediation was also found in the longitudinal subsample.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/99c69fb64e469f9414ce52137d2809f7c8fd3aa8",
+   "tldr": null,
+   "influential": 32,
+   "oa_pdf": "https://pure.uva.nl/ws/files/21283991/Affective_Teacher_Student_Relationships_and_Students_Engagement_and_Achievement.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W1660504809",
+   "doi": "https://doi.org/10.1002/0471264385.wei0710",
+   "title": "Relationships Between Teachers and Children",
+   "year": 2003,
+   "cited_by": 1013,
+   "authors": [
+    "Robert C. Pianta",
+    "Bridget K. Hamre",
+    "Megan W. Stuhlman"
+   ],
+   "venue": "Wiley eBooks",
+   "type": "reference-entry",
+   "abstract": "This chapter examines the expanding body of research that demonstrates the central role of teacher‐student relationships and its reciprocal effect on students' learning, achievement, and school engagement and teachers' sense of efficacy, job satisfaction and retention in teaching. Pianta and colleagues review current work on teacher‐student relationships that has identified qualitative and quantitative parameters in relational processes between children and adults and the central role of relationships in affecting overall school climate and student performance. In the final section ideas for future research are presented that include, assessments of multi‐level and multi‐system influences such as culture, policy and biological processes on classroom relations and processes.",
+   "groups": [
+    "outcomes"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2528543628",
+   "doi": "https://doi.org/10.3102/0162373716670260",
+   "title": "Teacher and Teaching Effects on Students’ Attitudes and Behaviors",
+   "year": 2016,
+   "cited_by": 996,
+   "authors": [
+    "David Blazar",
+    "Matthew A. Kraft"
+   ],
+   "venue": "Educational Evaluation and Policy Analysis",
+   "type": "article",
+   "abstract": "Research has focused predominantly on how teachers affect students' achievement on tests despite evidence that a broad range of attitudes and behaviors are equally important to their long-term success. We find that upper-elementary teachers have large effects on self-reported measures of students' self-efficacy in math, and happiness and behavior in class. Students' attitudes and behaviors are predicted by teaching practices most proximal to these measures, including teachers' emotional support and classroom organization. However, teachers who are effective at improving test scores often are not equally effective at improving students' attitudes and behaviors. These findings lend empirical evidence to well-established theory on the multidimensional nature of teaching and the need to identify strategies for improving the full range of teachers' skills.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/374f2f260d29b57232d3ffabf6610c8efd4b8ba1",
+   "tldr": "It is found that upper-elementary teachers have large effects on self-reported measures of students’ self-efficacy in math, and happiness and behavior in class, and these findings lend empirical evidence to well-established theory on the multidimensional nature of teaching and the need for improving the full range of teachers’ skills.",
+   "influential": 24,
+   "oa_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5602565/pdf/nihms866620.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2069753881",
+   "doi": "https://doi.org/10.1080/03634520009379209",
+   "title": "The teacher‐student relationship as an interpersonal relationship",
+   "year": 2000,
+   "cited_by": 915,
+   "authors": [
+    "Ann Bainbridge Frymier",
+    "Marian L. Houser"
+   ],
+   "venue": "Communication Education",
+   "type": "article",
+   "abstract": "Communication skills, as defined by Burleson and Samter (1990), were examined in the teacher‐student relationship. Three questions guided this investigation: (a) with regard to effective teaching, what are students’ perceptions of the importance of communication skills and immediacy behaviors? (b) what is the relationship between students’ perceptions of teachers’ use of communication skills, immediacy behaviors, motivation and learning? and (c) do male and female students differ in their perceptions of communication skill and immediacy behaviors in regard to importance, motivation, and learning? Two studies were conducted. Study one found that students reported referential skill, ego support, and conflict management as being most important to effective teaching. Study two found referential skill, ego support, and immediacy to have a strong relationship with student learning and motivation. Some sex differences also were found and explored in both study one and two.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/035fcb540bdceeb7d883aca0266c6c654a5f035f",
+   "tldr": null,
+   "influential": 53,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2970287884",
+   "doi": "https://doi.org/10.1016/j.tate.2019.102882",
+   "title": "The effects of teacher competence on student outcomes in elementary science education: The mediating role of teaching quality",
+   "year": 2019,
+   "cited_by": 852,
+   "authors": [
+    "Benjamin Fauth",
+    "Jasmin Decristan",
+    "Anna‐Theresia Decker",
+    "Gerhard Büttner",
+    "Ilonca Hardy",
+    "Eckhard Klieme",
+    "Mareike Kunter"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6c1ec56b5c8728a70000764f5621df5544b2eaf7",
+   "tldr": null,
+   "influential": 21,
+   "oa_pdf": "https://www.pedocs.de/volltexte/2022/19149/"
+  },
+  {
+   "openalex": "https://openalex.org/W1973109793",
+   "doi": "https://doi.org/10.1016/j.learninstruc.2013.07.001",
+   "title": "Student ratings of teaching quality in primary school: Dimensions and prediction of student outcomes",
+   "year": 2013,
+   "cited_by": 847,
+   "authors": [
+    "Benjamin Fauth",
+    "Jasmin Decristan",
+    "Svenja Rieser",
+    "Eckhard Klieme",
+    "Gerhard Büttner"
+   ],
+   "venue": "Learning and Instruction",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/93aa42469c26690f94afb443ff1624b2d5ad2e07",
+   "tldr": null,
+   "influential": 43,
+   "oa_pdf": "https://doi.org/10.25656/01:18135"
+  },
+  {
+   "openalex": "https://openalex.org/W2154179690",
+   "doi": "https://doi.org/10.1016/j.ijer.2006.03.003",
+   "title": "Two decades of research on teacher–student relationships in class",
+   "year": 2005,
+   "cited_by": 817,
+   "authors": [
+    "Theo Wubbels",
+    "Mieke Brekelmans"
+   ],
+   "venue": "International Journal of Educational Research",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3fbeca21f1a090a1412f9e4780f883af695ed324",
+   "tldr": null,
+   "influential": 48,
+   "oa_pdf": "https://dspace.library.uu.nl/handle/1874/19054"
+  },
+  {
+   "openalex": "https://openalex.org/W4317243056",
+   "doi": "https://doi.org/10.3390/bs13010059",
+   "title": "Dynamic Interaction between Student Learning Behaviour and Learning Environment: Meta-Analysis of Student Engagement and Its Influencing Factors",
+   "year": 2023,
+   "cited_by": 746,
+   "authors": [
+    "Jian Li",
+    "Eryong Xue"
+   ],
+   "venue": "Behavioral Sciences",
+   "type": "review",
+   "abstract": "Student engagement plays a significant role in promoting student learning outcomes in the higher education context. The goal of this meta-analysis was to investigate factors influencing student engagement in higher education institutions in different contexts. The meta-analysis integrated data from 93,188 participants and 148 effects across studies to address this issue. The meta-analysis revealed 14 factors affecting students’ learning participation. The classification was based on internal and external factors, aiming to explore the main factors influencing students’ intention, behavior, and process of learning participation. The external influencing factors with moderate correlations were the teacher-student relationship (R = 0.456, p < 0.001) and positive teacher behavior (R = 0.419, p < 0.001). Additionally, the main external influencing factors were partnership (R = 0.174, p < 0.001), environmental support (R = −0.028), negative teacher behavior (R = −0.064), and negative learning behavior (R = −0145), which were all negatively correlated with learning participation. The results also indicated that factors influencing student engagement can be divided into two categories: promoting factors and hindering factors. The promoting factors include students’ positive emotion, positive learning behavior, positive teacher behavior, the teacher-student relationship and partnership, students’ learning and thinking ability, the support of learning resources, students’ individual and personality characteristics, and teaching factors. The hindering factors include lack of environmental support, negative student behavior, and negative teacher behavior. Further, conceptual and practical implications are discussed in relation to these findings.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d549fc27f98a29f5b5cdc9b225866bcf7197e72e",
+   "tldr": null,
+   "influential": 14,
+   "oa_pdf": "https://www.mdpi.com/2076-328X/13/1/59/pdf?version=1673249304"
+  },
+  {
+   "openalex": "https://openalex.org/W4213022538",
+   "doi": "https://doi.org/10.1080/01443410.2022.2033168",
+   "title": "Perceived teacher support, student engagement, and academic achievement: a meta-analysis",
+   "year": 2022,
+   "cited_by": 625,
+   "authors": [
+    "Tao Yang",
+    "Meng Yu",
+    "Zhenya Gao",
+    "Xiangdong Yang"
+   ],
+   "venue": "Educational Psychology",
+   "type": "review",
+   "abstract": "Guided by the self-system process model, the aim of this study was to unravel the relationship between students’ perceived teacher support and academic achievement as well as to address the role of student engagement, using a meta-analytic approach. Based on 71 empirical articles, we found that there was a small to medium correlation between perceived teacher support and achievement (r = 0.16), moderated by grade level, dimensions of teacher support, and measures of academic achievement. Perceived teacher support had the greatest impact on achievement among upper-secondary students, while also had a larger influence on student course grades than standardised test scores. Meanwhile, perceived emotional support had a larger effect size than autonomy or academic support on student achievement. In terms of mediating analysis, both general student engagement and its sub-types (behavioural, cognitive, and emotional engagement) partially mediated the relation between perceived teacher support and student achievement.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a6b48fa66e19d66582258eeba2fd6d6ca5d64fae",
+   "tldr": null,
+   "influential": 28,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4255555170",
+   "doi": "https://doi.org/10.1080/0951839022000014349",
+   "title": "Culturally responsive teaching in special education for ethnically diverse students: Setting the stage",
+   "year": 2002,
+   "cited_by": 584,
+   "authors": [
+    "Geneva Gay"
+   ],
+   "venue": "International Journal of Qualitative Studies in Education",
+   "type": "article",
+   "abstract": "Two major premises are developed in this discussion. One is that many students of color are disproportionately assigned to special education because educators lack knowledge about or appreciation for their cultural values and socialization, and how these affect learning behaviors. The other premise is that the educational quality of students of color in both special and regular education can be improved significantly by using instructional programs and practices that reflect their cultural heritages, experiences, and perspectives. Several components of this ''culturally responsive teaching'' are explained, along with some research findings about its effects on student achievement. These include critical cultural consciousness of teachers; culturally pluralistic classroom climates; diverse communities of learners; and multicultural curriculum and instruction. The author concludes that without culturally responsive teaching education can never be the best it should be for students who are not part of the majority and mainstream of schools and society.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e31cb23eb0b98e443787fa33fa0f40113721ba32",
+   "tldr": null,
+   "influential": 66,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4379798257",
+   "doi": "https://doi.org/10.3390/ijerph20126070",
+   "title": "A Systematic Review of the Factors That Influence Teachers’ Occupational Wellbeing",
+   "year": 2023,
+   "cited_by": 551,
+   "authors": [
+    "Joy C. Nwoko",
+    "Theophilus I. Emeto",
+    "A.E.O. Malau‐Aduli",
+    "Bunmi S. Malau‐Aduli"
+   ],
+   "venue": "International Journal of Environmental Research and Public Health",
+   "type": "review",
+   "abstract": "Teachers belong to a high-demand occupational group and experience work-related challenges and discretely diverse emotional turmoils of varying intensity while teaching and interacting with students. These experiences often result in high stress levels that contribute to burnout and, consequently, a breach of teachers' occupational wellbeing. Promoting positive teacher wellbeing substantially influences teaching quality, with a flow-on effect on student wellbeing and academic development. This literature review utilised a framework to systematically explore the factors that impact the occupational wellbeing of kindergarten, primary, and secondary schoolteachers. Thirty-eight (38) studies from an initial 3766 peer-reviewed articles sourced from various databases (CINAHL, Emcare, PychINFO, Scopus, ERIC, and PsycARTICLES) were utilized for this systematic review. Four major factors were identified, including personal capabilities, socioemotional competence, personal responses to work conditions, and professional relationships. Findings highlight the importance of teachers' occupational wellbeing in dealing with numerous challenges and competing demands, with the need for a high level of self-efficacy for instruction and behavioural management being critically significant. Teachers require adequate organisational support to successfully carry out their roles with stronger resilience and efficient job execution. Teachers also need to have social-emotional competence to be able to create a high-quality classroom environment and a conducive atmosphere that supports healthy teacher-student relationships, reduces stress and increases the occupational wellbeing of teachers. Collaborating with other relevant stakeholders such as parents, colleagues, and a school's leadership team is critical for creating a positive work environment. A good workplace has the potential to contribute to teachers' occupational wellbeing and provide a supportive platform for student learning and engagement. This review clearly points to the beneficial effects of prioritising teachers' occupational wellbeing and its intentional inclusion in the professional development plan of practising teachers. Finally, while primary school teachers and secondary school teachers share many similarities in terms of the challenges they face, there are also some differences in how these challenges impact their wellbeing, and these warrant further investigation.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a2256aa58534de59cec0df3acef356f6c483eac6",
+   "tldr": null,
+   "influential": 12,
+   "oa_pdf": "https://www.mdpi.com/1660-4601/20/12/6070/pdf?version=1686103417"
+  },
+  {
+   "openalex": "https://openalex.org/W4220934391",
+   "doi": "https://doi.org/10.1007/s10648-021-09649-y",
+   "title": "Is Empathy the Key to Effective Teaching? A Systematic Review of Its Association with Teacher-Student Interactions and Student Outcomes",
+   "year": 2022,
+   "cited_by": 543,
+   "authors": [
+    "Karen Aldrup",
+    "Bastian Carstensen",
+    "Uta Klusmann"
+   ],
+   "venue": "Educational Psychology Review",
+   "type": "review",
+   "abstract": "Teachers’ social-emotional competence has received increasing attention in educational psychology for about a decade and has been suggested to be an important prerequisite for the quality of teacher-student interactions and student outcomes. In this review, we will summarize the current state of knowledge about the association between one central component of teachers’ social-emotional competence—their empathy—with these indicators of teaching effectiveness. After all, empathy appears to be a particularly promising determinant for explaining high-quality teacher-student interactions, especially emotional support for students and, in turn, positive student development from a theoretical perspective. A systematic literature research yielded 41 records relevant for our article. Results indicated that teachers reporting more empathy with victims of bullying in hypothetical scenarios indicated a greater likelihood to intervene. However, there was neither consistent evidence for a relationship between teachers’ empathy and the degree to which they supported students emotionally in general, nor with classroom management, instructional support, or student outcomes. Notably, most studies asked teachers for a self-evaluation of their empathy, whereas assessments based on objective criteria were underrepresented. We discuss how these methodological decisions limit the conclusions we can draw from prior studies and outline perspective for future research in teachers’ empathy.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/18cca97192ba8d96f31f4a52fc02d90ee7c61415",
+   "tldr": null,
+   "influential": 13,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10648-021-09649-y.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2012169814",
+   "doi": "https://doi.org/10.1016/j.iheduc.2011.04.001",
+   "title": "Examining the relationship among student perception of support, course satisfaction, and learning outcomes in online learning",
+   "year": 2011,
+   "cited_by": 537,
+   "authors": [
+    "Sang Joon Lee",
+    "Sandhya Srinivasan",
+    "Trudian Trail-Constant",
+    "David Lewis",
+    "Samantha Lopez"
+   ],
+   "venue": "The Internet and Higher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5275190eeb220a8544b71d6556f7ec0bb6c456fc",
+   "tldr": "The findings of this study suggest that teachers should communicate what types of support are available to students and provide an easy way of accessing and taking advantage of the support.",
+   "influential": 32,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2144163412",
+   "doi": "https://doi.org/10.1037/a0026280",
+   "title": "What No Child Left Behind leaves behind: The roles of IQ and self-control in predicting standardized achievement test scores and report card grades.",
+   "year": 2012,
+   "cited_by": 532,
+   "authors": [
+    "Angela Lee Duckworth",
+    "Patrick D. Quinn",
+    "Eli Tsukayama"
+   ],
+   "venue": "Journal of Educational Psychology",
+   "type": "article",
+   "abstract": "The increasing prominence of standardized testing to assess student learning motivated the current investigation. We propose that standardized achievement test scores assess competencies determined more by intelligence than by self-control, whereas report card grades assess competencies determined more by self-control than by intelligence. In particular, we suggest that intelligence helps students learn and solve problems independent of formal instruction, whereas self-control helps students study, complete homework, and behave positively in the classroom. Two longitudinal, prospective studies of middle school students support predictions from this model. In both samples, IQ predicted changes in standardized achievement test scores over time better than did self-control, whereas self-control predicted changes in report card grades over time better than did IQ. As expected, the effect of self-control on changes in report card grades was mediated in Study 2 by teacher ratings of homework completion and classroom conduct. In a third study, ratings of middle school teachers about the content and purpose of standardized achievement tests and report card grades were consistent with the proposed model. Implications for pedagogy and public policy are discussed.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3bf10a7bd9b86b0e9f841484da942a8728cd5463",
+   "tldr": "It is suggested that intelligence helps students learn and solve problems independent of formal instruction, whereas self-control helps students study, complete homework, and behave positively in the classroom.",
+   "influential": 25,
+   "oa_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3782117/pdf/nihms-515957.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4385325216",
+   "doi": "https://doi.org/10.3389/fpsyg.2023.1205179",
+   "title": "On the outcomes of teacher wellbeing: a systematic review of research",
+   "year": 2023,
+   "cited_by": 465,
+   "authors": [
+    "Benjamin Dreer"
+   ],
+   "venue": "Frontiers in Psychology",
+   "type": "review",
+   "abstract": "Introduction: Teacher wellbeing is a growing area of research that has seen a steady increase in publications in recent years. The subsequent need to synthesize and structure this existing research has been articulated and addressed by a handful of systematic research reviews. However, no previous reviews have examined the potential outcomes of teacher wellbeing as a primary theme. Methods: Following the preferred reporting items for systematic reviews and meta-analyses (PRISMA) guidelines, this review has identified and evaluated the studies investigating the possible outcomes of teacher wellbeing. A keyword search identified 397 records. After the records were screened, 44 research studies analyzing data from over 76,990 teachers were included in this in-depth analysis; the concepts, methods and findings of these studies were examined. Results and discussion: The results of this review highlight the significant relationship of teacher wellbeing with several factors and desirable outcomes, including teachers' sleep quality, teacher retention, teacher-student relationships, and student outcomes. However, only a few of the included studies employed methodologies that support causal interpretations of these effects. In light of the present findings, this paper offers three main recommendations to support future progress in this field.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/789cf140d48bfefb452dadf6b710195a96f371a7",
+   "tldr": null,
+   "influential": 13,
+   "oa_pdf": "https://www.frontiersin.org/articles/10.3389/fpsyg.2023.1205179/pdf?isPublishedV2=False"
+  },
+  {
+   "openalex": "https://openalex.org/W4233093565",
+   "doi": "https://doi.org/10.1187/cbe.19-01-0021",
+   "title": "Inclusive Teaching",
+   "year": 2019,
+   "cited_by": 464,
+   "authors": [
+    "Bryan M. Dewsbury",
+    "Cynthia Jan Brame"
+   ],
+   "venue": "CBE—Life Sciences Education",
+   "type": "article",
+   "abstract": "Over the past two decades, science, technology, engineering, and mathematics (STEM) faculty have been striving to make their teaching practices more inclusive and welcoming to the variety of students who enter college. However, many STEM faculty, even those at teaching-focused institutions, have been educated in a traditional environment that emphasizes research and may not include classroom teaching. This can produce a deficit in training that leaves many STEM faculty feeling uncertain about inclusive teaching practices and their essential undergirding principles. This essay describes an online, evidence-based teaching guide ( https://lse.ascb.org/evidence-based-teaching-guides/inclusive-teaching ) intended to help fill this gap, serving as a resource for science faculty as they work to become more inclusive, particular with regard to differences in race, ethnicity, and gender. The guide describes the importance of developing self-awareness and empathy for students as a precursor to considering classroom practices. It also explores the role of classroom climate before turning to pedagogical choices that can support students' sense of belonging, competence, and interest in the course. Finally, the guide suggests that true inclusivity is a community effort and that instructors should leverage local and national networks to maximize student learning and inclusion. Each of these essential points is supported by summaries of and links to articles that can inform these choices. The guide also includes an instructor checklist that offers a concise summary of key points with actionable steps that can guide instructors as they work toward a more inclusive practice. We hope that the guide will provide value for both faculty who are just beginning to consider how to change their teaching practices and faculty seeking to enrich their current efforts.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/231c99c4710fa601b6d56c35a4fd506fbc8f71ac",
+   "tldr": "An online, evidence-based teaching guide intended to help fill this gap, serving as a resource for science faculty as they work to become more inclusive, particular with regard to differences in race, ethnicity, and gender.",
+   "influential": 12,
+   "oa_pdf": "https://www.lifescied.org/doi/pdf/10.1187/cbe.19-01-0021"
+  },
+  {
+   "openalex": "https://openalex.org/W1518836346",
+   "doi": "https://doi.org/10.1111/j.2044-8279.2011.02025.x",
+   "title": "Teacher beliefs, teacher characteristics, and school contextual factors: What are the relationships?",
+   "year": 2011,
+   "cited_by": 387,
+   "authors": [
+    "Christine Margaret Rubie-Davies",
+    "Annaline Flint",
+    "Lyn McDonald"
+   ],
+   "venue": "British Journal of Educational Psychology",
+   "type": "article",
+   "abstract": "BACKGROUND: There is a plethora of research around student beliefs and their contribution to student outcomes. However, there is less research in relation to teacher beliefs. Teacher factors are important to consider since beliefs mould thoughts and resultant instructional behaviours that, in turn, can contribute to student outcomes. AIMS: The purpose of this research was to explore relationships between the teacher characteristics of gender and teaching experience, school contextual variables (socio-economic level of school and class level), and three teacher socio-psychological variables: class level teacher expectations, teacher efficacy, and teacher goal orientation. SAMPLE: The participants were 68 male and female teachers with varying experience, from schools in a variety of socio-economic areas and from rural and urban locations within New Zealand. METHOD: Teachers completed a questionnaire containing items related to teacher efficacy and goal orientation in reading. They also completed a teacher expectation survey. Reading achievement data were collected on students. Interrelationships were explored between teacher socio-psychological beliefs and the teacher and school factors included in the study. RESULTS: Mastery-oriented beliefs predicted teacher efficacy for student engagement and classroom management. The socio-economic level of the school and teacher gender predicted teacher efficacy for engagement, classroom management, instructional strategies, and a mastery goal orientation. Being male predicted a performance goal orientation. CONCLUSIONS: Teacher beliefs, teacher characteristics, and school contextual variables can result in differences in teacher instructional practices and differing classroom climates. Further investigation of these variables is important since differences in teachers contribute to differences in student outcomes.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d526521ed603a9ef9170f6a4365cda365d2e1e86",
+   "tldr": "Teacher beliefs, teacher characteristics, and school contextual variables can result in differences in teacher instructional practices and differing classroom climates and further investigation of these variables is important since differences in teachers contribute to differences in student outcomes.",
+   "influential": 14,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W766586403",
+   "doi": null,
+   "title": "Advancing the State of the Art of STEM Integration",
+   "year": 2014,
+   "cited_by": 386,
+   "authors": [
+    "Tamara J. Moore",
+    "Karl A. Smith"
+   ],
+   "venue": "Journal of STEM education",
+   "type": "article",
+   "abstract": "The inaugural issue (Volume 1, Number 1, 2000) of the Journal of STEM Education (then titled Journal of SMET Education) included an article by Nor- man Fortenberry titled An examination of NSF's programs in undergraduate education. Fortenberry provided a comprehensive summary of the National Science Foundation (NSF) undergraduate education and training programs, which he categorized in five areas for impact in SMET education - curricula and institutions, faculty, courses and laboratories, diversity, and students. He concluded, With sufficient resources, NSF can both strengthen its core programs and address unmet needs and opportunities. Unmet opportunities can be grouped into five areas: (1) systemic reform of curricula and institutions, (2) high-quality instruction by faculty, (3) educational research, materials, and methods, (4) emphasis on meeting the needs of diverse student populations, and (5) student support (p. 4). Since Fortenberry's call for embracing research (area 3), discipline-based education research has advanced through the efforts of a rapidly increasing community of researchers, the emergence of engineering education research (and more broadly STEM education research) centers and programs, and reports, such as, the 2012 National Research Council (NRC) report, Discipline-Based Education Research (DBER; NRC, 2012a). Discipline-based education research in science and engineering has continually advanced in the past ten years. Engineering education research (EER) has been on the fast track since 2004 with a dramatic rise in the number of PhDs awarded and the establishment of new programs, even entire EER departments (Benson, Becker, Cooper, Griffin, & Smith, 2010). The rapid advancement of EER has been documented in a series of editorials (Smith, 2006; Streveler & Smith, 2006; 2010) and EER Networking sessions at American Society for Engineering Education conferences. Smith and Streveler have organized and facilitated Engineering Education Research and Innovation (EER&I) networking meetings at each ASEE annual conference since 2010. Each session was attended by between 40 and 60 representatives of engineering education research and innovation programs, departments and centers. At ASEE 2014 the networking sessions will be held at the EER Lounge, which is part of the Engineering Education Research and Innovation space in the Exhibition area. The 2012 National Research Council's Discipline-Based Education Research (DBER) report captures the stat",
+   "groups": [
+    "outcomes"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2028550930",
+   "doi": "https://doi.org/10.1080/10409280802581284",
+   "title": "The Relations of Observed Pre-K Classroom Quality Profiles to Children's Achievement and Social Competence",
+   "year": 2009,
+   "cited_by": 384,
+   "authors": [
+    "Timothy W. Curby",
+    "Jennifer LoCasale‐Crouch",
+    "Timothy R. Konold",
+    "Robert C. Pianta",
+    "Carollee H. Howes",
+    "Margaret R. Burchinal",
+    "Donna M. Bryant",
+    "Richard M. Clifford",
+    "Diane M. Early",
+    "Oscar A. Barbarin"
+   ],
+   "venue": "Early Education and Development",
+   "type": "article",
+   "abstract": "Research Findings: Recent evidence suggests that children benefit from pre-K programs in terms of both academic and social skills and that this growth is predicted by the quality of the interactions teachers have with students. Prior cluster analysis revealed 5 distinct quality profiles of teacher–child interactions in pre-kindergarten based on classroom observations of 692 teachers. In the present study, the links between these 5 quality profiles of teacher–child interactions and pre-kindergarten children's (n = 2,028) academic growth and social competence were examined using multilevel modeling techniques. Results indicate that students in the profile with the highest levels of concept development showed the greatest gains for both PPVT Receptive Vocabulary and WJ-III Applied Problems. The profile with the highest levels of emotional support dimensions had children who were rated highest in social competence the next year. Practice or Policy: These findings suggest that teacher–child interactions targeting preschoolers' analysis and inference combined with moderate levels of emotional and organizational supports could play a role in fostering students' achievement gains during pre-kindergarten.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f4d0c022608f3ce27f576bf4d2a87db1efa0f50c",
+   "tldr": null,
+   "influential": 31,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2072280338",
+   "doi": "https://doi.org/10.1016/j.ijer.2012.04.006",
+   "title": "The effects of the teacher–student relationship and academic press on student engagement and academic performance",
+   "year": 2012,
+   "cited_by": 360,
+   "authors": [
+    "Jung‐Sook Lee"
+   ],
+   "venue": "International Journal of Educational Research",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/687ce7b3655b6fab5e73a28400b1f047708740cc",
+   "tldr": null,
+   "influential": 19,
+   "oa_pdf": "https://unsworks.unsw.edu.au/bitstreams/103789a8-63db-49d3-8440-3f529e7f6baf/download"
+  },
+  {
+   "openalex": "https://openalex.org/W4243125248",
+   "doi": "https://doi.org/10.4324/9781315761251",
+   "title": "Becoming a High Expectation Teacher: Raising the bar",
+   "year": 2014,
+   "cited_by": 342,
+   "authors": [
+    "Christine Margaret Rubie-Davies"
+   ],
+   "venue": "Routledge eBooks",
+   "type": "book",
+   "abstract": "We constantly hear cries from politicians for teachers to have high expectations. But what this means in practical terms is never spelled out. Simply deciding that as a teacher you will expect all your students to achieve more than other classes you have taught in the same school, is not going to translate automatically into enhanced achievement for students. Becoming a High Expectation Teacher is a book that every education student, training or practising teacher, should read. It details the beliefs and practices of high expectation teachers – teachers who have high expectations for all their students – and provides practical examples for teachers of how to change classrooms into ones in which all students are expected to learn at much higher levels than teachers may previously have thought possible. It shows how student achievement can be raised by providing both research evidence and practical examples. This book is based on the first ever intervention study in the teacher expectation area, designed to change teachers’ expectations through introducing them to the beliefs and practices of high expectation teachers. A holistic view of the classroom is emphasised whereby both the instructional and socio-emotional aspects of the classroom are considered if teachers are to increase student achievement. There is a focus on high expectation teachers, those who have high expectations for all students, and a close examination of what it is that these teachers do in their classrooms that mean that their students make very large learning gains each year. Becoming a High Expectation Teacher explores three key areas in which what high expectation teachers do differs substantially from what other teachers do: the way they group students for learning, the way they create a caring classroom community, and the way in which they use goalsetting to motivate students, to promote student autonomy and to promote mastery learning. Areas covered include:- Formation of teacher expectations Teacher personality and expectation Ability grouping and goal setting Enhancing class climate Sustaining high expectations for students Becoming a High Expectation Teacher is an essential read for any researcher, student, trainee or practicing teacher who cares passionately about the teacher-student relationship and about raising expectations and student achievement.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/851e2980ba8f7ccdcd3159a5d4f89337241a9c0e",
+   "tldr": null,
+   "influential": 14,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4249049337",
+   "doi": "https://doi.org/10.1787/eag-2002-en",
+   "title": "Education at a Glance 2002: OECD Indicators",
+   "year": 2002,
+   "cited_by": 308,
+   "authors": [
+    "OECD"
+   ],
+   "venue": "Education at a Glance",
+   "type": "book",
+   "abstract": "Compelling incentives for individuals, economies and societies to raise levels of education have been the driving force behind increased participation in a widening range of learning activities -by people of all ages, from earliest childhood to advanced adulthood. As the demand for learning spreads and becomes more diverse, the challenge for governments is to ensure that the nature and types of learning opportunities respond in a cost-effective manner to real, dynamic needs. In searching for effective education policies that enhance individuals' social and economic prospects, provide incentives for greater efficiency in schooling and help to mobilise resources in order to meet rising demands for education, governments are paying increasing attention to international comparisons. Through co-operation within the OECD framework, countries are seeking to learn from each other about how to overcome barriers to investment in education and to secure the benefits of education for all, how to foster competencies for the knowledge society, and how to manage teaching and learning in order to promote learning throughout life. …better information on disparities in individual and institutional performance improves the examination of equity …better information on disparities in individual and institutional performance improves the examination of equity issues in the provision and outcomes of education,… issues in the provision and outcomes of education,… A growing proportion of the indicators now looks beyond aggregate country performance and incorporates variations within countries that allow an examination of issues of equity in the provision and outcomes of education on dimensions such as gender, age, socio-economic background, type of institution, or field of education. …and a new organising framework for the indicators makes them easier to use . …and a new organising framework for the indicators makes them easier to use . The OECD education indicators are being progressively integrated into a new framework. This framework: • distinguishes between the actors in education systems: individual learners, instructional settings and learning environments, educational service providers, and the education system as a whole; • groups the indicators according to whether they speak to learning outcomes for individuals and countries, policy levers or circumstances that shape these outcomes, or to antecedents or constraints that set policy choices into context; and • identifies t",
+   "groups": [
+    "outcomes"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2041752847",
+   "doi": "https://doi.org/10.1007/s10964-011-9652-8",
+   "title": "Teacher–Student Relationship Climate and School Outcomes: Implications for Educational Policy Initiatives",
+   "year": 2011,
+   "cited_by": 296,
+   "authors": [
+    "John P. Barile",
+    "Dana K. Donohue",
+    "Elizabeth Ruth Anthony",
+    "Andrew M. Baker",
+    "Scott R. Weaver",
+    "Christopher C. Henrich"
+   ],
+   "venue": "Journal of Youth and Adolescence",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/069f202c614a6e1fc0bf82118fbbf43e9c7ffee9",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://repository.up.ac.za/server/api/core/bitstreams/2e2e55b8-2bba-4c33-a7b0-be571e34f1a5/content"
+  },
+  {
+   "openalex": "https://openalex.org/W4389428043",
+   "doi": "https://doi.org/10.1007/s10648-023-09831-4",
+   "title": "Satisfied and High Performing? A Meta-Analysis and Systematic Review of the Correlates of Teachers’ Job Satisfaction",
+   "year": 2023,
+   "cited_by": 293,
+   "authors": [
+    "Gyde Wartenberg",
+    "Karen Aldrup",
+    "Simon Grund",
+    "Uta Klusmann"
+   ],
+   "venue": "Educational Psychology Review",
+   "type": "review",
+   "abstract": "Job satisfaction has long been discussed as an important factor determining individual behavior at work. To what extent this relationship is also evident in the teaching profession is especially relevant given the manifold job tasks and tremendous responsibility teachers bear for the development of their students. From a theoretical perspective, teachers’ job satisfaction should be negatively related to turnover intentions and absenteeism, and positively to high-quality teacher-student interactions (i.e., emotional support, classroom management, and instructional support), enhanced student motivation, and achievement. This research synthesis provides a comprehensive overview of the relationship between teachers’ job satisfaction and these variables. A systematic literature search yielded 105 records. Random-effects meta-analyses supported the theoretically postulated relationships between teachers’ job satisfaction and their turnover intentions, absenteeism, teacher-student interactions, and students’ outcomes. Effects were significant not only for teachers’ self-reports of their professional performance, but also for external reports. On the basis of the research synthesis, we discuss theoretical, conceptual, and methodological considerations that inform future research and prospective intervention approaches.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0bd73aad33c745b54e9d70ff5c4cb51efbfb9400",
+   "tldr": null,
+   "influential": 11,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10648-023-09831-4.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W1945832772",
+   "doi": "https://doi.org/10.1111/j.2044-8279.2011.02058.x",
+   "title": "Changes in teacher–student relationships",
+   "year": 2011,
+   "cited_by": 289,
+   "authors": [
+    "Hunter Gehlbach",
+    "Maureen Elizabeth Brinkworth",
+    "Anna Harris"
+   ],
+   "venue": "British Journal of Educational Psychology",
+   "type": "article",
+   "abstract": "BACKGROUND: Although teacher-student relationships lie at the heart of students' schooling experience, fundamental questions regarding these relationships remain unanswered. AIMS: This study investigates three related questions about these relationships: To what extent do they change from the beginning to the end of a school year? Are any emergent changes associated with shifts in students' academic or motivational outcomes? Are certain 'upstream' factors associated with improvements or declines in teacher-student relationships? SAMPLE: We investigate these questions with a sample of middle school students (N = 119) and their teachers (N = 30). METHODS. Through a novel approach which accounts for both perspectives within teacher-student relationships, we assess these relationships at the beginning and end of the school year. Using multi-level models, we examine how changes in these relationships are associated with changes in students' grades, homework completion rates, self-efficacy, and effort. In addition, we examine associations with two potential precursors to teacher-student relationships: students' accuracy in taking their teachers' perspective and their perceptions of similarity to their teachers. RESULTS: We find that substantial changes occur in these relationships from the beginning to the end of the year; these changes are associated with shifts in important student outcomes; and changes in students' social perspective taking accuracy and perceived similarity to their teachers correspond with changes in teacher-student relationships. CONCLUSIONS: Given the malleability of teacher-student relationships and their importance for key achievement and motivational outcomes, we advocate for researchers to conduct field experiments to inform how to improve these critical relationships.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/332f2af5cb229d2a95a2a7fc9368dad6ef2f53c2",
+   "tldr": "Assessment of teacher-student relationships at the beginning and end of a school year finds that substantial changes occur in these relationships from the beginning to the end of the year; these changes are associated with shifts in important student outcomes.",
+   "influential": 9,
+   "oa_pdf": "http://nrs.harvard.edu/urn-3:HUL.InstRepos:9276706"
+  },
+  {
+   "openalex": "https://openalex.org/W3091881152",
+   "doi": "https://doi.org/10.1016/j.appdev.2020.101200",
+   "title": "Teacher-student relationships across the first seven years of education and adolescent outcomes",
+   "year": 2020,
+   "cited_by": 288,
+   "authors": [
+    "Arya Ansari",
+    "Tara L. Hofkens",
+    "Robert C. Pianta"
+   ],
+   "venue": "Journal of Applied Developmental Psychology",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/cd79208545b357e28a26230ab97db5b0eeb85bcd",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4395010883",
+   "doi": "https://doi.org/10.1177/00315125241248709",
+   "title": "Understanding the Role of Teacher-Student Relationships in Students’ Online Learning Engagement: Mediating Role of Academic Motivation",
+   "year": 2024,
+   "cited_by": 205,
+   "authors": [
+    "Huma Akram",
+    "Shengji Li"
+   ],
+   "venue": "Perceptual and Motor Skills",
+   "type": "article",
+   "abstract": "Strengthening online learning outcomes requires the establishment of strong student-teacher relationships to engage students actively in learning activities. Teacher-student relationships are also pivotal factors for enhancing academic motivation for online learning engagement. Generally, however, research on online teaching remains underdeveloped. We aimed, in this study, to investigate the complex interplay in higher education in Pakistan between teacher-student relationships, academic motivation, and online learning engagement. We used Self-Determination Theory to frame an exploration of the impact of positive teacher-student relationships as mediated by intrinsic or extrinsic academic motivation on students' engagement in online learning activities. We administered a student self-report questionnaire to 437 participants from diverse universities in Sindh province. Using Structural Equation Modeling, we confirmed a model fit in which there were positive correlations between teacher-student relationships and students' online learning engagement; and between students' intrinsic and extrinsic academic motivations and their on line learning engagement. Our findings emphasized the need for communication, personalized support, and a sense of belonging in virtual education. Moreover, our findings revealed the mediating role of students' intrinsic and extrinsic academic motivation in teacher-student relationships, highlighting the nuanced dynamics of academic motivation in the virtual learning environment, with intrinsic motivation having the greatest mediating impact in the relationship between teacher-student relationships and on line learning engagement. Our study's practical implications include a need for professional educators to foster positive teacher-student relationships and integrate student motivational elements into online course design.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7a276de9713f73761b2cc6562915e54930caf3ee",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4362469758",
+   "doi": "https://doi.org/10.3390/su15076039",
+   "title": "Relationship between Perceived Teacher Support and Student Engagement in Physical Education: A Systematic Review",
+   "year": 2023,
+   "cited_by": 204,
+   "authors": [
+    "Qi Yi Guo",
+    "Shamsulariffin Samsudin",
+    "Xiaoming Yang",
+    "Jianxin Gao",
+    "Mohd Aswad Ramlan",
+    "Borhannudin Abdullah",
+    "Noor Hamzani Farizan"
+   ],
+   "venue": "Sustainability",
+   "type": "review",
+   "abstract": "Student engagement is an essential indicator of educational quality and an instability behavior influenced by teachers. However, research on how teacher support influences this behavioral outcome in physical education has started late compared to academic settings. Hence, this systematic review aims to examine the empirical literature regarding the relationship between perceived teacher support and student engagement in physical education. This review complied with the PRISMA statement and ultimately found 11 eligible studies through the literature utilizing several databases, namely, Web of Science, SCOPUS, PsycINFO, ERIC, and SPORTDiscus. The results revealed a significant positive relationship between perceived teacher support and multiple dimensions of student engagement in physical education, especially in behavioral and emotional engagement. Mediating effects were found in five studies, and autonomous motivation and psychological need satisfaction were the crucial mediators. Teacher support plays a vital role in positive student–teacher interactions and students demonstrate enhanced engagement in physical education learning when teachers provide autonomy, competence, and emotional support. This study has great significance for developing instructional strategies to improve the sustainability of student engagement in physical education and also provides insight for researchers exploring options for optimizing motivational teaching styles to promote the development of sustainable teaching practices.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d45997dc4f6e0f452ac16fb8a1211de82ff2404e",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://www.mdpi.com/2071-1050/15/7/6039/pdf?version=1680223242"
+  },
+  {
+   "openalex": "https://openalex.org/W2916009831",
+   "doi": "https://doi.org/10.1080/13664530.2019.1570323",
+   "title": "Relational competence in teacher education. Concept analysis and report from a pilot study",
+   "year": 2019,
+   "cited_by": 191,
+   "authors": [
+    "Jonas Aspelin",
+    "Anders Jönsson"
+   ],
+   "venue": "Teacher Development",
+   "type": "article",
+   "abstract": "A supportive relationship between teachers and students has been shown to have positive effects on students’ performance and social development. Preservice teachers’ relational competence is, however, an unexplored area. The purpose of this study is to contribute to educational research about relational competence in teacher education by introducing a Swedish project which focuses on interpersonal aspects. The study has three parts. In the theoretical part, a conceptualization of teachers’ relational competence using Thomas Scheff’s theory of interpersonal relationships is outlined. In the empirical (pilot) part, a methodology for prompting preservice teachers’ analyses of teacher–student relationships is described, as well as a thematic analysis of their responses. The theoretical conceptualization is then used together with the empirical data in the third part, in order to identify development needs of preservice teachers in terms of relational competence. According to the conceptualization, relational competence includes three sub-concepts: communicative, differentiation, and socio-emotional competence. From the analysis of preservice students’ texts, the article identifies development needs in relation to the three sub-concepts. The concluding discussion focuses on lessons learned from the study regarding how to promote teacher students’ relational competence.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/357c2a315e7f7d3126de1a399482824429861212",
+   "tldr": null,
+   "influential": 10,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/13664530.2019.1570323?needAccess=true"
+  },
+  {
+   "openalex": "https://openalex.org/W3036665142",
+   "doi": "https://doi.org/10.1007/s10763-020-10108-3",
+   "title": "Teachers’ Role in Students’ Learning at a Project-Based STEM High School: Implications for Teacher Education",
+   "year": 2020,
+   "cited_by": 179,
+   "authors": [
+    "Judith A. Morrison",
+    "Janet Hart Frost",
+    "Chad M. Gotch",
+    "Amy Roth McDuffie",
+    "Bruce W. Austin",
+    "Brian F. French"
+   ],
+   "venue": "International Journal of Science and Mathematics Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bd2146fea1ff1e8a02f8cb925762a81af98915b0",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4399473965",
+   "doi": "https://doi.org/10.53623/apga.v3i2.432",
+   "title": "Culturally Responsive Teaching: Navigating Models and Implementing Effective Strategies",
+   "year": 2024,
+   "cited_by": 178,
+   "authors": [
+    "Hassan Abdalla",
+    "Ahmat Moussa"
+   ],
+   "venue": "Acta Pedagogia Asiana",
+   "type": "review",
+   "abstract": "Culturally Responsive Teaching (CRT) stands as a beacon of equity and inclusivity within the realm of education, advocating for instructional practices that honor and affirm students' diverse cultural backgrounds, experiences, and perspectives. It bridges the cultural divide between educators and students, recognizing that cultural identities significantly shape learning experiences and outcomes. The aim of this review is to thoroughly analyze CRT, delving into its diverse models, strategies, and practical implications. CRT emphasizes cultural competence among educators, the integration of culturally relevant content into the curriculum, and fostering positive teacher-student relationships. Models developed by scholars such as James A. Banks, Geneva Gay, and Gloria Ladson-Billings provide practical frameworks for CRT implementation, promoting culturally inclusive teaching methods and nurturing positive intercultural interactions. Implementing CRT involves creating inclusive curriculum, cultivating cultural competence among educators, and fostering positive teacher-student relationships. However, challenges such as implicit bias, structural barriers, and language diversity must be addressed to create supportive learning environments. Moving forward, enhancing teacher education programs, providing ongoing professional development, and advocating for policies that support equity and inclusion are essential steps to advance culturally responsive practices in education. Collaborative efforts among educators, researchers, policymakers, and community stakeholders are vital for promoting equity, fostering collaboration, and improving outcomes for all students in culturally diverse educational settings.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f3cdcb0676c2b025b7ceaa8d73ee0643758ed510",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": "https://tecnoscientifica.com/journal/apga/article/download/432/223"
+  },
+  {
+   "openalex": "https://openalex.org/W2941643452",
+   "doi": "https://doi.org/10.1080/00933104.2019.1595240",
+   "title": "Contained risk-taking: Preparing preservice teachers to teach controversial issues in three countries",
+   "year": 2019,
+   "cited_by": 164,
+   "authors": [
+    "Judith L. Pace"
+   ],
+   "venue": "Theory & Research in Social Education",
+   "type": "article",
+   "abstract": "Based on a cross-national study conducted in Northern Ireland, England, and the United States, this article expands current literature by examining 4 teacher educators’ efforts to prepare preservice teachers to teach controversial issues. Teaching controversial issues, strongly advocated for decades, is both urgent and risky, especially in divided societies. The risks include emotional reactions that interfere with learning, inflammatory discourse threatening to students, and criticism from community members or school administrators. Using vignettes from class sessions and interview data, this article highlights strategies teacher educators taught their students to deal with these risks, as well as the approaches they used to teach them. Overall, the teacher educators prepared preservice teachers for contained risk-taking when teaching controversial issues, and they enacted this stance in their own practice. The findings raise important questions, such as what balance should be struck between an open classroom climate and safe space in politically turbulent times and divided societies.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/fdbd7b4279ae4b6ef687c3a76461a501b038ac87",
+   "tldr": null,
+   "influential": 10,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4400237541",
+   "doi": "https://doi.org/10.3390/educsci14070711",
+   "title": "Cultivating Resilience and Success: Support Systems for Novice Teachers in Diverse Contexts",
+   "year": 2024,
+   "cited_by": 147,
+   "authors": [
+    "Khansaa Diab",
+    "Edna Green"
+   ],
+   "venue": "Education Sciences",
+   "type": "article",
+   "abstract": "This qualitative study explores the support systems that foster resilience and success among novice teachers in diverse sociocultural contexts within Israeli teacher training colleges. Semistructured interviews were conducted with a sample of 51 novice teachers from various educational backgrounds. The findings reveal a complex network of support encompassing formal institutional structures, such as mentorship programs and induction workshops, as well as informal networks of familial support and cultural connections. Utilizing a holistic framework that integrates social support theory, social connection theory, and self-determination theory, the study highlights the interplay between external support and novice teachers’ intrinsic motivations, which drive their pursuit of autonomy, competence, and relatedness. The key findings underscore the crucial role of comprehensive induction and mentoring programs that address novice teachers’ emotional, psychological, and professional needs. These programs should provide emotional support, opportunities for collaboration and peer learning, and personalized guidance from experienced mentors. The study also emphasizes the significance of supportive school cultures, meaningful mentoring relationships, and the strength of informal support networks in promoting novice teachers’ well-being and effectiveness. The implications of this research are far-reaching, offering valuable insights for the global educational community on developing supportive ecosystems that enhance novice teachers’ resilience, job satisfaction, and retention rates. By articulating the essential role of both formal and informal support systems, this study contributes significantly to the discourse on teacher education and addresses a crucial gap in the literature on support mechanisms across diverse educational settings.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2ef93bf8bb8d8825192cd354c68a87fda97b848d",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://www.mdpi.com/2227-7102/14/7/711/pdf?version=1719915317"
+  },
+  {
+   "openalex": "https://openalex.org/W2957610232",
+   "doi": "https://doi.org/10.1177/0272431619858414",
+   "title": "Academic Year Changes in Student-Teacher Developmental Relationships and Their Linkage to Middle and High School Students’ Motivation: A Mixed Methods Study",
+   "year": 2019,
+   "cited_by": 147,
+   "authors": [
+    "Peter C. Scales",
+    "Kent Pekel",
+    "Jenna Sethi",
+    "Rachel Chamberlain",
+    "Martin Van Boekel"
+   ],
+   "venue": "The Journal of Early Adolescence",
+   "type": "article",
+   "abstract": "Student-teacher relationships that improve over time may help slow or prevent declines in student motivation. In a diverse sample of 1,274 middle and high school students from three schools, this mixed-methods study found that those who improved in developmental relationships with teachers reported greater academic motivation, and more positive perceptions of school climate and instructional quality. Improvements in teacher-student relationships had some positive effects on students’ grade point averages (GPAs) but they varied by school as well as by aspect of the relationship measured. No differences by poverty status were seen in any of these results. Student focus groups yielded additional understanding of the actions and mechanisms through which student-teacher relationships improve. Results of this study suggest that if individual educators and entire school communities focus on strengthening student-teacher relationships, significant improvements can be made in students’ motivation, engagement, and performance.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/62bf9ebac74069306d6e102e536348ec3595bf02",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2913265159",
+   "doi": "https://doi.org/10.3102/0002831218818093",
+   "title": "Finding Voice and Passion: Critical Race Theory Methodology in Science Teacher Education",
+   "year": 2019,
+   "cited_by": 144,
+   "authors": [
+    "Felicia Moore Mensah"
+   ],
+   "venue": "American Educational Research Journal",
+   "type": "article",
+   "abstract": "This longitudinal case study utilizes critical race theory methodology to chronicle the journey of an African American female in science teacher education. The study looks at her educational history first as a young child and then how she navigates a contested, racialized predominantly White teacher education program, grows and develops in science education, and secures her first full-time teaching appointment as an elementary teacher. The implications for practice in both teacher education and science education show that educational and emotional support for teachers of color throughout their educational and professional journey is imperative to increasing and sustaining Black teachers. In addition, intersectionality foregrounds and adds to the complexity of understanding race, racism, and science in teacher education.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/01a249a927ec31dfc07f57cb983e07efc0426c29",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  }
+ ]
+}

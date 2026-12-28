@@ -1,0 +1,178 @@
+{
+ "id": "g-assessment",
+ "overview": [
+  "This domain covers finding out what students understand during and after lessons, interpreting their work, and giving feedback that moves learning forward. Black and Wiliam's review concluded that innovations which strengthen the frequent feedback students receive about their learning produce substantial gains (W1967555382). When 24 secondary mathematics and science teachers were supported to plan and use formative assessment, their classes outperformed comparison classes with a mean effect size of 0.32 (W2257380876). Classroom studies describe informal formative assessment as cycles of eliciting, recognizing and using student ideas during instruction, and find that more complete cycles go with better student performance (W2030029871, W2151558538).",
+  "Formative assessment depends on what teachers know and believe, not only on techniques. A systematic review of 54 studies grouped teacher prerequisites into knowledge and skills such as data literacy, psychological factors, and social factors such as collaboration (W3036375580). For pre-service teachers, the recurring finding is a gap between stated understanding and enacted practice: candidates describe assessment for learning but fall back on traditional assessments in their own units and lesson plans (W2068268929, W2037736333). For mathematics pre-service teachers, the same work centers on eliciting and interpreting students' mathematical reasoning, which the mathematics counterpart page treats in depth."
+ ],
+ "measured": [
+  {
+   "tool": "class",
+   "how": "Feedback is rated within the Instructional Support domain from observed segments. In lower-secondary EFL lessons coded with CLASS-S, feedback quality and instructional dialogue were interdependent and Instructional Support was relatively low (W3000122556); with PSTs, Instructional Support stayed low through a long internship (W3010984600).",
+   "cites": [
+    "W3000122556",
+    "W3010984600"
+   ]
+  },
+  {
+   "tool": "icalt",
+   "how": "Trained observers score observable teaching behaviors on a Rasch-ordered scale; 31 of 32 items fit a cumulative order from basic to complex, which supervisors can use to target feedback (W2571205566). Items on differentiation and learning strategies were the hardest to place on a common scale with student-survey items (W2972299391).",
+   "cites": [
+    "W2571205566",
+    "W2972299391"
+   ]
+  },
+  {
+   "tool": "hlp",
+   "how": "The 2026 list includes 'Eliciting, interpreting, and responding to student thinking', 'Designing, adapting, and using formative assessments', 'Interpreting student work to inform instruction' and 'Providing feedback to students'. The list has no scoring; programs build their own tools, for example lesson-study cycles on planning elicitation tasks (W2744837175).",
+   "cites": [
+    "W2744837175"
+   ]
+  },
+  {
+   "tool": "team",
+   "how": "Academic Feedback is rated 1–5 from observed lessons, and Assessment is rated in the Planning domain from lesson plans and assignments. In one case study, residency candidates had low TEAM scores on providing feedback and adjusting instruction, and the ratings gave numbers but not the qualitative feedback candidates needed (W2957717179).",
+   "cites": [
+    "W2957717179"
+   ]
+  },
+  {
+   "tool": "fft",
+   "how": "The Learning Experiences domain includes a component on using assessment during instruction, judged from observed lessons; planning for assessment is judged from artifacts. FFT scores of pre-service teachers have been rated from practicum videos, where most candidates were rated 'basic' (W3097975254).",
+   "cites": [
+    "W3097975254"
+   ]
+  },
+  {
+   "tool": "cpast",
+   "how": "The supervisor and cooperating teacher rate a Pedagogy section that includes assessment during student teaching. Candidates in remote placements were rated higher on instruction and lower on assessment than those in face-to-face placements (W4297034237), and CPAST section scores did not correlate with edTPA scores in one program (W4296496473).",
+   "cites": [
+    "W4297034237",
+    "W4296496473"
+   ]
+  },
+  {
+   "tool": "tripod",
+   "how": "Students rate their class on Likert items aggregated to the classroom. MET analyses support a two-dimensional structure (Control and Support) whose scores correlate with observation ratings and value-added (W2767094318). No harvested study used Tripod with pre-service teachers.",
+   "cites": [
+    "W2767094318"
+   ]
+  },
+  {
+   "tool": null,
+   "name": "Video-based professional vision test (Seidel and Stürmer)",
+   "how": "PSTs watch classroom video and answer items that separate describing, explaining and predicting classroom events. The test distinguished these three aspects and is proposed for formative assessment of PSTs (W2055795362).",
+   "cites": [
+    "W2055795362"
+   ]
+  },
+  {
+   "tool": null,
+   "name": "Simulation-based diagnostic accuracy and justification scores",
+   "how": "In case-based or video simulations, PSTs judge a student's understanding and justify the judgment; scores compare judgments with a criterion. Adaptive AI feedback improved justification quality but not judgment accuracy in a field experiment with 332 PSTs (W4406482657), and prompts in a video simulation of mathematical argumentation improved judgment accuracy (W4297998694).",
+   "cites": [
+    "W4406482657",
+    "W4297998694"
+   ]
+  },
+  {
+   "tool": null,
+   "name": "DiKoBi Assess (biology diagnostic competence)",
+   "how": "A video-based tool scores how accurately PSTs identify subject-specific challenges in scripted classroom situations. With 186 pre-service biology teachers, PCK was related to diagnostic accuracy (W3133120351).",
+   "cites": [
+    "W3133120351"
+   ]
+  },
+  {
+   "tool": null,
+   "name": "ESRU coding of informal formative assessment",
+   "how": "Classroom talk is coded for cycles in which the teacher elicits, the student responds, and the teacher recognizes and uses the response. It distinguished teachers' practices and tracked student performance on embedded assessments (W2030029871).",
+   "cites": [
+    "W2030029871"
+   ]
+  },
+  {
+   "tool": null,
+   "name": "Analysis of assessment in lesson plans",
+   "how": "Researchers reviewed 309 lesson plans from 65 student teachers against assessment practices taught in a measurement course and found that many recommended practices were not followed (W2037736333).",
+   "cites": [
+    "W2037736333"
+   ]
+  }
+ ],
+ "pst_research": [
+  {
+   "heading": "Assessment literacy and conceptions in coursework",
+   "paragraphs": [
+    "Much PST research measures knowledge and beliefs about assessment rather than practice. Secondary science PSTs recognized the need to align assessment with goals and described assessment for learning, but their units relied on traditional assessments (W2068268929). In a master's-level assessment course, factual assessment literacy improved but conceptions of assessment did not change (W2539012389). A three-year study found PSTs commonly held a 'get it or don't' view of students' prior knowledge, which limited their instruction (W2072854416).",
+    "Course design matters. In a reworked science methods course, explicit and contextualized teaching about formative assessment improved PSTs' understanding more than an implicit approach did (W2125468599). Graduates who had experienced formative and shared assessment in their own teacher education reported using it later, though resistance from colleagues and parents constrained them (W2581583415). These findings rest on self-report and course artifacts."
+   ]
+  },
+  {
+   "heading": "Learning to elicit, interpret and diagnose",
+   "paragraphs": [
+    "A growing body of work, much of it from Germany, uses video and simulations to train and measure diagnostic skill. Seidel and Stürmer's test separates describing, explaining and predicting classroom events (W2055795362). In a randomized field study across five universities, a simulation with NLP-based adaptive feedback improved the quality of PSTs' justifications but not the accuracy of their judgments (W4406482657). In a video simulation of secondary students' mathematical argumentation, short prompts improved judgment accuracy (W4297998694).",
+    "Elicitation has also been studied as a planning practice. Preservice science teachers in lesson-study cycles revised elicitation tasks for clarity and participation, and the study calls for distinguishing elicitation from assessment of progress toward goals (W2744837175). Gotwals and Birmingham studied candidates' growth in eliciting, identifying, interpreting and responding to students' ideas (W2025021257); no abstract was available, so its findings are not summarized here."
+   ]
+  },
+  {
+   "heading": "Feedback and assessment during clinical practice",
+   "paragraphs": [
+    "Ratings from student teaching often show assessment as a weak area. Candidates in remote clinical placements were rated lower on assessment on CPAST (W4297034237), and a TEAM-based case study found residency candidates scored low on feedback and adjusting instruction (W2957717179). A review of 309 student-teaching lesson plans found that many assessment practices taught in a measurement course were not used (W2037736333).",
+    "On learning to give feedback, digital video-based environments had stronger effects on PSTs' feedback competence than face-to-face settings, especially with expert feedback (W2968981890). Mentors, supervisors and student teachers used different purposes and criteria when appraising the same practice lessons, which complicates any shared assessment of candidates' skill (W2104743656)."
+   ]
+  }
+ ],
+ "outcomes": [
+  "The case that formative assessment improves learning rests on reviews and intervention studies with practicing teachers (W1967555382, W2257380876). Classroom studies link more complete assessment conversations to student performance (W2151558538, W2030029871). A collaboration embedded formative assessments in a science curriculum and tested them in a small randomized trial (W2114212198); the overview abstract does not report the result. Feedback is not always the active ingredient: in German first-grade classrooms, rated teacher feedback varied with inaccurate teacher expectations but did not substantially mediate their effect on achievement (W2996083813).",
+  "For pre-service teachers, no harvested study connects a measured assessment skill (for example, diagnostic accuracy or rated feedback quality) to later student learning. Evidence on later practice is limited to graduates' self-reports (W2581583415). Most PST measures are knowledge tests, simulations or artifact analyses, and their relation to what candidates do in classrooms is largely untested."
+ ],
+ "key_papers": [
+  {
+   "openalex": "https://openalex.org/W1967555382",
+   "why": "Foundational review of classroom formative assessment"
+  },
+  {
+   "openalex": "https://openalex.org/W2257380876",
+   "why": "Teachers developing assessment for learning; effect on achievement"
+  },
+  {
+   "openalex": "https://openalex.org/W2030029871",
+   "why": "ESRU model for coding informal formative assessment"
+  },
+  {
+   "openalex": "https://openalex.org/W3036375580",
+   "why": "Systematic review of teacher prerequisites for formative assessment"
+  },
+  {
+   "openalex": "https://openalex.org/W2068268929",
+   "why": "PSTs' assessment literacy versus the assessments in their units"
+  },
+  {
+   "openalex": "https://openalex.org/W2125468599",
+   "why": "Redesigning a methods course to teach formative assessment"
+  },
+  {
+   "openalex": "https://openalex.org/W2055795362",
+   "why": "Video-based measure of PSTs' professional vision"
+  },
+  {
+   "openalex": "https://openalex.org/W4406482657",
+   "why": "Field experiment: AI adaptive feedback in a diagnostic simulation"
+  },
+  {
+   "openalex": "https://openalex.org/W2037736333",
+   "why": "Student teachers' lesson plans do not follow taught assessment practices"
+  },
+  {
+   "openalex": "https://openalex.org/W2968981890",
+   "why": "Video-based environments for PSTs' feedback competence"
+  }
+ ],
+ "verify": [
+  "The 2022 FFT name and letter of the assessment-in-instruction component (2013: 3d 'Using Assessment in Instruction'; reportedly 'Using Assessment for Learning' in 2022).",
+  "That CLASS feedback is rated as a 'Quality of Feedback' dimension within Instructional Support is general knowledge; the harvested abstracts name only the domain.",
+  "Which Tripod 'C' scales (for example Confer, Clarify, Consolidate) bear most on checking for understanding; item content is not in the harvested abstracts.",
+  "Whether TEAM's 'Assessment' indicator sits in the Planning domain and 'Academic Feedback' in Instruction, as given in the catalog entry.",
+  "W1980355796 (van de Grift et al., calibration of a student-teacher evaluation instrument predicting student engagement) and W2025021257 have no abstracts and were not used for findings."
+ ]
+}

@@ -1,0 +1,2069 @@
+{
+ "id": "g-explaining",
+ "query": "((\"teacher explanations\" OR \"instructional explanations\" OR \"teacher clarity\" OR \"explicit instruction\" OR \"explaining and modeling\" OR \"teacher modeling\" OR \"think-aloud\" OR \"worked examples\")) AND (teacher OR teachers OR teaching)",
+ "harvested": "2026-12-28",
+ "counts": {
+  "pst": 1583,
+  "pst_measure": 613,
+  "outcomes": 1531,
+  "recent": 943
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W1249589079",
+   "doi": "https://doi.org/10.4324/9780203796580",
+   "title": "Exploring Language Pedagogy through Second Language Acquisition Research",
+   "year": 2013,
+   "cited_by": 1230,
+   "authors": [
+    "Rod Ellis",
+    "Natsuko Shintani"
+   ],
+   "venue": "Routledge eBooks",
+   "type": "book",
+   "abstract": "Routledge Introductions to Applied Linguistics is a series of introductory level textbooks covering the core topics in Applied Linguistics, primarily designed for those beginning postgraduate studies, or taking an introductory MA course as well as advanced undergraduates. Titles in the series are also ideal for language professionals returning to academic study. The books take an innovative 'practice to theory' approach, with a 'back-to-front' structure. This leads the reader from real-world problems and issues, through a discussion of intervention and how to engage with these concerns, before finally relating these practical issues to theoretical foundations. Additional features include a glossary of key terms, and discussion questions. Following the back-to-front approach of the series, the book takes problematic issues in language pedagogy as its starting points. These are then examined in terms of second language acquisition. Each chapter begins with a look at the pedagogical proposals found in teacher guides and then asks ‘Do these proposals accord with what we know about how languages are acquired?’ Pedagogical topics covered include teaching methods, syllabus design, explicit instruction, comprehension versus production-based instruction, task-based instruction, authentic materials, the role of the learners’ first language in the classroom, error correction and catering for individual differences. Including a glossary of key terms and questions for discussion at the end of each chapter, and assuming no prior knowledge of second language acquisition, this is the ideal text for all students studying language teaching methods, language teacher education, English teaching methodology and second language acquisition modules in advanced undergraduate and postgraduate/graduate TESOL and Applied Linguistics courses.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4264a75e9c36f965a1a41a532056395f3699900c",
+   "tldr": "This book discusses second language acquisition, the method construct and theories of L2 learning, and Catering for learner differences through instruction.",
+   "influential": 51,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4394625793",
+   "doi": "https://doi.org/10.1109/wacv57701.2024.00020",
+   "title": "EfficientAD: Accurate Visual Anomaly Detection at Millisecond-Level Latencies",
+   "year": 2024,
+   "cited_by": 809,
+   "authors": [
+    "Kilian Batzner",
+    "Lars Heckler",
+    "Rebecca König"
+   ],
+   "venue": "IEEE Winter Conference on Applications of Computer Vision",
+   "type": "conference-paper",
+   "abstract": "Detecting anomalies in images is an important task, especially in real-time computer vision applications. In this work, we focus on computational efficiency and propose a lightweight feature extractor that processes an image in less than a millisecond on a modern GPU. We then use a student–teacher approach to detect anomalous features. We train a student network to predict the extracted features of normal, i.e., anomaly-free training images. The detection of anomalies at test time is enabled by the student failing to predict their features. We propose a training loss that hinders the student from imitating the teacher feature extractor beyond the normal images. It allows us to drastically reduce the computational cost of the student–teacher model, while improving the detection of anomalous features. We furthermore address the detection of challenging logical anomalies that involve invalid combinations of normal local features, for example, a wrong ordering of objects. We detect these anomalies by efficiently incorporating an autoencoder that analyzes images globally. We evaluate our method, called EfficientAD, on 32 datasets from three industrial anomaly detection dataset collections. EfficientAD sets new standards for both the detection and the localization of anomalies. At a latency of two milliseconds and a throughput of six hundred images per second, it enables a fast handling of anomalies. Together with its low error rate, this makes it an economical solution for real-world applications and a fruitful basis for future research.",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a5a1486a7874c85fb62c700594db390976a47632",
+   "tldr": "This work proposes a lightweight feature extractor that processes an image in less than a millisecond on a modern GPU and proposes a training loss that hinders the student from imitating the teacher feature extractor beyond the normal images, allowing it to drastically reduce the computational cost of the student–teacher model.",
+   "influential": 69,
+   "oa_pdf": "https://arxiv.org/pdf/2303.14535"
+  },
+  {
+   "openalex": "https://openalex.org/W1970390984",
+   "doi": "https://doi.org/10.4300/jgme-d-13-00154.1",
+   "title": "What Do Our Respondents Think We're Asking? Using Cognitive Interviewing to Improve Medical Education Surveys",
+   "year": 2013,
+   "cited_by": 725,
+   "authors": [
+    "Gordon B. Willis",
+    "Anthony R. Artino"
+   ],
+   "venue": "Journal of Graduate Medical Education",
+   "type": "article",
+   "abstract": "Consider the last time you answered a questionnaire. Did it contain questions that were vague or hard to understand? If yes, did you answer these questions anyway, unsure if your interpretation aligned with what the survey developer was thinking? By the time you finished the survey, you were probably annoyed by the unclear nature of the task you had just completed. If any of this sounds familiar, you are not alone, as these types of communication failures are commonplace in questionnaires.1–3 And if you consider how often questionnaires are used in medical education for evaluation and educational research, it is clear that the problems described above have important implications for the field. Fortunately, confusing survey questions can be avoided when survey developers use established survey design procedures. In 2 recent Journal of Graduate Medical Education editorials,4,5 the authors encouraged graduate medical education (GME) educators and researchers to use more systematic and rigorous survey design processes. Specifically, the authors proposed a 6-step decision process for questionnaire designers to use. In this article, we expand on that effort by considering the fifth of the 6 decision steps, specifically, the following question: “Will my respondents interpret my items in the manner that I intended?” To address this question, we describe in detail a critical, yet largely unfamiliar, step in the survey design process: cognitive interviewing. Questionnaires are regularly used to investigate topics in medical education research, and it may seem a straightforward process to script standardized survey questions. However, a large body of evidence demonstrates that items the researchers thought to be perfectly clear are often subject to significant misinterpretation, or otherwise fail to measure what was intended.1,2 For instance, abstract terms like “health professional” tend to conjure up a wide range of interpretations that may depart markedly from those the questionnaire designer had in mind. In this example, survey respondents may choose to include or exclude marriage counselors, yoga instructors, dental hygienists, medical office receptionists, and so on, in their own conceptions of “health professional.” At the same time, terms that are precise but technical in nature can produce unintended interpretations; for example, a survey question about “receiving a dental sealant” could be misinterpreted by a survey respondent as “getting a filling.”2The me",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ac2b2a562421cb584ff378a3e0958d64c3f1da26",
+   "tldr": "Cognitive interviewing is an evidence-based, qualitative method specifically designed to investigate whether a survey question—whether attitudinal, behavioral, or factual in nature—fulfills its intended purpose, the method relies on interviews with individuals who are specifically recruited.",
+   "influential": 23,
+   "oa_pdf": "https://www.jgme.org/doi/pdf/10.4300/JGME-D-13-00154.1"
+  },
+  {
+   "openalex": "https://openalex.org/W2075057699",
+   "doi": "https://doi.org/10.1016/s0959-4752(01)00030-5",
+   "title": "Worked-out examples: instructional explanations support learning by self-explanations",
+   "year": 2002,
+   "cited_by": 629,
+   "authors": [
+    "Alexander Renkl"
+   ],
+   "venue": "Learning and Instruction",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/47342d2f0947ce6e373c9d136117642064167b86",
+   "tldr": null,
+   "influential": 39,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2131316550",
+   "doi": "https://doi.org/10.1177/002248718403500608",
+   "title": "The Impact of the Student Teaching Experience on the Development of Teacher Perspectives",
+   "year": 1984,
+   "cited_by": 565,
+   "authors": [
+    "B. Robert Tabachnick",
+    "Kenneth M. Zeichner"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "Questions persist, according to the authors, with respect to how much influence student teaching plays in the teacher socializa tion process. Some researchers, such as Lortie, argue that the socialization of teachers occurs largely through the internaliza tion of teacher models experienced during the thousands of hours that individuals spend as pupils in classrooms. Others suggest that the prospective teacher's latent culture is relatively unimportant, that student teaching does have a significant impact on the development of teachers — an effect which is strengthened during the early years of a teacher's career. Find ings reported in this study tend to support the latent culture perspective; however, the authors also challenge Lortie by suggesting a view of student teacher socialization that is more negotiated and interactive; findings suggest that what student teachers bring to their teaching experience gives direction to socialization but does not totally determine the outcome of the socialization process.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2cc4e3c6a5c91aa3722bb978b3871a9db68e26c3",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2071989479",
+   "doi": "https://doi.org/10.1080/14623940500105833",
+   "title": "Can reflective practice be taught?",
+   "year": 2005,
+   "cited_by": 472,
+   "authors": [
+    "Tom Russell"
+   ],
+   "venue": "Reflective Practice",
+   "type": "article",
+   "abstract": "Professional educators often advocate reflective practice; it is less clear that they model it and provide explicit instruction. Working with illustrations from initial teacher education, this paper describes the author’s own reflection‐in‐action that resulted in an explicit strategy for helping new professionals experience the potential benefits of reflective practice through their program of professional preparation. The author concludes that reflective practice can and should be taught. The results of explicit instruction seem far more productive than merely advocating reflective practice and assuming that individuals will understand how reflective practice differs profoundly from our everyday sense of reflection.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/00867a792d123debb85e0cf9ec71cc142db64f1c",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2148671275",
+   "doi": "https://doi.org/10.1177/1086296x11424071",
+   "title": "Analysis of Expert Readers in Three Disciplines: History, Mathematics, and Chemistry",
+   "year": 2011,
+   "cited_by": 463,
+   "authors": [
+    "Cynthia R. Shanahan",
+    "Timothy Shanahan",
+    "Cynthia Misischia"
+   ],
+   "venue": "Journal of Literacy Research",
+   "type": "article",
+   "abstract": "The purpose of this study is to describe educationally relevant differences in literacy use among three subject-matter disciplines—history, chemistry, and mathematics. These analyses were drawn from an investigation of the teaching of disciplinary literacy in high schools. The purpose of the overall project was to improve the literacy-teaching preparation in a secondary preservice teacher education program, but this study sought to identify specific features of literacy and literacy use only in the three disciplines. It is the first expert-reader study to consider the reading of mathematicians and chemists (though other kinds of scientists have been studied in this way). To conduct this investigation, three teams were assembled, one for each discipline, including two disciplinary experts (historians, chemists, and mathematicians), two teacher educators who prepare high school teachers to teach those disciplines, and two high school teachers from each discipline. Using think-aloud protocols, transcripts from focus group discussions, a recursive process of member checking, and a cross-disciplinary consideration of reading approaches identified in each discipline, the study identified important differences in the reading behaviors of the six disciplinary experts. Although much of the work was based on think-aloud protocols and interviews with the disciplinary experts, the teachers and teacher educators participated with the disciplinary experts in focus-group discussions of the protocols, and their reactions and insights helped the disciplinary experts to articulate their approaches and to determine implications of the reading behaviors that were observed. Differences were evident in sourcing, contextualization, corroboration, close reading and rereading, critical response to text, and use of text structure or arrangement and graphics.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3956f42a72c0f831e56b6e172a7037f1fbc2de7b",
+   "tldr": null,
+   "influential": 27,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3104262891",
+   "doi": "https://doi.org/10.4324/9780429319259",
+   "title": "Models-based Practice in Physical Education",
+   "year": 2020,
+   "cited_by": 397,
+   "authors": [
+    "Ashley Casey",
+    "David Kirk"
+   ],
+   "venue": "Routledge eBooks",
+   "type": "book",
+   "abstract": "This book offers a comprehensive synthesis of over 40 years of research on models in physical education to suggest Models-based Practice (MbP) as an innovative future approach to physical education. It lays out the ideal conditions for MbP to flourish by situating pedagogical models at the core of physical education programs and allowing space for local agency and the co-construction of practice. Starting from the premise that true MbP does not yet exist, the book makes a case for the term \"pedagogical model\" over alternatives such as curriculum model and instructional model, and explains how learners’ cognitive, social, affective and psychomotor needs should be organised in ways that are distinctive and unique to each model. It examines the core principles underpinning the pedagogical models that make up MbP, including pedagogical models as organising centres for program design and as design specifications for developing local programs. The book also explores how a common structure can be applied to analyse pedagogical models at macro, meso and micro levels of discourse. Having created a language through which to talk about pedagogical models and MbP, the book concludes by identifying the conditions - some existing and some aspirational - under which MbP can prosper in reforming physical education. An essential read for academics, doctoral and post-graduate students, and pre-service and in-service teachers, Models-based Practice in Physical Education is a vital point of reference for anyone who is interested in pedagogical models and wants to embrace this potential future of physical education.",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/59c8f57afd691fe8f5574b1573d69c62fae3e0e9",
+   "tldr": null,
+   "influential": 26,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2109511798",
+   "doi": "https://doi.org/10.1080/14623940308274",
+   "title": "Using Critical Incidents to Promote and Assess Reflective Thinking in Preservice Teachers",
+   "year": 2003,
+   "cited_by": 388,
+   "authors": [
+    "Maureen L. Griffin"
+   ],
+   "venue": "Reflective Practice",
+   "type": "article",
+   "abstract": "The powerful influence of prior educational experiences and a varying capacity to think reflectively and critically present potential barriers that preservice teachers face in implementing the knowledge and skills learned in their teacher education programs. Teacher educators can guide students' development of a decision-making schema by providing opportunities for students to reflect on authentic teaching experiences with feedback. This study examined the effectiveness of using Critical Incidents in a supervised field experience with explicit instruction and coaching to increase the capacity of preservice teachers to develop reflective and critical thinking skills. A three-person review panel analyzed 135 Critical Incidents. Examination of frequency and category data showed that writing Critical Incidents increased the degree of preservice teachers' orientation toward growth and inquiry. Results of the self-assessment of growth in critical reflection revealed the emergence of an orientation akin to Dewey's (1933) three attributes of reflective individuals, open-mindedness, responsibility, and wholeheartedness.",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/cdf5f53da489ba4dfc713875a80808998cacdf9f",
+   "tldr": null,
+   "influential": 23,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2914983023",
+   "doi": "https://doi.org/10.1080/21532974.2018.1498039",
+   "title": "Preservice Teachers' TPACK Development: A Review of Literature",
+   "year": 2018,
+   "cited_by": 374,
+   "authors": [
+    "Wei Wang",
+    "Denise A. Schmidt-Crawford",
+    "Yi Jin"
+   ],
+   "venue": "Journal of Digital Learning in Teacher Education",
+   "type": "article",
+   "abstract": "Building upon Shulman’s pedagogical content knowledge and other prior research studies, Mishra and Koehler explicitly designed the TPACK framework, which includes technology as a third domain of knowledge, along with content and pedagogy. This literature review examines preservice teachers’ TPACK development organized around five different research methods (self-report measures, open-ended questionnaires, performance assessments, interviews, and observations). Although several themes related to preservice teachers’ TPACK development were identified from the literature reviewed, teacher educators and in-service teachers modeling the use of technology and preservice teachers’ TPACK development around the seven knowledge domains are discussed in detail. Thus, the intent of this review is to provide a synthesis that closely examines the documented results on preservice teachers’ TPACK development.",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/12fd442fb12f0a47bf9948ea0e491ec5dea847f9",
+   "tldr": "The intent of this review is to provide a synthesis that closely examines the documented results on preservice teachers’ TPACK development.",
+   "influential": 18,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2079279702",
+   "doi": "https://doi.org/10.1080/09500690410001673810",
+   "title": "Developing deeper understandings of nature of science: the impact of a philosophy of science course on preservice science teachers’ views and instructional planning",
+   "year": 2005,
+   "cited_by": 370,
+   "authors": [
+    "Fouad Abd‐El‐Khalick"
+   ],
+   "venue": "International Journal of Science Education",
+   "type": "article",
+   "abstract": "This study aimed to assess the influence of a philosophy of science (POS) course on science teachers’ views of nature of science (NOS), perceptions of teaching about NOS, and instructional planning related to NOS. Participants were 56 undergraduate and graduate preservice secondary science teachers enrolled in a two science‐methods course sequence, in which participants received explicit, reflective NOS instruction. Ten of these participants were also enrolled in a graduate survey POS course. The Views of Nature of Science Questionnaire — Form C coupled with individual interviews was used to assess participants’ NOS views at the beginning and conclusion of the study. Participants’ lesson plans and NOS‐specific reflection papers were analysed to assess the impact of the POS course on their instructional planning related to, and perceptions of teaching about, NOS. Results indicated that, compared with participants enrolled in the methods courses, the POS course participants developed deeper, more coherent understandings of NOS. Substantially more of these latter participants planned explicit instructional sequences to teach about NOS. Additionally, the POS course participants’ discourse regarding NOS progressed from a preoccupation with the technical, to a concern with the practical, and, finally, to a focus on the emancipatory. Their views of teaching about NOS in their future classrooms went beyond the customary discourse of whether pre‐college students should or could be taught about NOS, to contemplating changes they needed to bring about in their own teaching behaviour and language to achieve consistency with their newly acquired NOS understandings.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3b2e7a0d837e9da2c9d2d45ba2c35d5a283d22ce",
+   "tldr": null,
+   "influential": 29,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1538140530",
+   "doi": null,
+   "title": "Teaching Reading Is Rocket Science: What Expert Teachers of Reading Should Know and Be Able To Do.",
+   "year": 1999,
+   "cited_by": 350,
+   "authors": [
+    "Louisa Cook Moats"
+   ],
+   "venue": "The American Educator",
+   "type": "report",
+   "abstract": "This position paper of the American Federation of Teachers contends that the most fundamental responsibility of schools is teaching students to read. The paper states that the type of literacy instruction that includes a range of research-based components and practices has not made its way into every classroom, and that, indeed, a chasm exists between classroom instructional practices and the research knowledge base on literacy development. It finds that well-designed, controlled comparisons of instructional approaches have consistently supported these components and practices in reading instruction: (1) direct teaching of decoding, comprehension, and literature appreciation; (2) phoneme awareness instruction; (3) systematic and explicit instruction in the code system of written English; (4) daily exposure to a variety of texts, as well as incentives for children to read independently; (5) vocabulary instruction that includes a variety of complementary methods designed to explore the relationships among words and the relationships among word structure, origin, and meaning; (6) comprehension strategies that include prediction of outcomes, summarizing, clarification, questioning, and visualization; and (7) frequent writing of prose to enable deeper understanding of what is read. The paper also discusses an effective curriculum for teacher preparation and inservice development. Contains 47 notes and 49 references. Appended is a suggested core curriculum for teacher candidates.",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2115269035",
+   "doi": "https://doi.org/10.1002/tea.20402",
+   "title": "Impacts of contextual and explicit instruction on preservice elementary teachers' understandings of the nature of science",
+   "year": 2010,
+   "cited_by": 303,
+   "authors": [
+    "Randy L. Bell",
+    "Juanita Jo Matkins",
+    "Bruce M. Gansneder"
+   ],
+   "venue": "Journal of Research in Science Teaching",
+   "type": "article",
+   "abstract": "This mixed‐methods investigation compared the relative impacts of instructional approach and context of nature of science instruction on preservice elementary teachers' understandings. The sample consisted of 75 preservice teachers enrolled in four sections of an elementary science methods course. Independent variables included instructional approach to teaching nature of science (implicit vs. explicit) and the context of nature of science instruction (as a stand‐alone topic vs. situated within instruction about global climate change and global warming). These treatments were randomly applied to the four class sections along a 2 × 2 matrix, permitting the comparison of outcomes for each independent variable separately and in combination to those of a control group. Data collection spanned the semester‐long course and included written responses to pre‐ and post‐treatment administrations of the VNOS‐B, semi‐structured interviews, and a variety of classroom artifacts. Qualitative methods were used to analyze the data with the goal of constructing profiles of participants' understandings of the nature of science and of global climate change /global warming (GCC/GW). These profiles were compared across treatments using non‐parametric statistics to assess the relative effectiveness of the four instructional approaches. Results indicated that preservice teachers who experienced explicit instruction about the nature of science made statistically significant gains in their views of nature of science regardless of whether the nature of science instruction was situated within the context of GCC/GW or as a stand‐alone topic. Further, the participants who experienced explicit nature of science instruction as a stand‐alone topic were able to apply their understandings of nature of science appropriately to novel situations and issues. We address the implications of these results for teaching the nature of science in teacher preparation courses. © 2010 Wiley Periodicals, Inc., Inc. J Res Sci Teach 48: 414–436, 2011",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6b9192fb40c3e52dc6bd60f7758cc0eb81b9f3ea",
+   "tldr": null,
+   "influential": 22,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W7133202629",
+   "doi": "https://doi.org/10.52202/068431-2749",
+   "title": "High-Dimensional Asymptotics of Feature Learning: How One Gradient Step Improves the Representation",
+   "year": 2022,
+   "cited_by": 298,
+   "authors": [
+    "Jimmy Lei Ba",
+    "Murat A. Erdogdu",
+    "Taiji Suzuki",
+    "Zhichao Wang",
+    "Denny C.-Y. Wu",
+    "Greg Yang"
+   ],
+   "venue": "neural information processing systems",
+   "type": "conference-paper",
+   "abstract": "We study the first gradient descent step on the first-layer parameters $\\boldsymbol{W}$ in a two-layer neural network: $f(\\boldsymbol{x}) = \\frac{1}{\\sqrt{N}}\\boldsymbol{a}^\\topσ(\\boldsymbol{W}^\\top\\boldsymbol{x})$, where $\\boldsymbol{W}\\in\\mathbb{R}^{d\\times N}, \\boldsymbol{a}\\in\\mathbb{R}^{N}$ are randomly initialized, and the training objective is the empirical MSE loss: $\\frac{1}{n}\\sum_{i=1}^n (f(\\boldsymbol{x}_i)-y_i)^2$. In the proportional asymptotic limit where $n,d,N\\to\\infty$ at the same rate, and an idealized student-teacher setting, we show that the first gradient update contains a rank-1 \"spike\", which results in an alignment between the first-layer weights and the linear component of the teacher model $f^*$. To characterize the impact of this alignment, we compute the prediction risk of ridge regression on the conjugate kernel after one gradient step on $\\boldsymbol{W}$ with learning rate $η$, when $f^*$ is a single-index model. We consider two scalings of the first step learning rate $η$. For small $η$, we establish a Gaussian equivalence property for the trained feature map, and prove that the learned kernel improves upon the initial random features model, but cannot defeat the best linear model on the input. Whereas for sufficiently large $η$, we prove that for certain $f^*$, the same ridge estimator on trained features can go beyond this \"linear regime\" and outperform a wide range of random features and rotationally invariant kernels. Our results demonstrate that even one gradient step can lead to a considerable advantage over random features, and highlight the role of learning rate scaling in the initial phase of training.",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "recent"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2103650080",
+   "doi": "https://doi.org/10.1177/002221940103400508",
+   "title": "Perceptions and Knowledge of Preservice and Inservice Teachers About Early Literacy Instruction",
+   "year": 2001,
+   "cited_by": 284,
+   "authors": [
+    "Nancy Mather",
+    "Candace S. Bos",
+    "Nalan Babür"
+   ],
+   "venue": "Journal of Learning Disabilities",
+   "type": "article",
+   "abstract": "A major conclusion from the last decade of research on children with poor reading performance is that early, systematic instruction in phonological awareness and letter-sound correspondences improves early reading and spelling skills and results in a reduction of the number of students who are reading below grade level. To teach reading to at-risk students and students with learning disabilities, teachers need to have positive perceptions regarding the role of systematic, explicit instruction, as well as knowledge of English language structure. The purpose of this study was to examine the perceptions and knowledge of general educators at two professional levels toward early literacy instruction for students at risk for reading failure. Unfortunately, our findings are similar to those obtained by Moats in 1994: Many general education teachers, at both preservice and inservice levels, are not prepared adequately for this challenging task.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/de3e02f885c813f959595e2162f20585f162a47f",
+   "tldr": "The findings are similar to those obtained by Moats in 1994: Many general education teachers, at both preservice and inservice levels, are not prepared adequately for this challenging task.",
+   "influential": 31,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1979900255",
+   "doi": "https://doi.org/10.1207/s1532690xci2301_4",
+   "title": "Seeing the Complexity of Standing to the Side: Instructional Dialogues",
+   "year": 2005,
+   "cited_by": 262,
+   "authors": [
+    "Gaea Leinhardt",
+    "Michael D. Steele"
+   ],
+   "venue": "Cognition and Instruction",
+   "type": "article",
+   "abstract": "In this article, we analyze the complexity of using instructional dialogues in the teaching of mathematics. We trace a 10-lesson unit on functions and their graphs taught by Magdalene Lampert to a 5th-grade classroom. We use this trace to help analyze and systematize the complexity of the classroom discourse. Analysis shows that Lampert's instructional dialogues served 2 purposes: They developed coconstructed instructional explanations of the key mathematical concepts, and they allowed the class to navigate a meaningful path through the relevant mathematics. In creating an instructional explanation, the class as a group flagged the central questions, coordinated and differentiated between the central ideas, and anticipated and made public potential errors. Although misconceptions were often raised as part of the public knowledge space, students individually and collectively resolved these misconceptions publicly through the dialogues. The path through the mathematics was supported through the careful use of agendas, sets of conditions under which an aside was taken from the agendas, and the careful problematizing of the mathematics. Routines, metatalk, and the crafting and maintenance of the intellectual climate played important roles in supporting the instructional dialogues. In the cases of routines and metatalk, we make comparisons to other instances of expert teaching. We also show evidence of student engagement and significant student learning that transcended individual participation patterns. We explore implications for teacher education.",
+   "groups": [
+    "pst",
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1be60b552a71f706337d2f6896b4fb8fcb8da558",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2049693469",
+   "doi": "https://doi.org/10.1016/j.compedu.2004.08.011",
+   "title": "Computer-supported example-based learning: When instructional explanations reduce self-explanations",
+   "year": 2004,
+   "cited_by": 235,
+   "authors": [
+    "Silke Schworm",
+    "Alexander Renkl"
+   ],
+   "venue": "Computers & Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/99f95eec2da835d1ed0c6ddc80fc41b850d3db45",
+   "tldr": "It can be concluded that the status of self-explanation prompts and of instructional explanations is comparable irrespective of the example type presented for learning.",
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W38030002",
+   "doi": null,
+   "title": "Blogging and Blogspots: An Alternative Format for Encouraging Reflective Practice among Preservice Teachers",
+   "year": 2003,
+   "cited_by": 223,
+   "authors": [
+    "Gary M. Stiler",
+    "Thomas J. Philleo"
+   ],
+   "venue": null,
+   "type": "article",
+   "abstract": "Introduction In our effort to meet the requirements of departmental initiatives to increase the reflective practice of preservice teachers, we explored several types of student journaling. Traditional journaling activities used by teacher education faculty have included the use of supplemental workbooks, hard-copy journals or diaries, and written philosophy statements. While each option gave insight into the process of preservice schema-building, outcomes were considered to be inadequate. Students wrote sparse, descriptive summaries with few examples of heightened levels of awareness and little indication that these practices promoted a continuing routine of reflective practice. Additional problems included the legibility of handwritten documents, instructor response time, record-keeping concerns, and the transportation of over ninety written student journals. An informal faculty assessment indicated that we needed to explore what the literature says about journaling, and to experiment with other forms of reflective activities. A review of the literature on reflective activities indicated that preservice students' awareness of the complexity of the teaching and learning continuum was enhanced by journaling, but that little indication of deeper, personal actions and processes was demonstrated. Zeichner and Liston (1996) placed great importance in these missing pieces. They related that a reflective teacher: --examines, frames and attempts to solve the dilemmas of classroom practice; --is aware of and questions the assumptions and values he or she brings to the classroom; --is attentive to the institutional and cultural contexts in which he or she teaches; --takes part in curriculum development and is involved in school change efforts, and --takes responsibility for his or her own professional development. (p. 6) Mindful of these characteristics, we recognized that at the very least a more concerted, consistent effort needed to be applied to achieve these outcomes. To those ends, we explored other options. These included the introduction of more structured journal focus questions; increasing levels of teacher-mediation in student journals; focused workbook activities (textbook supplements); online discussion groups; and online journals. As the former options had already been tried with limited success we decided to consider an instructional technology based journaling option. Given our experience with prior coursework utilizing an online bulletin board forma",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "outcomes"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2495582704",
+   "doi": "https://doi.org/10.1080/02619768.2016.1214128",
+   "title": "Is teacher knowledge associated with performance? On the relationship between teachers’ general pedagogical knowledge and instructional quality",
+   "year": 2016,
+   "cited_by": 221,
+   "authors": [
+    "Johannes König",
+    "Barbara Pflanzl"
+   ],
+   "venue": "European Journal of Teacher Education",
+   "type": "article",
+   "abstract": "Researchers have identified general pedagogical knowledge (GPK) as a relevant category of teacher knowledge. However, hardly any study has examined the relationship between GPK of teachers and the instructional quality delivered to their students. This article therefore investigates the relationship between teachers’ GPK assessed via a standardised paper–pencil test and the quality of their instruction rated by their students. A sample of 246 in-service teachers at vocational schools in Austria is used. Teachers’ GPK positively correlates with students’ perceptions of effective classroom management, generic teaching methods/teacher clarity and teacher–student relationships. Regression analysis shows that GPK is a significant predictor for instructional quality even when controlled for teacher education grades, teacher personality (Big-Five) and teaching experience. Implications of teachers’ GPK as a resource for their teaching, limitations of the study and perspectives for future research are discussed.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4bd951f49139a8ce250c765af6c85bb22e695654",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W121461075",
+   "doi": null,
+   "title": "Model versus Mentor: Defining the Necessary Qualities of the Effective Cooperating Teacher.",
+   "year": 2006,
+   "cited_by": 221,
+   "authors": [
+    "Wendy J. Glenn"
+   ],
+   "venue": "Teacher education quarterly (Claremont, Calif.)",
+   "type": "article",
+   "abstract": "Student teaching is a key event in the lives of future educators; it can make or break their success in their own classrooms. The selection of qualified cooperating teachers with whom these students will work is accordingly imperative. Placing a student in a classroom run by a teacher whose methods fly in the face of what we know to be effective, or assigning a student to a teacher who spends his/her time in the lounge reading the newspaper and drinking coffee rather than guiding and supporting the student, would be not only unfair to the student but unethical in terms of our goals as teacher educators. Student teaching should provide students the opportunity to grow as educators--to learn from those who are more knowledgeable, to take risks, and to fail without becoming failures. Knowing the characteristics of an effective cooperating teacher can help ensure that pre-service teachers are placed in settings that will benefit and support them in their first real teaching endeavor. This study explores these characteristics by examining the following question: Knowing that cooperating teachers differ in their personalities and pedagogy, what underlying traits might they possess that make them effective in meeting the needs of their assigned student teacher? Cooperating teachers play a critical role in the preparation of the student teachers in their care (Lane, Lacefield-Parachini, & Isken, 2003; Beck & Kosnik, 2002; Hamilton & Riley, 1999; Mason 1997; Young 1996; Wiggins 1995). An effective cooperating teacher models, for instance, examples of good practice for the student teacher to evaluate and emulate (Koerner, Rust, & Baumgartner, 2002). Pre-service teachers, when asked to describe the most helpful behaviors and practices demonstrated by their cooperating teachers, noted the importance of witnessing good classroom organization and planning, positive rapport with students, knowledge of subject matter, establishment of a daily routine, good classroom management, and compassion toward students (Osunde, 1996). The selection of cooperating teachers would most effectively, then, be completed with an eye toward finding veteran teachers who demonstrate these practices. In addition to recognizing the importance of the cooperating teacher as model educator, it is of equal import to consider the cooperating teacher as a mentor for the student teacher. As mentors, cooperating teachers should aim not only to help students become effective practitioners but help them ",
+   "groups": [
+    "pst"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2156722799",
+   "doi": "https://doi.org/10.1016/s0742-051x(01)00050-6",
+   "title": "A cognitive strategy for developing pedagogical content knowledge in the secondary mathematics methods course: toward a model of effective practice",
+   "year": 2002,
+   "cited_by": 219,
+   "authors": [
+    "Barbara M. Kinach"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8b0ce29d610aa7d247fb823444806be913945926",
+   "tldr": null,
+   "influential": 20,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2900954299",
+   "doi": "https://doi.org/10.1016/j.tate.2018.11.009",
+   "title": "Developing reflective trainee teacher practice with 360-degree video",
+   "year": 2018,
+   "cited_by": 218,
+   "authors": [
+    "Nicola Walshe",
+    "Paul Driver"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4a68e18b711dee07fbf344cf2f08216db937f650",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": "https://figshare.com/articles/journal_contribution/Developing_reflective_trainee_teacher_practice_with_360-degree_video/23761686"
+  },
+  {
+   "openalex": "https://openalex.org/W2112537788",
+   "doi": "https://doi.org/10.1002/tea.20132",
+   "title": "Teaching nature of science explicitly in a first‐grade internship setting",
+   "year": 2006,
+   "cited_by": 217,
+   "authors": [
+    "Valarie L. Akerson",
+    "Morgan L. Volrich"
+   ],
+   "venue": "Journal of Research in Science Teaching",
+   "type": "article",
+   "abstract": "This case study focused on a preservice teachers' (Morgan) efforts to explicitly emphasize nature of science (NOS) elements in her first‐grade internship classroom. The study assessed the change in first grade students' views of the inferential, tentative, and creative NOS as a result of the explicit instruction. Morgan held appropriate views of NOS, had the intention and motivation to teach NOS, and had a supporting experience explicitly emphasizing NOS embedded in physics content to peer college students. Data sources included weekly classroom observations of explicit NOS science lessons taught by Morgan, interview of Morgan to determine that her views of NOS were informed and that she would have the NOS content knowledge to teach in line with recommended reforms, and interviews of the first‐grade students pre‐ and postinstruction to determine the influence of Morgan's instruction on their views of observation and inference, the tentative NOS, and the creative and imaginative NOS. Data were analyzed to determine (a) the approaches Morgan used to emphasize NOS in her instruction, and (b) students' views of NOS pre‐ and postinstruction to track change in their views. It was found that Morgan was able to explicitly emphasize NOS using three teacher‐designed methods, and that the influence on student views of the inferential, tentative, and creative NOS was positive. Implications for teacher development are provided. © 2006 Wiley Periodicals, Inc. J Res Sci Teach 43: 377–394, 2006",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a0ab531575e29a112a6784ec492ddbdddba157f2",
+   "tldr": null,
+   "influential": 13,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W7133217440",
+   "doi": "https://doi.org/10.52202/068431-1120",
+   "title": "PKD: General Distillation Framework for Object Detectors Via Pearson Correlation Coefficient",
+   "year": 2022,
+   "cited_by": 196,
+   "authors": [
+    "Weihan Cao",
+    "Yifan Zhang",
+    "Jianfei Gao",
+    "Anda Cheng",
+    "Ke Cheng",
+    "Jian Cheng"
+   ],
+   "venue": "neural information processing systems",
+   "type": "conference-paper",
+   "abstract": "Knowledge distillation(KD) is a widely-used technique to train compact models in object detection. However, there is still a lack of study on how to distill between heterogeneous detectors. In this paper, we empirically find that better FPN features from a heterogeneous teacher detector can help the student although their detection heads and label assignments are different. However, directly aligning the feature maps to distill detectors suffers from two problems. First, the difference in feature magnitude between the teacher and the student could enforce overly strict constraints on the student. Second, the FPN stages and channels with large feature magnitude from the teacher model could dominate the gradient of distillation loss, which will overwhelm the effects of other features in KD and introduce much noise. To address the above issues, we propose to imitate features with Pearson Correlation Coefficient to focus on the relational information from the teacher and relax constraints on the magnitude of the features. Our method consistently outperforms the existing detection KD methods and works for both homogeneous and heterogeneous student-teacher pairs. Furthermore, it converges faster. With a powerful MaskRCNN-Swin detector as the teacher, ResNet-50 based RetinaNet and FCOS achieve 41.5% and 43.9% mAP on COCO2017, which are 4.1\\% and 4.8\\% higher than the baseline, respectively.",
+   "groups": [
+    "pst",
+    "recent"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2005605642",
+   "doi": "https://doi.org/10.2307/3345463",
+   "title": "Verbal Instruction in Instrumental Rehearsals: A Comparison of Three Career Levels and Preservice Teachers",
+   "year": 1997,
+   "cited_by": 195,
+   "authors": [
+    "Thomas W. Goolsby"
+   ],
+   "venue": "Journal of Research in Music Education",
+   "type": "article",
+   "abstract": "Part 1 of this study was an investigation of the verbal instruction used during 60 rehearsals by expert, novice, and student teachers. Frequency distributions were established for 15 performance variables and 10 rehearsal variables and comments as well as for the number of complete sequential patterns of instruction. Part 2 was a pre-experimental study to determine changes in instruction evidenced by preservice teachers (22 rehearsals) exposed to guided observation as part of an instrumental methods course. Evidence suggests that all three groups of teachers address rhythm/tempo the most frequently. Expert teachers devoted more time to overall ensemble sound (including more demonstrations, instruction/explanations on intonation, and guided listening); of their rehearsal segments, 23% were complete sequential patterns. Novice teachers spent the most time tuning individual notes, whereas student teachers spent the most time correcting wrong notes. Gains for the undergraduates included less emphasis on wrong notes and greater emphasis on rhythm/tempo and style. The percentage of complete sequential patterns of instruction used by undergraduates nearly tripled with minimal training.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/63e6a95d03e32763c89d35ba4ef6f7f2f82a2ddb",
+   "tldr": null,
+   "influential": 28,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1560136552",
+   "doi": "https://doi.org/10.1023/a:1011463205491",
+   "title": "Preservice Teachers' Knowledge of Difficulties in Decimal Numeration",
+   "year": 2001,
+   "cited_by": 187,
+   "authors": [
+    "Kaye Stacey",
+    "Sue Helme",
+    "Vicki Steinle",
+    "Annette R. Baturo",
+    "Kathryn C. Irwin",
+    "Jack Bana"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/304f8574dc7630716b7828f5717e0d58ae68d240",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2162837201",
+   "doi": "https://doi.org/10.3102/00028312022001087",
+   "title": "Teacher Clarity and Its Relationship to Student Achievement and Satisfaction",
+   "year": 1985,
+   "cited_by": 185,
+   "authors": [
+    "Constance V. Hines",
+    "Donald R. Cruickshank",
+    "John Kennedy"
+   ],
+   "venue": "American Educational Research Journal",
+   "type": "article",
+   "abstract": "Relationships between the clarity behaviors of teachers and the dual outcome measures of student achievement and satisfaction were examined. Relatively reliable measures of clarity (both of a low-inference and high-inference nature) on 32 preservice teachers who taught the same lesson within a small-group laboratory setting were generated by (a) trained observers, (b) participating students, and (c) the teachers themselves. The high and relatively low-inference measures of teacher clarity correlated highly, and both were significantly and positively related to postinstructional measures of student achievement and student satisfaction. A number of specific clarity behaviors have been identified that appear to be strongly and directly linked to desirable student outcomes.",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/96bbfcf2b1eb1b6cf386aca22ad58eab98ce658f",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2189922014",
+   "doi": "https://doi.org/10.1017/cbo9781139164498",
+   "title": "Practical Physics",
+   "year": 2001,
+   "cited_by": 177,
+   "authors": [
+    "Gordon Leslie Squires"
+   ],
+   "venue": "Cambridge University Press eBooks",
+   "type": "book",
+   "abstract": "Practical Physics demonstrates the purposive and critical approach that should be made to all experimental work in physics. It does not describe a systematic course of experiments, but is intended as a companion to any undergraduate course of practical work. The text is in three parts. The first deals with the statistical treatment of data, the second with experimental methods, and the third with such essential matters as keeping efficient records, accuracy in calculations, and scientific writing. The text is liberally illustrated with examples and exercises, with solutions to the latter. The new edition includes a treatment of the χ2 distribution, a section on atomic clocks, worked examples based on spreadsheets, and additional exercises. Existing examples and references have been brought up to date. Although intended for undergraduates, Practical Physics has proved of interest to school-students, teachers, and researchers, not only in physics, but also in other branches of science.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/fb179fb058cc5744da5ce273aa211e4bfb299598",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2068743354",
+   "doi": "https://doi.org/10.1598/rrq.35.3.2",
+   "title": "The First R Yesterday and Today: U.S. Elementary Reading Instruction Practices Reported by Teachers and Administrators",
+   "year": 2000,
+   "cited_by": 168,
+   "authors": [
+    "James F. Baumann",
+    "James V. Hoffman",
+    "Ann M. Duffy‐Hester",
+    "Jennifer Moon Ro"
+   ],
+   "venue": "Reading Research Quarterly",
+   "type": "article",
+   "abstract": "ABSTRACTS This study was a modified replication of Austin and Morrison's classic 1963 study of the status of U.S. public school elementary reading instruction, The First R: The Harvard Report on Reading in Elementary Schools. Surveys modeled after those used in The First R were distributed to a national sample of elementary classroom teachers, building administrators, and district administrators. Results reveal some similarities between reading instruction in the 1960s and today. Teachers of today and yesterday both (a) work with self‐contained, heterogeneously assigned classes; (b) dedicate significant time for reading instruction; (c) provide explicit instruction in phonic analysis; (d) are not overly satisfied with their preservice training in reading instruction; (e) administer mandated standardized tests; and (f) report accommodating struggling or underachieving readers as their greatest challenge. Important differences are also noted. Teachers today have more professional training than peers of the past, and they adopt a balanced, eclectic perspective, in contrast to a strong skillsbased emphasis in the past. The three‐group reading plan has been replaced by considerable whole‐class instruction, and programs using both basals and trade books are the norm now compared to the exclusive reliance on basals in the 1960s. An emergent literacy perspective has replaced a reading readiness view, synthetic phonics has supplanted analytic phonics, and alternative reading assessments are in regular use today. School and classroom libraries in the 1990s are more prevalent and better equipped, and changes in programs and philosophy are common today, unlike the static state of reading instruction in the 1960s. Este estudio es una versión modificada del estudio clásico de Morrison de 1963, El Primer R: Informe Harvard acerca de la Lectura en la Escuela Elemental, acerca de la situación de la enseñanza de la lectura inicial en la escuela pública de los Estados Unidos. Se distribuyeron encuestas diseñadas en base a las del Primer R a una muestra nacional de docentes de grados iniciales, administradores de escuelas y administradores de distritos. Los resultados revelan algunas similitudes entre la enseñanza de la lectura en los años 60 y en la actualidad. Tanto los docentes de hoy como los de ayer: (a) trabajan con cursos cerrados asignados en forma heterogénea, (b) dedican un tiempo significativo a la enseñanza de la lectura, (c) proporcionan enseñanza explícita de an",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a2b4be0b40c42a79201e14c656e64ea58911037c",
+   "tldr": null,
+   "influential": 10,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1994240540",
+   "doi": "https://doi.org/10.1016/0742-051x(92)90022-u",
+   "title": "The influence of prior experiences on pedagogical constructs of traditional and nontraditional preservice teachers",
+   "year": 1992,
+   "cited_by": 164,
+   "authors": [
+    "Richard R. Powell"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3504d7fe50dd17e090a18c9c682d744283272fe1",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2002970878",
+   "doi": "https://doi.org/10.1007/s10956-014-9507-7",
+   "title": "Technology Integration in a Science Classroom: Preservice Teachers’ Perceptions",
+   "year": 2014,
+   "cited_by": 161,
+   "authors": [
+    "Abeera P. Rehmat",
+    "Janelle M. Bailey"
+   ],
+   "venue": "Journal of Science Education and Technology",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d6bf24b096e7dbfb8859d4a885bfd5d562e4c3da",
+   "tldr": "This research project demonstrates that positive changes in beliefs and behaviors relating to technology integration in science instruction among preservice teachers are possible through explicit instruction.",
+   "influential": 5,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2218243112",
+   "doi": "https://doi.org/10.1007/s11145-015-9590-z",
+   "title": "Student, teacher and class-level correlates of Flemish late elementary school children’s writing performance",
+   "year": 2015,
+   "cited_by": 159,
+   "authors": [
+    "Fien De Smedt",
+    "Hilde Van Keer",
+    "Emmelien Merchie"
+   ],
+   "venue": "Reading and Writing",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/94bfa2b23cf8bb93ed0dc01a07972c2cc522d658",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2046700109",
+   "doi": "https://doi.org/10.1080/10494820.2010.500530",
+   "title": "Weblogs as instruments for reflection on action in teacher education",
+   "year": 2010,
+   "cited_by": 156,
+   "authors": [
+    "Iwan G. J. H. Wopereis",
+    "Peter Sloep",
+    "Sybilla Poortman"
+   ],
+   "venue": "Interactive Learning Environments",
+   "type": "article",
+   "abstract": "This study examined the use of weblogs as a means to promote student teachers' reflective practice. The assumption was explored that weblogs are suitable tools to support and stimulate reflection on action in teacher training and consequently to enhance the students' ability to reflect. Three groups of student teachers used weblogs to reflect on teaching practice during an 8-week internship. Students were asked (a) to reflect on their own teaching experiences and (b) to provide peer feedback. Analyses of the student contributions show that weblogs are useful for reflection on critical incidents in the classroom and that they can stimulate interconnectivity in groups of students. However, weblogs do not incite deep reflection or spiral reflection, which can only be the result of explicit instruction. This exploratory study further shows that large-scale quantitative research is needed to support the premise that weblogs are suitable tools for reflection.",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/dbf45a0a600d28b6d752db9bda279ea6c6b23c9a",
+   "tldr": "Analysis of the student contributions show that weblogs are useful for reflection on critical incidents in the classroom and that they can stimulate interconnectivity in groups of students, but do not incite deep reflection or spiral reflection.",
+   "influential": 11,
+   "oa_pdf": "https://research.ou.nl/ws/files/1003110/Article%20Wopereis-Sloep-Poortman%20ILE-template.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W133149173",
+   "doi": null,
+   "title": "Mosaic of thought : teaching comprehension in a reader's workshop",
+   "year": 1997,
+   "cited_by": 154,
+   "authors": [
+    "Ellin Oliver Keene",
+    "Susan Zimmermann"
+   ],
+   "venue": "Heinemann eBooks",
+   "type": "book",
+   "abstract": "How do students become thoughtful, independent readers who comprehend text at a deep level? To find the answers, authors Keene and Zimmermann embarked on a journey into the thought processes of proficient readers - a journey through poems and essays, classrooms and workshops, humor and reflection. Mosaic of Thought chronicles that journey, which ultimately led the authors to elaborate on eight cognitive processes identified in comprehension research and used by successful readers. These serve as models for the strategies offered in this book - strategies intended to help children become more flexible, adaptive, independent, and engaged readers. Mosaic proposes a new instructional paradigm focused on in-depth, explicit instruction in the strategies used by proficient readers. The authors take us beyond the traditional classroom into the literature based, workshop-oriented classrooms. Through vivid portraits of these remarkable environments (all participants in the Denver-based Reading Project of the Public Education & Business Coalition), we see how explicit instruction looks in dynamic, literature-rich readers' workshops. As the students connect to background knowledge, create sensory images, ask questions, draw inferences, determine what's important, synthesize ideas, and solve problems at the word and text level, they are able to construct a rich mosaic of meaning. Straightforward and jargon-free, Mosaic of Thought has relevance to all literature-based classrooms, regardless of level. It offers practical tools for inservice teachers, as well as essential methods instruction for preservice teachers at both the undergraduate and graduate level. Indeed, anyone interested in literacy will benefit from the authors' challenge to rediscover the thought processes that inform our own comprehension.",
+   "groups": [
+    "pst"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2266272140",
+   "doi": "https://doi.org/10.1177/1362168815603237",
+   "title": "Student teacher beliefs on grammar instruction",
+   "year": 2016,
+   "cited_by": 149,
+   "authors": [
+    "Johan Graus",
+    "P.A.J.M. Coppen"
+   ],
+   "venue": "Language Teaching Research",
+   "type": "article",
+   "abstract": "The role of grammar teaching in foreign language education is a controversial one both in second language acquisition (SLA) research and language pedagogy and, as a result, a potential source of confusion to student teachers. The objective of this study was to gain insight into the beliefs on grammar teaching of student teachers of English as a foreign language enrolled in undergraduate and postgraduate teacher education programmes at Dutch universities of applied sciences. To this end a questionnaire was developed and validated based on four construct pairs from SLA literature: meaning- versus form-focused instruction, focus on form (FonF) versus focus on forms (FonFs), implicit versus explicit instruction, and inductive versus deductive instruction. Overall, respondents ( n = 832) were found to prefer form-focused, explicit, inductive instruction, and FonFs. However, higher-year undergraduates’ and postgraduates’ results showed a trend towards a preference for more meaning-focused and implicit instruction, and FonF. When learner level was factored in, however, these forms of language instruction were considered subordinate to more traditional form-focused approaches for teaching higher-level language learners.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/86ab468ed3bd92a21510988075d6b7a1e864f05f",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": "https://repository.ubn.ru.nl//bitstream/handle/2066/150945/150945.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4388713465",
+   "doi": "https://doi.org/10.1016/j.copsyc.2023.101737",
+   "title": "Teaching lateral reading: Interventions to help people read like fact checkers",
+   "year": 2023,
+   "cited_by": 148,
+   "authors": [
+    "Sarah McGrew"
+   ],
+   "venue": "Current Opinion in Psychology",
+   "type": "review",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5165485c34dac96b7b13d1587f510469ff325b2b",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2015396277",
+   "doi": "https://doi.org/10.1080/02188791.2012.655240",
+   "title": "Students' use of writing strategies and their English writing achievements in Taiwan",
+   "year": 2012,
+   "cited_by": 144,
+   "authors": [
+    "Shih-Chieh Chien"
+   ],
+   "venue": "Asia Pacific Journal of Education",
+   "type": "article",
+   "abstract": "The purpose of this study was to explore the role of students' use of writing strategies in light of their English writing achievements in Taiwan. This research used a cognitive approach to examine the process of writing. Forty student writers (including 20 low and 20 high achievers) in Taiwan participated in this study. Strategies used for writing by high and low achievers as revealed by a concurrent think-aloud protocol and immediate retrospective interviews with students were investigated, analysed, and compared. Results indicated that compared to low-achieving student writers, high-achieving student writers were more aware of and focused more on formulating their position statement in planning, generating text, and revising and editing their text, such as changing the meaning and fixing grammatical and spelling errors during their review. The findings are discussed in light of writing strategies and implications for writing pedagogy and teacher education.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/661f0664e2005a562e1b814d077821a6b8b2bd4d",
+   "tldr": null,
+   "influential": 17,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2787672131",
+   "doi": "https://doi.org/10.4324/9781351068246",
+   "title": "Invitation to Research in Practical Theology",
+   "year": 2018,
+   "cited_by": 143,
+   "authors": [
+    "Zoë Bennett",
+    "Elaine L. Graham",
+    "Stephen Pattison",
+    "Heather Walton"
+   ],
+   "venue": "Routledge eBooks",
+   "type": "book",
+   "abstract": "Practical theology as a subject area has grown and become more sophisticated in its methods and self-understanding over the last few decades. This book provides a complete and original research primer in the major theories, approaches and methods at the cutting-edge of research in contemporary practical theology. It represents a reflection on the very practice of the discipline itself, its foundational questions and epistemological claims. Each chapter examines different aspects of the research process: starting with experience and practice, aspects of research design and epistemology, communities of learning, the influence of theological norms and tradition on the practice of research, and ethical considerations about what constitutes ‘the good’ in advanced research. The uniqueness of this book rests in its authoritative overview of current practical theological research across a range of traditions and approaches, combined with a comprehensive introduction to research methodology. It offers worked examples from the authors, their colleagues and research students that serve to illustrate key ideas and approaches in practical theological research. The four authors are all internationally-leading scholars and rank amongst the most influential figures in practical theology of their generation. The book promises to be of interest to students, teachers and researchers in practical theology, especially those looking to conduct original practice-based enquiry in the field.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/58ce1c26ad28cf19fb492fb93c1dd03bea3d1ed6",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": "http://hdl.handle.net/10034/620860"
+  },
+  {
+   "openalex": "https://openalex.org/W2797976766",
+   "doi": "https://doi.org/10.1016/j.tate.2018.04.004",
+   "title": "Enhancing preservice teachers’ motivation to teach diverse learners",
+   "year": 2018,
+   "cited_by": 141,
+   "authors": [
+    "Manya C. Whitaker",
+    "Kristina Marie Valtierra"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9ab27509f221407772125cf5d90ececb8996b2cc",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2979733033",
+   "doi": "https://doi.org/10.1007/978-3-030-32239-7_32",
+   "title": "Uncertainty Guided Semi-supervised Segmentation of Retinal Layers in OCT Images",
+   "year": 2019,
+   "cited_by": 139,
+   "authors": [
+    "Suman Sedai",
+    "Bhavna Josephine Antony",
+    "Ravneet S. Rai",
+    "Katie Jones",
+    "Hiroshi Ishikawa",
+    "Joel S. Schuman",
+    "Gadi Wollstein",
+    "Rahil Garnavi"
+   ],
+   "venue": "Lecture Notes in Computer Science",
+   "type": "conference-paper",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/32aad3ce38f56554b20815b89a392003a24a6cb2",
+   "tldr": "Experimental results show that the proposed semi-supervised segmentation framework improves the segmentation performance in comparison to the fully supervised approach and is on par with the expert annotator.",
+   "influential": 5,
+   "oa_pdf": "https://arxiv.org/pdf/2103.02083"
+  },
+  {
+   "openalex": "https://openalex.org/W4412094994",
+   "doi": "https://doi.org/10.1007/s10639-025-13684-5",
+   "title": "Assessing teachers’ generative artificial intelligence competencies: instrument development and validation",
+   "year": 2025,
+   "cited_by": 131,
+   "authors": [
+    "Lehong Shi"
+   ],
+   "venue": "Education and Information Technologies",
+   "type": "article",
+   "abstract": "The rapid advancement of generative artificial intelligence (GenAI) technologies presents new opportunities and challenges for educators, necessitating specialized competencies distinct from those required for general AI tools. This study addresses the critical need for a validated instrument to assess teachers’ competencies in effectively and ethically integrating GenAI into educational practice. We developed and validated the Teachers’ GenAI Competencies (T-GAIC) instrument, grounded in a comprehensive review of AI competency frameworks and empirical literature. The instrument comprises five dimensions: (1) Technological proficiency of GenAI, (2) pedagogical compatibility of GenAI in teaching, (3) preparing students with effective practices of GenAI, (4) GenAI-related professional development and communication, and (5) risk and ethical awareness of GenAI in education. Content and face validity were established through expert review and think-aloud protocols with pre-service teachers. Data from 478 pre-service and in-service teachers informed psychometric validation through item discrimination analysis, exploratory factor analysis (EFA), and confirmatory factor analysis (CFA). The final 36-item instrument demonstrated strong internal consistency (Cronbach’s alpha > 0.90), robust construct validity (RMSEA = 0.078, CFI = 0.946, TLI = 0.934), and strong convergent and discriminant validity. The T-GAIC instrument offers a theoretically grounded and empirically validated tool for assessing GenAI competencies, supporting professional development, curriculum design, and educational research on AI integration in teaching and learning.",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/982584b34b0756dc0a618fa37000fc1d2a792c5c",
+   "tldr": "The T-GAIC instrument offers a theoretically grounded and empirically validated tool for assessing GenAI competencies, supporting professional development, curriculum design, and educational research on AI integration in teaching and learning.",
+   "influential": 4,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10639-025-13684-5.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2125468599",
+   "doi": "https://doi.org/10.1002/tea.20344",
+   "title": "Making formative assessment discernable to pre‐service teachers of science",
+   "year": 2009,
+   "cited_by": 131,
+   "authors": [
+    "Gayle Anne Buck",
+    "Amy Trauth",
+    "Juliann M. Kaftan"
+   ],
+   "venue": "Journal of Research in Science Teaching",
+   "type": "article",
+   "abstract": "The purpose of this pragmatic action research study was to explore our re‐conceptualization efforts in preparing pre‐service teachers to guide the inquiry process with formative assessment and subsequently use the understandings to improve our teacher preparation program. The process was guided by two questions: to what extent did course re‐conceptualization efforts lead to a more informed understanding of formative assessment by pre‐service teachers and did strategies enacted in the re‐conceptualized methods course foster or hinder pre‐service teachers' understanding of formative assessment? Data from this study support the following findings: (1) a substantial pre‐ to post‐methods course difference was realized in the pre‐service teachers' understanding of formative assessment; (2) explicit and contextualized approaches to formative assessment in the methods course led to increased understandings by pre‐service teachers; (3) an implicit approach led to improvements in course structure but did not foster pre‐service teachers' understanding of the reflexive nature of formative assessment; and (4) a field‐based case study on elementary science teaching both hindered and fostered our efforts with formative assessment. This study yields implications for pre‐service teacher education on formative assessment. To foster pre‐service teachers' knowledge and skills, we suggest explicit instruction on formative assessment combined with case studies, field experiences, and ongoing reflection. © 2009 Wiley Periodicals, Inc. J Res Sci Teach 47: 402–421, 2010",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bf39a7ada8076b5c4c2f85b3eae0e6543c908583",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2090110925",
+   "doi": "https://doi.org/10.1016/j.system.2004.06.009",
+   "title": "Writers’ mental representations of the intended audience and of the rhetorical purpose for writing and the strategies that they employed when they composed",
+   "year": 2004,
+   "cited_by": 131,
+   "authors": [
+    "Albert Tai Yuen Wong"
+   ],
+   "venue": "System",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9357df20720266481e393fd71fce7722912d08d4",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4296901926",
+   "doi": "https://doi.org/10.1016/j.bspc.2022.104203",
+   "title": "Uncertainty-aware pseudo-label and consistency for semi-supervised medical image segmentation",
+   "year": 2022,
+   "cited_by": 125,
+   "authors": [
+    "Liyun Lu",
+    "Mengxiao Yin",
+    "Liyao Fu",
+    "Feng Yang"
+   ],
+   "venue": "Biomedical Signal Processing and Control",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/277cfcc1191600f649c612c81417ad0158455add",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2750398140",
+   "doi": "https://doi.org/10.1007/s10212-017-0342-0",
+   "title": "Training peer-feedback skills on geometric construction tasks: role of domain knowledge and peer-feedback levels",
+   "year": 2017,
+   "cited_by": 118,
+   "authors": [
+    "Maryam Alqassab",
+    "Jan-Willem Strijbos",
+    "Stefan Ufer"
+   ],
+   "venue": "European Journal of Psychology of Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e1c2e51b2e6f9b0fb73454f6df7893ad946c718f",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://pure.rug.nl/ws/files/76387479/Alqassab2018_Article_TrainingPeer_feedbackSkillsOnG.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4406707699",
+   "doi": "https://doi.org/10.1007/s10639-025-13338-6",
+   "title": "Developing and validating an instrument for teachers’ acceptance of artificial intelligence in education",
+   "year": 2025,
+   "cited_by": 110,
+   "authors": [
+    "Shuchen Guo",
+    "Lehong Shi",
+    "Xiaoming Zhaı"
+   ],
+   "venue": "Education and Information Technologies",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ac8100119fe2f07ba377862e09d802ee92b7e8a9",
+   "tldr": "This study developed and validated a TAAI instrument and exhibits robust validity and reliability evidence for TAAI, thus affirming its usefulness as a valid measurement instrument.",
+   "influential": 6,
+   "oa_pdf": "https://arxiv.org/pdf/2406.10506"
+  },
+  {
+   "openalex": "https://openalex.org/W4386076649",
+   "doi": "https://doi.org/10.1109/cvpr52729.2023.00349",
+   "title": "A Probabilistic Framework for Lifelong Test-Time Adaptation",
+   "year": 2023,
+   "cited_by": 109,
+   "authors": [
+    "Dhanajit Brahma",
+    "Piyush Rai"
+   ],
+   "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+   "type": "conference-paper",
+   "abstract": "Test-time adaptation (TTA) is the problem of updating a pre-trained source model at inference time given test input(s) from a different target domain. Most existing TTA approaches assume the setting in which the target domain is stationary, i.e., all the test inputs come from a single target domain. However, in many practical settings, the test input distribution might exhibit a lifelong/continual shift over time. Moreover, existing TTA approaches also lack the ability to provide reliable uncertainty estimates, which is crucial when distribution shifts occur between the source and target domain. To address these issues, we present PETAL (Probabilistic lifElong Test-time Adaptation with self-training prior), which solves lifelong TTA using a probabilistic approach, and naturally results in (1) a student-teacher framework, where the teacher model is an exponential moving average of the student model, and (2) regularizing the model updates at inference time using the source model as a regularizer. To prevent model drift in the lifelong/continual TTA setting, we also propose a data-driven parameter restoration technique which contributes to reducing the error accumulation and maintaining the knowledge of recent domains by restoring only the irrelevant parameters. In terms of predictive error rate as well as uncertainty based metrics such as Brier score and negative log-likelihood, our method achieves better results than the current state-of-the-art for online lifelong test-time adaptation across various benchmarks, such as CIFAR-10C, CIFAR-100C, ImageNetC, and ImageNet3DCC datasets. The source code for our approach is accessible at https://github.com/dhanajitb/petal.",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e808c9644f4fb4e88bdea2b5a51e8271c37811b7",
+   "tldr": "PETAL (Probabilistic lifElong Test-time Adaptation with self-training prior), which solves lifelong TTA using a probabilistic approach, and naturally results in a student-teacher framework.",
+   "influential": 10,
+   "oa_pdf": "https://openaccess.thecvf.com/content/CVPR2023/papers/Brahma_A_Probabilistic_Framework_for_Lifelong_Test-Time_Adaptation_CVPR_2023_paper.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2928408492",
+   "doi": "https://doi.org/10.1109/icassp.2019.8683690",
+   "title": "Lessons from Building Acoustic Models with a Million Hours of Speech",
+   "year": 2019,
+   "cited_by": 101,
+   "authors": [
+    "Sree Hari Krishnan Parthasarathi",
+    "Nikko Ström"
+   ],
+   "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+   "type": "conference-paper",
+   "abstract": "This is a report of our lessons learned building acoustic models from 1 Million hours of unlabeled speech, while labeled speech is restricted to 7,000 hours. We employ student/teacher training on unlabeled data, helping scale out target generation in comparison to confidence model based methods, which require a decoder and a confidence model. To optimize storage and to parallelize target generation, we store high valued logits from the teacher model. Introducing the notion of scheduled learning, we interleave learning on unlabeled and labeled data. To scale distributed training across a large number of GPUs, we use BMUF with 64 GPUs, while performing sequence training only on labeled data with gradient threshold compression SGD using 16 GPUs. Our experiments show that extremely large amounts of data are indeed useful; with little hyper-parameter tuning, we obtain relative WER improvements in the 10 to 20% range, with higher gains in noisier conditions.",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2006267271",
+   "doi": "https://doi.org/10.1080/00461528309529272",
+   "title": "Novice and expert knowledge of individual student's achievement",
+   "year": 1983,
+   "cited_by": 95,
+   "authors": [
+    "Gaea Leinhardt"
+   ],
+   "venue": "Educational Psychologist",
+   "type": "article",
+   "abstract": "This is a study of expertise in teaching, and is related to studies of expertise in physics, radiology, chess, etc. Novice teachers, who had considerable experience observing a group of students, and expert classroom teachers each estimated the degree of overlap between the curriculum a child was exposed to and the criterion test used to assess performance. Through think‐aloud protocol analysis novice and expert differences were revealed. Although novices and experts were about equal in their abilities to assess performance on the criterion test, the experts had much more understanding of how and why they made their assessments. Implications for teacher education and research on teaching are discussed.",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/fb681c9e6c2ac40281ed7e138cb2f7fb670d23d5",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2100822554",
+   "doi": "https://doi.org/10.1007/s11251-007-9048-z",
+   "title": "Integrating e-learning into the Direct-instruction Model to enhance the effectiveness of critical-thinking instruction",
+   "year": 2007,
+   "cited_by": 92,
+   "authors": [
+    "Yu‐chu Yeh"
+   ],
+   "venue": "Instructional Science",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3eb262f0c532da481723f3b068296550a9632ff2",
+   "tldr": "The experimental instruction effectively improved the preservice teachers’ critical- thinking ability as well as their professional knowledge and personal teaching efficacy concerning critical-thinking instruction.",
+   "influential": 7,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1588160835",
+   "doi": null,
+   "title": "Content Area Specific Technology Integration: A Model for Educating Teachers.",
+   "year": 2006,
+   "cited_by": 89,
+   "authors": [
+    "Sara L. Dexter",
+    "Aaron Doering",
+    "Eric Riedel"
+   ],
+   "venue": "The Journal of Technology and Teacher Education",
+   "type": "article",
+   "abstract": "In this article we present a model of content-area specific technology preparation. This approach was premised on the fact that even if preservice teachers know how to operate technology, they need help to understand how to flexibly incorporate new technology resources into their knowledge of a content area in ways that enhance student learning. Important factors for implementation success were our collegewide support for the model, technology-using K-12 teachers who facilitated technology integration into methods courses, and taking a content-area specific view of technology integration. We conclude that it will likely take a systemic view to implement a collegewide innovation of content-area specific teacher technology preparation, and that faculty would need motivation, opportunities, and support to learn. To sustain such a model would likely require it become a basic, underlying assumption of the program of teacher preparation. ********** The call to better prepare teachers to teach with technology has been repeated several times during the last decade (CEO Forum, 1999, 2000; Office of Technology Assessment, 1995). In response, there are now standards in place to which new teachers are being held that explicitly describe the technology skills all teachers should have to be prepared to teach in a 21st century school. These include the Interstate New Teacher Assessment and Support Consortium standards (INTASC, 1992), used by many states as licensing requirements, and the National Education Technology Standards for Teachers (ISTE, 2000), which were adopted by National Council for Accreditation of Teacher Education (NCATE) as a part of their accreditation requirements. These standards call for teachers to be able to use technology in the classroom to plan and design learning environments and experiences, and support teaching, learning, and the curriculum. Although the standards are in place, the leading teacher education organizations have acknowledged shortcomings in teachers' preparation to use technology as an effective instructional tool and emphasized that teachers must receive rich opportunities to learn to use technology (American Association of Colleges of Teacher Education, 1999; American Council on Education, 1999; National Council for Accreditation of Teacher Education, 1997; National Commission on Teaching and America's Future, 1996). But how best to support preservice teachers' learning needs around these standards? There is some consensus tha",
+   "groups": [
+    "pst_measure"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4413155094",
+   "doi": "https://doi.org/10.1109/cvpr52734.2025.00934",
+   "title": "UniNet: A Contrastive Learning-guided Unified Framework with Feature Selection for Anomaly Detection",
+   "year": 2025,
+   "cited_by": 86,
+   "authors": [
+    "Shun Wei",
+    "Jielin Jiang",
+    "Xiaolong Xu"
+   ],
+   "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+   "type": "conference-paper",
+   "abstract": "Anomaly detection (AD) is a crucial visual task aimed at recognizing abnormal pattern within samples. However, most existing AD methods suffer from limited generalizability, as they are primarily designed for domain-specific applications, such as industrial scenarios, and often perform poorly when applied to other domains. This challenge largely stems from the inherent discrepancies in features across domains. To bridge this domain gap, we introduce UniNet, a generic unified framework that incorporates effective feature selection and contrastive learning-guided anomaly discrimination. UniNet comprises student-teacher models and a bottleneck, featuring several vital innovations: First, we propose domain-related feature selection, where the student is guided to select and focus on representative features from the teacher with domain-relevant priors, while restoring them effectively. Second, a similarity contrastive loss function is developed to strengthen the correlations among homogeneous features. Meanwhile, a margin loss function is proposed to enforce the separation between the similarities of abnormality and normality, effectively improving the model’s ability to discriminate anomalies. Third, we propose a weighted decision mechanism for dynamically evaluating the anomaly score to achieve robust AD. Large-scale experiments on 12 datasets from various domains show that UniNet surpasses existing methods.",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/cb7ec135e7b027ab3e7fbeb32523152a5ed64484",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://openaccess.thecvf.com/content/CVPR2025/papers/Wei_UniNet_A_Contrastive_Learning-guided_Unified_Framework_with_Feature_Selection_for_CVPR_2025_paper.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2076794254",
+   "doi": "https://doi.org/10.1002/tea.3660290905",
+   "title": "Biology content cognitive structure: From science student to science teacher",
+   "year": 1992,
+   "cited_by": 86,
+   "authors": [
+    "Patricia L. Hauslein",
+    "Ron Good",
+    "Catherine L. Cummins"
+   ],
+   "venue": "Journal of Research in Science Teaching",
+   "type": "article",
+   "abstract": "The F‐Sort of Biology Concepts was used to assess understanding of the relationships among 37 biology concepts by five groups: Preservice secondary science teachers, in‐service biology teachers with 1–3 years of teaching experience, in‐service biology teachers with 5 or more years of experience, scientists in any biological science field, and college seniors majoring in biology. Data collected from the F‐sort were analyzed using latent partition analysis and alpha factor analysis with additional interpretation from multidimensional scaling. The subjects were asked to think aloud as they performed the F‐sort and each session was audiotaped for later analysis. These analyses indicated that the biology major and experienced secondary science teachers were separated from the scientists by a dimension based on a deep‐versus‐surface structure understanding of the concepts. A second axis shows that scientists are separated from other groups by a fluid‐versus‐fixed cognitive structure dimension. That is, both experienced teachers and scientists were found to have well‐constructed and ordered cognitive structures, but scientists were much more likely to see an item having a place in two or more categories, whereas experienced teachers tended to focus on only one aspect of an item, and therefore understanding that it rightfully belonged in only one category. It appears that teachers restructure their science knowledge as they become more experienced. There is an apparent transition from poorly organized to highly organized cognitive structures for biology concepts when comparing preservice, novice, and experienced teachers, respectively. The transition does not seem to be one achieving a deeper understanding of the biology concepts or to a greater degree of integration of the concepts, but rather a transition from a fairly large, loosely organized pool of biology concepts to one which is highly structured but limited to the expectations of the established curriculum. The results have implications for the well‐known conjecture that teaching helps one better understand the content being taught.",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1ea4503bc149660cc7a02d0fdb157649e0b538be",
+   "tldr": "There is an apparent transition from poorly organized to highly organized cognitive structures for biology concepts when comparing preservice, novice, and experienced teachers, respectively.",
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2595615745",
+   "doi": null,
+   "title": "Teknoloji destekli ortamda matematiksel modelleme problemlerinin çözüm süreçlerinin analiz edilmesi: Yaklaşım ve düşünme süreçleri üzerine bir açıklama",
+   "year": 2012,
+   "cited_by": 75,
+   "authors": [
+    "Çağlar Naci Hıdıroğlu"
+   ],
+   "venue": "Dokuz Eylül University - AVESIS",
+   "type": "dissertation",
+   "abstract": "Bu ara?t?rman?n amac?, teknoloji destekli ortamda matematiksel modelleme problemlerinin ??z?m s?recinde meydana gelen yakla??m ve d???nme s?re?lerinin a??klanmas?d?r. Ara?t?rmada, matematiksel modelleme s?recinin temel bile?enleri ortaya ??kar?larak, alt basamaklar?n?n temel ?zellikleri ve birbiriyle olan ba?lant?lar? ayr?nt?l? olarak incelenmi?tir. Teknoloji destekli ortam, bilgisayar arac?l???yla Geogebra yaz?l?m?n?n, videolar?n, animasyonlar?n, resimlerin ve ScreenHunter program?n?n kullan?lmas?yla sa?lanm??t?r._x000B_Ara?t?rma nitel ara?t?rma y?ntemlerinden biri olan g?m?l? teori yakla??m?ndan yararlan?larak y?r?t?lm??t?r. Ara?t?rman?n kat?l?mc?lar?n? 2011-2012 ??retim y?l?nda bir devlet ?niversitesinin orta??retim matematik ??retmenli?i son s?n?f?nda ??renim g?ren g?n?ll? on dokuz ??retmen aday? olu?turmaktad?r. Kat?l?mc?lara bir d?nem boyunca y?ksek lisans tez dan??man? taraf?ndan, ara?t?rmac?n?n da d?zenli olarak dersleri takip etti?i Matematiksel Modelleme dersi verilmi?tir. Kat?l?mc?lar, lisans e?itimleri boyunca alt? d?nem (iki d?nem GeoGebra i?eren) bilgisayar ve matemati?e ?zg? yaz?l?mlara y?nelik dersler alm??t?r. Ayr?ca ??retmen adaylar?na GeoGebra'n?n temel yap?s? hat?rlat?larak s?z konusu yaz?l?m ve modelleme ile ilgili uygulamalar yap?lm??t?r. Bu sayede kat?l?mc?lar?n matematiksel modelleme ve teknolojideki becerilerinin geli?tirilmesi sa?lanarak, veri toplama a?amas?nda matematiksel modelleme problemlerine ili?kin zengin bir ??z?m s?recinin elde edilmesi ama?lanm??t?r. Birlikte ?al??ma gruplar?nda ??retmen adaylar?n?n modelleme s?re?lerinin incelendi?i bu ?al??mada ara?t?rmac?lar taraf?ndan tasarlanm?? ?? matematiksel modelleme problemi, gruplar?n ??z?m s?re?lerini ve sesli d???nmelerini (think aloud) i?eren video ??z?mlemeleri, GeoGebra ??z?m dosyalar?, grup?a problem ??z?mlerine verilen yaz?l? yan?tlar?n ka??tlar? ve ara?t?rmac? taraf?ndan gruplar?n modelleme s?recinde al?nan k?sa hat?rlat?c? g?zlem notlar? veri toplama ara?lar? olarak kullan?lm??t?r. Veri toplama arac? olarak kullan?lan ?? problem literat?rdeki matematiksel modelleme problemlerinin yap?s?, nitelikleri ve ??rencilerin ?n bilgileri dikkate al?narak tasarlanm??t?r. S?z konusu problemler ?Sal?ncak Problemi?, ?Boy-Ayak Uzunlu?u Problemi? ve ?Stat Problemi? olarak adland?r?lm??t?r. ??rencilerin kendi istekleri do?rultusunda olu?turduklar? 2,3 veya 4 ki?ilik birlikte ?al??ma gruplar? taraf?ndan s?z konusu problemler ??z?lm??t?r. ??rencilerin problemleri ??zerken sesli d???nme",
+   "groups": [
+    "pst_measure"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4392370654",
+   "doi": "https://doi.org/10.3102/00346543241233015",
+   "title": "Preparing Teacher Candidates to Assess for Learning: A Systematic Review",
+   "year": 2024,
+   "cited_by": 74,
+   "authors": [
+    "Dustin S. J. Van Orman",
+    "Chad M. Gotch",
+    "Kira J. Carbonneau"
+   ],
+   "venue": "Review of Educational Research",
+   "type": "review",
+   "abstract": "Teachers’ approaches and mindsets for assessment affect student learning, motivation, and social-emotional well-being. This systematic review examines how initial teacher education programs prepare teachers to enact one core purpose of classroom assessment—assessment for learning (AfL). AfL (also known as formative assessment) is a planned process of instructionally embedded assessment wherein students and teachers collaborate within goal-driven activity, monitor and communicate around evidence of learning, and reflect on evidence of learning to strategize actions to improve. We examined how teacher candidates learned to enact AfL within 70 studies published between 1998 and May 2022. Results illuminate how teacher candidates can learn to enact AfL through a combination of explicit instruction, modeling of AfL, and cyclical opportunities to enact AfL; get feedback; and attune instruction/assessment during their teacher preparation. However, we also uncovered contexts, structures, and practical considerations within teacher education that limit teacher candidates’ learning and enactment of AfL.",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/794358b6c6b8a595eb98a417cc6e3f2b4ade6108",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2902970379",
+   "doi": "https://doi.org/10.1007/s11165-018-9780-1",
+   "title": "Assessing Pre-Service Science Teachers’ Scientific Reasoning Competencies",
+   "year": 2018,
+   "cited_by": 74,
+   "authors": [
+    "Moritz Krell",
+    "Christine Redman",
+    "Sabrina Mathesius",
+    "Dirk Krüger",
+    "Jan H. VAN DRIEL"
+   ],
+   "venue": "Research in Science Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d4e8c2c49a672ea1150c5ed0a5e231ebf2435f1a",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3048173247",
+   "doi": "https://doi.org/10.21437/interspeech.2020-2867",
+   "title": "SpeedySpeech: Efficient Neural Speech Synthesis",
+   "year": 2020,
+   "cited_by": 72,
+   "authors": [
+    "Jan Vainer",
+    "Ondřej Dušek"
+   ],
+   "venue": "Interspeech (USB)",
+   "type": "conference-paper",
+   "abstract": "While recent neural sequence-to-sequence models have greatly improved the quality of speech synthesis, there has not been a system capable of fast training, fast inference and high-quality audio synthesis at the same time. We propose a student-teacher network capable of high-quality faster-than-real-time spectrogram synthesis, with low requirements on computational resources and fast training time. We show that self-attention layers are not necessary for generation of high quality audio. We utilize simple convolutional blocks with residual connections in both student and teacher networks and use only a single attention layer in the teacher model. Coupled with a MelGAN vocoder, our model’s voice quality was rated significantly higher than Tacotron 2. Our model can be efficiently trained on a single GPU and can run in real time even on a CPU. We provide both our source code and audio samples in our GitHub repository.1",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2002818202",
+   "doi": "https://doi.org/10.1007/s10956-012-9371-2",
+   "title": "Effect of the 5E Model on Prospective Teachers’ Conceptual Understanding of Diffusion and Osmosis: A Mixed Method Approach",
+   "year": 2012,
+   "cited_by": 61,
+   "authors": [
+    "Hüseyin Artun",
+    "Bayram Çoştu"
+   ],
+   "venue": "Journal of Science Education and Technology",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7c94ab4506333b89c9606c42dfc0b3c6027a7f36",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2794881040",
+   "doi": "https://doi.org/10.1080/10476210.2018.1455084",
+   "title": "Exploring and evaluating differentiated assessment practices of in-service teachers for components of differentiation",
+   "year": 2018,
+   "cited_by": 60,
+   "authors": [
+    "Amrita Kaur",
+    "Mohammad Noman",
+    "Rosna Awang Hashim"
+   ],
+   "venue": "Teaching Education",
+   "type": "article",
+   "abstract": "Classroom assessment is central to effective teaching and learning, making assessment literacy a core component for teacher education. The present study explores self-reported, differentiated assessment practices of Malaysian in-service teachers. The practices were evaluated using an analytic framework that was developed based upon the existing literature on components of differentiation. Data were collected from 32 in-service teachers using open-ended survey questionnaires. Twelve of the teachers also participated in in-depth interviews. Documents provided by the teachers were also analyzed. Data from the open-ended survey were analyzed using NVivo11 to develop codes for the analytic framework. The findings offer insights into teachers’ knowledge, application, and interpretation of differentiated assessment practices. The discussion explores teachers’ explanations of their own practices and, further, recommends ways to improve knowledge and application of differentiated assessment. The implications of the findings are discussed for assessment literacy-related professional development for teachers, school management and policies to facilitate implementation of differentiated assessment.",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2bed71365fcc4ce4cf43cec54e1be2a005898606",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3093074809",
+   "doi": "https://doi.org/10.1080/2331186x.2020.1823155",
+   "title": "Measuring biology teachers’ professional vision: Development and validation of a video-based assessment tool",
+   "year": 2020,
+   "cited_by": 58,
+   "authors": [
+    "Maria Kramer",
+    "Christian Förtsch",
+    "Julia Stürmer",
+    "Sonja Förtsch",
+    "Tina Seidel",
+    "Birgit Jana Neuhaus"
+   ],
+   "venue": "Cogent Education",
+   "type": "article",
+   "abstract": "A key challenge for teachers is the evaluation of teaching and learning situations in the classroom. Video-based instruments are considered as effective tools for measuring teachers’ skills for evaluating classroom situations. This article reports the development and validation of a video-based assessment tool for measuring biology teachers’ professional vision. Analyses of interviews using think-aloud protocols with in-service biology teachers showed that they perceived the staged videos in the video-based assessment tool as authentic. Furthermore, they identified biology-specific dimensions of instructional quality in the videos, and used aspects of professional vision while reasoning about the identified situations. Thus, results indicate the suitability of the video-based assessment tool for capturing professional vision with the potential to be used in further interventions within teacher education programs.",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/60dbe7ca02777809d77df04d103b8546dae47a36",
+   "tldr": "Results indicate the suitability of the video-based assessment tool for capturing professional vision with the potential to be used in further interventions within teacher education programs.",
+   "influential": 0,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/2331186X.2020.1823155"
+  },
+  {
+   "openalex": "https://openalex.org/W2112345575",
+   "doi": "https://doi.org/10.1177/002221940203500106",
+   "title": "Beginning Literacy: Links Among Teacher Knowledge, Teacher Practice, and Student Learning",
+   "year": 2002,
+   "cited_by": 541,
+   "authors": [
+    "Deborah McCutchen",
+    "Robert D. Abbott",
+    "Laura Brueggeman Green",
+    "S. Natasha Beretvas",
+    "Susanne Cox",
+    "Nina Salcedo Potter",
+    "Teresa Quiroga",
+    "Audra L. Gray"
+   ],
+   "venue": "Journal of Learning Disabilities",
+   "type": "article",
+   "abstract": "Although the importance of phonological awareness has been discussed widely in the research literature, the concept is not well understood by many classroom teachers. In the study described here, we worked with groups of kindergarten and first-grade teachers (the experimental group) during a 2-week summer institute and throughout the school year. We shared with them research about learning disabilities and effective instruction, stressing the importance of explicit instruction in phonological and orthographic awareness. We followed the experimental group and a control group into their classrooms for a year, assessing teachers' classroom practices and their students' (n = 779) learning. The study yielded three major findings: We can deepen teachers' own knowledge of the role of phonological and orthographic information in literacy instruction; teachers can use that knowledge to change classroom practice; and changes in teacher knowledge and classroom practice can improve student learning.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e5e383ae4ea4fe69ff53e0b6bc164ab7fc963691",
+   "tldr": "Teachers can deepen teachers' own knowledge of the role of phonological and orthographic information in literacy instruction; teachers can use that knowledge to change classroom practice; and changes in teacher knowledge and classroom practice can improve student learning.",
+   "influential": 29,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2062090332",
+   "doi": "https://doi.org/10.1086/461918",
+   "title": "Literacy Instruction in Nine First-Grade Classrooms: Teacher Characteristics and Student Achievement",
+   "year": 1998,
+   "cited_by": 443,
+   "authors": [
+    "Ruth Wharton‐McDonald",
+    "Michael G. Pressley",
+    "Jennifer Mistretta"
+   ],
+   "venue": "The Elementary School Journal",
+   "type": "article",
+   "abstract": "Classroom observations and in-depth interviews were used to study 9 first-grade teachers from 4 districts who had been nominated by languagearts coordinators as outstanding (N = 5) or typical (N = 4) in their ability to help students develop literacy skills. Based on observational measures of student reading and writing achievement and student engagement, 3 groups of teachers emerged from the original 9. The following practices and beliefs distinguished the instruction of the 3 teachers (2 nominated as outstanding, 1 as typical) whose students demonstrated the highest levels on these measures: (a) coherent and thorough integration of skills with high-quality reading and writing experiences, (b) a high density of instruction (integration of multiple goals in a single lesson), (c) extensive use of scaffolding, (d) encouragement of student self-regulation, (e) a thorough integration of reading and writing activities, (f) high expectations for all students, (g) masterful classroom management, and (h) an awareness of their practices and the goals underlying them. Teaching practices observed in 7 of the 9 classrooms are also discussed. The data reported here high-light the complexity of primary literacy instruction and support the conclusion that effective primary-level literacy instruction is a balanced integration of high-quality reading and writing experiences and explicit instruction of basic literacy skills.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/36b86781bb311a339512c58ebca498fca7ec9118",
+   "tldr": null,
+   "influential": 19,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2005170203",
+   "doi": "https://doi.org/10.1080/10573560802683523",
+   "title": "Effective Reading Instruction for Struggling Readers: The Role of Direct/Explicit Teaching",
+   "year": 2009,
+   "cited_by": 440,
+   "authors": [
+    "William H. Rupley",
+    "Timothy R. Blair",
+    "William Dee Nichols"
+   ],
+   "venue": "Reading & Writing Quarterly",
+   "type": "article",
+   "abstract": "Struggling readers are more likely to learn essential reading skills and strategies if the direct or explicit model of instruction is part of the teacher's repertoire of teaching methods. Directly/explicitly teaching reading means imparting new information to students through meaningful teacher–student interactions and teacher guidance of student learning. In this approach, the teacher clearly leads the teaching–learning process. At the heart of the direct instruction method are explicit explanations, modeling or demonstrating, and guided practice. Direct/explicit instruction needs to be an integral part of learning the major content strands of the reading process—phonemic awareness, phonics, fluency, vocabulary, and comprehension.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bc038d8a18d08dea86a6180e501b97663afe8946",
+   "tldr": null,
+   "influential": 16,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/10573560802683523?needAccess=true"
+  },
+  {
+   "openalex": "https://openalex.org/W2150730636",
+   "doi": "https://doi.org/10.3102/00028312015003417",
+   "title": "Teacher Planning, Teacher Behavior, and Student Achievement",
+   "year": 1978,
+   "cited_by": 361,
+   "authors": [
+    "Penelope L. Peterson",
+    "Ronald W. Marx",
+    "Christopher M Clark"
+   ],
+   "venue": "American Educational Research Journal",
+   "type": "article",
+   "abstract": "This study investigated individual differences in teacher planning and the relationship of teacher planning to teacher behavior and student achievement. Each of 12 experienced teachers taught a social studies lesson to three groups of junior high students (N=8 per group) randomly formed from 288 paid volunteers. Before teaching each group, teachers had 90 minutes to “think aloud” and plan the lesson. Teachers’ planning and teaching were recorded and coded. Students completed achievement and attitude measures after the lesson. Results indicated that generally, the greatest proportion of planning statements concerned the subject matter, but substantial differences occurred. Planning differences were related to teachers’ cognitive styles and abilities. Relationships between teacher planning, teacher behavior, and student outcomes also appeared.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e22395a9056c04eb5868ce13ad9c3411d3084c3a",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2729170457",
+   "doi": null,
+   "title": "Organizing Instruction and Study to Improve Student Learning. IES Practice Guide. NCER 2007-2004",
+   "year": 2007,
+   "cited_by": 341,
+   "authors": [
+    "Harold Pashler",
+    "Patrice M. Bain",
+    "Brian A. Bottge",
+    "Arthur C. Graesser",
+    "Kenneth R. Koedinger",
+    "Mark A. McDaniel",
+    "J. Powell Metcalfe"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "report",
+   "abstract": "This Practice Guide is the third in a series of Institute of Education Sciences (IES) guides in education. Much of teaching is about helping students master new knowledge and skills and then helping students not to forget what they have learned. The recommendations in this practice guide are intended to provide teachers with specific strategies for organizing both instruction and students' studying of material to facilitate learning and remembering information, and to enable students to use what they have learned in new situations. The seven recommendations in this practice guide reflect authors' consensus on concrete and applicable principles to emerge from recent research on learning and memory. The first recommendation about the spacing of key course content is an overarching principle that teachers should attend to as they plan out sequences of instruction. This recommendation provides advice that is intended to help students remember information longer. The second, third, and fourth recommendations relate to how different forms of instruction should be combined: worked example solutions and new problems posed to the student (Recommendation 2), graphical and verbal descriptions of concepts and mechanisms (Recommendation 3), and abstract and concrete representations of a concept (Recommendation 4). Recommendation 5 reflects ongoing concern with memory. In these days of high-stakes tests, teachers are often reminded of how often students appear to have mastered information and concepts in December or February, only to have forgo them by June. Although forgetting is a reality of life, its effects can be somewhat mitigated through appropriate use of spaced learning and through strategic use of quizzing. Recommendation 6 relates to students' ability to judge how well they have learned new knowledge or skills. The authors believe that students' ability to manage their own studying is an important skill that students need to learn, with consequences that will be felt throughout their lives. The final recommendation targets ways to shape instruction as students gain expertise in a particular domain. In sum, these recommendations reflect a set of actions that teachers can take that reflect the process of teaching and learning, and that recognize the ways in which instruction should respond to the state of the learner. It also reflects the central organizing principle that learning depends upon memory, and that memory of skills and concepts can be strengthened b",
+   "groups": [
+    "outcomes"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2110147342",
+   "doi": "https://doi.org/10.3102/0162373708318019",
+   "title": "Do Teacher Absences Impact Student Achievement? Longitudinal Evidence From One Urban School District",
+   "year": 2008,
+   "cited_by": 274,
+   "authors": [
+    "Raegen T. Miller",
+    "Richard J. Murnane",
+    "John B. Willett"
+   ],
+   "venue": "Educational Evaluation and Policy Analysis",
+   "type": "article",
+   "abstract": "This article exploits highly detailed data on teacher absences from a large urban school district in the northern United States to shed light on the determinants and effects of teacher absences. The topic is important because both school and district policies can influence teachers’ propensity to be absent. The authors estimate the impact of teacher absences on academic achievement of students matched to elementary school teachers. Models include fixed effects for teachers to control statistically for potential correlation between time-invariant levels of teachers’ skill and effort and their rates of absence. The authors estimate 10 additional days of teacher absence reduce mathematics achievement of fourth-grade students by 3.2% of a standard deviation. They employ an additional instrumental variables strategy to bolster the case for a causal interpretation of results. Instrumental variables results indicate the impact of unexpected teacher absences on student achievement is larger than the impact of anticipated absences.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e96382952de65a990a5bb828444e3a5f09c97bba",
+   "tldr": null,
+   "influential": 30,
+   "oa_pdf": "https://doi.org/10.3386/w13356"
+  },
+  {
+   "openalex": "https://openalex.org/W1927134272",
+   "doi": "https://doi.org/10.1080/03634523.2015.1041998",
+   "title": "Two Meta-analyses Exploring the Relationship between Teacher Clarity and Student Learning",
+   "year": 2015,
+   "cited_by": 263,
+   "authors": [
+    "Scott Titsworth",
+    "Joseph P. Mazer",
+    "Alan K. Goodboy",
+    "San Bolkan",
+    "Scott A. Myers"
+   ],
+   "venue": "Communication Education",
+   "type": "article",
+   "abstract": "This article reports the findings of two meta-analyses that explored the relationship between teacher clarity and student learning. Combined, the results suggest that teacher clarity has a larger effect for student affective learning than for cognitive learning. However, neither the effects for cognitive learning nor affective learning were homogeneous. Heterogeneous effects were observed for several additional subsets of the datasets. The first meta-analysis reviews the findings of 144 reported effects (N = 73,281) examining the relationship between teacher clarity and student learning outcomes. The cumulative evidence indicates that teacher clarity accounts for approximately 13% of the variance in student learning. The second meta-analysis reports a random-effects meta-analysis of 46 studies (N = 13,501). Moderators were examined and revealed that study design (i.e., survey versus experiment) moderated the impact of instructor clarity on affective learning. No significant moderators were found for cognitive learning. The cumulative results confirm that teacher clarity has a moderate effect on student affective and cognitive learning; however, persistent heterogeneity among the samples implies the presence of one or more moderating variables. Theoretical, practical, and methodological implications are discussed. Recommendations are made for future clarity researchers including a shift back to using low-inference behavioral measurements instead of high-inference perceptual measurements.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/31a4f865a07dd7efc88cf2d6f15bdaf445a730ff",
+   "tldr": null,
+   "influential": 16,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2765810381",
+   "doi": null,
+   "title": "Teaching Language in Context. Second Edition",
+   "year": 2016,
+   "cited_by": 259,
+   "authors": [
+    "Beverly Derewianka",
+    "Pauline T. Jones"
+   ],
+   "venue": "Oxford University Press eBooks",
+   "type": "book-chapter",
+   "abstract": "Language is at the heart of the learning process. We learn through language. Our knowledge about the world is constructed in language-the worlds of home and the community, the worlds of school subjects, the worlds of literature, the worlds of the workplace, and so on. It is through language that we interact with others and build our identities. Teachers' explanations, classroom discussions, assessment of student achievement, and students' understanding, composition, and evaluation of texts are all mediated through language. In this book, the authors explore how an explicit understanding of how language works enables students to make informed choices in their use and understanding of texts. \"Teaching Language in Context 2e\" is an introduction to the language that students encounter in the various curriculum areas as they move through the years of schooling and it will enable teachers to: plan units of work that are sensitive to the language demands placed on students; design activities with a language focus; select texts for reading at an appropriate level; analyse texts to identify relevant language and visual features; create teaching materials that integrate an awareness of language; help students to access meanings created through a variety of media (written, spoken, visual, multimodal); provide explicit support in developing students' writing and composing; assess students' written work; and extend students' ability to articulate what they are learning. In this second edition, there is an increased emphasis on the multimodal nature of texts, particularly the relationship between image and language, and the place of visuals in supporting students to master the literacy demands of the curriculum. The book also recognises the increasingly elaborate texts found in the more complex literacy tasks of upper primary and lower secondary classrooms.",
+   "groups": [
+    "outcomes"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2119326919",
+   "doi": "https://doi.org/10.1002/(sici)1098-237x(200005)84:3<313::aid-sce2>3.0.co;2-n",
+   "title": "Teaching genetics at secondary school: A strategy for teaching about the location of inheritance information",
+   "year": 2000,
+   "cited_by": 248,
+   "authors": [
+    "Enrique Banet",
+    "Gabriel Enrique Ayuso Fernández"
+   ],
+   "venue": "Science Education",
+   "type": "article",
+   "abstract": "Traditional strategies for teaching genetics rely on teacher explanation, textbooks, and problem-solving activities (in which problems are solved by application of an already known algorithm). This study examines: (a) the knowledge that secondary school students have concerning some basic aspects related to the location of inheritance information before they are taught about genetics; (b) the effects of traditional instruction (in Spain) on students' learning about these subjects; (c) the characteristics of the teaching programs that are implemented in Spain; (d) the characteristics of a teaching program on the location of inheritance information based on constructivism; and (e) the learning achieved as a consequence of the implementation of this program (compared with what is learned by pupils who study genetics in a more traditional way). The results demonstrate that many students involved in this program restructure their initial misunderstanding of the location of inheritance information and acquire a knowledge that is more in keeping with scientifically accepted principles. We conclude by pointing to some implications for the teaching of genetics at the secondary school level. © 2000 John Wiley & Sons, Inc. Sci Ed 84:313–351, 2000.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/de281345cebf04ded86c0aefeff83814d4fd0b4d",
+   "tldr": "The results demonstrate that many students involved in this program restructure their initial misunderstanding of the location of inheritance information and acquire a knowledge that is more in keeping with scientifically accepted principles.",
+   "influential": 16,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2084949578",
+   "doi": "https://doi.org/10.1086/461801",
+   "title": "Effects of a Cooperative Learning Approach in Reading and Writing on Academically Handicapped and Nonhandicapped Students",
+   "year": 1995,
+   "cited_by": 229,
+   "authors": [
+    "Robert J. Stevens",
+    "Robert E. Slavin"
+   ],
+   "venue": "The Elementary School Journal",
+   "type": "article",
+   "abstract": "A 2-year study was conducted to determine the long-term effects of a comprehensive cooperative learning approach to elementary reading and language arts instruction on students' achievement, attitudes, and metacognitive awareness. In the Cooperative Integrated Reading and Composition (CIRC) program, students in second through sixth grade worked in heterogeneous learning teams on reading and writing activities related to stories they were reading. Teachers provided students with explicit instruction on comprehension strategies and used a writing process approach to teach writing and language arts. The study also mainstreamed academically handicapped students in regular classes, and these students were active participants in the cooperative learning team activities. In the study 635 students at 3 elementary schools using the CIRC program were compared to 664 students at 4 matched schools that used traditional instruction. The 72 academically handicapped students at the CIRC schools were mainstreamed in CIRC and compared to 65 students in pull-out programs in the control schools. The first-year results showed that CIRC students had significantly higher achievement in reading vocabulary and reading comprehension. Second-year results indicated that CIRC students had significantly higher achievement in vocabulary, comprehension, and language expression. The CIRC students also exhibited greater metacognitive awareness than did their peers. Academically handicapped students who were mainstreamed in CIRC classes had significantly higher achievement in reading vocabulary, reading comprehension, and language expression than did comparable special education students taught in traditional settings. There were no significant effects on students' attitudes toward reading or writing.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/150f4854d7bfa2d3f2797202237d7a1710bea195",
+   "tldr": null,
+   "influential": 12,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1993437531",
+   "doi": "https://doi.org/10.1080/03634520302471",
+   "title": "Effects of Teacher Clarity and Nonverbal Immediacy on Student Learning, Receiver Apprehension, and Affect",
+   "year": 2003,
+   "cited_by": 222,
+   "authors": [
+    "Joseph L. Chesebro"
+   ],
+   "venue": "Communication Education",
+   "type": "article",
+   "abstract": "This study examined the role that nonverbal immediacy plays in clear teaching, as well as the effects clear and immediate teaching have on student learning, state receiver apprehension, and affect. The results indicate that clarity, as defined in this study, is an important factor in student learning, receiver apprehension, and affect. Students who were taught by a clear teacher learned more than those who were taught by an unclear teacher, experienced less state receiver apprehension, and had more positive affect for the instructor and the course material. Nonverbal immediacy did not have a significant effect on learning, but did increase students' affect for the instructor and the course material.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f52a542ee8724e6bf3d94d12c50ebd9e84271f3f",
+   "tldr": null,
+   "influential": 33,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2018776628",
+   "doi": "https://doi.org/10.1598/jaal.50.7.2",
+   "title": "Nine Things Every Teacher Should Know About Words and Vocabulary Instruction",
+   "year": 2007,
+   "cited_by": 221,
+   "authors": [
+    "Karen D'Angelo Bromley"
+   ],
+   "venue": "Journal of Adolescent & Adult Literacy",
+   "type": "article",
+   "abstract": "Vocabulary knowledge contributes to comprehension, fluency, and student achievement. The goal of vocabulary instruction should be to build students' independent word‐learning strategies. This article provides research and theory in support of nine key ideas about words and vocabulary instruction. These ideas are important for middle and secondary teachers to know and understand in order to provide sound vocabulary teaching across the content areas. Topics discussed include The English language and the consistency of its rules How language competence grows from oral to written How words are learned Multiple meanings Multisyllabic words The importance of teachers' modeling word consciousness and their own excitement about learning new words For each key idea, the author provides several practical suggestions for classroom instruction, including strategies for individuals, small groups, and the whole class. Several websites for developing vocabulary as well as professional resources for teachers are suggested. This article is also the source for a Class Acts podcast. Download “Teaching vocabulary in middle and high school” from www.reading.orgresourcespodcastsindex.html",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f92a00058bb9b726bc3a52e40ad74d142f7bca0c",
+   "tldr": null,
+   "influential": 28,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3204279503",
+   "doi": "https://doi.org/10.1109/iccv48922.2021.01613",
+   "title": "Revisiting Adversarial Robustness Distillation: Robust Soft Labels Make Student Better",
+   "year": 2021,
+   "cited_by": 219,
+   "authors": [
+    "Bojia Zi",
+    "Shihao Zhao",
+    "Xingjun Ma",
+    "Yu–Gang Jiang"
+   ],
+   "venue": "IEEE/CVF International Conference on Computer Vision (ICCV)",
+   "type": "conference-paper",
+   "abstract": "Adversarial training is one effective approach for training robust deep neural networks against adversarial attacks. While being able to bring reliable robustness, adversarial training (AT) methods in general favor high capacity models, i.e., the larger the model the better the robustness. This tends to limit their effectiveness on small models, which are more preferable in scenarios where storage or computing resources are very limited (e.g., mobile devices). In this paper, we leverage the concept of knowledge distillation to improve the robustness of small models by distilling from adversarially trained large models. We first revisit several state-of-the-art AT methods from a distillation perspective and identify one common technique that can lead to improved robustness: the use of robust soft labels – predictions of a robust model. Following this observation, we propose a novel adversarial robustness distillation method called Robust Soft Label Adversarial Distillation (RSLAD) to train robust small student models. RSLAD fully exploits the robust soft labels produced by a robust (adversarially-trained) large teacher model to guide the student’s learning on both natural and adversarial examples in all loss terms. We empirically demonstrate the effectiveness of our RSLAD approach over existing adversarial training and distillation methods in improving the robustness of small models against state-of-the-art attacks including the AutoAttack. We also provide a set of understandings on our RSLAD and the importance of robust soft labels for adversarial robustness distillation. Code: https://github.com/zibojia/RSLAD.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5c493a976f724ea8f238509f6fe087a7bde8c93d",
+   "tldr": "The effectiveness of the RSLAD approach over existing adversarial training and distillation methods in improving the robustness of small models against state-of-the-art attacks including the AutoAttack is empirically demonstrated.",
+   "influential": 36,
+   "oa_pdf": "https://arxiv.org/pdf/2108.07969"
+  },
+  {
+   "openalex": "https://openalex.org/W2904748585",
+   "doi": "https://doi.org/10.3389/fpsyg.2018.02305",
+   "title": "A Systematic Review of Teachers’ Causal Attributions: Prevalence, Correlates, and Consequences",
+   "year": 2018,
+   "cited_by": 211,
+   "authors": [
+    "Hui Wang",
+    "Nathan C. Hall"
+   ],
+   "venue": "Frontiers in Psychology",
+   "type": "review",
+   "abstract": "The current review provides an overview of published research on teachers' causal attributions since 1970s in the context of theoretical assumptions outlined in Weiner's (2010) attribution theory. Results across 79 studies are first examined with respect to the prevalence of teachers' interpersonal causal attributions for student performance and misbehavior, as well as intrapersonal attributions for occupational stress. Second, findings showing significant relations between teachers' attributions and their emotions and cognitions, as well as student outcomes, are discussed. Third, an overview of results showing the prevalence and implications of teachers' causal attributions to be moderated by critical background variables is also provided. Finally, observed themes across study findings are highlighted with respect to the fundamental attribution error and the utility of Weiner's attribution theory for understanding how teachers' explanations for classroom stressors impact their instruction, well-being, and student development.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2bae7378dc9e8ef17537afdbabc8b7e969988e6d",
+   "tldr": "The current review provides an overview of published research on teachers’ causal attributions since 1970s in the context of theoretical assumptions outlined in Weiner’s (2010) attribution theory, and finds significant relations between Teachers’ attributions and their emotions and cognitions are discussed.",
+   "influential": 18,
+   "oa_pdf": "https://www.frontiersin.org/articles/10.3389/fpsyg.2018.02305/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3011297335",
+   "doi": "https://doi.org/10.1016/j.lcsi.2020.100404",
+   "title": "Coding classroom dialogue: Methodological considerations for researchers",
+   "year": 2020,
+   "cited_by": 203,
+   "authors": [
+    "Sara Hennessy",
+    "Christine J. Howe",
+    "Neil Mercer",
+    "Maria Vrikki"
+   ],
+   "venue": "Learning, Culture and Social Interaction",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6701a6f5fe797b7ac24bed75fc676ef05e0178c7",
+   "tldr": "Practical guidance for developing or adapting coding schemes for different research purposes and the need for further precision and critical attention to the ways in which scholars are investigating dialogic practices intended to support learning are highlighted.",
+   "influential": 5,
+   "oa_pdf": "https://www.repository.cam.ac.uk/bitstreams/d87f9274-552d-4e65-b47f-b4b42cdb594c/download"
+  },
+  {
+   "openalex": "https://openalex.org/W2111185325",
+   "doi": "https://doi.org/10.1177/002221949703000201",
+   "title": "Instructional Design in Mathematics for Students with Learning Disabilities",
+   "year": 1997,
+   "cited_by": 193,
+   "authors": [
+    "Douglas W. Carnine"
+   ],
+   "venue": "Journal of Learning Disabilities",
+   "type": "article",
+   "abstract": "The low achievement level of students with learning disabilities has multiple causes. One is the mismatch between the students' learning characteristics and the design of instructional materials and practices. Design principles better suited to the characteristics of students with learning disabilities are described and illustrated for five areas: (a) big ideas; (b) conspicuous strategies; (c) efficient use of time; (d) clear, explicit instruction on strategies; and (e) appropriate practice and review. Wider application of these design principles, in instructional material and in actual teaching, could contribute to far higher achievement levels in mathematics for students with learning disabilities.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3728e822524504da127f8cae679e6e0e6e78d9fa",
+   "tldr": "Design principles better suited to the characteristics of students with learning disabilities are described and illustrated for five areas: big ideas; conspicuous strategies; efficient use of time; clear, explicit instruction on strategies; and appropriate practice and review.",
+   "influential": 22,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2960406243",
+   "doi": "https://doi.org/10.1109/cvpr.2019.00367",
+   "title": "Progressive Teacher-Student Learning for Early Action Prediction",
+   "year": 2019,
+   "cited_by": 182,
+   "authors": [
+    "Xionghui Wang",
+    "Jian–Fang Hu",
+    "Jianhuang Lai",
+    "Jianguo Zhang",
+    "Wei‐Shi Zheng"
+   ],
+   "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+   "type": "conference-paper",
+   "abstract": "The goal of early action prediction is to recognize actions from partially observed videos with incomplete action executions, which is quite different from action recognition. Predicting early actions is very challenging since the partially observed videos do not contain enough action information for recognition. In this paper, we aim at improving early action prediction by proposing a novel teacher-student learning framework. Our framework involves a teacher model for recognizing actions from full videos, a student model for predicting early actions from partial videos, and a teacher-student learning block for distilling progressive knowledge from teacher to student, crossing different tasks. Extensive experiments on three public action datasets show that the proposed progressive teacher-student learning framework can consistently improve performance of early action prediction model. We have also reported the state-of-the-art performances for early action prediction on all of these sets.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/48c601d0029c25ba02480c473d1bd31960acb2e2",
+   "tldr": null,
+   "influential": 30,
+   "oa_pdf": "https://openaccess.thecvf.com/content_CVPR_2019/papers/Wang_Progressive_Teacher-Student_Learning_for_Early_Action_Prediction_CVPR_2019_paper.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4415213588",
+   "doi": "https://doi.org/10.57094/faguru.v3i2.1919",
+   "title": "EFEKTIVITAS LAYANAN PENGUASAAN KONTEN DALAM MENINGKATKAN KREATIVITAS BELAJAR",
+   "year": 2024,
+   "cited_by": 174,
+   "authors": [
+    "Kaminudin Telaumbanua",
+    "Darmawan Harefa"
+   ],
+   "venue": "FAGURU: Jurnal Ilmiah Mahasiswa Keguruan",
+   "type": "article",
+   "abstract": "This research is motivated by the lack of student learning creativity and content mastery services have never been implemented. The aim of this research is to describe the level of student learning creativity before being provided with content mastery services, to describe the level of student learning creativity after being provided with content mastery services, and to test the effectiveness of content mastery services in increasing student learning creativity. The type of research used as a pre-experiment is the one-group pretestposttest design. The population of this study were all students of SMP Negeri 1 Onolalu, totaling 70 people. The research sample was class VIII, totaling 25 people. The research results show that: 1) The level of student learning creativity before implementing content mastery services was in the low category (42.44), meaning that most students were passive in learning.2) The level of student learning creativity after implementing content mastery services is in the medium category (61.72), meaning that students dare to ask questions, give opinions or ideas, most students pay attention to the teacher's explanation, some students are able to solve problems and are able to make conclusions.3) Content mastery services are effective in increasing student learning creativity as seen from the research results, zcount 4.37>0.05.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/df7c867051f8ef32f9f6ce3f514380e09af6eb94",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://jurnal.uniraya.ac.id/index.php/faguru/article/download/1919/1226"
+  },
+  {
+   "openalex": "https://openalex.org/W2082192513",
+   "doi": "https://doi.org/10.1080/08824090701446617",
+   "title": "The Effects of Teacher Clarity, Nonverbal Immediacy, and Caring on Student Motivation, Affective and Cognitive Learning",
+   "year": 2007,
+   "cited_by": 170,
+   "authors": [
+    "Mark E. Comadena",
+    "Stephen K. Hunt",
+    "Cheri J. Simonds"
+   ],
+   "venue": "Communication Research Reports",
+   "type": "article",
+   "abstract": "The present study examined the effects of teacher clarity, teacher immediacy, and teacher caring on student motivation and affective and cognitive learning. Participants (233 undergraduate students enrolled in a freshman-level communication skills course at a large midwestern university) read descriptions of a hypothetical instructor who was described as being either low or high in nonverbal immediacy, teacher clarity, and teacher caring. Results revealed significant main effects for each independent variable and several significant two-way interactions. Data suggest that teacher behaviors, especially teacher immediacy and teacher clarity, play complimentary roles in enhancing student learning.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/13a89edc5d2e055cd7cc7b6a911d4084555f015e",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2081356178",
+   "doi": "https://doi.org/10.1348/000709906x173297",
+   "title": "Cooperative learning in third graders' jigsaw groups for mathematics and science with and without questioning training",
+   "year": 2007,
+   "cited_by": 167,
+   "authors": [
+    "Elmar Souvignier",
+    "Julia Kronenberger"
+   ],
+   "venue": "British Journal of Educational Psychology",
+   "type": "article",
+   "abstract": "BACKGROUND: There is much support for using cooperative methods, since important instructional aspects, such as elaboration of new information, can easily be realized by methods like 'jigsaw'. However, the impact of providing students with additional help like a questioning training and potential limitations of the method concerning the (minimum) age of the students have rarely been investigated. AIMS: The study investigated the effects of cooperative methods at elementary school level. Three conditions of instruction were compared: jigsaw, jigsaw with a supplementary questioning training and teacher-guided instruction. SAMPLE: Nine third grade classes from three schools with 208 students participated in the study. In each school, all the three instructional conditions were realized in three different classes. METHODS: All classes studied three units on geometry and one unit on astronomy using the assigned instructional method. Each learning unit comprised six lessons. For each unit, an achievement test was administered as pre-test, post-test and delayed test. RESULTS: In the math units, no differences between the three conditions could be detected. In the astronomy unit, students benefited more from teacher-guided instruction. Differential analyses revealed that 'experts' learned more than students in teacher-guided instruction, whereas 'novices' were outperformed by the students in the control classes. CONCLUSIONS: Even third graders used the jigsaw method with satisfactory learning results. The modest impact of the questioning training and the low learning gains of the cooperative classes in the astronomy unit as well as high discrepancies between learning outcomes of experts and novices show that explicit instruction of explaining skills in combination with well-structured material are key issues in using the jigsaw method with younger students.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ee4848a1696e256f2d01465bd0565634e69cce4a",
+   "tldr": "The modest impact of the questioning training and the low learning gains of the cooperative classes in the astronomy unit as well as high discrepancies between learning outcomes of experts and novices show that explicit instruction of explaining skills in combination with well-structured material are key issues in using the jigsaw method with younger students.",
+   "influential": 10,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1698208483",
+   "doi": null,
+   "title": "Evidence-based reading practices for response to intervention",
+   "year": 2007,
+   "cited_by": 164,
+   "authors": [
+    "Diane Haager",
+    "Janette Kettmann Klingner",
+    "Sharon R. Vaughn"
+   ],
+   "venue": null,
+   "type": "book",
+   "abstract": "Introduction To Three Tiered Model Overview of the Three-Tiered Model of Reading Intervention Sharon Vaughn, Diane Haager, & Jannette Klingner Primary Intervention Instructional Factors Associated with Improved Outcomes for Students in Primary Grades Barbara Foorman Primary Intervention as a Means for Preventing Special Education Charlie Greenwood Secondary Intervention Curriculum Based Measurement as a Progress Monitoring Process Fuchs & Fuchs Secondary Interventions for English Language Learners Sharon Vaughn & Jeannie Wanzek Proactive and Responsive Interventions for Eliminating Reading Difficulties Patricia Mathes & Carolyn Denton Layers of Intervention that Affect Student Outcomes Rollanda O'Connor Tertiary Intervention Systematic and Explicit Instruction for Improving Reading Outcomes for Students with Severe Reading Difficulties Joe Torgensen Powerful Interventions that Affect Students Most At Risk Kameenui & Simmons Response to Intervention: How to Design Instruction for Minimal Responders Frank Vellutino Issues What can we reasonably expect of teachers in implementing primary and secondary interventions? Diane Haager Three-Tiered Models with Culturally and Linguistically Diverse Students Jannette Klingner Practical Ideas for Implementing a Three-Tiered Model District-Wide Doug Marston.",
+   "groups": [
+    "outcomes"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2122849517",
+   "doi": null,
+   "title": "STUDENTS' PERCEPTIONS OF ONLINE LEARNING AND INSTRUCTIONAL TOOLS: A QUALITATIVE STUDY OF UNDERGRADUATE STUDENTS USE OF ONLINE TOOLS",
+   "year": 2011,
+   "cited_by": 160,
+   "authors": [
+    "David A. Armstrong"
+   ],
+   "venue": "The Turkish Online Journal of Educational Technology",
+   "type": "article",
+   "abstract": "The purpose of this study was to describe undergraduate students ' experiences and perceptions of online courses based on interviews, observations, and online focus groups. I describe (a) motivational and learner characteristics within online classes, (b) the positive and negative aspects of online courses as experienced by students, (c) what instructors can do to improve the teaching of online courses, and (d) how undergraduate students ’ perceptions of the online learning environment and the tools used affects the selection of their approach to learning. Data analysis from this study produced five primary findings across the four research questions. The first finding is the role of communication in shaping students ’ perceptions and approach to learning. The second finding is that participants did not perceive the negative attributes of technology to be inherent to the technology itself but in its use and implementations. Included in this second finding is that the tools used were not as important as the quality of communication and that the value assigned by students to any tool is influenced by the way the tool is implemented. The third is that course organization is key to student learning and success. The fourth is that student ’ approaches to learning appeared to be shaped by both the structure of the learning environment and the nature of assessments used in the online environment. Included in this fourth finding is students ’ perceptions of online learning as being less academically rigorous than their experiences in face–to–face education. The fifth is that students use nonacademic resources to locate information rather than the university library. Presentation will consist of a summary of students ’ perceptions and an overview of methodology, including the movement from face-to-face focus groups to an online model and the use of think-aloud observations and interviews in collecting data on online student learning.",
+   "groups": [
+    "outcomes"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3141160059",
+   "doi": "https://doi.org/10.1007/s10649-021-10033-4",
+   "title": "Teachers’ conceptual understanding of fraction operations: results from a national sample of elementary school teachers",
+   "year": 2021,
+   "cited_by": 146,
+   "authors": [
+    "Yasemin Copur‐Gencturk"
+   ],
+   "venue": "Educational Studies in Mathematics",
+   "type": "article",
+   "abstract": "Teachers’ understanding of the concepts they teach affects the quality of instruction and students’ learning. This study used a sample of 303 teachers from across the USA to examine elementary school mathematics teachers’ knowledge of key concepts underlying fraction arithmetic. Teachers’ explanations were coded based on the accuracy of their explanations and the kinds of concepts and representations they used in their responses. The results showed that teachers’ understanding of fraction arithmetic was limited, especially for fraction division, yet a moderate relationship was found between teachers’ understanding of fraction addition and division. Furthermore, more experienced teachers seemed to have a deeper understanding of fraction arithmetic, whereas special education teachers had a substantially limited understanding.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1679478330c01f42dd72ed2d5611dcb630634632",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10649-021-10033-4.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2936252403",
+   "doi": "https://doi.org/10.1109/icassp.2019.8683438",
+   "title": "Conditional Teacher-student Learning",
+   "year": 2019,
+   "cited_by": 146,
+   "authors": [
+    "Zhong Meng",
+    "Jinyu Li",
+    "Yong Hui Zhao",
+    "Yifan Gong"
+   ],
+   "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+   "type": "conference-paper",
+   "abstract": "The teacher-student (T/S) learning has been shown to be effective for a variety of problems such as domain adaptation and model compression. One shortcoming of the T/S learning is that a teacher model, not always perfect, sporadically produces wrong guidance in form of posterior probabilities that misleads the student model towards a suboptimal performance. To overcome this problem, we propose a conditional T/S learning scheme, in which a \"smart\" student model selectively chooses to learn from either the teacher model or the ground truth labels conditioned on whether the teacher can correctly predict the ground truth. Unlike a naive linear combination of the two knowledge sources, the conditional learning is exclusively engaged with the teacher model when the teacher model's prediction is correct, and otherwise backs off to the ground truth. Thus, the student model is able to learn effectively from the teacher and even potentially surpass the teacher. We examine the proposed learning scheme on two tasks: domain adaptation on CHiME-3 dataset and speaker adaptation on Microsoft short message dictation dataset. The proposed method achieves 9.8% and 12.8% relative word error rate reductions, respectively, over T/S learning for environment adaptation and speaker-independent model for speaker adaptation.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c4a2a5e01a9ce9a2dda4f2f2f5d59518e5b9931d",
+   "tldr": "A conditional T/S learning scheme is proposed, in which a \"smart\" student model selectively chooses to learn from either the teacher model or the groundtruth labels conditioned on whether the teacher can correctly predict the ground truth.",
+   "influential": 6,
+   "oa_pdf": "https://arxiv.org/pdf/1904.12399"
+  },
+  {
+   "openalex": "https://openalex.org/W4390105690",
+   "doi": "https://doi.org/10.1145/3638350",
+   "title": "DGEKT: A Dual Graph Ensemble Learning Method for Knowledge Tracing",
+   "year": 2024,
+   "cited_by": 144,
+   "authors": [
+    "Chaoran Cui",
+    "Yumo Yao",
+    "Chunyun Zhang",
+    "Hebo Ma",
+    "Yuling Ma",
+    "Zhaochun Ren",
+    "Chen Jason Zhang",
+    "James Ko"
+   ],
+   "venue": "ACM Transactions on Information Systems",
+   "type": "article",
+   "abstract": "Knowledge tracing aims to trace students’ evolving knowledge states by predicting their future performance on concept-related exercises. Recently, some graph-based models have been developed to incorporate the relationships between exercises to improve knowledge tracing, but only a single type of relationship information is generally explored. In this article, we present a novel Dual Graph Ensemble learning method for Knowledge Tracing (DGEKT), which establishes a dual graph structure of students’ learning interactions to capture the heterogeneous exercise–concept associations and interaction transitions by hypergraph modeling and directed graph modeling, respectively. To combine the dual graph models, we introduce the technique of online knowledge distillation. This choice arises from the observation that, while the knowledge tracing model is designed to predict students’ responses to the exercises related to different concepts, it is optimized merely with respect to the prediction accuracy on a single exercise at each step. With online knowledge distillation, the dual graph models are adaptively combined to form a stronger ensemble teacher model, which provides its predictions on all exercises as extra supervision for better modeling ability. In the experiments, we compare DGEKT against eight knowledge tracing baselines on three benchmark datasets, and the results demonstrate that DGEKT achieves state-of-the-art performance.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f6928ef4f62194c828a945ef2753c58b48f29b78",
+   "tldr": "A novel Dual Graph Ensemble learning method for Knowledge Tracing is presented, which establishes a dual graph structure of students’ learning interactions to capture the heterogeneous exercise–concept associations and interaction transitions by hypergraph modeling and directed graph modeling, respectively.",
+   "influential": 4,
+   "oa_pdf": "https://dl.acm.org/doi/pdf/10.1145/3638350"
+  },
+  {
+   "openalex": "https://openalex.org/W1996120638",
+   "doi": "https://doi.org/10.11139/cj.28.2.420-459",
+   "title": "Potential of Automated Writing Evaluation Feedback",
+   "year": 2011,
+   "cited_by": 142,
+   "authors": [
+    "Elena Cotos"
+   ],
+   "venue": "CALICO Journal",
+   "type": "article",
+   "abstract": "This paper presents an empirical evaluation of automated writing evaluation (AWE) feedback used for L2 academic writing teaching and learning. It introduces the Intelligent Academic Discourse Evaluator (IADE), a new web-based AWE program that analyzes the introduction section to research articles and generates immediate, individualized, and discipline-specific feedback. The purpose of the study was to investigate the potential of IADE's feedback. A mixed-methods approach with a concurrent transformative strategy was employed. Quantitative data consisted of responses to Likert-scale, yes/no, and open-ended survey questions; automated and human scores for first and final drafts; and pre-/posttest scores. Qualitative data contained students’ first and final drafts as well as transcripts of think-aloud protocols and Camtasia computer screen recordings, observations, and semistructured interviews. The findings indicate that IADE's colorcoded and numerical feedback possesses potential for facilitating language learning, a claim supported by evidence of focus on discourse form, noticing of negative evidence, improved rhetorical quality of writing, and increased learning gains.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8c629ecefde59520845205201df89c434615ea2e",
+   "tldr": "The findings indicate that IADE’s colorcoded and numerical feedback possesses potential for facilitating language learning, a claim supported by evidence of focus on discourse form, noticing of negative evidence, improved rhetorical quality of writing, and increased learning gains.",
+   "influential": 11,
+   "oa_pdf": "https://dr.lib.iastate.edu/server/api/core/bitstreams/9655a124-2919-492d-aefb-a39c7349160a/content"
+  },
+  {
+   "openalex": "https://openalex.org/W3170581063",
+   "doi": "https://doi.org/10.1109/cvpr46437.2021.00941",
+   "title": "Every Annotation Counts: Multi-label Deep Supervision for Medical Image Segmentation",
+   "year": 2021,
+   "cited_by": 127,
+   "authors": [
+    "Simon Reiß",
+    "Constantin Marc Seibold",
+    "Alexander Freytag",
+    "Erik Rodner",
+    "Rainer Stiefelhagen"
+   ],
+   "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+   "type": "conference-paper",
+   "abstract": "Pixel-wise segmentation is one of the most data and an-notation hungry tasks in our field. Providing representative and accurate annotations is often mission-critical especially for challenging medical applications. In this paper, we propose a semi-weakly supervised segmentation algorithm to overcome this barrier. Our approach is based on a new formulation of deep supervision and student-teacher model and allows for easy integration of different supervision signals. In contrast to previous work, we show that care has to be taken how deep supervision is integrated in lower layers and we present multi-label deep supervision as the most important secret ingredient for success. With our novel training regime for segmentation that flexibly makes use of images that are either fully labeled, marked with bounding boxes, just global labels, or not at all, we are able to cut the requirement for expensive labels by 94.22% – narrowing the gap to the best fully supervised baseline to only 5% mean IoU. Our approach is validated by extensive experiments on retinal fluid segmentation and we provide an in-depth analysis of the anticipated effect each annotation type can have in boosting segmentation performance.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ad1bbb2cc0fc7ea460cb8af6bf0c6e10cbffb66b",
+   "tldr": "A semi-weakly supervised segmentation algorithm based on a new formulation of deep supervision and student-teacher model that allows for easy integration of different supervision signals and presents multi-label deep supervision as the most important secret ingredient for success.",
+   "influential": 3,
+   "oa_pdf": "https://arxiv.org/pdf/2104.13243"
+  },
+  {
+   "openalex": "https://openalex.org/W4406158006",
+   "doi": "https://doi.org/10.1109/tcss.2024.3510428",
+   "title": "Federated Contrastive Learning With Feature-Based Distillation for Human Activity Recognition",
+   "year": 2025,
+   "cited_by": 104,
+   "authors": [
+    "Zhiwen Xiao",
+    "Huagang Tong"
+   ],
+   "venue": "IEEE Transactions on Computational Social Systems",
+   "type": "article",
+   "abstract": "This article proposes a federated contrastive learning with feature-based distillation (FCLFD) framework tailored for human activity recognition (HAR). The FCLFD system integrates a central server with multiple mobile users to address a diverse range of HAR challenges. The framework encompasses two pivotal elements: a contrastive student--teacher (CST) architecture with feature-based distillation and an average weight scheme (AWS). The CST framework facilitates the transfer of comprehensive knowledge from a teacher model to a student model through feature-based distillation and contrastive learning, with both models sharing an identical architecture. Each participating user periodically uploads the weights of its student model to the central server, where the AWS deployed on the server calculates the average weights based on contributions from all connected users. The aggregated weights are then redistributed to each user, who updates their teacher model accordingly. Experimental evaluations demonstrate that when 50 users are connected, the proposed FCLFD scheme obtains the highest F1 values of 89.01 and 94.19, outperforming several state-of-the-art federated learning algorithms on the wireless sensor data mining (WISDM) and PAMAP2 datasets.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/db8b6d6a135e9be3d7e05e2b56d3b5413ee0a3b3",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3025251328",
+   "doi": "https://doi.org/10.1007/s10648-020-09535-z",
+   "title": "Student Teachers’ and Teacher Educators’ Professional Vision: Findings from an Eye Tracking Study",
+   "year": 2020,
+   "cited_by": 88,
+   "authors": [
+    "Corinne Wyss",
+    "Katharina Rosenberger",
+    "Wolfgang Bührer"
+   ],
+   "venue": "Educational Psychology Review",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/174d8897cb11b69c742a93a9dd9122aafe5f5093",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3127408720",
+   "doi": "https://doi.org/10.1002/rev3.3254",
+   "title": "The Curriculum Design Coherence Model in the Knowledge‐Rich School Project",
+   "year": 2021,
+   "cited_by": 82,
+   "authors": [
+    "Elizabeth Rata"
+   ],
+   "venue": "Review of Education",
+   "type": "article",
+   "abstract": "This Research Report describes the trialling of the Curriculum Design Coherence (CDC) Model in the Knowledge‐Rich School Project in New Zealand. The Project’s findings suggest that a CDC Model curriculum development design programme may be of use more widely. The CDC Model achieves conceptual coherence and progression, firstly by using generalising subject concepts as the mechanism to create coherence; secondly by using connected content to materialise the subject concepts; and thirdly by employing the cohering subject concepts in competencies for real‐life application. It is argued that a curriculum designed according to a subject’s internal cohering mechanism gives rich depth and breadth to a national curriculum. It also assists students in acquiring deep understanding as their engagement with knowledge builds cognition. The sections in this report, ‘Introduction’, ‘The Knowledge‐Rich School Project’, ‘Knowledge Project Findings—Teachers’ Practice’, and ‘Knowledge Project Findings—the CDC Model’, provide accounts of the Project’s methods which have been used to create the findings. The collaborative design by researchers and teachers of ‘worked examples’ which apply the CDC Model was looked at first. Secondly, the ongoing refinement of the Model was investigated as the worked examples revealed its strengths and limitations, refinements which were fed back into the Model’s application. The sections ‘The Curriculum Design Coherence Model’, ‘Knowledge Types’, ‘Knowledge and Learning’, and ‘Knowledge and Language’ contain discussions of the realist (rational) theory of knowledge which informs the Model as well as explanations of how this knowledge theory justifies the Model’s design as a concept‐cohering tool. The CDC Model’s theoretical strength as a curriculum design tool makes it useful for professional programmes and teacher education. It avoids the limitations of both content‐list and skills‐based approaches for a concept‐cohering ‘rich’ approach to the curriculum.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/306df9a96589069a3987786331d1c5ec2c1983ea",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4389098236",
+   "doi": "https://doi.org/10.3389/fpsyg.2023.1300986",
+   "title": "Focusing on the value of cooperative learning in physical education: a bibliometric analysis",
+   "year": 2023,
+   "cited_by": 70,
+   "authors": [
+    "Tong Zhou",
+    "Huayi Wang",
+    "Dong Li"
+   ],
+   "venue": "Frontiers in Psychology",
+   "type": "review",
+   "abstract": "The shift toward cooperative learning has highlighted the growing advantages of individual learning modes during the transition. Nevertheless, a systematic compilation of the precise classification and developmental dynamics of cooperative learning in PE has been absent. This study aimed to organize the existing progress and significance of collaborative learning. The study entailed a meticulous systematic review process, examining 169 articles in this domain with the aid of visualization software. The results of the study indicate that the overall use of cooperative learning in physical education is on the rise and will reach its highest level in 2021; Second, the keywords, major core scholars, journals, countries, and major research topics; the visual knowledge map reveals the major research topics of intrinsic motivation, cooperative learning, motor skills, self-learning, written expression, and pedagogical models. The research primarily centers on primary and secondary education, followed by teacher training and higher education. At the primary and secondary school levels, there is a specific focus on aspects such as motivation, teacher-student relationships, and the group atmosphere. This research also explores sustainable development and training for PE teachers, model integration, and its influence on students' intrinsic motivation; and finally, the future directions of cooperative learning in PEare summarized. This study provides meaningful and valuable information on how cooperative learning models can be used and developed in various teaching and learning environments, physical education teacher education, and overall student development.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ebbc30ae0abe90d864c6300698e31d653560dd11",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://www.frontiersin.org/articles/10.3389/fpsyg.2023.1300986/pdf?isPublishedV2=False"
+  },
+  {
+   "openalex": "https://openalex.org/W7133202324",
+   "doi": "https://doi.org/10.52202/075280-2746",
+   "title": "Can Language Models Teach? Teacher Explanations Improve Student Performance via Personalization",
+   "year": 2023,
+   "cited_by": 70,
+   "authors": [
+    "Swarnadeep Saha",
+    "Peter Hase",
+    "Mohit Bansal"
+   ],
+   "venue": "neural information processing systems",
+   "type": "conference-paper",
+   "abstract": "A hallmark property of explainable AI models is the ability to teach other agents, communicating knowledge of how to perform a task. While Large Language Models perform complex reasoning by generating explanations for their predictions, it is unclear whether they also make good teachers for weaker agents. To address this, we consider a student-teacher framework between two LLM agents and study if, when, and how the teacher should intervene with natural language explanations to improve the student's performance. Since communication is expensive, we define a budget such that the teacher only communicates explanations for a fraction of the data, after which the student should perform well on its own. We decompose the teaching problem along four axes: (1) if teacher's test time intervention improve student predictions, (2) when it is worth explaining a data point, (3) how the teacher should personalize explanations to better teach the student, and (4) if teacher explanations also improve students on future unexplained data. We first show that teacher LLMs can indeed intervene on student reasoning to improve their performance. Next, inspired by the Theory of Mind abilities of effective teachers, we propose building two few-shot mental models of the student. The first model defines an Intervention Function that simulates the utility of an intervention, allowing the teacher to intervene when this utility is the highest and improving student performance at lower budgets. The second model enables the teacher to personalize explanations for a particular student and outperform unpersonalized teachers. We also demonstrate that in multi-turn interactions, teacher explanations generalize and learning from explained data improves student performance on future unexplained data. Finally, we verify that misaligned teachers can lower student performance to random chance by intentionally misleading them.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/406cb7d7c4ddd0a73327fad34fed692406f3326e",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://proceedings.neurips.cc/paper_files/paper/2023/file/c6afe9a5d1e1068796d32613ddca1ab7-Paper-Conference.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3045293442",
+   "doi": "https://doi.org/10.1007/s11165-020-09945-7",
+   "title": "Preservice Science Teachers’ Strategies in Scientific Reasoning: the Case of Modeling",
+   "year": 2020,
+   "cited_by": 70,
+   "authors": [
+    "Maximilian Felix Göhner",
+    "Moritz Krell"
+   ],
+   "venue": "Research in Science Education",
+   "type": "article",
+   "abstract": "The development of scientific reasoning competencies is a key goal of science education. To better understand the complex construct of scientific reasoning, which includes modeling as one style of reasoning, thorough investigations of the underlying processes are needed. Therefore, in this study, a typology of preservice science teachers’ modeling strategies was developed. Thirty-two preservice science teachers were videotaped while engaging in the modeling task of investigating a black box. Following a qualitative content analysis, sequences of modeling activities were identified. By transforming these sequences of modeling activities into state transition graphs, six types of modeling strategies were derived, differing in the homogeneity and complexity of their modeling processes. The preservice science teachers engaged in activities of (1) exploration only; (2a) exploration and development with a focus on development; (2b) exploration and development with a focus on exploration; (2c) exploration and development, balanced; (3a) exploration, development, and drawing predictions from a model once; or (3b) exploration, development, and repeatedly drawing predictions from a model. Finally, this typology is discussed regarding the process of its development and its potential to inform and guide further research as well as the development of interventions aiming to foster competencies in scientific modeling.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d4a78b75ec9feedbb75fa4456c04dcb311ab5bdf",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s11165-020-09945-7.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3120117933",
+   "doi": "https://doi.org/10.33365/jeltl.v1i1.247",
+   "title": "STUDENT WORKBOOK USE: DOES IT STILL MATTER TO THE EFFECTIVENESS OF STUDENTS’ LEARNING?",
+   "year": 2020,
+   "cited_by": 70,
+   "authors": [
+    "Alvi Raihan Utami",
+    "Dyah Aminatun",
+    "Nina Fatriana"
+   ],
+   "venue": "Journal of English Language Teaching and Learning",
+   "type": "article",
+   "abstract": "One effort that teachers can do to improve their learning process is by developing learning resources for themselves and their students. Teachers can use student workbook (LKS) to be used as a source of learning for students. A student workbook that contains material summaries can help students more effectively understand the materials. Student workbook containing a variety of practice questions is believed to affect the effectiveness of student’s learning. This research aims to analyze the effects of using student workbook (LKS) towards the effectiveness of students’ learning. This research was conducted to see students' perceptions of the role of using student workbook (LKS) towards the effectiveness of student learning. To collect data, this study used a questionnaire distributed to 24 students using a survey administration application, consisting of six questions related to the students' perceptions of the role of using student workbook (LKS) towards student’s learning process. After all, participants had completed the questionnaire, the data were then categorized based on relevant findings. The findings reveal that the use of student workbook gives beneficial impact on students’ learning since it can be one of the sources of learning besides the teacher’s explanation. It also makes students easier in understanding the materials with simple content and various practices. In the end, this research hopefully can be useful as a reference or guide for future researchers who want to conduct similar research on the use of student workbook (LKS) as one of the resources in the teaching process.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/77182d4db2e2a656eb1cdd3f3c23eb8e2a529ba0",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.33365/jeltl.v1i1.247"
+  },
+  {
+   "openalex": "https://openalex.org/W2944723821",
+   "doi": "https://doi.org/10.1016/j.compedu.2019.05.004",
+   "title": "The Teacher Responding Tool: Scaffolding the teacher practice of responding to student ideas in mathematics classrooms",
+   "year": 2019,
+   "cited_by": 65,
+   "authors": [
+    "James P. Bywater",
+    "Jennifer L. Chiu",
+    "James Won‐Ki Hong",
+    "Vidhya Sankaranarayanan"
+   ],
+   "venue": "Computers & Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bdf6ead3484bdbe7999e8df51a5b5c5e7d79cb1b",
+   "tldr": "This study introduces the Teacher Responding Tool, and examines its role in scaffolding four high school teachers' responding practice, finding that the TRT recommendations helped teachers notice and respond to nuances in the mathematical ideas of their students.",
+   "influential": 3,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/am/pii/S0360131519301137"
+  },
+  {
+   "openalex": "https://openalex.org/W3084958551",
+   "doi": "https://doi.org/10.52627/ijeam.v2i2.34",
+   "title": "KONSTRUKSI PENDIDIKAN KARAKTER SISWA MELALUI KETELADANAN GURU DI SEKOLAH",
+   "year": 2020,
+   "cited_by": 63,
+   "authors": [
+    "Siti Qurrotul Aini",
+    "Faizin Syamwil"
+   ],
+   "venue": "MANAGERE: Indonesian Journal of Educational Management",
+   "type": "article",
+   "abstract": "This paper analyzes the construction of student character education through exemplary education in elementary schools. The research approach used is a qualitative with library research. The data analysis technique uses content analysis. The results showed that elementary schools are the most effective place to build student character education, considering that at this age it is a golden age, and they have a strong memory for remembering everything they see and feel. Building character education at this time, will be effective, if the teacher puts himself as an individual figure who is a good example for students. Teacher modeling will have a positive impact on student development and affect the formation of students' character and personality, both in the aspects of behavior, attitudes and habits in the school environment and in the wider environment",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/40416a75d2c4347bcc7f7405239d1caab8b470d2",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "http://jurnal.permapendis.org/index.php/managere/article/download/34/pdf"
+  }
+ ]
+}

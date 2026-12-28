@@ -1,6 +1,6 @@
 {
-  "title": "Measuring Teaching for Pre-Service Teacher Education",
-  "short": "Measuring Teaching",
+  "title": "Practices and Measures for Preparing Mathematics Teachers",
+  "short": "Practices & Measures",
   "lede": "This catalog covers observation protocols, rubrics, assessments, approximations of practice and practical measures that can inform mathematics teacher education. It reads each one through two lenses: teacher quality and practice-based teacher education.",
   "intro": [
     "Each entry describes what the measure captures, how it has been used with pre-service teachers (PSTs), what the reliability and validity evidence suggests, and practical considerations for teacher educators. The literature behind each entry was harvested from OpenAlex and Semantic Scholar, and every paper cited on the site links back to its record.",
@@ -28,5 +28,10 @@
     "Most observation protocols were developed and validated with in-service teachers. Evidence for using them with PSTs is thinner, and each entry says what was found.",
     "Literature counts come from title-and-abstract searches in OpenAlex. They show how much a measure is discussed, not how good it is, and broad search terms inflate some counts.",
     "Items marked 'To verify' were flagged during coding as claims a person should check against primary sources."
-  ]
+  ],
+  "home_lede": "This site is a research map for mathematics teacher educators. It is organized around the practice domains that research keeps returning to, with a parallel set for content-general teaching. For each domain it shows how the domain has been measured, what has been studied with pre-service teachers, and what is known about links to student learning.",
+  "home_intro": [
+    "Every claim links to the studies it rests on, harvested from OpenAlex and Semantic Scholar. Three evidence pages cover research that cuts across domains: mathematical knowledge for teaching, the Measures of Effective Teaching (MET) project, and the research on clinical preparation by Ronfeldt and colleagues. The tool catalog describes each observation protocol, rubric and assessment in detail, and the TEAM page shows how Tennessee's evaluation rubric lines up with all of it."
+  ],
+  "evidence_intro": "These pages cover research that cuts across the practice domains: what mathematical knowledge for teaching predicts, what the largest study of observation measures found, and what is known about how clinical preparation shapes new teachers."
 }

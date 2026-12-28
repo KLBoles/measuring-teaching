@@ -1,0 +1,1910 @@
+{
+ "id": "g-activation",
+ "query": "((\"cognitive activation\" OR \"instructional support\" OR \"higher-order thinking\" OR \"intellectual challenge\" OR \"cognitive engagement\")) AND (teacher OR teachers OR teaching)",
+ "harvested": "2026-12-28",
+ "counts": {
+  "pst": 1951,
+  "pst_measure": 954,
+  "outcomes": 2417,
+  "recent": 1282
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W2141462352",
+   "doi": "https://doi.org/10.3102/0002831209345157",
+   "title": "Teachers’ Mathematical Knowledge, Cognitive Activation in the Classroom, and Student Progress",
+   "year": 2010,
+   "cited_by": 3028,
+   "authors": [
+    "Jürgen Baumert",
+    "Mareike Kunter",
+    "Werner Friedrich Blum",
+    "Martin Brunner",
+    "Thamar Voss",
+    "Alexander Jordan",
+    "Uta Klusmann",
+    "Stefan Krauß",
+    "Michael Neubrand",
+    "Yi‐Miau Tsai"
+   ],
+   "venue": "American Educational Research Journal",
+   "type": "article",
+   "abstract": "In both the United States and Europe, concerns have been raised about whether preservice and in-service training succeeds in equipping teachers with the professional knowledge they need to deliver consistently high-quality instruction. This article investigates the significance of teachers’ content knowledge and pedagogical content knowledge for high-quality instruction and student progress in secondary-level mathematics. It reports findings from a 1-year study conducted in Germany with a representative sample of Grade 10 classes and their mathematics teachers. Teachers’ pedagogical content knowledge was theoretically and empirically distinguishable from their content knowledge. Multilevel structural equation models revealed a substantial positive effect of pedagogical content knowledge on students’ learning gains that was mediated by the provision of cognitive activation and individual learning support.",
+   "groups": [
+    "pst",
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a883770cee44bcd415bc32e4271b526f5017f0b9",
+   "tldr": null,
+   "influential": 224,
+   "oa_pdf": "http://hdl.handle.net/11858/00-001M-0000-0024-F3F0-B"
+  },
+  {
+   "openalex": "https://openalex.org/W2160861367",
+   "doi": "https://doi.org/10.3102/0034654309333844",
+   "title": "A Meta-Analysis of Three Types of Interaction Treatments in Distance Education",
+   "year": 2009,
+   "cited_by": 1652,
+   "authors": [
+    "Robert M. Bernard",
+    "Philip C. Abrami",
+    "Eugene Borokhovski",
+    "C. Anne Wade",
+    "Rana M. Tamim",
+    "Michael A. Surkes",
+    "Edward Clement Bethel"
+   ],
+   "venue": "Review of Educational Research",
+   "type": "review",
+   "abstract": "This meta-analysis of the experimental literature of distance education (DE) compares different types of interaction treatments (ITs) with other DE instructional treatments. ITs are the instructional and/or media conditions designed into DE courses, which are intended to facilitate student–student (SS), student–teacher (ST), or student–content (SC) interactions. Seventy-four DE versus DE studies that contained at least one IT are included in the meta-analysis, which yield 74 achievement effects. The effect size valences are structured so that the IT or the stronger IT (i.e., in the case of two ITs) serve as the experimental condition and the other treatment, the control condition. Effects are categorized as SS, ST, or SC. After adjustment for methodological quality, the overall weighted average effect size for achievement is 0.38 and is heterogeneous. Overall, the results support the importance of the three types of ITs and strength of ITs is found to be associated with increasing achievement outcomes. A strong association is found between strength and achievement for asynchronous DE courses compared to courses containing mediated synchronous or face-to-face interaction. The results are interpreted in terms of increased cognitive engagement that is presumed to be promoted by strengthening ITs in DE courses.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/139e23a879cfc1d56ce5af34221218771a6abc27",
+   "tldr": null,
+   "influential": 97,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2068368418",
+   "doi": "https://doi.org/10.1207/s15327809jls1202_1",
+   "title": "Higher Order Thinking Skills and Low-Achieving Students: Are They Mutually Exclusive?",
+   "year": 2003,
+   "cited_by": 1041,
+   "authors": [
+    "Anat Zohar",
+    "Yehudit Judy Dori"
+   ],
+   "venue": "Journal of the Learning Sciences",
+   "type": "article",
+   "abstract": "Fostering students' higher order thinking skills is considered an important educational goal. Although learning theories see the development of students' thinking as an important goal for all students, teachers often believe that stimulating higher order thinking is appropriate only for high-achieving students. According to this view, low-achieving students are, by and large, unable to deal with tasks that require higher order thinking skills and should thus be spared the frustration generated by such tasks. Because this view may cause teachers to treat students in a nonegalitarian way, it is important to find out whether or not it is supported by empirical evidence. The goal of this study is to examine this issue in light of four different studies, by asking the following question: Do low-achieving students gain from teaching and learning processes that are designed to foster higher order thinking skills? Each of the4 studies addressed a different project whose goal was to teach higher order thinking in science classrooms. Following a brief general description of each project, we provide an analysis of its effects on students with low and high achievements. The findings show that by the end of each of the 4 programs, students with high academic achievements gained higher thinking scores than their peers with low academic achievements. However, students of both subgroups made considerable progress with respect to their initial score. In one of the 4 studies the net gain of low achievers was significantly higher than for high achievers. Our findings strongly suggest that teachers should encourage students of all academic levels to engage in tasks that involve higher order thinking skills.",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e742cd4706c34bcc285df391282bcd825bb3bd3a",
+   "tldr": null,
+   "influential": 33,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2002210241",
+   "doi": "https://doi.org/10.1177/002248710005100105",
+   "title": "An Examination of the Construct of Critical Reflection: Implications for Teacher Education Programming in the 21st Century",
+   "year": 2000,
+   "cited_by": 596,
+   "authors": [
+    "Deborah S. Yost",
+    "Sally M. Sentner",
+    "Anna Forlenza-Bailey"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "Imagine tomorrow. Futurists share predictions that the technology of knowledge will rule. Workers who welcome change and participate in lifelong learning activities will fill the jobs of the future. Employers for the jobs of tomorrow will seek employees who take the initiative, use good judgment, and are creative problem solvers and rational decision-makers (Rose & Nicoll, 1997). Next, imagine the classroom of tomorrow. Through access and use of technology, students will be able to learn on demand and access hundreds of pieces of information on any subject of interest. Students who achieve in this environment will have developed habits of mind that will enable them to be critical thinkers who analyze, evaluate, and explore possibilities. They will need integrity and ethical standards to guide their choices. Now, imagine the teacher preparation program of tomorrow. What skills and knowledge must teachers possess to meet the challenge futurists pose? How can teacher educators address the needs of future teacher candidates to prepare them for tomorrow's classroom? We believe teachers of the future must have the intellectual, moral, and critical thinking abilities to meet the challenges of 21st-century schools. In this article, we provide a rationale and framework to promote critical reflection in the preparation of teachers. The topic of reflection has been widely addressed in the literature, but few authors provide a holistic view of critical reflection in ways that would reconceptualize teacher education for the 21st century. What Is Critical Reflection? Dewey's early conception of reflection has provided a foundation for many current theories. Dewey's (1916) vision of teacher education postulated the development of future teachers empowered to improve upon the conditions of schools. The teacher quality Dewey believed most important is critical reflection. Reflection is an active, persistent, and careful consideration of any belief or supposed form of knowledge in light of the grounds supporting it and future conclusions to which it tends (Dewey, 1933, p. 6). Reflection implies that something is believed in or disbelieved because of some evidence, proof, or grounds for that belief. Dewey (1933) identified three attributes of reflective individuals: open-mindedness, responsibility, and wholeheartedness. Open-mindedness is a desire to listen to more than one side of an issue, to give attention to alternative views, and to recognize that even firmest beliefs m",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c51c36706589c927b2c9bd48bcbb30d6df05c629",
+   "tldr": "A rationale and framework to promote critical reflection in the preparation of teachers is provided and it is believed teachers of the future must have the intellectual, moral, and critical thinking abilities to meet the challenges of 21st-century schools.",
+   "influential": 16,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2913745454",
+   "doi": "https://doi.org/10.1080/13603116.2019.1572232",
+   "title": "The inclusive practices of classroom teachers: a scoping review and thematic analysis",
+   "year": 2019,
+   "cited_by": 559,
+   "authors": [
+    "Simon Finkelstein",
+    "Umesh Sharma",
+    "Brett Furlonger"
+   ],
+   "venue": "International Journal of Inclusive Education",
+   "type": "article",
+   "abstract": "There is a consensus that what teachers do in the classroom directly impacts student’s learning. Currently, however there is a paucity of data identifying which teaching practices actually support learning within an inclusive classroom, especially data derived from direct observations of teachers. Thus, research-based guidance regarding how best to target observations of inclusive teachers warrants further investigation. The purpose of this scoping review, therefore, was to determine which teacher practices are related to high-quality inclusion, when conducting classroom observations. Extracted data from the tools that relied on direct observation methods included concepts and definitions of inclusion, as well as all indicators of inclusive practice. Thematic Analysis of observable inclusive teacher practices were concentrated into five themes: ‘Collaboration and Teamwork’, ‘Determining Progress’, ‘Instructional Support’, ‘Organisational Practices’, ‘Social/Emotional/Behavioural Support’. These themes were used to create a ‘guide’ for conducting in-class observation of inclusive teachers. Implications for the use of this ‘guide’ and teacher education are discussed.",
+   "groups": [
+    "pst",
+    "outcomes",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/eb6f33e63643c54a5c0aafdce95093eae0da1282",
+   "tldr": null,
+   "influential": 18,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2807927925",
+   "doi": "https://doi.org/10.1016/j.compedu.2018.06.007",
+   "title": "Impacts of an augmented reality-based flipped learning guiding approach on students’ scientific project performance and perceptions",
+   "year": 2018,
+   "cited_by": 558,
+   "authors": [
+    "Shao‐Chen Chang",
+    "Gwo‐Jen Hwang"
+   ],
+   "venue": "Computers & Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/faa93f63d12517e5bcbbd86019ae71c64a80cf2c",
+   "tldr": "From the experimental results, it was found that the AR-based flipped learning guiding approach not only benefited the students in terms of promoting their project performance, but also improved their learning motivation, critical thinking tendency, and group self-efficacy.",
+   "influential": 21,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1470412944",
+   "doi": "https://doi.org/10.1016/j.compedu.2015.08.005",
+   "title": "Robotics to promote elementary education pre-service teachers' STEM engagement, learning, and teaching",
+   "year": 2015,
+   "cited_by": 463,
+   "authors": [
+    "ChanMin Kim",
+    "Dongho Kim",
+    "Jiangmei Yuan",
+    "Roger B. Hill",
+    "Prashant Doshi",
+    "Chi Ngoc Thai"
+   ],
+   "venue": "Computers & Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b7640d7cc1b2f540f89a6eceb1b476e2cd9abc3d",
+   "tldr": "It is suggested that robotics can be used as a technology in activities designed to enhance teachers' STEM engagement and teaching through improved attitudes toward STEM.",
+   "influential": 28,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2132922528",
+   "doi": "https://doi.org/10.1016/j.tate.2005.07.008",
+   "title": "Teacher characteristics and teaching styles as effectiveness enhancing factors of classroom practice",
+   "year": 2005,
+   "cited_by": 446,
+   "authors": [
+    "Marie‐Christine Opdenakker",
+    "Jan Van Damme"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8bf3b46045aae5f01e00155523e87cc47eeb2334",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2147235279",
+   "doi": "https://doi.org/10.1016/s0742-051x(01)00007-5",
+   "title": "Teachers’ beliefs about low-achieving students and higher order thinking",
+   "year": 2001,
+   "cited_by": 426,
+   "authors": [
+    "Anat Zohar",
+    "Adi Degani",
+    "Einav Vaaknin"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b33248851e5dd15b89cc6d27d34097327989d567",
+   "tldr": null,
+   "influential": 19,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2069275117",
+   "doi": "https://doi.org/10.1016/j.iheduc.2009.11.002",
+   "title": "A re-examination of the community of inquiry framework: Social network and content analysis",
+   "year": 2009,
+   "cited_by": 412,
+   "authors": [
+    "Peter J. Shea",
+    "Suzanne Hayes",
+    "Jason C. Vickers",
+    "Mary Gozza‐Cohen",
+    "Sedef Uzuner Smith",
+    "Ruchi Mehta",
+    "Anna Valchova",
+    "Prahalad Rangan"
+   ],
+   "venue": "The Internet and Higher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7e0ddc5b5ba66cc54384667c06bbd98a10e99542",
+   "tldr": "Coding for the existence and relative intensity of forms of presence is identified and patterns and relationships between instructors' and students' teaching presence and social presence and the corresponding quantity and levels of the cognitive presence that emerges are identified.",
+   "influential": 32,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2011512932",
+   "doi": "https://doi.org/10.1016/j.learninstruc.2004.06.014",
+   "title": "Extending the conceptual change approach to mathematics learning and teaching",
+   "year": 2004,
+   "cited_by": 302,
+   "authors": [
+    "Stella Vosniadou",
+    "Lieven Verschaffel"
+   ],
+   "venue": "Learning and Instruction",
+   "type": "editorial",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2d30f97c358d00c7c30d619946c8ea734dc921e1",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2897818540",
+   "doi": "https://doi.org/10.1088/1742-6596/1097/1/012147",
+   "title": "Urgency of Higher Order Thinking Skills (HOTS) Content Analysis in Mathematics Textbook",
+   "year": 2018,
+   "cited_by": 293,
+   "authors": [
+    "Galeh Nur Indriatno Putra Pratama",
+    "Heri Retnawati"
+   ],
+   "venue": "Journal of Physics: Conference Series",
+   "type": "conference-paper",
+   "abstract": "Higher Order Thinking Skills (HOTS) is a skill demanded in 21 st century. HOTS is trained in mathematics learning which one of its execution uses teaching materials such as textbook. This article aims to describe the urgency of HOTS content analysis in mathematics textbook. The results of literature review show that HOTS is one of the main goals in education and become one of the top five variables that can improve student achievement. HOTS can be developed but cannot be automated and requires practice. Textbook is one of the learning media that can be used in training HOTS because the textbook is the main learning media for teachers and students. Teacher's decisions in selecting teaching materials and strategies are also directly influenced by textbook used by teachers. Some studies even mentioned that there is a strong relationship between textbook used with student achievement. Thus, it can be said that the more HOTS content in a textbook, the greater the probability of HOTS to be trained and taught to the students. Therefore, a mathematical textbook analysis is needed to find out how the HOTS content in textbook is used by teachers and students.",
+   "groups": [
+    "pst",
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5a76b551c9ccc61317aea6c1991a5286b6a55c58",
+   "tldr": null,
+   "influential": 11,
+   "oa_pdf": "https://iopscience.iop.org/article/10.1088/1742-6596/1097/1/012147/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W1965639766",
+   "doi": "https://doi.org/10.1007/s10972-012-9297-9",
+   "title": "Interactions Between Classroom Discourse, Teacher Questioning, and Student Cognitive Engagement in Middle School Science",
+   "year": 2013,
+   "cited_by": 288,
+   "authors": [
+    "Julie Smart",
+    "Jeff C. Marshall"
+   ],
+   "venue": "Journal of Science Teacher Education",
+   "type": "article",
+   "abstract": "Classroom discourse can affect various aspects of student learning in science. The present study examines interactions between classroom discourse, specifically teacher questioning, and related student cognitive engagement in middle school science. Observations were conducted throughout the school year in 10 middle school science classrooms using the Electronic Quality of Inquiry Protocol, which is designed, among other things, to measure observable aspects of student cognitive engagement and discourse factors during science instruction. Results from these observations indicate positive correlations between students’ cognitive engagement and the following aspects of classroom discourse: questioning level, complexity of questions, questioning ecology, communication patterns, and classroom interactions. A sequential explanatory mixed-methods design provides a detailed look at each aspect of classroom discourse which showed a positive effect on student cognitive level during science instruction. Implications for classroom practice, teacher education, and professional development are discussed.",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/362067a90dc946362e4fdd798c48d9b10b60d651",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2964143296",
+   "doi": "https://doi.org/10.1016/j.iheduc.2019.100692",
+   "title": "Students' engagement in asynchronous online discussion: The relationship between cognitive presence, learner prominence, and academic performance",
+   "year": 2019,
+   "cited_by": 260,
+   "authors": [
+    "Irena Galikyan",
+    "Wilfried F. Admiraal"
+   ],
+   "venue": "The Internet and Higher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e6bb06da36da5026f1520794aacb15486b87cd20",
+   "tldr": "A study that explored the complex dynamics of knowledge construction in pre-service teacher education through examining student teachers' cognitive presence in online discussion forums and their academic performance showed that certain levels of cognitive presence were associated with students' academic performance.",
+   "influential": 11,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2752573630",
+   "doi": "https://doi.org/10.1080/10409289.2017.1360127",
+   "title": "Early Childhood Educators’ Self-Efficacy in Science, Math, and Literacy Instruction and Science Practice in the Classroom",
+   "year": 2017,
+   "cited_by": 258,
+   "authors": [
+    "Hope K. Gerde",
+    "Steven J. Pierce",
+    "Kyung‐Sook Lee",
+    "Laurie A. Van Egeren"
+   ],
+   "venue": "Early Education and Development",
+   "type": "article",
+   "abstract": "Research Findings: Quality early science education is important for addressing the low science achievement, compared to international peers, of elementary students in the United States. Teachers’ beliefs about their skills in a content area, that is, their content self-efficacy is important because it has implications for teaching practice and child outcomes. However, little is known about how teachers’ self-efficacy for literacy, math and science compare and how domain-specific self-efficacy relates to teachers’ practice in the area of science. Analysis of survey and observation data from 67 Head Start classrooms across eight programs indicated that domain-specific self-efficacy was highest for literacy, significantly lower for science, and lowest for math. Classrooms varied, but in general, engaged in literacy far more than science, contained a modest amount of science materials, and their instructional support of science was low. Importantly, self-efficacy for science, but not literacy or math, related to teachers frequency of engaging children in science instruction. Teachers’ education and experience did not predict self-efficacy for science. Practice or Policy: To enhance the science opportunities provided in early childhood classrooms, pre-service and in-service education programs should provide teachers with content and practices for science rather than focusing exclusively on literacy.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2d8df7a2ab029af32c476b4fc1cc1dc11adc28ff",
+   "tldr": null,
+   "influential": 16,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4392173880",
+   "doi": "https://doi.org/10.1109/tlt.2024.3369690",
+   "title": "Supporting Teachers’ Professional Development With Generative AI: The Effects on Higher Order Thinking and Self-Efficacy",
+   "year": 2024,
+   "cited_by": 251,
+   "authors": [
+    "Jijian Lu",
+    "Ruxin Zheng",
+    "Zikun Gong",
+    "Huifen Xu"
+   ],
+   "venue": "IEEE Transactions on Learning Technologies",
+   "type": "article",
+   "abstract": "Generative AI has emerged as a noteworthy milestone and a consequential advancement in the annals of major disciplines within the domains of human science and technology. This study aims to explore the effects of generative AI-assisted pre-service teaching skills training on pre-service teachers’ self-efficacy and higher order thinking. The participants of this study were 215 pre-service mathematics, science, and computer teachers from a university in China. Firstly, a pretest-posttest quasi-experimental design was implemented for an experimental group (teaching skills training by generative AI) and a control group (teaching skills training by traditional methods) by investigating the teacher self-efficacy and higher order thinking of the two groups before and after the experiment. Secondly, a semi-structured interview comprising open-ended questions was administered to 25 pre-service teachers within the experimental group to present their views on generative AI-assisted teaching. The results showed that the scores of pre-service teachers in the experimental group, who used generative AI for teachers’ professional development, were considerably higher than those of the control group, both in teacher self-efficacy (F = 8.589, p = 0.0084< 0.05) and higher order thinking (F = 7.217, p = 0.008 < 0.05). It revealed that generative AI can be effective in supporting teachers’ professional development. This study produced a practical teachers’ professional development method for pre-service teachers with generative AI.",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b1a8abadb6fd2a6b86cbbdc3e86b71e1b8808273",
+   "tldr": null,
+   "influential": 11,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2058003402",
+   "doi": "https://doi.org/10.3200/joer.98.4.222-233",
+   "title": "Predicting Preservice Teachers' Cognitive Engagement With Goals and Epistemological Beliefs",
+   "year": 2005,
+   "cited_by": 248,
+   "authors": [
+    "Bhuvaneswari Ravindran",
+    "Barbara A. Greene",
+    "Teresa K. DeBacker"
+   ],
+   "venue": "The Journal of Educational Research",
+   "type": "article",
+   "abstract": "The authors examined relationships among achievement goals, epistemological beliefs, cognitive engagement, and application learning of 101 preservice teachers. The authors used an 84-item survey to measure achievement goals (learning and performance), epistemological beliefs (innate ability, certain knowledge, simple knowledge, quick learning, and omniscient authority), and cognitive engagement (meaningful and shallow). Also included was a measure of application learning that was based on an actual course test. Regression analyses showed that goals and beliefs were important for predicting meaningful and shallow cognitive engagement. The only statistically significant predictor of application learning was shallow cognitive engagement with a negative relationship.",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5ed1146c23dd60c52e28a19ceca43d8ad391e013",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4285104001",
+   "doi": "https://doi.org/10.15294/jpii.v11i1.27148",
+   "title": "The Effect of Blended Project-based Learning Integrated with 21st-Century Skills on Pre-Service Biology Teachers' Higher-order Thinking Skills",
+   "year": 2022,
+   "cited_by": 244,
+   "authors": [
+    "Noor Hujjatusnaini",
+    "Aloysius Duran Corebima",
+    "Sumarno Retro Prawiro",
+    "Abdul Gofur"
+   ],
+   "venue": "Jurnal Pendidikan IPA Indonesia",
+   "type": "article",
+   "abstract": "Educational institutions are required to prepare competent and competitive pre-service teacher graduates who have skills according to the needs of the 21st century. This study aims to find the effect of blended Project-Based Learning (PjBL) integrated with 21st-century skills on higher-order thinking skills of students as pre-service biology teachers on immunology. This research is an experimental study with a mixed method, in which the qualitative observation data used a questionnaire with self-assessment and peer assessment methods supported by experimental data using the HOTS instrument analyzed quantitatively. The application of blended PjBL integrated with 21st-century skills used a quasi-experimental research method with a quantitative descriptive approach. Pre-service teachers in this study are still studying at educational institutions, especially teacher faculty, and categorized as pre-service teachers. The research sample was students taking the immunology course in the Biology Education Study Program. They were 57 students from IAIN Palangka Raya, 60 students from Universitas Palangka Raya, and 83 students from Universitas Negeri Malang. Student grouping based on the initial ability of HOTS is carried out in all groups from which the student sample is referred to as a cluster. The total sample of 200 people was then grouped into three groups based on their basic abilities, namely low-level class, medium-level class, and high-level class. The study results proved that the blended PjBL integrated with 21st-century skills significantly affected students' high-level thinking skills based on the paired sample test (Sig. 2-tailed 0.0000.05). The mean value in the experimental group (75.53) and the control group (56.35) strengthens the data significance of students' higher-order thinking skills based on the N-Gain value and the independent sample T-test. The findings of this study are that blended PjBL integrated with 21st-century skills can increase HOTS on indicators of evaluating (78.15) and creating (79.21). This blended learning integration can be used as an innovative learning model solution to increase pre-service biology teachers' higher-order thinking skills according to the demands of 21st-century skills.",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/191aa2d11832b333cdc4eb433f285d7e80643c66",
+   "tldr": "The study results proved that the blended PjBL integrated with 21st-century skills significantly affected students' high-level thinking skills based on the paired sample test and this blended learning integration can be used as an innovative learning model solution to increase pre-service biology teachers' higher-order thinking skills according to the demands of 21st century skills.",
+   "influential": 7,
+   "oa_pdf": "https://journal.unnes.ac.id/nju/index.php/jpii/article/download/27148/12824"
+  },
+  {
+   "openalex": "https://openalex.org/W2955375648",
+   "doi": "https://doi.org/10.1007/s10648-019-09492-2",
+   "title": "Facilitating Diagnostic Competences in Higher Education—a Meta-Analysis in Medical and Teacher Education",
+   "year": 2019,
+   "cited_by": 232,
+   "authors": [
+    "Olga Chernikova",
+    "Nicole Heitzmann",
+    "Maximilian C. Fink",
+    "Venance Timothy",
+    "Tina Seidel",
+    "Frank Fischer"
+   ],
+   "venue": "Educational Psychology Review",
+   "type": "review",
+   "abstract": "Facilitating diagnostic competences is an important objective of higher education for many professions. This meta-analysis of 35 empirical studies builds on a conceptual framework and investigates the role of problem-solving, scaffolding, and context to foster diagnostic competences in learners with lower and higher professional knowledge bases. A moderator analysis investigates which type of scaffolding is effective for different levels of learners’ knowledge bases, as well as the role of the diagnostic context. Instructional support has a moderate positive effect ( g = .39; CI [.22; .56]; p = .001). Diagnostic competences are facilitated effectively through problem-solving independent of the learners’ knowledge base. Scaffolding types providing high levels of guidance are more effective for less advanced learners, whereas scaffolding types relying on high levels of self-regulation are more effective for advanced learners.",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9f71a396f8c75989d3e14b442f92f37900b61512",
+   "tldr": "This meta-analysis of 35 empirical studies builds on a conceptual framework and investigates the role of problem-solving, scaffolding, and context to foster diagnostic competences in learners with lower and higher professional knowledge bases.",
+   "influential": 6,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10648-019-09492-2.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3043720517",
+   "doi": "https://doi.org/10.1007/s10758-020-09458-2",
+   "title": "The Effect of Problem-Based Learning Method Supported by Web 2.0 Tools on Academic Achievement and Critical Thinking Skills in Teacher Education",
+   "year": 2020,
+   "cited_by": 231,
+   "authors": [
+    "Çiğdem Hürsen"
+   ],
+   "venue": "Technology, Knowledge and Learning",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7b5143b8d2bf46b96f43cce77743500d183c1a7b",
+   "tldr": "Problem-based learning method supported by Web 2.0 tools has been found to be effective in developing teacher candidates’ critical thinking skills and through the acquisition of higher-level behaviours, they felt themselves ready for the teaching profession and their skills for learning to learn were improved.",
+   "influential": 24,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4321368366",
+   "doi": "https://doi.org/10.1016/j.compedu.2023.104761",
+   "title": "Teacher-reported instructional quality in the context of technology-enhanced teaching: The role of teachers’ digital competence-related beliefs in empowering learners",
+   "year": 2023,
+   "cited_by": 206,
+   "authors": [
+    "Isabell Runge",
+    "Rebecca Lazarides",
+    "Charlott Rubach",
+    "Dirk Richter",
+    "Katharina Scheiter"
+   ],
+   "venue": "Computers & Education",
+   "type": "article",
+   "abstract": "Teachers' competence-related beliefs are crucial in determining teachers' professional competence and instructional quality. However, in the context of technology-enhanced teaching, studies regarding competence-related beliefs, specifically competence dimensions and their relations to instructional quality, are limited. Against this backdrop, the purpose of the present study is twofold: The first is to test the factorial structure of a measure that assesses teachers' competence-related beliefs in the dimension of empowering learners with its subdimensions of differentiation and actively engaging learners based on the European Framework for the Digital Competence of Educators (DigCompEdu). The second is to examine the relations between competence-related beliefs and teachers' reported use of digital technologies to enhance classroom management, cognitive activation, and supportive climate. Based on data from 145 teachers (73.1% female), both the factorial structure and the relations were analyzed using various approaches of structural equation modeling. The results supported the bifactor confirmatory factor analysis model with a general factor defined as empowering learners as well as two subdimensions representing differentiation and actively engaging learners. Teachers' competence-related beliefs regarding differentiation and empowering learners are positively related to the teacher-reported use of technologies to enhance instructional quality. Understanding the structure of teachers' competence-related beliefs about empowering learners and their relations to instructional quality in technology-enhanced teaching is relevant for teacher education to address learners’ diverse learning needs, as well as to promote active and creative engagement.",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/938fc5d895d8097e6f15d3dce58c236724dd6710",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S0360131523000386/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2890814375",
+   "doi": "https://doi.org/10.12973/iji.2018.11449a",
+   "title": "Promoting Critical Thinking and Problem Solving Skills of Preservice Elementary Teachers through Process-Oriented Guided-Inquiry Learning (POGIL)",
+   "year": 2018,
+   "cited_by": 194,
+   "authors": [
+    "Irwanto Irwanto",
+    "Anip Dwi Saputro",
+    "Eli Rohaeti",
+    "Anti Kolonial Prodjosantoso"
+   ],
+   "venue": "International Journal of Instruction",
+   "type": "article",
+   "abstract": "In the context of 21st century learning, lecturers encounter complex challenges in optimizing learning processes and outcomes. The previous research reports that teaching method is considered as the right solution to overcome that problem. This quasi-experimental research aims to: 1) explore the difference between Critical Thinking Skills (CTS) and Problem Solving Skills (PSS) among preservice elementary teachers taught by using POGIL and traditional lecture, and 2) analyze the correlational strength between CTS and PSS.Both groups were chosen by using cluster random sampling. This research was conducted at the Universitas Muhammadiyah Ponorogo, Indonesia, involving 48 participants in the academic year 2017/2018.The CTS Essay Test was adapted from Ennis (2011) and the PSS Essay Test was adapted from Polya (1957), face validity was conducted by the experts, and obtained reliability coefficient of .88 and .89respectively. The data were analyzed by using Mann-Whitney U-test and Spearman's rho correlation at the significance level of .05. The results show that: 1) there is a significant difference in CTS and PSS among experimental and control groups in favour of experimental group students, and 2) there is a high positive and significant correlation between both dependent variables. We recommend that lecturers need to improve students' higher-order thinking skills by using POGIL.",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2f2af9292470ec4355c135a889c4edad05a451ae",
+   "tldr": null,
+   "influential": 7,
+   "oa_pdf": "https://doi.org/10.12973/iji.2018.11449a"
+  },
+  {
+   "openalex": "https://openalex.org/W4220684853",
+   "doi": "https://doi.org/10.1016/j.compedu.2022.104501",
+   "title": "Teacher beliefs, classroom process quality, and student engagement in the smart classroom learning environment: A multilevel analysis",
+   "year": 2022,
+   "cited_by": 188,
+   "authors": [
+    "Jingxian Wang",
+    "Dineke E.H. Tigelaar",
+    "Jianghua Luo",
+    "Wilfried F. Admiraal"
+   ],
+   "venue": "Computers & Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9d7276c2577bd01c3263dcb25d2a09acac04e1ff",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": "https://nva.sikt.no/registration/0198cc717084-f15028c3-2c0f-4ac6-98b1-794b84d41e58"
+  },
+  {
+   "openalex": "https://openalex.org/W1892382424",
+   "doi": "https://doi.org/10.1002/tesj.204",
+   "title": "Teachers' Integration of Multimodality Into Classroom Practices for English Language Learners",
+   "year": 2015,
+   "cited_by": 185,
+   "authors": [
+    "Jayoung L. Choi",
+    "Youngjoo Yi"
+   ],
+   "venue": "TESOL Journal",
+   "type": "article",
+   "abstract": "Despite the proven benefits of multimodal teaching and learning (i.e., through visual, sound, movement, print-based text, and technology) for students, little is known about how teachers of English language learners (ELLs) integrate multimodality into their existing curriculums. In this study, the authors examined how two teachers who had limited experience with ELLs employed multimodality to teach ELLs in their content area classes. The study was situated within online teaching English to speakers of other languages (TESOL) teacher education graduate courses, and thus all the data were electronically collected, including online discussion posts and multimodal final projects in which teachers demonstrated their multimodal teaching practices with ELLs through videos. Qualitative analysis of the data revealed that employing multiple modes for instructional supports to enhance linguistic text gave teachers opportunities to help ELLs gain nuanced understanding of subject-matter content knowledge, powerfully express what they learned, and discover a psychological refuge. Importantly, multimodal teaching was found to enhance ELLs' sense of accomplishment and self-esteem. The teachers also identified various issues around technology and lack of support from administration as constraints for integrating multimodality into the classroom setting. The findings have significant implications for research and teacher education in TESOL.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c64504e33a983cca2a25b99530b81c988457ba60",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2885341248",
+   "doi": "https://doi.org/10.1177/0022487118791992",
+   "title": "Cooperating Teacher as Model and Coach: What Leads to Student Teachers’ Perceptions of Preparedness?",
+   "year": 2018,
+   "cited_by": 184,
+   "authors": [
+    "Kavita Kapadia Matsko",
+    "Matthew Ronfeldt",
+    "Hillary Greene Nolan",
+    "Joshua Klugman",
+    "Michelle Reininger",
+    "Stacey L. Brockman"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "Drawing on survey and administrative data on cooperating teachers (CTs) and their preservice student teachers (PSTs) in Chicago Public Schools during 2014-2015, this study offers an in-depth look at reports of how CTs engage in their mentoring roles during student teaching, and their influence on PSTs. Our sample includes CTs working with PSTs from across 44 teacher preparation institutions. Central to our analysis is an exploration of CTs as both models of effective instruction and as facilitative coaches on PST development. We find that both CT roles matter—PSTs feel better prepared to teach when their CTs model effective instruction and coach by providing more instructional support, frequent and adequate feedback, collaborative activity, job-search support, and a balance of autonomy and encouragement.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e9c8253940b900f32de74aa5d70047401d9b8a65",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2011950300",
+   "doi": "https://doi.org/10.1016/j.compedu.2012.01.014",
+   "title": "Preparation versus practice: How do teacher education programs and practicing teachers align in their use of technology to support teaching and learning?",
+   "year": 2012,
+   "cited_by": 184,
+   "authors": [
+    "Anne Todd Ottenbreit-Leftwich",
+    "Thomas A. Brush",
+    "Jesse Strycker",
+    "Susie L. Gronseth",
+    "Tiffany Roman",
+    "Serdar Abacı",
+    "Peter van Leusen",
+    "Sungwon Shin",
+    "Lauren Easterling",
+    "Jonathan A. Plucker"
+   ],
+   "venue": "Computers & Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/fa3a7901bdf5bb7b45102d2a918984abd1206966",
+   "tldr": "Findings indicate that teachers and teacher educators demonstrated similarities in their views regarding the use of technology for personal productivity, information presentation, and the access and use of electronic resources to support teaching and learning.",
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4317663840",
+   "doi": "https://doi.org/10.1002/berj.3851",
+   "title": "Satisfied teachers are good teachers: The association between teacher job satisfaction and instructional quality",
+   "year": 2023,
+   "cited_by": 183,
+   "authors": [
+    "Mark Gregory Harrison",
+    "Ronnel Bornasal King",
+    "Hui Wang"
+   ],
+   "venue": "British Educational Research Journal",
+   "type": "article",
+   "abstract": "Instructional quality is associated with better academic outcomes for students. This study aimed to investigate how teachers' job satisfaction was associated with clarity of instruction and cognitive activation as measures of instructional quality. In addition, we investigated whether this association between teachers' job satisfaction and instructional quality was mediated by teacher–student relationships. Drawing on the 2018 Teaching and Learning International Survey (TALIS), we compared participants from both Eastern (N = 27,106; Japan, Taipei, Korea, Shanghai) and Western sociocultural contexts (N = 20,209; Canada, Australia, New Zealand, United States, United Kingdom). Multilevel structural equation modelling results indicated that teachers' job satisfaction was positively associated with instructional quality across Eastern and Western settings. The relationship between teachers' job satisfaction and instructional quality was partially mediated by better student–teacher relationships. There were some differences between the cultural settings in how job satisfaction correlated with clarity of instruction and cognitive activation. We suggest that these differences may be accounted for by cultural characteristics leading to different approaches to teaching. Our results suggest that teachers' job satisfaction and the quality of classroom‐level relationships may be important indicators of positive instructional outcomes. While schools focus on student outcomes, they should also address teachers' job satisfaction and prioritise the importance of relationships between teachers and students in classrooms.",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4b8f0e84fe189053e38bd947ddc5df486b96a40f",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3015242280",
+   "doi": "https://doi.org/10.22342/jme.11.2.11000.277-300",
+   "title": "EXAMINING HIGHER ORDER THINKING IN INDONESIAN LOWER SECONDARY MATHEMATICS CLASSROOMS",
+   "year": 2020,
+   "cited_by": 174,
+   "authors": [
+    "Citra Putriarum Tanudjaya",
+    "Michiel Doorman"
+   ],
+   "venue": "Journal on Mathematics Education",
+   "type": "article",
+   "abstract": "Indonesian students’ poor performance in the mathematics test of PISA 2015 prompted the decision by the Ministry of Education of Indonesia to pay more attention to the integration of higher-order thinking (HOT) in the curricula starting in 2018. This new regulation emphasizes the need to have a shared understanding of HOT in mathematics on many levels, such as curriculum, pedagogy, and assessment, and among students, teachers and policy makers. This study aims to examine HOT in Indonesian lower secondary mathematics classrooms by assessing students’ ability to demonstrate HOT skills through an open-ended mathematics problem, and by exploring teachers’ views of HOT skills through semi-structured interviews. It involved 372 ninth-grade students and six mathematics teachers from six lower secondary schools in Jakarta and Palembang. The findings show that most students could construct the mathematical model but experienced difficulty in transferring knowledge into new contexts, in applying creative thinking, and with information literacy skills. Besides, some of the teachers were familiar with the concept of HOT, but some viewed HOT as skills for talented students, or HOT problems having a high level of difficulty and long storylines. The knowledge of existing teaching strategies, familiarity with HOT problems, and colleague-support are needed to improve the development of HOT skills in the mathematics classroom.",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f5e0a4906557cdf6872c2af4fc14922f71b8bc53",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://ejournal.unsri.ac.id/index.php/jme/article/download/11000/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2998249649",
+   "doi": "https://doi.org/10.25217/ji.v4i2.549",
+   "title": "Blended Learning and Project Based Learning: The Method to Improve Students’ Higher Order Thinking Skill (HOTS)",
+   "year": 2019,
+   "cited_by": 174,
+   "authors": [
+    "Rifda Eliyasni",
+    "Ary Kiswanto Kenedi",
+    "Inaad Mutlib Sayer"
+   ],
+   "venue": "JURNAL IQRA",
+   "type": "article",
+   "abstract": "The background of this research was the demands of the industrial revolution 4.0 era. Hence, the students should have high-oder thinking skills and lecturers must be able to create learning that was able to achieve these demands. This study examined the effect of Blended Learning and Project Based Learning in improving the students’ Higher Order Thinking Skill (HOTS). This research was an experimental research with a quasi-experiment design type. The sample of this research was 90 students from Primary School Teacher Education Department at State University of Padang. This research proven that the obtained t count = 4.374 with df = 392.24 and sig (1 way) = 0.000 where sig (1 way) <0.05. It concluded that there was an improving of students’ HOTS ability that learned using Blended Learning and Project Based Learning rather than of using Blended Learning only. This research of using Blende-Learning and Project Based learning could improve on students' higher-order thinking skills. This research implied using Blended Learning and Project Based learning model was an alternative to improve Higher Order Thinking Skill (HOTS). Keywords: Blended Learning, Higher Order Thinking Skill (HOTS), Project Based Learning.",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2d06ae03dd38ab742669299298eef3395a318f54",
+   "tldr": "There was an improving of students’ HOTS ability that learned using Blended Learning and Project Based Learning rather than of using BlENDED Learning only, implying using Blends and Project based learning was an alternative to improve Higher Order Thinking Skill (HOTS).",
+   "influential": 3,
+   "oa_pdf": "https://doi.org/10.25217/ji.v4i2.549"
+  },
+  {
+   "openalex": "https://openalex.org/W2174380578",
+   "doi": "https://doi.org/10.1007/978-1-4614-5149-5_12",
+   "title": "Mathematics Teachers’ Beliefs",
+   "year": 2013,
+   "cited_by": 171,
+   "authors": [
+    "Thamar Voss",
+    "Thilo Kleickmann",
+    "Mareike Kunter",
+    "Axinja Hachfeld"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/04ad33c3bd70abcf7e6b1beb5190901b9c82af40",
+   "tldr": null,
+   "influential": 15,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2025671141",
+   "doi": "https://doi.org/10.1002/jaal.391",
+   "title": "e‐Textbooks: A Personalized Learning Experience or a Digital Distraction?",
+   "year": 2015,
+   "cited_by": 167,
+   "authors": [
+    "Elizabeth Dobler"
+   ],
+   "venue": "Journal of Adolescent & Adult Literacy",
+   "type": "article",
+   "abstract": "This article explores the digital reading preferences and strategies used by preservice teachers when reading an e‐textbook in a literacy methods course. The use of e‐textbooks is becoming more prevalent due to an increase in access to mobile devices, acceptance of e‐books in general, and the high cost of print textbooks. To ensure comprehension, teachers need an awareness of e‐textbook features and the processes for effectively reading text with embedded web links, video clips, and audio files. In this study, some participants described an increase in cognitive engagement due to the ability to both utilize e‐textbook features and engage with media, in addition to text. Others found the process of reading an e‐textbook challenging because of distractions on their device, eye strain, and a feeling of being overwhelmed with choices. Overall the preservice teachers expressed a preference for choice between using print, electronic format, or both.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8a7e65d51e9bdb15b75fc84224c657602df35112",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2144884450",
+   "doi": "https://doi.org/10.1080/1475939x.2010.534866",
+   "title": "Learning methods for teacher education: the use of online discussions to improve critical thinking",
+   "year": 2011,
+   "cited_by": 167,
+   "authors": [
+    "Zsuzsanna Szabó",
+    "Jonathan Schwartz"
+   ],
+   "venue": "Technology Pedagogy and Education",
+   "type": "article",
+   "abstract": "Results from this study show that the use of online discussion forums as an instructional tool in a face‐to‐face course improved undergraduate preservice teachers’ critical thinking skills. Participants in the study were 93 students registered in four sections of an Educational Psychology course at a Midwestern university. To control for learning preferences, all participants in the study took the Canfield Learning Style Inventory as a pre‐test. Students also completed the Ennis‐Weir Test of Critical Thinking as pre‐ and post‐tests. In two of the four sections students used the Blackboard virtual learning environment to complete weekly discussions on course topics as part of their regular coursework. Quantitative analysis results from the critical thinking measure showed an increase in students’ critical thinking skills over the course of the semester. The analysis of online postings demonstrates an increase in higher order thinking skills as measured with a rubric based on Bloom’s taxonomy. Quantitative and qualitative analyses are presented along with implications for teaching and learning.",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d22b77a68bd1082c02c2af01e9ef57145f946d0c",
+   "tldr": null,
+   "influential": 12,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2167803635",
+   "doi": "https://doi.org/10.1080/00220671.2011.629694",
+   "title": "Teacher Beliefs as Predictors of Adolescents’ Cognitive Engagement and Achievement in Mathematics",
+   "year": 2012,
+   "cited_by": 165,
+   "authors": [
+    "Isabelle Archambault",
+    "Michel Janosz",
+    "Roch Chouinard"
+   ],
+   "venue": "The Journal of Educational Research",
+   "type": "article",
+   "abstract": "The authors explored the moderating effect of teachers’ expectancies and general sense of efficacy on the relationship between students’ achievement and their cognitive engagement and achievement 1 year later. They used hierarchical linear modeling with a longitudinal sample of 79 mathematics teachers and their 1,364 secondary school students coming from 33 schools serving disadvantaged communities in Québec (Canada). Results indicate that teachers’ self-reported beliefs directly influenced student academic experience. However, they did not influence more importantly low-achieving than high-achieving students. Such findings suggest that in schools serving low socioeconomic status students, teachers should be made aware of the role their attitudes can play on students’ cognitive engagement and achievement. Special efforts should also be made to help them develop positive attitudes toward all students.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ba617ea2faa2562ef2d0982989eb73d7ed020b38",
+   "tldr": null,
+   "influential": 7,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4250452299",
+   "doi": "https://doi.org/10.1037/edu0000668",
+   "title": "School innovativeness is associated with enhanced teacher collaboration, innovative classroom practices, and job satisfaction.",
+   "year": 2021,
+   "cited_by": 161,
+   "authors": [
+    "Sigrid Blömeke",
+    "Trude Nilsen",
+    "Ronny Scherer"
+   ],
+   "venue": "Journal of Educational Psychology",
+   "type": "article",
+   "abstract": "School innovativeness has become a crucial criterion for the long-term success of education systems in terms of their adaptability to societal changes. We examined the relations among school innovativeness—measured by teachers’ perceptions to what extent the climate at their school is open for innovation and change—and key outcomes at the teacher and school level, including contextual effects. Large-scale data from the 48 countries participating in the Teaching and Learning International Survey (TALIS) 2018 ( N = 154,959) were utilized. To quantify effects and explain possible between-country variation , we performed multilevel structural equation modeling and meta- analyses. The data supported the hypothesis that more innovative schools delivered better outcomes in terms of teacher collaboration and exchange, job satisfaction , cognitive activation of students, and innovative teaching practices. The strength of relations varied by outcome and country. Contextual effects of school innovativeness existed for job satisfaction, teaching practices, and exchange among teachers. The data revealed that effects involving teacher collaboration and exchange as well as job satisfaction were more homogeneous across countries than those involving cognitive activation and innovative teaching practices. As hypothesized, teachers’ prior opportunities-to-learn how to teach cross-curricular skills, how to use information and communication technology (ICT), and how to handle diversity were directly related to the outcomes and indirectly via school innovativeness, thus confirming a mediating role of the latter. The data supported the hypothesis that country patterns could be explained by countries’ cultural orientation ( individualism vs. collectivism ), yet not their economic status. We discuss implications for educational policy making and teacher education. Educational Impact and Implications Statement Based on TALIS 2018 data from 48 countries, our findings support the idea that innovative school environments are associated with more collaboration among teachers and higher job satisfaction . In collectivistic-oriented countries, innovative schools reported in addition more frequent innovative teaching practices and higher cognitive activation of students. Opportunities to learn such practices during teacher education were positively related to both schools’ innovativeness and the implementation of these practices. Our study thus supports that an innovative school environm",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "recent"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3044293058",
+   "doi": "https://doi.org/10.1080/10409289.2020.1785265",
+   "title": "Relations between Kindergarten Teachers’ Occupational Well-being and the Quality of Teacher-child Interactions",
+   "year": 2020,
+   "cited_by": 160,
+   "authors": [
+    "Viola Penttinen",
+    "Eija Pakarinen",
+    "Antje von Suchodoletz",
+    "Marja‐Kristiina Lerkkanen"
+   ],
+   "venue": "Early Education and Development",
+   "type": "article",
+   "abstract": "Research Findings: The aim of this study was to examine associations between two aspects of teachers’ occupational well-being, i.e., teaching-related stress and work engagement, and the quality of teacher–child interactions in Finnish kindergarten classrooms. Participants were 47 kindergarten teachers with their classrooms of 6-year-old children. Teacher–child interactions (i.e., emotional support, classroom organization, and instructional support) were observed twice during the kindergarten year (fall and spring), using the Classroom Assessment Scoring System (CLASS). In addition, teachers completed questionnaires on stress and work engagement. The results indicated that teaching-related stress negatively predicted the quality of emotional support and classroom organization while teacher’s work engagement was positively associated with the quality of instructional support. Practice or Policy: The findings can be used to inform teacher education and professional development in order to promote in- and pre-service teachers’ occupational well-being and support them in their work with children in the classroom.",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a8365016b595ddeca7e5f3d43b77179d42c90c55",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://jyx.jyu.fi/bitstreams/505a79ed-4b63-4584-9c1e-bbe936a40711/download"
+  },
+  {
+   "openalex": "https://openalex.org/W2924005752",
+   "doi": "https://doi.org/10.1177/1073858419835447",
+   "title": "Contributions of Neuroscience Knowledge to Teachers and Their Practice",
+   "year": 2019,
+   "cited_by": 159,
+   "authors": [
+    "Janet M. Dubinsky",
+    "Siddika Selcen Guzey",
+    "Marc S. Schwartz",
+    "Gillian Roehrig",
+    "Carrie MacNabb",
+    "Astrid Schmied",
+    "Vicki Hinesley",
+    "Mary Hoelscher",
+    "Michael L. Michlin",
+    "Lee Schmitt",
+    "Charlene Ellingson",
+    "Zhengsi Chang",
+    "Janice L. Cooper"
+   ],
+   "venue": "The Neuroscientist",
+   "type": "review",
+   "abstract": "While neuroscience has elucidated the mechanisms underpinning learning and memory, accurate dissemination of this knowledge to teachers and educators has been limited. This review focuses on teacher professional development in neuroscience that harnessed the power of active-learning strategies and best educational practices resulting in increased teacher and student understanding of cognition and brain function. For teachers, the experience of learning a novel subject in an active manner enabled them to subsequently teach using similar strategies. Most important, participants viewed neuroscience as a frame for understanding why active-learning pedagogies work to engage and motivate students. Teachers themselves made connections applying neuroscience concepts to understand why learner-centered pedagogies are effective in promoting higher order thinking and deep learning in their students. Teachers planned and embraced pedagogies involving modeling, experimentation, discussion, analysis, and synthesis, increasing classroom cognitive engagement. Comprehending that everyone is in charge of changing their own brains is a tremendously powerful idea that may motivate science and non-science teachers to provide students opportunities to actively engage with content. Neuroscience courses for preservice and in-service teachers, provided as collaborations between scientists and teacher educators, can result in improved science education, pedagogy, and understanding of neuroscience.",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bd16d963b600e889bbc34e0b540c593ee9f7e6f6",
+   "tldr": "This review focuses on teacher professional development in neuroscience that harnessed the power of active-learning strategies and best educational practices resulting in increased teacher and student understanding of cognition and brain function.",
+   "influential": 5,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2557451040",
+   "doi": "https://doi.org/10.1080/09500693.2016.1257170",
+   "title": "Effects of biology teachers’ professional knowledge and cognitive activation on students’ achievement",
+   "year": 2016,
+   "cited_by": 158,
+   "authors": [
+    "Christian Förtsch",
+    "Sonja Werner",
+    "Lena von Kotzebue",
+    "Birgit Jana Neuhaus"
+   ],
+   "venue": "International Journal of Science Education",
+   "type": "article",
+   "abstract": "This study examined the effects of teachers’ biology-specific dimensions of professional knowledge – pedagogical content knowledge (PCK) and content knowledge (CK) – and cognitively activating biology instruction, as a feature of instructional quality, on students’ learning. The sample comprised 39 German secondary school teachers whose lessons on the topic neurobiology were videotaped twice. Teachers’ instruction was coded with regard to cognitive activation using a rating manual. Multilevel path analysis results showed a positive significant effect of cognitive activation on students’ learning and an indirect effect of teachers’ PCK on students’ learning mediated through cognitive activation. These findings highlight the importance of PCK in preservice biology teachers’ education. Items of the rating manual may be used to provide exemplars of concrete teaching situations during university seminars for preservice teacher education or professional development initiatives for in-service teachers.",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c0350ee0fc73dd3dfbec1c61760228a6953277c6",
+   "tldr": "Multilevel path analysis results showed a positive significant effect of cognitive activation on students’ learning and an indirect effect of teachers’ PCK on students' learning mediated through cognitive activation, highlighting the importance of PCK in preservice biology teachers' education.",
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4319265450",
+   "doi": "https://doi.org/10.26803/ijlter.22.1.18",
+   "title": "Portrait of Education in Indonesia: Learning from PISA Results 2015 to Present",
+   "year": 2023,
+   "cited_by": 153,
+   "authors": [
+    "Esti Ismawati",
+    "Hersulastuti Hersulastuti",
+    "Indiyah Prana Amertawengrum",
+    "Kun Andyan Anindita"
+   ],
+   "venue": "International Journal of Learning, Teaching and Educational Research",
+   "type": "article",
+   "abstract": "This study aimed to analyze Indonesia’s low Program for International Student Assessment (PISA) scores among PISA participating countries in the world, using the qualitative Spradley model method. Data collection involved studying PISA results documents, curriculum documents, newspapers, and television news. Observations and interviews (both formal and informal) with teachers and prospective teachers who were studying at private tertiary institutions were also used considering that the main researcher has been a lecturer since 1986 until now. Data analysis techniques included domain analysis, content analysis, narrative analysis, and critical discourse analysis. Data analysis related to the implementation of the educational curriculum from the Dutch colonial era to the present. It was found that not all teachers used higher order thinking skills (HOTS) and teachers complained that the curriculum was often changed by the Ministry of Education. Even distribution of the quality of education is also not optimal and experiences difficulties. This is because Indonesia is the fourth most populous country in the world, with the population spread over 17,000 islands separated by sea. This study recommends that the Indonesian Government make solid short-, medium- and long-term education master plans so that teachers are not bothered with curriculum changes on a regular basis. If participation in PISA by Indonesia is continued, this study recommends that the practice of PISA questions be increased and that PISA participants be selected using purposive sampling considering that the quality of education is not evenly distributed.",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/82ef77b551f44cbb102172f154a64ae3812d1bb0",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://ijlter.org/index.php/ijlter/article/download/6641/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2794499306",
+   "doi": "https://doi.org/10.12973/iji.2018.11217a",
+   "title": "OIDDE Learning Model: Improving Higher Order Thinking Skills of Biology Teacher Candidates",
+   "year": 2018,
+   "cited_by": 146,
+   "authors": [
+    "Husamah Husamah",
+    "Diani Fatmawati",
+    "Dwi Setyawan"
+   ],
+   "venue": "International Journal of Instruction",
+   "type": "article",
+   "abstract": "As the massive advancement in 21st century, the role of education is to prepare generations in mastering the skills they need to face the challenges arised in their era.OIDDE is the abbreviation for Orientation, Identify, Discussion, Decision, and Engage in behaviour. The learning model designed by Hudha et al. ( 2016) is expected to be able to guide the learners to achieve Higher Order Thinking Skills (HOTS) in term of producing proper and wise decisions through the certain steps which enable them to comprehend the facts faced and engage the decision resulted in their behaviour. This research provides the information of how OIDDE can stimulate the students' higher order thinking skills by assessing the three aspects thinking skills namely: self-regulated thinking, critical thinking, and creative thinking. This research employed Classroom Action Research (CAR) method conducted in two cycles which comprise of four meetings with duration of 3 × 50 minutes for each cycle. The participants were 45 biology education students in fifth semester.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2dda25b634b5e3e096ce496103960f31fe48fa1e",
+   "tldr": "This research provides the information of how OIDDE can stimulate the students’ higher order thinking skills by assessing the three aspects thinking skills namely: self-regulated thinking, critical thinking, and creative thinking.",
+   "influential": 4,
+   "oa_pdf": "https://doi.org/10.12973/iji.2018.11217a"
+  },
+  {
+   "openalex": "https://openalex.org/W2004355139",
+   "doi": "https://doi.org/10.1007/s11251-007-9043-4",
+   "title": "The building of pre-service primary teachers’ knowledge of mathematics teaching: interaction and online video case studies",
+   "year": 2007,
+   "cited_by": 143,
+   "authors": [
+    "Salvador Llinares",
+    "Julia Valls González"
+   ],
+   "venue": "Instructional Science",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/df514d1eb5cdfa6b7f831ed2d031de7a3e9f71e9",
+   "tldr": "It is suggested that the different types of task and conditions of online discussion in the learning environments influence the nature of the interaction showing the correspondence between synergistic interaction and higher-order thinking.",
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2901826892",
+   "doi": "https://doi.org/10.21009/pip.322.10",
+   "title": "HIGHER-ORDER THINKING SKILLS (HOTS) ANALYSIS OF STUDENTS IN SOLVING HOTS QUESTION IN HIGHER EDUCATION",
+   "year": 2018,
+   "cited_by": 140,
+   "authors": [
+    "Siti Rohmi Yuliati",
+    "Ika Lestari"
+   ],
+   "venue": "Perspektif Ilmu Pendidikan",
+   "type": "article",
+   "abstract": "Students of Elementary School Teacher Education programs must be able to have higher-order thinking skills (HOTS) so that they can train students to have HOTS through learning activities created when they have become elementary school teachers. This study aims to explain students' high-level thinking skills in solving HOTS-oriented questions in Instructional Evaluation courses. This study uses qualitative research methods with data collection techniques using cognitive test instruments in the form of descriptions. Data analysis techniques use simple descriptive statistics. The results showed the level of thinking ability of students in answering HOTS practice questions still needed improvement. Students who have high learning abilities are better at answering HOTS-oriented questions compared to students in the medium and low categories. Recommendations for future research are required learning modules that can facilitate learning activities that lead to HOTS so that students are skilled in answering and making HOTS-oriented practice questions for elementary school students when they become a teacher. References Abdullah, Abdul Halim; Mokhtar, Mahani; Halim, Noor Dayana Abd; Ali, Dayana Farzeeha; Tahir, Lokman Mohd; Kohar, U. H. A. (2017). Mathematics Teachersâ€™ Level of Knowledge and Practice on the Implementation of Higher-Order Thinking Skills (HOTS). EURASIA Journal of Mathematics, Science and Technology Education, 13(1), 3â€“17. https://doi.org/10.12973/eurasia.2017.00601a Altun, M., & Akkaya, R. (2014). Mathematics teachersâ€™ comments on PISA math questions and our countryâ€™s studentsâ€™ low achievement levels. Hacettepe Ãœniversitesi EÄŸitim FakÃ¼ltesi Dergisi, 29(1), 19â€“34. Bakry, & Md Nor Bakar. (2015). The process of thinking among Junior High School students in solving HOTS question. International Journal of Evaluation and Research in Education (IJERE), 4(3), 138â€“145. Budsankom, P; Sawangboon, T; Damrongpanit, S; Chuensirimongkol, J. (2015). Factors affecting higher order thinking skills of students: A meta-analytic structural equation modeling study. Educational Research and Review, 10(19), 2639â€“2652. doi:10.5897/err2015.2371 Chinedu, C. C., Olabiyi, O. S., & Kamin, Y. Bin. (2015). Strategies for improving higher order thinking skills in teaching and learning of design and technology education. Journal of Technical Educationand Training, 7(2), 35â€“43. Retrieved from http://penerbit.uthm.edu.my/ojs/index.php/JTET/article/view/1081/795 D",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6b6f39728ade7fb172e1494ab829e33c7b165454",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://journal.unj.ac.id/unj/index.php/pip/article/download/9219/6141"
+  },
+  {
+   "openalex": "https://openalex.org/W4238042749",
+   "doi": "https://doi.org/10.1007/s10763-014-9607-0",
+   "title": "Professional Vision of Classroom Management and Learning Support in Science Classrooms—Does Professional Vision Differ Across General and Content-Specific Classroom Interactions?",
+   "year": 2015,
+   "cited_by": 137,
+   "authors": [
+    "Mirjam Steffensky",
+    "Bernadette Gold",
+    "Manfred Holdynski",
+    "Kornelia Möller"
+   ],
+   "venue": "International Journal of Science and Mathematics Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f2835ea91b93cefe14dac416ccef8bddac27012c",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4308292529",
+   "doi": "https://doi.org/10.1016/j.tsc.2022.101187",
+   "title": "The mediating role of metacognitive awareness in the relationship between critical thinking and self-regulation",
+   "year": 2022,
+   "cited_by": 131,
+   "authors": [
+    "Mustafa Öztürk Akçaoğlu",
+    "Ezgi Mor Dirlik",
+    "Erkan Külekçi"
+   ],
+   "venue": "Thinking Skills and Creativity",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4bbe8fed62a0383c1042125b71d51878a1fd6da9",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2045944309",
+   "doi": "https://doi.org/10.1037/a0020920",
+   "title": "Observed classroom quality during teacher education and two years of professional practice.",
+   "year": 2010,
+   "cited_by": 125,
+   "authors": [
+    "Lars‐Erik Malmberg",
+    "Hazel Hagger",
+    "Katharine Burn",
+    "Trevor Mutton",
+    "Helen Colls"
+   ],
+   "venue": "Journal of Educational Psychology",
+   "type": "article",
+   "abstract": "The aims of the present study are to investigate whether and how teachers change in their observed classroom quality (emotional and instructional support, classroom organization, and students' engagement; measured with the Classroom Assessment Scoring System observation measure for secondary school [CLASS-S]; Pianta, La Paro, & Hamre, 2006) during their teacher education year and the first 2 years of professional practice, as well as the effects of personal characteristics and contextual factors on observed classroom quality. Confirmatory factor analyses (CFAs) with a reduced number of indicators per a priori construct fitted the data well. Using factor scores in 3-level multilevel models for change (376 lesson segments 20 min in duration nested within 10 time points, within 17 teachers), we found more variability over time than within lessons and the least variability between teachers. Emotional support showed an inverted U-shaped change over time, whereas classroom organization increased linearly over time. Emotional support was lower for older students, and students were more engaged in larger classes. A higher level of classroom organization during lessons was related to less variability in student engagement, but variability of instructional support was unrelated to variability of student engagement within each lesson. The findings are discussed within the context of teachers' supported transitions into professional practice.",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2f1b7280de1acbd24ed51b5646fe759a8fb45140",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2154257687",
+   "doi": null,
+   "title": "Integration of Critical Thinking Skills into Elementary School Teacher Education Courses in Mathematics.",
+   "year": 2008,
+   "cited_by": 123,
+   "authors": [
+    "Renan Sezer"
+   ],
+   "venue": "Ankara University - AVESIS",
+   "type": "article",
+   "abstract": "Background Critical thinking receives increasing emphasis from educators looking to infuse analytical thinking skills into the curriculum. Many educators are tempted to equate critical thinking with higher order thinking skills within the last steps of Bloom's taxonomy: analysis, synthesis and evaluation. Ennis argues that this taxonomy is insufficient (Bloom et al., 1974; Ennis, 1981). He believes that neither provides enough guidance to teach and learn these skills. R. Paul (1985) concurs with Ennis that the taxonomy has served educators, agreeing that it is a useful framework for the educational process (Paul, 1985, 36), but argues that it is limited. One limitation is its hierarchical nature which dictates a uni-directional flow between strata. Bloom indicates that the taxonomy was intended as a method of classifying the objectives, experiences, learning processes, evaluation questions and problems of education, [but] did not intend to provide a constraint on educational philosophy, teaching methods, or curriculum development. (Paul, 1985, 39.) Attempts have been made to define critical thinking (Ennis, 1981; Paul, 1985; Lipman, 1988). Critical thinking is described as rational thinking reflected in actions and decisions (Ennis, 1981; Hitchcock, 1983). It is used to solve problems, choose between alternatives, and make judgments (Beyer, 1995). It shares affinities with creative thinking and decision-making (Innabi and El Sheikh, 2007). Lipman defines critical thinking as skilfful, responsible thinking facilitating goodjudgment because it 1) relies upon criteria [at hand], 2) is self-correcting, and 3) is sensitive to context. Good judgment, he says, is only possible through good reasoning skills, which assumes competent inquiry, concept-formation, and translation skills. Ennis (1985) defines critical thinking as reflective and reasonable thinking that is focused on deciding what to believe or do (45), paralleling Lipman's formulation. These definitions highlight proclivities as well as abilities. Ennis's list includes the following traits as fundamental to the art of critical thinking: precision, clarification, erudition, open-mindedness, seeking reasons and dealing with all parts of the problem. Critical thinking is not only a set of skills to be learned, but skills which need to be accompanied by sets of behaviors in order to make them effective such as: thinking critically in daily life, monitoring and thinking about one's own thought processes, and",
+   "groups": [
+    "pst_measure"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2998027625",
+   "doi": "https://doi.org/10.1016/j.learninstruc.2019.101298",
+   "title": "Integrating mindfulness and connection practices into preservice teacher education improves classroom practices",
+   "year": 2019,
+   "cited_by": 121,
+   "authors": [
+    "Matthew James Hirshberg",
+    "Lisa Flook",
+    "Robert D. Enright",
+    "Richard J. Davidson"
+   ],
+   "venue": "Learning and Instruction",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6ebc76c6244fdd994b398252430530a57d9b1ef4",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1493730812",
+   "doi": null,
+   "title": "Impact of Problem-Based Learning on Students`Critical Thinking Dispositions, Knowledge Acquisition and Retention",
+   "year": 2014,
+   "cited_by": 119,
+   "authors": [
+    "Ahlam El-Shaer",
+    "Hala Gaber"
+   ],
+   "venue": null,
+   "type": "article",
+   "abstract": "Background : The recent campaign seeks to shed light on the move to a new delivery system approach in nursing schools, where student centered learning such as problem-based learning (PBL) was introduced to replace the teacher centered learning in an effort to promote nursing students critical thinking ability, enhance their knowledge acquisition and retention, autonomy, and professional identity. Aim: to examine the impact of problem based learning on students' critical thinking dispositions, knowledge acquisition and retention. Methods : The study was used quasi-experimental design and conducted at the Nursing Administration Department, Faculty of Nursing, Mansoura University. The total number of the nursing students enrolled in the 3rd year (2011-2012) (n= 385 nursing students) Only 200 students, were agreed to participate in this study, which divided randomly into two groups. 100 students were experimental group and100 students were control group. Data was collected by using three tools: The California Critical Thinking Disposition Inventory (CCTID) questionnaire. It was developed by Facione & Facione (1992), to measure the student's disposition of critical thinking. Student guide and four ill structure scenario, It was developed by the researchers about actual or potential problems related to four managerial skills namely (motivation, manage change, leadership, and communication), and Knowledge test, which developed by the researchers, used to assess students knowledge acquisition and retention. Conclusion: There were statistical significant improvements in students` critical thinking post PBL than pre intervention. Also, self-confidence item of critical thinking had high percent of change post intervention followed by inquisitiveness and maturity. Increasing of total mean score of knowledge acquisition and retention of the experimental group than total mean score of knowledge acquisition and retention of control group. No statistical significant correlation between students` total knowledge of experimental group and their critical thinking post intervention. Recommendation: The study recommended that: Problem-based learning should be incorporated into the curriculum to encourage engagement and relatedness. Teachers should continue to incorporate strategies that employ higher-order thinking skills into the curriculum (e.g. PBL, case studies, and comprehensive projects). Instruction in the facilitation of PBL should be incorporated into teacher educatio",
+   "groups": [
+    "pst_measure"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4324032741",
+   "doi": "https://doi.org/10.1016/j.tsc.2023.101272",
+   "title": "Development and validation of a higher-order thinking skills assessment scale for pre-service teachers",
+   "year": 2023,
+   "cited_by": 114,
+   "authors": [
+    "Ying Zhou",
+    "Lijuan Gan",
+    "Jihe Chen",
+    "Tommy Tanu Wijaya",
+    "Yingzong Li"
+   ],
+   "venue": "Thinking Skills and Creativity",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/cdfd65aa7e500a50b81f6448bc9e700c801bd31e",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3161855036",
+   "doi": "https://doi.org/10.1080/00131911.2021.1916440",
+   "title": "An examination of the relationship between the perceived instructional behaviours of teacher educators and pre-service teachers’ learning motivation and teaching self-efficacy",
+   "year": 2021,
+   "cited_by": 111,
+   "authors": [
+    "Sokhom Chan",
+    "Sorakrich Maneewan",
+    "Ravinder Koul"
+   ],
+   "venue": "Educational Review",
+   "type": "article",
+   "abstract": "Recent research has reported that prospective teachers fail to acquire sufficient content knowledge and develop strong teaching self-efficacy. According to a large and growing body of literature, instructional behaviours that result in “autonomy support, structure, and involvement” significantly contribute to student outcomes at all levels of education. However, there remains a paucity of evidence on how these instructional behaviours influence pre-service teachers’ learning motivation and teaching self-efficacy, which are robust predictors of their learning and teaching effectiveness. This study examined the relationship between the perceived instructional behaviours of teacher educators (i.e. instructional clarity, instructional support and feedback, instructional support for student autonomy, and instructional support for cooperative learning) and pre-service teachers’ learning motivation and teaching self-efficacy. Data were collected from randomly-selected first-year pre-service secondary teachers (N = 601) at regional teacher training centres in Cambodia using adapted scales on instructional behaviours, learning motivation, and teaching self-efficacy. Structural equation analyses revealed that perceptions of teacher educators’ instructional behaviours were significantly associated with pre-service teachers’ intrinsic learning motivation and teaching self-efficacy. This study extends the understanding of antecedents of learning motivation and teaching self-efficacy among pre-service teachers as well as highlights the need for incorporating these instructional behaviours into pre-service instruction in order to encourage the establishment of effective teachers for the education system.",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1be316e3f518f5366466c7a1416717cd38e0d82f",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2585104819",
+   "doi": "https://doi.org/10.1007/s11618-017-0732-8",
+   "title": "Der Einsatz von Unterrichtsvideos in der universitären Ausbildung: Zur Wirksamkeit video- und transkriptgestützter Seminare zur Klassenführung auf pädagogisches Wissen und situationsspezifische Fähigkeiten angehender Lehrkräfte",
+   "year": 2017,
+   "cited_by": 111,
+   "authors": [
+    "Charlotte Krämer",
+    "Johannes König",
+    "Gabriele Kaiser",
+    "Rudy Ligtvoet",
+    "Sigrid Blömeke"
+   ],
+   "venue": "Zeitschrift für Erziehungswissenschaft",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3af0dd2acfa167b236880e069892b9c5f168127c",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://hdl.handle.net/10852/59439"
+  },
+  {
+   "openalex": "https://openalex.org/W4406776348",
+   "doi": "https://doi.org/10.4018/ijcallt.367874",
+   "title": "Incorporating ChatGPT for EFL Writing and Its Effects on Writing Engagement",
+   "year": 2025,
+   "cited_by": 104,
+   "authors": [
+    "Mark Feng Teng",
+    "Jerry Huang"
+   ],
+   "venue": "International Journal of Computer-Assisted Language Learning and Teaching",
+   "type": "article",
+   "abstract": "Affective, behavioral, and cognitive engagements play crucial roles in how learners interact with and process written feedback on their language production. The present study examines the efficacy of peer feedback versus ChatGPT-generated feedback in an English as a Foreign Language (EFL) writing context. Participants (n = 169) were 1st-year undergraduate students at a teacher education university in China, enrolled in a mandatory writing class. The control group (n = 86) did not use ChatGPT, while the treatment group (n = 83) engaged with ChatGPT, leveraging carefully designed prompts to receive feedback on their writing. A survey instrument measuring affective, behavioral, and cognitive engagement was administered at both the start and conclusion of the semester. Results revealed that ChatGPT has potential to enhance specific aspects of student engagement, like affective and behavioral engagement, in EFL writing. Cognitive engagement, although slightly higher in the treatment group, did not differ significantly between the groups. The findings suggest that while AI-generated feedback can be integrated into EFL instruction, its impact on student engagement, particularly affective and behavioral, warrants careful consideration. We finally provided pedagogical implications based on the findings.",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/cbb282a517e839d4212d47f9e20bc8ae006b540f",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": "https://www.igi-global.com/ViewTitle.aspx?TitleId=367874&isxn=9798337316130"
+  },
+  {
+   "openalex": "https://openalex.org/W4412438047",
+   "doi": "https://doi.org/10.1186/s41239-025-00539-9",
+   "title": "Highly informative feedback using learning analytics: how feedback literacy moderates student perceptions of feedback",
+   "year": 2025,
+   "cited_by": 101,
+   "authors": [
+    "Joshua Weidlich",
+    "Aron Fink",
+    "Andreas Frey",
+    "Ioana Jivet",
+    "Sebastian Gombert",
+    "Lukas Menzel",
+    "Tornike Giorgashvili",
+    "Jane Yin-Kim Yau",
+    "Hendrik Drachsler"
+   ],
+   "venue": "International Journal of Educational Technology in Higher Education",
+   "type": "article",
+   "abstract": "Quality feedback is essential for supporting student learning in higher education, yet personalized feedback at scale remains costly. Advances in learning analytics and artificial intelligence now enable the automated delivery of personalized feedback to many students simultaneously. At the same time, recent feedback research increasingly emphasizes learner-centered approaches, particularly the role of feedback literacy—students' varying capacities to engage with and benefit from feedback. Despite growing interest, few studies have quantified how feedback literacy affects students' perceptions of feedback, especially in technology-supported contexts. To address this, we examined (1) students' perceptions of personalized, detailed feedback generated via learning analytics and (2) how feedback literacy moderated these perceptions. In a randomized field experiment, teacher education students (N = 196) participated in a week-long computer-supported collaborative learning task on cognitive activation in the classroom. Both groups received automated, personalized feedback: the control group received basic feedback on task completion, while the experimental group received detailed feedback on group processes and the quality of their collaborative statement. The highly informative feedback significantly improved perceptions of feedback helpfulness, enhanced learning insights, and supported self-reflection and self-regulation. Feedback literacy partially moderated these effects, influencing perceptions of feedback helpfulness and motivational regulation.",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f5ac6ae1f1298feaa79db62302dea8a53f9a6b4a",
+   "tldr": "Analysis of students' perceptions of personalized, detailed feedback generated via learning analytics and how feedback literacy moderated these perceptions found feedback literacy partially moderated these effects, influencing perceptions of feedback helpfulness and motivational regulation.",
+   "influential": 1,
+   "oa_pdf": "https://educationaltechnologyjournal.springeropen.com/counter/pdf/10.1186/s41239-025-00539-9"
+  },
+  {
+   "openalex": "https://openalex.org/W2030350963",
+   "doi": "https://doi.org/10.1016/j.lindif.2011.11.016",
+   "title": "Noncognitive skills in education: Emerging research and applications in a variety of international contexts",
+   "year": 2011,
+   "cited_by": 100,
+   "authors": [
+    "Anastasiya A. Lipnevich",
+    "Richard D. Roberts"
+   ],
+   "venue": "Learning and Individual Differences",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f2f569e6d0cc21ba2e9c5ed540fcfe97f7574a42",
+   "tldr": "This issue is dedicated to Elena Grigorenko, who gave this special issue and played various key roles in production, and each of the cles in this issue, who were selected competitively for this issue.",
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2052870110",
+   "doi": "https://doi.org/10.1207/s15326985ep3602_4",
+   "title": "Classroom Applications of Research on Self-Regulated Learning",
+   "year": 2001,
+   "cited_by": 2033,
+   "authors": [
+    "Scott G. Paris",
+    "Alison H. Paris"
+   ],
+   "venue": "Educational Psychologist",
+   "type": "article",
+   "abstract": "This article describes how self-regulated learning (SRL) has become a popular topic in research in educational psychology and how the research has been translated into classroom practices. Research during the past 30 years on students' learning and achievement has progressively included emphases on cognitive strategies, metacognition, motivation, task engagement, and social supports in classrooms. SRL emerged as a construct that encompassed these various aspects of academic learning and provided more holistic views of the skills, knowledge, and motivation that students acquire. The complexity of SRL has been appealing to educational researchers who seek to provide effective interventions in schools that benefit teachers and students directly. Examples of SRL in classrooms are provided for three areas of research: strategies for reading and writing, cognitive engagement in tasks, and self-assessment. The pedagogical principles and underlying research are discussed for each area. Whether SRL is viewed as a set of skills that can be taught explicitly or as developmental processes of self-regulation that emerge from experience, teachers can provide information and opportunities to students of all ages that will help them become strategic, motivated, and independent learners.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8501fda69f5f5eb107705bce601e8a7701570891",
+   "tldr": null,
+   "influential": 85,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2031282991",
+   "doi": "https://doi.org/10.1016/s0360-1315(02)00075-1",
+   "title": "What factors facilitate teacher skill, teacher morale, and perceived student learning in technology-using classrooms?",
+   "year": 2002,
+   "cited_by": 1106,
+   "authors": [
+    "Amy L. Baylor",
+    "Donn Ritchie"
+   ],
+   "venue": "Computers & Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c37a4463e63e501ffd1d6331742ada56f3f79229",
+   "tldr": "This quantitative study investigated the impact of seven factors related to school technology on five dependent measures in the areas of teacher skill (technology competency and technology integration), teacher morale, and perceived student learning (impact on student content acquisition and higher order thinking skills acquisition).",
+   "influential": 31,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2970287884",
+   "doi": "https://doi.org/10.1016/j.tate.2019.102882",
+   "title": "The effects of teacher competence on student outcomes in elementary science education: The mediating role of teaching quality",
+   "year": 2019,
+   "cited_by": 852,
+   "authors": [
+    "Benjamin Fauth",
+    "Jasmin Decristan",
+    "Anna‐Theresia Decker",
+    "Gerhard Büttner",
+    "Ilonca Hardy",
+    "Eckhard Klieme",
+    "Mareike Kunter"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6c1ec56b5c8728a70000764f5621df5544b2eaf7",
+   "tldr": null,
+   "influential": 21,
+   "oa_pdf": "https://www.pedocs.de/volltexte/2022/19149/"
+  },
+  {
+   "openalex": "https://openalex.org/W1973109793",
+   "doi": "https://doi.org/10.1016/j.learninstruc.2013.07.001",
+   "title": "Student ratings of teaching quality in primary school: Dimensions and prediction of student outcomes",
+   "year": 2013,
+   "cited_by": 847,
+   "authors": [
+    "Benjamin Fauth",
+    "Jasmin Decristan",
+    "Svenja Rieser",
+    "Eckhard Klieme",
+    "Gerhard Büttner"
+   ],
+   "venue": "Learning and Instruction",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/93aa42469c26690f94afb443ff1624b2d5ad2e07",
+   "tldr": null,
+   "influential": 43,
+   "oa_pdf": "https://doi.org/10.25656/01:18135"
+  },
+  {
+   "openalex": "https://openalex.org/W2810423422",
+   "doi": "https://doi.org/10.1111/cogs.12626",
+   "title": "Translating the ICAP Theory of Cognitive Engagement Into Practice",
+   "year": 2018,
+   "cited_by": 556,
+   "authors": [
+    "T. H. Michelene",
+    "Joshua Adams",
+    "Emily B. Bogusch",
+    "Christiana Bruchok",
+    "Seokmin Kang",
+    "Matthew E. Lancaster",
+    "Roy Levy",
+    "Na Li",
+    "Katherine L. McEldoon",
+    "Glenda Stump",
+    "Ruth Wylie",
+    "Dongchen Xu",
+    "David L. Yaghmourian"
+   ],
+   "venue": "Cognitive Science",
+   "type": "article",
+   "abstract": "ICAP is a theory of active learning that differentiates students' engagement based on their behaviors. ICAP postulates that Interactive engagement, demonstrated by co-generative collaborative behaviors, is superior for learning to Constructive engagement, indicated by generative behaviors. Both kinds of engagement exceed the benefits of Active or Passive engagement, marked by manipulative and attentive behaviors, respectively. This paper discusses a 5-year project that attempted to translate ICAP into a theory of instruction using five successive measures: (a) teachers' understanding of ICAP after completing an online module, (b) their success at designing lesson plans using different ICAP modes, (c) fidelity of teachers' classroom implementation, (d) modes of students' enacted behaviors, and (e) students' learning outcomes. Although teachers had minimal success in designing Constructive and Interactive activities, students nevertheless learned significantly more in the context of Constructive than Active activities. We discuss reasons for teachers' overall difficulty in designing and eliciting Interactive engagement.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/002c9b97f960b6cb74571e765dbecf5a93fd09d0",
+   "tldr": "A 5-year project to translate ICAP into a theory of instruction using five successive measures discussed, finding that teachers had minimal success in designing Constructive and Interactive activities, but students nevertheless learned significantly more in the context of Constructive than Active activities.",
+   "influential": 36,
+   "oa_pdf": "https://scholarworks.utrgv.edu/context/tl_fac/article/1154/viewcontent/ED598474.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4220934391",
+   "doi": "https://doi.org/10.1007/s10648-021-09649-y",
+   "title": "Is Empathy the Key to Effective Teaching? A Systematic Review of Its Association with Teacher-Student Interactions and Student Outcomes",
+   "year": 2022,
+   "cited_by": 543,
+   "authors": [
+    "Karen Aldrup",
+    "Bastian Carstensen",
+    "Uta Klusmann"
+   ],
+   "venue": "Educational Psychology Review",
+   "type": "review",
+   "abstract": "Teachers’ social-emotional competence has received increasing attention in educational psychology for about a decade and has been suggested to be an important prerequisite for the quality of teacher-student interactions and student outcomes. In this review, we will summarize the current state of knowledge about the association between one central component of teachers’ social-emotional competence—their empathy—with these indicators of teaching effectiveness. After all, empathy appears to be a particularly promising determinant for explaining high-quality teacher-student interactions, especially emotional support for students and, in turn, positive student development from a theoretical perspective. A systematic literature research yielded 41 records relevant for our article. Results indicated that teachers reporting more empathy with victims of bullying in hypothetical scenarios indicated a greater likelihood to intervene. However, there was neither consistent evidence for a relationship between teachers’ empathy and the degree to which they supported students emotionally in general, nor with classroom management, instructional support, or student outcomes. Notably, most studies asked teachers for a self-evaluation of their empathy, whereas assessments based on objective criteria were underrepresented. We discuss how these methodological decisions limit the conclusions we can draw from prior studies and outline perspective for future research in teachers’ empathy.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/18cca97192ba8d96f31f4a52fc02d90ee7c61415",
+   "tldr": null,
+   "influential": 13,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10648-021-09649-y.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3041548907",
+   "doi": "https://doi.org/10.1186/s40594-020-00236-1",
+   "title": "Evidence of STEM enactment effectiveness in Asian student learning outcomes",
+   "year": 2020,
+   "cited_by": 524,
+   "authors": [
+    "Bevo Wahono",
+    "Pei-Ling Lin",
+    "Chun‐Yen Chang"
+   ],
+   "venue": "International Journal of STEM Education",
+   "type": "review",
+   "abstract": "This study used a systematic review and meta-analysis as a method to investigate whether STEM enactment in Asia effectively enhances students’ learning outcomes. Verifiable examples of science, technology, engineering, and mathematics (STEM) education, effectively being applied in Asia, are presented in this study. The study involved 4768 students from 54 studies. Learning outcomes focused on the students’ academic learning achievement, higher-order thinking skills (HOTS), and motivation. The analysis results of effect sizes showed that the STEM enactments in Asia were effective at a moderate level (0.69 [0.58, 0.81 of 95% CI]) of improving students’ learning outcomes. Sequentially, the effectiveness of STEM enactment starts from students’ higher-order thinking skills, moves to students’ academic learning achievement, and ends with the motivation. In addition, STEM enactments in Asia were carried out with several variations where STEM integrated with project-based learning was preferred. The recommendations of this study include a combination of the learning approach, learning orientation, and duration of instruction, all of which contribute to the STEM enactment effectiveness and maximize results in STEM education. Some practical implications, such as the central role of the teacher during the STEM enactment, are extensively discussed. This study supports that STEM education is a universally crucial tool which effectively prepares students from various national and cultural backgrounds, across Asia, toward improved learning outcomes.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/07d90a68f1a620a3cec00c55fd7accbabdc4ac97",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1186/s40594-020-00236-1.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2073296709",
+   "doi": "https://doi.org/10.1016/j.ijer.2014.05.001",
+   "title": "Students’ emotional and cognitive engagement as the determinants of well-being and achievement in school",
+   "year": 2014,
+   "cited_by": 515,
+   "authors": [
+    "Janne Pietarinen",
+    "Tiina Soini",
+    "Kirsi Pyhältö"
+   ],
+   "venue": "International Journal of Educational Research",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1baa571d8f9c5faa195508d05cc5afb6002cd5b7",
+   "tldr": null,
+   "influential": 10,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2562929812",
+   "doi": "https://doi.org/10.1002/tea.21378",
+   "title": "The impact of physics teachers’ pedagogical content knowledge and motivation on students’ achievement and interest",
+   "year": 2016,
+   "cited_by": 482,
+   "authors": [
+    "Melanie M. Keller",
+    "Knut Neumann",
+    "Hans E. Fischer"
+   ],
+   "venue": "Journal of Research in Science Teaching",
+   "type": "article",
+   "abstract": "This paper examines students’ achievement and interest and the extent to which they are predicted by teacher knowledge and motivation. Student achievement and interest are both considered desirable outcomes of school instruction. Teacher pedagogical content knowledge has been identified a major predictor of student achievement in previous research, whereas teacher motivation is considered a decisive factor influencing students’ interest. So far, however, most research either focused on knowledge or motivation (both on the students’ as well as the teachers’ side), rarely investigating them together or examining the instructional mechanisms through which the supposed effects of teacher knowledge and motivation are facilitated. In the present study, N = 77 physics teachers and their classes in Germany and Switzerland are investigated utilizing a multi‐method approach in combining data obtained from test‐instruments (teacher pedagogical content knowledge, student achievement) and questionnaires (teacher motivation, student interest, student perceived enthusiastic teaching) as well as videotaped instruction (cognitive activation rated by observers). Multi‐level structural equation modeling was used to support the assumptions that teacher pedagogical content knowledge positively predicted students’ achievement; the effect was mediated by cognitive activation. Teachers’ motivation predicted students’ interest which was mediated by enthusiastic teaching as perceived by students. Neither did teacher pedagogical content knowledge predict students’ interest, nor teacher motivation students’ achievement. This implies that in order to improve students’ cognitive as well as affective outcomes, both teachers’ knowledge but also their motivation need to be considered. © 2016 The Authors. Journal of Research in Science Teaching Published by Wiley Periodicals, Inc. J Res Sci Teach 54:586–614, 2017",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/29bc45d874aeba60c45a081e39038ff564f304d4",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/tea.21378"
+  },
+  {
+   "openalex": "https://openalex.org/W4391689754",
+   "doi": "https://doi.org/10.3389/feduc.2024.1328769",
+   "title": "The use of ChatGPT in teaching and learning: a systematic review through SWOT analysis approach",
+   "year": 2024,
+   "cited_by": 478,
+   "authors": [
+    "Duong Thi Thuy Mai",
+    "da CAN",
+    "Nguyễn Văn Hạnh"
+   ],
+   "venue": "Frontiers in Education",
+   "type": "review",
+   "abstract": "Introduction The integration of ChatGPT, an advanced AI-powered chatbot, into educational settings, has caused mixed reactions among educators. Therefore, we conducted a systematic review to explore the strengths and weaknesses of using ChatGPT and discuss the opportunities and threats of using ChatGPT in teaching and learning. Methods Following the PRISMA flowchart guidelines, 51 articles were selected among 819 studies collected from Scopus, ERIC and Google Scholar databases in the period from 2022-2023. Results The synthesis of data extracted from the 51 included articles revealed 32 topics including 13 strengths, 10 weaknesses, 5 opportunities and 4 threats of using ChatGPT in teaching and learning. We used Biggs’s Presage-Process-Product (3P) model of teaching and learning to categorize topics into three components of the 3P model. Discussion In the Presage stage, we analyzed how ChatGPT interacts with student characteristics and teaching contexts to ensure that the technology adapts effectively to diverse needs and backgrounds. In the Process stage, we analyzed how ChatGPT impacted teaching and learning activities to determine its ability to provide personalized, adaptive, and effective instructional support. Finally, in the Product stage, we evaluated how ChatGPT contributed to student learning outcomes. By carefully considering its application in each stage of teaching and learning, educators can make informed decisions, leveraging the strengths and addressing the weaknesses of ChatGPT to optimize its integration into teaching and learning processes.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/01ebd7e73378532fe33783be4cc5c73e5cf976a3",
+   "tldr": "A systematic review of the strengths and weaknesses of using ChatGPT is conducted to explore the strengths and weaknesses of using ChatGPT and discuss the opportunities and threats of using ChatGPT in teaching and learning.",
+   "influential": 11,
+   "oa_pdf": "https://www.frontiersin.org/articles/10.3389/feduc.2024.1328769/pdf?isPublishedV2=False"
+  },
+  {
+   "openalex": "https://openalex.org/W3213434080",
+   "doi": "https://doi.org/10.1016/j.asw.2021.100586",
+   "title": "Fostering student engagement with feedback: An integrated approach",
+   "year": 2021,
+   "cited_by": 449,
+   "authors": [
+    "Zhe Zhang",
+    "Ken Hyland"
+   ],
+   "venue": "Assessing Writing",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bfa11027438e1bea4422c432419354ae91a53011",
+   "tldr": null,
+   "influential": 20,
+   "oa_pdf": "https://ueaeprints.uea.ac.uk/id/eprint/82259/1/Integrated_engagement_final.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3165716486",
+   "doi": "https://doi.org/10.1186/s41239-020-00238-7",
+   "title": "Examining the key influencing factors on college students’ higher-order thinking skills in the smart classroom environment",
+   "year": 2021,
+   "cited_by": 418,
+   "authors": [
+    "Kaili Lu",
+    "Harrison Hao Yang",
+    "Yinghui Shi",
+    "Xuan Wang"
+   ],
+   "venue": "International Journal of Educational Technology in Higher Education",
+   "type": "article",
+   "abstract": "To understand the development of students’ higher-order thinking skills (HOTS) in the smart classroom environment, a structural equation modeling analysis was used to examine the relationships between key factors that influence students’ learning and their HOTS within a smart classroom environment. A sample of 217 first-year Chinese college students, who studied in a smart classroom environment for one semester, completed a survey that measures their smart classroom preferences, learning motivation, learning strategy, peer interaction, and HOTS. The results indicated that peer interaction and learning motivation had a direct impact on students’ HOTS. Furthermore, indirect effects were found between students’ learning strategy and HOTS through the mediator peer interaction, and between smart classroom preferences and HOTS through the following: learning motivation, the combination of learning strategy and peer interaction, and the combination of learning motivation, learning strategy and peer interaction. Based on these findings, this study recommends that instructors teaching in a smart learning environment should focus on improving peer interaction and learning motivation, as well as smart classroom preferences and learning strategy, to hone students’ HOTS.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c4248acac5d508c563549d29bde441d91bfe7976",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://educationaltechnologyjournal.springeropen.com/track/pdf/10.1186/s41239-020-00238-7"
+  },
+  {
+   "openalex": "https://openalex.org/W2888726382",
+   "doi": "https://doi.org/10.30762/ed.v2i1.582",
+   "title": "STRATEGI PENGEMBANGAN SOAL HOTS PADA KURIKULUM 2013",
+   "year": 2018,
+   "cited_by": 412,
+   "authors": [
+    "Moh. Zainal Fanani"
+   ],
+   "venue": "EDUDEENA",
+   "type": "article",
+   "abstract": "This article aims to provide knowledge and understanding to teachers about the concepts and characteristics of Higher Order Thinking Skills (HOTS) assessments in depth and to improve the skills of teachers in developing HOTS assessments. To achieve these goals, this article is supported by various literatures sourced from research journals, reference books, modules, the internet, and other sources relevant to the topic of developing the HOTS assessment. From the data that has been collected from various references, the following picture can be obtained: 1) HOTS assessments are questions that generally measure abilities in the realm of analyzing (analyzing-C4), evaluating (evaluating-C5), and creating (creating-C6) . The characteristics of HOTS are: measuring high-level thinking skills, based on contextual problems, not routine (not familiar), and using various forms of questions; 2) the steps for writing HOTS item items are: a) analyzing KD that can be made HOTS items, b) compiling a grid of questions, c) choosing an interesting and contextual stimulus, d) writing questions according to the grid, e) create scoring guidelines (rubrics) or answer keys; 3) The advantage of the HOTS assessment is that it increases students' learning motivation and increases the achievement of learning outcomes; 4) While the strategy for preparing HOTS questions is carried out by involving all components of stakeholders in the education sector from the central to the regional levels, in accordance with their respective main tasks and authorities. Abstrak: Artikel ini bertujuan untuk memberikan pengetahuan dan pemahaman kepada guru tentang konsep dan karakteristik penilaian Higher Order Thinking Skills (HOTS) secara mendalam dan untuk meningkatkan keterampilan para guru dalam mengembangkan penilaian HOTS. Untuk mencapai tujuan-tujuan tersebut, artikel ini ditunjang dengan berbagai literatur yang bersumber dari jurnal penelitian, buku referensi, modul, internet, dan sumber lainnya yang relevan dengan topik pengembangan penilaian HOTS. Dari data yang berhasil dihimpun dari berbagai referensi dapat diperoleh gambaran sebagai berikut: 1) penilaian HOTS adalah Soal-soal yang pada umumnya mengukur kemampuan pada ranah menganalisis (analyzing-C4), mengevaluasi (evaluating-C5), dan mengkreasi (creating-C6). Karakteristik HOTS yaitu: mengukur kemampuan berfikir tingkat tinggi, berbasis permasalahan kontekstual, tidak rutin (tidak akrab), dan menggunakan bentuk soal yang beragam; 2) langk",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8329f30ceed3d53fa6a060d786bc19aa277e2d0d",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": "https://jurnalfaktarbiyah.iainkediri.ac.id/index.php/edudeena/article/download/137/113"
+  },
+  {
+   "openalex": "https://openalex.org/W3034477059",
+   "doi": "https://doi.org/10.1016/j.compedu.2020.103956",
+   "title": "Effects of teacher role on student engagement in WeChat-Based online discussion learning",
+   "year": 2020,
+   "cited_by": 375,
+   "authors": [
+    "Bing Xu",
+    "Nian‐Shing Chen",
+    "Guang Chen"
+   ],
+   "venue": "Computers & Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ecef0624a046ebea6ae04b96c9be60ac27d6ed50",
+   "tldr": "It is found that the emerging student leaders show similar positive effects of teacher facilitation towards improving behavioral and cognitive engagement in the context of online discussion using the semi-synchronous tool-WeChat.",
+   "influential": 18,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2799914428",
+   "doi": "https://doi.org/10.1007/s11162-018-9510-6",
+   "title": "Higher Education Student Engagement Scale (HESES): Development and Psychometric Evidence",
+   "year": 2018,
+   "cited_by": 346,
+   "authors": [
+    "Karen C. H. Zhoc",
+    "Beverley Webster",
+    "Ronnel Bornasal King",
+    "Johnson C.-H. Li",
+    "Tony S. H. Chung"
+   ],
+   "venue": "Research in Higher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/69e39c6c5752a197a52c0b4a75e890668f82b1e5",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4387879730",
+   "doi": "https://doi.org/10.46328/ijemst.3216",
+   "title": "Effects of Inquiry-Based Approaches on Students’ Higher-Order Thinking Skills in Science: A Meta-Analysis",
+   "year": 2023,
+   "cited_by": 339,
+   "authors": [
+    "Ronilo Palle Antonio",
+    "Maricar Sison Prudente"
+   ],
+   "venue": "International Journal of Education in Mathematics, Science and Technology",
+   "type": "review",
+   "abstract": "Demonstrating higher-order thinking skills is crucial for thriving in a volatile, uncertain, complex, and ambiguous (VUCA) environment. In science education, inquiry-based learning has increasingly been recognized as a potent approach to stimulate students' higher-order thinking skills. While prior research has shown evidence of its positive impact on student achievement, no study has critically synthesized its effect on students' higher-order thinking skills in the context of science learning. Thus, this study conducted a meta-analysis following the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) protocol. The study extracted twenty-six (26) effect sizes from twenty (20) studies, involving 1,349 students exposed to both inquiry-based and conventional approaches. Using the Comprehensive Meta-analysis Software, effect size (Hedges g) was calculated to determine the magnitude of the effectiveness of inquiry-based approaches. The overall weighted effect size of g = 0.893 demonstrates that inquiry-based approaches have a significantly large and positive impact on students' higher-order thinking skills. Moderator analysis suggests that regardless of students' educational level, scientific discipline, or level of inquiry, the use of the inquiry-based approach in teaching scientific concepts maximizes students' higher-order thinking skills. Although various inquiry-based approaches were effective when combined with other instructional strategies for teaching scientific concepts, only a few studies integrated technology into the implementation of inquiry-based approaches in science. Given the positive findings of this meta-analysis, science teachers are further encouraged to adapt inquiry-based approaches to enhance their teaching practices and support students in strengthening their higher-order thinking skills.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/851ef7b064c49fac828257d5c6fc951a93fb4492",
+   "tldr": null,
+   "influential": 11,
+   "oa_pdf": "https://ijemst.net/index.php/ijemst/article/download/3216/435"
+  },
+  {
+   "openalex": "https://openalex.org/W2188189590",
+   "doi": "https://doi.org/10.22492/ije.3.1.10",
+   "title": "Using Flipped Classroom Approach to Explore Deep Learning in Large Classrooms",
+   "year": 2015,
+   "cited_by": 335,
+   "authors": [
+    "Brenda Danker"
+   ],
+   "venue": "IAFOR Journal of Education",
+   "type": "article",
+   "abstract": "This project used two Flipped Classroom approaches to stimulate deep learning in large classrooms during the teaching of a film module as part of a Diploma in Performing Arts course at Sunway University, Malaysia. The flipped classes utilized either a blended learning approach where students first watched online lectures as homework, and then completed their assignments and practical work in class; or utilized a guided inquiry approach at the beginning of class using this same process. During the class the lecturers were present to help the students, and in addition, the students were advantaged by being able to help one another. The in-class learning activities also included inquiry-based learning, active learning, and peer-learning. This project used an action research approach to improve the in-class instructional design progressively to achieve its impact of deep learning among the students. The in-class learning activities that was included in the later flipped classes merged aspects of blended learning with an inquiry-based learning cycle which focused on the exploration of concepts. Data was gathered from questionnaires filled out by the students and from short interviews with the students, as well as from the teacher’s reflective journals. The findings verified that the flipped classrooms were able to remodel large lecture classes into active-learning classes. The results also support the possibility of individualised learning for the students as being high as a result of the teacher’s ability to provide one-on-one tutoring through technology-infused lessons. It is imperative that the in-class learning activities are purposefully designed as the inclusion of the exploratory learning through guided inquiry-based activities in the flipped classes was a successful way to engage students on a deeper level and increased the students’ curiosity and engaged them to develop higher-order thinking skills. This project also concluded that flipped classrooms had promising impact for student learning and achievement in a Performing Arts course in Malaysia.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/72476be3fa6477fe54e137849d4f38f3a7efb7e1",
+   "tldr": null,
+   "influential": 20,
+   "oa_pdf": "https://iafor.org/archives/journals/iafor-journal-of-education/10.22492.ije.3.1.10.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W1598940013",
+   "doi": "https://doi.org/10.1023/a:1023606425452",
+   "title": "A Trial of the Five Es: A Referent Model for Constructivist Teaching and Learning",
+   "year": 2003,
+   "cited_by": 315,
+   "authors": [
+    "Naomi Boddy",
+    "Kevin Watson",
+    "Peter Aubusson"
+   ],
+   "venue": "Research in Science Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f6c5b1809f4ff523e6596b884a24def57d2a007e",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3123109807",
+   "doi": "https://doi.org/10.1007/s10649-020-10021-0",
+   "title": "The links between pedagogical competence, instructional quality, and mathematics achievement in the lower secondary classroom",
+   "year": 2021,
+   "cited_by": 310,
+   "authors": [
+    "Johannes König",
+    "Sigrid Blömeke",
+    "Armin Jentsch",
+    "Lena Schlesinger",
+    "Caroline Felske",
+    "Frank Musekamp",
+    "Gabriele Kaiser"
+   ],
+   "venue": "Educational Studies in Mathematics",
+   "type": "article",
+   "abstract": "It is widely assumed that teachers play a key role in providing high-quality learning opportunities to students and fostering students’ learning. Yet it is still unclear how specific teacher knowledge facets as part of their professional competence contribute to classroom processes and learning outcomes. Focusing on mathematics education at the secondary level, this study investigates the links between teachers’ pedagogical competence (i.e., cognitive pedagogical facets of their professional competence), instructional quality, and students’ mathematics achievement. The sample comprises mathematics teacher and student data from 59 classrooms in Germany. Student mathematics achievement was measured across two time points (grade 7 and 8). Teachers’ pedagogical competence was tested using two tests measuring their general pedagogical knowledge (GPK) and situation-specific classroom management expertise (CME). Instructional quality was measured using observational rating data from in vivo rating in mathematics classrooms. Research questions on the relation of teachers’ competence and students’ mathematics achievement were answered using multilevel models. Results from multilevel regression analyses indicate that both GPK and CME predict instructional quality. Direct statistical effects on students’ mathematical progress were identified, whereas no indirect statistical effects via instructional quality could be identified. Although teachers’ measured pedagogical competence is not subject-specific, it serves as a significant predictor for cognitive activation as an indispensable part of quality-oriented mathematical teaching and learning processes in the lower secondary mathematics classroom, and it contributes to students’ mathematical progress.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1fd91fb3dc73ea151327983b5623929aabc11942",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10649-020-10021-0.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4389428043",
+   "doi": "https://doi.org/10.1007/s10648-023-09831-4",
+   "title": "Satisfied and High Performing? A Meta-Analysis and Systematic Review of the Correlates of Teachers’ Job Satisfaction",
+   "year": 2023,
+   "cited_by": 293,
+   "authors": [
+    "Gyde Wartenberg",
+    "Karen Aldrup",
+    "Simon Grund",
+    "Uta Klusmann"
+   ],
+   "venue": "Educational Psychology Review",
+   "type": "review",
+   "abstract": "Job satisfaction has long been discussed as an important factor determining individual behavior at work. To what extent this relationship is also evident in the teaching profession is especially relevant given the manifold job tasks and tremendous responsibility teachers bear for the development of their students. From a theoretical perspective, teachers’ job satisfaction should be negatively related to turnover intentions and absenteeism, and positively to high-quality teacher-student interactions (i.e., emotional support, classroom management, and instructional support), enhanced student motivation, and achievement. This research synthesis provides a comprehensive overview of the relationship between teachers’ job satisfaction and these variables. A systematic literature search yielded 105 records. Random-effects meta-analyses supported the theoretically postulated relationships between teachers’ job satisfaction and their turnover intentions, absenteeism, teacher-student interactions, and students’ outcomes. Effects were significant not only for teachers’ self-reports of their professional performance, but also for external reports. On the basis of the research synthesis, we discuss theoretical, conceptual, and methodological considerations that inform future research and prospective intervention approaches.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0bd73aad33c745b54e9d70ff5c4cb51efbfb9400",
+   "tldr": null,
+   "influential": 11,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10648-023-09831-4.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2471543773",
+   "doi": "https://doi.org/10.1080/09500693.2016.1204481",
+   "title": "Learning science content through socio-scientific issues-based instruction: a multi-level assessment study",
+   "year": 2016,
+   "cited_by": 289,
+   "authors": [
+    "Troy D. Sadler",
+    "William Lee Romine",
+    "Mustafa Sami Topçu"
+   ],
+   "venue": "International Journal of Science Education",
+   "type": "article",
+   "abstract": "Science educators have presented numerous conceptual and theoretical arguments in favor of teaching science through the exploration of socio-scientific issues (SSI). However, the empirical knowledge base regarding the extent to which SSI-based instruction supports student learning of science content is limited both in terms of the number of studies that have been conducted in this area and the quality of research. This research sought to answer two questions: (1) To what extent does SSI-based instruction support student learning of science content? and (2) How do assessments at variable distances from the curriculum reveal patterns of learning associated with SSI-based instruction? Sixty-nine secondary students taught by three teachers participated in the study. Three teachers implemented an SSI intervention focused on the use of biotechnology for identifying and treating sexually transmitted diseases. We found that students demonstrated statistically and practically significant gains in content knowledge as measured by both proximal and distal assessments. These findings support the claim that SSI-based teaching can foster content learning and improved performance on high-stakes tests.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ec6ca9a30fbd70b5915a3bd4264b0c7eacb49296",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3023794727",
+   "doi": "https://doi.org/10.3846/cs.2020.11027",
+   "title": "ENHANCING CREATIVITY AND PROBLEM SOLVING SKILLS THROUGH CREATIVE PROBLEM SOLVING IN TEACHING MATHEMATICS",
+   "year": 2020,
+   "cited_by": 283,
+   "authors": [
+    "Madihah Khalid",
+    "Supiah Saad",
+    "Siti Rafiah Abd Hamid",
+    "Muhammad Ridhuan Tony Lim Abdullah",
+    "Hasniza Ibrahim",
+    "Masitah Shahrıll"
+   ],
+   "venue": "Creativity Studies",
+   "type": "article",
+   "abstract": "In recent years, calls to nurture and teach creativity from an early age in schools has intensified. Creativity is something regular in the teaching of arts subjects but is not a common feature in teaching science, technology, engineering and mathematics subjects. However, what really matters, is how the subject is being taught. This research aimed to foster creativity through the teaching of mathematics via problem solving that challenges the solving of problems in a creative manner, which is defined as creative problem solving. This quasi-experimental study investigates changes in students learning of mathematics via creative problem solving. Altogether, 172 Form 1 students forming treatment and comparison groups from four schools in Gombak District area, Malaysia were involved. A mixed qualitative and quantitative data were collected to investigate the effect of the 3 cycles of creative problem solving lessons implemented. Instruments used were Torrance Test of Creative Thinking, a mathematics problem solving test and creativity checklist. This paper will only present the quantitative data obtained. Results show statistically significant increases in scores for most categories of creativity and problem solving tests. This research brought together teachers and researchers in trialling creative problem solving to teach mathematics, to achieve the enhancement of students’ creative thinking and problem solving skills. This coincided with the introduction of Kurikulum Standard Sekolah Menengah with new emphasis to strengthen the quality of science, technology, engineering and mathematics education in general, where higher-order thinking reforms are emphasized.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/865135599698a96e810d21b3473f3200dffa06da",
+   "tldr": null,
+   "influential": 12,
+   "oa_pdf": "https://journals.vgtu.lt/index.php/CS/article/download/11027/9856"
+  },
+  {
+   "openalex": "https://openalex.org/W2027858962",
+   "doi": "https://doi.org/10.1007/s10964-012-9763-x",
+   "title": "Immigrant Students’ Emotional and Cognitive Engagement at School: A Multilevel Analysis of Students in 41 countries",
+   "year": 2012,
+   "cited_by": 282,
+   "authors": [
+    "Ming Ming Chiu",
+    "Suet‐ling Pong",
+    "Izumi Mori",
+    "Bonnie Wing‐Yin Chow"
+   ],
+   "venue": "Journal of Youth and Adolescence",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/16f115952b787f2afbc67f9cda819af033b009f8",
+   "tldr": "Students with better teacher–student relationships, teacher support or a classroom disciplinary climate often had a greater sense of belonging at school and had better attitudes toward school than other students.",
+   "influential": 14,
+   "oa_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4046250/pdf/nihms-577926.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2006170507",
+   "doi": "https://doi.org/10.1177/003172170108200710",
+   "title": "The Myth of the Superprincipal",
+   "year": 2001,
+   "cited_by": 260,
+   "authors": [
+    "Michael Aaron Copland"
+   ],
+   "venue": "Phi Delta Kappan",
+   "type": "article",
+   "abstract": "Though experimentation with changing leadership roles is still in the early stages, new conceptions of leadership have the potential to replace at least some of the functions traditionally handled by the principal, Mr. Copland observes. If these emerging models can be made to work with new supports for principals, we may be able to turn the current shortage of principals into a momentary blip on the radar screen. Position Opening: School Principal, Anytown School District. Qualifications: Wisdom of a sage, vision of a CEO, intellect of a scholar, leadership of a point guard, compassion of a counselor, moral strength of a nun, courage of a firefighter, craft knowledge of a surgeon, political savvy of a senator, toughness of a soldier, listening skills of a blind man, humility of a saint, collaborative skills of an entrepreneur, certitude of a civil rights activist, charisma of a stage performer, and patience of Job. Salary lower than you might expect. Credential required. For application materials, contact . . . WHILE this job description intentionally exceeds the bounds of the ridiculous, one need not retreat too far from parody to authentically capture the current set of demands facing our nation's school principals. Consider the following excerpt from an actual job listing recently posted for an elementary principalship in a large, urban school system: * Under the general direction of a cluster leader, the elementary school principal provides direction and leadership within the assigned school. This involves overseeing the management of the educational program, decision-making and communication processes, business operations, staff and community relations programs, and the physical plant. * The principal directs the establishment and maintenance of a school climate conducive to student achievement and learning, including overseeing the enforcement of school rules and regulations, the implementation of disciplinary measures, when necessary, as well as serving as a catalyst to motivate and empower staff, students, and parents to become active participants in the efforts to increase student achievement by improving the educational experience and program. * The principal facilitates and coordinates the implementation of various cluster initiatives, including school participation in the cluster council; the development and implementation of an effective school council; the development of small learning communities; and the planning, implementation, and admini",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0959fa8d2acdf5e37a8d0abbb5bba13bbd00b368",
+   "tldr": null,
+   "influential": 29,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4400344961",
+   "doi": "https://doi.org/10.1108/jrit-06-2024-0151",
+   "title": "Evaluating the impact of students' generative AI use in educational contexts",
+   "year": 2024,
+   "cited_by": 257,
+   "authors": [
+    "Dwayne Wood",
+    "Scott Moss"
+   ],
+   "venue": "Journal of Research in Innovative Teaching & Learning",
+   "type": "article",
+   "abstract": "Purpose The purpose of the study was to evaluate the impact of generative artificial intelligence (GenAI) on students' learning experiences and perceptions through a master’s-level course. The study specifically focused on student engagement, comfort with GenAI and ethical considerations. Design/methodology/approach The study used an action research methodology employing qualitative data collection methods, including pre- and post-course surveys, reflective assignments, class discussions and a questionnaire. The AI-Ideas, Connections, Extensions (ICE) Framework, combining the ICE Model and AI paradigms, is used to assess students' cognitive engagement with GenAI. Findings The study revealed that incorporating GenAI in a master’s-level instructional design course increased students' comfort with GenAI and their understanding of its ethical implications. The AI-ICE Framework demonstrated most students were at the initial engagement level, with growing awareness of GenAI’s limitations and ethical issues. Course reflections highlighted themes of improved teaching strategies, personal growth and the practical challenges of integrating GenAI responsibly. Research limitations/implications The small sample size poses challenges to the analytical power of the findings, potentially limiting the breadth and applicability of conclusions. This constraint may affect the generalizability of the results, as the participants may not fully represent the broader population of interest. The researchers are mindful of these limitations and suggest caution in interpreting the findings, acknowledging that they may offer more exploratory insights than definitive conclusions. Future research endeavors should aim to recruit a larger cohort to validate and expand upon the initial observations, ensuring a more robust understanding. Originality/value The study is original in its integration of GenAI into a master's-level instructional design course, assessing both the practical and ethical implications of its use in education. By utilizing the AI-ICE Framework to evaluate students' cognitive engagement and employing action research methodology, the study provides insights into how GenAI influences learning experiences and perceptions. This approach bridges the gap between theoretical understanding and the real-world application of GenAI, offering actionable strategies for its responsible use in educational settings.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ef11409304bfadcf8622f0351f4bd3b3cc05d670",
+   "tldr": "It is revealed that incorporating GenAI in a master’s-level instructional design course increased students' comfort with GenAI and their understanding of its ethical implications, providing insights into how GenAI influences learning experiences and perceptions.",
+   "influential": 8,
+   "oa_pdf": "https://doi.org/10.1108/jrit-06-2024-0151"
+  },
+  {
+   "openalex": "https://openalex.org/W2954296591",
+   "doi": "https://doi.org/10.3389/fpsyg.2019.01697",
+   "title": "I Know I Can, but Do I Have the Time? The Role of Teachers’ Self-Efficacy and Perceived Time Constraints in Implementing Cognitive-Activation Strategies in Science",
+   "year": 2019,
+   "cited_by": 136,
+   "authors": [
+    "Nani Teig",
+    "Ronny Scherer",
+    "Trude Nilsen"
+   ],
+   "venue": "Frontiers in Psychology",
+   "type": "article",
+   "abstract": "Considerable research has demonstrated that teachers' self-efficacy plays a major role in implementing instructional practices. Only few studies, however, have examined the interplay between how teachers' self-efficacy and the challenges that lie outside their influence are related to their implementation of cognitive-activation strategies (CASs), especially in science classrooms. Using the Trends in Mathematics and Science Study 2015 data from science teachers in Grades 4, 5, 8, and 9, we explored the extent to which teachers' self-efficacy in science teaching and the perceived time constraints explained variations in the enactment of general and inquiry-based CAS. Findings from the overall sample showed that highly self-efficacious teachers reported more frequent implementation of both general and inquiry-based CAS, whereas those who perceived strong time constraints reported a less frequent use of inquiry-based CAS. These relationships also existed across grade levels, except on the relations between perceived time constraint and inquiry-based CAS, which was only significant for the science teachers in Grade 9. We discuss these findings in light of variations in the core competencies of science curriculum, teachers' competences, and the resources for science activities between primary and secondary education. We also point to the theoretical implications of this study for enhancing the conceptual understanding of generic and specific aspects of CAS and the practical implications for teacher education, professional development, and educational policy.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/85768fdabf934abc21aab0ff832f852adbc0325b",
+   "tldr": "Using the Trends in Mathematics and Science Study 2015 data from science teachers in Grades 4, 5, 8, and 9, this study explored the extent to which teachers’ self-efficacy in science teaching and the perceived time constraints explained variations in the enactment of general and inquiry-based CAS.",
+   "influential": 1,
+   "oa_pdf": "https://www.frontiersin.org/articles/10.3389/fpsyg.2019.01697/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2956069196",
+   "doi": "https://doi.org/10.1016/j.cedpsych.2019.101788",
+   "title": "Examining engagement in context using experience-sampling method with mobile technology",
+   "year": 2019,
+   "cited_by": 124,
+   "authors": [
+    "Kui Xie",
+    "Benjamin C. Heddy",
+    "Vanessa W. Vongkulluksn"
+   ],
+   "venue": "Contemporary Educational Psychology",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f89a705f72fc4a0520a0430833e2a9ee10c66a86",
+   "tldr": "Regression analysis revealed that students’ course-specific self-efficacy and characteristics of planned study events were significantly associated withStudents’ behavioral engagement related to how well students implemented their study plans.",
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3013864041",
+   "doi": "https://doi.org/10.22342/jme.11.2.10282.167-180",
+   "title": "STUDENT ENGAGMENT AND MATH TEACHERS SUPPORT",
+   "year": 2020,
+   "cited_by": 99,
+   "authors": [
+    "Tahani Salman Alangari",
+    "Beth Winfrey Shindel"
+   ],
+   "venue": "Journal on Mathematics Education",
+   "type": "article",
+   "abstract": "This study aimed to investigate the factors that influence student engagement in mathematics classes. It explored the relationship among emotional, organizational, and instructional support and the impacts of characteristics of teacher, such as years of experience, and sexual orientation, on student engagement. Data were taken from the Consortium for Political and Social Research. The study was involved mathematics teachers and encompassed three years of data collection and observation. Data were collected first hand through classroom observations and student–teacher surveys. In this study, ANOVA, t-test, and partial correlation were employed to evaluate the relationships among the study variables based on participants’ responses. The relationship between student engagement and instructional support weakened after controlling for emotional and organizational support. However, instructional support continued to significantly influence student engagement. In addition, results showed a significant difference in student engagement attributed to the teacher’s gender. Results revealed the interaction between gender and years of experience significantly influenced student engagement, which was in favor of female teachers.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2ff26af16a863fbc33c99c1be3aa15b76348368c",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://ejournal.unsri.ac.id/index.php/jme/article/download/10282/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4382583182",
+   "doi": "https://doi.org/10.1007/s10648-023-09795-5",
+   "title": "Stimulating Elementary School Students’ Self-Regulated Learning Through High-Quality Interactions and Relationships: A Narrative Review",
+   "year": 2023,
+   "cited_by": 98,
+   "authors": [
+    "Niels J. de Ruig",
+    "Peter F. de Jong",
+    "Marjolein Zee"
+   ],
+   "venue": "Educational Psychology Review",
+   "type": "review",
+   "abstract": "One of the most important competencies to become a life-long learner is considered to be self-regulated learning (SRL). In this narrative review study, we describe research on the relationships between classroom- and dyad-level student-teacher interactions and the components of elementary students’ SRL. These components include metacognition and the regulation of cognition, motivation, behavior, and emotions. Three electronic databases were examined, which resulted in 30 studies that met our eligibility criteria. The results suggest that both well-organized and emotionally supportive classroom climates, in addition to high-quality instructional support, are associated with students’ metacognition. Results also show that associations between classroom-level interactions and the components of SRL that tap students’ behaviors and motivation are mixed. In contrast, at the dyad-level, higher quality teacher-student interactions were consistently found to be related to the motivational component of SRL. We also found a positive relationship with metacognition, but at the dyad level studies on the other components of SRL were hardly available. The review revealed a number of gaps in research on SRL, such as the paucity of studies on the regulation of cognitions and emotions, the overreliance on self-reports in the measurement of SRL, and the absence of cross-cultural research.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a017e7746e644ba4561416124e8fcda3d7e26f78",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10648-023-09795-5.pdf"
+  }
+ ]
+}

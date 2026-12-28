@@ -142,3 +142,39 @@ table.fftmap { border-collapse: collapse; width: 100%; font-size: .88rem; }
 .stage { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 4px 14px 10px; }
 .stage h3 { font-size: .95rem; }
 .icite { white-space: nowrap; }
+
+/* Domains, tracks, evidence */
+.track { margin-top: 2.2rem; }
+.track h2 a { color: inherit; text-decoration: none; } .track h2 a:hover { text-decoration: underline; }
+.dgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; margin-top: 12px; }
+.dcard { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--accent); border-radius: 8px; padding: 10px 16px 12px; text-decoration: none; color: inherit; }
+.dcard:hover { box-shadow: 0 2px 10px rgba(0,0,0,.07); }
+.dcard h3 { margin: 6px 0; font-size: 1.05rem; } .dcard p { font-size: .9rem; margin: 4px 0; color: var(--muted); }
+.dcard-math { border-top-color: var(--math); } .dcard-gen { border-top-color: var(--gen); } .dcard-ev { border-top-color: #5b3d99; }
+.dcard .fw { font-size: .75rem; color: var(--muted); }
+.dchip { display: inline-block; font-size: .8rem; padding: 2px 9px; margin: 2px; border-radius: 4px; text-decoration: none; border-left: 4px solid; }
+.dc-math { border-color: var(--math); background: var(--math-bg); color: #7c2d12; }
+.dc-gen { border-color: var(--gen); background: var(--gen-bg); color: #1e293b; }
+.dchip:hover { text-decoration: underline; }
+.counterpart { font-size: .92rem; }
+dl.fwlist { margin: 0; font-size: .85rem; } .fwlist dt { font-weight: 600; margin-top: 6px; } .fwlist dd { margin: 0; color: var(--muted); }
+.cov { font-size: .85rem; background: #f6f7f4; padding: 8px 10px; border-radius: 6px; }
+table.mtable { border-collapse: collapse; width: 100%; font-size: .9rem; }
+.mtable th { text-align: left; font-size: .72rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); background: #f3f4f1; padding: 8px 10px; }
+.mtable td { padding: 9px 10px; border-top: 1px solid var(--line); vertical-align: top; }
+.mtable td.tname { width: 18%; } .mtable td.srcs { width: 22%; font-size: .82rem; }
+.mtable tr.r-math td.tname { box-shadow: inset 4px 0 0 var(--math); } .mtable tr.r-gen td.tname { box-shadow: inset 4px 0 0 var(--gen); }
+.mtable tr.r-other td.tname { box-shadow: inset 4px 0 0 #cbd5e1; }
+.extool { font-weight: 600; }
+.xwalk tr.r-math td.on { background: var(--math-bg); color: var(--math); } .xwalk tr.r-gen td.on { background: var(--gen-bg); color: var(--gen); }
+.xwalk thead th a { color: inherit; text-decoration: none; }
+.implications { background: #f3f0fa; border: 1px solid #dcd3ef; border-radius: 8px; padding: 2px 18px 8px; margin-top: 2rem; }
+.implications h2 { font-size: 1.1rem; color: #5b3d99; margin-top: .9rem; }
+table.covtable { border-collapse: collapse; width: 100%; font-size: .88rem; }
+.covtable th { text-align: left; font-size: .72rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); background: #f3f4f1; padding: 8px 10px; }
+.covtable td { padding: 9px 10px; border-top: 1px solid var(--line); vertical-align: top; }
+.covtable td:first-child { width: 26%; } .covtable td:nth-child(2) { width: 24%; }
+.lvl { display: inline-block; font-size: .72rem; font-weight: 700; padding: 1px 8px; border-radius: 3px; color: #fff; }
+.lvl-strong { background: #2f7d4f; } .lvl-partial { background: #b7791f; } .lvl-weak { background: #b91c1c; }
+.inds { font-size: .8rem; margin-top: 4px; }
+.idoms { margin-top: 6px; } .idoms .dchip { font-size: .72rem; }

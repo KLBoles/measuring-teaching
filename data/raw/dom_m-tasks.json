@@ -1,0 +1,1993 @@
+{
+ "id": "m-tasks",
+ "query": "((\"cognitive demand\" OR \"cognitively demanding\" OR \"high-level tasks\" OR \"rich tasks\" OR \"productive struggle\" OR \"task selection\" OR \"mathematical tasks\")) AND (mathematics OR math OR mathematical)",
+ "harvested": "2026-12-28",
+ "counts": {
+  "pst": 730,
+  "pst_measure": 207,
+  "outcomes": 456,
+  "recent": 445
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W1484109462",
+   "doi": "https://doi.org/10.1023/a:1024364304664",
+   "title": "Learning to pose mathematical problems: Exploring changes in preservice teachers' practices",
+   "year": 2003,
+   "cited_by": 462,
+   "authors": [
+    "Sandra M. Crespo"
+   ],
+   "venue": "Educational Studies in Mathematics",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4e84954b5e35f3630a237e402b44e8b3b842de59",
+   "tldr": null,
+   "influential": 39,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2011512932",
+   "doi": "https://doi.org/10.1016/j.learninstruc.2004.06.014",
+   "title": "Extending the conceptual change approach to mathematics learning and teaching",
+   "year": 2004,
+   "cited_by": 302,
+   "authors": [
+    "Stella Vosniadou",
+    "Lieven Verschaffel"
+   ],
+   "venue": "Learning and Instruction",
+   "type": "editorial",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2d30f97c358d00c7c30d619946c8ea734dc921e1",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2305885",
+   "doi": null,
+   "title": "TRACING THE ROOTS OF MATHEMATICS ANXIETY THROUGH IN-DEPTH INTERVIEWS WITH PRESERVICE ELEMENTARY TEACHERS",
+   "year": 1999,
+   "cited_by": 261,
+   "authors": [
+    "Karen M. Trujillo",
+    "Oakley D. Hadfield"
+   ],
+   "venue": "College student journal",
+   "type": "article",
+   "abstract": "Through administration of the Revised Mathematics Anxiety Rating Scale (R-MARS) to 50 preservice elementary teachers, the five most mathematically anxious were identified. Each of the five identified participants was interviewed with regard to her mathematics experiences in elementary school, high school, college, and family setting. Their perceptions as to the causes of their specific anxieties about mathematics were expressed. Their future plans to deal with their anxieties about teaching mathematics when they join the teaching profession were also voiced. Negative school experiences, lack of family support, and general test anxiety were trends found within the backgrounds of the participants. Despite their current apprehensions regarding the study and teaching of mathematics, most of the subjects were very confident and optimistic as to the possibility of setting aside their fears in order to develop into effective teachers of mathematics themselves. Over the past 25 years, mathematics anxiety has become a very popular research topic for both mathematics educators and educational psychologists. Mathematics anxiety has been defined as a state of discomfort which occurs in response to situations involving mathematical tasks which are perceived as threatening to self esteem (Cemen, 1987). In turn, these feelings of anxiety can lead to panic, tension, helplessness, fear, distress, shame, inability to cope, sweaty palms, nervous stomach, difficulty breathing, and loss of ability to concentrate (Cemen, 1987; Posamentier & Stepelman, 1990, p. 210). Although only a small proportion of persons suffer from a propensity to experience this condition, it is important to recognize how it can lead to a very debilitating state of mind. Those persons with severe cases of mathematics anxiety are limited in college majors and career choices. There is a particular concern in the case of elementary teachers, because it is has been reported that a disproportionately large percentage experience significant levels of mathematics anxiety (Buhlman & Young, 1982; Levine, 1996). This leads to doubts as to their potential effectiveness in teaching mathematics to young children (Trice & Ogden, 1986). According to Hadfield and McNeil (1994) the causes of mathematics anxiety can be divided into three areas: environmental, intellectual, and personality factors. Environmental factors include negative experiences in the classroom, parental pressure, insensitive teachers, mathematics pres",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W1995905626",
+   "doi": "https://doi.org/10.1007/s10857-007-9059-3",
+   "title": "Taken-as-shared: a review of common assumptions about mathematical tasks in teacher education",
+   "year": 2007,
+   "cited_by": 218,
+   "authors": [
+    "Anne Watson",
+    "John Healey Mason"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b7bd8bd5a26b8cf36a946990ba6c8783d7a2f05d",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2104261784",
+   "doi": "https://doi.org/10.1007/s11858-015-0705-4",
+   "title": "Teacher professional knowledge and classroom management: on the relation of general pedagogical knowledge (GPK) and classroom management expertise (CME)",
+   "year": 2015,
+   "cited_by": 208,
+   "authors": [
+    "Johannes König",
+    "Charlotte Krämer"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3f1551f61c55c4613b6865b0936b30d483d11727",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3044080266",
+   "doi": "https://doi.org/10.1016/j.tate.2020.103146",
+   "title": "Between authenticity and cognitive demand: Finding a balance in designing a video-based simulation in the context of mathematics teacher education",
+   "year": 2020,
+   "cited_by": 157,
+   "authors": [
+    "Elias Codreanu",
+    "Daniel Sommerhoff",
+    "Sina A. Huber",
+    "Stefan Ufer",
+    "Tina Seidel"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "A key challenge for teachers is the on-the-fly assessment of student learning. Video-based simulations may provide a tool for measuring assessment skills and a basis for learning environments in teacher education. Based on the framework for teaching practice by Grossman et al. (2009), considerations for designing video-based simulations that balance authenticity and cognitive demand are derived. Results show that participants perceived the developed simulation as authentic, were mostly able to rank students according to their overall mathematical argumentation skills and showed potential for learning in their detailed assessment of students. Thus, results indicate the internal validity of the video-based simulation.",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "outcomes",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d162e9bcf8225cd3e9785ed2bd8d3dccf9e088f9",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S0742051X20313378/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2296966644",
+   "doi": "https://doi.org/10.1007/s10857-016-9345-z",
+   "title": "Research on mathematics teachers as partners in task design",
+   "year": 2016,
+   "cited_by": 156,
+   "authors": [
+    "Keith Jones",
+    "Birgit Pepin"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "editorial",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/37bcdc14fd4c5d49ff2b9ee802f2d2092afedf50",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007%2Fs10857-016-9345-z.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2521436371",
+   "doi": "https://doi.org/10.1093/acprof:oso/9780198723066.001.0001",
+   "title": "Proving in the Elementary Mathematics Classroom",
+   "year": 2016,
+   "cited_by": 150,
+   "authors": [
+    "Andreas J. Stylianides"
+   ],
+   "venue": "Oxford University Press eBooks",
+   "type": "book",
+   "abstract": "Proving in the Elementary Mathematics Classroom addresses a fundamental problem in children's learning that has received relatively little research attention: Although proving and related concepts (e.g., proof, argumentation, conjecturing) are core to mathematics as a sense-making activity, they currently have a marginal place in elementary classrooms internationally. This book takes a step toward addressing this problem by examining how the place of proving in elementary students' mathematical work can be elevated through the purposeful design and implementation of mathematics tasks, specifically proving tasks. In particular, the book draws on relevant research and theory and classroom episodes with 8–9-year-olds from England and the United States to examine different kinds of proving tasks and the proving activity they can help generate in the elementary classroom. It examines further the role of elementary teachers in mediating the relationship between proving tasks and proving activity, including major mathematical and pedagogical issues that can arise for them as they implement each kind of proving task in the classroom. In addition to its research contribution in the intersection of the scholarly areas of teaching/learning proving and task design/implementation, the book has important implications for teaching, curricular resources, and teacher education. For example, the book identifies different kinds of proving tasks whose balanced representation in the mathematics classroom and in curricular resources can support a rounded set of learning experiences for elementary students related to proving. It identifies further important mathematical ideas and pedagogical practices related to proving that can be studied in teacher education.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1bc201024be98738b84b05cc9082062b2393c373",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2583781821",
+   "doi": "https://doi.org/10.17943/etku.288488",
+   "title": "TERS YÜZ SINIF MODELİ ÇERÇEVESİNDE GERÇEKLEŞTİRİLMİŞ ÇALIŞMALARA BİR BAKIŞ: İÇERİK ANALİZİ",
+   "year": 2017,
+   "cited_by": 143,
+   "authors": [
+    "Veysel Demirer",
+    "Betül Aydın"
+   ],
+   "venue": "Eğitim Teknolojisi Kuram ve Uygulama",
+   "type": "article",
+   "abstract": "Flipped classroom model is an instructional and pedagogical strategy which aims to make the time spent in the classroom productive. Learners in this model are engaged in basic level activities such as getting information at home, and they do the other high level tasks such as practice, problem solving and creativity in the classroom thanks to teacher’s guidance. In this study, the studies focusing on flipped classroom model and conducted in the period between 2011 and 2015 were analyzed through content analysis method by means of various databases. In this regard, 29 theses and 61 articles were analyzed by the researchers under 7 different categories which are theoretical dimension, sampling, discipline, research method, tools used in the implementation process, variables, and pedagogical outcomes. As a result of the analysis, it was concluded that the studies conducted on flipped classroom model are mainly based upon constructivist approach. These studies also basically focused more on university students and the discipline of mathematics and foreign language, and most of the studies adopted qualitative research methods. Additionally, the variables of academic achievement, student participation, and student/teacher opinions were frequently researched. Moreover, while it was found out that the model has the pedagogical outcomes of academic achievement, student participation, motivation, and self-sufficiency perception, no enough evidence could be found regarding the effects of this model on high level skills. The findings obtained from the study are expected to contribute to the studies conducted on flipped classroom model in different aspects.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8e299232cfc37728540f9d3b81fa14b9f8e1edc0",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://dergipark.org.tr/tr/download/article-file/272737"
+  },
+  {
+   "openalex": "https://openalex.org/W2141259042",
+   "doi": "https://doi.org/10.1007/s11858-007-0054-z",
+   "title": "Investigations and explorations in the mathematics classroom",
+   "year": 2007,
+   "cited_by": 122,
+   "authors": [
+    "João Pedro da Ponte"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ac685a0a570b04a0cab169b2dd27a33cd929dd12",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://repositorio.ulisboa.pt/bitstreams/594ba7a4-1ca6-45bd-a222-c6380ad5cb35/download"
+  },
+  {
+   "openalex": "https://openalex.org/W2068616456",
+   "doi": "https://doi.org/10.1007/s10649-011-9335-0",
+   "title": "From visual reasoning to logical necessity through argumentative design",
+   "year": 2011,
+   "cited_by": 111,
+   "authors": [
+    "Naomi Prusak",
+    "Rina Hershkowitz",
+    "Baruch B. Schwarz"
+   ],
+   "venue": "Educational Studies in Mathematics",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/db0e312b0add2a797b2e6fe104b90948038276b5",
+   "tldr": "It is shown that the design of the task entailed argumentation which first relied on intuition, then intertwined the activities of conjecturing and checking conjectures by means of various hypotheses-testing devices, leading to a conflict between conjectures and the outcome of the manipulation of DG software.",
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2179597692",
+   "doi": "https://doi.org/10.1007/s13394-015-0148-9",
+   "title": "Teachers’ selection and enactment of mathematical problems from textbooks",
+   "year": 2015,
+   "cited_by": 101,
+   "authors": [
+    "Ji‐Won Son",
+    "Ok-Kyeong Kim"
+   ],
+   "venue": "Mathematics Education Research Journal",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/10936e6d1b700f92fd926f628c61084c161dd1c3",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3175532607",
+   "doi": "https://doi.org/10.1016/j.lcsi.2021.100536",
+   "title": "“You really brought all your feelings out” – Scaffolding students to identify the socio-emotional and socio-cognitive challenges in collaborative learning",
+   "year": 2021,
+   "cited_by": 98,
+   "authors": [
+    "Piia Näykki",
+    "Jaana Isohätälä",
+    "Sanna Järvelä"
+   ],
+   "venue": "Learning, Culture and Social Interaction",
+   "type": "article",
+   "abstract": "The aim of this study is to explore how students experience and describe socio-cognitive and socio-emotional challenges in collaborative learning. The participants (N = 20) were teacher education students whose collaborative learning was supported with a designed regulation macro script during a six-week mathematics course. The purpose of the script was to provide structured phases during the collaborative learning tasks for the group members to plan, monitor, and evaluate their workings. The video data of groups' face-to-face work was collected and analysed by focusing on the different types of challenges the groups experienced and the types of challenges they described during the scripted interaction. The results indicate that the groups experienced more socio-cognitive challenges than socio-emotional challenges. The script provided them a moment to verbalize their emotional experiences, name the emotions (i.e. frustration), and attribute the challenges and emotions more precisely than during their mathematical task. The intertwining characteristics of socio-cognitive and socio-emotional challenges were observable. Collaborative learning can be challenging for groups, and thus, the knowledge of and the ability to implement practices for becoming aware of challenges can provide a direction for students to progress towards more productive collaboration.",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e27c4cbf15376fef594dc89a61de22b6c298d0b6",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://doi.org/10.1016/j.lcsi.2021.100536"
+  },
+  {
+   "openalex": "https://openalex.org/W1997623043",
+   "doi": "https://doi.org/10.1080/13803610903444659",
+   "title": "Socially shared metacognition of pre-service primary teachers in a computer-supported mathematics course and their feelings of task difficulty: a case study",
+   "year": 2009,
+   "cited_by": 92,
+   "authors": [
+    "Tarja-Riitta Hurme",
+    "Kaarina Merenluoto",
+    "Sanna Järvelä"
+   ],
+   "venue": "Educational Research and Evaluation",
+   "type": "article",
+   "abstract": "Collaborative learning assumes that knowledge is constructed through negotiation and discussion. This exploratory study focuses on 2 groups of 3 pre-service primary teachers solving 2 mathematical tasks in a text-based and asynchronous WorkMates learning environment. This case study describes the group processes, and the different patterns of group interaction are analyzed. The assumption is that the process of socially shared metacognition is especially effective in learning how to solve problems in groups. Socially shared metacognition emerges when a group member regulates a group's problem-solving process and the other group members react to the initiative. Individuals' retrospectively reported feelings of difficulty during the task are taken as a measure to show whether group interactions contribute to individual learning. The results suggest that, when socially shared metacognition emerges, individuals' feelings of difficulty decrease. Important is that individual group members with adequate (meta)cognitive skills take the initiative and other members react upon it. Suggestions for future research are discussed.",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b68fddae7a6c90f9216cece39ea96e90c3316acc",
+   "tldr": "This exploratory study focuses on 2 groups of 3 pre-service primary teachers solving 2 mathematical tasks in a text-based and asynchronous WorkMates learning environment and suggests that, when socially shared metacognition emerges, individuals' feelings of difficulty decrease.",
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2059526198",
+   "doi": "https://doi.org/10.1007/bf03217565",
+   "title": "Cas-enabled technologies as ‘agents provocateurs’ in teaching and learning mathematical modelling in secondary school classrooms",
+   "year": 2010,
+   "cited_by": 91,
+   "authors": [
+    "Vince Geiger",
+    "Rhonda M. Faragher",
+    "Merrilyn Goos"
+   ],
+   "venue": "Mathematics Education Research Journal",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bafe10b62d927d1db1a47fd71e9bc4b2361598be",
+   "tldr": "Analysis of a one year study of three secondary school classrooms indicates that CAS enabled technologies have a role to play as provocateurs of productive student-student-teacher interaction in both small group and whole class settings.",
+   "influential": 1,
+   "oa_pdf": "http://espace.library.uq.edu.au/view/UQ:253228/UQ253228_OA.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2991746837",
+   "doi": "https://doi.org/10.65214/2164-7992.1298",
+   "title": "The Rights of the Learner: A Framework for Promoting Equity through Formative Assessment in Mathematics Education",
+   "year": 2017,
+   "cited_by": 88,
+   "authors": [
+    "Crystal Anne Kalinec-Craig"
+   ],
+   "venue": "Democracy & Education",
+   "type": "article",
+   "abstract": "An elementary mathematics teacher once argued that she and her students held four Rights of the Learner in the classroom: (1) the right to be confused; (2) the right to claim a mistake; (3) the right to speak, listen and be heard; and (4) the right to write, do, and represent only what makes sense. Written as an emerging framework to promote equity in the mathematics classroom through divergent formative assessment, the RotL assumes that students can take more explicit ownership of their learning, both in writing and in oral communication. Foregrounded in the literature, this paper discusses how the RotL can help children and teachers to embrace productive struggle and mistakes as valuable steps in the process of learning mathematics (and learning to teach mathematics). The paper also frames the RotL with divergent formative assessment as a tangible means of honoring students’ mathematical resources (e.g., native language, out-of-school knowledge and experiences) to help all students learn mathematics. The paper also presents the experiences of a mathematics teacher educator as she learned about and incorporated the RotL with her prospective elementary mathematics teachers in a university methods course. Implications for mathematics education and teacher education are discussed.",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ce35a5270c561186461508850ab5b2b67d33d297",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://democracyeducationjournal.org/cgi/viewcontent.cgi?article=1298&context=home"
+  },
+  {
+   "openalex": "https://openalex.org/W4402970290",
+   "doi": "https://doi.org/10.1007/s40751-024-00155-8",
+   "title": "Pre-Service Teachers’ Approaches in Solving Mathematics Tasks with ChatGPT",
+   "year": 2024,
+   "cited_by": 82,
+   "authors": [
+    "Norbert Noster",
+    "Sebastian Gerber",
+    "Hans-Stefan Siller"
+   ],
+   "venue": "Digital Experiences in Mathematics Education",
+   "type": "article",
+   "abstract": "The use of large language models like ChatGPT is widely discussed for educational purposes. Using this technology requires teachers to have appropriate competences that incorporate knowledge of how to make use of this technology. In this study, we investigate pre-service teachers’ knowledge through the lens of the KTMT model (“Knowledge for Teaching Mathematics with Technology” model), a domain-specific variant of the TPACK-model. One component is represented in mathematical fidelity as knowledge of the mathematical accuracy of the technology, which in case of large language models is of special interest, as it may produce erroneous but plausible-sounding information. Furthermore, prompting techniques are of interest as technological knowledge, which influence mathematical fidelity. For this study, eleven pre-service teachers were asked to solve four different mathematical tasks with the help of ChatGPT. The chatlogs and information provided in an interview after working on the tasks are analyzed using qualitative content analysis. Results show that both correct and incorrect answers were produced for all tasks. The rate of pre-service teachers providing an incorrect answer is high when having been presented with an incorrect answer generated by the large language model. Despite having access to ChatGPT as a tool, many of the participants were not able to provide correct answers to all tasks. Furthermore, the mathematical fidelity was often over- and, in some cases, underrated. The mathematical knowledge seems to have changed while working with ChatGPT. Based on the applied prompting techniques, the pre-service teachers showed a deficiency in technological knowledge.",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5976983a7197c972ba676e4fee684084839b4a27",
+   "tldr": "This study investigates pre-service teachers’ knowledge through the lens of the KTMT model (“Knowledge for Teaching Mathematics with Technology” model), a domain-specific variant of the TPACK-model, a domain-specific variant of the TPACK-model that represents in mathematical fidelity as knowledge of the mathematical accuracy of the technology.",
+   "influential": 4,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s40751-024-00155-8.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2043236490",
+   "doi": "https://doi.org/10.1016/j.tate.2009.03.022",
+   "title": "Mathematics for teaching: A form of applied mathematics",
+   "year": 2009,
+   "cited_by": 75,
+   "authors": [
+    "Gabriel J. Stylianides",
+    "Andreas J. Stylianides"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f16428eeee5f00cadab6e8ddc17193debfb62664",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2990534844",
+   "doi": "https://doi.org/10.1007/s10857-019-09451-2",
+   "title": "Developing prospective teachers’ noticing and notions of productive struggle with video analysis in a mathematics content course",
+   "year": 2019,
+   "cited_by": 71,
+   "authors": [
+    "Hiroko Kawaguchi Warshauer",
+    "Christina Starkey",
+    "Christine A. Herrera",
+    "Shawnda Smith"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/95bc03e0505617104c7180db00175e4bbb29c26d",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2944950920",
+   "doi": "https://doi.org/10.1016/j.ijer.2019.05.003",
+   "title": "Learning to pose collaborative mathematics problems with secondary prospective teachers",
+   "year": 2019,
+   "cited_by": 71,
+   "authors": [
+    "Sandra M. Crespo",
+    "Frances K. Harper"
+   ],
+   "venue": "International Journal of Educational Research",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8649e0ba8116a2462fc54a3f6497438636b5c97f",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2048881825",
+   "doi": "https://doi.org/10.1007/s10857-009-9129-9",
+   "title": "Developing teachers’ knowledge of students as learners of mathematics through structured interviews",
+   "year": 2009,
+   "cited_by": 69,
+   "authors": [
+    "Oliver F. Jenkins"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e90edf696178da859c0f9aa41e9e691534f5b9d4",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2163597092",
+   "doi": "https://doi.org/10.1007/s10857-006-4084-1",
+   "title": "The Role of Content Knowledge and Problem Features on Preservice Teachers’ Appraisal of Elementary Mathematics Tasks",
+   "year": 2006,
+   "cited_by": 69,
+   "authors": [
+    "Helena P. Osana",
+    "Guy L. Lacroix",
+    "Bradley J. Tucker",
+    "Chantal Desrosiers"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/81b10f22c39c6dc463d7da61cd5ab0da1bca637d",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2772881556",
+   "doi": "https://doi.org/10.1007/978-3-319-66659-4_14",
+   "title": "Mathematical Modeling and Culturally Relevant Pedagogy",
+   "year": 2017,
+   "cited_by": 67,
+   "authors": [
+    "Cynthia Oropesa Anhalt",
+    "Susan Staats",
+    "Ricardo Cortez",
+    "Marta Civil"
+   ],
+   "venue": "Innovations in Science Education and Technology",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/33c35a9e06e5116f8a19ba3bd84aa0368388a06f",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2594765638",
+   "doi": "https://doi.org/10.1007/s10763-017-9807-5",
+   "title": "Identifying Competency Demands in Mathematical Tasks: Recognising What Matters",
+   "year": 2017,
+   "cited_by": 67,
+   "authors": [
+    "Andreas Pettersen",
+    "Guri Anne Nortvedt"
+   ],
+   "venue": "International Journal of Science and Mathematics Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2c632a3fd4eac1fa753bd1f409d46b851eaf2300",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://hdl.handle.net/10852/59790"
+  },
+  {
+   "openalex": "https://openalex.org/W1898316590",
+   "doi": "https://doi.org/10.1007/s10857-015-9311-1",
+   "title": "Opportunities for learning given to prospective mathematics teachers: between ritual and explorative instruction",
+   "year": 2015,
+   "cited_by": 66,
+   "authors": [
+    "Einat Heyd‐Metzuyanim",
+    "Michal Tabach",
+    "Talli Nachlieli"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c554c6c4750db35773c15d6ebb1f1f4565529ec5",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1985573085",
+   "doi": "https://doi.org/10.1007/s10649-013-9516-0",
+   "title": "Sociomathematical and mathematical norms related to definition in pre-service primary teachers’ discourse",
+   "year": 2013,
+   "cited_by": 63,
+   "authors": [
+    "Victoria Sánchez",
+    "Mercedes García"
+   ],
+   "venue": "Educational Studies in Mathematics",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3eab47f0b34c0acf0f45003d54520874d5fa5a65",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1837065977",
+   "doi": "https://doi.org/10.1007/s10857-015-9330-y",
+   "title": "Prospective elementary teachers’ responses to unanticipated incorrect solutions to problem-solving tasks",
+   "year": 2015,
+   "cited_by": 59,
+   "authors": [
+    "Allyson Hallman-Thrasher"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2f4adaa8d0d0a79d536ebc6b8dd1ec29991ef4be",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2068745080",
+   "doi": "https://doi.org/10.1086/651194",
+   "title": "Teaching Mathematics as Deliberate Practice through Public Lessons",
+   "year": 2010,
+   "cited_by": 56,
+   "authors": [
+    "Xue Han",
+    "Lynn Webster Paine"
+   ],
+   "venue": "The Elementary School Journal",
+   "type": "article",
+   "abstract": "In this article we examine the activities of 2 public lessons prepared and conducted by a group of elementary school teachers in China. We employ the conceptual lens of deliberate practice to understand how the public lesson activities possibly contributed to improvement of the teachers' knowledge and instructional performance. We found that teaching mathematics as deliberate practice through public lessons gave the teachers an opportunity to refine their instruction in 3 core aspects that included designing appropriate mathematical tasks for students, teaching the difficult mathematical idea, and using mathematically, pedagogically appropriate language.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b477753cee80d0e74819f70e8240cb1efc28403e",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2013329380",
+   "doi": "https://doi.org/10.1007/s10857-011-9181-0",
+   "title": "Prediction assessments: Using video-based predictions to assess prospective teachers’ knowledge of students’ mathematical thinking",
+   "year": 2011,
+   "cited_by": 55,
+   "authors": [
+    "Anderson Norton",
+    "Andrea V. McCloskey",
+    "Rick A. Hudson"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3cd4e508de3342ec020a8fb7ecafcba280228c1e",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1858246396",
+   "doi": null,
+   "title": "The Hidden Strand of Mathematical Proficiency: Defining and Assessing for Productive Disposition in Elementary School Teachers' Mathematical Content Knowledge",
+   "year": 2012,
+   "cited_by": 54,
+   "authors": [
+    "John Zig Michael Siegfried"
+   ],
+   "venue": "eScholarship (California Digital Library)",
+   "type": "dissertation",
+   "abstract": "Teachers' mathematical content knowledge is one of the most important constructs considered by researchers studying elementary mathematics education (Fennema & Franke, 1992). One component of mathematical content knowledge that is complicated, ill-defined, and oft-ignored is productive disposition, defined as the \"habitual inclination to see mathematics as sensible, useful, and worthwhile, coupled with a belief in diligence and one's own efficacy\" (NRC, 2001, p. 116). In this dissertation I undertook two separate but related studies about the productive dispositions of K???3 elementary school teachers to better understand the construct. In Study 1, my overarching research question was What differences in evidence for productive disposition can be found through the analysis of teachers' engagement in a mathematical task? To answer this question, I assessed for differences and highlighted what might be taken as evidence for teachers' holding strong productive dispositions among 136 preservice and in-service K???3 teachers who worked on a challenging mathematical task in focus groups. Building from the mathematics education literature and the focus-group data, I created a list of potential productive-disposition indicators. In Study 2, my overarching question was What evidence for productive disposition is self-reported by teachers who have been identified as having strong productive dispositions? I observed 10 of the in-service elementary school teachers who had participated in Study 1 while they engaged in several mathematical tasks. These teachers were also asked to complete a mathematical autobiography and were interviewed individually. My purpose was to verify with the participants my interpretation of the indicators they exhibited when working on the mathematical tasks and to identify others not recognized in the analysis. Seven productive-disposition traits resonated with all 10 of the teachers, and 3 new traits arose from our discussions. I conclude by discussing why mathematics educators and mathematics teachers should care about productive dispositions.",
+   "groups": [
+    "pst"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3137479449",
+   "doi": "https://doi.org/10.1007/s10857-021-09490-8",
+   "title": "Balancing competing demands: Enhancing the mathematical problem posing skills of prospective teachers through a mathematical letter writing initiative",
+   "year": 2021,
+   "cited_by": 52,
+   "authors": [
+    "Aisling Leavy",
+    "Máiréad Hourigan"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3a285347840f50a3facdcce1a498b5ee17275455",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4300505034",
+   "doi": null,
+   "title": "Mathematical Knowledge for Teaching Teachers: The Mathematical Work of and Knowledge Entailed by Teacher Education.",
+   "year": 2010,
+   "cited_by": 52,
+   "authors": [
+    "Deborah Zopf"
+   ],
+   "venue": "Deep Blue (University of Michigan)",
+   "type": "dissertation",
+   "abstract": "This dissertation investigates the mathematical work and knowledge demands of this work to teach mathematics to teachers. The last 20 years have seen progress in the study of the specialized knowledge of mathematics needed for the work of teaching, as well as much discussion about the importance of strengthening teachers’ mathematical preparation. However, less attention has been paid to the mathematical work and the knowledge demands of the work for those who must teach the courses, write textbooks, or develop programs to help teachers learn mathematics. This study investigated the work of teaching teachers and the mathematical knowledge entailed by that work. The overarching question of the study is: What is the work of teaching teachers mathematics and what are the mathematical knowledge demands entailed by this work? Two sub-questions are: • What are some of the key tasks of teaching mathematical knowledge for teaching that are involved in teaching teachers mathematics? • What are the mathematical knowledge demands entailed by teaching teachers mathematics? This study examines the teaching of two mathematics teacher educators, educators significantly different in professional training. Their students are different. One teaches in-service teachers. The other teaches student teachers. The contrasting sites provided data to probe recurrent tasks and demands of the work of teaching mathematics to teachers. First, I identified several task domains within the work of both teacher educators. Three appeared to be central: selecting interpretations and representations, selecting examples, and managing mathematical tasks. Four cases of teaching, two from each teacher educator were analyzed for elements of these task domains. Based on my cross case analysis I differentiate elements that seemed to be consistent and idiosyncratic across the cases. I proposed a framework for the study of the work of teacher education. Second, I examined the mathematical work of these cases for the mathematical knowledge demands. I proposed a domain of mathematical knowledge, mathematical knowledge for teaching teachers (MKTT), discussed distinctive qualities of MKTT that appeared to characterize the ways MKTT is held and used for the work of teacher education.",
+   "groups": [
+    "pst"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4281639597",
+   "doi": "https://doi.org/10.1007/s10649-022-10155-3",
+   "title": "The Framework for Posing Elementary Mathematics Problems (F-PosE): Supporting Teachers to Evaluate and Select Problems for Use in Elementary Mathematics",
+   "year": 2022,
+   "cited_by": 51,
+   "authors": [
+    "Aisling Leavy",
+    "Máiréad Hourigan"
+   ],
+   "venue": "Educational Studies in Mathematics",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9033f2a0b6325e5c4bd78f2a1e9b739fa5a27705",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1558000745",
+   "doi": null,
+   "title": "Context-based mathematics tasks in Indonesia : Toward better practice and achievement",
+   "year": 2015,
+   "cited_by": 51,
+   "authors": [
+    "Ariyadi Wijaya"
+   ],
+   "venue": "Utrecht University Repository (Utrecht University)",
+   "type": "dissertation",
+   "abstract": "The Indonesian national curriculum mandates that mathematics education must be relevant to the needs of life and should offer students opportunities to develop the ability to apply their knowledge in society. Furthermore, there are educational movements in Indonesia that promote the application of mathematics and place a premium on using context-based tasks; see the projects Pendidikan MatematikaRealistik Indonesia (Indonesian Realistic Mathematics Education) and Pembelajaran Kontekstual (Contextual Teaching and Learning). Nevertheless, the results of the Programme for International Student Assessment (PISA) studies showed that Indonesian students have poor performance on context-based tasks. Therefore, this PhD research was aimed to get a better insight into the teaching and learning of context-based mathematics tasks in Indonesia. For this research four studies were carried out. The first studyinvestigated what difficulties Indonesian students experience when solving context-based tasks. For this purpose, an error analysis was conducted for which a framework was developed on the basis of Newman’s error categories and the stages of problem modeling. The error analysis revealed that Indonesian students mostly had difficulties with comprehending context-based tasks and transforming a task into a mathematical problem. To identify possible reasons for these difficulties, in the second and third studyit was investigated whatopportunity-to-learn to solve context-based tasks is offered in Indonesian mathematics textbooks and teachers’ teaching practice. It was found that the students’ difficulties corresponded to the opportunity-to-learn the students got. It was revealed that the Indonesian textbooks contain only a very low number of context-based tasks. Moreover, most of these tasks contain precisely the information that is needed to solve atask. Thus, students do not get experience in selecting relevant information. With respect to students’ difficulty in transforming real-world problems into a mathematical problem, it was found that most context-based tasks in Indonesian textbooks used camouflage contexts and provided explicit suggestions about the mathematical procedure for solvingthe tasks. Finally, in the fourth study it was investigated how the performance of Indonesian students on context-based tasks can be improved. In a field experiment,students were provided with opportunity-to-learn which comprisedtwo components: a set of context-based tasks and a co",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4210533407",
+   "doi": "https://doi.org/10.1007/s13394-022-00409-x",
+   "title": "Pre-service teachers’ preparations for designing and implementing creativity-directed mathematical tasks and instructional practices",
+   "year": 2022,
+   "cited_by": 50,
+   "authors": [
+    "Ali Biçer",
+    "Aysenur Bicer",
+    "Celal Perihan",
+    "Yujin Lee"
+   ],
+   "venue": "Mathematics Education Research Journal",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2e25de0ea1517f1956e6c9da6832e4344096f408",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4309081615",
+   "doi": "https://doi.org/10.1007/s11858-022-01432-9",
+   "title": "Tracing mathematics engagement in the first year of high school: relationships between prior experience, observed support, and task-level emotion and motivation",
+   "year": 2022,
+   "cited_by": 49,
+   "authors": [
+    "James A. Middleton",
+    "Adi Wiezel",
+    "Amanda Jansen",
+    "Ethan P. Smith"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "We examined the relationships between different aspects of mathematics engagement for 285 students in their first year of high school in the United States. Path Analyses were used to trace the relationships between students’ self-reported prior motivation and appraisals of control and value of mathematics, perceptions of teacher support and peer support. These variables and observed teacher and peer support as coded from video by researchers, were examined as potentially impacting students’ self-reported in-the moment affect and task-level control and value appraisals Our results showed three key contributions. First, significant paths corresponded to relationships predicted by Control Value Theory (CVT) across a particularly robust set of variables and over the course of their first semester in high school. Second, results added further nuance by considering the objects that students’ in-the-moment emotions were directed toward, showing distinctions between positive and negative emotions directed at the mathematics task, students’ teachers and peers, and selves. Third, results more closely considered the impact of both observed and perceived aspect of support from peers and teachers in the classroom, in both its academic and social forms. Implications are discussed for theory and practice.",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3bef9ed9c0052d8c29004461655896408b885111",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s11858-022-01432-9.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3198449604",
+   "doi": "https://doi.org/10.1007/s10649-021-10093-6",
+   "title": "From speck to story: relating history of mathematics to the cognitive demand level of tasks",
+   "year": 2021,
+   "cited_by": 49,
+   "authors": [
+    "Desiree Agterberg",
+    "Ron Oostdam",
+    "Fred J. J. M. Janssen"
+   ],
+   "venue": "Educational Studies in Mathematics",
+   "type": "article",
+   "abstract": "It is a challenge for mathematics teachers to provide activities for their students at a high level of cognitive demand. In this article, we explore the possibilities that history of mathematics has to offer to meet this challenge. History of mathematics can be applied in mathematics education in different ways. We offer a framework for describing the appearances of history of mathematics in curriculum materials. This framework consists of four formats that are entitled speck, stamp, snippet, and story. Characteristic properties are named for each format, in terms of size, content, location, and function. The formats are related to four ascending levels of cognitive demand. We describe how these formats, together with design principles that are also derived from the history of mathematics, can be used to raise the cognitive level of existing tasks and design new tasks. The combination of formats, cognitive demand levels, and design principles is called the 4S-model. Finally, we advocate that this 4S-model can play a role in mathematics teacher training to enable prospective teachers to reach higher cognitive levels in their mathematics classrooms.",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/effbb6fc632dfffcec104d739cb87399b1c0126e",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10649-021-10093-6.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3196787860",
+   "doi": "https://doi.org/10.1007/s11858-021-01297-4",
+   "title": "Connectivity in support of student co-design of innovative mathematics curriculum trajectories",
+   "year": 2021,
+   "cited_by": 49,
+   "authors": [
+    "Birgit Pepin"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "The argument of this theoretical paper is that the existence and availability of suitable digital curriculum resources, accelerated by the recent pandemic, have required a revision of the pedagogical landscape in terms of ways in which students can be empowered to (co-)design their own curriculum trajectories. For this purpose, I argue, students need to be supported in considering many connections, to arrive at coherent trajectories. Based on complexity thinking and curriculum design with digital resources, I propose the concept of connectivity as a crucial principle for creating coherent curriculum trajectories. If students are to become the co-designers of their own curriculum, they need a frame that raises their awareness about the many connections to be made and that supports their capability for actually realizing them. Drawing strongly on my own work and related work by others, I analyse and illustrate the connections made by students, teachers and curriculum designers in their design of mathematics tasks, lessons and learning trajectories with digital resources. Results show that connections can be made at several levels, namely, at a social level, at a material level, at programme level, and at a didactical level. Leaning on systems thinking, connections can be systematically considered, which is likely to help students to enhance the coherence of their designs. I contend that a student-designed 'connected curriculum trajectory' is likely to become the focus of future research activities in innovative learning environments: this endeavor would connect aspects of curriculum, mathematical content, learning strategies of students, and the use of new technologies.",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bc15ff0baede8639440d102cfae3c32146244155",
+   "tldr": "It is contended that a student-designed ‘connected curriculum trajectory’ is likely to become the focus of future research activities in innovative learning environments: this endeavor would connect aspects of curriculum, mathematical content, learning strategies of students, and the use of new technologies.",
+   "influential": 1,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s11858-021-01297-4.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3135163038",
+   "doi": "https://doi.org/10.3389/feduc.2021.604568",
+   "title": "Selecting Mathematical Tasks for Assessing Student’s Understanding: Pre-Service Teachers’ Sensitivity to and Adaptive Use of Diagnostic Task Potential in Simulated Diagnostic One-To-One Interviews",
+   "year": 2021,
+   "cited_by": 48,
+   "authors": [
+    "Stephanie Kron",
+    "Daniel Sommerhoff",
+    "Maike Achtner",
+    "Stefan Ufer"
+   ],
+   "venue": "Frontiers in Education",
+   "type": "article",
+   "abstract": "Teachers’ diagnostic competences are regarded as highly important for classroom assessment and teacher decision making. Prior conceptualizations of diagnostic competences as judgement accuracy have been extended to include a wider understanding of what constitutes a diagnosis; novel models of teachers’ diagnostic competences explicitly include the diagnostic process as the core of diagnosing. In this context, domain-general and mathematics-specific research emphasizes the importance of tasks used to elicit student cognition. However, the role of (mathematical) tasks in diagnostic processes has not yet attracted much systematic empirical research interest. In particular, it is currently unclear whether teachers consider diagnostic task potential when selecting tasks for diagnostic interviews and how this relationship is shaped by their professional knowledge. This study focuses on pre-service mathematics teachers’ selection of tasks during one-to-one diagnostic interviews in live simulations. Each participant worked on two 30 mins interviews in the role of a teacher, diagnosing a student’s mathematical understanding of decimal fractions. The participants’ professional knowledge was measured afterward. Trained assistants played simulated students, who portrayed one of four student case profiles, each having different mathematical (mis-)conceptions of decimal fractions. For the interview, participants could select tasks from a set of 45 tasks with different diagnostic task potentials. Two aspects of task selection during the diagnostic processes were analyzed: participants’ sensitivity to the diagnostic potential, which was reflected in higher odds for selecting tasks with high potential than tasks with low potential, and the adaptive use of diagnostic task potential, which was reflected in task selection influenced by a task’s diagnostic potential in combination with previously collected information about the student’s understanding. The results show that participants vary in their sensitivity to diagnostic task potential, but not in their adaptive use. Moreover, participants’ content knowledge had a significant effect on their sensitivity. However, the effects of pedagogical content and pedagogical knowledge did not reach significance. The results highlight that pre-service teachers require further support to effectively attend to diagnostic task potential. Simulations were used for assessment purposes in this study, and they appear promising for this purpo",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ab80acdd4fca17a4e99dcfd8dbdd7ae7f4896a16",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://www.frontiersin.org/articles/10.3389/feduc.2021.604568/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3103055453",
+   "doi": "https://doi.org/10.3390/su12229656",
+   "title": "Creating Realistic Mathematics Tasks Involving Authenticity, Cognitive Domains, and Openness Characteristics: A Study with Pre-Service Teachers",
+   "year": 2020,
+   "cited_by": 48,
+   "authors": [
+    "Sara Paredes",
+    "María José Cáceres",
+    "José Manuel Diego-Mantecón",
+    "Teresa F. Blanco",
+    "José María Chamoso"
+   ],
+   "venue": "Sustainability",
+   "type": "article",
+   "abstract": "Creating mathematics tasks provide opportunities for students to develop their thinking, reasoning, communication, and creativity. This paper presents a study on teaching pre-service teachers to create realistic mathematics tasks in real contexts and amending them through an iterative process of analysis and refinement. The study was undertaken with pre-service teachers from two university training courses in Spain, undergraduate students from a primary teacher training course, and graduate students from an educational Master’s course. The students worked in groups to collaborate in the creation of the requested tasks and improvement of them based on critical thinking and creativity. The tasks were not only evaluated concerning their level of realism, but also regarding their level of authenticity, the cognitive domains involved, and their openness characteristic. These are the key characteristics related to environmental and sustainability aspects. The outcomes confirmed that the creation of realistic mathematics tasks was a challenge for future primary teachers; however, they were able to create tasks with high levels of cognitive domain, authenticity, and openness. This evidences, on the one hand, the difficulty that future teachers have in understanding the realism of a mathematics task, and, on the other, the possibilities offered by the task’s creation and the revision activity, which has educational implications and opens paths for future research.",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a98c8a6468fd48f2db5c9e009ab068d8a143b052",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://www.mdpi.com/2071-1050/12/22/9656/pdf?version=1605789983"
+  },
+  {
+   "openalex": "https://openalex.org/W1972319052",
+   "doi": "https://doi.org/10.1007/s10763-013-9413-0",
+   "title": "ASSESSING STRENGTHS AND WEAKNESSES OF TEACHER KNOWLEDGE IN ASIA, EASTERN EUROPE, AND WESTERN COUNTRIES: DIFFERENTIAL ITEM FUNCTIONING IN TEDS-M",
+   "year": 2013,
+   "cited_by": 47,
+   "authors": [
+    "Sigrid Blömeke",
+    "Ute Suhl",
+    "Martina Döhrmann"
+   ],
+   "venue": "International Journal of Science and Mathematics Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f241c13b7db1f33a69ce1411e09ee15d8df23094",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3031348198",
+   "doi": "https://doi.org/10.1007/s10857-020-09464-2",
+   "title": "“It was smart when:” Supporting prospective teachers’ noticing of students’ mathematical strengths",
+   "year": 2020,
+   "cited_by": 46,
+   "authors": [
+    "Crystal Anne Kalinec-Craig",
+    "Nicole A. Bannister",
+    "Diana Bowen",
+    "Lorraine Jacques",
+    "Sandra M. Crespo"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e69058b7fb56b14a65eb9a70ab29e7ccd98b8b12",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3032049912",
+   "doi": "https://doi.org/10.1007/s10857-020-09465-1",
+   "title": "Investigating peer-assessment strategies for mathematics pre-service teacher learning on formative assessment",
+   "year": 2020,
+   "cited_by": 44,
+   "authors": [
+    "Michal Ayalon",
+    "Karina Joyce Wilkie"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/dbcd0799aaeec3624c60e271c7598dfa03307fff",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2324861140",
+   "doi": "https://doi.org/10.54870/1551-3440.1364",
+   "title": "What Does it Take to Develop Assessments of Mathematical Knowledge for Teaching?: Unpacking the Mathematical Work of Teaching",
+   "year": 2016,
+   "cited_by": 42,
+   "authors": [
+    "Sarah Kate Selling",
+    "Nicole Garcia",
+    "Deborah Loewenberg Ball"
+   ],
+   "venue": "The Mathematics Enthusiast",
+   "type": "article",
+   "abstract": "In the context of the increased mathematical demands of the Common Core State Standards and data showing that many elementary school teachers lack strong mathematical knowledge for teaching, there is an urgent need to grow teachers’ MKT. With this goal in mind, it is crucial to have research and assessment tools that are able to measure and track aspects of teachers’ MKT at scale. Building on the concept of “mathematical tasks of teaching” (Ball et al., 2008), we report on a new framework that unpacks the mathematical work of teaching that could serve as a scaffold for item writers who are developing assessments of MKT. We argue that this framework supports a focus on the mathematical work of teaching that moves beyond common content knowledge but without moving into a space of pedagogical choice. We also illustrate how the framework was constructed to highlight connections within and across the mathematical content of elementary school. The mathematical work of teaching framework has implications for assessment development at scale, and could be useful as an organizing tool in mathematics teacher education efforts to grow teachers’ MKT.",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1acf90e64fe07840a48b868ebf72ab5b1582269e",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://scholarworks.umt.edu/cgi/viewcontent.cgi?article=1364&context=tme"
+  },
+  {
+   "openalex": "https://openalex.org/W2795786341",
+   "doi": "https://doi.org/10.5578/keg.9075",
+   "title": "The Effect of Mathematics Self-Efficacy on Anxiety of Teaching Mathematics",
+   "year": 2015,
+   "cited_by": 42,
+   "authors": [
+    "Alattin Ural"
+   ],
+   "venue": "Kuramsal Eğitimbilim",
+   "type": "article",
+   "abstract": "The aim of the study is to investigate the effect of mathematics self-efficacy belief on anxiety of teaching mathematics. The participants of the study consist of 42 mathematics teacher candidates in the Department of Mathematics Education, Faculty of Education. The scale of mathematics self-efficacy, developed by Umay (2001), and the scale of mathematics teaching anxiety, developed by Peker (2006), was enrolled as measurement tools. Pearson correlation was used for the correlation between teacher candidates' average points from the both scales. The results revealed that there was a significant and negative correlation mathematics self-efficacy beliefs and anxiety of teaching mathematics. This result means that the students' mathematics teaching anxiety decreases as their mathematics self-efficacy beliefs increase. On the other hand, it was seen that mathematics self-efficacy belief explains 35% of the variance in teaching mathematics anxiety. Besides, it was determined that mathematics teacher candidates' mathematics teaching anxiety was at low level, and mathematics efficacy beliefs are at high level. Mathematics self-efficacy refers to the belief or perception that one is capable of organizing and executing the actions necessary to succeed at a given mathematical task. For this aim, their knowledge and abilities relating mathematical concepts and also their confidences about their mathematical abilities must be enhanced.",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b64bbc9185744f8936602ab2a997d7382dc71df7",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://doi.org/10.5578/keg.9075"
+  },
+  {
+   "openalex": "https://openalex.org/W4311181958",
+   "doi": "https://doi.org/10.1007/s10857-022-09562-3",
+   "title": "Computational thinking practices as tools for creating high cognitive demand mathematics instruction",
+   "year": 2022,
+   "cited_by": 40,
+   "authors": [
+    "Kathryn M. Rich",
+    "Aman Kumar Yadav",
+    "Charles J. Fessler"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/db4d8d96e8603a1f71a261de3dc14db38e90ba93",
+   "tldr": "Relationships between two elementary teachers’ efforts to integrate computational thinking practices—abstraction, debugging, and decomposition—into their mathematics instruction and their development of high-level tasks are explored.",
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3082462836",
+   "doi": "https://doi.org/10.1080/1046560x.2020.1805200",
+   "title": "Preservice Secondary Science Teachers’ Implementation of an NGSS Practice: Using Mathematics and Computational Thinking",
+   "year": 2020,
+   "cited_by": 35,
+   "authors": [
+    "Walter Aminger",
+    "Sarah Hough",
+    "Sarah A. Roberts",
+    "Valerie Meier",
+    "Alexis D. Spina",
+    "Hani Pajela",
+    "Mandy McLean",
+    "Julie A. Bianchini"
+   ],
+   "venue": "Journal of Science Teacher Education",
+   "type": "article",
+   "abstract": "We investigated six preservice secondary science teachers’ implementation of reform-based science, in particular, their teaching of the Next Generation Science Standards’ (NGSS) science and engineering practice of using mathematics and computational thinking. A modified version of the Task Analysis Guide in Science served as our conceptual framework: It assesses both the integration of practices and content (i.e., the kind of thinking required), and the cognitive demand of tasks (i.e., the level of thinking required) in teachers’ lessons. We used this framework to qualitatively analyze our preservice teacher participants’ edTPA (teacher performance assessment) lessons—including their written commentaries, video-recorded lesson excerpts, and student work samples—for their implementation of the NGSS using mathematics and computational thinking practice. We examined (1) the integration of the mathematical content and practices outlined in the Common Core State Standards for Mathematics within the target NGSS practice, and (2) the cognitive demand of the mathematics in relation to science and mathematical practices. We found that four of our six preservice teachers implemented lessons that were integrated and cognitively demanding: These participants used the mathematics to move students’ understanding of the science phenomena forward. However, the other two participants implemented lessons that integrated mathematical content and practices but were low in cognitive demand. We conclude with implications for how teacher education programs can better support preservice teachers’ implementation of lessons that are both integrated and cognitively demanding so as to promote students’ mathematical reasoning and scientific sensemaking.",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7ad0771497804ef5519de255d9c6900ff214a5cb",
+   "tldr": "Investigating six preservice secondary science teachers’ implementation of reform-based science, in particular, their teaching of the Next Generation Science Standards’ (NGSS) science and engineering practice of using mathematics and computational thinking found that four of the participants implemented lessons that were integrated and cognitively demanding.",
+   "influential": 2,
+   "oa_pdf": "https://escholarship.org/content/qt29h5j8wx/qt29h5j8wx.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2895721554",
+   "doi": "https://doi.org/10.5209/rced.54880",
+   "title": "Desarrollo de la competencia de análisis ontosemiótico de futuros profesores de matemáticas",
+   "year": 2018,
+   "cited_by": 34,
+   "authors": [
+    "Belén Giacomone",
+    "Juan D. Godino",
+    "Miguel R. Wilhelmi",
+    "Teresa F. Blanco"
+   ],
+   "venue": "Revista Complutense de Educación",
+   "type": "article",
+   "abstract": "A suitable mathematics teaching requires the teachers’ knowledge and competence for identifying the variety of objects and meanings involved in solving school tasks. This article describes the design, implementation and retrospective analysis of a formative cycle directed to prospective mathematics teachers, which is focused on developing this onto-semiotic analysis competence. For this, some theoretical and methodological tools of the Onto-Semiotic Approach to mathematical knowledge and instruction are used. In this experience, the prospective teachers first solve some visualisation and diagrammatic reasoning mathematical tasks, and then analyse the objects and meanings put at stake in the resolution of each implemented task. In addition, the strategies that students produce in their solutions are discussed and shared in whole-class setting. The data analysis is qualitative oriented to identify significant didactical practices about the initial state of students’ personal meaning, recognition of conflicts, and progress in developing the intended onto-semiotic analysis competence. For this purpose, the students’ written responses, observer researcher’s notes, and audio recordings on the class are used as a data collection instrument. The results reveal the complexity involved in developing this onto-semiotic analysis competence, as well as its relevance to achieve high quality mathematics teaching. Finally, the retrospective analysis of the formative design carried out allows the teacher, and researcher reflecting on each of factors that condition the teaching processes, and thus determining potential improvements for future implementations.",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/dfd01a1eaf8d47b7aefe750718a846833fd59b28",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://revistas.ucm.es/index.php/RCED/article/download/54880/4564456548251"
+  },
+  {
+   "openalex": "https://openalex.org/W2469390846",
+   "doi": "https://doi.org/10.1177/016146811611800507",
+   "title": "Teacher Knowledge and Instructional Quality of Beginning Teachers: Growth and Linkages",
+   "year": 2016,
+   "cited_by": 33,
+   "authors": [
+    "Laura M. Desimone",
+    "Eric D. Hochberg",
+    "Jennifer McMaken"
+   ],
+   "venue": "Teachers College Record: The Voice of Scholarship in Education",
+   "type": "article",
+   "abstract": "Background/Context We lack strong and consistent information about which measures of knowledge matter most for good teaching and student learning, and what are trajectories of improvement for novice teachers. Research Questions We explore the level, variation, and change in teacher knowledge and instruction in the first two years of teaching, the relationship between Mathematical Knowledge for Teaching (MKT) and more distal measures such as certification. Sample We studied 45 middle school math teachers in their first two years of teaching, in 11 districts of varying size and urban status in two southeastern and two mid-Atlantic states. Research Design and Analysis This is a longitudinal (two-year) study of natural variation, which includes descriptive, correlational, individual growth curve, and regression analyses. Data Collection Based on multiple administrations of survey data, MKT assessments, and classroom observations using the Instructional Quality Assessment (IQA), we developed measures of (a) the rigor of lesson activities and classroom discussion, (b) the quality of classroom discussion, (c) the relative emphasis on procedural versus higher-order cognitive demands, (d) the proportion of time spent on basic versus advanced math topics, and (e) the number of topics covered, or instructional breadth. Findings Key findings are as follows: (1) many beginning math teachers in our sample had neither a degree in math nor substantial coursework in math; (2) teachers generally had low MKT scores, a balanced approach to emphasizing cognitive demands, low levels of discussion quality, and substantial across-teacher variation in topic coverage; (3) teachers improved in some but not all measures of instructional quality; (4) there were no direct relationships between MKT and instructional quality; (5) we found little evidence that MKT is a better predictor of instructional quality than distal measures, but we did find suggestive evidence that MKT may help to explain their predictive power; (6) we found suggestive evidence that taking more advanced math courses predicts desirable teaching practices; and (7) the number of weeks of student teaching in math was consistently related to more rigorous instruction and less emphasis on basic topics. Conclusions These results have implications for shaping teacher preparation programs, teacher in-service professional development, and certification policies, as well as how we study new teachers and calibrate our expectat",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8eacd35449e4e0ae6a1ca034c117fe2a8e6ddb4f",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2157986916",
+   "doi": null,
+   "title": "The Mathematical Content Knowledge and Attitudes of New Zealand Pre-service Primary Teachers",
+   "year": 2012,
+   "cited_by": 31,
+   "authors": [
+    "Jennifer M. Young-Loveridge",
+    "Brenda Bicknell",
+    "Judith Mills"
+   ],
+   "venue": "Research Commons (University of Waikato)",
+   "type": "article",
+   "abstract": "This paper presents data on the mathematical content knowledge and attitudes of pre-service primary teacher education students. The assessment consisted of nine tasks, including 2-digit computations and proportional reasoning. Students rated their liking for mathematics at three time points: primary, secondary, .and when assessed. Fewer than half the students liked mathematics, currently. Those with positive attitudes tended to perform well on mathematics tasks, but some low scorers were positive and some high' scorers were negative about mathematics. Most students used algorithmic procedures to solve problems and several consistent misconceptions were identified. Performance was noticeably poor on adding common fractions and converting fractions to percentages using knowledge of common factors. The implications of these findings for Initial Teacher Education (ITE) providers are presented.",
+   "groups": [
+    "pst_measure"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4389349539",
+   "doi": "https://doi.org/10.22342/jme.v15i1.pp191-206",
+   "title": "Aligning numeracy task design with SDG goals: Nutrition facts as a context for prospective mathematics teachers' problem posing",
+   "year": 2023,
+   "cited_by": 30,
+   "authors": [
+    "Yurizka Melia Sari",
+    "Ahmad Wachidul Kohar",
+    "Yulia Izza El Milla",
+    "Shofan Fiangga",
+    "Dwi Shinta Rahayu"
+   ],
+   "venue": "Journal on Mathematics Education",
+   "type": "article",
+   "abstract": "Nutrition facts are the details on food packaging that describe its nutritional value, including serving size, calories, macronutrients like carbohydrates, protein, and fat, and micronutrients such as vitamins and minerals. These facts have mathematical concepts that can be utilized as a context for prospective teachers to create mathematical problems. By leveraging this real-world data, educators can contribute to multiple Sustainable Development Goals (SDGs), particularly SDG 3 (Good Health and Well-being), by promoting nutritional awareness, and SDG 4 (Quality Education) by enhancing student engagement and understanding through relatable examples. This study examines the profile of mathematical tasks created by prospective mathematics teachers using nutrition facts as a context that meets numeracy task criteria. Data were collected from 62 mathematical tasks created by 31 prospective teachers attending a realistic mathematics education course on numeracy based on a problem-posing task at a public university in Surabaya, Indonesia. The posed tasks were categorized into solvable or unsolvable tasks and the domains of the level of context use and the level of cognitive processes. Results revealed that the level of context use in the posed tasks varied from zero to second order. Surprisingly, most of the tasks were in the first-order level context. Most posed tasks reached the application level, with only a few identified as reasoning tasks. Interestingly, some tasks coded as second-order context were classified as reasoning tasks. The study provides implications for designing numeracy tasks using nutrition facts and interventions in teacher education related to numeracy task design.",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2495c795dcfd87bfcbd9a3f656034b5bd4857a24",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "http://jme.ejournal.unsri.ac.id/index.php/jme/article/download/522/112"
+  },
+  {
+   "openalex": "https://openalex.org/W3119306510",
+   "doi": "https://doi.org/10.1007/s10763-020-10141-2",
+   "title": "Preservice Mathematics Teachers’ Noticing in Action and in Reflection",
+   "year": 2021,
+   "cited_by": 30,
+   "authors": [
+    "Hülya Kılıç",
+    "Oğuzhan Doğan"
+   ],
+   "venue": "International Journal of Science and Mathematics Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5bd599adb9869582b25c1f095f4124f04b28c376",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4322772923",
+   "doi": "https://doi.org/10.1177/00224871231155830",
+   "title": "Challenges and Tradeoffs of “Good” Teaching: The Pursuit of Multiple Educational Outcomes",
+   "year": 2023,
+   "cited_by": 29,
+   "authors": [
+    "David Blazar",
+    "Cynthia Pollard"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "The pursuit of multiple educational outcomes makes teaching a complex craft subject to potential conflicts and competing commitments. Using a data set in which teachers were randomly assigned to classes paired with videotaped lessons, we both document and unpack such a tradeoff. Upper-elementary teachers who excel at raising students’ math test scores often are less successful at improving student-reported engagement in class (and vice versa). Furthermore, teaching practices that improve test scores (e.g., cognitively demanding content) can simultaneously decrease engagement. At the same time, paired quantitative and qualitative analyses reveal two areas of practice that support both outcomes: active mathematics with opportunities for hands-on participation, physical movement, and peer interaction; and established routines and procedures to proactively organize the classroom. In addition to guiding practice-based teacher education, our sequential, explanatory mixed-methods analysis can serve as a model for rigorously studying and identifying dimensions of “good” teaching that promote multidimensional student development.",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7f4ca087f4bd9fc0cadcd187d5a8f1d60461d20a",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://doi.org/10.26300/ajht-4d94"
+  },
+  {
+   "openalex": "https://openalex.org/W4213147861",
+   "doi": "https://doi.org/10.1016/j.tate.2022.103663",
+   "title": "Using situated expectancy value theory to explore initial teacher education students' motivation to engage with challenging mathematical tasks",
+   "year": 2022,
+   "cited_by": 29,
+   "authors": [
+    "Jill Fielding-Wells",
+    "Vince Geiger",
+    "Jodie Miller",
+    "Regina Bruder",
+    "Ulrike Towara",
+    "Iresha Gayani Ratnayake"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/76aee7ba818752cffaa7b3e6403d26cf19b8eee3",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2135440911",
+   "doi": null,
+   "title": "Mathematical Knowledge for Teaching Teachers: The Case of Multiplication and Division of Fractions",
+   "year": 2011,
+   "cited_by": 29,
+   "authors": [
+    "Dana Olanoff"
+   ],
+   "venue": "Syracuse University Libraries (Syracuse University)",
+   "type": "article",
+   "abstract": "This study attempts to answer the question, What is the mathematical knowledge required by teachers of elementary mathematics content courses in the area of multiplication and division of fractions? Beginning in the mid-1980s, when Shulman (1986) introduced the idea of pedagogical content knowledge, researchers have been looking at the knowledge needed to teach in a variety of different content areas. One area that has garnered much of the research is that of mathematics. Researchers have developed frameworks for what they call mathematical knowledge for teaching, but there has been little work done looking at the knowledge requirements for teachers of teachers. This study attempts to fill this gap by determining some aspects of a framework for the mathematical knowledge required to teach prospective elementary teachers multiplication and division of fractions. In order to determine aspects of a framework for mathematics teacher educator knowledge in relation to multiplication and division of fractions, I interviewed, observed, and audiotaped three experienced teacher educators in different educational settings to determine the mathematical work of teaching prospective teachers fraction multiplication and division. My analysis focused on three of major tasks that came out of the work: introducing fraction multiplication, helping students make sense of fraction division, and assessing student understanding. Each of these tasks played a major role in the work of the teacher educators, and the knowledge required to perform these tasks was evident in varying degrees in each teacher educator. After analyzing the three mathematical tasks and the knowledge required by them, I was able to determine some components of a framework for the mathematical knowledge needed for teaching teachers multiplication and division of fractions. These aspects include: understanding multiple representations of fraction multiplication and division and how these representations relate to each other, to whole number ideas, and to the algorithms, deciding which aspects of the topics will help prospective teachers make the connections that they will need in order to teach these topics, especially since time often plays a factor in what gets taught in mathematics content classes for prospective teachers, setting specific goals of exactly what one wants one's students to know, rather than having a general goal of wanting prospective teachers to develop conceptual understanding of a topic,",
+   "groups": [
+    "pst_measure"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2307739984",
+   "doi": "https://doi.org/10.54870/1551-3440.1371",
+   "title": "Use of Mathematical Tasks of Teaching and the Corresponding LMT Meaures in the Malawi Context",
+   "year": 2016,
+   "cited_by": 28,
+   "authors": [
+    "Mercy Kazima",
+    "Arne Jakobsen",
+    "Dun Nkhoma Kasoka"
+   ],
+   "venue": "The Mathematics Enthusiast",
+   "type": "article",
+   "abstract": "We discuss the adaptation and piloting of the previously developed U.S.-specific measures of mathematical knowledge for teaching to the Malawi context. The purpose is to produce measures that can be used to evaluate changes in mathematical knowledge for teaching gained through primary teacher education, thus informing teacher educators on the most effective evidence-based practices. By interviewing 14 teachers, we first examine whether the 16 recurrent mathematical tasks of teaching tasks identified in the U.S. are applicable to the Malawi context. This is followed by the discussion of the adaptability of the U.S. developed number concept and operations LMT measures. Next, we report on the item psychometric properties estimated from a pilot study in which 351 preservice primary school teachers participated at the end of their coursework. Our findings suggest that all the 16 tasks of teaching mathematics are applicable to the Malawi context, albeit to varying degrees, and should be complemented by additional tasks suggested by the Malawi teachers. For the LMT measures, we found that the majority of the LMT items psychometrically function well in the Malawi context and that item difficulty estimated in Malawi was strongly correlated with that reported in the U.S. We thus argue that there is some generality to the mathematics teaching tasks across the two contexts, as well as some specificity to Malawi, and that the adapted LMT measures can be used in a Malawi context.",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6530f67e44e62a1f7e10ce70773d53149ee16438",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://scholarworks.umt.edu/cgi/viewcontent.cgi?article=1371&context=tme"
+  },
+  {
+   "openalex": "https://openalex.org/W2273781627",
+   "doi": "https://doi.org/10.1080/14794802.2016.1141312",
+   "title": "Measuring pre-service teachers’ self-efficacy in tutoring children in primary mathematics: an instrument",
+   "year": 2016,
+   "cited_by": 28,
+   "authors": [
+    "Annette Hessen Bjerke",
+    "Elisabeta Iuliana Eriksen"
+   ],
+   "venue": "Research in Mathematics Education",
+   "type": "article",
+   "abstract": "This article reports on the use of Rasch modelling to develop and validate an instrument measuring self-efficacy in tutoring children in primary mathematics (SETcPM). In response to the literature on teacher efficacy, the 20-item instrument aims to inform teacher educators, and is designed for novice pre-service teachers (nPSTs) preparing to teach mathematics in primary school (grades 1–7, ages 6–13). To ensure that the tasks of teaching are imaginable for nPSTs, the instrument targets the core activity of teaching mathematics: helping a generic child with mathematics tasks. We propose that SETcPM is measurable for the intended population and represents a central part of self-efficacy in teaching mathematics (SETM). Understanding the initial SETcPM of novices and mapping its development over the course of their training programme can contribute to a better understanding of SETM, and allow teacher educators to tailor their support.",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d754e0aeee59c87c1a26580bd5ee4b5cc3f9a9f5",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2149733892",
+   "doi": null,
+   "title": "LESSON PLANNING AS A VEHICLE FOR DEVELOPING PRE-SERVICE SECONDARY TEACHERS' CAPACITY TO FOCUS ON STUDENTS' MATHEMATICAL THINKING",
+   "year": 2007,
+   "cited_by": 26,
+   "authors": [
+    "Elizabeth Koopman Hughes"
+   ],
+   "venue": "D-Scholarship@Pitt (University of Pittsburgh)",
+   "type": "article",
+   "abstract": "This study investigated the extent to and ways in which attention to students' mathematical thinking was evident in the written lesson plans or lesson planning process of ten pre-service secondary mathematics teachers at various points during their teacher education program: prior to and immediately after participation in a course (the Teaching Lab) that emphasized students' mathematical thinking as a key element of planning, during teachers' first semester of their field experience as they planned lessons in their actual practice of teaching, and near the end of the first semester of their field experience as they planned lessons on demand and for university assignments. With respect to learning from the Teaching Lab, the study shows that the teachers demonstrated significant growth on pre to post course measures in their ability to attend to students' thinking when planning a lesson on demand and for a university assignment. Furthermore, teachers continued to be able to apply these ideas when planning on demand and for university assignments several months later. When investigating whether or not teachers would apply the ideas they had learned when planning in their own practice, the study suggests three findings. First, teachers' attention to students' thinking when planning lessons that used tasks with a high level of cognitive demand was not significantly different from their planning for a lesson on demand or the lesson plan they produced for the Teaching Lab assignment. Furthermore, teachers were more likely to attend to students' thinking when planning a lesson that used a high-level task compared to a lesson that used a low-level task. Second, for some teachers, written lesson plans significantly under-represented their attention to students' thinking in their planning process. Finally, the study suggests that support from the mentor teacher and/or university supervisor may be an important factor in determining whether or not the teacher applies their knowledge of attention to student's thinking to their planning in practice.",
+   "groups": [
+    "pst_measure"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2094563572",
+   "doi": "https://doi.org/10.5951/jresematheduc.26.2.0114",
+   "title": "Reconstructing Mathematics Pedagogy from a Constructivist Perspective",
+   "year": 1995,
+   "cited_by": 2320,
+   "authors": [
+    "Martin A. Simon"
+   ],
+   "venue": "Journal for Research in Mathematics Education",
+   "type": "article",
+   "abstract": "Constructivist theory has been prominent in recent research on mathematics learning and has provided a basis for recent mathematics education reform efforts. Although constructivism has the potential to inform changes in mathematics teaching, it offers no particular vision of how mathematics should be taught; models of teaching based on constructivism are needed. Data are presented from a whole-class, constructivist teaching experiment in which problems of teaching practice required the teacher/researcher to explore the pedagogical implications of his theoretical (constructivist) perspectives. The analysis of the data led to the development of a model of teacher decision making with respect to mathematical tasks. Central to this model is the creative tension between the teacher's goals with regard to student learning and his responsibility to be sensitive and responsive to the mathematical thinking of the students.",
+   "groups": [
+    "outcomes"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3081291493",
+   "doi": "https://doi.org/10.5951/mtms.3.5.0344",
+   "title": "Reflections on Practice: Selecting and Creating Mathematical Tasks: From Research to Practice",
+   "year": 1998,
+   "cited_by": 804,
+   "authors": [
+    "Margaret Schwan Smith",
+    "Mary Kay Stein"
+   ],
+   "venue": "Mathematics Teaching in the Middle School",
+   "type": "article",
+   "abstract": "What features of a mathematics classroom really make a difference in how students come to view mathematics and what they ultimately learn? Is it whether students are working in small groups? Is it whether students are using manipulalives? Is it the nature of the mathematical tasks that are given to students? Research conducted in the QUASAR project, a five-year study of mathematics education reform in urban middle schools (Silver and Stein 1996). offers some insight into these questions. From 1990 through 1995, data were collected about many aspects of reform teaching, including the use of small groups; the tool that were available for student use, for example, manipulatives and calculators; and the nature of the mathematics tasks. A major finding of this research to date, as described in the article by Stein and Smith in the January 1998 issue of Mathematics Teaching in the Middle School, is that the highest learning gains on a mathematicsperformance assessment were related to the extent to which tasks were et up and implemented in ways that engaged students in high levels of cognitive thinking and reasoning (Stein and Lane 1996). This finding supports the position that the nature of the tasks to which students are exposed detennines what students learn (NCTM 1991), and it also leads to many questions that should be considered by middle school teachers.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1aca9bae33ffb19e53c3b12680c90a96a6b922a5",
+   "tldr": "This article focuses on the selection and creation of mathematical tasks, drawing on QUASAR's research on mathematical tasks and on the own experiences with teachers and teacher educators.",
+   "influential": 37,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1977340441",
+   "doi": "https://doi.org/10.1207/s15327833mtl0602_2",
+   "title": "Explicating the Role of Mathematical Tasks in Conceptual Learning: An Elaboration of the Hypothetical Learning Trajectory",
+   "year": 2004,
+   "cited_by": 670,
+   "authors": [
+    "Martin A. Simon",
+    "Ron Tzur"
+   ],
+   "venue": "Mathematical Thinking and Learning",
+   "type": "article",
+   "abstract": "Simon's (1995) development of the construct of hypothetical learning trajectory (HLT) offered a description of key aspects of planning mathematics lessons. An HLT consists of the goal for the students' learning, the mathematical tasks that will be used to promote student learning, and hypotheses about the process of the students' learning. However, the construct of HLT provided no framework for thinking about the learning process, the selection of mathematical task, or the role of the mathematical tasks in the learning process. Such a framework could contribute significantly to the generation of useful HLTs. In this article we demonstrate how an elaboration of reflective abstraction (i.e., reflection on activity-effect relationships), postulated by Simon, Tzur, Heinz, and Kinzel (in press), can provide such a framework and thus a theoretical elaboration of the HLT construct.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/775c98693043be78e1a2b5457fbf156c2b7ef8b7",
+   "tldr": null,
+   "influential": 28,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2049550299",
+   "doi": "https://doi.org/10.1007/s10857-014-9286-3",
+   "title": "Productive struggle in middle school mathematics classrooms",
+   "year": 2014,
+   "cited_by": 393,
+   "authors": [
+    "Hiroko Kawaguchi Warshauer"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/64baf45a9bddf9f7c874a43432b41c7707b583e6",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1571099449",
+   "doi": null,
+   "title": "Teaching Mathematics: Using research-informed strategies",
+   "year": 2011,
+   "cited_by": 307,
+   "authors": [
+    "Peter Sullivan"
+   ],
+   "venue": "ACEReSearch Repository (Australian Council for Educational Research)",
+   "type": "report",
+   "abstract": "AER 59 reviews research into aspects of mathematics teaching, focusing on issues relevant to Australian mathematics teachers, to those who support them, and also to those who make policy decisions about mathematics teaching. It was motivated by and draws on the proceedings of the well-attended and highly successful ACER Research Conference Teaching mathematics? Make it count: What research tells us about effective mathematics teaching and learning, held in Melbourne in August 2010. Section 2 describes the goals of teaching mathematics and argues that a practical orientation should be the focus of mathematics teaching in the compulsory years, and outlines the contribution numeracy-based perspectives can make to schooling. Section 3 uses assessment data to evaluate how well those goals are being met in Australia and introduces the challenge of seeking equity of opportunity in mathematics teaching and learning. Section 4 expands on the importance, to individuals and society, of achieving the mathematics goals; and Section 5 discusses six research-based principles of mathematics teaching. Section 6 argues for the importance of well-chosen mathematical tasks in supporting student learning, and models tasks and particular teaching strategies. Sections 7 and 8 analyse research which provides insights into a key issue facing Australian mathematics teachers, that of finding ways to address the needs of heterogeneous groups of students. Section 9 describes and recommends particular emphases and strategies for education programs for both prospective and practising teachers.",
+   "groups": [
+    "outcomes"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W1551816012",
+   "doi": "https://doi.org/10.1007/978-1-4614-4681-1",
+   "title": "Teaching with Tasks for Effective Mathematics Learning",
+   "year": 2012,
+   "cited_by": 243,
+   "authors": [
+    "Peter Sullivan",
+    "Doug Clarke",
+    "Barbara A. Clarke"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f5a605c35138507c40fd37efe0da06186ce2ff2f",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2761636686",
+   "doi": "https://doi.org/10.1016/j.stueduc.2017.10.002",
+   "title": "Opportunities to learn: Mathematics textbooks and students’ achievements",
+   "year": 2017,
+   "cited_by": 218,
+   "authors": [
+    "Linor Lea Hadar"
+   ],
+   "venue": "Studies In Educational Evaluation",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c3a3cf050a922d0a9bc5301f28847d08b7512b69",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W298603867",
+   "doi": "https://doi.org/10.1023/a:1014385321849",
+   "title": "Does Treatment Integrity Matter? A Preliminary Investigation of Instructional Implementation and Mathematics Performance",
+   "year": 2002,
+   "cited_by": 201,
+   "authors": [
+    "George H. Noell",
+    "Frank M. Gresham",
+    "Kristin A. Gansle"
+   ],
+   "venue": "Journal of Behavioral Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/55d358befba6f881a8493cb2a425780e74c6e071",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2783921845",
+   "doi": "https://doi.org/10.1016/j.jmathb.2017.11.006",
+   "title": "Using contextualized tasks to engage students in meaningful and worthwhile mathematics learning",
+   "year": 2018,
+   "cited_by": 181,
+   "authors": [
+    "Doug Clarke",
+    "Anne Roche"
+   ],
+   "venue": "The Journal of Mathematical Behavior",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0c7a272fd120374686abf6d37e61c999a10541ac",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4232542241",
+   "doi": "https://doi.org/10.1007/s10649-005-5890-6",
+   "title": "A Cross-Analysis of the Mathematics Teacher’s Activity. An Example in a French 10th-Grade Class",
+   "year": 2005,
+   "cited_by": 168,
+   "authors": [
+    "Aline Robert",
+    "Janine Rogalski"
+   ],
+   "venue": "Educational Studies in Mathematics",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3016152979",
+   "doi": "https://doi.org/10.1007/s11858-020-01151-z",
+   "title": "Competence as a continuum in the COACTIV study: the “cascade model”",
+   "year": 2020,
+   "cited_by": 159,
+   "authors": [
+    "Stefan Krauß",
+    "Georg Bruckmaier",
+    "Alfred Lindl",
+    "Sven Hilbert",
+    "Karin Binder",
+    "Nicole Steib",
+    "Werner Friedrich Blum"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/563c117953641b09774831f26bde78c163118190",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.5283/epub.50106"
+  },
+  {
+   "openalex": "https://openalex.org/W1677895518",
+   "doi": "https://doi.org/10.1007/s10763-015-9675-9",
+   "title": "Development of a Framework to Characterise the Openness of Mathematical Tasks",
+   "year": 2015,
+   "cited_by": 153,
+   "authors": [
+    "Joseph B. W. Yeo"
+   ],
+   "venue": "International Journal of Science and Mathematics Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f1cacb501e313a10a5419b35c946b746b321696f",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4409203315",
+   "doi": "https://doi.org/10.1111/ssm.18356",
+   "title": "The implications of generative artificial intelligence for mathematics education",
+   "year": 2025,
+   "cited_by": 152,
+   "authors": [
+    "Candace Walkington"
+   ],
+   "venue": "School Science and Mathematics",
+   "type": "article",
+   "abstract": "Generative artificial intelligence has become prevalent in discussions of educational technology, particularly in the context of mathematics education. These AI models can engage in human‐like conversation and generate answers to complex questions in real‐time, with education reports accentuating their potential to make teachers' work more efficient and improve student learning. This paper provides a review of the current literature on generative AI in mathematics education, focusing on four areas: generative AI for mathematics problem‐solving, generative AI for mathematics tutoring and feedback, generative AI to adapt mathematical tasks, and generative AI to assist mathematics teachers in planning. The paper discusses ethical and logistical issues that arise with the application of generative AI in mathematics education, and closes with some observations, recommendations, and future directions.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f472a303ecdc30dad929512d999152b8fda8a0a0",
+   "tldr": "A review of the current literature on generative AI in mathematics education, focusing on four areas: generative AI for mathematics problem‐solving, generative AI for mathematics tutoring and feedback, generative AI to adapt mathematical tasks, and generative AI to assist mathematics teachers in planning.",
+   "influential": 6,
+   "oa_pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/ssm.18356"
+  },
+  {
+   "openalex": "https://openalex.org/W2165280122",
+   "doi": "https://doi.org/10.1080/10986060701360944",
+   "title": "The Problem-Solving Cycle: A Model to Support the Development of Teachers' Professional Knowledge",
+   "year": 2007,
+   "cited_by": 140,
+   "authors": [
+    "Karen Koellner",
+    "Jennifer K. Jacobs",
+    "Hilda Borko",
+    "Craig Schneider",
+    "Mary Ellen Pittman",
+    "Eric Eiteljorg",
+    "Kim Bunning",
+    "Jeffrey A. Frykholm"
+   ],
+   "venue": "Mathematical Thinking and Learning",
+   "type": "article",
+   "abstract": "This article focuses on the Problem-Solving Cycle (PSC), a model of professional development designed to assist teachers in supporting their students' mathematical reasoning. Each PSC is a series of three interrelated workshops in which teachers share a common mathematical and pedagogical experience, organized around a rich mathematical task. Throughout the workshops, teachers delve deeply into issues involving mathematical content, pedagogy, and student thinking as they pertain to the selected task. We analyze this professional development model in relation to the ways it supports the development of content and pedagogical content knowledge. We highlight the ways in which specific knowledge strands are foregrounded during each of the three PSC workshops, while also demonstrating their interconnectedness. The improvement of students' opportunities to learn mathematics depends fundamentally on teachers' skill and knowledge. No curriculum or framework is self-enacting, nostudents self-teaching. Moreover, teachers are often expected to teach mathematical topics and skills in ways substantially different from the ways in which they themselves learned that content.… Hence, if students' learning is to improve, teachers' professional learning opportunities are key. (Boaler & Humphreys, 2005 Boaler, J. and Humphreys, C. 2005. Connecting mathematical ideas: Middle school video cases to support teaching and learning., Portsmouth, NH: Heinemann. [Google Scholar])",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/114ad579ab8acc5ae2269b40d9056eb31ba260c5",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1987647533",
+   "doi": "https://doi.org/10.1080/10986060709336603",
+   "title": "Cognitive Demands and Second-Language Learners: A Framework for Analyzing Mathematics Instructional Contexts",
+   "year": 2007,
+   "cited_by": 139,
+   "authors": [
+    "Anne E. Campbell",
+    "Gary Ernest Davis",
+    "Verna M. Adams"
+   ],
+   "venue": "Mathematical Thinking and Learning",
+   "type": "article",
+   "abstract": "The issues involved in teaching English language learners mathematics while they are learning English pose many challenges for mathematics teachers and highlight the need to focus on language-processing issues related to teaching mathematical content. Two realistic-type problems from high-stakes tests are used to illustrate the complex interactions between culture, language, and mathematical learning. The analyses focus on aspects of the problems that potentially increase cognitive demands for second-language learners. An analytical framework is presented that is designed to enable mathematics teachers to identify critical elements in problems and the learning environment that contribute to increased cognitive demands for students of English as a second language. The framework is proposed as a cycle of teacher reflection that would extend a constructivist model of teaching to include broader linguistic, cultural, and cognitive processing issues of mathematics teaching, as well as enable teachers to develop more accurate mental models of student learning.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/afb86765950a4b72f365ed609e99109fda8f32fa",
+   "tldr": null,
+   "influential": 11,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1994930367",
+   "doi": "https://doi.org/10.1080/07370000903430566",
+   "title": "A Developing Approach to Studying Students’ Learning through Their Mathematical Activity",
+   "year": 2009,
+   "cited_by": 138,
+   "authors": [
+    "Martin A. Simon",
+    "Luis A. Saldanha",
+    "Evan McClintock",
+    "Gülseren Karagöz Akar",
+    "Tad Watanabe",
+    "Ismail Ozgur Zembat"
+   ],
+   "venue": "Cognition and Instruction",
+   "type": "article",
+   "abstract": "We discuss an emerging program of research on a particular aspect of mathematics learning, students’ learning through their own mathematical activity as they engage in particular mathematical tasks. Prior research in mathematics education has characterized learning trajectories of students by specifying a series of conceptual steps through which students pass in the context of particular instructional approaches or learning environments. Generally missing from the literature is research that examines the process by which students progress from one of these conceptual steps to a subsequent one. We provide a conceptualization of a program of research designed to elucidate students’ learning processes and describe an emerging methodology for this work. We present data and analysis from an initial teaching experiment that illustrates the methodology and demonstrates the learning that can be fostered using the approach, the data that can be generated, and the analyses that can be done. The approach involves the use of a carefully designed sequence of mathematical tasks intended to promote particular activity that is expected to result in a new concept. Through analysis of students’ activity in the context of the task sequence, accounts of students’ learning processes are developed. Ultimately a large set of such accounts would allow for a cross-account analysis aimed at articulating mechanisms of learning.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c2ed616a40cb4eb80d968cbcbb0662e4e1c0cd3f",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2735891887",
+   "doi": "https://doi.org/10.1177/016146811711900708",
+   "title": "Teachers’ Views of Students’ Mathematical Capabilities: Challenges and Possibilities for Ambitious Reform",
+   "year": 2017,
+   "cited_by": 137,
+   "authors": [
+    "Kara J. Jackson",
+    "Lynsey Gibbons",
+    "Charlotte J. Sharpe"
+   ],
+   "venue": "Teachers College Record: The Voice of Scholarship in Education",
+   "type": "article",
+   "abstract": "Background Research suggests that teachers’ views of their students’ capabilities matter when attempting to accomplish instructional reform, particularly in settings serving historically marginalized groups of students. However, to date, this issue has received minimal attention in the scholarship and practice of mathematics instructional reform. Purpose This study offers a large-scale snapshot of middle-grades teachers’ views of their students’ mathematical capabilities in the context of instructional reform. It contributes to the field's understanding of the learning demands for teachers inherent in achieving a vision of high-quality mathematics instruction and suggests potentially critical foci for professional learning opportunities. Setting The study took place in two large urban districts pursuing ambitious reform in middle-grades mathematics. Participants Participants included 122 middle-grades mathematics teachers. Research Design The study consisted of a qualitative analysis of semistructured interviews conducted with each of 122 teachers regarding their perspectives on the district's reform efforts, including their views of their students’ mathematical capabilities in relation to the reform. Conceptually, we approached our analysis of teachers’ views of their students’ mathematical capabilities by attending to how they framed a common problem of practice—students facing difficulty in mathematics—diagnostically (i.e., how they explained the source of students’ difficulty) and prognostically (i.e., what they described doing to support students facing difficulty). Analysis also focused on patterns in the relations between teachers’ diagnostic and prognostic framings. Findings On the whole, most teachers did not view all of their students as capable of participating in rigorous mathematical activity. Most teachers attributed at least some of their students’ difficulty to inherent traits of the students or deficits in their families or communities, and most described lowering the cognitive demand of an activity if they perceived that students were facing difficulty. Moreover, our analysis of the relations between teachers’ diagnostic and prognostic framing revealed that even when teachers explained students’ difficulty in terms of instructional opportunities, thereby taking responsibility for their students’ learning, they did not necessarily respond in ways that would enable students to participate substantially in rigorous mathematical activity. Con",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f48d4b7c8dad3cd470598d80250123833a71b3ea",
+   "tldr": null,
+   "influential": 11,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1858551056",
+   "doi": "https://doi.org/10.1007/s11858-015-0740-1",
+   "title": "Instructional reasoning about interpretations of student thinking that supports responsive teaching in secondary mathematics",
+   "year": 2015,
+   "cited_by": 107,
+   "authors": [
+    "Elizabeth B. Dyer",
+    "Miriam Gamoran Sherin"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3d3da2940acfba410248f3b2b5ccc14e1fa4696c",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2076785383",
+   "doi": "https://doi.org/10.1007/s10857-012-9217-0",
+   "title": "Teacher knowledge as fundamental to effective teaching practice",
+   "year": 2012,
+   "cited_by": 106,
+   "authors": [
+    "Margaret Walshaw"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "editorial",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c215f14d900390cf84d1cc1ce549699f5dc3a452",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10857-012-9217-0.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2997124069",
+   "doi": "https://doi.org/10.22342/jme.11.1.9786.135-144",
+   "title": "DESIGNING PISA-LIKE MATHEMATICS TASK USING ASIAN GAMES CONTEXT",
+   "year": 2020,
+   "cited_by": 95,
+   "authors": [
+    "Ratu Ilma Indra Putri",
+    "Zulkardi Zulkardi"
+   ],
+   "venue": "Journal on Mathematics Education",
+   "type": "article",
+   "abstract": "This study aimed to produce a set of valid, practice and had potential effects of PISA-like mathematics tasks using Asian Games context to support students learning. Design research and lesson study were used as the method both during the design and implementation stages. Target users are 15th years old middle school students from PMRI pilot schools in Palembang. Results show that a set of PISA-like problems on uncertainty and data content are valid, practical, and had a potential effect. Students were doing mathematics in a collaborative, and the learning process becomes meaningful and easily.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1603e41867b2eca12fc4c932b67900532ae16a5a",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://ejournal.unsri.ac.id/index.php/jme/article/download/9786/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2065473837",
+   "doi": "https://doi.org/10.1007/s11858-009-0171-y",
+   "title": "How a Chinese teacher improved classroom teaching in Teaching Research Group: a case study on Pythagoras theorem teaching in Shanghai",
+   "year": 2009,
+   "cited_by": 95,
+   "authors": [
+    "Yu-Dong Yang"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/627efbb46984380ac04436aff5d0dd17a3bf2763",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4238609269",
+   "doi": "https://doi.org/10.22342/jme.6.2.2163.117-128",
+   "title": "ASSESSING SEVENTH GRADERS' MATHEMATICAL LITERACY IN SOLVING PISA-LIKE TASKS",
+   "year": 2015,
+   "cited_by": 92,
+   "authors": [
+    "Andi Harpeni Dewantara",
+    "Zulkardi Zulkardi",
+    "Darmawijoyo Darmawijoyo"
+   ],
+   "venue": "Journal on Mathematics Education",
+   "type": "article",
+   "abstract": "This design research type development study aims at producing a set of PISA-like mathematics task which is valid and practical as well as has the potential effects. Then, activation of fundamental mathematical capabilities underlying mathematical process related to the mathematical literacy as the main potential effect of the developed PISA-like tasks would be the focus on this paper. The subject of this study were 28 seven graders of SMP Negeri 1 Palembang involved in field test. Data collecting techniques used were students' test result and interviews. Overall findings indicate that 10 items of PISA-like mathematics task developed potentially promote students' mathematical literacy within three mathematical processes. The result also shows that the highest percentage of students' achievement was on the interpreting tasks (52.55%). While achievement for employ and formulate tasks were 40.74% and 39.63% respectively. Keywords: PISA-like problems, mathematical literacy, mathematical process, fundamental mathematical capabilites",
+   "groups": [
+    "outcomes"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W1997516544",
+   "doi": "https://doi.org/10.1007/s10857-012-9211-6",
+   "title": "Connecting changes in secondary mathematics teachers’ knowledge to their experiences in a professional development workshop",
+   "year": 2012,
+   "cited_by": 92,
+   "authors": [
+    "Melissa D. Boston"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/88b9dba73582476c80bded68fbe110f5e2453ee7",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3112169720",
+   "doi": "https://doi.org/10.3389/fpsyg.2020.574366",
+   "title": "Gaining Mathematical Understanding: The Effects of Creative Mathematical Reasoning and Cognitive Proficiency",
+   "year": 2020,
+   "cited_by": 86,
+   "authors": [
+    "Bert Jonsson",
+    "Carina Granberg",
+    "Johan Lithner"
+   ],
+   "venue": "Frontiers in Psychology",
+   "type": "article",
+   "abstract": "In the field of mathematics education, one of the main questions remaining under debate is whether students' development of mathematical reasoning and problem-solving is aided more by solving tasks with given instructions or by solving them without instructions. It has been argued, that providing little or no instruction for a mathematical task generates a mathematical struggle, which can facilitate learning. This view in contrast, tasks in which routine procedures can be applied can lead to mechanical repetition with little or no conceptual understanding. This study contrasts Creative Mathematical Reasoning (CMR), in which students must construct the mathematical method, with Algorithmic Reasoning (AR), in which predetermined methods and procedures on how to solve the task are given. Moreover, measures of fluid intelligence and working memory capacity are included in the analyses alongside the students' math tracks. The results show that practicing with CMR tasks was superior to practicing with AR tasks in terms of students' performance on practiced test tasks and transfer test tasks. Cognitive proficiency was shown to have an effect on students' learning for both CMR and AR learning conditions. However, math tracks (advanced versus a more basic level) showed no significant effect. It is argued that going beyond step-by-step textbook solutions is essential and that students need to be presented with mathematical activities involving a struggle. In the CMR approach, students must focus on the relevant information in order to solve the task, and the characteristics of CMR tasks can guide students to the structural features that are critical for aiding comprehension.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1fc1ab64fe1e9e64aefc2948b68a728bdd80b263",
+   "tldr": "It is argued that going beyond step-by-step textbook solutions is essential and that students need to be presented with mathematical activities involving a struggle, and shows that practicing with CMR tasks was superior to practicing with AR tasks in terms of students’ performance on practiced test tasks and transfer test tasks.",
+   "influential": 3,
+   "oa_pdf": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.574366/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2276394013",
+   "doi": "https://doi.org/10.1016/j.jmathb.2015.12.002",
+   "title": "Exploring a structure for mathematics lessons that initiate learning by activating cognition on challenging tasks",
+   "year": 2016,
+   "cited_by": 85,
+   "authors": [
+    "Peter Sullivan",
+    "Chris Borcek",
+    "Nadia Walker",
+    "Mick Rennie"
+   ],
+   "venue": "The Journal of Mathematical Behavior",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c5e00bd2784f8f2349f615adfa956ec59998ef71",
+   "tldr": null,
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2006017463",
+   "doi": "https://doi.org/10.1007/s11218-014-9264-8",
+   "title": "Students’ perception of instrumental support and effort in mathematics: the mediating role of subjective task values",
+   "year": 2014,
+   "cited_by": 84,
+   "authors": [
+    "Roger André Federici",
+    "Einar Melgren Skaalvik"
+   ],
+   "venue": "Social Psychology of Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/dd90ff11d6900464d7a7270d1cfcd43e334d9789",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2981376702",
+   "doi": "https://doi.org/10.70725/228401zmlmgq",
+   "title": "The Top 500 Mathematics Pins: An Analysis of Elementary Mathematics Activities on Pinterest",
+   "year": 2019,
+   "cited_by": 48,
+   "authors": [
+    "Amanda Gantt Sawyer",
+    "Lara K. Dick",
+    "Emily J. Shapiro",
+    "Tabitha Wismer"
+   ],
+   "venue": "The Journal of Technology and Teacher Education",
+   "type": "article",
+   "abstract": "A 2017 study found that 87% of elementary teachers reported consulting Pinterest when planning mathematical lessons (Hertel & Wessman-Enzinger, 2017). When searching for resources on Pinterest, preservice teachers identified looking at the number of pins to determine their quality (Author, 2017). Which leaves teacher educators wondering, what is the quality of materials that preservice and inservice teachers are finding on Pinterest? We conducted a document analysis on the top 500 elementary mathematics pins found on Pinterest to determine what kinds of elementary mathematics materials are available, what mathematics topics are represented, the level of cognitive demand of the elementary mathematics activities, and how the image found on the activities relate to the level of cognitive demand. We found that less than two percent of activities are the highest level of cognitive demand and decorative images are correlated with lower level elementary mathematics activities. With this information, teacher educators could help prepare teachers to decide which resources they should use and what they should look for to increase the level of cognitive demand of elementary mathematics activities they implement in their classroom.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/89238c4702d3f0e1b456f82a87bf44ccb1f081f6",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://digitalcommons.bucknell.edu/cgi/viewcontent.cgi?article=2674&context=fac_journ"
+  },
+  {
+   "openalex": "https://openalex.org/W2947672027",
+   "doi": "https://doi.org/10.1007/978-3-030-04031-4_27",
+   "title": "Improving Prospective Teachers’ Lesson Planning Knowledge and Skills through Lesson Study",
+   "year": 2019,
+   "cited_by": 45,
+   "authors": [
+    "Suanrong Chen",
+    "Bo Zhang"
+   ],
+   "venue": "Advances in mathematics education",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c2e4fce2c33918994509f6df8fdca54a479293a7",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4297200840",
+   "doi": "https://doi.org/10.1016/j.tate.2022.103830",
+   "title": "Supporting prospective mathematics teachers’ planning and teaching technology-based tasks in the context of a practicum course",
+   "year": 2022,
+   "cited_by": 42,
+   "authors": [
+    "Gülay Bozkurt",
+    "Melike Yiğit Koyunkaya"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/cc6b71885205a3032ae0126abd855f6d5b0ff00a",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W7119489218",
+   "doi": "https://doi.org/10.1007/s10857-025-09737-8",
+   "title": "Teacher knowledge and skills for mathematical problem solving: a systematic literature review",
+   "year": 2026,
+   "cited_by": 41,
+   "authors": [
+    "Sabine Lit",
+    "Marjolein Kool",
+    "Paul H. M. Drijvers"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "review",
+   "abstract": "Problem solving is a crucial skill in today’s world that needs to be nurtured in education, particularly in mathematics education. However, teaching problem solving is complex. To get to grips with this complexity, we undertook a systematic literature review to identify the knowledge and skills teachers require to create a learning environment that fosters mathematical problem solving. A literature search on problem solving, mathematics, and teacher knowledge and skills in the databases ERIC, PsycInfo, Scopus, and Web of Science led to a final corpus of 104 articles. These articles were categorized into five categories based on Schoenfeld’s (ZDM Math Educ 52(2):359–376, 2020. https://doi.org/10.1007/s11858-019-01057-5) teaching for robust understanding (TRU) framework, which we adapted to the context of problem solving: (1) problem-solving skills and knowledge of teaching problem solving, (2) teaching practices to adjust cognitive demand, (3) problem solving for all, (4) students’ active involvement in problem solving, and (5) teacher noticing for problem solving. The findings highlight that the essential knowledge and skills for teaching mathematical problem solving span all dimensions and pose significant challenges for teachers. These results align with existing research on teacher noticing, indicating that teachers’ ability to perceive and interpret students’ work is pivotal in teaching problem solving. Therefore, we suggest to enhance the quality of teaching problem solving through teacher education or professional development programs on teacher noticing within the context of problem solving and on facilitating mathematical discussions in class.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8eb953d3ccf1eda4377b99e1d5d13acf5fb36882",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10857-025-09737-8.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4384158062",
+   "doi": "https://doi.org/10.22342/jme.v14i3.pp469-482",
+   "title": "Design of interactive mathematical tasks that make up the reasoning and the Ethnomathematics program",
+   "year": 2023,
+   "cited_by": 36,
+   "authors": [
+    "Jonathan Alberto Cervantes-Barraza",
+    "Armando Aroca Araújo"
+   ],
+   "venue": "Journal on Mathematics Education",
+   "type": "article",
+   "abstract": "The design of mathematical tasks has taken the replacement on the research agenda of Mathematics Education. In this article, we provide principles of design of interactive mathematical tasks that make up the reasoning and the Ethnomathematics program. The research context involved the design, the development, and the analysis of written and oral prospective mathematics teacher (PMT) in an initial training course. The methodology implemented was descriptive-interpretative and implicated the design of mathematical tasks by the PMTs based on the adaptation of the HiCuA analytical framework. Regarding to the analysis of the data collected, categories of mathematical task types were constructed because of a thematic analysis carried out with the purpose of characterizing the tasks designed by the prospective teacher. The findings of the study provide information on the design principles implemented by prospective teacher in the context of Reasoning and Ethnomathematics. Likewise, it was identified that promoting reasoning and Ethnomathematics through interactive mathematical task designs supports students by developing skills such as: justifying, criticizing, and reasoning the conclusions presented by others.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4e955d5ac379e63bafb8be5833de009b96b8b6a9",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "http://jme.ejournal.unsri.ac.id/index.php/jme/article/download/366/79"
+  },
+  {
+   "openalex": "https://openalex.org/W3092175556",
+   "doi": "https://doi.org/10.1016/j.tate.2020.103218",
+   "title": "Integrating visual arts into the mathematics curriculum: The case of pre-service teachers",
+   "year": 2020,
+   "cited_by": 35,
+   "authors": [
+    "Liora Nutov"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8cdaf72f7090ba51b8708c28b86122f7cf4011e6",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4220949205",
+   "doi": "https://doi.org/10.1007/s13138-022-00200-2",
+   "title": "Cognitive and Motivational Person Characteristics as Predictors of Diagnostic Performance: Combined Effects on Pre-Service Teachers’ Diagnostic Task Selection and Accuracy",
+   "year": 2022,
+   "cited_by": 34,
+   "authors": [
+    "Stephanie Kron",
+    "Daniel Sommerhoff",
+    "Maike Achtner",
+    "Kathleen Stürmer",
+    "Christof Wecker",
+    "Matthias Siebeck",
+    "Stefan Ufer"
+   ],
+   "venue": "Journal für Mathematik-Didaktik",
+   "type": "article",
+   "abstract": "The acquisition of diagnostic competences is an essential goal of teacher education. Thus, evidence on how learning environments facilitate pre-service teachers’ acquisition of corresponding competences is important. In teacher education, approximations of practice (such as simulations) are discussed as being learning environments that can support learners in activating acquired knowledge in authentic situations. Simulated diagnostic interviews are recommended to foster teachers’ diagnostic competences. The conceptualization of diagnostic competences highlights the importance of cognitive and motivational characteristics. Motivational learning theories predict that the activation of acquired knowledge in learning situations may be influenced by motivational characteristics such as individual interest. Although teachers’ diagnostic competences constitute an increasing research focus, how cognitive and motivational characteristics interact when shaping the diagnostic process and accuracy in authentic learning situations remains an open question. To address this question, we report on data from 126 simulated diagnostic one-on-one interviews conducted by 63 pre-service secondary school mathematics teachers (students simulated by research assistants), studying the combined effects of interest and professional knowledge on the diagnostic process and accuracy. In addition to the main effect of content knowledge, interaction effects indicate that participants’ interest plays the role of a “door-opener” for the activation of knowledge during simulation-based learning. Thus, the results highlight the importance of both, cognitive and motivational characteristics. This implies that simulation-based learning environments should be designed to arouse participants’ interest to support their learning or to support less interested learners in activating relevant knowledge.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/311982c67eed74ec1ec4a6fa42e16b5b4081ee0f",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s13138-022-00200-2.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2916862840",
+   "doi": "https://doi.org/10.1007/s10857-019-09428-1",
+   "title": "Didactic metadata informing teachers’ selection of learning resources: boundary crossing in professional development",
+   "year": 2019,
+   "cited_by": 34,
+   "authors": [
+    "Jason Cooper",
+    "Shaï Olsher",
+    "Michal Yerushalmy"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b7986cea8ecec7335a55c3ac745d9a3063fb3004",
+   "tldr": "This article investigates affordances of a coupled pair of tools for the professional development of mathematics teachers—a tool for tagging learning resources with prescribed categories of didactic metadata and a dashboard for browsing collections of resources according to this tagged metadata.",
+   "influential": 0,
+   "oa_pdf": null
+  }
+ ]
+}

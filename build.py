@@ -1,5 +1,15 @@
 #!/usr/bin/env python3
-"""Build the static site in site/ from data/seed.json, data/coded/*.json, data/raw/*.json and data/site.json.
+"""Build the static site in site/.
+
+Inputs:
+  data/site.json                 site text
+  data/seed.json                 catalog measures + searches
+  data/coded/<id>.json           catalog entries (tools, frameworks, evidence)
+  data/domains.json              practice domains (math + general): definitions, frameworks, mapped tools
+  data/domains/<id>.json         domain write-ups (overview, how measured, PST research, outcomes)
+  data/evidence/<id>.json        evidence pages (MKT, MET, clinical preparation)
+  data/anchor_team.json          TEAM rubric alignment
+  data/raw/*.json                harvested OpenAlex/S2 records; every citation must resolve here
 
 Usage: python3 build.py
 """
@@ -14,6 +24,8 @@ D = ROOT / "data"
 OUT = ROOT / "site"
 SITE = json.loads((D / "site.json").read_text())
 SEED = json.loads((D / "seed.json").read_text())
+DOMS = json.loads((D / "domains.json").read_text())
+ANCHOR = json.loads((D / "anchor_team.json").read_text())
 
 CATEGORIES = [
     "Observation protocol",
@@ -25,22 +37,32 @@ CATEGORIES = [
     "Practice framework",
     "Evidence base",
 ]
-DOMAINS = [
-    "Task selection & cognitive demand",
-    "Eliciting & interpreting student thinking",
-    "Orchestrating discussion & discourse",
-    "Explanation & representation of content",
-    "Mathematical precision & richness",
-    "Equity & participation",
-    "Classroom environment & management",
-    "Relational & emotional support",
-    "Formative assessment & feedback",
-    "Planning",
-    "Student sense-making & agency",
-]
 TQ = list(SITE["tq_layers"])
 PBTE = list(SITE["pbte_uses"])
 PST = ["Designed for PSTs", "Used or adapted with PSTs", "Little PST evidence found"]
+TRACK_PAGE = {"math": "math.html", "gen": "general.html"}
+TRACK_LABEL = {"math": "Mathematics", "gen": "General"}
+EVIDENCE = ["mkt", "met", "clinical"]
+
+DOM_BY_ID = {}
+TOOL_DOMS = {}
+for _t in DOMS["tracks"]:
+    for _d in _t["domains"]:
+        _d["track"] = _t["id"]
+        DOM_BY_ID[_d["id"]] = _d
+        for _tool in _d["tools"]:
+            TOOL_DOMS.setdefault(_tool, []).append(_d["id"])
+IND_BY_NAME = {c["name"]: c["id"] for dom in ANCHOR["domains"] for c in dom["components"]}
+IND_DOMS = {}
+for _d in DOM_BY_ID.values():
+    for _name in _d["frameworks"].get("TEAM", []):
+        assert _name in IND_BY_NAME, f"domains.json: unknown TEAM indicator {_name}"
+        IND_DOMS.setdefault(IND_BY_NAME[_name], []).append(_d["id"])
+ANCHOR_BY_MEASURE = {}
+for _dom in ANCHOR["domains"]:
+    for _c in _dom["components"]:
+        for _i in _c["generic"] + _c["math"]:
+            ANCHOR_BY_MEASURE.setdefault(_i, []).append((_c["id"], _c["name"]))
 
 
 def e(s):
@@ -51,11 +73,25 @@ def tag(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
 
-def load():
+# ---------- data loading ----------
+
+def load_pool():
     pool = {}
     for rf in (D / "raw").glob("*.json"):
         for p in json.loads(rf.read_text())["papers"]:
             pool.setdefault(p["openalex"], p)
+    return pool
+
+
+POOL = load_pool()
+
+
+def check_ids(obj, where):
+    for w in set(re.findall(r"W\d{5,}", json.dumps(obj))):
+        assert "https://openalex.org/" + w in POOL, f"{where}: {w} not in any raw file"
+
+
+def load_measures():
     measures = []
     for s in SEED["measures"]:
         cf, rf = D / "coded" / f"{s['id']}.json", D / "raw" / f"{s['id']}.json"
@@ -63,32 +99,46 @@ def load():
             print(f"skip {s['id']}: not coded yet")
             continue
         m = json.loads(cf.read_text())
-        raw = json.loads(rf.read_text())
-        papers = pool
-        for key in ("key_papers", "pst_papers"):
-            for ref in m.get(key, []):
-                assert ref["openalex"] in papers, f"{s['id']}: {ref['openalex']} not in any raw file"
-        for f, vocab in (("practice_domains", DOMAINS), ("tq_layer", TQ), ("pbte_uses", PBTE)):
+        check_ids({k: m.get(k) for k in ("key_papers", "pst_papers", "extended", "preservice_notes", "evidence_notes", "considerations")}, s["id"])
+        for f, vocab in (("tq_layer", TQ), ("pbte_uses", PBTE)):
             bad = set(m.get(f, [])) - set(vocab)
             assert not bad, f"{s['id']}: bad {f} {bad}"
         assert m["category"] in CATEGORIES, f"{s['id']}: bad category {m['category']}"
-        m["_raw"], m["_papers"], m["_query"] = raw, papers, s["q"]
+        m["_raw"], m["_query"] = json.loads(rf.read_text()), s["q"]
         measures.append(m)
     order = {c: i for i, c in enumerate(CATEGORIES)}
     measures.sort(key=lambda m: (order[m["category"]], m["name"].lower()))
     return measures
 
 
+def load_json_dir(sub, ids):
+    out = {}
+    for i in ids:
+        f = D / sub / f"{i}.json"
+        if f.exists():
+            obj = json.loads(f.read_text())
+            check_ids(obj, f"{sub}/{i}")
+            out[i] = obj
+        else:
+            print(f"note: {sub}/{i}.json not written yet")
+    return out
+
+
+# ---------- shared rendering ----------
+
+NAV = [("index.html", "Home"), ("math.html", "Math domains"), ("general.html", "General domains"),
+       ("evidence.html", "Evidence"), ("catalog.html", "Tool catalog"), ("anchor.html", "TEAM alignment"), ("methods.html", "Methods")]
+
+
 def page(title, body, depth=0, active=""):
     up = "../" * depth
-    nav = [("index.html", "Catalog"), ("crosswalk.html", "Crosswalk"), ("anchor.html", ANCHOR["page_title"]), ("gaps.html", "Gaps"), ("lenses.html", "Two lenses"), ("methods.html", "Methods")]
-    links = "".join(f'<a href="{up}{h}"{" class=on" if h == active else ""}>{t}</a>' for h, t in nav)
+    links = "".join(f'<a href="{up}{h}"{" class=on" if h == active else ""}>{t}</a>' for h, t in NAV)
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)}</title><link rel="stylesheet" href="{up}assets/style.css"></head>
 <body><header class="site-header"><div class="wrap"><a class="brand" href="{up}index.html">{e(SITE['short'])}</a><nav>{links}</nav></div></header>
 <main class="wrap">{body}</main>
-<footer class="site-footer wrap">Literature harvested from <a href="https://openalex.org">OpenAlex</a> and <a href="https://www.semanticscholar.org">Semantic Scholar</a>. Summaries were drafted with AI assistance from harvested abstracts; check primary sources before relying on any claim.</footer>
+<footer class="site-footer wrap">Literature harvested from <a href="https://openalex.org">OpenAlex</a> and <a href="https://www.semanticscholar.org">Semantic Scholar</a>. Summaries were drafted with AI assistance from harvested abstracts; check primary sources before relying on any claim. · <a href="{up}lenses.html">Teacher-quality and PBTE lenses</a></footer>
 <script src="{up}assets/filter.js"></script></body></html>"""
 
 
@@ -116,13 +166,70 @@ def cite(p, why=""):
     return out
 
 
+def refs(items):
+    return '<ol class="refs">' + "".join(cite(POOL[r["openalex"]], r.get("why", "")) for r in items) + "</ol>" if items else ""
+
+
+def icite_one(wid):
+    p = POOL["https://openalex.org/" + wid]
+    a = p.get("authors") or ["Anon."]
+    def sur(n):
+        # organizational authors (e.g. "Bill & Melinda Gates Foundation") keep their full name
+        if re.search(r"Foundation|Institute|Center|Centre|Council|Association|Project|Department|Laboratory|University", n):
+            return n.replace("Bill & Melinda ", "")
+        return n.split()[-1]
+    who = sur(a[0]) + (" et al." if len(a) > 2 else f" & {sur(a[1])}" if len(a) == 2 else "")
+    return f'<a class="icite" href="{e(p.get("doi") or p["openalex"])}" target="_blank" rel="noopener" title="{e(p["title"])}">{e(who)}, {e(p.get("year") or "n.d.")}</a>'
+
+
+def inline_cites(text):
+    return re.sub(r"(?<=[(;,\s])(W\d{5,})(?=[);,\s])", lambda mt: icite_one(mt.group(1)), e(text))
+
+
+def paras(items):
+    return "".join(f"<p>{inline_cites(t)}</p>" for t in items)
+
+
+def lst(items):
+    return "<ul>" + "".join(f"<li>{inline_cites(i)}</li>" for i in items) + "</ul>" if items else '<p class="muted">—</p>'
+
+
+def is_math(m):
+    return m["subject"] == "Mathematics"
+
+
+def mchip(m, depth=0):
+    href = f"{'../' * depth}measures/{m['id']}.html"
+    return f'<a class="mchip {"mc-math" if is_math(m) else "mc-gen"}" href="{href}">{e(m.get("short") or m["name"])}</a>'
+
+
+def dchip(did, depth=0):
+    d = DOM_BY_ID[did]
+    return f'<a class="dchip dc-{d["track"]}" href="{"../" * depth}domains/{did}.html">{e(d["name"])}</a>'
+
+
+def badges(m):
+    pst_cls = {"Designed for PSTs": "pst-yes", "Used or adapted with PSTs": "pst-some", "Little PST evidence found": "pst-no"}
+    b = [f'<span class="badge cat">{e(m["category"])}</span>',
+         f'<span class="badge subj {"subj-math" if is_math(m) else "subj-gen"}">{"Math-specific" if is_math(m) else e(m["subject"])}</span>']
+    if m.get("kind") != "evidence":
+        b.append(f'<span class="badge {pst_cls.get(m["preservice_status"], "")}">{e(m["preservice_status"])}</span>')
+    return '<div class="badges">' + "".join(b) + "</div>"
+
+
+def chips(name, legend, values, labels=None):
+    labels = labels or {}
+    return (f'<fieldset class="filter" data-group="{name}"><legend>{legend}</legend>'
+            + "".join(f'<label class="chip"><input type="checkbox" value="{e(v)}"> {e(labels.get(v, v))}</label>' for v in values)
+            + "</fieldset>")
+
+
 def spark(by_year):
     ys = {int(k): v for k, v in by_year.items() if str(k).isdigit() and 1990 <= int(k) <= 2026}
     if not ys:
         return ""
-    lo, hi = 1995, 2026
+    lo, hi, w = 1995, 2026, 4
     mx = max(ys.values()) or 1
-    w = 4
     bars = "".join(
         f'<rect x="{(y - lo) * (w + 1)}" y="{40 - 40 * ys.get(y, 0) / mx:.1f}" width="{w}" height="{40 * ys.get(y, 0) / mx:.1f}"><title>{y}: {ys.get(y, 0)}</title></rect>'
         for y in range(lo, hi + 1))
@@ -130,64 +237,142 @@ def spark(by_year):
             f'aria-label="Publications per year">{bars}</svg><figcaption><span>{lo}</span><span>{hi}</span></figcaption><div class="spark-cap">Papers per year (OpenAlex; tallest bar = {mx})</div></figure>')
 
 
-def badges(m):
-    pst_cls = {"Designed for PSTs": "pst-yes", "Used or adapted with PSTs": "pst-some", "Little PST evidence found": "pst-no"}
-    b = [f'<span class="badge cat">{e(m["category"])}</span>', f'<span class="badge subj {"subj-math" if m["subject"] == "Mathematics" else "subj-gen"}">{"Math-specific" if m["subject"] == "Mathematics" else e(m["subject"])}</span>']
-    if m.get("kind") != "evidence":
-        b.append(f'<span class="badge {pst_cls.get(m["preservice_status"], "")}">{e(m["preservice_status"])}</span>')
-    return '<div class="badges">' + "".join(b) + "</div>"
+def verify_box(items):
+    return ('<div class="notes"><h2>To verify</h2>' + lst(items) + "</div>") if items else ""
 
 
-def chips(name, legend, values):
-    return (f'<fieldset class="filter" data-group="{name}"><legend>{legend}</legend>'
-            + "".join(f'<label class="chip"><input type="checkbox" value="{e(tag(v))}"> {e(v)}</label>' for v in values)
-            + "</fieldset>")
+# ---------- pages ----------
+
+def build_home(ms, writeups, evid):
+    def track_panel(t):
+        cards = "".join(
+            f'<a class="dcard dcard-{t["id"]}" href="domains/{d["id"]}.html"><h3>{e(d["name"])}</h3><p>{e(d["def"])}</p>'
+            f'<p class="stats"><span>{len(d["tools"])} tools</span>{"<span>write-up pending</span>" if d["id"] not in writeups else ""}</p></a>'
+            for d in t["domains"])
+        return (f'<section class="track track-{t["id"]}"><h2><span class="sw sw-{t["id"]}"></span><a href="{TRACK_PAGE[t["id"]]}">{e(t["name"])}</a></h2>'
+                f'<div class="dgrid">{cards}</div></section>')
+    ev = "".join(f'<a class="dcard dcard-ev" href="evidence/{i}.html"><h3>{e(evid[i]["title"])}</h3><p>{e(evid[i]["lede"])}</p></a>' for i in EVIDENCE if i in evid)
+    body = f"""<section class="hero"><h1>{e(SITE['title'])}</h1><p class="lede">{e(SITE['home_lede'])}</p>
+{''.join(f'<p>{e(p)}</p>' for p in SITE['home_intro'])}</section>
+{''.join(track_panel(t) for t in DOMS['tracks'])}
+<section class="track"><h2><a href="evidence.html">Evidence on measuring teaching and preparing teachers</a></h2><div class="dgrid">{ev}</div></section>
+<section class="track"><h2>Tools and alignment</h2><div class="dgrid">
+<a class="dcard" href="catalog.html"><h3>Tool catalog ({len(ms)})</h3><p>Observation protocols, rubrics, assessments, approximations of practice and practical measures, each with its research, use with pre-service teachers and practical considerations.</p></a>
+<a class="dcard" href="anchor.html"><h3>TEAM alignment</h3><p>How Tennessee's TEAM General Educator Rubric lines up with the practice domains and tools, and what a TEAM observation of a mathematics pre-service teacher may miss.</p></a>
+</div></section>"""
+    (OUT / "index.html").write_text(page(SITE["title"], body, active="index.html"))
 
 
-def build_index(ms):
+def build_track(t, by_id, writeups):
+    tools = []
+    for d in t["domains"]:
+        for i in d["tools"]:
+            if i in by_id and i not in tools:
+                tools.append(i)
+    tools.sort(key=lambda i: (not is_math(by_id[i]), (by_id[i].get("short") or by_id[i]["name"]).lower()))
+    head = "".join(f'<th><span><a href="domains/{d["id"]}.html">{e(d["name"])}</a></span></th>' for d in t["domains"])
+    rows = []
+    for i in tools:
+        m = by_id[i]
+        cells = "".join(f'<td class="{"on" if i in d["tools"] else ""}">{"●" if i in d["tools"] else ""}</td>' for d in t["domains"])
+        rows.append(f'<tr class="{"r-math" if is_math(m) else "r-gen"}"><th class="mname">{mchip(m)}</th>{cells}</tr>')
+    cards = "".join(
+        f'<a class="dcard dcard-{t["id"]}" href="domains/{d["id"]}.html"><h3>{e(d["name"])}</h3><p>{e(d["def"])}</p>'
+        f'<p class="fw">{e(" · ".join(k for k in d["frameworks"] if k != "TEAM"))}</p></a>' for d in t["domains"])
+    other = [x for x in DOMS["tracks"] if x["id"] != t["id"]][0]
+    body = f"""<h1><span class="sw sw-{t['id']}"></span>{e(t['name'])}</h1>
+<p class="lede">{e(t['intro'])}</p>
+<p class="note">See also: <a href="{TRACK_PAGE[other['id']]}">{e(other['name'])}</a></p>
+<div class="dgrid">{cards}</div>
+<h2>Tools × domains</h2>
+<p class="note">Rows are tools in the catalog; a dot means the tool gives evidence on the domain. Mathematics-specific tools are orange; content-general and STEM-wide tools are grey.</p>
+<div class="xwrap"><table class="xwalk x-{t['id']}"><thead><tr><th></th>{head}</tr></thead><tbody>{''.join(rows)}</tbody></table></div>"""
+    (OUT / TRACK_PAGE[t["id"]]).write_text(page(t["name"], body, active=TRACK_PAGE[t["id"]]))
+
+
+def build_domain(d, w, by_id):
+    t = d["track"]
+    fw = "".join(f'<dt>{e(k)}</dt><dd>{"; ".join(e(x) for x in v)}</dd>' for k, v in d["frameworks"].items() if k != "TEAM")
+    team = "".join(f'<a class="tag tag-fft" href="../anchor.html#c{IND_BY_NAME[n]}">{e(n)}</a>' for n in d["frameworks"].get("TEAM", []))
+    cov = ANCHOR.get("domain_coverage", {}).get(d["id"])
+    cp_ids = d.get("generic_counterpart") or d.get("math_counterpart") or []
+    cp = (f'<p class="counterpart">{"General counterpart" if t == "math" else "Mathematics counterpart"}: {" ".join(dchip(c, 1) for c in cp_ids)}</p>') if cp_ids else ""
+    raw = json.loads((D / "raw" / f"dom_{d['id']}.json").read_text())
+    c = raw["counts"]
+    aside = f"""<aside class="lens-box"><h3>Where it appears in research frameworks</h3><dl class="fwlist">{fw or '<dd class="muted">—</dd>'}</dl>
+<h3>TEAM indicators</h3><div class="tags">{team or '<span class="muted">—</span>'}</div>
+{f'<p class="cov"><b>TEAM coverage: {e(cov[0])}.</b> {e(cov[1])}</p>' if cov else ''}
+<h3>Literature found (OpenAlex)</h3><p class="note">{c['pst']} papers with pre-service terms; {c['pst_measure']} of these also use measurement terms; {c['outcomes']} with student-outcome terms.</p></aside>"""
+    if w:
+        rows = []
+        for x in w.get("measured", []):
+            if x.get("tool") and x["tool"] in by_id:
+                m = by_id[x["tool"]]
+                name, cls = mchip(m, 1), "r-math" if is_math(m) else "r-gen"
+            else:
+                name, cls = f'<span class="extool">{e(x.get("name", ""))}</span><div class="note">not in catalog</div>', "r-other"
+            srcs = ", ".join(icite_one(cid) for cid in x.get("cites", []))
+            rows.append(f'<tr class="{cls}"><td class="tname">{name}</td><td>{inline_cites(x["how"])}</td><td class="srcs">{srcs}</td></tr>')
+        measured = (f'<div class="xwrap"><table class="mtable"><thead><tr><th>Tool</th><th>How it captures this domain</th><th>Sources</th></tr></thead>'
+                    f'<tbody>{"".join(rows)}</tbody></table></div>')
+        pst = "".join(f'<h3>{e(s["heading"])}</h3>{paras(s["paragraphs"])}' for s in w.get("pst_research", []))
+        main = f"""{paras(w.get('overview', []))}</div>{aside}</div>
+<h2>How it has been measured</h2>{measured}
+<h2>Research with pre-service teachers</h2>{pst}
+<h2>Links to student learning and later practice</h2>{paras(w.get('outcomes', []))}
+<h2>Key papers</h2>{refs(w.get('key_papers', []))}
+{verify_box(w.get('verify', []))}"""
+    else:
+        tools = " ".join(mchip(by_id[i], 1) for i in d["tools"] if i in by_id)
+        main = f"""<p class="muted">The research write-up for this domain is being prepared.</p><p>Tools mapped to this domain: {tools}</p></div>{aside}</div>"""
+    body = f"""<p class="crumbs"><a href="../{TRACK_PAGE[t]}">{e(TRACK_LABEL[t])} domains</a></p>
+<header class="m-head"><div class="badges"><span class="badge {'subj-math' if t == 'math' else 'subj-gen'}">{'Mathematics domain' if t == 'math' else 'General domain'}</span></div><h1>{e(d['name'])}</h1></header>
+<p class="lede">{e(d['def'])}</p>{cp}
+<div class="two"><div>{main}
+<p class="note">Search used: <code>{e(raw['query'])}</code> · harvested {e(raw['harvested'])}</p>"""
+    (OUT / "domains" / f"{d['id']}.html").write_text(page(d["name"], body, depth=1, active=TRACK_PAGE[t]))
+
+
+def build_evidence(evid, by_id):
+    cards = "".join(f'<a class="dcard dcard-ev" href="evidence/{i}.html"><h3>{e(evid[i]["title"])}</h3><p>{e(evid[i]["lede"])}</p></a>' for i in EVIDENCE if i in evid)
+    body = f"""<h1>Evidence</h1><p class="lede">{e(SITE['evidence_intro'])}</p><div class="dgrid">{cards}</div>"""
+    (OUT / "evidence.html").write_text(page("Evidence", body, active="evidence.html"))
+    for i in EVIDENCE:
+        if i not in evid:
+            continue
+        v = evid[i]
+        secs = "".join(f'<h2>{e(s["heading"])}</h2>{paras(s["paragraphs"])}' for s in v["sections"])
+        body = f"""<p class="crumbs"><a href="../evidence.html">Evidence</a></p><h1>{e(v['title'])}</h1><p class="lede">{e(v['lede'])}</p>
+{secs}<div class="implications"><h2>What this means for pre-service teacher education</h2>{lst(v.get('implications', []))}</div>
+<h2>Key papers</h2>{refs(v.get('key_papers', []))}{verify_box(v.get('verify', []))}"""
+        (OUT / "evidence" / f"{i}.html").write_text(page(v["title"], body, depth=1, active="evidence.html"))
+
+
+def build_catalog(ms):
     cards = []
     for m in ms:
         c = m["_raw"]["counts"]
         cards.append(f"""<a class="card" href="measures/{m['id']}.html" data-category="{tag(m['category'])}" data-subject="{tag(m['subject'])}"
- data-pst="{tag(m.get('preservice_status', ''))}" data-domain="{' '.join(tag(d) for d in m.get('practice_domains', []))}"
- data-tq="{' '.join(tag(d) for d in m.get('tq_layer', []))}" data-text="{e((m['name'] + ' ' + m.get('short', '') + ' ' + m['summary']).lower())}">
+ data-pst="{tag(m.get('preservice_status', ''))}" data-domain="{' '.join(TOOL_DOMS.get(m['id'], []))}"
+ data-text="{e((m['name'] + ' ' + m.get('short', '') + ' ' + m['summary']).lower())}">
 {badges(m)}<h3>{e(m['name'])}</h3><p class="sum">{e(m['summary'])}</p>
 <p class="stats"><span>{c['all']} papers</span><span>{c['preservice']} with pre-service terms</span><span>{e(m.get('access', ''))}</span></p></a>""")
-    body = f"""<section class="hero"><h1>{e(SITE['title'])}</h1><p class="lede">{e(SITE['lede'])}</p>
-{''.join(f'<p>{e(p)}</p>' for p in SITE['intro'])}</section>
+    cats = [c for c in CATEGORIES if any(m["category"] == c for m in ms)]
+    mdom = [d["id"] for d in DOMS["tracks"][0]["domains"]]
+    gdom = [d["id"] for d in DOMS["tracks"][1]["domains"]]
+    names = {k: v["name"] for k, v in DOM_BY_ID.items()}
+    body = f"""<h1>Tool catalog</h1><p class="lede">{e(SITE['lede'])}</p>
+{''.join(f'<p>{e(p)}</p>' for p in SITE['intro'])}
 <form class="filters" onsubmit="return false">
-{chips('category', 'Type', [c for c in CATEGORIES if any(m['category'] == c for m in ms)])}
-{chips('subject', 'Subject', sorted({m['subject'] for m in ms}))}
-{chips('pst', 'Pre-service evidence', PST)}
-{chips('tq', 'Teacher-quality layer', TQ)}
-{chips('domain', 'Practice domain', DOMAINS)}
+{chips('category', 'Type', [tag(c) for c in cats], {tag(c): c for c in cats})}
+{chips('subject', 'Subject', [tag(s) for s in sorted({m['subject'] for m in ms})], {tag(s): s for s in {m['subject'] for m in ms}})}
+{chips('pst', 'Pre-service evidence', [tag(p) for p in PST], {tag(p): p for p in PST})}
+{chips('domain', 'Mathematics domain', mdom, names)}
+{chips('domain', 'General domain', gdom, names)}
 <fieldset class="filter search"><legend>Search</legend><input type="search" id="q" placeholder="e.g. discourse, MQI, equity"></fieldset>
 </form><p class="result-count" id="count"></p>
 <div class="grid">{''.join(cards)}</div>"""
-    (OUT / "index.html").write_text(page(SITE["title"], body, active="index.html"))
-
-
-ANCHOR = json.loads((D / "anchor_team.json").read_text())
-ANCHOR_BY_MEASURE = {}
-
-
-def anchor_html(m):
-    comps = ANCHOR_BY_MEASURE.get(m["id"], [])
-    if not comps or m["id"] == ANCHOR["anchor_measure"]:
-        return ""
-    links = "".join(f'<a class="tag tag-fft" href="../anchor.html#c{c}" title="{e(n)}">{e(n)}</a>' for c, n in comps)
-    return f'<h3>{e(ANCHOR["name"])} indicators it informs</h3><div class="tags">{links}</div>'
-
-
-def inline_cites(text, papers):
-    def rep(mt):
-        p = papers.get("https://openalex.org/" + mt.group(1))
-        if not p:
-            raise AssertionError(f"inline cite {mt.group(1)} not in any raw file")
-        a = p.get("authors") or ["Anon."]
-        who = a[0].split()[-1] + (" et al." if len(a) > 2 else f" & {a[1].split()[-1]}" if len(a) == 2 else "")
-        return f'<a class="icite" href="{e(p.get("doi") or p["openalex"])}" target="_blank" rel="noopener" title="{e(p["title"])}">{e(who)}, {e(p.get("year") or "n.d.")}</a>'
-    return re.sub(r"(?<=[(;,\s])(W\d{5,})(?=[);,\s])", rep, e(text))
+    (OUT / "catalog.html").write_text(page("Tool catalog", body, active="catalog.html"))
 
 
 def build_measure(m, by_id, prev, nxt):
@@ -196,134 +381,75 @@ def build_measure(m, by_id, prev, nxt):
              ("Format", m.get("format")), ("Access", " — ".join(x for x in (m.get("access"), m.get("access_note")) if x))]
     facts_html = "".join(f"<dt>{e(k)}</dt><dd>{e(v)}</dd>" for k, v in facts if v)
 
-    def lst(items):
-        return "<ul>" + "".join(f"<li>{e(i)}</li>" for i in items) + "</ul>" if items else '<p class="muted">—</p>'
-
     def taglist(items, href):
         return "".join(f'<a class="tag" href="../{href}#{tag(i)}">{e(i)}</a>' for i in items) or '<span class="muted">—</span>'
 
+    doms = TOOL_DOMS.get(m["id"], [])
+    dom_html = "".join(dchip(d, 1) for d in doms) or '<span class="muted">—</span>'
+    comps = ANCHOR_BY_MEASURE.get(m["id"], [])
+    team_html = ("<h3>TEAM indicators it informs</h3><div class=\"tags\">" + "".join(
+        f'<a class="tag tag-fft" href="../anchor.html#c{ci}">{e(n)}</a>' for ci, n in comps) + "</div>") if comps and m["id"] != "team" else ""
     related = [by_id[r] for r in m.get("related", []) if r in by_id and r != m["id"]]
     rel_html = ", ".join(f'<a href="{r["id"]}.html">{e(r["name"])}</a>' for r in related)
-    key = "".join(cite(m["_papers"][r["openalex"]], r.get("why", "")) for r in m.get("key_papers", []))
-    pst = "".join(cite(m["_papers"][r["openalex"]], r.get("why", "")) for r in m.get("pst_papers", []))
     pst_status = "" if m.get("kind") == "evidence" else f'<p><b>{e(m["preservice_status"])}.</b></p>'
-    pst_section = (f'<h2>Use with pre-service teachers</h2>{pst_status}<p>{inline_cites(m.get("preservice_notes", ""), m["_papers"])}</p>'
+    pst_section = (f'<h2>Use with pre-service teachers</h2>{pst_status}<p>{inline_cites(m.get("preservice_notes", ""))}</p>'
                    if m.get("preservice_notes") and not m.get("extended") else "")
-    body = f"""<p class="crumbs"><a href="../index.html">Catalog</a> › {e(m['category'])}</p>
+    ev_link = f'<p class="counterpart">Evidence page: <a href="../evidence/met.html">The MET project</a></p>' if m["id"] == "met" else ""
+    body = f"""<p class="crumbs"><a href="../catalog.html">Tool catalog</a> › {e(m['category'])}</p>
 <header class="m-head">{badges(m)}<h1>{e(m['name'])}</h1></header>
-<p class="lede">{e(m['summary'])}</p>
+<p class="lede">{e(m['summary'])}</p>{ev_link}
 <div class="two">
 <div><dl class="facts">{facts_html}</dl>
 {('<h2>Dimensions</h2>' + lst(m['dimensions'])) if m.get('dimensions') else ''}
 </div>
-<aside class="lens-box"><h3>Teacher-quality layer</h3><div class="tags">{taglist(m.get('tq_layer', []), 'lenses.html')}</div>
+<aside class="lens-box"><h3>Practice domains</h3><div class="tags">{dom_html}</div>
+{team_html}
+<h3>Teacher-quality layer</h3><div class="tags">{taglist(m.get('tq_layer', []), 'lenses.html')}</div>
 <h3>PBTE uses</h3><div class="tags">{taglist(m.get('pbte_uses', []), 'lenses.html')}</div>
-{anchor_html(m)}<h3>Practice domains</h3><div class="tags">{taglist(m.get('practice_domains', []), 'crosswalk.html')}</div>
 {spark(m['_raw'].get('by_year', {}))}
 <p class="note">{c['all']} papers match in OpenAlex; {c['preservice']} also use pre-service terms; {c['preservice_math']} pre-service + mathematics.</p></aside>
 </div>
 {pst_section}
-{''.join(f'<h2>{e(x["heading"])}</h2>' + ''.join(f'<p>{inline_cites(t, m["_papers"])}</p>' for t in x["paragraphs"]) for x in m.get("extended", []))}
-<h2>Evidence and cautions</h2><p>{inline_cites(m.get('evidence_notes', ''), m['_papers'])}</p>
-<h2>Considerations for teacher educators</h2><ul>{''.join(f"<li>{inline_cites(c, m['_papers'])}</li>" for c in m.get('considerations', []))}</ul>
-<h2>Key papers</h2><ol class="refs">{key}</ol>
-{('<h2>Papers involving pre-service teachers</h2><ol class="refs">' + pst + '</ol>') if pst else ''}
+{''.join(f'<h2>{e(x["heading"])}</h2>' + paras(x["paragraphs"]) for x in m.get("extended", []))}
+<h2>Evidence and cautions</h2><p>{inline_cites(m.get('evidence_notes', ''))}</p>
+<h2>Considerations for teacher educators</h2>{lst(m.get('considerations', []))}
+<h2>Key papers</h2>{refs(m.get('key_papers', []))}
+{('<h2>Papers involving pre-service teachers</h2>' + refs(m['pst_papers'])) if m.get('pst_papers') else ''}
 {('<p><b>Related:</b> ' + rel_html + '</p>') if rel_html else ''}
-{('<div class="notes"><h2>To verify</h2>' + lst(m['verify']) + '</div>') if m.get('verify') else ''}
+{verify_box(m.get('verify', []))}
 <p class="note">Search used: <code>{e(m['_query'])}</code> · harvested {e(m['_raw']['harvested'])}</p>
 <nav class="pager"><span>{f'<a href="{prev["id"]}.html">← {e(prev["name"])}</a>' if prev else ''}</span><span>{f'<a href="{nxt["id"]}.html">{e(nxt["name"])} →</a>' if nxt else ''}</span></nav>"""
     (OUT / "measures" / f"{m['id']}.html").write_text(page(m["name"], body, depth=1))
 
 
-def is_math(m):
-    return m["subject"] == "Mathematics"
-
-
-def build_crosswalk(ms):
-    ms = [m for m in ms if m.get("kind") != "evidence"]
-    blocks = [("math", "Mathematics-specific measures", [m for m in ms if is_math(m)]),
-              ("gen", "Content-general and STEM-wide measures", [m for m in ms if not is_math(m)])]
-    head = "".join(f'<th id="{tag(d)}"><span>{e(d)}</span></th>' for d in DOMAINS)
-
-    def table(key, title, group):
-        rows = []
-        for cat in CATEGORIES:
-            sub = [m for m in group if m["category"] == cat]
-            if not sub:
-                continue
-            rows.append(f'<tr class="cat-row"><th colspan="{len(DOMAINS) + 1}">{e(cat)}</th></tr>')
-            for m in sub:
-                cells = "".join(f'<td class="{"on" if d in m.get("practice_domains", []) else ""}">{"●" if d in m.get("practice_domains", []) else ""}</td>' for d in DOMAINS)
-                note = f' <span class="subj-note">{e(m["subject"])}</span>' if m["subject"] == "STEM" else ""
-                rows.append(f'<tr><th class="mname"><a href="measures/{m["id"]}.html">{e(m.get("short") or m["name"])}</a>{note}</th>{cells}</tr>')
-        totals = "".join(f'<td class="tot">{sum(d in m.get("practice_domains", []) for m in group)}</td>' for d in DOMAINS)
-        return (f'<section class="xblock xb-{key}" data-block="{key}"><h2><span class="sw sw-{key}"></span>{e(title)} <span class="count">({len(group)})</span></h2>'
-                f'<div class="xwrap"><table class="xwalk x-{key}"><thead><tr><th></th>{head}</tr></thead><tbody>{"".join(rows)}'
-                f'<tr class="tot-row"><th>Measures addressing each domain</th>{totals}</tr></tbody></table></div></section>')
-
-    # Paired coverage bars: math vs general per domain
-    mx = max(max(sum(d in m.get("practice_domains", []) for m in g) for _, _, g in blocks) for d in DOMAINS) or 1
-    cov = []
-    for d in DOMAINS:
-        nm = sum(d in m.get("practice_domains", []) for m in blocks[0][2])
-        ng = sum(d in m.get("practice_domains", []) for m in blocks[1][2])
-        cov.append(f'<tr><th>{e(d)}</th><td><div class="bar bar-math" style="width:{100 * nm / mx:.0f}%"></div><span>{nm}</span></td>'
-                   f'<td><div class="bar bar-gen" style="width:{100 * ng / mx:.0f}%"></div><span>{ng}</span></td></tr>')
-    body = f"""<h1>Crosswalk: measures × practice domains</h1>
-<p class="lede">This page shows which aspects of teaching each measure gives evidence on, with mathematics-specific measures kept separate from content-general ones. A generic tool and a mathematics tool may both address "discussion", but only the mathematics tool judges whether the discussion builds a mathematical idea.</p>
-<h2>Coverage at a glance</h2>
-<div class="xwrap"><table class="coverage"><thead><tr><th>Practice domain</th><th><span class="sw sw-math"></span>Mathematics-specific</th><th><span class="sw sw-gen"></span>Content-general / STEM</th></tr></thead><tbody>{''.join(cov)}</tbody></table></div>
-<p class="note">Each bar counts the measures in the catalog that address the domain. Mathematics-specific tools cluster around tasks, student thinking, discourse and mathematical precision. Content-general tools cluster around classroom environment, management and relational support.</p>
-<div class="xtoggle" role="group" aria-label="Show"><button data-show="all" class="on">Both</button><button data-show="math">Mathematics-specific only</button><button data-show="gen">Content-general only</button></div>
-{table(*blocks[0])}
-{table(*blocks[1])}
-<p class="note">Domains were coded from each instrument's published dimensions and descriptions. A dot means the measure addresses the domain; it does not say how well. STEM-wide protocols (such as RTOP and UTOP) have science and mathematics versions or items, but are not mathematics-specific. For how these line up with the TEAM rubric's indicators, see <a href="anchor.html">Building on TEAM</a>.</p>"""
-    (OUT / "crosswalk.html").write_text(page("Crosswalk", body, active="crosswalk.html"))
-
-
-def mchip(m, depth=0):
-    up = "../" * depth
-    href = f"{up}measures/{m['id']}.html" if depth == 0 else f"{m['id']}.html"
-    return f'<a class="mchip {"mc-math" if is_math(m) else "mc-gen"}" href="{href}">{e(m.get("short") or m["name"])}</a>'
-
-
-def build_anchor(ms, by_id, fftmap):
+def build_anchor(by_id):
+    a = ANCHOR
     rows = []
-    for dom in fftmap["domains"]:
+    for dom in a["domains"]:
         rows.append(f'<tr class="cat-row"><th colspan="4">{e(dom["name"])}</th></tr>')
         for c in dom["components"]:
+            doms = "".join(dchip(d) for d in IND_DOMS.get(c["id"], []))
             gen = " ".join(mchip(by_id[i]) for i in c["generic"] if i in by_id) or '<span class="muted">—</span>'
             mat = " ".join(mchip(by_id[i]) for i in c["math"] if i in by_id) or '<span class="muted">—</span>'
-            rows.append(f'<tr id="c{e(c["id"])}"><td class="comp"><b>{e(c["name"])}</b><div class="gloss">{e(c["gloss"])}</div></td>'
+            rows.append(f'<tr id="c{e(c["id"])}"><td class="comp"><b>{e(c["name"])}</b><div class="gloss">{e(c["gloss"])}</div><div class="idoms">{doms}</div></td>'
                         f'<td class="gen-col">{gen}</td><td class="math-col">{mat}</td><td class="gap">{e(c["gap"])}</td></tr>')
-    body = f"""<h1>{e(fftmap["page_title"])}</h1>
-<p class="lede">{e(fftmap['intro'])}</p>
-<p><a href="measures/{fftmap['anchor_measure']}.html">About {e(fftmap['name'])} as a measure</a> (research on its ratings, use with candidates) · <a href="gaps.html">Gap analysis for mathematics</a> · <a href="measures/fft.html">Danielson's Framework for Teaching</a></p>
-<div class="xwrap"><table class="fftmap"><thead><tr><th>Indicator</th><th><span class="sw sw-gen"></span>Content-general tools that address it</th><th><span class="sw sw-math"></span>Mathematics-specific tools that add depth</th><th>What a {e(fftmap["name"])} observation of a math PST may miss</th></tr></thead>
+    cov_rows = []
+    for t in DOMS["tracks"]:
+        cov_rows.append(f'<tr class="cat-row"><th colspan="3">{e(t["name"])}</th></tr>')
+        for d in t["domains"]:
+            lvl, note = a["domain_coverage"].get(d["id"], ["—", ""])
+            inds = ", ".join(f'<a href="#c{IND_BY_NAME[n]}">{e(n)}</a>' for n in d["frameworks"].get("TEAM", [])) or "—"
+            cov_rows.append(f'<tr><td>{dchip(d["id"])}</td><td><span class="lvl lvl-{tag(lvl)}">{e(lvl)}</span><div class="inds">{inds}</div></td><td>{e(note)}</td></tr>')
+    body = f"""<h1>TEAM alignment</h1>
+<p class="lede">{e(a['intro'])}</p>
+<p><a href="measures/team.html">About TEAM as a measure</a> (research on Tennessee observation ratings, use with candidates) · <a href="measures/fft.html">Danielson's Framework for Teaching</a></p>
+<h2>Coverage of the practice domains</h2><p>{e(a['coverage_intro'])}</p>
+<div class="xwrap"><table class="covtable"><thead><tr><th>Practice domain</th><th>TEAM coverage and indicators</th><th>What TEAM captures and misses</th></tr></thead><tbody>{''.join(cov_rows)}</tbody></table></div>
+<h2>Indicator by indicator</h2>
+<div class="xwrap"><table class="fftmap"><thead><tr><th>Indicator</th><th><span class="sw sw-gen"></span>Content-general tools that address it</th><th><span class="sw sw-math"></span>Mathematics-specific tools that add depth</th><th>What a TEAM observation of a math PST may miss</th></tr></thead>
 <tbody>{''.join(rows)}</tbody></table></div>
-<p class="note">{e(fftmap['source_note'])}</p>"""
-    (OUT / "anchor.html").write_text(page(fftmap["page_title"], body, active="anchor.html"))
-
-
-def build_gaps(ms, by_id, gaps, fftmap):
-    comp = {c["id"]: c["name"] for d in fftmap["domains"] for c in d["components"]}
-    cards = []
-    for g in gaps["gaps"]:
-        f = ", ".join(f'<a href="anchor.html#c{c}">{e(comp[c])}</a>' for c in g["anchor"])
-        cards.append(f"""<section class="gapcard"><h2>{e(g['title'])}</h2><p class="fftref">{e(fftmap["name"])} indicators: {f}</p>
-<p>{e(g['why'])}</p><p class="mlist"><b>Measures that fill the gap:</b> {' '.join(mchip(by_id[i]) for i in g['measures'] if i in by_id)}</p>
-<p class="where"><b>Where in the program:</b> {e(g['where'])}</p></section>""")
-    mn = gaps["measurement_note"]
-    stages = "".join(f'<div class="stage"><h3>{e(s["stage"])}</h3><p>{" ".join(mchip(by_id[i]) for i in s["measures"] if i in by_id)}</p></div>' for s in gaps["stages"])
-    body = f"""<h1>Gap analysis: a {e(fftmap["name"])}-based program and mathematics</h1>
-<p class="lede">{e(gaps['intro'])}</p>
-{''.join(cards)}
-<section class="notes"><h2>{e(mn['title'])}</h2><ul>{''.join(f'<li>{e(x)}</li>' for x in mn['points'])}</ul>
-<p>See {' '.join(mchip(by_id[i]) for i in mn['links'] if i in by_id)} for the evidence.</p></section>
-<h2>One way to layer measures across a program</h2>
-<p class="note">This is an illustration, not a recommendation from the literature. Mathematics-specific tools are shown in orange, content-general tools in grey.</p>
-<div class="stages">{stages}</div>"""
-    (OUT / "gaps.html").write_text(page("Gap analysis", body, active="gaps.html"))
+<p class="note">{e(a['source_note'])} Coverage levels are this site's judgment.</p>"""
+    (OUT / "anchor.html").write_text(page("TEAM alignment", body, active="anchor.html"))
 
 
 def build_lenses(ms):
@@ -331,64 +457,87 @@ def build_lenses(ms):
         out = [f"<h2>{e(title)}</h2><p>{e(intro)}</p>"]
         for k, v in defs.items():
             hits = [m for m in ms if k in m.get(field, [])]
-            links = ", ".join(f'<a href="measures/{m["id"]}.html">{e(m.get("short") or m["name"])}</a>' for m in hits)
+            links = " ".join(mchip(m) for m in hits)
             out.append(f'<div class="layer" id="{tag(k)}"><h3>{e(k)} <span class="count">({len(hits)})</span></h3><p>{e(v)}</p><p class="mlist">{links or "—"}</p></div>')
         return "".join(out)
-    body = f"""<h1>Two lenses</h1>
+    body = f"""<h1>Teacher-quality and PBTE lenses</h1>
 {section('Teacher quality: what layer of teaching is measured?', SITE['tq_intro'], SITE['tq_layers'], 'tq_layer')}
 {section('Practice-based teacher education: how can a measure be used?', SITE['pbte_intro'], SITE['pbte_uses'], 'pbte_uses')}"""
-    (OUT / "lenses.html").write_text(page("Two lenses", body, active="lenses.html"))
+    (OUT / "lenses.html").write_text(page("Lenses", body))
 
 
 def build_methods(ms):
-    rows = "".join(f'<tr><td><a href="measures/{m["id"]}.html">{e(m.get("short") or m["name"])}</a></td><td><code>{e(m["_query"])}</code></td>'
+    rows = "".join(f'<tr><td>{mchip(m)}</td><td><code>{e(m["_query"])}</code></td>'
                    f'<td class="n">{m["_raw"]["counts"]["all"]}</td><td class="n">{m["_raw"]["counts"]["preservice"]}</td><td class="n">{m["_raw"]["counts"]["preservice_math"]}</td></tr>' for m in ms)
+    drows = []
+    for d in DOM_BY_ID.values():
+        r = json.loads((D / "raw" / f"dom_{d['id']}.json").read_text())
+        c = r["counts"]
+        drows.append(f'<tr><td>{dchip(d["id"])}</td><td><code>{e(r["query"])}</code></td><td class="n">{c["pst"]}</td><td class="n">{c["pst_measure"]}</td><td class="n">{c["outcomes"]}</td></tr>')
     excl = "".join(f"<li>{e(x['name'])}</li>" for x in SEED.get("excluded", []))
     body = f"""<h1>Methods</h1>
-<h2>Harvest</h2>
-<p>Each measure has a search expression. It was run against titles and abstracts in OpenAlex in four ways:</p>
+<h2>Practice domains</h2>
+<p>The domains were chosen because they recur across research-based frameworks of teaching: NCTM's Mathematics Teaching Practices, TeachingWorks' high-leverage practices (the 2026 list), the TRU framework, the MQI, the three basic dimensions of teaching quality, and CLASS. Each domain page lists where it appears. TEAM is shown for alignment, not used to define the domains.</p>
+<p>For each domain, OpenAlex titles and abstracts were searched in four ways:</p>
 <ul>
-<li>alone, keeping the 25 most-cited papers</li>
-<li>combined with pre-service terms, keeping the 25 most-cited papers</li>
-<li>combined with pre-service and mathematics terms (count only)</li>
-<li>combined with pre-service terms for papers since 2020, keeping the 15 most-cited</li>
+<li>with pre-service terms (40 most-cited)</li>
+<li>with pre-service and measurement terms (30)</li>
+<li>with student-outcome terms (30)</li>
+<li>with pre-service terms since 2019 (25)</li>
 </ul>
-<p>The papers found were then looked up in Semantic Scholar by DOI to add short summaries (TLDRs), influential-citation counts and open-access PDF links. Broad sweeps for observation protocols, rubrics and practice assessments used with pre-service mathematics teachers surfaced instruments that were not in the starting list.</p>
+<p>Mathematics domains also required mathematics terms. Write-ups were drafted with AI assistance from these records and the catalog's records, and every citation resolves to a harvested record.</p>
+<div class="xwrap"><table class="courses"><thead><tr><th>Domain</th><th>Search (title & abstract)</th><th>Pre-service</th><th>+ measurement</th><th>+ student outcomes</th></tr></thead><tbody>{''.join(drows)}</tbody></table></div>
+<h2>Evidence pages</h2><p>The MKT page draws on Heather C. Hill's works (all, via OpenAlex author records) and a search for MKT/PCK and student achievement or instructional quality. The clinical-preparation page draws on Matthew Ronfeldt's works (via OpenAlex author records) and a search on student teaching, placements and cooperating teachers. The MET page draws on a search for the Measures of Effective Teaching project.</p>
+<h2>Tool catalog</h2>
+<p>Each tool has a search expression. It was run against titles and abstracts in OpenAlex in four ways:</p>
+<ul>
+<li>alone (25 most-cited)</li>
+<li>with pre-service terms (25)</li>
+<li>with pre-service and mathematics terms (count only)</li>
+<li>with pre-service terms since 2020 (15)</li>
+</ul>
+<p>Foundational works missed by keyword searches were looked up by exact title. Papers were looked up in Semantic Scholar by DOI to add TLDR summaries, influential-citation counts and open-access PDF links.</p>
 <p class="note">Pre-service terms: <code>{e(SEED['preservice_clause'])}</code></p>
-<h2>Coding</h2><p>Each measure was coded against a fixed codebook (category, practice domains, teacher-quality layer, PBTE uses, pre-service status, access) from its harvested abstracts, with AI assistance. Every cited paper had to come from the harvested records, and nothing was cited from memory. Claims that need checking are listed under "To verify" on each page.</p>
 <h2>Excluded by design</h2><p>{e(SEED.get('excluded_reason', ''))}</p><ul>{excl}</ul>
 <h2>Caveats</h2><ul class="caveats">{''.join(f'<li>{e(c)}</li>' for c in SITE['caveats'])}</ul>
-<h2>Searches and counts</h2>
-<div class="xwrap"><table class="courses"><thead><tr><th>Measure</th><th>OpenAlex search (title & abstract)</th><th>All</th><th>Pre-service</th><th>Pre-service + math</th></tr></thead><tbody>{rows}</tbody></table></div>"""
+<h2>Tool searches and counts</h2>
+<div class="xwrap"><table class="courses"><thead><tr><th>Tool</th><th>OpenAlex search (title & abstract)</th><th>All</th><th>Pre-service</th><th>Pre-service + math</th></tr></thead><tbody>{rows}</tbody></table></div>"""
     (OUT / "methods.html").write_text(page("Methods", body, active="methods.html"))
 
 
 def main():
-    ms = load()
+    ms = load_measures()
     by_id = {m["id"]: m for m in ms}
-    if OUT.exists():
-        shutil.rmtree(OUT)
-    (OUT / "measures").mkdir(parents=True)
-    shutil.copytree(ROOT / "assets", OUT / "assets")
-    build_index(ms)
+    for d in DOM_BY_ID.values():
+        for i in d["tools"]:
+            assert i in by_id, f"domains.json {d['id']}: unknown tool {i}"
     for dom in ANCHOR["domains"]:
         for c in dom["components"]:
             for i in c["generic"] + c["math"]:
-                ANCHOR_BY_MEASURE.setdefault(i, []).append((c["id"], c["name"]))
+                assert i in by_id, f"anchor: unknown measure {i}"
+    writeups = load_json_dir("domains", list(DOM_BY_ID))
+    for did, w in writeups.items():
+        for x in w.get("measured", []):
+            assert not x.get("tool") or x["tool"] in by_id, f"domains/{did}: unknown tool {x['tool']}"
+    evid = load_json_dir("evidence", EVIDENCE)
+    if OUT.exists():
+        shutil.rmtree(OUT)
+    for sub in ("measures", "domains", "evidence"):
+        (OUT / sub).mkdir(parents=True)
+    shutil.copytree(ROOT / "assets", OUT / "assets")
+    build_home(ms, writeups, evid)
+    for t in DOMS["tracks"]:
+        build_track(t, by_id, writeups)
+    for d in DOM_BY_ID.values():
+        build_domain(d, writeups.get(d["id"]), by_id)
+    build_evidence(evid, by_id)
+    build_catalog(ms)
     for i, m in enumerate(ms):
         build_measure(m, by_id, ms[i - 1] if i else None, ms[i + 1] if i + 1 < len(ms) else None)
-    build_crosswalk(ms)
-    fftmap = ANCHOR
-    gaps = json.loads((D / "gaps.json").read_text())
-    for dom in fftmap["domains"]:
-        for c in dom["components"]:
-            for i in c["generic"] + c["math"]:
-                assert i in by_id, f"anchor: unknown measure {i}"
-    build_anchor(ms, by_id, fftmap)
-    build_gaps(ms, by_id, gaps, fftmap)
+    build_anchor(by_id)
     build_lenses(ms)
     build_methods(ms)
-    print(f"built {len(ms)} measures into {OUT}")
+    print(f"built {len(ms)} tools, {len(DOM_BY_ID)} domains ({len(writeups)} written), {len(evid)} evidence pages")
 
 
 if __name__ == "__main__":

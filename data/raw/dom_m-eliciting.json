@@ -1,0 +1,2147 @@
+{
+ "id": "m-eliciting",
+ "query": "((\"eliciting student thinking\" OR \"student thinking\" OR \"students' thinking\" OR \"professional noticing\" OR \"responsive teaching\" OR \"formative assessment\")) AND (mathematics OR math OR mathematical)",
+ "harvested": "2026-12-28",
+ "counts": {
+  "pst": 963,
+  "pst_measure": 427,
+  "outcomes": 1121,
+  "recent": 615
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W2004352033",
+   "doi": "https://doi.org/10.1016/j.stueduc.2012.04.001",
+   "title": "Formative assessment and feedback: Making learning visible",
+   "year": 2012,
+   "cited_by": 479,
+   "authors": [
+    "Anton Havnes",
+    "Kari Smith",
+    "Olga Dysthe",
+    "Kristine Horseng Ludvigsen"
+   ],
+   "venue": "Studies In Educational Evaluation",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0dc433a535dd18bd8b9b6533874ef19e3800d0c3",
+   "tldr": null,
+   "influential": 12,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4296982224",
+   "doi": "https://doi.org/10.1016/j.compedu.2022.104646",
+   "title": "Developing an AI-based chatbot for practicing responsive teaching in mathematics",
+   "year": 2022,
+   "cited_by": 336,
+   "authors": [
+    "Dabae Lee",
+    "Sheunghyun Yeo"
+   ],
+   "venue": "Computers & Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a13e6cfda59bffc181bcb94aa66bad77c7893c4d",
+   "tldr": null,
+   "influential": 10,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2065701108",
+   "doi": "https://doi.org/10.1007/s10857-013-9240-9",
+   "title": "Prospective elementary school teachers’ professional noticing of children’s early numeracy",
+   "year": 2013,
+   "cited_by": 260,
+   "authors": [
+    "Edna O. Schack",
+    "Molly H. Fisher",
+    "Jonathan Norris Thomas",
+    "Sara Eisenhardt",
+    "Janet Lynne Tassell",
+    "Margaret Yoder"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/fa6151a44d1fc0aeb436be557e5651e9fcaf57ac",
+   "tldr": null,
+   "influential": 16,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2610981181",
+   "doi": "https://doi.org/10.1080/07370008.2017.1317125",
+   "title": "Learning to Notice Mathematics Instruction: Using Video to Develop Preservice Teachers' Vision of Ambitious Pedagogy",
+   "year": 2017,
+   "cited_by": 241,
+   "authors": [
+    "Elizabeth A. van Es",
+    "Mary Ellen Cashen",
+    "Tara Barnhart",
+    "Anamarie Auger"
+   ],
+   "venue": "Cognition and Instruction",
+   "type": "article",
+   "abstract": "Video is used extensively in teacher preparation, raising questions about what and how preservice teachers learn through video observation and analysis. We investigate the development of candidates' noticing of ambitious mathematics pedagogy in the context of a video-based course designed to cultivate ways of seeing and interpreting classroom interactions. Qualitative analysis of candidates' observations of teaching at the beginning and end of the course generated a framework of practices and associated approaches for noticing instructional interactions. The 3 practices include attending to features of instruction, elaborating on observations, and integrating observations to reason about instruction. Findings reveal that variations in candidates' noticing was tied to their attention to the details of the features of ambitious pedagogy and to the extent to which they integrated observations to examine the relation between student thinking, teaching practice, and mathematical content.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/89962052063cc2703f5ea90c066c4424c09ff33c",
+   "tldr": null,
+   "influential": 17,
+   "oa_pdf": "https://digitalcommons.chapman.edu/context/education_articles/article/1292/viewcontent/Learning_to_Notice_Mathematics_Instruction.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2057060479",
+   "doi": "https://doi.org/10.1007/s10649-013-9475-5",
+   "title": "How preservice teachers interpret and respond to student errors: ratio and proportion in similar rectangles",
+   "year": 2013,
+   "cited_by": 225,
+   "authors": [
+    "Ji‐Won Son"
+   ],
+   "venue": "Educational Studies in Mathematics",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5f4073f488dbb826fb798ac058d198634ad75fd5",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2936431390",
+   "doi": "https://doi.org/10.1057/s41307-019-00139-z",
+   "title": "Competence Measurement in (Mathematics) Teacher Education and Beyond: Implications for Policy",
+   "year": 2019,
+   "cited_by": 224,
+   "authors": [
+    "Gabriele Kaiser",
+    "Johannes König"
+   ],
+   "venue": "Higher Education Policy",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "outcomes",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e1669f9154f80de6c17b5e19ac3564e551e4eedd",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1977038571",
+   "doi": "https://doi.org/10.1007/s10857-013-9263-2",
+   "title": "Learning to teach mathematics and to analyze teaching effectiveness: evidence from a video- and practice-based approach",
+   "year": 2013,
+   "cited_by": 213,
+   "authors": [
+    "Rossella Santagata",
+    "Cathery Yeh"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/420dde4245c022100b08daa6e9212d7f0111fefc",
+   "tldr": null,
+   "influential": 11,
+   "oa_pdf": "https://digitalcommons.chapman.edu/context/education_articles/article/1102/viewcontent/Learning_to_Teach_Mathematics_Final.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2091307431",
+   "doi": "https://doi.org/10.1016/j.jmathb.2012.12.003",
+   "title": "Learning trajectories in teacher education: Supporting teachers’ understandings of students’ mathematical thinking",
+   "year": 2013,
+   "cited_by": 203,
+   "authors": [
+    "P. Holt Wilson",
+    "Gemma F. Mojica",
+    "Jere Confrey"
+   ],
+   "venue": "The Journal of Mathematical Behavior",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4ff4c45bedeccbe15d3cdf99aa29f6a5d532e7dd",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2014750576",
+   "doi": "https://doi.org/10.1007/s11858-012-0425-y",
+   "title": "Learning to notice students’ mathematical thinking through on-line discussions",
+   "year": 2012,
+   "cited_by": 195,
+   "authors": [
+    "Ceneıda Fernández",
+    "Salvador Llinares",
+    "Julia Valls González"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2dd1d07257fb56dc3bc302b81631dd49d04db4de",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2002226135",
+   "doi": "https://doi.org/10.1007/s10857-012-9205-4",
+   "title": "Prospective teacher learning: recognizing evidence of conceptual understanding",
+   "year": 2012,
+   "cited_by": 194,
+   "authors": [
+    "Tonya Gau Bartell",
+    "Corey Webel",
+    "Brian Bowen",
+    "Nancy I. Dyson"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/fe63b1ef4f085887bb0ce182433a6f809cb24e1b",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2047163454",
+   "doi": "https://doi.org/10.1007/s11422-013-9544-1",
+   "title": "The development of a model of culturally responsive science and mathematics teaching",
+   "year": 2013,
+   "cited_by": 193,
+   "authors": [
+    "Cecilia M. Hernandez",
+    "Amanda Morales",
+    "M. Gail Shroyer"
+   ],
+   "venue": "Cultural Studies of Science Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/42cc29cace6ec7024e666701e3e42992f87b8bc4",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://digitalcommons.unl.edu/context/teachlearnfacpub/article/1280/viewcontent/Morales_CSSE_2013_The_development_of_a_model__MS_FINAL.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2606030662",
+   "doi": null,
+   "title": "Professional vision in action: An exploratory study",
+   "year": 2008,
+   "cited_by": 188,
+   "authors": [
+    "Miriam Gamoran Sherin",
+    "Rosemary S. Russ",
+    "Bruce L. Sherin",
+    "Adam A. Colestock"
+   ],
+   "venue": "Issues in teacher education",
+   "type": "article",
+   "abstract": "For the past two decades, much of mathematics teacher education and professional development has focused on helping teachers develop their subject matter knowledge and pedagogical content knowledge (Shulman, 1987). The idea has been that teachers need a deep under-standing of mathematics, and one that is pedagogical in nature. More recently, researchers and teacher educators have begun to consider how teachers apply this knowledge in planning for and carrying out instruc-tion (Franke, Carpenter, Levi, & Fennema, 2001; Lampert, 2001). Of particular concern are the ways in which teachers employ knowledge in the very moments of instruction, when they are leading discussions or interacting one-on-one with students. Given the current context of reform in the U.S, the in-the-moment demands that mathematics teachers encounter have become increasingly great. Rather than carefully follow a pre-planned lesson, mathematics teaching today calls for a great deal of on-the-fly decision making (Smith, 1996; Wallach & Even; 2005). Teachers must be able to quickly diagnose students ’ thinking, decide whether or not to pursue an unexpected tan-gent, and continually assess the progress of an on-going lesson. Other researchers have also noted the importance of this kind of expertise both",
+   "groups": [
+    "pst"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4367179938",
+   "doi": "https://doi.org/10.1007/s11858-023-01487-2",
+   "title": "Empirical research on teacher competence in mathematics lesson planning: recent developments",
+   "year": 2023,
+   "cited_by": 182,
+   "authors": [
+    "Mustafa Çevikbaş",
+    "Johannes König",
+    "Martin Rothland"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "Lesson planning is of central importance to the teaching of all subjects in school. However, despite its high relevance, there is still a substantial need for a comprehensive review of factors affecting lesson planning. Empirical evidence on how teachers' competence in lesson planning can be developed, what challenges may be encountered during the lesson planning process, and successful lesson planning designs and practices should come to light on. To close this gap the current paper presents the results of a systematic review of 20 empirical research studies on teacher competence in mathematics lesson planning. For detailed insight into the most recent contributions of the reviewed studies on mathematics lesson planning, we analyzed studies conducted during the past decade, adapting the \"process model of lesson planning\" and the model of \"competence as continuum\" as a heuristic for approaching lesson planning. We present key results of the studies related to four major themes: (1) dispositions and their influence on developing and implementing lesson plans, (2) quality aspects of lesson plans and the development of lesson planning skills, (3) difficulties in lesson planning, and (4) the relationship between lesson planning skills and performance in implementation of lesson plans. The results of our literature review reveal that teachers (especially novice teachers) face difficulties in lesson planning and their overall competence (and knowledge) are not at an expert level. However, as the results of the examined studies pointed out, teachers can acquire such competence and knowledge through training within initial teacher education and professional development. Overall, teachers need support in planning mathematics lessons by delineating their lesson plan to improve their awareness of students' thinking, possible learning trajectories, effective usage of the curriculum and teaching resources, and the potential of innovative pedagogies that incorporate new technology.",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/40dc63fc1a126f2f3b77b9d11ba1eba0b9360b25",
+   "tldr": null,
+   "influential": 10,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s11858-023-01487-2.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W1973281095",
+   "doi": "https://doi.org/10.1007/s10857-012-9222-3",
+   "title": "Characterizing pivotal teaching moments in beginning mathematics teachers’ practice",
+   "year": 2012,
+   "cited_by": 182,
+   "authors": [
+    "Shari L. Stockero",
+    "Laura R. Van Zoest"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e5108fd5dba0abe80b5a429eae83e46d11270809",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1545818534",
+   "doi": "https://doi.org/10.1023/a:1009777905226",
+   "title": "Game Design as an Interactive Learning Environment for Fostering Students' and Teachers' Mathematical Inquiry",
+   "year": 1998,
+   "cited_by": 180,
+   "authors": [
+    "Yasmin B. Kafai",
+    "Megan Loef Franke",
+    "Cynthia Carter Ching",
+    "Jeffrey C. Shih"
+   ],
+   "venue": "International Journal of Computers for Mathematical Learning",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/99023889efb026027e4e642cda9416024980c700",
+   "tldr": "Game design is proposed as a learning environment for students and teachers to build on and challenge their existing understandings of mathematics, engage in relevant and meaningful learning contexts, and develop connections among their mathematical ideas and their real world contexts.",
+   "influential": 6,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2016815186",
+   "doi": "https://doi.org/10.1007/s10857-008-9079-7",
+   "title": "Using a video-based curriculum to develop a reflective stance in prospective mathematics teachers",
+   "year": 2008,
+   "cited_by": 174,
+   "authors": [
+    "Shari L. Stockero"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/be1da013d7f29e2d48900c1c79b9957fe9dc0c32",
+   "tldr": null,
+   "influential": 22,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W201743501",
+   "doi": "https://doi.org/10.54870/1551-3440.1274",
+   "title": "Primary school teacher’s noticing of students’ mathematical thinking in problem solving",
+   "year": 2013,
+   "cited_by": 157,
+   "authors": [
+    "Ceneıda Fernández",
+    "Salvador Llinares",
+    "Julia Valls González"
+   ],
+   "venue": "The Mathematics Enthusiast",
+   "type": "article",
+   "abstract": "Professional noticing of students’ mathematical thinking in problem solving involves the identification of noteworthy mathematical ideas of students’ mathematical thinking and its interpretation to make decisions in the teaching of mathematics. The goal of this study is to begin to characterize pre-service primary school teachers’ noticing of students’ mathematical thinking when students solve tasks that involve proportional and non-proportional reasoning. From the analysis of how pre-service primary school teachers notice students’ mathematical thinking, we have identified an initial framework with four levels of development. This framework indicates a possible trajectory in the development of primary teachers’ professional noticing.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/daf1decff03deb7575b20c5c54188b2d9d5c6152",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": "https://scholarworks.umt.edu/cgi/viewcontent.cgi?article=1274&context=tme"
+  },
+  {
+   "openalex": "https://openalex.org/W1986618457",
+   "doi": "https://doi.org/10.1007/s10857-009-9119-y",
+   "title": "How to develop mathematics-for-teaching and for understanding: the case of meanings of the equal sign",
+   "year": 2009,
+   "cited_by": 150,
+   "authors": [
+    "Susanne Prediger"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/185690a8154948c8cea73f126eaa2851caeae7e7",
+   "tldr": null,
+   "influential": 13,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4200393199",
+   "doi": "https://doi.org/10.1007/s10649-021-10128-y",
+   "title": "Teacher noticing and its growth toward expertise: an expert–novice comparison with pre-service and in-service secondary mathematics teachers",
+   "year": 2021,
+   "cited_by": 145,
+   "authors": [
+    "Anton Bastian",
+    "Gabriele Kaiser",
+    "Dennis K. Meyer",
+    "Björn Schwarz",
+    "Johannes König"
+   ],
+   "venue": "Educational Studies in Mathematics",
+   "type": "article",
+   "abstract": "Although strong references to expertise in different theoretical approaches to teacher noticing have been made in the last decades, empirical knowledge about the development of teacher noticing from novice to expert level is scarce. The present study aims to close this research gap by comparing three different groups of mathematics teachers with different degrees of professional teaching experience—pre-service teachers at the master’s level, early career teachers, and experienced teachers—using data sampled in the frame of the research program from the Teacher Education and Development Study in Mathematics (TEDS-M). Furthermore, the construct of teacher noticing is assessed in a differentiated way by analyzing different noticing facets. Findings confirm that three facets of teacher noticing can be empirically distinguished—perception of important classroom events, their interpretation, and decisions regarding further developments. The results reveal a considerable increase in professional noticing between master’s students and practicing teachers. However, in contrast to other studies, among examples from East Asia, a stagnation or decrease in professional noticing between early career teachers and experienced teachers could be observed. Overall, the study highlights the cultural dependency of expertise development regarding teachers’ noticing.",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5c644ad9ffb240682f0f454f5de3cf5238e0ae9a",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10649-021-10128-y.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2724863856",
+   "doi": "https://doi.org/10.1177/0022487117702574",
+   "title": "Uncovering the Skills That Preservice Teachers Bring to Teacher Education: The Practice of Eliciting a Student’s Thinking",
+   "year": 2017,
+   "cited_by": 145,
+   "authors": [
+    "Meghan M. Shaughnessy",
+    "Timothy A. Boerst"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "Although teacher education is the formal means by which novices are prepared for teaching, they come having already had significant experience in schools. Preservice teachers have formed habits of “teaching” which influence their learning to teach. This article reports a study of the specific knowledge of and skills with teaching practice that novices bring to teacher education with respect to one teaching practice, eliciting student thinking in elementary mathematics, and describes the use of a standardized teaching simulation to learn about novices’ skills. The findings reveal details about preservice teachers’ skills and habits of practice at the point that they enter formal teacher preparation. Preservice teachers’ ways of carrying out this particular practice are categorized into three distinct categories: (a) skills that need to be learned, (b) skills that can be built on, and (c) approaches that need to be unlearned.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/fbb6d71e153dec5c22729718a9cf8bbd89bec4cb",
+   "tldr": null,
+   "influential": 7,
+   "oa_pdf": "https://journals.sagepub.com/doi/pdf/10.1177/0022487117702574"
+  },
+  {
+   "openalex": "https://openalex.org/W49844153",
+   "doi": null,
+   "title": "Professional Learning Communities: Practices for Successful Implementation",
+   "year": 2012,
+   "cited_by": 144,
+   "authors": [
+    "Roberta A. Linder",
+    "Gina Post",
+    "Kathryn Calabrese"
+   ],
+   "venue": "The Delta Kappa Gamma bulletin",
+   "type": "article",
+   "abstract": "Professional Learning Communities (PLCs) involve teachers in site-based, ongoing, collaborative professional development. Three education department faculty members, interested in developing university-school partnerships, undertook this study in order to identify the factors that led to the successful establishment of PLCs with community schools, to determine how university faculty can facilitate the formation of the PLCs, and to understand how PLCs can help develop positive relationships between university and school personnel. Three PLCs were formed around the topics of formative assessment, developing math sense, and the effects of poverty on teaching and learning. The participants provided feedback related to the elements of the PLCs that they valued most highly, and the researchers identified factors that supported and challenged the implementation of PLCs, as well as the ways positive relationships could be developed. The Professional Learning Community (PLC) is gaining recognition as an effective strategy for promoting long-term professional development for educators (Dallas, 2006; Schmoker, 2005; Stoll, Bolam, McMahon, Wallace, & Thomas, 2006). In contrast to the traditional paradigm of professional development in which teachers attend off-site workshops and conferences that may or may not inspire them to change their thinking or instruction, the PLC involves teachers in site -based, ongoing, collaborative professional development. According to DuFour (2005), PLCs are groups of educators working together with a shared vision, beliefs, or values. Little (2003) suggested that PLCs are groups in which new knowledge about instruction and content is constructed, but also places where existing beliefs and assumptions about education, community, teaching, and learning are challenged and critiqued. According to Hargreaves (1994), collaborative cultures are spontaneous, voluntary, and task- or development-oriented, whereas contrived collegiality is often regulated, compulsory, and used to implement system initiatives. PLCs should embody the characteristics of collaborative cultures. During the 2010-2011 school year, as three members of the Education Department of a small, liberal arts college in the Midwest, we utilized funds from a Congressional Appropriations grant in order to initiate and guide the development of PLCs in three community schools. The goals for the establishment of the PLCs included (a) to develop relationships with local schools as learn",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2901826892",
+   "doi": "https://doi.org/10.21009/pip.322.10",
+   "title": "HIGHER-ORDER THINKING SKILLS (HOTS) ANALYSIS OF STUDENTS IN SOLVING HOTS QUESTION IN HIGHER EDUCATION",
+   "year": 2018,
+   "cited_by": 140,
+   "authors": [
+    "Siti Rohmi Yuliati",
+    "Ika Lestari"
+   ],
+   "venue": "Perspektif Ilmu Pendidikan",
+   "type": "article",
+   "abstract": "Students of Elementary School Teacher Education programs must be able to have higher-order thinking skills (HOTS) so that they can train students to have HOTS through learning activities created when they have become elementary school teachers. This study aims to explain students' high-level thinking skills in solving HOTS-oriented questions in Instructional Evaluation courses. This study uses qualitative research methods with data collection techniques using cognitive test instruments in the form of descriptions. Data analysis techniques use simple descriptive statistics. The results showed the level of thinking ability of students in answering HOTS practice questions still needed improvement. Students who have high learning abilities are better at answering HOTS-oriented questions compared to students in the medium and low categories. Recommendations for future research are required learning modules that can facilitate learning activities that lead to HOTS so that students are skilled in answering and making HOTS-oriented practice questions for elementary school students when they become a teacher. References Abdullah, Abdul Halim; Mokhtar, Mahani; Halim, Noor Dayana Abd; Ali, Dayana Farzeeha; Tahir, Lokman Mohd; Kohar, U. H. A. (2017). Mathematics Teachersâ€™ Level of Knowledge and Practice on the Implementation of Higher-Order Thinking Skills (HOTS). EURASIA Journal of Mathematics, Science and Technology Education, 13(1), 3â€“17. https://doi.org/10.12973/eurasia.2017.00601a Altun, M., & Akkaya, R. (2014). Mathematics teachersâ€™ comments on PISA math questions and our countryâ€™s studentsâ€™ low achievement levels. Hacettepe Ãœniversitesi EÄŸitim FakÃ¼ltesi Dergisi, 29(1), 19â€“34. Bakry, & Md Nor Bakar. (2015). The process of thinking among Junior High School students in solving HOTS question. International Journal of Evaluation and Research in Education (IJERE), 4(3), 138â€“145. Budsankom, P; Sawangboon, T; Damrongpanit, S; Chuensirimongkol, J. (2015). Factors affecting higher order thinking skills of students: A meta-analytic structural equation modeling study. Educational Research and Review, 10(19), 2639â€“2652. doi:10.5897/err2015.2371 Chinedu, C. C., Olabiyi, O. S., & Kamin, Y. Bin. (2015). Strategies for improving higher order thinking skills in teaching and learning of design and technology education. Journal of Technical Educationand Training, 7(2), 35â€“43. Retrieved from http://penerbit.uthm.edu.my/ojs/index.php/JTET/article/view/1081/795 D",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6b6f39728ade7fb172e1494ab829e33c7b165454",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://journal.unj.ac.id/unj/index.php/pip/article/download/9219/6141"
+  },
+  {
+   "openalex": "https://openalex.org/W3041210380",
+   "doi": "https://doi.org/10.1177/0022487120939544",
+   "title": "Preservice Teachers’ Professional Noticing When Viewing Standard and 360 Video",
+   "year": 2020,
+   "cited_by": 131,
+   "authors": [
+    "Karl Wesley Kosko",
+    "Richard E. Ferdig",
+    "Maryam Zolfaghari"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "Use of video as a representation of practice in teacher education is commonplace. The current study explored the use of a new format (360 video) in the context of preservice teachers’ professional noticing. Findings suggest that preservice teachers viewing 360 videos attended to more student actions than their peers viewing standard video. In addition, using a virtual reality headset to view the 360 videos led to different patterns in where preservice teachers looked in the recorded classroom, and to increased specificity of mathematics content from the scenario. Thus, findings and results support the use of 360 video in teacher education to facilitate teacher noticing. However, future research is needed to further explore this novel technology.",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2d6ec1b74eea54182b975a8f5000ffd08ec1f8a3",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1995228301",
+   "doi": "https://doi.org/10.1007/s10763-013-9402-3",
+   "title": "PRESERVICE FORMATIVE ASSESSMENT INTERVIEWS: THE DEVELOPMENT OF COMPETENT QUESTIONING",
+   "year": 2013,
+   "cited_by": 127,
+   "authors": [
+    "Ingrid S. Weiland",
+    "Rick A. Hudson",
+    "Julie M. Amador"
+   ],
+   "venue": "International Journal of Science and Mathematics Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8a9b3e3eedf01f8c29f33a2a15da784c7b6cdea3",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W184151316",
+   "doi": null,
+   "title": "Culturally Responsive Teaching of Mathematics: Three Models from Linked Studies",
+   "year": 2009,
+   "cited_by": 127,
+   "authors": [
+    "Robin Margaret Averill",
+    "Dayle Anderson",
+    "Herewini Easton",
+    "Pania Te Maro",
+    "Derek J. Smith",
+    "Anne S. Hynds"
+   ],
+   "venue": "Journal for Research in Mathematics Education",
+   "type": "article",
+   "abstract": "This article examines 3 models for developing and analyzing culturally responsive teaching in mathematics teacher education. The models were developed from and are illustrated by findings from a series of exploratory research studies conducted to evaluate various methods for preparing preservice teachers to address the educational implications of bicultural partnership between indigenous Maori and New Zealand European groups. The studies explored the perceptions of preservice and beginning teachers regarding the incorporation of cultural approaches in the teaching of mathematics. The implications of our research regarding the challenges of representing cultural perspectives in mathematics education are discussed in the context of the broader literature on culturally responsive education.",
+   "groups": [
+    "pst"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2883548448",
+   "doi": "https://doi.org/10.29333/ejmste/93421",
+   "title": "Enhancing Noticing: Using a Hypothetical Learning Trajectory to Improve Pre-service Primary Teachers’ Professional Discourse",
+   "year": 2018,
+   "cited_by": 117,
+   "authors": [
+    "Pere Ivars",
+    "Ceneıda Fernández",
+    "Salvador Llinares",
+    "Ban Heng Choy"
+   ],
+   "venue": "Eurasia Journal of Mathematics, Science and Technology Education",
+   "type": "article",
+   "abstract": "The aim of this paper is to examine whether the use of a hypothetical learning trajectory as a guide to notice students’ mathematical thinking could improve pre-service teachers professional discourse and enhance pre-service teachers’ noticing. Twenty-nine pre-service primary school teachers participated in a learning environment in which they had to interpret students’ thinking about the fraction concept using a hypothetical learning trajectory as a guide. Results suggest that using a hypothetical learning trajectory as a guide helped pre-service teachers develop a more detailed discourse when interpreting students’ mathematical thinking, enhancing their noticing skill. The enhancement of the skill of noticing, however, was linked to pre-service teachers’ mathematical content knowledge. This research provides teacher educators with resources to help pre-service teachers produce a more detailed professional discourse to attend to the details of students’ answers and their different mathematical levels of thinking in mathematics teacher education programs.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/74a93126d2acc406fdcc04bb4062170aca308076",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "http://www.ejmste.com/pdf-93421-27510?filename=Enhancing Noticing_ Using.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W1983942930",
+   "doi": "https://doi.org/10.1080/08878730.2015.1009221",
+   "title": "What Preservice Teachers and Knowledgeable Others Professionally Notice During Lesson Study",
+   "year": 2015,
+   "cited_by": 114,
+   "authors": [
+    "Julie M. Amador",
+    "Ingrid S. Weiland"
+   ],
+   "venue": "The Teacher Educator",
+   "type": "article",
+   "abstract": "The purpose of this study was to understand what preservice teachers and knowledgeable others professionally notice as they engaged in repeated cycles of a modified version of lesson study, as a component of a field experience in a teacher education program. The study also centered on comparing the professional noticing practices of preservice teachers with other lesson study participants, including classroom teachers and university facilitators. Data analyzed included videos of weekly lesson study analysis meetings for seven weeks for each of four teams. Each team included six preservice teachers, a classroom teacher, and a university facilitator. Findings indicate that preservice teachers primarily noticed elements about the classroom environment and teacher pedagogy, but included instances of noticing centered on students' mathematical thinking. In contrast, classroom teachers and university facilitators, as knowledgeable others, typically noticed general events and were less focused on students' mathematical thinking. Analysis of noticing trends over the seven weeks indicated that noticing levels remained steady initially, dropped in the fourth and fifth week, and resumed original status in the final weeks. Results that the preservice teachers' noticing comments were at higher levels than the knowledgeable others are contrary to other research studies and indicate that incorporating lesson study with appropriate scaffolds into a field experience for preservice teachers may be a viable option for encouraging noticing of students' mathematical thinking.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6ac3e32a39bf45d75250c2ab1b8af924932d3f3f",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2736383278",
+   "doi": "https://doi.org/10.1002/tea.21414",
+   "title": "Characterizing teacher attention to student thinking: A role for epistemological messages",
+   "year": 2017,
+   "cited_by": 107,
+   "authors": [
+    "Rosemary S. Russ"
+   ],
+   "venue": "Journal of Research in Science Teaching",
+   "type": "article",
+   "abstract": "Although research and policy suggest science and mathematics teachers should attend to their student's thinking during instruction, our field has inadequately defined what that means in relation to our ultimate goals for the practice. Here I present a theoretical argument that, in making their definitions, researchers should leverage the ways students understand such attention by characterizing teacher attention based on the epistemological messages it sends students about the nature of knowledge and learning in the classroom. Using data collected from high school science and mathematics teachers with a new video‐capture methodology, I present an analysis of variability in epistemological messages of teacher attention to illustrate work could unfold if we as researchers took up the theoretical claims made in this work. In doing so, I endeavor to draw the construct of epistemological messages into our collective conversations about teacher attention, and provide a starting point for our field to begin debating the most productive ways to study and unpack the epistemological messages we value in that teacher attention. I conclude by demonstrating the feasibility of using these messages to distinguish the types of teacher attention our field wants to develop and encourage in teacher education. © 2017 Wiley Periodicals, Inc. J Res Sci Teach 55: 94–120, 2018",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/de1d0dc3262355dfdcdb8fa2e3b5c418140a225b",
+   "tldr": null,
+   "influential": 7,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2519747193",
+   "doi": "https://doi.org/10.1080/0969594x.2016.1225668",
+   "title": "Exploring the challenge of developing student teacher data literacy",
+   "year": 2016,
+   "cited_by": 106,
+   "authors": [
+    "Bronwen Cowie",
+    "Beverley Cooper"
+   ],
+   "venue": "Assessment in Education Principles Policy and Practice",
+   "type": "article",
+   "abstract": "A number of trends are converging to drive the need for more informed teacher data use. These include advocacy for formative assessment and the need for teachers to account for student learning. In this context, assessment literacy and data literacy have emerged as a focus in research and professional development. Problematically, research signals that developing assessment/data literacy is challenging with evidence that teachers may not have mastered relevant aspects of mathematics and statistics. This paper reports lecturer, student teacher and school leader views of the role and requirements of data literacy using data from a larger study into how to foster student teacher mathematical thinking for the breadth of teacher professional work. Data were generated via interviews, surveys and document analysis. Findings suggest a concern and opportunity to develop assessment/data literacy as this calls on mathematical and statistical understanding.",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1d0ea47c083cbd3fa187b90662798de4538207eb",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1998461724",
+   "doi": "https://doi.org/10.1016/j.tate.2012.04.005",
+   "title": "Preparing beginning teachers to elicit and interpret students' mathematical thinking",
+   "year": 2012,
+   "cited_by": 105,
+   "authors": [
+    "Laurie Sleep",
+    "Timothy A. Boerst"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/22faac99ee7d1b203b5d6ac6778945dc72153c68",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1964928839",
+   "doi": "https://doi.org/10.3200/joer.99.5.295-306",
+   "title": "Developing Mathematics Teachers: The Transition From Preservice to Experienced Teacher",
+   "year": 2006,
+   "cited_by": 105,
+   "authors": [
+    "JoAnn Cady",
+    "Sherry L. Meier",
+    "Cheryl Ann Lubinski"
+   ],
+   "venue": "The Journal of Educational Research",
+   "type": "article",
+   "abstract": "This longitudinal study documents the development of mathematics teachers as they make the transition from preservice to experienced teachers. Collaborative learning environments were created for these teachers in their field-based classrooms during their last year in the teacher-education program. The authors anticipated that these learning environments would prepare more effective novice teachers. A comparison of baseline data with end-of-project data indicated that the participants' beliefs about the teaching and learning of mathematics, as well as their epistemological views, had changed; however, many participants did not base their instructional decisions on a careful analysis of their students' thinking processes. A follow-up study revealed a more accurate picture of the change in participants' beliefs and practices, as some of them, now experienced teachers, exceeded project expectations and had become effective teachers. Factors that either hindered or contributed to the development of teachers' practice are also identified.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ff9a6ef7e40c48a52554b1e248ce5e09292bd1c8",
+   "tldr": null,
+   "influential": 7,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1647297765",
+   "doi": "https://doi.org/10.25749/sis.3707",
+   "title": "Professional Noticing: A Component of the Mathematics Teacher’s Professional Practice",
+   "year": 2013,
+   "cited_by": 102,
+   "authors": [
+    "Salvador Llinares"
+   ],
+   "venue": "Scientific Repository of Open Access of Portugal (RCAAP)",
+   "type": "article",
+   "abstract": "In this paper, I characterize the notion of «teaching competency» as being able to use knowledge in a pertinent way to carry out mathematics teaching tasks. One aspect of teaching competency is the teacher’s «professional noticing» of students’ mathematical thinking. This feature of teacher competency involves the cognitive ability to identify and interpret the salient features of the students’ output in order to make informed decisions. This construct is illustrated using a context in which the prospective teachers are learning to interpret the students’ answers to linear and nonlinear problems (in order to recognize the students’ development of proportional reasoning). In this context, when prospective teachers use increasingly more explicit mathematics elements and features of the development of mathematical understanding to describe and interpret the students’ mathematical thinking is considered as evidence of the development of professional awareness.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7e0cf5913de068ed64093f685b3774bed8a505bd",
+   "tldr": "The notion of «teaching competency» is characterized as being able to use knowledge in a pertinent way to carry out mathematics teaching tasks as well as the teacher’s «professional noticing» of students’ mathematical thinking.",
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2808958781",
+   "doi": "https://doi.org/10.1007/s10763-018-9907-x",
+   "title": "Professional Noticing of Mathematics Teachers: a Comparative Study Between Germany and China",
+   "year": 2018,
+   "cited_by": 101,
+   "authors": [
+    "Xinrong Yang",
+    "Gabriele Kaiser",
+    "Johannes König",
+    "Sigrid Blömeke"
+   ],
+   "venue": "International Journal of Science and Mathematics Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3b311abd6858bbe6d8f0fa06dba8334cae51efd1",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://hdl.handle.net/10852/71127"
+  },
+  {
+   "openalex": "https://openalex.org/W1591176097",
+   "doi": "https://doi.org/10.1023/a:1019847825912",
+   "title": "Understanding Pre-Service Teachers' Emerging Practices Through Their Analyses of a Multimedia Case Study of Practice",
+   "year": 2002,
+   "cited_by": 100,
+   "authors": [
+    "Joanna O. Masingila",
+    "Helen M. Doerr"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1289d1326eed246b555e805f303f2bb94ccf8202",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3124297506",
+   "doi": "https://doi.org/10.1007/s11858-020-01217-y",
+   "title": "Growth of professional noticing of mathematics teachers: a comparative study of Chinese teachers noticing with different teaching experiences",
+   "year": 2021,
+   "cited_by": 97,
+   "authors": [
+    "Xinrong Yang",
+    "Johannes König",
+    "Gabriele Kaiser"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "The last decade has witnessed increasing interest in the study of teacher noticing in mathematics education research; however, little is known about the growth of teacher noticing and how it is influenced by teaching practice. Departing from the expert-novice-paradigm, in this paper we address this research gap by a cross-sectional study that investigates how Chinese mathematics teachers’ noticing is affected by their developmental stage, measured by the length of their teaching experience. The study included 152 pre-service teachers at the end of their initial teacher education, 162 early career teachers with one to five years’ teaching experience, and 123 experienced mathematics teachers with more than 15 years’ teaching experience, who participated in a video-based assessment of their noticing competency conceptualized by the sub-facets of perception, interpretation, and decision-making. Our findings indicate a nearly linear growth in teacher noticing among Chinese mathematics teachers, with significant differences identified between pre-service and experienced teachers and only small differences between pre-service and early career teachers. Analyses using the method of Differential Item Functioning (DIF) further suggest that pre-service and early career teachers demonstrated strengths in aspects more related to reform-oriented or Westernized approaches to mathematics teaching, such as working with open-ended tasks, identifying characteristics of cooperative learning, and mathematical modeling tasks. By contrast, experienced teachers demonstrated strengths in perceiving students’ thinking, evaluating teachers’ behavior, and analyzing students’ mathematical thinking. Our findings further highlight that the three sub-facets of teacher noticing develop differently within the three participating groups of teachers. These findings suggest that teaching experience acts as one influential factor in the development of teacher noticing in the Chinese context.",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/21d309222c68495d222611f78212df46aa4f0009",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s11858-020-01217-y.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2114010384",
+   "doi": "https://doi.org/10.1007/s10857-009-9099-y",
+   "title": "Prospective middle school mathematics teachers’ reflective thinking skills: descriptions of their students’ thinking and interpretations of their teaching",
+   "year": 2009,
+   "cited_by": 97,
+   "authors": [
+    "Amanda Jansen",
+    "Sandy M. Spitzer"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2e9bb46cf2ea2b67152452a493ecb6cf6e096a33",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2615451535",
+   "doi": "https://doi.org/10.1007/978-3-319-46753-5_4",
+   "title": "Investigating Secondary Preservice Teacher Noticing of Students’ Mathematical Thinking",
+   "year": 2017,
+   "cited_by": 94,
+   "authors": [
+    "Erin E. Krupa",
+    "Maryann E. Huey",
+    "Kristin Lesseig",
+    "Stephanie A. Casey",
+    "Debra S. Monson"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/76943fd12cd96f7ce503500f45880bb1b8de69f3",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1999248160",
+   "doi": "https://doi.org/10.1111/j.1949-8594.2009.00005.x",
+   "title": "How Preservice Teachers Interpret and Respond to Student Geometric Errors",
+   "year": 2010,
+   "cited_by": 89,
+   "authors": [
+    "Ji‐Won Son",
+    "Nathalie Sinclair"
+   ],
+   "venue": "School Science and Mathematics",
+   "type": "article",
+   "abstract": "Recognizing and responding to students' thinking is essential in teaching mathematics, especially when students provide incorrect solutions. This study examined, through a teaching scenario task, elementary preservice teachers' interpretations of and responses to a student's work on a task involving reflective symmetry. Findings revealed that a majority of preservice teachers identified the student's errors from conceptual aspects of reflection rather than from procedural aspects. However, when they responded to the student's errors, preservice teachers tried to cope with them by invoking procedural knowledge. This study also revealed the three types of responses and two different forms of address by preservice teachers to student errors; these categories might provide insight into the difficulties arising in communication between students and teachers.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/74a2d86d2fc621acd46031bd605d855349803957",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2991746837",
+   "doi": "https://doi.org/10.65214/2164-7992.1298",
+   "title": "The Rights of the Learner: A Framework for Promoting Equity through Formative Assessment in Mathematics Education",
+   "year": 2017,
+   "cited_by": 88,
+   "authors": [
+    "Crystal Anne Kalinec-Craig"
+   ],
+   "venue": "Democracy & Education",
+   "type": "article",
+   "abstract": "An elementary mathematics teacher once argued that she and her students held four Rights of the Learner in the classroom: (1) the right to be confused; (2) the right to claim a mistake; (3) the right to speak, listen and be heard; and (4) the right to write, do, and represent only what makes sense. Written as an emerging framework to promote equity in the mathematics classroom through divergent formative assessment, the RotL assumes that students can take more explicit ownership of their learning, both in writing and in oral communication. Foregrounded in the literature, this paper discusses how the RotL can help children and teachers to embrace productive struggle and mistakes as valuable steps in the process of learning mathematics (and learning to teach mathematics). The paper also frames the RotL with divergent formative assessment as a tangible means of honoring students’ mathematical resources (e.g., native language, out-of-school knowledge and experiences) to help all students learn mathematics. The paper also presents the experiences of a mathematics teacher educator as she learned about and incorporated the RotL with her prospective elementary mathematics teachers in a university methods course. Implications for mathematics education and teacher education are discussed.",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ce35a5270c561186461508850ab5b2b67d33d297",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://democracyeducationjournal.org/cgi/viewcontent.cgi?article=1298&context=home"
+  },
+  {
+   "openalex": "https://openalex.org/W4377292679",
+   "doi": "https://doi.org/10.1007/s10649-023-10235-y",
+   "title": "Shifting the ways prospective teachers frame and notice student mathematical thinking: from deficits to strengths",
+   "year": 2023,
+   "cited_by": 86,
+   "authors": [
+    "Thorsten Scheiner"
+   ],
+   "venue": "Educational Studies in Mathematics",
+   "type": "article",
+   "abstract": "Noticing the strengths in students’ mathematical thinking is a critical skill that teachers need to develop, but it can be challenging due to the prevalence of deficit-based thinking in mathematics education. To address this challenge, a teacher education course was designed to encourage prospective teachers to engage in critical reflection on their own and others’ framings of students’ thinking and shift their focus towards noticing students’ strengths. The study analyzed written responses from the prospective teachers, collected at the beginning and end of the course, to investigate their framing and noticing of students’ mathematical thinking. The analysis focused on the aspects of students’ thinking that the prospective teachers paid attention to, the stances they took when interpreting students’ thinking, and the instructional moves they proposed in response to their thinking. Furthermore, the study established a spectrum of deficit-based and strength-based framings on students’ mathematical thinking. This spectrum allowed for the identification of each participant’s written noticing responses within a range of possibilities, contributing to a more nuanced understanding of the changes in teachers’ framing and noticing of students’ thinking over time.",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/48accdd3b0082c7283d92659656427840d7f6e7f",
+   "tldr": null,
+   "influential": 7,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10649-023-10235-y.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4399360695",
+   "doi": "https://doi.org/10.1111/jcal.13028",
+   "title": "Using multimodal learning analytics as a formative assessment tool: Exploring collaborative dynamics in mathematics teacher education",
+   "year": 2024,
+   "cited_by": 78,
+   "authors": [
+    "Jewoong Moon",
+    "Sheunghyun Yeo",
+    "Seyyed Kazem Banihashem",
+    "Omid Noroozi"
+   ],
+   "venue": "Journal of Computer Assisted Learning",
+   "type": "article",
+   "abstract": "Background Traditionally, understanding students' learning dynamics, collaboration, emotions, and their impact on performance has posed challenges in formative assessment. The complexity of monitoring and assessing these factors have often limited the depth and breadth of insights. Objectives This study aims to explore the potential of multimodal learning analytics as a formative assessment tool in math education. The focus is on discerning how collaborative discourse behaviours and emotional indicators interplay with lesson evaluation performance. Methods Using undergraduate students' multimodal data, which includes collaboration data, facial behaviour data, and emotional data, the study explored the patterns of collaboration and emotion. Through the lens of multimodal learning analytics, we conducted exploratory data analysis to identify meaningful relationships between specific types of collaborative discourse, facial expressions, and performance indicators. Moreover, the study evaluated a machine learning model's potential to predict target learning outcomes by integrating data from multiple channels. Results The analysis revealed key features from both discourse and emotion data as significant predictors. These findings underscore the potential of a multimodal analytical approach in understanding students' learning process and predicting outcomes. Conclusions The study emphasizes the importance and feasibility of a multimodal learning analytic approach in the context of math education. It highlights the academic and practical implications of such an approach, along with its limitations, pointing towards future research directions in this area.",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/749bcd9da8df1201752d3d915d204d77d8c0a9da",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://edepot.wur.nl/671018"
+  },
+  {
+   "openalex": "https://openalex.org/W4396998526",
+   "doi": "https://doi.org/10.1016/j.tate.2024.104640",
+   "title": "Exploring elementary preservice teachers’ responsive teaching in mathematics through an artificial intelligence-based Chatbot",
+   "year": 2024,
+   "cited_by": 78,
+   "authors": [
+    "Taekwon Son",
+    "Sheunghyun Yeo",
+    "Dabae Lee"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/fcf0bf3d8b6f153b3ed4a3405ffc418648590b6d",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2883074456",
+   "doi": "https://doi.org/10.1108/jarhe-11-2017-0144",
+   "title": "University faculty’s perceptions and practices of student centered learning in Qatar: Alignment or gap?",
+   "year": 2018,
+   "cited_by": 78,
+   "authors": [
+    "Saed A. Sabah",
+    "Xiangyun Du"
+   ],
+   "venue": "Journal of Applied Research in Higher Education",
+   "type": "article",
+   "abstract": "Purpose Although student-centered learning (SCL) has been encouraged for decades in higher education, to what level instructors are practicing SCL strategies remains in question. The purpose of this paper is to investigate a university faculty’s understanding and perceptions of SCL, along with current instructional practices in Qatar. Design/methodology/approach A mixed-method research design was employed including quantitative data from a survey of faculty reporting their current instructional practices and qualitative data on how these instructors define SCL and perceive their current practices via interviews with 12 instructors. Participants of the study are mainly from science, technology, engineering and mathematics (STEM) field. Findings Study results show that these instructors have rather inclusive definitions of SCL, which range from lectures to student interactions via problem-based teamwork. However, a gap between the instructors’ perceptions and their actual practices was identified. Although student activities are generally perceived as effective teaching strategies, the interactions observed were mainly in the form of student–content or student-teacher, while student–student interactions were limited. Prevailing assessment methods are summative, while formative assessment is rarely practiced. Faculty attributed this lack of alignment between how SCL could and should be practiced and the reality to external factors, including students’ lack of maturity and motivation due to the Middle Eastern culture, and institutional constraints such as class time and size. Research limitations/implications The study is limited in a few ways. First regarding methodological justification the data methods chosen in this study were mainly focused on the faculty’s self-reporting. Second the limited number of participants restricts this study’s generalizability because the survey was administered in a volunteer-based manner and the limited number of interview participants makes it difficult to establish clear patterns. Third, researching faculty members raises concerns in the given context wherein extensive faculty assessments are regularly conducted. Practical implications A list of recommendations is provided here as inspiration for institutional support and faculty development activities. First, faculty need deep understanding of SCL through experiences as learners so that they can become true believers and implementers. Second, autonomy is needed for faculty ",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5e10b62b0aedd9acbba5fdedb5faf4b3ca54761c",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://doi.org/10.1108/jarhe-11-2017-0144"
+  },
+  {
+   "openalex": "https://openalex.org/W369493739",
+   "doi": null,
+   "title": "The Limits of Educational Assessment",
+   "year": 1999,
+   "cited_by": 78,
+   "authors": [
+    "Andrew Davis"
+   ],
+   "venue": "Durham Research Online (Durham University)",
+   "type": "book",
+   "abstract": "Part I: The Need for a Philosophical Treatment of Assessment. Why philosophy?. The Social and political context. Why assess?. Summary of the argument to follow. Part II: Accountability and the Economy. Accountability. Assessment, accountability and values. Accountability, influencing teacher behaviour and pupil attainment. What does the industrial economy need? The mythology of literacy and numeracy. Using and applying. a Richa or a propera knowledge and understanding. Literacy, numeracy and proper knowledge. Conclusion. Part III: Understanding and Holism. Property holism. Holism about propersitions and content. Meaning holism. Belief and concept holisms. Anthropological holism. Richard Skempa s cognitive maps, and the relational/instrumental understanding distinction. Conclusion. Part IV: Belief and Language--based Assessment. Belief Theory. Part V: Implications for Assessment. Written assessment. Making judgements about rich cognitive achievement on the basis of limited samples of behaviour. Conclusion. Part VI: Transfer, Abilities and Rules. Psychometrics, trait discourse and transfer. Induction, powers and dispositions. Vagueness and fuzzy borders. Classification: substances and their dispositional properties. Situated cognition theory. Abilities, competencies, traits and skills. Psychometrics and traits. Mathematical performances and similarity judgements. Is arithmetic a special case?. Wittgenstein rule--following considerations and a possible sceptical argument. Rules revisited. Algorithms. What follows from scepticism about fine--grained transfer of cognitive achievement?. Part VII: Matching. Bennett and Desforges on matching. Matching (1) for the aquisition of new declarative knowledge. Matching (1) for the aquisition of new abilities or skills. Formative assessment, matching and assumptions of linearity. Implications for the organisation of learning. Part VIII: Reliability, Validity and Criterion--referencing. The common language: obtaining reliability at the expense of validity. More about validity. Rich integrated competencies and the abilities of student teachers. Part IX: Is there a Future for Assessment and Accountability?. Possibilities for schooling not dominated by instrumental accountability. Teachers as technicians?. Accountability and a standardsa ?. A future for assessment. Index.",
+   "groups": [
+    "pst_measure"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4298437782",
+   "doi": null,
+   "title": "Formative assessment : teacher knowledge and skills to make it happen",
+   "year": 2014,
+   "cited_by": 75,
+   "authors": [
+    "Charlotta Vingsle"
+   ],
+   "venue": "HAL",
+   "type": "conference-paper",
+   "abstract": "Several studies have demonstrated that substantial learning gains are possible when teachers use formative assessment in their classroom practice. At the heart of most definitions of formative assessment lies the idea of collecting evidence of students’ thinking and learning, and based on this information modifying teaching to better meet students’ needs. Such regulation of learning processes would require skills to elicit the thinking underlying students’ oral and written responses, and the capacity to make suitable instructional decisions based on this thinking. When the continuation of the teaching is contingent on the information that appears in such assessments additional knowledge and skills are required compared with a more traditional approach to teaching. Today, sufficient knowledge about how to help in-service teachers and pre-service teachers develop their formative classroom practice is lacking. In the pursuit of gathering research evidence about the specific content and design of professional development programs and teacher education courses in formative assessment, it is important that we know what kinds of skills and knowledge teachers need to successfully orchestrate a formative classroom practice. The aim of this study is to identify activities and characterize the knowledge and skills that a teacher of mathematics uses in her formative assessment practice during whole-class lessons. The study is a case study of a teacher’s formative assessment practice during mathematics lessons in year 5. The data were analysed by identifying a) the formative assessment practice b) the teacher’s activities during the formative assessment practice and c) the teacher knowledge and skills used during the activities. The main result of the study shows that the formative assessment practice is a very complex, demanding and difficult task for the teacher in several ways. For example, during short term minute-by-minute formative assessment practice the teacher uses knowledge and skills to eliciting, interpreting and use the elicited information to modify instruction to better meet student learning needs. She also helps students’ to engage in common learning activities and take co-responsibility of their learning. In the minute-by-minute formative assessment practice the teacher also handles new mathematics (to her), unpredictable situations and makes decisions about teaching and learning situations in a matter of seconds.",
+   "groups": [
+    "pst_measure"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4234804464",
+   "doi": "https://doi.org/10.4324/9781410617132",
+   "title": "Teaching Fractions and Ratios for Understanding: Essential Content Knowledge and Instructional Strategies for Teachers",
+   "year": 2006,
+   "cited_by": 75,
+   "authors": [
+    "Susan J. Lamon"
+   ],
+   "venue": "Routledge eBooks",
+   "type": "book",
+   "abstract": "This popular text addresses the urgent need for curriculum materials that cross traditional boundaries to include many of the elements that are integrated in the teaching/learning enterprise: mathematics content, teacher understanding, student thinking, teaching methods, instructional activities, and assessment. The book pushes readers beyond the limits of their current understanding of rational numbers, challenging them to refine and explain their thinking--without falling back on rules and procedures they have relied on throughout their lives. Written in a conversational and easy to understand style, this is not a textbook as much as it is a resource book. An underlying assumption is that facilitating teacher understanding using the same questions and activities that may be used with children is one way to help teachers build the comfort and confidence they need to begin talking to children about complex ideas. Unlike a textbook that is used to study formal theory and then discarded when it comes to putting ideas into practice, the many problems and activities included to facilitate teacher learning are valuable resources for use in elementary and middle school classrooms. Changes in the second edition include:*even more student work incorporated in every chapter;*discussion of the connectivity between the topics addressed in the book and the elementary and middle school mathematics curricula;*an increased emphasis on measurement;*expansion of some topics, including number sense, percent, scale factors, similarity, and linear graphs;*clarification of the characteristics of ratio and proportions and how to use these to generate discussion with children; and*content-related interview questions for exploring children's thinking. This book is a valuable resource for researchers and curriculum developers in mathematics education, pre-service and in-service teachers of mathematics, those involved in the mathematical and pedagogical preparation of mathematics teachers, and graduate students in mathematics education. The methods and activities it includes have been tested with students in grades 3-8 and with pre-service and in-service teachers and other adults. This text is accompanied by MORE--a supplement that is not merely an answer key but a resource that includes in-depth discussions of all the problems in the text; develops and extends discussion of the issues, teaching problems, and other considerations raised in the chapters; and contains additional prob",
+   "groups": [
+    "pst_measure"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3092965121",
+   "doi": "https://doi.org/10.3390/educsci10100283",
+   "title": "Sustainable and Flipped STEM Education: Formative Assessment Online Interface for Observing Pre-Service Teachers’ Performance and Motivation",
+   "year": 2020,
+   "cited_by": 71,
+   "authors": [
+    "Jin Su Jeong",
+    "David González‐Gómez",
+    "Félix Yllana-Prieto"
+   ],
+   "venue": "Education Sciences",
+   "type": "article",
+   "abstract": "Sustainable science, technology, engineering, and mathematics (STEM) education involves lifelong education in various domains. Active learning strategies are receiving increased attention as an important tool, and particularly online-based formative assessment interfaces, although challenges to their use remain in sustainable and flipped STEM education. In this research, we observed pre-service teachers’ (PSTs’) performance and motivation in a university STEM course that was planned as a randomized examination of 71 students during a 2017/2018 course with an online interface for sustainable and flipped formative assessment. In terms of PSTs’ standardized performance and the motivation effect survey, we gathered and examined the data to observe pre- and post-test results on adaptive assignments. Additionally, feedback from/to instructors and their log records were recorded by the proposed interface. The results demonstrate the PSTs’ positive performance and motivation, and the feedback and log records reiterate its positive influence with 98.6% participation in the sustainable and flipped online formative assessment interface. Consequently, the foremost drawbacks and challenges that current and traditional STEM education are facing are meaningfully reflected by the results obtained. Thus, the platform allows PSTs to be more involved in experimental contexts and validates learning performance, and the motivations effect survey provides a sustainable and active learning methodology for their future profession.",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c6d8ef0b0a98d6c3c936fd9419dd6b60ce591026",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://www.mdpi.com/2227-7102/10/10/283/pdf?version=1602814596"
+  },
+  {
+   "openalex": "https://openalex.org/W2770506604",
+   "doi": "https://doi.org/10.1007/s13394-017-0228-0",
+   "title": "Noticing numeracy now! Examining changes in preservice teachers’ noticing, knowledge, and attitudes",
+   "year": 2017,
+   "cited_by": 62,
+   "authors": [
+    "Molly H. Fisher",
+    "Jonathan Norris Thomas",
+    "Edna O. Schack",
+    "Cindy Jong",
+    "Janet Lynne Tassell"
+   ],
+   "venue": "Mathematics Education Research Journal",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b589e4d33ebbb527efb0c98d0c23a258d3e9bad5",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2013854944",
+   "doi": "https://doi.org/10.1016/j.tate.2010.01.003",
+   "title": "Analysis of the revisions that pre-service teachers of mathematics make of their own project included in their learning portfolio",
+   "year": 2010,
+   "cited_by": 61,
+   "authors": [
+    "María José Cáceres",
+    "José María Chamoso Sánchez",
+    "María del Pilar Azcárate Goded"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/55476c81939a5039231d8fb6173a0a80c9ca4078",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W59749622",
+   "doi": "https://doi.org/10.1016/j.edurev.2008.09.001",
+   "title": "Class size reduction or rapid formative assessment?",
+   "year": 2008,
+   "cited_by": 57,
+   "authors": [
+    "Stuart S. Yeh"
+   ],
+   "venue": "Educational Research Review",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4a8235155a58a0b7b61c460599c64d8a1f991f55",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2546658276",
+   "doi": "https://doi.org/10.1007/s10763-016-9778-y",
+   "title": "The Relationship between Pre-service Mathematics Teachers’ Focus on Student Thinking in Lesson Analysis and Lesson Planning Tasks",
+   "year": 2016,
+   "cited_by": 51,
+   "authors": [
+    "Rukiye Didem Taylan"
+   ],
+   "venue": "International Journal of Science and Mathematics Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/186a86609373f8f8253a24e31ea3baf6fe634748",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "http://doi.org/10.1007/s10763-016-9778-y"
+  },
+  {
+   "openalex": "https://openalex.org/W3177383718",
+   "doi": "https://doi.org/10.1007/s10649-021-10071-y",
+   "title": "Expert and preservice secondary teachers’ competencies for noticing student thinking about modelling",
+   "year": 2021,
+   "cited_by": 47,
+   "authors": [
+    "Jinfa Cai",
+    "Raymond LaRochelle",
+    "Stephen Hwang",
+    "Gabriele Kaiser"
+   ],
+   "venue": "Educational Studies in Mathematics",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/cd8f0407b652fbd48f20ac9b357270e2a25c5862",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2616725011",
+   "doi": "https://doi.org/10.1007/978-3-319-46753-5_25",
+   "title": "Curricular Noticing: Theory on and Practice of Teachers’ Curricular Use",
+   "year": 2017,
+   "cited_by": 47,
+   "authors": [
+    "Julie M. Amador",
+    "Lorraine M. Males",
+    "Darrell Earnest",
+    "Leslie C. Dietiker"
+   ],
+   "venue": "Springer eBooks",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/72d3230f21b2bf715bc97ac31c312eaf58775d59",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2768505696",
+   "doi": "https://doi.org/10.1007/978-3-319-68342-3_9",
+   "title": "Designing Simulations to Learn About Pre-service Teachers’ Capabilities with Eliciting and Interpreting Student Thinking",
+   "year": 2017,
+   "cited_by": 46,
+   "authors": [
+    "Meghan M. Shaughnessy",
+    "Timothy A. Boerst"
+   ],
+   "venue": "ICME-13 Monographs",
+   "type": "book-chapter",
+   "abstract": "",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6918e83d5e0d6069e9217aba44c2d26aa378f3e5",
+   "tldr": "This chapter presents a simulation assessment and shows what a performance on that assessment can reveal about a pre-service teacher’s eliciting and interpreting skills, as well as their mathematical knowledge for teaching.",
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3032049912",
+   "doi": "https://doi.org/10.1007/s10857-020-09465-1",
+   "title": "Investigating peer-assessment strategies for mathematics pre-service teacher learning on formative assessment",
+   "year": 2020,
+   "cited_by": 44,
+   "authors": [
+    "Michal Ayalon",
+    "Karina Joyce Wilkie"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/dbcd0799aaeec3624c60e271c7598dfa03307fff",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2031252740",
+   "doi": "https://doi.org/10.2202/2161-2412.1040",
+   "title": "Prospective Elementary School Teachers' Culturally Responsive Teaching Self?Efficacy Beliefs",
+   "year": 2009,
+   "cited_by": 44,
+   "authors": [
+    "Kamau Oginga Siwatu",
+    "Catherine Lenna Polydore",
+    "Tehia V. Starker"
+   ],
+   "venue": "Multicultural Learning and Teaching",
+   "type": "article",
+   "abstract": "In this study, the authors examined prospective elementary school teachers culturally responsive teaching self?efficacy beliefs. The Culturally Responsive Teaching Self? Efficacy Scale was administered to a sample of 104 preservice teachers enrolled in a teacher education program located at a large Midwestern university. These results suggested that prospective elementary school teachers felt more confident in their ability to use a variety of teaching and instructional methods, communicate with parents, and develop positive, trusting relationships with students. The sample of preservice teachers, however, were less confident in their ability to communicate with English Language Learners, minimize the effects of the cultural mismatch, and teach students about their cultures contributions to science and math. The implications of these findings for both research and the preparation of culturally responsive teachers are discussed.",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/baed76db611b2bc679f7d68d4aaff35b6fc68247",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://thekeep.eiu.edu/che_fac/18"
+  },
+  {
+   "openalex": "https://openalex.org/W2257380876",
+   "doi": "https://doi.org/10.1080/0969594042000208994",
+   "title": "Teachers developing assessment for learning: impact on student achievement",
+   "year": 2004,
+   "cited_by": 1025,
+   "authors": [
+    "Dylan Wiliam",
+    "Clare Lee",
+    "Christine A. Harrison",
+    "Paul Black"
+   ],
+   "venue": "Assessment in Education Principles Policy and Practice",
+   "type": "article",
+   "abstract": "While it is generally acknowledged that increased use of formative assessment (or assessment for learning) leads to higher quality learning, it is often claimed that the pressure in schools to improve the results achieved by students in externally‐set tests and examinations precludes its use. This paper reports on the achievement of secondary school students who worked in classrooms where teachers made time to develop formative assessment strategies. A total of 24 teachers (2 science and 2 mathematics teachers, in each of six schools in two LEAs) were supported over a six‐month period in exploring and planning their approach to formative assessment, and then, beginning in September 1999, the teachers put these plans into action with selected classes. In order to compute effect sizes, a measure of prior attainment and at least one comparison group was established for each class (typically either an equivalent class taught in the previous year by the same teacher, or a parallel class taught by another teacher). The mean effect size in favour of the intervention was 0.32.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/de71d29493d56160cca43d8b34e6729685c10f58",
+   "tldr": null,
+   "influential": 28,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/0969594042000208994?needAccess=true"
+  },
+  {
+   "openalex": "https://openalex.org/W593054344",
+   "doi": null,
+   "title": "5 Practices for Orchestrating Productive Mathematics Discussions",
+   "year": 2011,
+   "cited_by": 938,
+   "authors": [
+    "Margaret Schwan Smith",
+    "Mary Kay Stein"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "book",
+   "abstract": "Learn the 5 practices for facilitating effective inquiry-oriented classrooms: (1) Anticipating what students will do--what strategies they will use--in solving a problem; (2) Monitoring their work as they approach the problem in class; (3) Selecting students whose strategies are worth discussing in class; (4) Sequencing those students' presentations to maximize their potential to increase students' learning; and (5) Connecting the strategies and ideas in a way that helps students understand the mathematics learned. This book presents and discusses an framework for orchestrating mathematically productive discussions that are rooted in student thinking. The 5 Practices framework identifies a set of instructional practices that will help teachers achieve high-demand learning objectives by using student work as the launching point for discussions in which important mathematical ideas are brought to the surface, contradictions are exposed, and understandings are developed or consolidated. By giving teachers a road map of things that they can do in advance and during whole-class discussions, these practices have the potential for helping teachers to more effectively orchestrate discussions that are responsive to both students and the discipline. Includes a Professional Development Guide.",
+   "groups": [
+    "outcomes"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2049550299",
+   "doi": "https://doi.org/10.1007/s10857-014-9286-3",
+   "title": "Productive struggle in middle school mathematics classrooms",
+   "year": 2014,
+   "cited_by": 393,
+   "authors": [
+    "Hiroko Kawaguchi Warshauer"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/64baf45a9bddf9f7c874a43432b41c7707b583e6",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2560568830",
+   "doi": "https://doi.org/10.1016/j.compedu.2016.12.001",
+   "title": "The effects of a digital formative assessment tool on mathematics achievement and student motivation: Results of a randomized experiment",
+   "year": 2016,
+   "cited_by": 367,
+   "authors": [
+    "Janke M. Faber",
+    "Hans Luyten",
+    "Adrie J. Visscher"
+   ],
+   "venue": "Computers & Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1193332090fed09f5fd20e7c9306676dde9c6e24",
+   "tldr": "Students’ intensity of use measurements support the effects found on student achievement and motivation, and achievement effects were higher for high-performing students.",
+   "influential": 9,
+   "oa_pdf": "https://research.utwente.nl/en/publications/519ba682-57f7-4028-8224-d82a5347d906"
+  },
+  {
+   "openalex": "https://openalex.org/W363090881",
+   "doi": "https://doi.org/10.1016/j.learninstruc.2016.12.006",
+   "title": "The impact of formative assessment on student achievement: A study of the effects of changes to classroom practice after a comprehensive professional development programme",
+   "year": 2016,
+   "cited_by": 359,
+   "authors": [
+    "Catarina Andersson",
+    "Torulf Palm"
+   ],
+   "venue": "Learning and Instruction",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2fd7c3c786ed284d18e67f295489a5f4d00c82ea",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2537701263",
+   "doi": "https://doi.org/10.1177/2332858416673968",
+   "title": "Online Mathematics Homework Increases Student Achievement",
+   "year": 2016,
+   "cited_by": 350,
+   "authors": [
+    "Jeremy Roschelle",
+    "Mingyu Feng",
+    "Robert F. Murphy",
+    "Craig A. Mason"
+   ],
+   "venue": "AERA Open",
+   "type": "article",
+   "abstract": "In a randomized field trial with 2,850 seventh-grade mathematics students, we evaluated whether an educational technology intervention increased mathematics learning. Assigning homework is common yet sometimes controversial. Building on prior research on formative assessment and adaptive teaching, we predicted that combining an online homework tool with teacher training could increase learning. The online tool ASSISTments (a) provides timely feedback and hints to students as they do homework and (b) gives teachers timely, organized information about students’ work. To test this prediction, we analyzed data from 43 schools that participated in a random assignment experiment in Maine, a state that provides every seventh-grade student with a laptop to take home. Results showed that the intervention significantly increased student scores on an end-of-the-year standardized mathematics assessment as compared with a control group that continued with existing homework practices. Students with low prior mathematics achievement benefited most. The intervention has potential for wider adoption.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f08b26f2d399d286d65bc4f7ed15831fe3b3da45",
+   "tldr": null,
+   "influential": 10,
+   "oa_pdf": "https://journals.sagepub.com/doi/pdf/10.1177/2332858416673968"
+  },
+  {
+   "openalex": "https://openalex.org/W2026796636",
+   "doi": "https://doi.org/10.3102/0013189x12442801",
+   "title": "Learning Trajectory Based Instruction: Toward a Theory of Teaching",
+   "year": 2012,
+   "cited_by": 345,
+   "authors": [
+    "Paola Sztajn",
+    "Jere Confrey",
+    "P. Holt Wilson",
+    "Cynthia Edgington"
+   ],
+   "venue": "Educational Researcher",
+   "type": "article",
+   "abstract": "In this article, we propose a theoretical connection between research on learning and research on teaching through recent research on students’ learning trajectories (LTs). We define learning trajectory based instruction (LTBI) as teaching that uses students’ LTs as the basis for instructional decisions. We use mathematics as the context for our argument, first examining current research on LTs and then examining emerging research on how mathematics teachers use LTs to support their teaching. We consider how LTs provide specificity to four highly used frameworks for examining mathematics teaching, namely mathematical knowledge for teaching, task analysis, discourse facilitation practices, and formative assessment. We contend that by unifying various teaching frameworks around the science of LTs, LTBI begins to define a theory of teaching organized around and grounded in research on student learning. Thus, moving from the accumulation of various frameworks into a reorganization of the frameworks, LTBI provides an integrated explanatory framework for teaching.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e7c37a4ed42f0e0a6a1defb1e2dd95667ec264a2",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2784867699",
+   "doi": "https://doi.org/10.1016/j.learninstruc.2018.01.004",
+   "title": "Formative assessment in mathematics: Mediated by feedback's perceived usefulness and students' self-efficacy",
+   "year": 2018,
+   "cited_by": 288,
+   "authors": [
+    "Katrin Rakoczy",
+    "Petra Pinger",
+    "Jan Hochweber",
+    "Eckhard Klieme",
+    "Birgit Schütze",
+    "Michael Besser"
+   ],
+   "venue": "Learning and Instruction",
+   "type": "article",
+   "abstract": "Although formative assessment is regarded as a promising way to improve teaching and learning, there is considerable need for research on precisely how it influences student learning. In this study we developed and implemented a formative assessment intervention for mathematics instruction and investigated whether it had effects on students' interest and achievement directly and via students' perception of the usefulness of the feedback and their self-efficacy. We conducted a cluster randomized field trial with pretest and posttest. The 26 participating classes were randomly assigned to a control group or the intervention group. Results of path analyses indicate that feedback was perceived as more useful in the formative assessment condition, self-efficacy was greater, and interest tended to increase; learning progress did not differ between the groups. The assumed indirect effects were partly confirmed: formative assessment showed an indirect effect on interest via its perceived usefulness.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ba03f43f789584990bc2a382ba1ca27cc33d7ec7",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S0959475217302189/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3010246167",
+   "doi": "https://doi.org/10.1080/08957347.2020.1732383",
+   "title": "The Effectiveness and Features of Formative Assessment in US K-12 Education: A Systematic Review",
+   "year": 2020,
+   "cited_by": 281,
+   "authors": [
+    "Hansol Lee",
+    "Huy Quoc Chung",
+    "Yu Zhang",
+    "Jamal Abedi",
+    "Mark Warschauer"
+   ],
+   "venue": "Applied Measurement in Education",
+   "type": "review",
+   "abstract": "In the present article, we present a systematical review of previous empirical studies that conducted formative assessment interventions to improve student learning. Previous meta-analysis research on the overall effects of formative assessment on student learning has been conclusive, but little has been studied on important features of formative assessment interventions and their differential impacts on student learning in the United States’ K-12 education system. Analysis of the identified 126 effect sizes from the selected 33 studies representing 25 research projects that met the inclusion criteria (e.g., included a control condition) revealed an overall small-sized positive effect of formative assessment on student learning (d = .29) with benefits for mathematics (d = .34), literacy (d = .33), and arts (d = .29). Further investigation with meta-regression analyses indicated that supporting student-initiated self-assessment (d = .61) and providing formal formative assessment evidence (e.g., written feedback on quizzes; d = .40) via a medium-cycle length (within or between instructional units; d = .52) were found to enhance the effectiveness of formative assessments.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a32381f6d30662f0df81bdd2c6f9403b9dbab2ff",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2575600720",
+   "doi": "https://doi.org/10.1080/19345747.2016.1273411",
+   "title": "The Impact of a Professional Development Program on Teachers' Mathematical Knowledge for Teaching, Instruction, and Student Achievement",
+   "year": 2017,
+   "cited_by": 275,
+   "authors": [
+    "Robin Tepper Jacob",
+    "Heather C. Hill",
+    "Douglas Lyman Corey"
+   ],
+   "venue": "Journal of Research on Educational Effectiveness",
+   "type": "article",
+   "abstract": "In this paper, we describe findings from a three-year evaluation of a well-developed mathematics professional development program that is commercially available on a wide scale. The professional development is designed to improve teachers' mathematical knowledge for teaching and to enable them to elicit more student thinking and reasoning during mathematics lessons. Specifically, it focused on helping teachers (a) learn more mathematics, (b) understand how children learn math, (c) use formative assessment to develop insight into what specific students know and do not know, and (d) develop effective classroom instructional strategies that enable student problem solving. Participants included 105 fourth- and fifth-grade teachers teaching in 19 low-income schools within a single district. Teachers were randomly assigned within schools either to a “business as usual” control group or to receive the professional development. The training consisted of a week-long summer institute and four to six in-service days during the school year. The training was run by full-time trained associates. We find some limited evidence of positive impacts on teachers' mathematical knowledge for teaching, but no effects on instructional practice or student outcomes.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/26392872793784fec69db35ca100a27ea3cc8589",
+   "tldr": null,
+   "influential": 14,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2157883643",
+   "doi": "https://doi.org/10.3102/0002831208316955",
+   "title": "Improving Teachers’ Assessment Practices Through Professional Development: The Case of National Board Certification",
+   "year": 2008,
+   "cited_by": 256,
+   "authors": [
+    "Mistilina Sato",
+    "Ruth Chung Wei",
+    "Linda Darling‐Hammond"
+   ],
+   "venue": "American Educational Research Journal",
+   "type": "article",
+   "abstract": "This study examines how mathematics and science teachers’ classroom assessment practices were affected by the National Board Certification process. Using a 3-year, longitudinal, comparison group design, evidence of changes in teachers’ classroom practice were measured on six dimensions of formative assessment. The National Board candidates began the study with lower mean scores than the comparison group on all six assessment dimensions; had higher mean scores on all dimensions by the second year, with statistically significant gains on four of the dimensions; and continued to demonstrate substantially higher scores in the third year. Pronounced changes were in the variety of assessments used and the way assessment information was used to support student learning. National Board candidates attributed changes in practice to the National Board standards and assessment tasks. Comparison group teachers who showed noticeable changes in practice described professional development experiences similar to those supported by the National Board Certification process.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/258f7c1d7dfb0d87c4629e089456b0cd29caefbd",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1549017076",
+   "doi": "https://doi.org/10.12698/cpre.2011.rr68",
+   "title": "Learning Trajectories in Mathematics: A Foundation for Standards, Curriculum, Assessment, and Instruction",
+   "year": 2011,
+   "cited_by": 247,
+   "authors": [
+    "Phil Daro",
+    "Frederic A. Mosher",
+    "Tom Corcoran"
+   ],
+   "venue": null,
+   "type": "report",
+   "abstract": "Learning Trajectories in Mathematics: A Foundation for Standards, Curriculum, Assessment, and Instruction aims to provide: A useful introduction to current work and thinking about learning trajectories for mathematics education An explanation for why we should care about these questions A strategy for how to think about what is being attempted in the field, casting some light on the varying, and perhaps confusing, ways in which the terms trajectory, progression, learning, teaching, and so on, are being used by the education community. Specifically, the report builds on arguments published elsewhere to offer a working definition of the concept of learning trajectories in mathematics and to reflect on the intellectual status of the concept and its usefulness for policy and practice. It considers the potential of trajectories and progressions for informing the development of more useful assessments and supporting more effective formative assessment practices, for informing the on-going redesign of mathematics content and performance standards, and for supporting teachers' understanding of students' learning in ways that can strengthen their capability for providing adaptive instruction. The authors conclude with a set of recommended next steps for research and development, and for policy.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b7d02f401ce85a4914db453952c52d77e77b30aa",
+   "tldr": "The potential of trajectories and progressions for informing the development of more useful assessments and supporting more effective formative assessment practices, and for supporting teachers’ understanding of students’ learning in ways that can strengthen their capability for providing adaptive instruction is considered.",
+   "influential": 8,
+   "oa_pdf": "https://doi.org/10.12698/cpre.2011.rr68"
+  },
+  {
+   "openalex": "https://openalex.org/W2953764183",
+   "doi": "https://doi.org/10.1016/j.tate.2019.06.010",
+   "title": "Comparison of teacher and student perceptions of formative assessment feedback practices and association with individual student characteristics",
+   "year": 2019,
+   "cited_by": 238,
+   "authors": [
+    "Fabienne Michelle Van der Kleij"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5a6f870b3b59da0ede1ebb801bf767ce906c9b91",
+   "tldr": null,
+   "influential": 7,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1551086187",
+   "doi": null,
+   "title": "Developing Students’ Representational Fluency Using Virtual and Physical Algebra Balances",
+   "year": 2007,
+   "cited_by": 223,
+   "authors": [
+    "Jennifer M. Suh",
+    "Patricia S. Moyer"
+   ],
+   "venue": "Digital Commons - USU (Utah State University)",
+   "type": "article",
+   "abstract": "Both virtual and physical manipulatives are reported as effective learning tools when used with different groups of students in a variety of contexts to learn mathematical content. The use of multiple representations and the flexibility to translate among those representational forms facilitates students' learning and has the potential to deepen their understanding. This classroom project involved two groups of third-grade students in a week-long unit focusing on algebraic relationships. The purpose of the unit was to engage students with different algebraic models and encourage students to use informal strategies to represent their relational thinking. The paper highlights examples of these student representations as evidence of the children's developing algebraic thinking. Result from the pre- and post-test measures showed that students in the physical and virtual manipulative environments gained significantly in achievement and showed flexibility in translating and representing their understanding in multiple representations: manipulative model, pictorial, numeric and word problems. The researchers recorded field notes, interviewed students, and videotaped class sessions in order to identify unique features of the learning environments. The virtual environment had unique features that promoted student thinking such as: a) explicit linking of visual and symbolic modes; b) guided step-by-step support in algorithmic processes; and c) immediate feedback and self-checking system. In the physical environment, some unique features were: a) tactile features; b) opportunities for invented strategies; and c) mental mathematics. These results show that although the different manipulative models had different features, both the physical and virtual environments were effective in supporting students' learning and encouraging relational thinking and algebraic reasoning.",
+   "groups": [
+    "outcomes"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2565741016",
+   "doi": "https://doi.org/10.3102/0002831215573773",
+   "title": "Making Sense of Student Performance Data: Data Use Logics and Mathematics Teachers’ Learning Opportunities",
+   "year": 2015,
+   "cited_by": 189,
+   "authors": [
+    "Ilana Seidel Horn",
+    "Britnie Delinger Kane",
+    "Jonee Wilson"
+   ],
+   "venue": "American Educational Research Journal",
+   "type": "article",
+   "abstract": "In the accountability era, educators are pressed to use evidence-based practice. In this comparative case study, we examine the learning opportunities afforded by teachers’ data use conversations. Using situated discourse analysis, we compare two middle school mathematics teacher workgroups interpreting data from the same district assessment. Despite similarities in their contexts, the workgroups invoked different data use logics that shaped teachers’ learning opportunities. The first workgroup’s instructional management logic linked increasing student achievement to individualization. The second workgroup’s instructional improvement logic focused on students’ thinking and linked it to instructional changes but was limited by broader instructional management logics. Evidence-based practice cannot be understood apart from the data use logics in teachers’ communities, which are shaped by policy constraints.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bbd5222f900634d71ef274f8a46c67d97cedffd5",
+   "tldr": null,
+   "influential": 10,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2126442727",
+   "doi": "https://doi.org/10.1177/0022466909341196",
+   "title": "Alignment of the Intended, Planned, and Enacted Curriculum in General and Special Education and Its Relation to Student Achievement",
+   "year": 2009,
+   "cited_by": 188,
+   "authors": [
+    "Alexander Kurz",
+    "Stephen Nelson Elliott",
+    "Joseph H. Wehby",
+    "John Smithson"
+   ],
+   "venue": "The Journal of Special Education",
+   "type": "article",
+   "abstract": "In this initial study, the authors examined the content of the planned and enacted eighth-grade mathematics curriculum for 18 general and special education teachers and the curricula’s alignment to state standards via the Surveys of the Enacted Curriculum. The relation between alignment and student achievement was analyzed for three formative assessments and the corresponding state test within a school year. Results indicated that alignment for the planned and enacted curriculum to state standards was low with no significant differences between general and special education teachers. Significant correlations between student achievement averages for 238 students and teacher alignment indices were equal to or greater than .48. When teacher groups were examined separately, the relation between alignment and achievement remained significant only for special education, with correlations equal to or greater than .75. The study’s conceptual and methodological framework provides a model for subsequent research on alignment and opportunity to learn in general and special education.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/14783dffe4a88f6532be280437c459d7bd237584",
+   "tldr": null,
+   "influential": 10,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2581761993",
+   "doi": "https://doi.org/10.1080/20004508.2016.1275185",
+   "title": "Characteristics of improved formative assessment practice",
+   "year": 2017,
+   "cited_by": 187,
+   "authors": [
+    "Catarina Andersson",
+    "Torulf Palm"
+   ],
+   "venue": "Education Inquiry",
+   "type": "article",
+   "abstract": "An earlier study showed that the changes in teachers’ classroom practice, after participation in a professional development program in formative assessment, significantly improved student achievement in mathematics. The teachers in that study were a random selection of Year 4 teachers in a Swedish mid-sized municipality. In the present study, we analyse and describe the characteristics of these changes in classroom practice, which were based on a combination of various strategies for formative assessment. Data were collected through teacher interviews and classroom observations. The teachers implemented many new activities that strengthened a formative classroom practice based on identifying student learning needs and modifying the teaching and learning accordingly. The characteristics of the changes the teachers made reveal the complexity of this formative assessment practice and why such developments of practice are likely to require major changes in most teachers’ practices. We also discuss how such changes in practice afford new learning opportunities.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b3750fb230495d76004872ac2bd096e163c25314",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://tandfonline.com/doi/pdf/10.1080/20004508.2016.1275185"
+  },
+  {
+   "openalex": "https://openalex.org/W2783921845",
+   "doi": "https://doi.org/10.1016/j.jmathb.2017.11.006",
+   "title": "Using contextualized tasks to engage students in meaningful and worthwhile mathematics learning",
+   "year": 2018,
+   "cited_by": 181,
+   "authors": [
+    "Doug Clarke",
+    "Anne Roche"
+   ],
+   "venue": "The Journal of Mathematical Behavior",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0c7a272fd120374686abf6d37e61c999a10541ac",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2789824292",
+   "doi": "https://doi.org/10.1016/j.cedpsych.2018.01.005",
+   "title": "Speaking their language: The role of cultural content integration and heritage language for academic achievement among Latino children",
+   "year": 2018,
+   "cited_by": 178,
+   "authors": [
+    "Jamaal S. Matthews",
+    "Francesca López"
+   ],
+   "venue": "Contemporary Educational Psychology",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4a53b3df051014971187e2c3ad4637d9fc75391c",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W571686363",
+   "doi": "https://doi.org/10.1080/0969594x.2018.1430685",
+   "title": "Reasons for teachers’ successful development of a formative assessment practice through professional development – a motivation perspective",
+   "year": 2018,
+   "cited_by": 173,
+   "authors": [
+    "Catarina Andersson",
+    "Torulf Palm"
+   ],
+   "venue": "Assessment in Education Principles Policy and Practice",
+   "type": "article",
+   "abstract": "Formative assessment has been shown to have the potential to significantly enhance student achievement, but a strong research base about how to support teachers to implement such a practice is lacking. This is particularly so for a conceptualisation of formative assessment as a unity of integrated formative assessment strategies. The aim of this study is to investigate why the mathematics teachers who participated in a successful professional development programme in formative assessment developed their formative classroom practice to such an extent that it had a significant impact on student achievement. An analysis of data from teacher questionnaires and interviews shows that the teachers’ actions can be explained by expectancy-value theory of achievement motivation. Characteristics of the professional development programme that the teachers experienced as important for their development of a formative classroom practice are identified, and the characteristics' affordances for the development of the teachers’ expectancy and value beliefs are discussed.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/27721b1828eaf07e0e86d2c36a24630356d7bcc2",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/0969594X.2018.1430685?needAccess=true"
+  },
+  {
+   "openalex": "https://openalex.org/W3016152979",
+   "doi": "https://doi.org/10.1007/s11858-020-01151-z",
+   "title": "Competence as a continuum in the COACTIV study: the “cascade model”",
+   "year": 2020,
+   "cited_by": 159,
+   "authors": [
+    "Stefan Krauß",
+    "Georg Bruckmaier",
+    "Alfred Lindl",
+    "Sven Hilbert",
+    "Karin Binder",
+    "Nicole Steib",
+    "Werner Friedrich Blum"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/563c117953641b09774831f26bde78c163118190",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://doi.org/10.5283/epub.50106"
+  },
+  {
+   "openalex": "https://openalex.org/W4410512325",
+   "doi": "https://doi.org/10.1007/s11858-025-01696-x",
+   "title": "Formative Assessment in Mathematics Education: A Systematic Review",
+   "year": 2025,
+   "cited_by": 149,
+   "authors": [
+    "Karolin Maskos",
+    "Andreas L. Schulz",
+    "Selin S. Oeksuez",
+    "Katrin Rakoczy"
+   ],
+   "venue": "ZDM",
+   "type": "review",
+   "abstract": "Formative assessment (FA) is a crucial factor influencing learning in schools. However, definitions of FA vary, and findings regarding the effectiveness of FA in mathematics education, specifically, are fragmentary. In this systematic review, we defined five FA components and integrated them into an overarching model. We identified 45 studies spanning the period 2015–2023 that investigated FA’s impact on cognitive and noncognitive learning in mathematics and yielded mixed results. Notably, computer-based assessments in interactive learning environments revealed particular promise. An analysis of the variations in study designs and characteristics provided insight into the factors that could contribute to the effectiveness of FA in progressing and promoting student learning, such as regular implementation over three months, content-specific learning intentions and measurement instruments, and randomized designs. An analysis of the reported moderator and mediator variables facilitated a more nuanced understanding of the effects of FA, highlighting its potential to support lower- to medium-performing students and those from lower socioeconomic backgrounds, thus potentially contributing to educational equity. Based on our results, we recommend that future research should prioritize well-defined studies that investigate and describe FA in detail to comprehensively evaluate its potential in supporting mathematical education.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7d0c93f029fae9933abdc96e7c553eda841b426c",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s11858-025-01696-x.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2903761270",
+   "doi": "https://doi.org/10.1111/bjet.12606",
+   "title": "Using digital technology to enhance formative assessment in mathematics classrooms",
+   "year": 2018,
+   "cited_by": 142,
+   "authors": [
+    "Diane Dalby",
+    "Malcolm D. Swan"
+   ],
+   "venue": "British Journal of Educational Technology",
+   "type": "article",
+   "abstract": "In this paper, which is based on research from the EU‐funded project Improving Progress through Formative Assessment in Science and Mathematics Education, we explore how iPads are used within formative assessment processes by six mathematics teachers and their classes in two secondary comprehensive schools in the Midlands of England. A design research approach is first used to develop and trial six lessons in which iPads are used in different ways within formative assessment processes. Through lesson observations, video analysis and teacher interviews we then examine how iPad technology contributes to these processes, the functions it performs and the distribution of activity between the main actors (teacher, technology and student). An analytic approach is developed which captures the interactions in visual representations, showing how the technology is often used as a form of communication but also performs more active functions which affect the role taken by the teacher in formative processes. The study offers insight into ways in which iPad technology contributes to effective student learning through formative assessment and introduces an analytic approach that may be useful for further studies.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/400f911c161ae71302efa93a25ccebac65cef2f2",
+   "tldr": "This paper explores how iPads are used within formative assessment processes by six mathematics teachers and their classes in two secondary comprehensive schools in the Midlands of England and introduces an analytic approach that may be useful for further studies.",
+   "influential": 3,
+   "oa_pdf": "https://nottingham-repository.worktribe.com/file/905842/1/Using%20digital%20technology%20to%20enhance%20formative%20assessment%20%28pre-print%29.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2165280122",
+   "doi": "https://doi.org/10.1080/10986060701360944",
+   "title": "The Problem-Solving Cycle: A Model to Support the Development of Teachers' Professional Knowledge",
+   "year": 2007,
+   "cited_by": 140,
+   "authors": [
+    "Karen Koellner",
+    "Jennifer K. Jacobs",
+    "Hilda Borko",
+    "Craig Schneider",
+    "Mary Ellen Pittman",
+    "Eric Eiteljorg",
+    "Kim Bunning",
+    "Jeffrey A. Frykholm"
+   ],
+   "venue": "Mathematical Thinking and Learning",
+   "type": "article",
+   "abstract": "This article focuses on the Problem-Solving Cycle (PSC), a model of professional development designed to assist teachers in supporting their students' mathematical reasoning. Each PSC is a series of three interrelated workshops in which teachers share a common mathematical and pedagogical experience, organized around a rich mathematical task. Throughout the workshops, teachers delve deeply into issues involving mathematical content, pedagogy, and student thinking as they pertain to the selected task. We analyze this professional development model in relation to the ways it supports the development of content and pedagogical content knowledge. We highlight the ways in which specific knowledge strands are foregrounded during each of the three PSC workshops, while also demonstrating their interconnectedness. The improvement of students' opportunities to learn mathematics depends fundamentally on teachers' skill and knowledge. No curriculum or framework is self-enacting, nostudents self-teaching. Moreover, teachers are often expected to teach mathematical topics and skills in ways substantially different from the ways in which they themselves learned that content.… Hence, if students' learning is to improve, teachers' professional learning opportunities are key. (Boaler & Humphreys, 2005 Boaler, J. and Humphreys, C. 2005. Connecting mathematical ideas: Middle school video cases to support teaching and learning., Portsmouth, NH: Heinemann. [Google Scholar])",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/114ad579ab8acc5ae2269b40d9056eb31ba260c5",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2573616844",
+   "doi": null,
+   "title": "The Use of Manipulatives in Mathematics Education",
+   "year": 2016,
+   "cited_by": 136,
+   "authors": [
+    "Ernest Larbi",
+    "Okyere Mavis"
+   ],
+   "venue": "Journals & Books Hosting (International Knowledge Sharing Platform)",
+   "type": "article",
+   "abstract": "The study was designed to investigate the efficacy of using algebra tile manipulatives in junior high school students’ performance. The study sample comprised 56 students from two schools purposely selected from two towns within the Komenda Edina Eguafo Abirem municipality. The students were made up of two groups; the experimental and the control group. Each group was taught the same algebra units over a period of four weeks. However, the experimental group was taught using algebra tile manipulatives whilst the control group was taught using the conventional ‘talk and chalk’ method. The instruments used for data collection were mathematics achievement pretest and posttest. Students’ achievements on the posttest were analysed using percentages, mean, standard deviation and the independent t-test. The findings of the study were that, those who were taught through extensive use of algebra tiles performed significantly better. Thus the use of the algebra tiles proved very effective and promising approach to teaching and learning algebra, and that the tiles also improved students’ thinking process as they solved problems in algebra. On the basis of these findings, it is recommended that algebra tiles should be used as a tool to introducing students to algebraic concepts.",
+   "groups": [
+    "outcomes"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2402335477",
+   "doi": "https://doi.org/10.1080/00220671.2014.992581",
+   "title": "Impacts of professional development in classroom assessment on teacher and student outcomes",
+   "year": 2016,
+   "cited_by": 123,
+   "authors": [
+    "Bruce Randel",
+    "Helen S. Apthorp",
+    "Andrea D. Beesley",
+    "Tedra F. Clark",
+    "Xin Wang"
+   ],
+   "venue": "The Journal of Educational Research",
+   "type": "article",
+   "abstract": "The authors describe an impact study of Classroom Assessment for Student Learning (CASL), a widely used professional development program in classroom and formative assessment. Researchers randomly assigned 67 elementary schools to receive CASL materials or continue with regularly scheduled professional development. Teachers in CASL schools formed learning teams, trained with CASL materials, and implemented CASL in their classrooms under real-world conditions and without any involvement of, or requirements from, the researchers. Analysis of all schools and 9,596 students failed to yield statistically significant impacts of CASL on student mathematics achievement as measured by the statewide test. Impact analyses with 231 teachers yielded statistically significant positive impacts of CASL on teacher knowledge of assessment and the frequency of student involvement in classroom assessment. No statistically significant impacts were found on teachers' assessment practice. CASL implementation fidelity was below the CASL developer recommendations. Findings suggest potential of CASL for improving teacher outcomes.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3a6d3628912332036e621c35dd76fd82ff236019",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2083580280",
+   "doi": "https://doi.org/10.1016/j.ijer.2015.02.005",
+   "title": "Feedback on students’ performance: A possible way of reducing the negative effect of math anxiety in higher education",
+   "year": 2015,
+   "cited_by": 122,
+   "authors": [
+    "María Isabel Núñez‐Peña",
+    "Roser Bono",
+    "Macarena Suárez Pellicioni"
+   ],
+   "venue": "International Journal of Educational Research",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/435dcd2cb7d81c348f2096be5408f8b8b3001432",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://diposit.ub.edu/dspace/bitstream/2445/149083/1/646349.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4327604734",
+   "doi": "https://doi.org/10.3389/feduc.2023.1101192",
+   "title": "The effect of a formative assessment practice on student achievement in mathematics",
+   "year": 2023,
+   "cited_by": 119,
+   "authors": [
+    "Erika Boström",
+    "Torulf Palm"
+   ],
+   "venue": "Frontiers in Education",
+   "type": "article",
+   "abstract": "Research has shown that formative assessment can enhance student learning. However, it is conceptualised and implemented in different ways, and its effects on student achievement vary. A need has been identified for experimental studies to carefully describe both the characteristics of implemented formative assessment practices and their impact on student achievement. We examined the effects on student achievement of changes in formative assessment of a random sample of 14 secondary school mathematics teachers after a professional development programme. This study describes practices implemented and students’ achievement as measured by pre-tests and post-tests. We found no significant differences in achievement on the post-test, after controlling for pre-test scores, between the intervention group and control group, and no significant correlation between the number of formative assessment activities implemented and the post-test scores (controlled for the pre-test scores). We discuss characteristics of formative assessment implementations that may be critical for enhancing student achievement.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c96067224544b7a56df9ed820d35ecf7e909c43c",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://www.frontiersin.org/articles/10.3389/feduc.2023.1101192/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4311612455",
+   "doi": "https://doi.org/10.3389/fpsyg.2022.1057730",
+   "title": "Identifying and dealing with student errors in the mathematics classroom: Cognitive and motivational requirements",
+   "year": 2022,
+   "cited_by": 81,
+   "authors": [
+    "Jessica Hoth",
+    "Macarena Larraín",
+    "Gabriele Kaiser"
+   ],
+   "venue": "Frontiers in Psychology",
+   "type": "article",
+   "abstract": "Introduction: Mathematics classrooms are typically characterized by considerable heterogeneity with respect to students' knowledge and skills. Mathematics teachers need to be highly attentive to students' thinking, learning difficulties, and any misconceptions that they may develop. Identification of potential errors and appropriate ways to approach them is crucial for attaining positive learning outcomes. This paper explores which knowledge and affective-motivational skills teachers most require to effectively identify and approach students' errors. Methods: To address this research question within the German follow-up study of the Teacher Education and Development Study in Mathematics (TEDS-M), 131 primary school mathematics teachers' ability to identify students' errors was assessed based on (a) a digitalized speed test showing different students' solutions in a written notation and (b) three video vignettes that showed different scenes from mathematics classes. These scenes dealt, among other things, with children who struggled with the lesson's mathematical content. Teachers were asked to analyze students' thinking and to determine how best to react. In addition, teachers' mathematics pedagogical content knowledge, mathematical content knowledge, and beliefs were assessed in separate tests and served as predictors for teachers' abilities to identify, analyze, and deal with students' errors. Results: The results indicate that all components are interrelated. However, path analysis reveals that teachers' ability to deal with students' errors is mainly predicted by their constructivist beliefs while their ability to quickly identify typical students' errors is largely dependent on their mathematics content knowledge. Discussion: The results show the central filtering function of beliefs. Teachers who believe that students must shape and create their own learning processes are more successful in perceiving and analyzing student errors in classroom situations. They may understand errors as learning opportunities and - thus - pay specific attention to these occurrences.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e33e36daddeb99d51eeda6c20e395efdc96926d6",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://www.frontiersin.org/articles/10.3389/fpsyg.2022.1057730/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2995409427",
+   "doi": "https://doi.org/10.1177/0022487119892964",
+   "title": "Noticing Student Mathematical Thinking Within the Context of Lesson Study",
+   "year": 2019,
+   "cited_by": 71,
+   "authors": [
+    "Pınar Güner",
+    "Didem Akyüz"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "The purpose of this study is to investigate a preservice middle school mathematics teacher’s noticing of student mathematical thinking within the context of lesson study as a component of a teaching practicum course in a teacher education program. This study also examines how preservice teacher education experiences in the context of lesson study influence the noticing skill of the participant preservice teacher, Lisa. Results indicated that the lesson study process supported teacher noticing of student mathematical thinking as the preservice teacher engaged in planning, teaching, and reflecting on the lessons. It was found that the collaborative and reflective structure of lesson study based on the anticipation of students’ thinking and interactions between group members significantly increased the level of noticing. The study also revealed that reading about mathematics subjects and the classroom teacher’s feedback proved helpful to develop Lisa’s noticing.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/2eaab11bd2a3c03e92c4fec5b8c9e98a1fe0dbb0",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://avesis.iuc.edu.tr/publication/details/17330451-3622-478f-b878-0cc70cbdbe71/oai/document.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3009629688",
+   "doi": "https://doi.org/10.1007/s11858-020-01149-7",
+   "title": "Prospective mathematics teachers’ development of noticing in an online teacher education program",
+   "year": 2020,
+   "cited_by": 67,
+   "authors": [
+    "Ceneıda Fernández",
+    "Salvador Llinares",
+    "Yoilyn Rojas"
+   ],
+   "venue": "ZDM",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b905b50f87bdf16b8f1c87ff590e8296aa301ee5",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4404208805",
+   "doi": "https://doi.org/10.1111/jcal.13091",
+   "title": "Impacts of interacting with an AI chatbot on preservice teachers' responsive teaching skills in math education",
+   "year": 2024,
+   "cited_by": 66,
+   "authors": [
+    "Dabae Lee",
+    "Taekwon Son",
+    "Sheunghyun Yeo"
+   ],
+   "venue": "Journal of Computer Assisted Learning",
+   "type": "article",
+   "abstract": "Background Artificial Intelligence (AI) technologies offer unique capabilities for preservice teachers (PSTs) to engage in authentic and real‐time interactions using natural language. However, the impact of AI technology on PSTs' responsive teaching skills remains uncertain. Objectives The primary objective of this study is to examine whether interaction with a responsive AI‐based chatbot that acts as a virtual student improves pre‐service teachers' noticing abilities. The second objective is to compare how the presence or absence of chatbot responses affects changes in PSTs' questioning practices. Finally, the third objective is to investigate how the experience of interacting with the responsive virtual student affects PSTs' perceptions of the effectiveness of their questioning, their satisfaction with the interactions, and their confidence about interacting with a real student compared to the non‐responsive chatbot. Methods A randomised controlled pre‐ and post‐test design was used with 50 PSTs. PSTs' noticing, interaction with the chatbot, and post‐survey data were collected, and a t‐test was conducted to examine significant differences by group. Results and Conclusion In the experimental group, the virtual student responded to PSTs' questions, while in the control group, she did not. Notable differences were observed in their questioning practices. Takeaways Overall, AI‐based chatbots hold promise for enhancing PSTs' responsive teaching skills. Future research is needed to examine the long‐term impact of responsive chatbot use on PSTs' noticing skills.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d4a4a9da509be47cf2b1ccb168271ee038ffd018",
+   "tldr": "Overall, AI‐based chatbots hold promise for enhancing PSTs' responsive teaching skills, and future research is needed to examine the long‐term impact of responsive chatbot use on PSTs' noticing skills.",
+   "influential": 1,
+   "oa_pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jcal.13091"
+  },
+  {
+   "openalex": "https://openalex.org/W3195666027",
+   "doi": null,
+   "title": "Differentiated Instruction to Teach Mathematics: Through the Lens of Responsive Teaching",
+   "year": 2021,
+   "cited_by": 58,
+   "authors": [
+    "Leah Herner-Patnode",
+    "Hea-Jin Lee"
+   ],
+   "venue": "Mathematics teacher education and development",
+   "type": "article",
+   "abstract": "Preparing future teachers to be responsive to the needs of all students in their classrooms is the goal of any excellent teacher preparation program. How to prepare the preservice teachers (PTs) to be responsive to their students can be challenging. The study followed eight preservice teachers for two years and investigated their differentiation strategies and approaches for responding to their students’ academic and cultural needs. Two data sources - lesson plans and reflective commentary about their lessons - were analysed through document analysis. There was an overall improvement in differentiation and responsiveness from third to fourth year. Results indicate some skill in process differentiation and responding to community culture, but more skills are necessary in the practice of teaching. Preparing future teachers to be responsive to the needs of all students in their classrooms is the goal of any excellent teacher preparation program. How to prepare the preservice teachers (PTs) to be responsive to their students can be challenging. The study followed eight preservice teachers for two years and investigated their differentiation strategies and approaches for responding to their students’ academic and cultural needs. Two data sources - lesson plans and reflective commentary about their lessons - were analysed through document analysis. There was an overall improvement in differentiation and responsiveness from third to fourth year. Results indicate some skill in process differentiation and responding to community culture, but more skills are necessary in the practice of teaching.",
+   "groups": [
+    "recent"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3011536636",
+   "doi": "https://doi.org/10.1007/s10857-020-09457-1",
+   "title": "Exploring prospective teachers’ noticing of students' understanding through micro-case videos",
+   "year": 2020,
+   "cited_by": 58,
+   "authors": [
+    "Fadime Ulusoy",
+    "Erdinç Çakıroğlu"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/53c4e552ffbb7fb391d8521f3d9479557f9d02c8",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://hdl.handle.net/11511/43024"
+  },
+  {
+   "openalex": "https://openalex.org/W2944964660",
+   "doi": "https://doi.org/10.1080/1359866x.2019.1607253",
+   "title": "The development of elementary pre-service teachers’ professional noticing of students’ thinking through adapted Lesson Study",
+   "year": 2019,
+   "cited_by": 56,
+   "authors": [
+    "Mi Yeon Lee"
+   ],
+   "venue": "Asia-Pacific Journal of Teacher Education",
+   "type": "article",
+   "abstract": "The purpose of the study was to investigate how Lesson Study influences pre-service teachers’ learning to professionally notice students’ mathematical thinking. The initial and last video-recorded discussions were analysed using a qualitative method. Findings suggest that Lesson Study can be useful means to improve pre-service teachers’ noticing expertise in reviewing and planning lessons. However, to maximise the effect of Lesson Study on developing pre-service teachers’ noticing expertise, several modifications need to be made to the Lesson Study protocol, which are discussed.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/86f53eaa2daab220974d2cb183f92903e634d849",
+   "tldr": null,
+   "influential": 7,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3167304643",
+   "doi": "https://doi.org/10.1007/s10857-021-09499-z",
+   "title": "Building on student mathematical thinking in whole-class discourse: exploring teachers’ in-the-moment decision-making, interpretation, and underlying conceptions",
+   "year": 2021,
+   "cited_by": 55,
+   "authors": [
+    "Chris Kooloos",
+    "Helma W. Oolbekkink-Marchand",
+    "Saskia van Boven",
+    "Rainer Kaenders",
+    "Gert Heckman"
+   ],
+   "venue": "Journal of Mathematics Teacher Education",
+   "type": "article",
+   "abstract": "Often, mathematics teachers do not incorporate whole-class discourse of students’ various ideas and solution methods into their teaching practice. Particularly complex is the in-the-moment decision-making that is necessary to build on students’ thinking and develop their collective construction of mathematics. This study explores the decision-making patterns of five experienced Dutch mathematics teachers during their novice attempts at orchestrating whole-class discourse concerning students’ various solution methods. Our goal has been to unpack the complexity of their in-the-moment decision-making during whole-class discourse through lesson observations and stimulated recall interviews. We investigated teacher decision-making adopting a model that combines two perspectives, namely (1) we explored student-teacher interaction with regard to building on student thinking and (2) we explored how the teachers based decisions during such interaction upon their own personal conceptions and interpretation of student thinking. During these novice attempts at orchestrating whole-class discourse, the teachers created many situations for students to articulate their thinking. We found that at certain instances, teachers’ in-the-moment decision-making resulted in opportunities to build on student thinking that were not completely seized. During such instances, the teachers’ decision-making was shaped by the teachers’ own conceptions of the relevant mathematics and by teacher conceptions that centered around student understanding and mathematical goals. Our findings suggest that teachers might be supported in their novice attempts at whole-class discourse by explicit discussion of the mathematics and of their conceptions with regard to student understanding and mathematical goals.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/00c041ee2d8d42e5d42719c6daf1f98a6f3c6418",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10857-021-09499-z.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4402484204",
+   "doi": "https://doi.org/10.1111/bjet.13522",
+   "title": "Seeking to support preservice teachers' responsive teaching: Leveraging artificial intelligence‐supported virtual simulation",
+   "year": 2024,
+   "cited_by": 53,
+   "authors": [
+    "Nuodi Zhang",
+    "Fengfeng Ke",
+    "Chih‐Pu Dai",
+    "Sherry A. Southerland",
+    "Xin Yuan"
+   ],
+   "venue": "British Journal of Educational Technology",
+   "type": "article",
+   "abstract": "Preparing preservice teachers (PSTs) to be able to notice, interpret, respond to and orchestrate student ideas—the core practices of responsive teaching—is a key goal for contemporary science and mathematics teacher education. This mixed‐methods study, employing a virtual reality (VR)‐supported simulation integrated with artificial intelligence (AI)‐powered virtual students, explored the frequent patterns of PSTs' talk moves as they attempted to orchestrate a responsive discussion, as well as the affordances and challenges of leveraging AI‐supported virtual simulation to enhance PSTs' responsive teaching skills. Sequential analysis of the talk moves of both PSTs (n = 24) and virtual students indicated that although PSTs did employ responsive talk moves, they encountered difficulties in transitioning from the authoritative, teacher‐centred teaching approach to a responsive way of teaching. The qualitative analysis with triangulated dialogue transcripts, observational field notes and semi‐structured interviews revealed participants' engagement in (1) orchestrating discussion by leveraging the design features of AI‐supported simulation, (2) iterative rehearsals through naturalistic and contextualized interactions and (3) exploring realism and boundaries in AI‐powered virtual students. The study findings provide insights into the potential of leveraging AI‐supported virtual simulation to improve PSTs' responsive teaching skills. The study also underscores the need for PSTs to engage in well‐designed pedagogical practices with adaptive and in situ support. Practitioner notes What is already known about this topic Developing the teaching capacity of responsive teaching is an important goal for preservice teacher (PST) education. PSTs need systematic opportunities to build fluency in this approach. Virtual simulations can provide PSTs with the opportunities to practice interactive teaching and have been shown to improve their teaching skills. Artificial intelligence (AI)‐powered virtual students can be integrated into virtual simulations to enable interactive and authentic practice of teaching. What this paper adds AI‐supported simulation has the potential to support PSTs' responsive teaching skills. While PSTs enact responsive teaching talk moves, they struggle to enact those talk moves in challenging teaching scenarios due to limited epistemic and pedagogical resources. AI‐supported simulation affords iterative and contextualized opportunities for PSTs to pract",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/658235d0e1c3445a2511e5d5ff2ffa4c4623a8c4",
+   "tldr": "This mixed‐methods study explored the frequent patterns of PSTs' talk moves as they attempted to orchestrate a responsive discussion, as well as the affordances and challenges of leveraging AI‐supported virtual simulation to enhance PSTs' responsive teaching skills.",
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3007550904",
+   "doi": "https://doi.org/10.1080/07370008.2020.1729156",
+   "title": "Reframing the Responsiveness Challenge: A Framing-Anchored Explanatory Framework to Account for Irregularity in Novice Teachers’ Attention and Responsiveness to Student Thinking",
+   "year": 2020,
+   "cited_by": 53,
+   "authors": [
+    "Jennifer Richards",
+    "Andrew Elby",
+    "Melissa J. Luna",
+    "Amy D. Robertson",
+    "Daniel M. Levin",
+    "Colleen Gillespie Nyeggen"
+   ],
+   "venue": "Cognition and Instruction",
+   "type": "article",
+   "abstract": "Mathematics and science education researchers focused on teacher education emphasize attention and responsiveness to student thinking as central to effective classroom practice. Being responsive to student thinking involves attending to the substance of students’ ideas—the meaning students are making—and pursuing that thinking, adjusting the flow of instruction as needed. Yet, attention and responsiveness to student thinking is irregular and generally rare among novice teachers. In this theoretical paper, we argue that the irregularity of attention and responsiveness to student thinking, including variability within individual teachers’ practice, can be explained by a framework grounded in teachers’ localized framings of their classroom activity—their sense of “what is it that’s going on here.” Using analyses of classroom episodes across contexts and timescales to illustrate our claims, we demonstrate how a framing-anchored framework can coordinate and improve upon three common explanations for the irregularity of novice teachers’ attention and responsiveness to student thinking: underdeveloped skills and/or knowledge for attending and responding, “transmissionist” beliefs about learning, and institutional constraints (and teachers’ perceptions thereof). Building on this argument, we suggest that teacher educators can work with novice teachers’ framings of their classroom activities as a generative anchor for supporting attention and responsiveness to student thinking in classroom settings.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/194e372438f645798253e118829d0f59a677accd",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4200568469",
+   "doi": "https://doi.org/10.1080/13540602.2021.2017273",
+   "title": "Culturally responsive teacher education: do we practice what we preach?",
+   "year": 2021,
+   "cited_by": 47,
+   "authors": [
+    "Scott A. Morrison",
+    "Corliss Brown Thompson",
+    "Jocelyn Anne Glazier"
+   ],
+   "venue": "Teachers and Teaching",
+   "type": "article",
+   "abstract": "Research on culturally informed pedagogies (e.g., culturally relevant pedagogy, culturally sustaining teaching, reality pedagogy) has been ongoing for decades, yet very few studies follow teachers into their classrooms after they are introduced to the topic. We conducted an intrinsic case study of three practicing maths teachers after they completed a graduate course specifically on culturally responsive teaching. Our analysis of the data revealed mixed findings. The participants demonstrated sociopolitical consciousness and affirming views of students. However, other aspects of culturally responsive teaching were absent or partial. By interviewing and observing our participants in their classrooms, we gained access to specific and authentic examples from their curriculum and instructional practices, which extended and enhanced their learning about culturally responsive teaching and prompted us to reconsider our course content and pedagogy. We conclude by advocating for continued research that investigates and exemplifies best practices in culturally responsive teacher education.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4ab928d8e376375232ead3344a281717a9354f98",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4385277942",
+   "doi": "https://doi.org/10.1177/00224871231187313",
+   "title": "“I Loved Seeing How Their Brains Worked!”—Examining the Role of Epistemic Empathy in Responsive Teaching",
+   "year": 2023,
+   "cited_by": 46,
+   "authors": [
+    "Lama Ziad Jaber",
+    "Shannon G. Davidson",
+    "Allison Metcalf"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "Studies in science and mathematics education have shown that teachers’ responsiveness to students’ ideas, feelings, and experiences is critical for promoting epistemic agency, disciplinary engagement, and equity. Such responsiveness is particularly important for students whose cultures, backgrounds, and funds of knowledge have been traditionally marginalized in science, technology, engineering, and mathematics (STEM) classrooms. Yet, what allows teachers to enact responsive teaching is less clear. We argue that epistemic empathy—the capacity for tuning into and appreciating learners’ intellectual and emotional experiences in constructing, communicating, and critiquing knowledge—is an essential driver of teacher responsiveness. In this work, we examine how epistemic empathy can serve to support teachers’ attention and responsiveness to students’ sensemaking experiences in the classroom and discuss emergent tensions that arise in this work. We end with implications for research and for teacher education to cultivate epistemic empathy as a resource for responsive teaching and a target for teacher learning.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7bc015bad195b662a89a5ab74e82cfcf4a4bbebf",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4220831863",
+   "doi": "https://doi.org/10.1007/s13138-022-00198-7",
+   "title": "Interpretation of Students’ Errors as Part of the Diagnostic Competence of Pre-Service Primary School Teachers",
+   "year": 2022,
+   "cited_by": 46,
+   "authors": [
+    "Macarena Larraín",
+    "Gabriele Kaiser"
+   ],
+   "venue": "Journal für Mathematik-Didaktik",
+   "type": "article",
+   "abstract": "Understanding students’ thinking and learning processes is one of the greatest challenges teachers face in the classroom. Misconceptions and errors have the potential to be a rich source of information for identifying students’ thinking and reasoning processes. However, empirical studies show that pre-service teachers (PSTs) and teachers find it challenging to focus their interpretations and pedagogical decisions on students’ thinking processes when they identify students’ mathematical errors. Based on the theoretical approach of noticing, the study described in this paper examines primary PSTs’ diagnostic competence in error situations before and after they participated in a seminar sequence implemented at several Chilean universities. Our analyses focus on PSTs’ competence with regard to formulating hypotheses about the causes of students’ errors. The proposed hypotheses were categorized into those that attributed errors to students’ lack of conceptual understanding, those that explained errors in terms of lack of procedural understanding, and those that assumed a failure of instructional strategies. In addition, the relationships between PSTs’ diagnostic competence, their beliefs and university learning opportunities were examined. The results indicate that PSTs’ diagnostic competence in error situations and the changes of this competence were related to PSTs’ beliefs, practical experiences, and learning opportunities. Overall, the findings suggest that it is possible to promote changes on PSTs’ diagnostic competence during initial teacher education. The paper concludes with implications for teacher education and future research.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f8d3dc2a60de46dd4030df733a4a7ee77a011641",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s13138-022-00198-7.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4206744312",
+   "doi": "https://doi.org/10.1016/j.compedu.2022.104443",
+   "title": "Using 360-degree video to explore teachers' professional noticing",
+   "year": 2022,
+   "cited_by": 45,
+   "authors": [
+    "Karl Wesley Kosko",
+    "Jennifer L. Heisler",
+    "Enrico Gandolfi"
+   ],
+   "venue": "Computers & Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/918abccc3c7a184c4da31b17a84900955dd7df08",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/am/pii/S0360131522000148"
+  }
+ ]
+}

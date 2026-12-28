@@ -1,0 +1,159 @@
+{
+ "id": "g-students",
+ "overview": [
+  "This domain covers learning about students' experiences, cultures, families and identities and using that knowledge in instruction. Ladson-Billings's theory of culturally relevant pedagogy set out to put pedagogy at the center of discussions of culture and teaching (W2143565172), and her later 'remix' connects it to culturally sustaining pedagogy (W1931094051). Villegas and Lucas describe culturally responsive teachers as socioculturally conscious, holding affirming views of students, knowing about students' lives, and designing instruction that builds on what students already know (W2137840096). Related strands address funds of knowledge, which aim to overcome deficit views by connecting curriculum to families and communities (W2532649665), and differentiated instruction, which adapts teaching to students' readiness, interests and learning profiles (W3082679840).",
+  "The research base is large in theory and smaller in direct evidence about practice. A synthesis of 45 classroom-based studies describes what culturally relevant pedagogy looks like when enacted (W2051593907), but reviews of teacher preparation repeatedly note that most studies examine candidates' attitudes rather than which strategies produce strong teachers (W2127414455, W4280517643). For mathematics pre-service teachers, the generic tools here help candidates learn about their students; the mathematics counterpart page covers how that knowledge shapes mathematical tasks and participation, for example through lesson analysis tools that combine mathematical thinking, language, culture and social justice (W2066391064)."
+ ],
+ "measured": [
+  {
+   "tool": "gai",
+   "how": "A structured observation guide PSTs complete in field placements, prompting attention to students' language use, questioning and participation patterns, messages in the classroom environment, and students' interests for planning. With 14 mathematics and 5 science PSTs it scaffolded awareness of students and elements of culturally responsive pedagogy, but some key areas went unaddressed (W2292599487). It is a learning scaffold, not a scored scale.",
+   "cites": [
+    "W2292599487"
+   ]
+  },
+  {
+   "tool": "hlp",
+   "how": "The 2026 list includes 'Learning about students', 'Attending to identity in interactions with students and families' and 'Communicating with families'. There is no scoring rule; programs design their own performance tasks, such as a simulated parent–teacher conference used to assess interns' partnering practices (W2797114236).",
+   "cites": [
+    "W2797114236"
+   ]
+  },
+  {
+   "tool": "team",
+   "how": "Teacher Knowledge of Students and Motivating Students are rated 1–5 from observed lessons. Statewide, TEAM observation ratings show race and gender gaps that persist after controlling for other effectiveness measures, a caution when using them to judge responsiveness to students (W4200031854).",
+   "cites": [
+    "W4200031854"
+   ]
+  },
+  {
+   "tool": "fft",
+   "how": "The Planning and Preparation domain includes knowledge of students, judged mainly from plans and conferences, and the 2022 edition organizes the framework around equity among its core beliefs. No harvested study isolates FFT ratings of knowledge of students for PSTs.",
+   "cites": []
+  },
+  {
+   "tool": "icalt",
+   "how": "The 'Adaptation of teaching (differentiation)' scale rates whether instruction is adjusted to differences among students. Differentiation items were among the hardest to calibrate onto a common scale with student-survey items (W2972299391).",
+   "cites": [
+    "W2972299391"
+   ]
+  },
+  {
+   "tool": null,
+   "name": "Culturally Responsive Teaching Self-Efficacy (CRTSE) scale",
+   "how": "A self-report scale of confidence in specific culturally responsive practices. With 192 PSTs it was paired with interviews about efficacy-forming experiences (W2067585342); with 245 preservice and practicing teachers, respondents felt more confident building relationships than drawing on specific cultural knowledge (W2972801403).",
+   "cites": [
+    "W2067585342",
+    "W2972801403",
+    "W2053664094"
+   ]
+  },
+  {
+   "tool": null,
+   "name": "Simulated parent–teacher conference",
+   "how": "A standardized simulation used as a pre-assessment of interns' capacity to interact with and learn from diverse families in support of students' learning (W2797114236).",
+   "cites": [
+    "W2797114236"
+   ]
+  },
+  {
+   "tool": null,
+   "name": "Student survey of culturally relevant teaching",
+   "how": "Students in grades 6–12 report their experiences of culturally relevant teaching, cultural socialization and opportunities to learn about other cultures and about racism. Reported elements were associated with academic outcomes and ethnic-racial identity development (W2504828338).",
+   "cites": [
+    "W2504828338"
+   ]
+  },
+  {
+   "tool": null,
+   "name": "DI-Quest",
+   "how": "A questionnaire measuring teachers' philosophy (growth mindset, ethical orientation to students) and self-reported practice of adapting to students' interests, readiness and learning profiles (W3082679840).",
+   "cites": [
+    "W3082679840"
+   ]
+  },
+  {
+   "tool": null,
+   "name": "UDL lesson-level observation protocol",
+   "how": "A piloted protocol, anchored in the high-leverage practice of explicit instruction, for observing which Universal Design for Learning principles teachers use; observations aligned with teachers' self-reports (W2969343594).",
+   "cites": [
+    "W2969343594"
+   ]
+  }
+ ],
+ "pst_research": [
+  {
+   "heading": "What research on preparing culturally responsive teachers has studied",
+   "paragraphs": [
+    "Sleeter's review of 80 studies found a large literature on preparing teachers for culturally diverse schools, but little of it examined which strategies actually prepare strong teachers; most addressed White candidates' attitudes and knowledge (W2127414455). A later critical review of research on preparing PSTs for culturally relevant or responsive pedagogy argues that dominant research practices focus on individual deficiencies and linear change rather than inequitable systems (W4280517643).",
+    "Studies of candidates' beliefs and confidence are common. PSTs reported uneven experiences with how aspects of culturally responsive teaching were discussed, modeled and practiced in their programs (W2067585342), and teachers felt least confident with practices that required specific cultural knowledge (W2972801403). Program descriptions show candidates teaching reading with a culturally responsive framework in urban schools (W78449474) and co-planning a culturally relevant science unit (W1565065664), but these rarely measure classroom practice."
+   ]
+  },
+  {
+   "heading": "Learning about students and families through structured tasks",
+   "paragraphs": [
+    "Some designs give candidates a structured way to learn about students. The GAIn guides PSTs' field observations of language, participation and classroom environment and feeds into lesson planning (W2292599487). A simulated parent–teacher conference was designed to assess interns' partnering practices with families (W2797114236). Warren proposes perspective taking as a way to turn knowledge of students and communities into observable dispositions (W2625214563), and a survey of 143 Dutch teachers found perspective taking a stronger predictor of culturally and socially sensitive teaching than multicultural attitudes (W2993483527).",
+    "A study of about 2,500 preservice teachers linked their reported multicultural awareness to student-teaching performance assessments and found awareness was tied to competence in creating nurturing classroom environments; Black and Latino candidates reported more awareness than White candidates (W2771680735). This is one of the few harvested studies that connects a belief measure to rated practice."
+   ]
+  },
+  {
+   "heading": "Differentiation and planning for all learners",
+   "paragraphs": [
+    "Research on PSTs and differentiation mostly examines intentions and plans. Israeli prospective teachers intended to make adaptations for all students but were less willing to use differentiated instruction, and personal teaching efficacy was related to their instructional choices (W2068443460). After UDL training, candidates' lesson plans included more differentiated options, though implementation was not studied (W2168095848). A review of 29 preservice and in-service programs found successful ones used active learning, collaboration and reflection and were often longitudinal (W4390575885)."
+   ]
+  }
+ ],
+ "outcomes": [
+  "Evidence connecting this domain to student outcomes comes mainly from studies of practicing teachers. Student reports of culturally relevant teaching were associated with academic outcomes and ethnic-racial identity development (W2504828338). A survey study in urban schools serving African American students produced a mixed picture: teachers endorsed culturally relevant beliefs, yet teachers of higher-achieving students more often described their role as disseminating knowledge and favored drill and practice (W2011912592). For differentiation, a systematic review of secondary studies found mostly small to moderate positive effects on achievement, though differentiation was operationalized in many different ways (W2990291490), and a review of U.S. studies found no common definition of differentiated instruction (W2945404668).",
+  "For pre-service teachers the gap is wide. No harvested study follows candidates' learning about students or culturally responsive practice into their later classrooms and student outcomes. Most PST measures are self-efficacy scales, belief surveys or course artifacts, and the one observation tool designed for PSTs (GAIn) is not a scored measure. Generic observation rubrics also carry a measurement caution, since TEAM ratings show demographic gaps consistent with possible rater bias (W4200031854)."
+ ],
+ "key_papers": [
+  {
+   "openalex": "https://openalex.org/W2137840096",
+   "why": "Vision of the culturally responsive teacher for teacher education"
+  },
+  {
+   "openalex": "https://openalex.org/W2127414455",
+   "why": "Review of 80 studies; little evidence on which strategies work"
+  },
+  {
+   "openalex": "https://openalex.org/W4280517643",
+   "why": "Critical review of research on preparing teachers for CRP"
+  },
+  {
+   "openalex": "https://openalex.org/W2051593907",
+   "why": "Synthesis of 45 classroom studies of enacted culturally relevant pedagogy"
+  },
+  {
+   "openalex": "https://openalex.org/W2292599487",
+   "why": "GAIn: structured observation guide for PSTs"
+  },
+  {
+   "openalex": "https://openalex.org/W2067585342",
+   "why": "PSTs' culturally responsive teaching self-efficacy"
+  },
+  {
+   "openalex": "https://openalex.org/W2771680735",
+   "why": "Multicultural awareness linked to rated student-teaching performance"
+  },
+  {
+   "openalex": "https://openalex.org/W2797114236",
+   "why": "Simulated parent–teacher conference as an assessment"
+  },
+  {
+   "openalex": "https://openalex.org/W2504828338",
+   "why": "Student-reported culturally relevant teaching and outcomes"
+  },
+  {
+   "openalex": "https://openalex.org/W2990291490",
+   "why": "Systematic review of differentiated instruction effects"
+  }
+ ],
+ "verify": [
+  "Whether the 2022 FFT keeps a separate component on knowledge of students in Planning and Preparation, and its current name and letter.",
+  "That the 2022 FFT names equity among its three core beliefs comes from the catalog entry, not from a harvested abstract.",
+  "W2053664094 (Siwatu, CRTSE and outcome expectancy) has no abstract in the harvest; it is cited only as the scale's source by title.",
+  "Aronson and Laughter's synthesis (W2101784742) sought research connecting culturally relevant education to student outcomes, but its abstract does not report findings, so it was not used for outcome claims.",
+  "Whether TEAM rating gaps (W4200031854) apply specifically to the Teacher Knowledge of Students and Motivating Students indicators; the cited evidence concerns observation ratings in general."
+ ]
+}

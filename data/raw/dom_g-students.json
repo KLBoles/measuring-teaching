@@ -1,0 +1,2133 @@
+{
+ "id": "g-students",
+ "query": "((\"culturally responsive\" OR \"culturally relevant\" OR \"culturally sustaining\" OR \"knowledge of students\" OR \"funds of knowledge\" OR differentiation OR \"differentiated instruction\")) AND (teacher OR teachers OR teaching)",
+ "harvested": "2026-12-28",
+ "counts": {
+  "pst": 9261,
+  "pst_measure": 3010,
+  "outcomes": 6942,
+  "recent": 5797
+ },
+ "papers": [
+  {
+   "openalex": "https://openalex.org/W2143565172",
+   "doi": "https://doi.org/10.65528/9780807779859-003",
+   "title": "1. Toward a Theory of Culturally Relevant Pedagogy",
+   "year": 1995,
+   "cited_by": 9588,
+   "authors": [
+    "Gloria J Ladson-Billings"
+   ],
+   "venue": "Teachers College Press eBooks",
+   "type": "book-chapter",
+   "abstract": "In the midst of discussions about improving education, teacher education, equity, and diversity, little has been done to make pedagogy a central area of investigation. This article attempts to challenge notions about the intersection of culture and teaching that rely solely on microanalytic or macroanalytic perspectives. Rather, the article attempts to build on the work done in both of these areas and proposes a culturally relevant theory of education. By raising questions about the location of the researcher in pedagogical research, the article attempts to explicate the theoretical framework of the author in the nexus of collaborative and reflexive research. The pedagogical practices of eight exemplary teachers of African-American students serve as the investigative “site.” Their practices and reflections on those practices provide a way to define and recognize culturally relevant pedagogy.",
+   "groups": [
+    "pst"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W1931094051",
+   "doi": "https://doi.org/10.17763/haer.84.1.p2rj131485484751",
+   "title": "Culturally Relevant Pedagogy 2.0: a.k.a. the Remix",
+   "year": 2014,
+   "cited_by": 3819,
+   "authors": [
+    "Gloria J Ladson-Billings"
+   ],
+   "venue": "Harvard Educational Review",
+   "type": "article",
+   "abstract": "In this article, Ladson-Billings reflects on the history of her theory of culturally relevant pedagogy and the ways it has been used and misused since its inception. She argues for the importance of dynamic scholarship and suggests that it is time for a “remix” of her original theory: culturally sustaining pedagogy, as proposed by Paris (2012). Ladson-Billings discusses her work with the hip-hop and spoken word program First Wave as an example of how culturally sustaining pedagogy allows for a fluid understanding of culture, and a teaching practice that explicitly engages questions of equity and justice. Influenced by her experience with the First Wave program, Ladson-Billings welcomes the burgeoning literature on culturally sustaining pedagogy as a way to push forward her original goals of engaging critically in the cultural landscapes of classrooms and teacher education programs.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a4abb5c3856bb0c1ee1b14675667655f596ed5c9",
+   "tldr": null,
+   "influential": 271,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2137840096",
+   "doi": "https://doi.org/10.1177/0022487102053001003",
+   "title": "Preparing Culturally Responsive Teachers: Rethinking the Curriculum",
+   "year": 2002,
+   "cited_by": 2725,
+   "authors": [
+    "Ana María Villegas",
+    "Tamara Lucas"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "To successfully move the field of teacher education beyond the fragmented and superficial treatment of diversity that currently prevails, teacher educators must articulate a vision of teaching and learning in a diverse society and use that vision to systematically guide the infusion of multicultural issues throughout the preservice curriculum. A vision is offered of culturally responsive teachers that can serve as the starting point for conversations among teacher educators in this process. In this vision, culturally responsive teachers (a) are socioculturally conscious, (b) have affirming views of students from diverse backgrounds, (c) see themselves as responsible for and capable of bringing about change to make schools more equitable, (d) understand how learners construct knowledge and are capable of promoting knowledge construction, (e) know about the lives of their students, and (f) design instruction that builds on what their students already know while stretching them beyond the familiar.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bbb046ee080db8e794fbaaaf530ea7cad07fd977",
+   "tldr": null,
+   "influential": 104,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2127414455",
+   "doi": "https://doi.org/10.1177/0022487101052002002",
+   "title": "Preparing Teachers for Culturally Diverse Schools: Research and the Overwhelming Presence of Whiteness",
+   "year": 2001,
+   "cited_by": 2661,
+   "authors": [
+    "Christine E. Sleeter"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "This article reviews data-based research studies on preservice teacher preparation for multicultural schools, particularly schools that serve historically underserved communities. In this article, the author reviews 80 studies of effects of various preservice teacher education strategies, including recruiting and selecting students, cross-cultural immersion experiences, multicultural education coursework, and program restructuring. Although there is a large quantity of research, very little of it actually examines which strategies prepare strong teachers. Most of the research focuses on addressing the attitudes and lack of knowledge of White preservice students. This review argues that although this is a very important problem that does need to be addressed, it is not the same as figuring out how to populate the teaching profession with excellent multicultural and culturally responsive teachers.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a40fa52a0b63a8a04fefff3c422f48cbd7af0725",
+   "tldr": null,
+   "influential": 255,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2112270402",
+   "doi": "https://doi.org/10.1207/s15430421tip4203_5",
+   "title": "Culturally Relevant Pedagogy: Ingredients for Critical Teacher Reflection",
+   "year": 2003,
+   "cited_by": 1402,
+   "authors": [
+    "Tyrone C. Howard"
+   ],
+   "venue": "Theory Into Practice",
+   "type": "article",
+   "abstract": "Teacher reflection continues to be part of the teacher education literature. More recently, critical reflection has been recommended as a means of incorporating issues of equity and social justice into teaching thinking and practice. This article offers critical reflection as a prelude to creating culturally relevant teaching strategies. The author outlines theoretical and practical considerations for critical reflection and culturally relevant teaching for teacher education. The author argues that the development of culturally relevant teaching strategies is contingent upon critical reflection about race and culture of teachers and their students.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/dd8876a99fe00b35391dc852fcb2c4197db25174",
+   "tldr": null,
+   "influential": 151,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4251574397",
+   "doi": "https://doi.org/10.65528/9780807781869-008",
+   "title": "6. Teaching To and Through Cultural Diversity",
+   "year": 2010,
+   "cited_by": 1031,
+   "authors": [
+    "Geneva Gay"
+   ],
+   "venue": "Teachers College Press eBooks",
+   "type": "book-chapter",
+   "abstract": "This discussion examines some of the major issues and attributes of culturally responsive teaching. It begins with explaining my views of culturally responsive teaching and how I incorporate cultural responsiveness in my writing to teach readers what it means. These general conceptual frameworks are followed by a discussion of some specific actions essential to its implementation. They are restructuring teacher attitudes and beliefs about cultural, ethnic, and racial diversity; resisting resistance to cultural diversity in teacher education and classroom instruction; centering culture and difference in the teaching process; and establishing pedagogical connections between culturally responsive teaching and subjects and skills routinely taught in schools. Excerpts from samples of my own and others’ scholarship are woven throughout to exemplify general patterns, themes, and principles of culturally responsive teaching.",
+   "groups": [
+    "pst"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2053664094",
+   "doi": "https://doi.org/10.1016/j.tate.2006.07.011",
+   "title": "Preservice teachers’ culturally responsive teaching self-efficacy and outcome expectancy beliefs",
+   "year": 2006,
+   "cited_by": 884,
+   "authors": [
+    "Kamau Oginga Siwatu"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0f76e85b9211da9f48497ace3cab0f88c6b0d899",
+   "tldr": null,
+   "influential": 102,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2055795362",
+   "doi": "https://doi.org/10.3102/0002831214531321",
+   "title": "Modeling and Measuring the Structure of Professional Vision in Preservice Teachers",
+   "year": 2014,
+   "cited_by": 830,
+   "authors": [
+    "Tina Seidel",
+    "Kathleen Stürmer"
+   ],
+   "venue": "American Educational Research Journal",
+   "type": "article",
+   "abstract": "Professional vision has been identified as an important element of teacher expertise that can be developed in teacher education. It describes the use of knowledge to notice and interpret significant features of classroom situations. Three aspects of professional vision have been described by qualitative research: describe, explain, and predict classroom situations. We refer to these aspects in order to model professional vision. We developed a video-based instrument to empirically test the model. The results show that our measure to assess aspects of professional vision differentiates between description, explanation, and prediction. The study provides insight into the structure of professional vision, allowing us to conceptualize it theoretically and discuss the targeted use for teaching and formative assessment of preservice teachers.",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7925ca59d220a19a59c65b9daa34952d6ba2f11b",
+   "tldr": null,
+   "influential": 46,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W62550396",
+   "doi": null,
+   "title": "Educating Culturally Responsive Teachers: A Coherent Approach. SUNY Series, Teacher Preparation and Development.",
+   "year": 2002,
+   "cited_by": 751,
+   "authors": [
+    "Ana María Villegas",
+    "Tamara Lucas"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "book",
+   "abstract": "This book examines what is needed to accomplish the task of staffing U.S. schools with culturally responsive teachers, discussing the specific elements of teacher education programs needed for the country's diverse public schools. The book focuses on the importance of recruiting and preparing a diverse teaching force, proposing a vision for restructuring the teacher education curriculum, reconceiving the pedagogy used to prepare prospective teachers, and transforming the institutional context in order to support the recommended curricular and pedagogical changes. It explains that the typical response of adding a course or two on multicultural education without altering the established teacher education curriculum cannot meet the goal of culturally responsive teaching. Five chapters focus on: (1) \"The Shifting Demographic Landscape\"; (2) \"Developing Fundamental Orientations for Teaching a Hanging Student Population\"; (3) \"Fostering Culturally Responsive Teaching\"; (4) \"Modeling the Practice of Culturally Responsive Teaching\"; and (5) \"The Institutional Context Needed To Educate Culturally Responsive Teachers.\" The book includes exemplary practices that offer guidance for educators in their work of restructuring teacher education for diversity. (Contains approximately 600 references.)",
+   "groups": [
+    "pst"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W58026792",
+   "doi": null,
+   "title": "Crossing over to Canaan: The Journey of New Teachers in Diverse Classrooms. The Jossey-Bass Education Series.",
+   "year": 2001,
+   "cited_by": 658,
+   "authors": [
+    "Gloria J Ladson-Billings"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "book",
+   "abstract": "This book describes the Teach for Diversity (TFD) teacher education program for people who want to teach poor minority children and who are excited about the possibilities for transformation within urban communities. The book is written in three voices (teacher, teacher educator, and researcher). It reflects the author's own early teaching career and mistakes she made, reflecting on her work with prospective teachers struggling to succeed with diverse students. The book studies the practice of novice teachers who are committed to principles of equity, social justice, and high achievement for all. It begins with an introduction describing the author's perspective on the state of teacher education. Chapter 1 discusses the nature of teaching in the 21st century and the despair people seem to feel about trying to teach. Chapter 2 introduces the novice teachers who participated in the study. Chapter 3 describes the first of three propositions that support culturally relevant teaching (academic achievement). Chapter 4 addresses the concept of cultural competence. Chapter 5 explores the citizenship function of teaching in public schools. Chapter 6 analyzes shortcomings of the TFD program and creates a vision of teacher education. Two appendices present study methodology and describe the TFD program.",
+   "groups": [
+    "pst"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2004469875",
+   "doi": "https://doi.org/10.1080/13603110701365356",
+   "title": "Demographic differences in changing pre‐service teachers’ attitudes, sentiments and concerns about inclusive education",
+   "year": 2008,
+   "cited_by": 593,
+   "authors": [
+    "Chris Forlin",
+    "Tim Loreman",
+    "Umesh Sharma",
+    "Chris Earle"
+   ],
+   "venue": "International Journal of Inclusive Education",
+   "type": "article",
+   "abstract": "The preparation of teachers for regular schools has clearly needed to undergo quite significant change in recent years. One major adjustment has been the necessity to prepare teachers for progressively more diverse student populations as they will increasingly be required to teach in inclusive classrooms. Many teacher education institutions are, therefore, offering units of work that aim to tackle this. Utilizing an international data set of 603 pre‐service teachers, consideration is given to the effect of a range of demographic differences on changing pre‐service teacher attitudes toward inclusion; sentiments towards people with a disability and in reducing their concerns about inclusion when involved in a focused unit of work. Pre‐ and post‐training comparisons are made which identify a range of variables that impact on changing pre‐service teacher perceptions about inclusion. The discussion focuses on the importance of differentiating teacher preparation courses to address these different needs of pre‐service teachers.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9fc6f8434d84aa570acf5fbb660d862f4b7eaf14",
+   "tldr": null,
+   "influential": 31,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2475390253",
+   "doi": "https://doi.org/10.1007/978-3-642-83784-5",
+   "title": "Community Food Webs",
+   "year": 1990,
+   "cited_by": 571,
+   "authors": [
+    "Joel E. Cohen",
+    "Frédéric Briand",
+    "Charles M. Newman"
+   ],
+   "venue": "Biomathematics",
+   "type": "book",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e9eb98fcd3b27b94642b77775f62c9df60cbc3c2",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://doi.org/10.1007/978-3-642-83784-5"
+  },
+  {
+   "openalex": "https://openalex.org/W611415868",
+   "doi": "https://doi.org/10.1515/9780748694822",
+   "title": "Materials Evaluation and Design for Language Teaching",
+   "year": 2016,
+   "cited_by": 564,
+   "authors": [
+    "Ian McGrath"
+   ],
+   "venue": "Edinburgh University Press eBooks",
+   "type": "book",
+   "abstract": "Provides a systematic approach to the selection and subsequent evaluation of textbooks Since the first edition of this book was published in 2002 there have been many changes in language teaching, not least those associated with technological developments. Despite such changes, the same basic needs remain as far as teacher education is concerned. Teachers still need advice on how to: evaluate coursebooks and other core materials systematically source and evaluate other materials adapt materials design their own materials Materials Evaluation and Design for Language Teaching provides this – offering a systematic approach to the selection and subsequent evaluation of textbooks and practical advice on their adaptation and supplementation. For teachers who prefer to prepare their own materials there are suggestions on systematising the process of materials development and on the use of learner-generated materials. The second edition of this bestselling textbook: Features newly selected extracts from a representative range of teaching materials Includes new content on worksheet design, differentiation, digital resources, and learner involvement in materials production and materials evaluation Provides interleaved tasks which promote the sharing of experience and learning, reflection and application Focuses on developments such as coursebook packages and the wider range of ancillary materials Discusses the increased availability of lesson-ready material online Responds to the growing expectation that teachers will produce their own material",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9ca889da87c85574c9de906951d62b85b3d0ae4c",
+   "tldr": "This book presents a systematic approach to Materials Evaluation and its applications to coursebook-based teaching, focusing on how to select a coursebook for evaluation and how to design worksheets for evaluation.",
+   "influential": 70,
+   "oa_pdf": "https://digitale-objekte.hbz-nrw.de/storage2/2018/12/02/file_10/8210675.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2028113924",
+   "doi": "https://doi.org/10.1177/002248702237397",
+   "title": "The Role of Empathy in Teaching Culturally Diverse Students: A Qualitative Study of Teachers’ Beliefs",
+   "year": 2002,
+   "cited_by": 559,
+   "authors": [
+    "Gretchen McAllister",
+    "Jacqueline Jordan Irvine"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "This study provides a description of 34 practicing teachers’ beliefs regarding the role of empathy as an attribute in their effectiveness with culturally diverse students. Empathy involves cognitive, affective, and behavioral components that teachers believed were manifested in their practice. All of these teachers had participated in a multicultural professional development program geared to fostering culturally responsive practice. Through a content analysis of more than 125 documents, three themes in teachers’practices emerged: more positive interactions with culturally diverse students, more supportive classroom climates, and more student-centered practices. In addition, teachers discussed their most valuable learning experiences in the professional development course. These included a cross-cultural simulation, cultural immersion trips, and their own experiences as minorities. The results from this study underscore the importance of creating contexts in teacher education and professional development programs in which teachers and preservice teachers use and nurture empathetic dispositions and behaviors.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a76304354a8e42f481d6d516e6eff2d493c9b71b",
+   "tldr": null,
+   "influential": 20,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2074104168",
+   "doi": "https://doi.org/10.1002/tesq.148",
+   "title": "Challenges in Teaching English to Young Learners: Global Perspectives and Local Realities",
+   "year": 2013,
+   "cited_by": 556,
+   "authors": [
+    "Fiona Copland",
+    "Sue Garton",
+    "Anne M. Burns"
+   ],
+   "venue": "TESOL Quarterly",
+   "type": "article",
+   "abstract": "Drawing on data from a recent research international research project, this article focuses on the challenges faced by teachers of English to young learners against the backdrop of the global rise of English. A mixed-methods approach was used to obtain the data, including a survey, which was completed by 4,459 teachers worldwide, and case studies, including observations and interviews with teachers, in five different primary schools in five different countries. A number of challenges emerged as affecting large numbers of teachers in different educational contexts, namely, teaching speaking, motivation, differentiating learning, teaching large classes, discipline, teaching writing, and teaching grammar. Importantly, some of these challenges have not been highlighted in the literature on young learner teaching to date. Other challenges are more localised, such as developing teachers' English competence. The article argues that teacher education should focus less on introducing teachers to general approaches to English language teaching and more on supporting teachers to meet the challenges that they have identified.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d876427af375b29ba5666e1f9178704dafdebcfb",
+   "tldr": null,
+   "influential": 25,
+   "oa_pdf": "https://publications.aston.ac.uk/id/eprint/24741/1/Teaching_English_to_young_learners.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2051593907",
+   "doi": "https://doi.org/10.1080/10665680802400006",
+   "title": "Operationalizing Culturally Relevant Pedagogy: A Synthesis of Classroom-Based Research",
+   "year": 2008,
+   "cited_by": 553,
+   "authors": [
+    "Kristan A. Morrison",
+    "Holly H. Robbins",
+    "Dana Gregory Rose"
+   ],
+   "venue": "Equity & Excellence in Education",
+   "type": "article",
+   "abstract": "In this article, we present a synthesis of classroom-based research on the implementation of culturally relevant pedagogy. We examine 45 classroom-based research studies from 1995 to the present, highlighting culturally relevant pedagogy as enacted in classrooms. In the final section we address a few conundra and unanswered questions stemming from the research. By describing and synthesizing how others have operationalized culturally relevant pedagogy in the classroom, we offer illustrative discussion points that will assist preservice teachers, experienced teachers, and teacher educators in developing a more holistic understanding of what culturally relevant pedagogy “looks like” in classrooms.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5d9867416193942fbc2d65a80a0d43524c310d51",
+   "tldr": null,
+   "influential": 40,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2625214563",
+   "doi": "https://doi.org/10.1177/0022487117712487",
+   "title": "Empathy, Teacher Dispositions, and Preparation for Culturally Responsive Pedagogy",
+   "year": 2017,
+   "cited_by": 550,
+   "authors": [
+    "Chezare A. Warren"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "Culturally responsive pedagogy (CRP) offers elaborate empirical and theoretical conventions for becoming an effective teacher of diverse youth. Empathy has been found to improve classroom teachers’ capacity to (re)act or respond to youth in ways that produce evidence of CRP. However, there are too few instructive models in teacher education that help connect teacher candidates’ knowledge of students and communities to development of efficacious physical habits, tendencies, and trends in observable behavior or teacher dispositions. The application of empathy operationalized through perspective taking is one such model useful to preparing teacher candidates to make professional decisions that produce evidence of CRP. Engaging teacher candidates in perspective taking —adopting the social perspectives of others as an act and process of knowing—invites them to obtain (and reason with) new knowledge of students and the sociocultural context where she or he will teach. Recommendations for modeling and practicing perspective taking in teacher education are discussed.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/21db4ed93b18577d6b13b1b802dfe344277bf0dc",
+   "tldr": null,
+   "influential": 25,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4367292608",
+   "doi": "https://doi.org/10.54675/poiv1573",
+   "title": "School violence and bullying: global status report",
+   "year": 2017,
+   "cited_by": 538,
+   "authors": [
+    "UNESCO"
+   ],
+   "venue": "UNESCO eBooks",
+   "type": "book",
+   "abstract": "A 2012 report by the Special Representative of the Secretary-General on Violence against Children notes that ‘more than one billion children around the world attend school. Many of these children enjoy their right to be taught in a safe and stimulating environment. For many others, however, schooling does not guarantee such opportunity. These girls and boys are exposed to bullying, sexual and gender-based violence, corporal punishment and other forms of violence. Many are also exposed to schoolyard fighting, gang violence, assault with weapons, and sexual and gender-based violence by their own peers. New manifestations of violence are also affecting children’s lives, notably the phenomenon of cyberbullying via mobile phones, computers, websites and social networking sites.’ School violence encompasses physical violence, including corporal punishment; psychological violence, including verbal abuse; sexual violence, including rape and harassment; and bullying, including cyberbullying. Bullying, which is a type of violence, is a pattern of behaviour rather than an isolated event, and it has an adverse impact on the victim, the bully and bystanders. Bullying has been defined as ‘unwanted, aggressive behaviour among school-aged children that involves a real or perceived imbalance of power. The behaviour is repeated, or has the potential to be repeated, over time’. Bullying and cyberbullying area key concern for children and adolescents. School violence and bullying is perpetrated by other students, teachers and other school staff; violence that occurs on the way to and from school may also be perpetrated by members of the wider community. It is important to differentiate between violence perpetrated by peers and violence perpetrated by educational institutions or their representatives as this distinction influences both the impact of and the response to violence. There is some evidence to suggest that girls are more likely to experience sexual violence and that boys are more likely to experience corporal punishment, or more severe corporal punishment, in school than girls, although girls are not exempt. The underlying causes of school violence and bullying include gender and social norms and wider contextual and structural factors. Much school violence and bullying is related to gender; gender-based violence is violence that results in physical, sexual or psychological harm or suffering against someone based on gender discrimination, gender role expectations or",
+   "groups": [
+    "pst"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4281694071",
+   "doi": "https://doi.org/10.1016/j.edurev.2022.100453",
+   "title": "Teacher noticing: A systematic literature review of conceptualizations, research designs, and findings on learning to notice",
+   "year": 2022,
+   "cited_by": 536,
+   "authors": [
+    "Johannes König",
+    "Rossella Santagata",
+    "Thorsten Scheiner",
+    "Ann-Kristin Adleff",
+    "Xinrong Yang",
+    "Gabriele Kaiser"
+   ],
+   "venue": "Educational Research Review",
+   "type": "review",
+   "abstract": "Teacher noticing has become a prominent construct in research on teacher education and professional development; however, the current state of research is quite diverse, with different theoretical foundations and a variety of research designs. The study described in this paper provides a systematic review of the literature on teacher noticing published over the past two decades. Based on a full-text analysis of 182 articles published in renowned databases and peer-reviewed Englishscholarly journals, the study reveals the dominance of a cognitive-psychological perspective of teacher noticing, especially in combination with qualitative studies. Although teacher noticing has been described as a holistic concept in many earlier articles, more recent studies from the last decade tend to differentiate teacher noticing into different facets. Overall, qualitative studies with small sample sizes are prevalent, which allows for fine-grained analysis but limits the generalizability of findings. This study highlights the limitations of the current discussion, such as the prevalence of teacher noticing mainly in the field of mathematics education and the low representation of work from parts of the world other than North America and Europe. In addition, the studies under consideration in this literature review are examined in depth in terms of their findings on improving teachers’ noticing through interventions and on comparisons between experts and novices, which allows for a discussion of the implications of learning to notice for teacher education and professional development.",
+   "groups": [
+    "pst",
+    "recent"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2054915897",
+   "doi": "https://doi.org/10.1080/00220671.1993.9941836",
+   "title": "Teacher Efficacy and Bias in Special Education Referrals",
+   "year": 1993,
+   "cited_by": 530,
+   "authors": [
+    "David M. Podell",
+    "Leslie C. Soodak"
+   ],
+   "venue": "The Journal of Educational Research",
+   "type": "article",
+   "abstract": "This study investigated teachers' sense of efficacy and biases in their decisions to refer students to special education. Teachers (N = 240) read a case study about a student with academic difficulties and judged the appropriateness of the student's regular class placement and whether they would refer the student. Teachers were randomly assigned to one of six conditions, in which student socioeconomic status (SES) and etiology of the learning problem were varied. Findings revealed that teachers who perceive themselves as ineffectual consider regular education inappropriate for underachieving students from low-SES families; teachers who believe that they are effective do not differentiate students by SES. Further, teachers referred students whose learning problems had an unspecified etiology more than those whose problems were medically or environmentally based. Thus, teachers' referral decisions appear to be biased by variables unrelated to the specific academic difficulties of the student.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f3c4bbf0037894381695a78a5ab6ecc6c244d861",
+   "tldr": null,
+   "influential": 15,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2043828830",
+   "doi": "https://doi.org/10.1080/09500693.2012.680618",
+   "title": "A Three-Tier Diagnostic Test to Assess Pre-Service Teachers’ Misconceptions about Global Warming, Greenhouse Effect, Ozone Layer Depletion, and Acid Rain",
+   "year": 2012,
+   "cited_by": 500,
+   "authors": [
+    "Harika Özge Arslan",
+    "Ceyhan Çiğdemoğlu",
+    "Christine Moseley"
+   ],
+   "venue": "International Journal of Science Education",
+   "type": "article",
+   "abstract": "This study describes the development and validation of a three-tier multiple-choice diagnostic test, the atmosphere-related environmental problems diagnostic test (AREPDiT), to reveal common misconceptions of global warming (GW), greenhouse effect (GE), ozone layer depletion (OLD), and acid rain (AR). The development of a two-tier diagnostic test procedure as described by Treagust constitutes the framework for this study. To differentiate a lack of knowledge from a misconception, a certainty response index is added as a third tier to each item. Based on propositional knowledge statements, related literature, and the identified misconceptions gathered initially from 157 pre-service teachers, the AREPDiT was constructed and administered to 256 pre-service teachers. The Cronbach alpha reliability coefficient of the pre-service teachers’ scores was estimated to be 0.74. Content and face validations were established by senior experts. A moderate positive correlation between the participants’ both-tiers scores and their certainty scores indicated evidence for construct validity. Therefore, the AREPDiT is a reliable and valid instrument not only to identify pre-service teachers’ misconceptions about GW, GE, OLD, and AR but also to differentiate these misconceptions from lack of knowledge. The results also reveal that a majority of the respondents demonstrated limited understandings about atmosphere-related environmental problems and held six common misconceptions. Future studies could test the AREPDiT as a tool for assessing the misconceptions held by pre-service teachers from different programs as well as in-service teachers and high school students.",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/3c2ab97424fd3802cf0e716290e7cd6ff0ea5261",
+   "tldr": null,
+   "influential": 24,
+   "oa_pdf": "https://hdl.handle.net/11511/66268"
+  },
+  {
+   "openalex": "https://openalex.org/W2150337368",
+   "doi": "https://doi.org/10.1016/j.tate.2008.06.001",
+   "title": "Teacher behaviour and student outcomes: Suggestions for research on teacher training and professional development",
+   "year": 2008,
+   "cited_by": 476,
+   "authors": [
+    "Leonidas E. Kyriakides",
+    "Bert Creemers",
+    "Panayiotis Antoniou"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/34ef7952db5e0060840b4ee6827adc6d9e3211c0",
+   "tldr": null,
+   "influential": 13,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4390575885",
+   "doi": "https://doi.org/10.1016/j.tate.2023.104464",
+   "title": "Differentiating instruction: Understanding the key elements for successful teacher preparation and development",
+   "year": 2024,
+   "cited_by": 455,
+   "authors": [
+    "Berber Nadia Langelaan",
+    "Lisa Gaikhorst",
+    "Wouter Smets",
+    "Ron Oostdam"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "Primary and secondary school teachers are expected to adapt their teaching to the diverse educational needs of students through differentiated instruction (DI). This review included 29 peer-reviewed published articles from 2010 to 2020 evaluating the contribution of preservice and in-service teacher programs for DI. We synthesized program components, outcomes and contextual interplay. Results indicate that successful programs incorporate active learning, collaboration and reflection and were often longitudinal, comprehensive and addressed attitudes, knowledge and skills. Contextual (school) factors acted as facilitators and impediments to program efficacy. Balancing school ambitions with realistic expectations is a concern. Educational and policy implications are further discussed.",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/a1a2d467658383a6b7ec84e8ab1d62a725ef4da5",
+   "tldr": null,
+   "influential": 13,
+   "oa_pdf": "https://doi.org/10.1016/j.tate.2023.104464"
+  },
+  {
+   "openalex": "https://openalex.org/W2021759659",
+   "doi": "https://doi.org/10.1177/0022487114535266",
+   "title": "What Should Teacher Educators Know and Be Able to Do? Perspectives From Practicing Teacher Educators",
+   "year": 2014,
+   "cited_by": 434,
+   "authors": [
+    "A. Lin Goodwin",
+    "Laura Smith",
+    "Mariana Souto‐Manning",
+    "Ranita Cheruvu",
+    "Mei Ying Tan",
+    "Rebecca Reed",
+    "Lauren Taveras"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "Commonsense reasoning says that quality teacher education relies on quality teacher educators. Yet, there is minimal attention to what teacher educators should know and be able to do. Unquestionably, teacher educators cannot teach what they do not know; but what should they know, and should they be prepared? This study of 293 teacher educators investigated the following: What do current teacher educators consider to be the foundation elements of their practice? How do they evaluate their own preparation in these areas? How can their experiences inform the preparation of teacher educators? We use Cochran-Smith and Lytle’s theorizing about “relationships of knowledge and practice” to understand knowledge essential to teacher educating (a term we use to differentiate teaching teachers from teaching students). Our findings reveal that practicing teacher educators often feel unprepared to assume their role but can offer helpful insight into how we should think deliberately about quality teacher educator preparation.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e005c7cc72096651b676184a3d3d967a6b3e455d",
+   "tldr": null,
+   "influential": 28,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2993483527",
+   "doi": "https://doi.org/10.1111/bjep.12328",
+   "title": "Teachers’ multicultural attitudes and perspective taking abilities as factors in culturally responsive teaching",
+   "year": 2019,
+   "cited_by": 430,
+   "authors": [
+    "Ceren Su Abacioglu",
+    "Monique L. L. Volman",
+    "Agneta H. Fischer"
+   ],
+   "venue": "British Journal of Educational Psychology",
+   "type": "article",
+   "abstract": "BACKGROUND: Culturally responsive teaching (CRT) has been associated with increased student engagement and achievement. Its practice in classrooms, however, has been shown to be less than optimal. Nonetheless, certain teacher qualities have been suggested to facilitate its practice. AIMS: The current study sought quantitative evidence in support of two of these teacher qualities, namely teachers' multicultural attitudes, and their perspective taking abilities. By identifying the strength of the suggested relationships, we aimed to examine the generalizability of previous findings in the literature and inform teachers' professional development and interventions. SAMPLE: A total of 143 primary school teachers from different parts of the Netherlands responded to our online survey. METHODS: We conducted a multivariate multiple regression analysis to investigate the relationship between these qualities and teachers' engagement in two separate but related components of CRT (i.e., socially sensitive and culturally sensitive teaching). RESULTS: Results of our analysis yielded significant relationships between the two teacher qualities and the frequency with which teachers engage in socially and culturally sensitive teaching. Perspective taking was a stronger predictor for both aspects of CRT. CONCLUSION: These findings signal the significance of incorporating especially perspective taking experiences and exercises into teacher education and professional development programmes, which could benefit all students regardless of their backgrounds. Our results are promising as these qualities are malleable and thus can be improved.",
+   "groups": [
+    "pst",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4552ceadddace5dcf6f232afec1231be36992abc",
+   "tldr": "Findings signal the significance of incorporating especially perspective taking experiences and exercises into teacher education and professional development programmes, which could benefit all students regardless of their backgrounds.",
+   "influential": 9,
+   "oa_pdf": "https://bpspsychub.onlinelibrary.wiley.com/doi/pdfdirect/10.1111/bjep.12328"
+  },
+  {
+   "openalex": "https://openalex.org/W2035784275",
+   "doi": "https://doi.org/10.1016/j.tate.2010.11.005",
+   "title": "Funds of Knowledge: An investigation of coherence within the literature",
+   "year": 2010,
+   "cited_by": 426,
+   "authors": [
+    "Linda Mary Hogg"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/09d25cb72508b6ff3710c647e61253ac6de581f1",
+   "tldr": null,
+   "influential": 23,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2067573234",
+   "doi": "https://doi.org/10.1080/01596300903037044",
+   "title": "Dark funds of knowledge, deep funds of pedagogy: exploring boundaries between lifeworlds and schools",
+   "year": 2009,
+   "cited_by": 412,
+   "authors": [
+    "Lew Zipin"
+   ],
+   "venue": "Discourse: Studies in the Cultural Politics of Education",
+   "type": "article",
+   "abstract": "Among social justice efforts to make curriculum more engaging and achieving for ‘less advantaged’ learners, the Funds of Knowledge (FoK) approach, as developed by Moll, Gonzalez and associates (Gonzalez, Moll, & Amanti, 2005 Buck, P. and Sylvester, P.S. 2005. “Preservice teachers enter urban communities: Coupling funds of knowledge research and critical pedagogy in teacher education”. In Funds of knowledge: Theorizing practices in households, communities and classrooms, Edited by: Gonzalez, N., Moll, L.C. and Amanti, C. 213–232. Mahwah, NJ: Lawrence Erlbaum Associates. [Google Scholar]; Moll, Amanti, Neff, & Gonzalez, 1992 Moll, L., Amanti, C., Neffe, C. and Gonzalez, N. 1992. Funds of knowledge for teaching: Using a qualitative approach to connect homes and classrooms. Theory into Practice, 32(2): 132–141. [Taylor & Francis Online] , [Google Scholar]), offers sound conception and a track-record. The Redesigning Pedagogies in the North project (RPiN) significantly embraced this approach (with some methodological differences). In this paper I first outline how curriculum designed around funds of knowledge with use-value in learners’ lifeworlds challenges the exchange-value power by which competitive academic curriculum selectively privileges cultural capital embodied in elite social-structural positions. I then draw on both RPiN data and FoK literature to examine problematic tendencies to build curriculum around (1) light (i.e. positive) but not dark knowledge from learners’ lifeworlds; and (2) knowledge contents but not ways of knowing and transacting knowledge (funds of pedagogy). In exploring these problem spots, I analyse how systemic boundaries between lifeworlds and schools pose constraints for recontextualising funds of knowledge into school curriculum.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/489cbb382c6eb738e96bf3a3491771180e8ad419",
+   "tldr": null,
+   "influential": 35,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2084129618",
+   "doi": "https://doi.org/10.1177/0022487110381998",
+   "title": "Please Mind the Culture Gap: Intercultural Development During a Teacher Education Study Abroad Program",
+   "year": 2011,
+   "cited_by": 399,
+   "authors": [
+    "Helen A. Marx",
+    "David M. Moss"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "Seeking to deepen our understandings of the ways international study abroad programs may enhance efforts to prepare culturally responsive teachers, the purpose of this case study was to explore a preservice teacher’s intercultural development during a semester-long teacher education program in London, England. Such study abroad teacher education programs are offered as an innovative means to promote preservice teachers’ intercultural development, providing unique opportunities for these students to confront their ethnocentric worldviews and begin to consider the ways culture influences teaching and learning. Findings from this study reveal that participation in the program positively influenced intercultural development. Themes that illuminate aspects of the participant’s study abroad experience that both challenged and supported intercultural development included immersion within both a culture and school along with the essential role of an intercultural guide who promoted reflective practices around issues of culture and self. Implications for preservice teacher education program design are addressed.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/cc048f4e530e3ab93c2a14086f452bc9ee666fdc",
+   "tldr": null,
+   "influential": 23,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4248629195",
+   "doi": "https://doi.org/10.1093/acprof:oso/9780195157802.001.0001",
+   "title": "School Violence in Context",
+   "year": 2005,
+   "cited_by": 395,
+   "authors": [
+    "Rami Benbenishty",
+    "Ron Avi Astor"
+   ],
+   "venue": "Oxford University Press eBooks",
+   "type": "book",
+   "abstract": "The book explores and differentiates the many manifestations of school violence, such as verbal, social, threats, bullying, physical, sexual harassment, and weapons possession, as well as staff-initiated violence against students. It presents a socio-ecological model of school violence in context, and explores the role of culture, religion, neighborhood, family, school characteristics (such as size), age, and gender. The model outlines how aspects of school climate, including anti-violence policies, teacher-student relationships and student participation mediate the effects of the outside context and influence levels of victimization, feelings of safety and fear. The book presents a large scale nationally representative study of school violence conducted among Jewish and Arab students in Israel. A nested design (students within schools) was used to gather data from the multiple perspectives of students, teachers, and principals. Hierarchical regressions, multi-level analyses (HLM), and structural equation models (EQS) are used to assess the relative impact of culture, religion, poverty, school characteristics, and student gender and age. Finally, the book outlines a series of detailed recommendations to advance theory, research, monitoring of schools, and violence prevention policies and interventions.",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2113038243",
+   "doi": "https://doi.org/10.1007/s11145-009-9162-1",
+   "title": "Knowledge foundations for teaching reading and spelling",
+   "year": 2009,
+   "cited_by": 387,
+   "authors": [
+    "Louisa Cook Moats"
+   ],
+   "venue": "Reading and Writing",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f77b2da44f815590291c68e83729854a1d7fa97a",
+   "tldr": null,
+   "influential": 41,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2128044048",
+   "doi": "https://doi.org/10.18261/issn1891-943x-2014-04-04",
+   "title": "What Does Professional Digital Competence Mean in Teacher Education?",
+   "year": 2014,
+   "cited_by": 381,
+   "authors": [
+    "Andreas Lund",
+    "Anniken Larsen Furberg",
+    "Jonas Bakken",
+    "Kirsti Lyngvær Engelien"
+   ],
+   "venue": "Nordic Journal of Digital Literacy",
+   "type": "article",
+   "abstract": "The focus of this position paper is on the conceptualization of professional digital competence (PDC) in the teaching profession and its consequences for teacher education. The aim is to establish a concept that captures, challenges, and possibilities related to teaching and learning in technology-rich settings. By using three school subjects as cases, we argue the necessity of viewing PDC as comprising a deep understanding of technology, knowledge of students’ learning processes, and an understanding of the specific disciplinary practices and features characterizing individual school subjects. Keywords Professional digital competence teacher education integration of technologies didactics",
+   "groups": [
+    "pst",
+    "outcomes"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2168095848",
+   "doi": "https://doi.org/10.1177/0888406412446178",
+   "title": "Improved Lesson Planning With Universal Design for Learning (UDL)",
+   "year": 2012,
+   "cited_by": 380,
+   "authors": [
+    "Susan Joan Courey",
+    "Phyllis Tappe",
+    "Jody Siker",
+    "Pam LePage"
+   ],
+   "venue": "Teacher Education and Special Education: The Journal of the Teacher Education Division of the Council for Exceptional Children",
+   "type": "article",
+   "abstract": "Efficient lesson planning with universal design for learning (UDL) enables teachers to more effectively meet students’ individual needs. In this study, a comparison of lesson plans by teacher candidates in a teacher preparation program before and after UDL training is presented. After training, teachers ( n = 45) incorporated more differentiated options and varied teacher strategies based on UDL principles into their lesson plans, so that the content was more accessible to all students. A variety of changes and options was examined, and examples of commonly occurring choices selected by the teacher candidates were provided. The improved multiplicity of options in lesson planning demonstrates a better understanding of UDL principles; however, teachers need more experience in actually implementing the UDL principles in their classrooms.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ddaf4e6cec8610480e74b4750cc32f647a0efe39",
+   "tldr": null,
+   "influential": 15,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W645734614",
+   "doi": null,
+   "title": "Cosmopolitanism and the Age of School Reform: Science, Education, and Making Society by Making the Child",
+   "year": 2007,
+   "cited_by": 380,
+   "authors": [
+    "Thomas S. Popkewitz"
+   ],
+   "venue": null,
+   "type": "book",
+   "abstract": "PREFACE ACKNOWLEDGEMENTS CHAPTER ONE: COSMOPOLITANISM: AN OBJECT OF STUDY PROLOGUE THE LURE AND SEDUCTIONS OF THE NEW COSMOPOLITAN CITIZEN AS A RESPONSE TO GLOBALIZATION THE DOUBLE-TIMES OF REASON: HUMAN PROGRESS AND FEARS OF THE DANGERS OF DEGENERATION Reason: Greek Cosmopolis, the Church's Divine Revelation, and the Enlightenment's Secular Perfection Reason and Science INDIVIDUAL AGENCY/INVENTING THE SOCIAL AND COSMOPOLITANISM FABRICATING AND COSMOPOLITANISM: ADOLESCENCE AS A CULTURAL THESIS IN ORDERING CONDUCT TOWARDS A HISTORY OF PRESENT SCHOOLING: A QUESTION OF METHOD CHAPTER 2: THE REASON IN QUESTION: COSMOPOLITANISM AND ITS DOUBLE GESTURES TIME AND NEW EPISTEMOLOGICAL SPACES FOR THE AGENCY OF SECULAR LIFE PROGRESS AS DEMOCRATIZING AND TAMING AGENCY THE HOMELESS MIND: BIOGRAPHY IN A FLOW OF UNIVERSAL AND PARTICULAR TIME Biography and Careers in Planning Life COMPARATIVE REASONING AND PROCESSES OF ABJECTION: HOPE AND FEARS IN THE THESES OF COSMOPOLITANISM Biography and Careers in Planning Life SCIENCE, THE EXPERTISE OF CHANGE, AND NARRATIVES OF SALVATION COMPARATIVE REASONING AND PROCESSES OF ABJECTION: HOPE AND FEARS IN THE THESES OF COSMOPOLITANISM The Hope of Civilization and the Civilized, and Fears of Those Without Reason Racializing Others TOWARDS THE REASON OF COSMOPOLITANISM AND SCHOOLING PART ONE: TURN OF THE 20TH CENTURY REFORMS, THE UNFINISHED COSMOPOLITAN AND SCIENCES OF EDUCATION CHAPTER 3: COSMOPOLITANISM, AMERICAN EXCEPTIONALISM, AND THE MAKING OF SCHOOLING COSMOPOLITANISM, AMERICAN EXCEPTIONALISM, AND INVENTING THE SELF The Light of the World Transforming the Wilderness and the Technological Sublime INCLUSION AND CASTING OUT: THE PASTORAL, THE URBAN, AND THE SOCIAL QUESTION Science as the Hope of the Republic and Protection Against its Threats The Redemptive of the Urban Populations and Science COSMOPOLITANISM AND THE CIVILIZING MISSION OF SCHOOLING PEDAGOGY AS DOUBLE GESTURES EXCEPTIONALISM AND THE REDEMPTION OF THE CITY: SOME CONCLUDING THOUGHTS CHAPTER 4: THE SCIENCES OF PEDAGOGY IN THE DESIGNING THE FUTURE SOCIAL SCIENCE AS PLANNING PEOPLE FOR PROGRESS BRINGING OUT THE LATENT DESIGN IN PEOPLE THE DOMESTICATION OF VIRTUE AND THE INTERIOR OF THE CHILD The Family as the Cradle of Civilization Pedagogy, Teachers, and the Cosmopolitan Nation in the Exceptional Child SCIENCE AND GOVERNING THE PEDAGOGICAL SOUL CONCLUSIONS CHAPTER 5: EDUCATIONAL SOCIOLOGY AND PSYCHOLOGY: CALCULATING AGENCY AND ORDERING COMMUNITY SOCIOLOGY AND SOCIAL PSYCHO",
+   "groups": [
+    "pst"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2098415881",
+   "doi": "https://doi.org/10.1177/016146810911100105",
+   "title": "Culturally Responsive Differentiated Instruction: Narrowing Gaps between Best Pedagogical Practices Benefiting All Learners",
+   "year": 2009,
+   "cited_by": 376,
+   "authors": [
+    "Lorri J. Santamaría"
+   ],
+   "venue": "Teachers College Record: The Voice of Scholarship in Education",
+   "type": "article",
+   "abstract": "Background/Context Because of its special education association, differentiated instruction (DI) is a topic of concern for many educators working with culturally and linguistically diverse (CLD) learners, whereby bilingual, multicultural, and culturally responsive teaching (CRT) is considered more appropriate for responding to cultural and linguistic diversity. Furthermore, although the literature base on DI recognizes cultural and linguistic diversity, it offers little in terms of ways to address these differences. Purpose/Objective/Research Question/Focus of Study The focus of this contribution is to assist the educational community in recognizing pedagogical differences, while finding common ground, in identifying complementary teaching practices for all students, including culturally diverse students and English language learners (ELLs). CRT and DI provide frameworks with which to discuss a reconciliation of both theory-to-practice approaches with the hope that a common framework will better serve educators and preservice teachers working with diverse students in complex multidimensional classrooms. Setting This research took place at two CLD elementary schools serving ELLs in North San Diego County, California. Schools were chosen because both are reaching high levels of academic achievement and are closing achievement gaps, dispelling the myth that high levels of poverty and/or CLD student populations lead to lower student achievement. Research Design The research design employed was a qualitative case study. Data Collection and Analysis Over 5 years, observations, recorded conversations among teachers, administrators, students, and parents, and supporting documents collected from both schools were initially coded by reading through responses and documents. Using a qualitative analysis procedure, codes were generated to identify data relevant to general features of DI and CRT. This was followed by more focused coding wherein previous codes were reviewed, erroneous information was eliminated, and smaller codes were then combined into larger ones. Finally, codes were organized into larger themes identified and grounded by DI and CRT literature. Conclusions/Recommendations The best teaching practices are those that consider all learners in a classroom setting and pay close attention to differences inherent to academic, cultural, linguistic, and socioeconomic diversity. Through a closer examination of two different, seemingly distinct, theoretical models",
+   "groups": [
+    "pst",
+    "pst_measure",
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/dac8a8e2103def84eab5701a3329240b38e6489b",
+   "tldr": null,
+   "influential": 33,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1577881181",
+   "doi": "https://doi.org/10.5860/choice.41-6667",
+   "title": "Handbook of research on multicultural education",
+   "year": 2004,
+   "cited_by": 354,
+   "authors": [],
+   "venue": "Choice Reviews Online",
+   "type": "book-review",
+   "abstract": "Introduction. Contributors. Reviewers. HISTORY, GOALS, STATUS, AND ISSUES. Multicultural Education: Historical Development, Dimensions, and Practice (J. Banks). Curriculum Theory and Multicultural Education (G. Gay). National and State Initiatives for Multicultural Education (D. Gollnick). Gender and Race as Factors in Educational Leadership and Administration (C. McGee Banks). An Analysis of the Critiques of Multicultural Education (C. Sleeter). RESEARCH AND RESEARCH ISSUES. Quantitative Educational Research with Ethnic Minorities (A. Padilla & K. Lindholm). Ethnography in Communities: Learning the Everyday Life of America's Subordinated Youth (S. Heath). Ethnographic Studies of Multicultural Education in Classrooms and Schools (H. Mehan, et al.). Multicultural Education Through the Lens of the Multicultural Education Research Literature (C. Grant & W. Tate). KNOWLEDGE CONSTRUCTION. Knowledge Construction and Popular Culture: The Media as Multicultural Educator (C. Cortes). Knowledge Construction, Competing Critical Theories, and Education (B. Gordon). ETHNIC GROUPS IN HISTORICAL AND SOCIAL SCIENCE RESEARCH. Historical and Social Science Research on Mexican Americans (R. Gutierrez). Puerto Ricans in Historical and Social Science Research (C. Rodriguez). American Indian Studies (C. Snipp). Asian American Studies (W. Liu & E. Yu). Culture-Centered Knowledge: Black Studies, Curriculum and Transformation, and Social Action (J. King). IMMIGRATION POLICY AND THE EDUCATION OF IMMIGRANTS. The American Civic Culture and an Inclusivist Immigration Policy (L. Fuchs). Immigrants and Education (M. Olneck). THE EDUCATION OF ETHNIC GROUPS. Educating Native Americans (K. Lomawaima). Historical and Sociocultural Influences on African American Education (C. Lee & D. Slaughter-Defoe). Educating Mexican American Students: Past Treatment and Recent Developments in Theory, Research, Policy, and Practice (E. Garcia). A History of the Education of Puerto Rican Students in U.S. Mainland Schools: Losers, Outsiders, or Leaders? (S. Nieto). Asian Pacific American Students: A Diverse and Complex Population (V. Pang). LANGUAGE ISSUES. Language Issues in Multicultural Contexts (M. Minami & C. Ovando). Bilingual Education: Broadening Research Perspectives (C. Moran & K. Hakuta). ACADEMIC ACHIEVEMENT: APPROACHES, THEORIES, AND RESEARCH. Inequality and Access to Knowledge (L. Darling-Hammond). Learning Styles and Culturally Diverse Students: A Literature Review (J. Irvine & D. York). Rese",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/539ce99261d4658b013ade1968e344fcdf9a8aae",
+   "tldr": null,
+   "influential": 29,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2050376553",
+   "doi": "https://doi.org/10.1080/10665680802612519",
+   "title": "Critical Hip Hop Pedagogy as a Form of Liberatory Praxis",
+   "year": 2009,
+   "cited_by": 350,
+   "authors": [
+    "Antwi Akom"
+   ],
+   "venue": "Equity & Excellence in Education",
+   "type": "article",
+   "abstract": "This article uses Paulo Freire's problem-posing method, youth participatory action research, and case study methodology to introduce an alternative instructional strategy called Critical Hip Hop Pedagogy (CHHP). This approach attempts to address deep-rooted ideologies to social inequities by creating a space in teacher education courses for prospective teachers to re-examine their knowledge of hip hop as it intersects with race, class, gender, and sexual orientation; while analyzing and theorizing to what extent hip hop can be used as a tool for social justice in teacher education and beyond. Borrowing and extending the work of critical race theorists, particularly, Solórzano & Delgado Bernal, CHHP utilizes the following five elements to form its basic core: “1) The centrality of race and racism and their intersectionality with other forms of oppression; 2) Challenging traditional paradigms, texts, and theories used to explain the experiences of students of color; 3) The centrality of experiential knowledge of students of color; 4) The commitment to social justice; and finally 5) A transdisciplinary approach” (Solórzano & Delgado Bernal, 2001 Solórzano, D. G. and Delgado Bernal, D. 2001. Examining transformational resistance through a critical race and LatCrit theory framework: Chicana and Chicano students in an urban context. Urban Education, 36(3): 308–342. [Crossref], [Web of Science ®] , [Google Scholar], p. 312–315).",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5f53bd9dabfd8cba3243d2473f639d56046153fa",
+   "tldr": null,
+   "influential": 36,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2130747886",
+   "doi": "https://doi.org/10.4324/9780203874783",
+   "title": "Handbook of Classroom Management",
+   "year": 2006,
+   "cited_by": 329,
+   "authors": [
+    "Carolyn M. Evertson",
+    "Carol Simon Weinstein"
+   ],
+   "venue": "Routledge eBooks",
+   "type": "book",
+   "abstract": "Contents: Part I: Introduction. C.M. Evertson, C.S. Weinstein, Classroom Management as a Field of Inquiry. J. Brophy, History of Research on Classroom Management. Part II: J. Brophy, Alternative Paradigms for the Study of Classroom Management. T.J. Landrum, J.M. Kauffman, Behavioral Approaches to Classroom Management. M. Gettinger, K.M. Kohler, Process-Outcome Approaches to Classroom Management and Effective Teaching. W. Doyle, Ecological Approaches to Classroom Management. G. Morine-Dershimer, Classroom Management and Classroom Discourse. E. Brantlinger, S. Danforth, Critical Theory Perspective on Social Class, Race, Gender, and Classroom Management. A.W. Hoy, C.S. Weinstein, Student and Teacher Perspectives on Classroom Management. Part III: M. McCaslin, Recent and Emergent Perspectives on Classroom Management. M. McCaslin, A.R. Bozack, L. Napoleon, A. Thomas, V. Vasquez, V. Wayman, J. Zhang, Self-Regulated Learning and Classroom Management: Theory, Research, and Considerations for Classroom Practice. M. Watson, V. Battistich, Building and Sustaining Caring Communities. D.T. Hickey, N.J. Schafer, Design-Based, Participation-Centered Approaches to Classroom Management. M.J. Elias, Y. Schwab, From Compliance to Responsibility: Social and Emotional Learning and Classroom Management. G. Gay, Connections Between Classroom Management and Culturally Responsive Teaching. Part IV: A.W. Hoy, Classroom Management in Specific Contexts. K. Carter, W. Doyle, Classroom Management in Early Childhood and Elementary Classrooms. E.T. Emmer, M.C. Gerwels, Classroom Management in Middle and High School Classrooms. K. Lane, K. Falk, J. Wehby, Classroom Management in Special Education Classrooms and Resource Rooms. L.C. Soodak, M.R. McCarthy, Classroom Management in Inclusive Settings. H.R. Milner, Classroom Management in Urban Classrooms. Part V: J.M. Cooper, Managing the Instructional Formats of Contemporary Classrooms. R.A. Lotan, Managing Groupwork in the Heterogeneous Classroom. C.M. Bolick, J.M. Cooper, Classroom Management and Technology. L.M. Morrow, D.R. Reutzel, H. Casey, Organization and Management of Language Arts Teaching: Classroom Environments, Grouping Practices, and Exemplary Instruction. J.R. Mergendoller, T. Markham, J. Ravitz, J. Larmer, Pervasive Management of Project-Based Learning: Teachers as Guides and Facilitators. Part VI: T.L. Good, Research and Theory With Implications for Classroom Management. K.R. Wentzel, A Social Motivation Perspective for Clas",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W1994861846",
+   "doi": "https://doi.org/10.2307/4129631",
+   "title": "Educating Culturally Responsive Teachers: A Coherent Approach",
+   "year": 2004,
+   "cited_by": 326,
+   "authors": [
+    "Helen M. Kress",
+    "Ana María Villegas",
+    "Tamara Lucas"
+   ],
+   "venue": "The Journal of Negro Education",
+   "type": "article",
+   "abstract": "Educating Culturally Responsive Teachers: A Coherent Approach, by Ana Maria Villegas & Tamara Lucas. Albany, New York: SUNY Press, 2002, 246 pp. $21.95, paperback. The central claim in this book is that in order to facilitate coherence across coursework and fieldwork, programs of teacher education need to articulate a vision of the role of schools and of the processes of teaching and learning in a multicultural society (p. 197). Courses and field experiences can become more successful, the authors argue, only through developing and upholding a strong, guiding, coherent vision among faculty, administrators, and students in any teacher preparation program. The vision we have proposed is anchored in the belief that a primary role of schools is to promote a more equitable and just society and is informed by constructivist views of teaching and learning (p. 197). This focus on creating a meaningful vision makes the book equally important for the administrators coordinating programs or departments and the faculty teaching in or affiliated with colleges of education. Given that Educating Culturally Responsive Teachers: A Coherent Approach includes attention to facilitating collaborations among and across education faculty, arts and sciences faculty, and school districts, it may also be useful for district-based directors of teacher induction programs. Students enrolled in teacher credential or certification programs may not attach importance to the higher education applications of the text, but students are likely to appreciate some of the 25 useful charts and figures (e.g., demographics related to public school teaching, interview questions for exploring school communities, and recommended culturally responsive teaching practices) as well as the effects of being students in such coherent preparation programs. The authors are professors in the Montclair State University education program and their research has been on promoting equity in secondary and higher education settings. The text sometimes offers successful examples from their university. Overall, the book adds to the knowledge base on designing or re-designing (e.g., for accreditation reviews or strategic planning) university-based teacher training to better reflect the needs and aspirations of the current and projected K-12 student populations. The book begins and ends by referring to the persistent and increasing cultural differences between the teaching force and the student force; this is the primary ",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f988333d682de7512506ce2aa6daebe94d8d721d",
+   "tldr": null,
+   "influential": 95,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2067585342",
+   "doi": "https://doi.org/10.1080/00220671.2010.487081",
+   "title": "Preservice Teachers’ Culturally Responsive Teaching Self-Efficacy-Forming Experiences: A Mixed Methods Study",
+   "year": 2011,
+   "cited_by": 323,
+   "authors": [
+    "Kamau Oginga Siwatu"
+   ],
+   "venue": "The Journal of Educational Research",
+   "type": "article",
+   "abstract": "The author used an explanatory mixed methods research design. The first phase involved the collection of quantitative data to examine the nature of preservice teachers’ (N = 192) culturally responsive teaching self-efficacy beliefs. Follow-up face-to-face interviews were carried out with a subsample selected from Phase 1 participants. These interviews were used to identify the types of culturally responsive teaching self-efficacy-forming experiences that preservice teachers encountered during their teacher education program and the perceived influence that these experiences had on the development of their self-efficacy beliefs. The face-to-face interviews uncovered disparities among preservice teachers regarding the aspects of culturally responsive teaching that were discussed, modeled, and practiced. The theoretical and practical implications of this study are discussed.",
+   "groups": [
+    "pst"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/83149472220d27f4fae46784c3af469696e9e975",
+   "tldr": null,
+   "influential": 21,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/00220671.2010.487081?needAccess=true&role=button"
+  },
+  {
+   "openalex": "https://openalex.org/W2049102511",
+   "doi": "https://doi.org/10.1016/j.tate.2012.03.004",
+   "title": "The Teachers' Sense of Efficacy Scale: Confirming the factor structure with beginning pre-service teachers",
+   "year": 2012,
+   "cited_by": 319,
+   "authors": [
+    "Lisa C. Duffin",
+    "Brian F. French",
+    "Helen Patrick"
+   ],
+   "venue": "Teaching and Teacher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst",
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/8e1f9043a6b5cbc2e59c12aeb67b9bb2c2987da8",
+   "tldr": null,
+   "influential": 16,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3082679840",
+   "doi": "https://doi.org/10.1080/13603116.2020.1812739",
+   "title": "Differentiated instruction: the diversity of teachers’ philosophy and praxis to adapt teaching to students’ interests, readiness and learning profiles",
+   "year": 2020,
+   "cited_by": 315,
+   "authors": [
+    "Esther Gheyssens",
+    "Catherine Coubergs",
+    "Júlia Griful-Freixenet",
+    "Nadine Engels",
+    "Katrien Struyven"
+   ],
+   "venue": "International Journal of Inclusive Education",
+   "type": "article",
+   "abstract": "Differentiated instruction (DI) addresses academic diversity in order to maximise learning. Although it is theorised as both a philosophy and as a praxis of teaching, it is rarely measured as such. This study examines teacher profiles on differentiated instruction relating to their philosophy and self-reported praxis. The data stem from an exploratory study on differentiated instruction, which served the purpose of creating a valid instrument to measure teachers’ philosophy and teaching approaches relating to academic differences in interests, readiness and learning profiles, namely the DI-Quest instrument. The results reveal three teacher profiles based on five DI-related factors. The patterns are almost identical in primary and in secondary education. Interestingly, if more frequent adaptations to students’ differences in interests, readiness and learning profile are what differentiated instruction aims for, both philosophical factors (namely growth mindset and ethical compass oriented to students) need to be present. Lacking one of these factors, will have less adaptations as a consequence. This study displays the predictive power of teachers’ philosophy about Differentiated Instruction for their daily classroom practices. Consequences for future research, professional development and teacher education are discussed in detail.",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/963f158cc2e3f3220b009b272267fadd5cef3a39",
+   "tldr": null,
+   "influential": 10,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3032409938",
+   "doi": "https://doi.org/10.3389/fpsyg.2020.00892",
+   "title": "Measuring Teachers’ Social-Emotional Competence: Development and Validation of a Situational Judgment Test",
+   "year": 2020,
+   "cited_by": 295,
+   "authors": [
+    "Karen Aldrup",
+    "Bastian Carstensen",
+    "Michaela M. Köller",
+    "Uta Klusmann"
+   ],
+   "venue": "Frontiers in Psychology",
+   "type": "article",
+   "abstract": "Teachers' social-emotional competence is considered important in order to master the social and emotional challenges inherent in their profession and to build positive teacher-student relationships. In turn, this is key to both teachers' occupational well-being and positive student development. Nonetheless, an instrument assessing the profession-specific knowledge and skills that teachers need to master the social and emotional demands in the classroom is still lacking. Therefore, we developed the Test of Regulation in and Understanding of Social Situations in Teaching (TRUST), which is a theory-based situational judgment test measuring teachers' knowledge about strategies for emotion regulation and relationship management in emotionally and socially challenging situations with students. Results from three studies (N = 166 in-service teachers, N = 73 in-service teachers, N = 107 pre-service teachers) showed satisfactory internal consistency for both the emotion regulation and relationship management subtests. Furthermore, confirmatory factor analyses supported the differentiation between the two facets of social-emotional competence. Regarding convergent validity, results from Study 3 revealed a positive association between the profession-specific TRUST and pre-service teachers' general emotional intelligence. Furthermore, small to moderate correlations with the Big Five personality traits provided evidence for the discriminant validity of TRUST. In Studies 1 and 2, we found evidence for a correlation with external criteria, that is, teachers with higher test scores reported providing more emotional support for students and having better teacher-student relationships. For teachers' occupational well-being, we found a link with symptoms of depersonalization and job satisfaction, but none for emotional exhaustion. We will discuss the use of TRUST in research, for the evaluation of interventions, in teacher education, and professional development and will illustrate ideas for enhancing the tool.",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1975b97cdae98968a64d8bd65b5cea65ea24d9cc",
+   "tldr": "The Test of Regulation in and Understanding of Social Situations in Teaching (TRUST), which is a theory-based situational judgment test measuring teachers’ knowledge about strategies for emotion regulation and relationship management in emotionally and socially challenging situations with students, is developed.",
+   "influential": 14,
+   "oa_pdf": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00892/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2068443460",
+   "doi": "https://doi.org/10.1080/00220670209598791",
+   "title": "Efficacy Beliefs, Background Variables, and Differentiated Instruction of Israeli Prospective Teachers",
+   "year": 2002,
+   "cited_by": 293,
+   "authors": [
+    "Cheruta Wertheim",
+    "Yona Leyser"
+   ],
+   "venue": "The Journal of Educational Research",
+   "type": "article",
+   "abstract": "In this study, the authors examined efficacy beliefs and choices of differentiated instructional strategies needed for effective teaching in inclusive classrooms. Participants included 191 Israeli prospective teachers. They responded to a modified form of the Teacher Efficacy Scale (Gibson & Dembo, 1984) and a 59-item instructional strategies scale. Findings revealed that the Personal Teaching Efficacy factor (PTE) was related to choices of instruction, but the Teaching Efficacy factor (TE) was not. Prospective teachers focusing on junior high education obtained the highest PTE scores compared with those focusing on early childhood and elementary education, and participants focusing on early childhood education obtained the highest TE scores. Participants expressed intent to make adaptations directed toward all students and less willingness to use differentiated instruction.",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1890e3ad91e18eaef5e384ada3b9f3170bf30178",
+   "tldr": null,
+   "influential": 12,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2972801403",
+   "doi": "https://doi.org/10.1177/0888406419875194",
+   "title": "An Examination of Teachers’ Culturally Responsive Teaching Self-Efficacy",
+   "year": 2019,
+   "cited_by": 290,
+   "authors": [
+    "Rebecca A. Cruz",
+    "Sarah Manchanda",
+    "Allison R. Firestone",
+    "Janelle E. Rodl"
+   ],
+   "venue": "Teacher Education and Special Education: The Journal of the Teacher Education Division of the Council for Exceptional Children",
+   "type": "article",
+   "abstract": "Culturally responsive teaching (CRT) is a set of practices designed to build on students’ cultural and linguistic backgrounds as teaching and learning occur. Although CRT can have positive effects on student outcomes, little research has examined teachers’ self-efficacy to implement CRT practices. Using the Culturally Responsive Teaching Self-Efficacy (CRTSE) scale, the authors explore specific areas in which teachers feel self-efficacious in regard to implementing CRT practices and the factors that affect both preservice and practicing teachers’ self-efficacy in delivering CRT. Participants ( n = 245) reported feeling more confident in building personal relationships with students and building trust, but less confident in areas that involved specific cultural knowledge, such as being able to validate students in their native language and teaching students about their culture’s contributions to curricular topics. Results also showed that years of experience positively correlated with increased self-efficacy.",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/fa4a6ec43b9b1207d4d7eeaa78988985f95432d8",
+   "tldr": null,
+   "influential": 7,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1686391722",
+   "doi": "https://doi.org/10.1002/pam.20545",
+   "title": "The Role of Teacher Quality in Retention and Hiring: Using Applications-to-Transfer to Uncover Preferences of Teachers and Schools",
+   "year": 2010,
+   "cited_by": 284,
+   "authors": [
+    "Donald J. Boyd",
+    "Hamp Lankford",
+    "Susanna Loeb",
+    "Matthew Ronfeldt",
+    "Jim Wyckoff"
+   ],
+   "venue": "Journal of Policy Analysis and Management",
+   "type": "article",
+   "abstract": "Many large urban school districts are rethinking their personnel management strategies, often giving increased control to schools in the hiring of teachers, reducing, for example, the importance of seniority. If school hiring authorities are able to make good decisions about whom to hire, these reforms have the potential to benefit schools and students. Prior research on teacher transfers uses career history data, identifying the school in which a teacher teaches in each year. When such data are used to see which teachers transfer, it is unclear the extent to which the patterns are driven by teacher preferences or school preferences, because the matching of teachers to schools is a two‐sided choice. This study uses applications‐to‐transfer data to examine separately which teachers apply for transfer and which get hired and, in so doing, differentiates teacher from school preferences. Holding all else equal, we find that teachers with better pre‐service qualifications (certification exam scores, college competitiveness) are more likely to apply for transfer, while teachers whose students demonstrate higher achievement growth are less likely. On the other hand, schools prefer to hire “higher quality” teachers across measures that signal quality. The results suggest that not only do more effective teachers prefer to stay in their schools but that schools are able to identify and hire the best candidates when given the opportunity © 2010 by the Association for Public Policy Analysis and Management.",
+   "groups": [
+    "pst_measure"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2532649665",
+   "doi": "https://doi.org/10.1080/00220272.2016.1247913",
+   "title": "Funds of knowledge in 21st century societies: inclusive educational practices for under-represented students. A literature review",
+   "year": 2016,
+   "cited_by": 270,
+   "authors": [
+    "Mariona Llopart",
+    "Moisès Esteban‐Guitart"
+   ],
+   "venue": "Journal of Curriculum Studies",
+   "type": "article",
+   "abstract": "Although the first educational applications of the funds of knowledge (FoK) concept were carried out in the late 1980s, there have been numerous developments and proposals since then, many of which have been made within the last few years. It continues to be, therefore, a valid, cutting-edge educational approach; one which seeks to overcome the lingering deficit perspective in education, by improving relationships between families and schools, and by designing culturally sensitive and contextualized curricular activities. In this review, we have identified 92 peer-reviewed publications relating to FoK in the ERIC database, dating from between 2011 and 2015. In this review, we aim to provide a summary of this literature and identify potential key trends, tensions, extensions and issues concerning current applications of the FoK approach. A number of contributions for teacher candidates and teacher professional development derived from the literature review are also suggested.",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/79edfb0430d0a916d19b8a5230101421e2da0a3a",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W78449474",
+   "doi": null,
+   "title": "Preparing Preservice Teachers to Teach in a Culturally Responsive Way.",
+   "year": 2006,
+   "cited_by": 270,
+   "authors": [
+    "Charline J. Barnes"
+   ],
+   "venue": "The Negro educational review",
+   "type": "article",
+   "abstract": "A teacher education program designed to adequately prepare preservice teach-ers to instruct culturally and linguistically diverse students in their class-rooms is described. Under the supervision of a professor and a graduate assistant in a required methods course at a private midwestern Christian university, 24 preservice teachers, who use a culturally responsive teaching framework to teach reading to urban elementary children who scored be-tween low and intermediate levels on their state reading examination, par-ticipated in this study. Data were collected from the preservice teachers ' class and field experiences in the areas of (a) autobiographical poem and cultural artifact, (b) cultural diversity awareness inventory, (c) book discussion groups, (d) inquiry project, and (e) structured field experience. These data were dis-cussed and used to enhance their preparation for instructing culturally and linguistically diverse students. Implications regarding how teacher educa-tion programs can create a learning environment where future teachers can learn to welcome and support all students, specifically those from diverse cultural and linguistic backgrounds, are discussed.",
+   "groups": [
+    "pst_measure"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2901321875",
+   "doi": "https://doi.org/10.1371/journal.pone.0207252",
+   "title": "Does motivation matter? – The relationship between teachers’ self-efficacy and enthusiasm and students’ performance",
+   "year": 2018,
+   "cited_by": 248,
+   "authors": [
+    "Daniela Mahler",
+    "Jörg Großschedl",
+    "Ute Harms"
+   ],
+   "venue": "PLoS ONE",
+   "type": "article",
+   "abstract": "Knowledge and motivation of a teacher are two unchallenged, essential characteristics for successful education. Whilst the relevance of teachers' professional knowledge for successful students' learning has been studied in a sophisticated manner for years, the meaning of teachers' motivational orientations for students' performance still lacks a differentiated consideration. This construct is conceptualized by three domains: (1) self-efficacy, (2) subject-specific enthusiasm, and (3) enthusiasm for teaching the subject. Motivational orientations overall have shown to be relevant predictors of students' learning. However, there are several dimensions of motivation and their relative importance remains unclear. Our study goes beyond the available findings by considering in detail each of the three domains' relations to students' performance. Thus, we aim to further contribute to the clarification of the predictors of students' performance in school teaching. For this purpose, we conducted a study with 48 biology teachers and their 1036 students. To assess the three domains of teachers' motivational orientations, we applied paper and pencil tests. Concept maps and paper and pencil tests were used to measure students' performance. By specifying multilevel structural equation models, we examined the relationship between the domains of teachers' motivational orientations and the performance of the students. Our results reveal no relationship between teachers' self-efficacy and students' performance, but a significant positive relationship between the latter and teachers' subject-specific enthusiasm. Moreover, our results show a positive trend in the relationship between enthusiasm for teaching the subject and students' performance. The results provide a differentiated picture about the importance of motivational orientations for the characterisation of an effective teacher. We discuss our findings in terms of possible effect mechanisms and their relevance for further research on teacher motivation and the improvement of teacher education programmes.",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6b9ea4acc87f5022d63ebca6aca6daa07bd8db64",
+   "tldr": "No relationship between teachers’ self-efficacy and students’ performance, but a significant positive relationship between the latter and teachers' subject-specific enthusiasm is revealed, providing a differentiated picture about the importance of motivational orientations for the characterisation of an effective teacher.",
+   "influential": 5,
+   "oa_pdf": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0207252&type=printable"
+  },
+  {
+   "openalex": "https://openalex.org/W2011912592",
+   "doi": "https://doi.org/10.3200/joer.99.2.87-98",
+   "title": "Teacher Beliefs and Student Achievement in Urban Schools Serving African American Students",
+   "year": 2005,
+   "cited_by": 241,
+   "authors": [
+    "Angela Love",
+    "Ann Cale Kruger"
+   ],
+   "venue": "The Journal of Educational Research",
+   "type": "article",
+   "abstract": "Successful teachers of African American children create a relational and personal environment. Yet, no known study has developed a measure of teachers' culturally relevant beliefs nor systematically examined how they vary with student achievement. The authors created survey items that measured teachers' culturally relevant beliefs and ascertained which items correlate with higher student achievement. Teachers in 6 urban schools serving African American children endorsed beliefs regarding a communal learning environment, success of all students, teaching as giving back to the community, and the importance of students' ethnicity. In contrast to prior studies, teachers who taught students with high academic achievement viewed their role as disseminators of knowledge and believed in drill and practice.",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/262fa5eb7ae5404a5e1ca6cc59740973d65345f2",
+   "tldr": null,
+   "influential": 24,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2771680735",
+   "doi": "https://doi.org/10.1177/0022487117742884",
+   "title": "Multicultural Matters: An Investigation of Key Assumptions of Multicultural Education Reform in Teacher Education",
+   "year": 2017,
+   "cited_by": 236,
+   "authors": [
+    "Hua‐Yu Sebastian Cherng",
+    "Laura A. Davis"
+   ],
+   "venue": "Journal of Teacher Education",
+   "type": "article",
+   "abstract": "Five decades of rhetoric and reform in teacher education underscore the importance of multicultural education in preparing teachers to meet the needs of all students. State and national policy initiatives targeting multicultural education build on two assumptions: first, that preservice teachers lack the multicultural awareness to function as culturally responsive educators, and second, that higher levels of multicultural awareness correspond with increased pedagogical proficiency. Few studies have examined variation in multicultural awareness across preservice candidates, or the link between multicultural awareness and prospective teachers’ measured competencies. Using a novel dataset of 2,500 preservice teachers’ beliefs and student teacher performance assessments, we find that Black and Latino candidates report greater multicultural awareness, while Asian Americans report less, compared with their White counterparts. Prior experience working with nondominant populations is linked with higher levels of awareness, particularly for minority respondents. Propensity score matching analyses reveal that multicultural awareness is tied to candidates’ competence in creating nurturing classroom environments.",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5200b1869498cbe782b33749d8b06a1465665cdf",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3087802616",
+   "doi": "https://doi.org/10.5430/ijhe.v9n6p136",
+   "title": "Teachers’ Perspectives on the Use of Differentiated Instruction in Inclusive Classrooms: Implication for Teacher Education",
+   "year": 2020,
+   "cited_by": 234,
+   "authors": [
+    "Charity Neejide Onyishi",
+    "Maximus Monaheng Sefotho"
+   ],
+   "venue": "International Journal of Higher Education",
+   "type": "article",
+   "abstract": "Implementing differentiated instruction (DI) in inclusive classrooms presents many challenges that often limit the teachers’ ability to use the strategy. Research tends to indicate that, though DI is a viable approach to meeting the le individual learner’s needs in mixed ability classrooms; it is poorly implemented in regular schools. This study sought to investigate the perspectives of primary school teachers on the use of DI in an inclusive classroom in Enugu state, Nigeria. The study adopted a descriptive survey research design using a sample of 382 primary school teachers in the study area. Data were collected using a validated researcher-developed Teachers’ Use of Differentiated Instruction Questionnaire (TUDIQ). Percentages, pie-charts, and bar charts were used in analyzing and presentation of data collected for the study. Results indicated that the extent to which teachers implement DI was low, and time constraint limits the use of DI. The results further revealed that teachers need more information on how to develop rubrics; students’ directed assessments; how to manage large class while implementing DI; how to use differentiated instruction without watering down the curriculum contents; the need for changes in classroom structure to accommodate small groups; and the need for more training on DI and the provision of diverse learning aids in schools. The implication for teacher education is that DI has to form critical curriculum content for colleges of education and faculties of Education in the Universities.",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5ab99f97ae30c9b8279b6a53a05ead5cf5a8f6cf",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": "https://www.sciedupress.com/journal/index.php/ijhe/article/download/18544/11622"
+  },
+  {
+   "openalex": "https://openalex.org/W2102821133",
+   "doi": "https://doi.org/10.5430/ijhe.v2n3p28",
+   "title": "The Impact of Differentiated Instruction in a Teacher Education Setting: Successes and Challenges",
+   "year": 2013,
+   "cited_by": 228,
+   "authors": [
+    "Stephen Joseph",
+    "Marlene Thomas",
+    "Gerard Simonette",
+    "Leela Ramsook"
+   ],
+   "venue": "International Journal of Higher Education",
+   "type": "article",
+   "abstract": "This study examined the impact of using a differentiated instructional approach to teaching second year students pursuing an undergraduate course in curriculum studies at a tertiary institution. These prospective teachers varied in terms of their interests, experiences, personal circumstances, and learning preferences. Four hundred and thirty-four students in two education campuses took the course over a period of one semester. Half of the student body experienced differentiated instruction while the other half was exposed to the whole- class instructional approach. At the end of the course, an assessment was made to determine the extent to which differentiated instruction had a positive impact on students’ general understanding of the course. Findings of the study revealed that students at both campuses responded favourably to the differentiated instructional approach, with 90% of participants reporting higher levels of intellectual growth and interest in the subject. Assessment of student learning revealed that the majority of students in the differentiated classrooms demonstrated sound understanding of major concepts taught in the curriculum studies course. Almost all of the students (99%) expressed willingness to experiment with differentiated instruction in subsequent practicum sessions during their tenure at the university, and 88% indicated a desire to use a differentiated instructional approach in their classrooms upon graduation.",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/91c91aa9aca39fa00d2900d7988014d517ef3085",
+   "tldr": null,
+   "influential": 11,
+   "oa_pdf": "https://www.sciedu.ca/journal/index.php/ijhe/article/download/2950/1899"
+  },
+  {
+   "openalex": "https://openalex.org/W2910471198",
+   "doi": "https://doi.org/10.1177/2158244018823455",
+   "title": "Teacher Key Competencies for Inclusive Education: Tapping Pragmatic Realities of Zimbabwean Special Needs Education Teachers",
+   "year": 2019,
+   "cited_by": 226,
+   "authors": [
+    "Tawanda Majoko"
+   ],
+   "venue": "SAGE Open",
+   "type": "article",
+   "abstract": "This study examined the teaching competencies perceived by special needs education teachers to be essential for inclusive education. Entrenched in inclusive pedagogy, this descriptive study draws on a sample of 24 special needs education primary school teachers purposively drawn from Midlands educational province of Zimbabwe. Throughout the analysis of data, a constant comparative approach of the organization of data with continual adjustment was used. The study found that participants perceived screening and assessment, differentiation of instruction, classroom and behavior management, and collaboration to be key competencies required of teachers for inclusive education. Pre-service and in-service training of teachers in these key competencies could facilitate successful and effective implementation of inclusive education through equipping them to respond to child diversity. This study could serve as a baseline for future research on key competencies of teachers for inclusive education.",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/b2a5a71225ab68dab27d75f6c403bf55d4e423d1",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": "https://journals.sagepub.com/doi/pdf/10.1177/2158244018823455"
+  },
+  {
+   "openalex": "https://openalex.org/W4406775238",
+   "doi": "https://doi.org/10.1002/rev3.70034",
+   "title": "Inclusive policies and practices in higher education: A systematic literature review",
+   "year": 2025,
+   "cited_by": 206,
+   "authors": [
+    "Kalypso Filippou",
+    "Emmanuel O. Acquah",
+    "Anette Bengs"
+   ],
+   "venue": "Review of Education",
+   "type": "review",
+   "abstract": "This systematic literature review examines research on inclusive policies and practices in higher education institutions published between 2001 and 2021. Six electronic databases (ERIC, Emerald, Web of Science, Wiley Online, Taylor & Francis Online, and Sage journal) were searched. Forty‐three articles met the inclusion criteria and were included in this review. The results suggest that the number of studies on inclusive policies and practices in higher education is gradually increasing. Research on inclusion in higher education primarily focuses on policies, practices and accessibility. Studies reviewed delve into national, regional and university‐level policies. Practices mainly related to curriculum, teaching and learning, and accessibility. The curriculum was projected as critical in facilitating inclusive practices in higher education. The curriculum must be learner‐centred, promote collaboration, use flexible assessment, and provide individual course guides and flexible and expanded learning opportunities for all students. Teaching must be differentiated, use multi‐methods and assessments, and be orchestrated in a conducive atmosphere. Accessibility in terms of physical structures, social environment, attitudinal and digital provision was critical to ensure the inclusion of people who identified as disabled. The findings culminate in the development of an inclusive higher education framework. Implications for research and practice in higher education are highlighted. Context and implications Rationale for this study: This study addresses the lack of a research‐based framework and knowledge on inclusive policies and practices that support students' access and success throughout their studies. Why the new findings matter: The findings provide a comprehensive framework of policies at the national, regional and university level, and of curriculum, teaching and learning, and accessibility practices. Implications for practitioners, policy makers, researchers and general public: Policy makers, university teachers and administration staff can use the framework to assess and reflect on the current policies and practices, but also to develop policies and practices that enhance inclusion in higher education. Considering the framework and the ‘best practices’ focus, university students and the general public can request the implementation of these policies and practices in their higher education institutions. Researchers are provided with a thorough analysis of ",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/48263d38a38aa7de3f0ced4b13b0e8659ffe7f87",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/rev3.70034"
+  },
+  {
+   "openalex": "https://openalex.org/W4321368366",
+   "doi": "https://doi.org/10.1016/j.compedu.2023.104761",
+   "title": "Teacher-reported instructional quality in the context of technology-enhanced teaching: The role of teachers’ digital competence-related beliefs in empowering learners",
+   "year": 2023,
+   "cited_by": 206,
+   "authors": [
+    "Isabell Runge",
+    "Rebecca Lazarides",
+    "Charlott Rubach",
+    "Dirk Richter",
+    "Katharina Scheiter"
+   ],
+   "venue": "Computers & Education",
+   "type": "article",
+   "abstract": "Teachers' competence-related beliefs are crucial in determining teachers' professional competence and instructional quality. However, in the context of technology-enhanced teaching, studies regarding competence-related beliefs, specifically competence dimensions and their relations to instructional quality, are limited. Against this backdrop, the purpose of the present study is twofold: The first is to test the factorial structure of a measure that assesses teachers' competence-related beliefs in the dimension of empowering learners with its subdimensions of differentiation and actively engaging learners based on the European Framework for the Digital Competence of Educators (DigCompEdu). The second is to examine the relations between competence-related beliefs and teachers' reported use of digital technologies to enhance classroom management, cognitive activation, and supportive climate. Based on data from 145 teachers (73.1% female), both the factorial structure and the relations were analyzed using various approaches of structural equation modeling. The results supported the bifactor confirmatory factor analysis model with a general factor defined as empowering learners as well as two subdimensions representing differentiation and actively engaging learners. Teachers' competence-related beliefs regarding differentiation and empowering learners are positively related to the teacher-reported use of technologies to enhance instructional quality. Understanding the structure of teachers' competence-related beliefs about empowering learners and their relations to instructional quality in technology-enhanced teaching is relevant for teacher education to address learners’ diverse learning needs, as well as to promote active and creative engagement.",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/938fc5d895d8097e6f15d3dce58c236724dd6710",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S0360131523000386/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4407397376",
+   "doi": "https://doi.org/10.3390/educsci15020224",
+   "title": "The Role of Assessment in Improving Education and Promoting Educational Equity",
+   "year": 2025,
+   "cited_by": 203,
+   "authors": [
+    "Irit Levy-Feldman"
+   ],
+   "venue": "Education Sciences",
+   "type": "article",
+   "abstract": "Assessment is an integral core component of the educational process (learning–teaching–assessment), influencing learning and teaching. Its impact extends beyond these core elements, shaping decisions that affect students, teachers, administrators, policymakers, and the wider community. Recognizing the critical role and broad impact of assessment on educational practices, we must leverage its power to foster better education that caters to diverse multicultural learners and promotes a more equitable society. In this theoretical paper, we comprehensively explore the transformative potential of assessment focusing on culturally responsive assessment, on both teaching and learning practices, emphasizing the needs of diverse learners. We discuss possible solutions to enhance educational outcomes through assessment redesign, critically examine the barriers to implementing these solutions, and propose viable strategies to mitigate these challenges, ensuring all learners reach their full potential.",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/dae7374f3e12009d96945ac6939268463d67bf18",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://doi.org/10.3390/educsci15020224"
+  },
+  {
+   "openalex": "https://openalex.org/W2091307431",
+   "doi": "https://doi.org/10.1016/j.jmathb.2012.12.003",
+   "title": "Learning trajectories in teacher education: Supporting teachers’ understandings of students’ mathematical thinking",
+   "year": 2013,
+   "cited_by": 203,
+   "authors": [
+    "P. Holt Wilson",
+    "Gemma F. Mojica",
+    "Jere Confrey"
+   ],
+   "venue": "The Journal of Mathematical Behavior",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4ff4c45bedeccbe15d3cdf99aa29f6a5d532e7dd",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3166028382",
+   "doi": "https://doi.org/10.1080/02619768.2021.1928070",
+   "title": "Pre-service teacher research: a way to future-proof teachers?",
+   "year": 2021,
+   "cited_by": 201,
+   "authors": [
+    "Lidewij van Katwijk",
+    "Ellen P. W. A. Jansen",
+    "Klaas van Veen"
+   ],
+   "venue": "European Journal of Teacher Education",
+   "type": "article",
+   "abstract": "Internationally, the attention to pre-service teacher research and inquiry in teacher education is growing. In the Netherlands, pre-service teacher research has been a compulsory component of primary teacher education for a decade. The assumption is that such research can help ‘future-proof’ teachers. This study examines the relationships among the quality of inquiry, the quality of teaching and pre-service teachers’ perception of this research. Scores for assessments of graduating pre-service teachers (N=650) and a survey (n=236) were used as measurements. The findings indicate positive perceptions of practitioner research and a positive correlation between the quality of inquiry and quality of teaching. Using these data, the study identifies four profiles of pre-service teachers, differentiated by their perceived learning outcomes.",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/11fb2396b28ff0fbbafe9ecf7c0dab51bedb9e60",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/02619768.2021.1928070?needAccess=true"
+  },
+  {
+   "openalex": "https://openalex.org/W1497090407",
+   "doi": null,
+   "title": "Exploring the factor structure of the constructs of technological, pedagogical, content knowledge (TPACK)",
+   "year": 2011,
+   "cited_by": 194,
+   "authors": [
+    "Ching Sing Chai",
+    "Joyce Hwee Ling Koh",
+    "Chin‐Chung Tsai"
+   ],
+   "venue": "NIE Digital Repository (National Institute of Education, Nanyang Technological University)",
+   "type": "article",
+   "abstract": "In recent years, several survey instruments have been designed to measure the technological pedagogical content knowledge (TPACK) of teachers. Even though the TPACK framework was conceptualized as having seven constructs, researchers have only successfully validated the constructs of technological knowledge (TK) and content knowledge (CK). Constructs such as pedagogical content knowledge (PCK), technological content knowledge (TCK), technological pedagogical knowledge (TPK), and TPACK have been found to be difficult to differentiate via factor analysis. This study explored how the contextualization of items in a TPACK to the constructivist-oriented use of!CT for self-directed and collaborative learning improved its construct validity. This survey was administered on 214 Singaporean pre-service teachers. Such an approach for designing this TPACK survey led to the successful identification of the seven theorized constructs through factor analysis. The implications on these findings on the design ofTPACK surveys are discussed.",
+   "groups": [
+    "pst_measure"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2047163454",
+   "doi": "https://doi.org/10.1007/s11422-013-9544-1",
+   "title": "The development of a model of culturally responsive science and mathematics teaching",
+   "year": 2013,
+   "cited_by": 193,
+   "authors": [
+    "Cecilia M. Hernandez",
+    "Amanda Morales",
+    "M. Gail Shroyer"
+   ],
+   "venue": "Cultural Studies of Science Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/42cc29cace6ec7024e666701e3e42992f87b8bc4",
+   "tldr": null,
+   "influential": 0,
+   "oa_pdf": "https://digitalcommons.unl.edu/context/teachlearnfacpub/article/1280/viewcontent/Morales_CSSE_2013_The_development_of_a_model__MS_FINAL.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W1985943763",
+   "doi": "https://doi.org/10.1007/s11881-005-0014-7",
+   "title": "Teachers’ literacy-related knowledge and self-perceptions in relation to preparation and experience",
+   "year": 2005,
+   "cited_by": 186,
+   "authors": [
+    "Louise Spear-Swerling",
+    "Pamela Owen Brucker",
+    "Michael P. Alfano"
+   ],
+   "venue": "Annals of Dyslexia",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "pst_measure"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/64cb8e586942bc4e767f3b791a773fbaec3157ad",
+   "tldr": "Results suggest that differentiating levels of preparation may be useful in studying teacher knowledge, and also support the notion of a substantial gap between research on reading and teacher preparation in reading.",
+   "influential": 13,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3026394608",
+   "doi": "https://doi.org/10.4324/9780429021381",
+   "title": "Handbook of Research on STEM Education",
+   "year": 2020,
+   "cited_by": 183,
+   "authors": [
+    "Carla C. Johnson",
+    "Margaret J. Mohr‐Schroeder",
+    "Tamara J. Moore",
+    "Lyn D. English"
+   ],
+   "venue": "Routledge eBooks",
+   "type": "book",
+   "abstract": "The Handbook of Research on STEM Education represents a groundbreaking and comprehensive synthesis of research and presentation of policy within the realm of science, technology, engineering, and mathematics (STEM) education. What distinguishes this Handbook from others is the nature of integration of the disciplines that is the founding premise for the work – all chapters in this book speak directly to the integration of STEM, rather than discussion of research within the individual content areas. The Handbook of Research on STEM Education explores the most pressing areas of STEM within an international context. Divided into six sections, the authors cover topics including: the nature of STEM, STEM learning, STEM pedagogy, curriculum and assessment, critical issues in STEM, STEM teacher education, and STEM policy and reform. The Handbook utilizes the lens of equity and access by focusing on STEM literacy, early childhood STEM, learners with disabilities, informal STEM, socio-scientific issues, race-related factors, gender equity, cultural-relevancy, and parental involvement. Additionally, discussion of STEM education policy in a variety of countries is included, as well as a focus on engaging business/industry and teachers in advocacy for STEM education. The Handbook’s 37 chapters provide a deep and meaningful landscape of the implementation of STEM over the past two decades. As such, the findings that are presented within provide the reader with clear directions for future research into effective practice and supports for integrated STEM, which are grounded in the literature to date.",
+   "groups": [
+    "pst_measure",
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/77ace15b43cd6324447a76f60c40619bcc290d76",
+   "tldr": null,
+   "influential": 5,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2171899496",
+   "doi": "https://doi.org/10.3102/00346543074003255",
+   "title": "What Do We Know About Teacher Leadership? Findings From Two Decades of Scholarship",
+   "year": 2004,
+   "cited_by": 2787,
+   "authors": [
+    "Jennifer York‐Barr",
+    "Karen Duke"
+   ],
+   "venue": "Review of Educational Research",
+   "type": "article",
+   "abstract": "The concept and practice of teacher leadership have gained momentum in the past two decades. Teachers are assuming more leadership functions at both instructional and organizational levels of practice. Empirical literature reveals numerous small-scale, qualitative studies that describe dimensions of teacher leadership practice, teacher leader characteristics, and conditions that promote and challenge teacher leadership. Less is known about how teacher leadership develops and about its effects. In addition, the construct of teacher leadership is not well defined, conceptually or operationally. Future research focused on the differentiated paths by which teachers influence organizational capacity, professionalism, instructional improvement, and student learning has the potential to advance the practice of teacher leadership. A conceptual framework is offered to guide such inquiry.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/d96815a3d78928f0fabd7bae57df31086144b6ee",
+   "tldr": null,
+   "influential": 310,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2116342873",
+   "doi": "https://doi.org/10.1080/00461520903028990",
+   "title": "Why Teachers Adopt a Controlling Motivating Style Toward Students and How They Can Become More Autonomy Supportive",
+   "year": 2009,
+   "cited_by": 2613,
+   "authors": [
+    "Johnmarshall Reeve"
+   ],
+   "venue": "Educational Psychologist",
+   "type": "article",
+   "abstract": "A recurring paradox in the contemporary K-12 classroom is that, although students educa-tionally and developmentally benefit when teachers support their autonomy, teachers are often controlling during instruction. To understand and remedy this paradox, the article pursues three goals. First, the article characterizes the controlling style by defining it, articulating the conditions under which it is most likely to occur, linking it to poor student outcomes, ex-plaining why it undermines these outcomes, identifying its manifest instructional behaviors, and differentiating it from an autonomy-supportive style. Second, the article identifies seven reasons to explain why the controlling style is so prevalent. These reasons show how pressures on teachers from above, from below, and from within can create classroom conditions that make the controlling style both understandable and commonplace. Third, the article offers a remedy to the paradox by articulating how teachers can become more autonomy supportive. Three essential tasks are discussed. Special attention is paid to practical examples of what teachers can do to support students ’ autonomy. Controlling is the interpersonal sentiment and behavior teachers provide during instruction to pressure students to",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/fa510051d7c33ff97714a7818e34af88c64a0aa2",
+   "tldr": null,
+   "influential": 246,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2101784742",
+   "doi": "https://doi.org/10.3102/0034654315582066",
+   "title": "The Theory and Practice of Culturally Relevant Education: A Synthesis of Research Across Content Areas",
+   "year": 2016,
+   "cited_by": 1613,
+   "authors": [
+    "Brittany A. Aronson",
+    "Judson C. Laughter"
+   ],
+   "venue": "Review of Educational Research",
+   "type": "article",
+   "abstract": "Many teachers and educational researchers have claimed to adopt tenets of culturally relevant education (CRE). However, recent work describes how standardized curricula and testing have marginalized CRE in educational reform discourses. In this synthesis of research, we sought examples of research connecting CRE to positive student outcomes across content areas. It is our hope that this synthesis will be a reference useful to educational researchers, parents, teachers, and education leaders wanting to reframe public debates in education away from neoliberal individualism, whether in a specific content classroom or in a broader educational community.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/9d7c5e164681f2610a4217574ec3757bc8cb7c25",
+   "tldr": null,
+   "influential": 50,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2007647657",
+   "doi": "https://doi.org/10.1177/0042085911431472",
+   "title": "Confronting the Marginalization of Culturally Responsive Pedagogy",
+   "year": 2012,
+   "cited_by": 1147,
+   "authors": [
+    "Christine E. Sleeter"
+   ],
+   "venue": "Urban Education",
+   "type": "article",
+   "abstract": "Globally, over the last two decades, attention to culturally responsive, multicultural approaches to teaching have largely been supplanted by standardized curricula and pedagogy that derive from neoliberal business models of school reform. In this essay, I discuss three factors that contribute to the marginalization of culturally responsive pedagogy: (a) a persistence of faulty and simplistic conceptions of what culturally responsive pedagogy is, (b) too little research connecting its use with student achievement, and (c) elite and white fear of losing national and global hegemony. After discussing these factors, recommendations are offered.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f4fab6bdd90ef77d777d94377dc17097da306c1f",
+   "tldr": null,
+   "influential": 84,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1574501441",
+   "doi": null,
+   "title": "Multicultural Education: Issues and Perspectives",
+   "year": 1989,
+   "cited_by": 1106,
+   "authors": [
+    "James A. Banks",
+    "Cherry A. McGee Banks"
+   ],
+   "venue": null,
+   "type": "book",
+   "abstract": "Part I. ISSUES AND CONCEPTS. Chapter 1. Multicultural Education: Characteristics and Goals, James A. Banks. The Nature of Multicultural Education. High-Stakes Testing: A Challenge for Social Justice. Multicultural Education: An International Reform Movement. The Historical Development of Multicultural Education. How Multicultural Education Developed. The Nature of Culture in the United States. The Social Construction of Categories. The Dimensions of Multicultural Education. The School as a Social System. Summary. Questions and Activities. References. Chapter 2. Culture in Society and in Educational Practices, Frederick Erickson. Culture: An Overview. Alternative Definitions and Conceptions of Culture. Cultural Issues in Education, in Society, and in Persons. Teaching and Learning Multiculturally. Conclusion: On Diversity of Tongues and Their Educational. Potential. Afterword. Questions and Activities. References. Chapter 3. Race, Class, Gender, and Disability in the Classroom, Carl A. Grant and Christine E. Sleeter. Race, Class, Gender, Language, Disability, and Classroom Life. Approaches to Multicultural Education. Ms. Julie Wilson and Her Approach to Teaching. Conclusion. Questions and Activities. References. Part II. SOCIAL CLASS AND RELIGION. Chapter 4 Social Class and Educational Equality, Caroline Hodges Persell. Educational Structures. Educational Beliefs. Teachers, Curriculum, and Teaching Practices. Consequences of Social Class and Educational Inequality. Recommendations for Action. Summary. Questions and Activities. References. Chapter 5. Christian Nation or Pluralistic Culture: Religion in American Life, Charles H. Lippy. Europeans Plant Christianity in North America. Early Signs of Diversity. Common Themes. The Spread of Evangelical Protestantism. Religious Freedom and the Separation of Church and State. Diversity, Religious Freedom, and the Courts. Pluralism Becomes the Norm. The New Faces of Pluralism. Summary and Educational Implications. Resources. Questions and Activities. References. Part III. GENDER. Chapter 6. Gender Bias: From Colonial America to Today's Classrooms, David Sadker and Karen Zittleman. The Hidden Civil Rights Struggle. Report Card: The Cost of Sexism in School. Gender Bias in Today's Classrooms:The Curriculum. Gender Bias in Today's Classrooms: Instructions. Trends and Challenges. A Dozen Strategies for Creating Gender-Fair Classrooms. Questions and Activities. References. Chapter 7. Classrooms for Diversity: Rethinking C",
+   "groups": [
+    "outcomes"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W1983867550",
+   "doi": "https://doi.org/10.1080/03634528809378702",
+   "title": "The relationship between verbal teacher immediacy behaviors and student learning",
+   "year": 1988,
+   "cited_by": 1098,
+   "authors": [
+    "Joan S. Gorham"
+   ],
+   "venue": "Communication Education",
+   "type": "article",
+   "abstract": "Previous research has indicated that nonverbal teacher behaviors such as smiling, vocal expressiveness, movement about the classroom, and relaxed body position are salient low‐inference variables of a process which results in a product of increased cognitive and affective learning. This study identified a set of verbal teacher immediacy behaviors which similarly relate to increased student learning. Results indicated differentiated use of various types of verbal immediacy messages between small and larger classes, and that the impact of teacher immediacy behaviors (both verbal and nonverbal) on learning is coincidentally enhanced as class size increases. The study provides empirical definition of a specific set of low‐inference verbal variables which, in combination with previously identified nonverbal variables, clarify a single process‐product model for effective instructional interaction.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/6ea74bbce2629136e1ebe2d4bc9ba2913c131130",
+   "tldr": null,
+   "influential": 179,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2077107972",
+   "doi": "https://doi.org/10.1525/aeq.1987.18.4.04x0023w",
+   "title": "Transformation and School Success: The Politics and Culture of Educational Achievement",
+   "year": 1987,
+   "cited_by": 1010,
+   "authors": [
+    "Frederick Erickson"
+   ],
+   "venue": "Anthropology & Education Quarterly",
+   "type": "article",
+   "abstract": "Various explanations for low school achievement of minority students include those of cultural differences between teacher and student and low motivation of students because of cynicism regarding their chances in the labor market. These explanations are compared, critiqued, and reconsidered in terms of critical social theory, more especially resistance theory. The article considers the perceived legitimacy of the school and its teachers and the development of oppositional culture by students. Transformation of routine educational practice is necessary, and culturally responsive pedagogy is one means of transformation. CULTURALLY RESPONSIVE PEDAGOGY, MINORITY STUDENT ACHIEVEMENT, RESISTANCE THEORY, OPPOSITIONAL CULTURE",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/76b4ef8045527ab10aed2a5951b8c5923c1b3565",
+   "tldr": null,
+   "influential": 63,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2990291490",
+   "doi": "https://doi.org/10.3389/fpsyg.2019.02366",
+   "title": "Differentiated Instruction in Secondary Education: A Systematic Review of Research Evidence",
+   "year": 2019,
+   "cited_by": 1004,
+   "authors": [
+    "Annemieke E. Smale-Jacobse",
+    "Anna Meijer",
+    "Michelle Helms‐Lorenz",
+    "Ridwan Maulana"
+   ],
+   "venue": "Frontiers in Psychology",
+   "type": "review",
+   "abstract": "Differentiated instruction is a pedagogical-didactical approach that provides teachers with a starting point for meeting students' diverse learning needs. Although differentiated instruction has gained a lot of attention in practice and research, not much is known about the status of the empirical evidence and its benefits for enhancing student achievement in secondary education. The current review sets out to provide an overview of the theoretical conceptualizations of differentiated instruction as well as prior findings on its effectiveness. Then, by means of a systematic review of the literature from 2006 to 2016, empirical evidence on the effects of within-class differentiated instruction for secondary school students' academic achievement is evaluated and summarized. After a rigorous search and selection process, only 14 papers about 12 unique empirical studies on the topic were selected for review. A narrative description of the selected papers shows that differentiated instruction has been operationalized in many different ways. The selection includes studies on generic teacher trainings for differentiated instruction, ability grouping and tiering, individualization, mastery learning, heterogeneous grouping, and remediation in flipped classroom lessons. The majority of the studies show small to moderate positive effects of differentiated instruction on student achievement. Summarized effect sizes across studies range from d = +0.741 to +0.509 (omitting an outlier). These empirical findings give some indication of the possible benefits of differentiated instruction. However, they also point out that there are still severe knowledge gaps. More research is needed before drawing convincing conclusions regarding the effectiveness and value of different approaches to differentiated instruction for secondary school classes.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4f6dccd83ae1243ca0406e47ed26a448ed0daccf",
+   "tldr": "Empirical evidence on the effects of within-class differentiated instruction for secondary school students' academic achievement is evaluated and summarized and gives some indication of the possible benefits of differentiated instruction.",
+   "influential": 32,
+   "oa_pdf": "https://www.frontiersin.org/articles/10.3389/fpsyg.2019.02366/pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3082085909",
+   "doi": null,
+   "title": "Multicultural Education: Issues and Perspectives. 10th Edition",
+   "year": 2019,
+   "cited_by": 781,
+   "authors": [
+    "James A. Banks",
+    "Cherry A. McGee Banks"
+   ],
+   "venue": "ERIC (Education Resources Information Center)",
+   "type": "book",
+   "abstract": "As diversity continues to increase in the United States, ethnic, cultural, social-class, and linguistic gaps are widening between teachers and their students. The rapidly changing educational landscape presents unique challenges and opportunities for addressing diversity both creatively and constructively in schools. \"Multicultural Education\" helps current and future educators fully understand sophisticated concepts of culture; become more effective practitioners in diverse classrooms; and view race, class, gender, social class, and exceptionality as intersectional concepts. Now in its tenth edition, this bestselling textbook assists educators to effectively respond to the ways race, social class, and gender interact to influence student behavior and learning. Contributions from leading authorities in multicultural education discuss the effects of class and religion on education; differences in educational opportunities for male, female, and LGBTQ students; and issues surrounding non-native English speakers, students of color, and students with disabilities. Contemporary in relevance, this timely volume promotes multicultural education as a process of school reform. Practical advice helps teachers increase student academic achievement, work effectively with parents, improve classroom assessment, and benefit from diversity. Chapters include: (1) Multicultural Education: Characteristics and Goals (James A. Banks); (2) Culture, Teaching, and Learning (Christina Convertino, Bradley A. Levinson, and Norma González); (3) Social Class and Education (Lois Weis, Seong Won Han, and Hyunmyung Jo); (4) Christian Nation or Pluralistic Culture: Religion in American Life (Charles H. Lippy); (5) Gender Bias: Past, Present, and Future (David Sadker, Karen Zittleman, and Melissa Koch); (6) Classrooms for Diversity: Rethinking Curriculum and Pedagogy (Mary Kay Thompson Tetreault); (7) Queer Lessons: Sexual and Gender Minorities in Multicultural Education (Cris Mayo); (8) Approaches to Multicultural Curriculum Reform (James A. Banks); (9) Backstage Racism: Implications for Teaching (Leslie H. Picca and Ruth Thompson-Miller); (10) Language Diversity and Schooling (Rachel Snyder and Manka Varghese); (11) Civic Education for Non-Citizen and Citizen Students (James A. Banks); (12) Educational Equality for Students with Disabilities (Sara C. Bicard and William L. Heward); (13) Culturally Responsive Special Education in Inclusive Schools (Luanna H. Meyer, Hyun-Sook Park, and Saili ",
+   "groups": [
+    "outcomes"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W2076782749",
+   "doi": "https://doi.org/10.1080/03075079612331381211",
+   "title": "Changing approaches to teaching: A relational perspective",
+   "year": 1996,
+   "cited_by": 654,
+   "authors": [
+    "Keith Trigwell",
+    "Michael Prosser"
+   ],
+   "venue": "Studies in Higher Education",
+   "type": "article",
+   "abstract": "Studies of student learning have shown that students' conceptions of learning are strongly correlated with their approaches to study. Students who consider learning in quantitative terms are likely to find it very difficult to adopt a deep approach to learning. This study looks at the parallel situation for teachers. It looks at the conceptions of teaching and learning of a group of first year science lecturers, and how those conceptions relate to their approaches to teaching. The results also parallel those found for students. Strong relations are found between conceptions of teaching and approaches to teaching. Relations between conceptions of teaching and conceptions of learning were not so strong, but lecturers with highly developed conceptions of teaching differentiated between teaching and learning in quite different ways to those with less well-developed conceptions. The implications of these results for the practice and development of teaching in higher education are discussed.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/09f070743a123acdd010ba7adba4a76d2ec1fcf6",
+   "tldr": null,
+   "influential": 43,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W573776019",
+   "doi": null,
+   "title": "Culture, literacy, & learning : taking bloom in the midst of the whirlwind",
+   "year": 2007,
+   "cited_by": 630,
+   "authors": [
+    "Carol D. Lee"
+   ],
+   "venue": "Teachers College Press eBooks",
+   "type": "book",
+   "abstract": "How can educators improve the literacy skills of students in a historically underachieving urban high school? In this timely book, the author draws on her experience as a participant observer to provide a unique, insider's view to both designing and implementing a culturally responsive approach to improve learning and teaching in a specific subject area. The Cultural Modeling Project, which she presents here, drew on competencies students already had in African American Vernacular English (AAVE) discourse and hip hop culture to tackle complex problems in the study of literature. Using vivid descriptions from real classrooms, she describes how AAVE supported student learning and reasoning; how students in turn responded to the reform initiative and how teachers adapted the cultural framework to the English/language arts curriculum. While the focus is on literacy and African American students, the book examines the functions of culture in facilitating learning and offers principles for leveraging cultural knowledge in support of subject matter specific to academic learning. This much awaited book offers important lessons for researchers, school district leaders, and local practitioners regarding the complex ways that cultural knowledge is constructed and plays out in classroom life, in the life of a school, and in the life of a whole-school reform initiative.",
+   "groups": [
+    "outcomes"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W1973818300",
+   "doi": "https://doi.org/10.5951/jresematheduc.19.5.0385",
+   "title": "Teachers' Pedagogical Content Knowledge of Students' Problem Solving in Elementary Arithmetic",
+   "year": 1988,
+   "cited_by": 619,
+   "authors": [
+    "Thomas P. Carpenter",
+    "Elizabeth H. Fennema",
+    "Penelope L. Peterson",
+    "Deborah A. Carey"
+   ],
+   "venue": "Journal for Research in Mathematics Education",
+   "type": "article",
+   "abstract": "This study investigated 40 first-grade teachers' pedagogical content knowledge of children's solutions of addition and subtraction word problems. Most teachers could identify many of the critical distinctions between problems and the primary strategies that children used to solve different kinds of problems. But this knowledge generally was not organized into a coherent network that related distinctions between problems, children's solutions, and problem difficulty. The teachers' knowledge of whether their own students could solve different problems was significantly correlated with student achievement.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0b863f19737adb85460fe85f84e2fc1f34adaf2b",
+   "tldr": null,
+   "influential": 8,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W4255555170",
+   "doi": "https://doi.org/10.1080/0951839022000014349",
+   "title": "Culturally responsive teaching in special education for ethnically diverse students: Setting the stage",
+   "year": 2002,
+   "cited_by": 584,
+   "authors": [
+    "Geneva Gay"
+   ],
+   "venue": "International Journal of Qualitative Studies in Education",
+   "type": "article",
+   "abstract": "Two major premises are developed in this discussion. One is that many students of color are disproportionately assigned to special education because educators lack knowledge about or appreciation for their cultural values and socialization, and how these affect learning behaviors. The other premise is that the educational quality of students of color in both special and regular education can be improved significantly by using instructional programs and practices that reflect their cultural heritages, experiences, and perspectives. Several components of this ''culturally responsive teaching'' are explained, along with some research findings about its effects on student achievement. These include critical cultural consciousness of teachers; culturally pluralistic classroom climates; diverse communities of learners; and multicultural curriculum and instruction. The author concludes that without culturally responsive teaching education can never be the best it should be for students who are not part of the majority and mainstream of schools and society.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e31cb23eb0b98e443787fa33fa0f40113721ba32",
+   "tldr": null,
+   "influential": 66,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2810423422",
+   "doi": "https://doi.org/10.1111/cogs.12626",
+   "title": "Translating the ICAP Theory of Cognitive Engagement Into Practice",
+   "year": 2018,
+   "cited_by": 556,
+   "authors": [
+    "T. H. Michelene",
+    "Joshua Adams",
+    "Emily B. Bogusch",
+    "Christiana Bruchok",
+    "Seokmin Kang",
+    "Matthew E. Lancaster",
+    "Roy Levy",
+    "Na Li",
+    "Katherine L. McEldoon",
+    "Glenda Stump",
+    "Ruth Wylie",
+    "Dongchen Xu",
+    "David L. Yaghmourian"
+   ],
+   "venue": "Cognitive Science",
+   "type": "article",
+   "abstract": "ICAP is a theory of active learning that differentiates students' engagement based on their behaviors. ICAP postulates that Interactive engagement, demonstrated by co-generative collaborative behaviors, is superior for learning to Constructive engagement, indicated by generative behaviors. Both kinds of engagement exceed the benefits of Active or Passive engagement, marked by manipulative and attentive behaviors, respectively. This paper discusses a 5-year project that attempted to translate ICAP into a theory of instruction using five successive measures: (a) teachers' understanding of ICAP after completing an online module, (b) their success at designing lesson plans using different ICAP modes, (c) fidelity of teachers' classroom implementation, (d) modes of students' enacted behaviors, and (e) students' learning outcomes. Although teachers had minimal success in designing Constructive and Interactive activities, students nevertheless learned significantly more in the context of Constructive than Active activities. We discuss reasons for teachers' overall difficulty in designing and eliciting Interactive engagement.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/002c9b97f960b6cb74571e765dbecf5a93fd09d0",
+   "tldr": "A 5-year project to translate ICAP into a theory of instruction using five successive measures discussed, finding that teachers had minimal success in designing Constructive and Interactive activities, but students nevertheless learned significantly more in the context of Constructive than Active activities.",
+   "influential": 36,
+   "oa_pdf": "https://scholarworks.utrgv.edu/context/tl_fac/article/1154/viewcontent/ED598474.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W2034265232",
+   "doi": "https://doi.org/10.1007/s11256-009-0143-0",
+   "title": "Culturally Relevant Pedagogy in a Diverse Urban Classroom",
+   "year": 2010,
+   "cited_by": 549,
+   "authors": [
+    "H. Richard Milner"
+   ],
+   "venue": "The Urban Review",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/0fef0ab256b5561b0c69f4d9b638df43fb145ead",
+   "tldr": null,
+   "influential": 48,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2504828338",
+   "doi": "https://doi.org/10.1177/2158244016660744",
+   "title": "Does Culturally Relevant Teaching Work? An Examination From Student Perspectives",
+   "year": 2016,
+   "cited_by": 516,
+   "authors": [
+    "Christy M. Byrd"
+   ],
+   "venue": "SAGE Open",
+   "type": "article",
+   "abstract": "Culturally relevant teaching is proposed as a powerful method for increasing student achievement and engagement and for reducing achievement gaps. Nevertheless, the research demonstrating its effectiveness consists primarily of case studies of exemplary classrooms. In addition, most of the research fails to take student perspectives into account. The current study asks whether culturally relevant teaching works by considering student perceptions of classrooms that vary in the amount of culturally relevant practices. The sample was 315 sixth- through 12th-grade students sampled from across the United States (62% female, 25% White, 25% Latino, 25% African American, and 25% Asian) who completed surveys of their experiences of culturally relevant teaching, cultural socialization, opportunities to learn about other cultures, and opportunities to learn about racism. Elements of culturally relevant teaching were significantly associated with academic outcomes and ethnic-racial identity development. The findings provide support for the effectiveness of culturally relevant teaching in everyday classrooms.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/1359510a8c41786da84226f0f29aee1986c9b860",
+   "tldr": null,
+   "influential": 20,
+   "oa_pdf": "https://journals.sagepub.com/doi/pdf/10.1177/2158244016660744"
+  },
+  {
+   "openalex": "https://openalex.org/W2186563495",
+   "doi": "https://doi.org/10.14288/1.0073641",
+   "title": "Student perceptions of the Flipped Classroom",
+   "year": 2013,
+   "cited_by": 515,
+   "authors": [
+    "Graham Brent Johnson"
+   ],
+   "venue": "cIRcle (University of British Columbia)",
+   "type": "dissertation",
+   "abstract": "The Flipped Classroom is an instructional strategy that can provide educators with a way of minimizing the amount of direct-instruction in their teaching practice while maximizing one-to-one interaction. This strategy leverages technology providing additional supporting instructional material for students that can be accessed online. This frees up classroom time that had previously been used for lecturing. Students in three high school math classrooms where instruction was “flipped” were surveyed to examine their perceptions of the Flipped Classroom and to assess the role social media, educational technology, mastery learning, and self-pacing played in Flipped Classroom environments. The survey also addressed how the Flipped Classroom could support student learning and what could be done to improve Flipped Classroom implementations. The survey utilized both qualitative and quantitative research measures which provided a broader understanding of how students responded as a group and as individuals. The results revealed three major findings: students are doing less homework in a Flipped Classroom than in a traditional lecture-based classroom, students enjoyed learning in a Flipped Classroom environment, and students benefited from watching their lectures in condensed lesson videos. This research has implications for instructional delivery in 21st century classrooms. The findings of this study illustrate that technology can provide a self-paced instructional setting that can effectively support mastery learning for students. Additionally, educators who use the Flipped Classroom can add additional supporting elements like assessment for learning, problem-based inquiry, strategies for differentiation, and can create, overall, an environment for instruction that is more flexible than traditional classroom settings. Recommendations that emerged from the findings for improving Flipped Classroom implementation included: interactive instructional videos, increased in-class learning activities, and alterations to assessment.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/52d5a12344cfe0466c57e378fedc011f16f2b09c",
+   "tldr": null,
+   "influential": 1,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W3026400971",
+   "doi": "https://doi.org/10.32674/jis.v10i1.1893",
+   "title": "Internationalization of Higher Education: The Need for a More Ethical and Qualitative Approach",
+   "year": 2020,
+   "cited_by": 514,
+   "authors": [
+    "Hans de Wit"
+   ],
+   "venue": "Journal of International Students",
+   "type": "article",
+   "abstract": "Universities have always had international dimensions in their research, teaching, and service to society, but those dimensions were in general more ad hoc, fragmented, and implicit than explicit and comprehensive. In the last decade of the previous century, the increasing globalization and regionalization of economies and societies, combined with the requirements of the knowledge economy and the end of the Cold War, created a context for a more strategic approach to internationalization in higher education. International organizations such as the Organisation for Economic Cooperation and Development, the United Nations Educational, Scientific and Cultural Organization, and the World Bank, national governments, the European Union, and higher education organizations such as the International Association of Universities placed internationalization at the top of the reform agenda. Internationalization became a key change agent in higher education, in the developed world but also in emerging and developing societies. Mobility of students, scholars, and programs; reputation and branding (manifested by global and regional rankings); and a shift in paradigm from cooperation to competition (van der Wende, 2001) have been the main manifestations of the agenda of internationalization in higher education over the past 30 years. International education has become an industry, a source of revenue and a means for enhanced reputation. Quantitative data about the number of international degree-seeking students, of international talents and scholars, of students going for credits abroad, of agreements and memoranda of understanding, as well as of co-authored international publications in high impact academic journals, have not only been key manifestations of this perception of internationalization, but also have driven its agenda and actions. This perception has resulted in an increasing dominance of English in research but also teaching, has createdthe emergence of a whole new industry around internationalization, has forced national governments to stimulate institutions of higher education going international, and hasgenerated new buzz words such as “cross-border delivery” and “soft power” in the higher education arena. In the period 2010–2020, we have seen not only the number of international students double to 5 million in the past decade, but also we have noticed an increase in franchise operations, articulation programs, branch campuses, and online delivery of higher",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/597b6512a92375b0d47ac5032d4f1e4184713b1a",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://www.ojed.org/index.php/jis/article/download/1893/930"
+  },
+  {
+   "openalex": "https://openalex.org/W2945404668",
+   "doi": "https://doi.org/10.3102/0091732x18821130",
+   "title": "How Does Changing “One-Size-Fits-All” to Differentiated Instruction Affect Teaching?",
+   "year": 2019,
+   "cited_by": 484,
+   "authors": [
+    "Rhonda S. Bondie",
+    "Christine Dahnke",
+    "Akane Zusho"
+   ],
+   "venue": "Review of Research in Education",
+   "type": "article",
+   "abstract": "This rigorous literature review analyzed how 28 U.S.-based research studies conducted between 2001 and 2015 have defined, described, and measured changes in teaching practices related to implementation of Differentiated Instruction (DI) in P–12 classrooms. Research questions examined frameworks that defined DI, classroom operationalization of DI, key barriers and facilitators, and how changes in teacher practices across studies did not lead to a common definition of DI. Extracted data were analyzed by study type, DI purpose, theoretical framework, research questions, methodology, analysis method, expected/reported change in teacher practice, expected/reported impact on student learning, key barriers, facilitators, contextual factors, and implications for teaching and research. Findings demonstrated how the many different frameworks used to define DI shaped a variety of changes to teacher practices and roles. The purpose of DI varied widely from a systematic response to policy to informal teacher perception of student differences. Barriers included the DI decision source (institution vs. teacher). Facilitators focused on teacher view of time, resources, control, and dispositions toward differences and ambiguity. The need for systematic replicable studies with greater methodological rigor is discussed and a more integrative definition of DI focused on teacher instructional reasoning and decision making is proposed for future research.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/e3a400d1fa77a339abdb5510e7d0f58226ec2964",
+   "tldr": null,
+   "influential": 14,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1940126196",
+   "doi": "https://doi.org/10.4219/jaa-2007-704",
+   "title": "Closing Achievement Gaps: Revisiting Benjamin S. Bloom's “Learning for Mastery”",
+   "year": 2007,
+   "cited_by": 471,
+   "authors": [
+    "Thomas R. Guskey"
+   ],
+   "venue": "Journal of Advanced Academics",
+   "type": "article",
+   "abstract": "The problem of achievement gaps among different subgroups of students has been evident in education for many years. This manuscript revisits the work of renowned educator Benjamin S. Bloom, who saw reducing gaps in the achievement of various groups of students as a simple problem of reducing variation in student learning outcomes. Bloom observed that teaching all students in the same way and giving all the same time to learn—that is, providing little variation in the instruction—typically results in great variation in student learning. Students for whom the instructional methods and amount of time are appropriate learn well, and those for whom the methods and time are less appropriate learn less well. Bloom believed that all students could be helped to reach a high criterion of learning if both the instructional methods and time were varied to better match students' individual learning needs. In other words, to reduce variation in the achievement of diverse groups of students and have all students learn well, Bloom argued that educators and teachers must increase variation in instructional approaches and learning time. Bloom labeled the strategy to accomplish this instructional variation and differentiation mastery learning. Research evidence shows that the positive effects of mastery learning are not limited to cognitive or achievement outcomes. The process also yields improvements in students' confidence in learning situations, school attendance rates, involvement in class sessions, attitudes toward learning, and a variety of other affective measures.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5ae44d94cc0066a3da087ba458cfa0b01b098c79",
+   "tldr": null,
+   "influential": 43,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2016951161",
+   "doi": "https://doi.org/10.1207/s15430421tip4403_5",
+   "title": "Challenges and Possibilities for Serving Gifted Learners in the Regular Classroom",
+   "year": 2005,
+   "cited_by": 428,
+   "authors": [
+    "Joyce VanTassel‐Baska",
+    "Tamra Stambaugh"
+   ],
+   "venue": "Theory Into Practice",
+   "type": "article",
+   "abstract": "This article addresses the major obstacles that impede educators in differentiating for gifted learners in the regular classroom. Specific discussion of the lack of subject matter knowledge, the lack of classroom management skills, teachers' attitudes and beliefs about learning, lack of knowledge for modifying the curriculum, issues regarding responding to diverse populations, difficulties of effective use and location of resources, lack of planning time, lack of administrative support, and lack of relevant pedagogical skills is provided. Strategies for recognizing and overcoming the obstacles are embedded within the discussion of each. Finally, important general considerations for facilitating the use of differentiation in classrooms are discussed, including the use of diagnostic-prescriptive learning, modulating teaching and learning expectations, and flexibility of curriculum and teacher beliefs surrounding student learning.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/853047d3e07d89151ba0705c52ca1db0657ffcfa",
+   "tldr": null,
+   "influential": 26,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W1513915378",
+   "doi": "https://doi.org/10.1177/016146811011200507",
+   "title": "Schools and Inequality: A Multilevel Analysis of Coleman's Equality of Educational Opportunity Data",
+   "year": 2010,
+   "cited_by": 393,
+   "authors": [
+    "Geoffrey D. Borman",
+    "N. Maritza Dowling"
+   ],
+   "venue": "Teachers College Record: The Voice of Scholarship in Education",
+   "type": "article",
+   "abstract": "Background/Context The Equality of Educational Opportunity study is widely recognized as one of the most important studies on schooling ever performed. The findings from the report have shaped the field of education, national education policies, and wider public and scholarly opinion regarding the contributions of schools and schooling to equality and productivity in the United States. Despite past reanalyses of the data and decades of research on the effects of schools as organizations, the report's fundamental finding—that a student's family background is far more important than school social composition and school resources for understanding student outcomes—still retains much of its currency. Purpose/Objective/Research Question/Focus of Study: Using the original Equality of Educational Opportunity data, this study replicated Coleman's statistical models but also applied a two-level hierarchical linear model (HLM) to measure the effects of school-level social composition, resources, teacher characteristics, and peer characteristics on ninth-grade students’ verbal achievement. Research Design HLM allows researchers to disentangle how schools and students’ family backgrounds contribute to learning outcomes. The methodology offers a clearer interpretation of the relative effects of school characteristics, including racial/ethnic composition, and family background, including race/ethnicity and social class, on students’ academic outcomes. Findings/Results Our results suggest that schools do indeed matter, in that when one examines the outcomes across the national sample of schools, fully 40% of the differences in achievement can be found between schools. Even after statistically taking into account students’ family background, a large proportion of the variation among true school means is related to differences explained by school characteristics. Within-school inequalities in the achievement outcomes for African American and White students and students from families of higher and lower social class are explained in part by teachers’ biases favoring middle-class students and by schools’ greater reliance on curriculum differentiation through the use of academic and nonacademic tracking. Conclusions/Recommendations Formal decomposition of the variance attributable to individual background and the social composition of the schools suggests that going to a high-poverty school or a highly segregated African American school has a profound effect on a student's ac",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/438ab801cde0c2f85784b4f12eb15b4a93c0468b",
+   "tldr": null,
+   "influential": 18,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2005418446",
+   "doi": "https://doi.org/10.1016/j.stueduc.2015.02.005",
+   "title": "Evaluating the impact of differentiated instruction on literacy and reading in mixed ability classrooms: Quality and equity dimensions of education effectiveness",
+   "year": 2015,
+   "cited_by": 392,
+   "authors": [
+    "Stavroula Valiandes"
+   ],
+   "venue": "Studies In Educational Evaluation",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/4d84e80470ec9895a267c5aa61f9f0f0eb3650fe",
+   "tldr": null,
+   "influential": 13,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2094056767",
+   "doi": "https://doi.org/10.14507/epaa.v13n38.2005",
+   "title": "Addressing the Disproportionate Representation of Culturally and Linguistically Diverse Students in Special Education through Culturally Responsive Educational Systems",
+   "year": 2005,
+   "cited_by": 392,
+   "authors": [
+    "Janette Kettmann Klingner",
+    "Alfredo J. Artiles",
+    "Elizabeth B. Kozleski",
+    "Beth Harry",
+    "Shelley D. Zion",
+    "William F. Tate",
+    "Grace Zamora Durán",
+    "David Riley"
+   ],
+   "venue": "Education Policy Analysis Archives",
+   "type": "article",
+   "abstract": "In this article, we present a conceptual framework for addressing the disproportionate representation of culturally and linguistically diverse students in special education. The cornerstone of our approach to addressing disproportionate representation is through the creation of culturally responsive educational systems. Our goal is to assist practitioners, researchers, and policy makers in coalescing around culturally responsive, evidence-based interventions and strategic improvements in practice and policy to improve students’ educational opportunities in general education and reduce inappropriate referrals to and placement in special education. We envision this work as cutting across three interrelated domains: policies, practices, and people. Policies include those guidelines enacted at federal, state, district, and school levels that influence funding, resource allocation, accountability, and other key aspects of schooling. We use the notion of practice in two ways, in the instrumental sense of daily practices that all cultural beings engage in to navigate and survive their worlds, and also in a technical sense to describe the procedures and strategies devised for the purpose of maximizing students’ learning outcomes. People include all those in the broad educational system: administrators, teacher educators, teachers, community members, families, and the children whose opportunities we wish to improve.",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7c0a33874d8ea296f5e4ae0a321040ad4f6fc099",
+   "tldr": null,
+   "influential": 32,
+   "oa_pdf": "https://epaa.asu.edu/index.php/epaa/article/download/143/269"
+  },
+  {
+   "openalex": "https://openalex.org/W2408001058",
+   "doi": "https://doi.org/10.1007/s10734-016-0014-z",
+   "title": "Flipped classroom experiences: student preferences and flip strategy in a higher education context",
+   "year": 2016,
+   "cited_by": 374,
+   "authors": [
+    "Brenton McNally",
+    "Janine Chipperfield",
+    "Pat Dorsett",
+    "Letitia Del Fabbro",
+    "Valda Frommolt",
+    "Sandra Goetz",
+    "Joanne M. Lewohl",
+    "Matthew Molineux",
+    "Andrew Pearson",
+    "Gregory Reddan",
+    "Anne H. Roiko",
+    "Andrea Rung"
+   ],
+   "venue": "Higher Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "outcomes"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/17bb94b43d3c0c31c23c289c0bc02cea4601a110",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": null
+  },
+  {
+   "openalex": "https://openalex.org/W2103046032",
+   "doi": null,
+   "title": "Interest, attitudes and images related to science: Combining students' voices with the voices of school Science, teachers, and popular science",
+   "year": 2011,
+   "cited_by": 373,
+   "authors": [
+    "Vasilia Christidou"
+   ],
+   "venue": "University of Thessaly Institutional Repository (University of Thessaly)",
+   "type": "article",
+   "abstract": "During the last decades students' science-related interests, attitudes, and images of science and scientists, and their differentiations according to gender, culture, and socio-economic status have been investigated by a multitude of research studies. These aspects of students' voices seem to be interrelated and to also affect students' achievement in science and their relevant study and career aspirations. Moreover, school science and teachers, as well as popular science are considered as factors determining students' voices. This paper attempts a mapping of relevant literature in order to highlight crucial outcomes and draw educational and research implications. It is suggested that a comprehensive and integrated investigation of the voices of students, of school science and teachers', and of popular science is required in order to make informed, research-based decisions on designing school science curricula and teaching. © 2011 IJESE.",
+   "groups": [
+    "outcomes"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3028904203",
+   "doi": "https://doi.org/10.1136/bjsports-2020-102261",
+   "title": "Physical activity and health in Chinese children and adolescents: expert consensus statement (2020)",
+   "year": 2020,
+   "cited_by": 292,
+   "authors": [
+    "Peijie Chen",
+    "Dengfeng Wang",
+    "Hongbing Shen",
+    "Lijuan Yu",
+    "Qian Gao",
+    "Lijuan Mao",
+    "Fan Jiang",
+    "Yaojia Luo",
+    "Minhao Xie",
+    "Yong Zhang",
+    "Lianshi Feng",
+    "Feng Gao",
+    "Yuling Wang",
+    "Yu Liu",
+    "Chunyan Luo",
+    "George P. Nassis",
+    "Peter Krustrup",
+    "Barbara Ellen Ainsworth",
+    "Peter Anthony Paul Harmer",
+    "Fuzhong Li"
+   ],
+   "venue": "British Journal of Sports Medicine",
+   "type": "article",
+   "abstract": "China is experiencing significant public health challenges related to social and demographic transitions and lifestyle transformations following unprecedented economic reforms four decades ago. Of particular public health concern is the fourfold increase in overweight and obesity rates in the nation's youth population, coupled with the low prevalence of adolescents meeting recommended levels of physical activity. Improving the overall health of China's more than 170 million children and adolescents has become a national priority. However, advancing nationwide health initiatives and physical activity promotion in this population has been hampered by the lack of a population-specific and culturally relevant consensus on recommendations for achieving these ends. To address this deficiency and inform policies to achieve Healthy China 2030 goals, a panel of Chinese experts, complemented by international professionals, developed this consensus statement. The consensus was achieved through an iterative process that began with a literature search from electronic databases; in-depth reviews, conducted by a steering committee, of the resulting articles; and panel group evaluations and discussions in the form of email correspondence, conference calls and written communications. Ultimately, the panel agreed on 10 major themes with strong scientific evidence that, in children and adolescents aged 6-17, participating in moderate to vigorous physical activities led to multiple positive health outcomes. Our consensus statement also (1) highlights major challenges in promoting physical activity, (2) identifies future research that addresses current knowledge gaps, and (3) provides recommendations for teachers, education experts, parents and policymakers for promoting physical activity among Chinese school-aged children and adolescents. This consensus statement aligns with international efforts to develop global physical activity guidelines to promote physical activity and health and prevent lifestyle-related diseases in children and adolescents. More importantly, it provides a foundation for developing culturally appropriate and effective physical activity interventions, health promotion strategies and policy initiatives to improve the health of Chinese children and adolescents.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/08540a6100daf90bd64c4be4721b2ae4e434b971",
+   "tldr": "A panel of Chinese experts, complemented by international professionals, developed this consensus statement, which provides a foundation for developing culturally appropriate and effective physical activity interventions, health promotion strategies and policy initiatives to improve the health of Chinese children and adolescents.",
+   "influential": 7,
+   "oa_pdf": "https://bjsm.bmj.com/content/bjsports/54/22/1321.full.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3146772739",
+   "doi": null,
+   "title": "Inquiry-Based Learning: Student Teachers' Challenges and Perceptions",
+   "year": 2019,
+   "cited_by": 284,
+   "authors": [
+    "Alain Gholam"
+   ],
+   "venue": "Journal of inquiry and action in education",
+   "type": "article",
+   "abstract": "Inquiry-based learning (IBL) is a student-centered approach driven by students' questions and their innate curiosity. IBL was introduced and effectively implemented in the general secondary teaching methods course at the American University in Dubai. The study made use of a mixed methods approach. It was guided by two research questions: 1). What factors hinder the implementation of IBL in the student teachers' classrooms? 2). Why do student teachers favor the use of IBL in their classroom? Eight student teachers enrolled in the general secondary teaching methodology course at the American University in Dubai (Fall 2017) participated in the study. First, they completed a survey to gain insight into the challenges and difficulties student teachers face in the implementation of IBL in their classroom. In order to build on the results from the quantitative phase, the student teachers were next involved in a qualitative data collection phase, where they had to answer the question: What makes you want to implement IBL in your own classroom? Results revealed that student teachers considered 'school system' as a factor that hinders the implementation of IBL in their classroom. In addition, data collected from the open-ended question were categorized into two main themes: IBL creates a culture of deep and transferable learning and strengthens student engagement and IBL allows for differentiation and empowers student voice and choice. To make the most of this innovative student-centered approach, IBL needs to be highly valued at all academic levels starting from early stages and across all disciplines. It is essential that IBL becomes embedded in daily school curricula to ensure an interactive learning journey that calls out for student questioning, deep learning, and engaged, motivated learners.",
+   "groups": [
+    "recent"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W3019997362",
+   "doi": "https://doi.org/10.3390/educsci10050124",
+   "title": "Culturally Responsive Teaching: Its Application in Higher Education Environments",
+   "year": 2020,
+   "cited_by": 231,
+   "authors": [
+    "Laveria F. Hutchison",
+    "Leah McAlister-Shields"
+   ],
+   "venue": "Education Sciences",
+   "type": "article",
+   "abstract": "The application of culturally responsive teaching (CRT) in this article is used to provide a background into the instructional concept of CRT in higher educational settings and to provide examples for classroom pedagogical practice. This article provides instructional approaches that can be used in higher education classes to promote a cultural context to engage preservice teaching candidates who are seeking initial certification to become teachers-of-record and graduate-level teachers who are certified to understand and embrace the intersection of race, gender, religion, and regional cultures that contribute to identity. This article outlines instructional activities that can be used by faculty in higher education programs to assist their students with learning to co-construct culturally responsive lessons. This type of instruction should lead to a process in which faculty in higher educational settings can assist their preservice teacher candidates and graduate-level students in understanding the community in which they will serve or currently serve and to bring the funds of knowledge of their students into positive and productive learning environments.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/bccd5f698eb421a8050cd78edae997e0396d043f",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://www.mdpi.com/2227-7102/10/5/124/pdf?version=1588826798"
+  },
+  {
+   "openalex": "https://openalex.org/W2916009831",
+   "doi": "https://doi.org/10.1080/13664530.2019.1570323",
+   "title": "Relational competence in teacher education. Concept analysis and report from a pilot study",
+   "year": 2019,
+   "cited_by": 191,
+   "authors": [
+    "Jonas Aspelin",
+    "Anders Jönsson"
+   ],
+   "venue": "Teacher Development",
+   "type": "article",
+   "abstract": "A supportive relationship between teachers and students has been shown to have positive effects on students’ performance and social development. Preservice teachers’ relational competence is, however, an unexplored area. The purpose of this study is to contribute to educational research about relational competence in teacher education by introducing a Swedish project which focuses on interpersonal aspects. The study has three parts. In the theoretical part, a conceptualization of teachers’ relational competence using Thomas Scheff’s theory of interpersonal relationships is outlined. In the empirical (pilot) part, a methodology for prompting preservice teachers’ analyses of teacher–student relationships is described, as well as a thematic analysis of their responses. The theoretical conceptualization is then used together with the empirical data in the third part, in order to identify development needs of preservice teachers in terms of relational competence. According to the conceptualization, relational competence includes three sub-concepts: communicative, differentiation, and socio-emotional competence. From the analysis of preservice students’ texts, the article identifies development needs in relation to the three sub-concepts. The concluding discussion focuses on lessons learned from the study regarding how to promote teacher students’ relational competence.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/357c2a315e7f7d3126de1a399482824429861212",
+   "tldr": null,
+   "influential": 10,
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/13664530.2019.1570323?needAccess=true"
+  },
+  {
+   "openalex": "https://openalex.org/W4280517643",
+   "doi": "https://doi.org/10.1177/01614681221086676",
+   "title": "Preparing Teachers for Culturally Responsive/Relevant Pedagogy (CRP): A Critical Review of Research",
+   "year": 2022,
+   "cited_by": 179,
+   "authors": [
+    "Wen-Chia C. Chang",
+    "Kara Mitchell Viesca"
+   ],
+   "venue": "Teachers College Record: The Voice of Scholarship in Education",
+   "type": "article",
+   "abstract": "Context: Proposed more than two decades ago, culturally relevant/responsive teaching or pedagogy (CRP) is one promising approach to transforming the education experience of historically marginalized groups. The development of CRP has since inspired changes in teacher education programs and resulted in considerable research on preparing teachers for CRP. However, critics have argued that much work on CRP has not fulfilled its transformative potential of addressing racism and the white-supremacist foundations underlying teacher education research and practice and have urged CRP research to grow from the existing knowledge base and to innovate. Purpose of Study: This study critically examines the research practices of empirical studies on preparing K-12 preservice teachers for CRP in the United States by merging ideas of research as social practice with critical race theory, critical whiteness studies, and Indigenous epistemologies to argue for research as racialized social practice. The goal is to provide perspectives and lines of research that are true to the radical shifts the original theories called for, yet might not have been fully fulfilled. Research Design: This critical literature review applies the research-as-racialized-social-practice lens to examine how CRP research studies frame problems and research questions, elaborate theoretical frameworks and research methodology, and discuss findings and implications. Our analysis positions CRP research on the research-as-racialized-social-practice continuum, ranging from maintaining the racist status quo to intentionally disrupting it. Findings: Our analysis reveals that dominant research practices—emphasizing the problem of individual deficiencies rather than inequitable systems, employing a research logic focusing on linearity rather than complexity, and lacking in-depth examination of racialized and cultural ways of knowing for both researchers and participants—maintain the inequitable status quo rather than disrupting taken-for-granted assumptions and practices. While we recognize the important work and useful knowledge accumulated by this body of literature over two decades, we urge teacher educators and researchers to stay vigilant and resist research epistemologies and practices that recenter, recycle, and maintain whiteness, perpetuating the racist status quo. Conclusions: We recommend that teacher education researchers can construct research questions capable of generating new knowledge to disru",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/c9ec1dcccc660cfb9ff930e3c6a0aa722696d183",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://digitalcommons.unl.edu/context/teachlearnfacpub/article/1480/viewcontent/Viesca_TCR_2022_Preparing_teachers__MS_FINAL.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4399473965",
+   "doi": "https://doi.org/10.53623/apga.v3i2.432",
+   "title": "Culturally Responsive Teaching: Navigating Models and Implementing Effective Strategies",
+   "year": 2024,
+   "cited_by": 178,
+   "authors": [
+    "Hassan Abdalla",
+    "Ahmat Moussa"
+   ],
+   "venue": "Acta Pedagogia Asiana",
+   "type": "review",
+   "abstract": "Culturally Responsive Teaching (CRT) stands as a beacon of equity and inclusivity within the realm of education, advocating for instructional practices that honor and affirm students' diverse cultural backgrounds, experiences, and perspectives. It bridges the cultural divide between educators and students, recognizing that cultural identities significantly shape learning experiences and outcomes. The aim of this review is to thoroughly analyze CRT, delving into its diverse models, strategies, and practical implications. CRT emphasizes cultural competence among educators, the integration of culturally relevant content into the curriculum, and fostering positive teacher-student relationships. Models developed by scholars such as James A. Banks, Geneva Gay, and Gloria Ladson-Billings provide practical frameworks for CRT implementation, promoting culturally inclusive teaching methods and nurturing positive intercultural interactions. Implementing CRT involves creating inclusive curriculum, cultivating cultural competence among educators, and fostering positive teacher-student relationships. However, challenges such as implicit bias, structural barriers, and language diversity must be addressed to create supportive learning environments. Moving forward, enhancing teacher education programs, providing ongoing professional development, and advocating for policies that support equity and inclusion are essential steps to advance culturally responsive practices in education. Collaborative efforts among educators, researchers, policymakers, and community stakeholders are vital for promoting equity, fostering collaboration, and improving outcomes for all students in culturally diverse educational settings.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f3cdcb0676c2b025b7ceaa8d73ee0643758ed510",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": "https://tecnoscientifica.com/journal/apga/article/download/432/223"
+  },
+  {
+   "openalex": "https://openalex.org/W3025853261",
+   "doi": null,
+   "title": "Integrating Social-Emotional Learning and Culturally Responsive Teaching in Teacher Education Preparation Programs: The Massachusetts Experience so Far",
+   "year": 2019,
+   "cited_by": 168,
+   "authors": [
+    "Deborah Donahue-Keegan",
+    "Eleonora Villegas-Reimers",
+    "James M. Cressey"
+   ],
+   "venue": "Teacher education quarterly (Claremont, Calif.)",
+   "type": "article",
+   "abstract": "In this article, we present an integrated approach to social-emotional learning and culturally responsive teaching (SEL/CRT), a framework that has guided the advocacy and practical work of teacher educators (including the authors of this article) in Massachusetts. Hailing from a range of higher education programs across the state, this group has organized to advocate for systematic integration of culturally responsive SEL in all teacher preparation programs in Massachusetts.",
+   "groups": [
+    "recent"
+   ]
+  },
+  {
+   "openalex": "https://openalex.org/W4287509784",
+   "doi": "https://doi.org/10.1007/s13384-022-00551-2",
+   "title": "Voices in practice: challenges to implementing differentiated instruction by teachers and school leaders in an Australian mainstream secondary school",
+   "year": 2022,
+   "cited_by": 166,
+   "authors": [
+    "Kathy Gibbs"
+   ],
+   "venue": "The Australian Educational Researcher",
+   "type": "article",
+   "abstract": "This paper investigates the challenges experienced by some Australian school educators in implementing differentiated instruction (DI) at a large secondary school. A small-scale study was conducted using individual, semi-structured interviews with teachers and school leaders. Using thematic analysis, three major themes were identified, namely: teachers’ barriers to implementing DI, school leaders’ constraints to implementing DI, and pre-service to in-service exchanges and sharing about DI. Findings from teachers revealed limited school resources, student behaviour issues and inadequate time for planning and implementation. School leaders also identified time as an impeding factor but also reticence by experienced teachers to use DI. Teacher education courses are not clear about DI as a comprehensive teaching framework suitable for all students. Results highlight the need for further research at the teacher educator, teacher and school leader level to remove existing barriers, constraints, and misunderstandings about DI to ensure maximum learning opportunities for all students.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/ca302c49e2ca95ad9cd7ccbfd3e752a640972659",
+   "tldr": null,
+   "influential": 2,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s13384-022-00551-2.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4403656925",
+   "doi": "https://doi.org/10.1007/s40751-024-00162-9",
+   "title": "Using ChatGPT as a Lesson Planning Assistant with Preservice Secondary Mathematics Teachers",
+   "year": 2024,
+   "cited_by": 154,
+   "authors": [
+    "Theresa J. Gurl",
+    "Mara P. Markinson",
+    "Alice F. Artzt"
+   ],
+   "venue": "Digital Experiences in Mathematics Education",
+   "type": "article",
+   "abstract": "The purpose of this qualitative study was to examine the use of ChatGPT as a lesson-planning assistant with preservice teachers (PSTs) of secondary mathematics. PSTs asked ChatGPT to solve a mathematics problem and to assist with lesson planning in a microteaching context in a methods course. The PSTs first developed parts of their microteaching lesson plan individually, then asked ChatGPT to do the same thing. The PSTs then reflected on the output generated by ChatGPT. They then used ChatGPT any way they saw fit throughout the planning process. An analysis of the PSTs’ reflective statements about ChatGPT’s output revealed the importance of critical and evaluative reflection. Although PSTs were generally accurate in their assessment of pedagogical output, noting that ChatGPT’s suggested lessons were teacher-centered and repetitive, indicating little knowledge of students’ needs; they were less accurate about their assessment of mathematical output, often attributing incorrect solutions as a “different approach” to the problem. The findings of this study have implications for the value of a reflective process for PSTs when using ChatGPT and other chatbots for lesson planning and solving mathematics problems, and suggest that a framework for critical examination of mathematical output may be necessary in the age of GAI.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/daa1b126293d7443a2068fc3804855c71cf7676c",
+   "tldr": null,
+   "influential": 9,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s40751-024-00162-9.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4200393199",
+   "doi": "https://doi.org/10.1007/s10649-021-10128-y",
+   "title": "Teacher noticing and its growth toward expertise: an expert–novice comparison with pre-service and in-service secondary mathematics teachers",
+   "year": 2021,
+   "cited_by": 145,
+   "authors": [
+    "Anton Bastian",
+    "Gabriele Kaiser",
+    "Dennis K. Meyer",
+    "Björn Schwarz",
+    "Johannes König"
+   ],
+   "venue": "Educational Studies in Mathematics",
+   "type": "article",
+   "abstract": "Although strong references to expertise in different theoretical approaches to teacher noticing have been made in the last decades, empirical knowledge about the development of teacher noticing from novice to expert level is scarce. The present study aims to close this research gap by comparing three different groups of mathematics teachers with different degrees of professional teaching experience—pre-service teachers at the master’s level, early career teachers, and experienced teachers—using data sampled in the frame of the research program from the Teacher Education and Development Study in Mathematics (TEDS-M). Furthermore, the construct of teacher noticing is assessed in a differentiated way by analyzing different noticing facets. Findings confirm that three facets of teacher noticing can be empirically distinguished—perception of important classroom events, their interpretation, and decisions regarding further developments. The results reveal a considerable increase in professional noticing between master’s students and practicing teachers. However, in contrast to other studies, among examples from East Asia, a stagnation or decrease in professional noticing between early career teachers and experienced teachers could be observed. Overall, the study highlights the cultural dependency of expertise development regarding teachers’ noticing.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/5c644ad9ffb240682f0f454f5de3cf5238e0ae9a",
+   "tldr": null,
+   "influential": 3,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10649-021-10128-y.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W3149183006",
+   "doi": "https://doi.org/10.1016/j.compedu.2021.104194",
+   "title": "The power of feedback and reflection: Testing an online scenario-based learning intervention for student teachers",
+   "year": 2021,
+   "cited_by": 140,
+   "authors": [
+    "Lisa Bardach",
+    "Robert M. Klassen",
+    "Tracy L. Durksen",
+    "Jade V. Rushby",
+    "Keiko C. P. Bostwick",
+    "Lynn Sheridan"
+   ],
+   "venue": "Computers & Education",
+   "type": "article",
+   "abstract": "",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/f53f1f3f325cf216757842ca1f89605a6d7f3ad0",
+   "tldr": "The research demonstrates the potential of an easy-to-implement online intervention in enhancing self-efficacy and classroom readiness and points towards the importance of combining feedback and reflection within online scenario-based learning activities.",
+   "influential": 2,
+   "oa_pdf": "https://eprints.whiterose.ac.uk/160983/1/TSP_Working_paper_SBL1.pdf"
+  },
+  {
+   "openalex": "https://openalex.org/W4386289365",
+   "doi": "https://doi.org/10.1007/s11858-023-01518-y",
+   "title": "Proof and proving in school and university mathematics education research: a systematic review",
+   "year": 2023,
+   "cited_by": 137,
+   "authors": [
+    "Gabriel J. Stylianides",
+    "Andreas J. Stylianides",
+    "Ανδρέας Μούτσιος-Ρέντζος"
+   ],
+   "venue": "ZDM",
+   "type": "review",
+   "abstract": "This systematic review aims to provide a complementary to existing synopses of the state-of-the-art of mathematics education research on proof and proving in both school and university mathematics. As an organizing framework, we used Cohen et al.’s triadic conceptualization of instruction, which draws attention not only to the main actors of the didactical process (i.e., the Teacher and Students) and the Content around which the actors’ work is organized (herein, content related to proof and proving), but also to the relationships among the actors and the content. Out of the 103 papers we reviewed, almost half fell in the Student-Content category, which is consistent with the existence of a substantial number of frameworks, methods, and research findings related to students’ engagement with proof and proving. About a quarter of the papers fell in the Student–Teacher-Content category, which reflects an emphasis on viewing instructional practice in proof and proving in a holistic, systemic way. Only few papers fell in the categories that did not include Content in them, namely, the categories of Student, Teacher, and Student–Teacher; this suggests mathematics education research on proof and proving has a strong disciplinary identity, which potentially differentiates it from other mathematics education research strands. About a fifth of the papers were oriented towards ‘breaking ground’ through making an explicit theoretical and/or methodological contribution (Student–Teacher-Content and Content were the main categories where such contributions appeared), whilst the majority of the papers were focused on ‘building ground’ through elaborating or employing existing methodological and/or theoretical approaches.",
+   "groups": [
+    "recent"
+   ],
+   "s2_url": "https://www.semanticscholar.org/paper/7fadf9695e907b180381ad85a45ad691e7e48731",
+   "tldr": null,
+   "influential": 4,
+   "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s11858-023-01518-y.pdf"
+  }
+ ]
+}

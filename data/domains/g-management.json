@@ -1,0 +1,179 @@
+{
+  "id": "g-management",
+  "overview": [
+    "Classroom management covers the preventive, group-level work of organizing activities, routines and time so that students can learn, along with responding to misbehavior when it happens (W1982044043). Research comparing expert, beginning and novice teachers shows why it is hard to learn: classrooms are simultaneous, multidimensional and immediate, and novices perceive, monitor and interpret classroom events differently from experts (W2015654887). Expert teachers' descriptions of management events also differ from novices' in what they notice, how they interpret it and how far ahead they think (W2139333797). Teacher knowledge in this area can be tested directly: a German test of general pedagogical/psychological knowledge that includes classroom management was validated with 746 teacher candidates and related to students' views of instructional quality (W2004587743).",
+    "Management matters for novices in particular. In Tennessee, when administrators are asked to name a single 'area of refinement' for a novice teacher, they most often choose classroom management or presenting content, and struggling with classroom management is associated with leaving teaching early (W4406244212). Teacher candidates with low self-efficacy in classroom management experienced more classroom disturbances, which in turn predicted emotional exhaustion (W2100009882). Even so, reviews of state policy and program content find a gap between the research base on management and what candidates are taught, with universal strategies covered more often than specific skills for increasing or decreasing behaviors (W2129690772, W2531117369). For mathematics pre-service teachers, management is part of keeping students working on demanding tasks and discussions, not a separate precondition; a survey of 581 prospective mathematics teachers in Turkey found high levels of classroom management anxiety (W4316467075). This domain has no direct mathematics counterpart on this site, but it underpins the routines needed for the math discussion and task domains."
+  ],
+  "measured": [
+    {
+      "tool": "team",
+      "how": "The Environment domain rates Managing Student Behavior, Environment and Expectations, and the Instruction domain rates Lesson Structure and Pacing, each on TEAM's 1–5 scale from observed lessons. Tennessee's 'area of refinement' data show classroom management is the indicator administrators most often flag for novices (W4406244212).",
+      "cites": [
+        "W4406244212",
+        "W2430101341"
+      ]
+    },
+    {
+      "tool": "class",
+      "how": "The Classroom Organization domain (behavior management, productivity and instructional learning formats) is rated by certified observers in roughly 20-minute cycles. With student teachers followed into early practice, Classroom Organization rose steadily over time (W2045944309).",
+      "cites": [
+        "W2045944309",
+        "W2171721565"
+      ]
+    },
+    {
+      "tool": "icalt",
+      "how": "'Efficient classroom management' is one of ICALT's six scales and sits among the more basic behaviors in its Rasch-ordered sequence, so it is useful for locating where a candidate is in learning to teach (W2571205566). A Dutch program used ICALT across three internships (W4285061762).",
+      "cites": [
+        "W2571205566",
+        "W4285061762",
+        "W2801392632"
+      ]
+    },
+    {
+      "tool": "basicdims",
+      "how": "Classroom management is one of the three basic dimensions, measured with high-inference video ratings or student surveys. In student ratings it is the dimension most comparable across grades and subjects and most consistently associated with achievement (W4377861844, W3205072674).",
+      "cites": [
+        "W4377861844",
+        "W3205072674",
+        "W2788963943"
+      ]
+    },
+    {
+      "tool": "fft",
+      "how": "Management is rated in the FFT's environment domain (Learning Environments in the 2022 edition; Classroom Environment in earlier editions) from observed lessons. In a generalizability study of kindergarten lessons, Classroom Environment scores were far more dependable than Instruction scores (W3010977500).",
+      "cites": [
+        "W3010977500",
+        "W2143685597"
+      ]
+    },
+    {
+      "tool": "cpast",
+      "how": "CPAST rates candidates during student teaching on planning, instruction and assessment, which includes the learning environment, using supervisor and cooperating-teacher judgments from repeated observation (W4296496473).",
+      "cites": [
+        "W4296496473"
+      ]
+    },
+    {
+      "tool": "mixedreality",
+      "how": "Classroom management and behavior response are the most common targets of mixed-reality simulations with PSTs; scoring uses project-specific counts or ratings of the targeted behaviors, such as specific praise and error correction (W2517199833, W2934620737, W3008309614).",
+      "cites": [
+        "W2517199833",
+        "W2934620737",
+        "W3008309614"
+      ]
+    },
+    {
+      "tool": null,
+      "name": "Classroom management self-efficacy scales",
+      "how": "Self-report scales of efficacy in classroom management and discipline, first validated with preservice and student teachers (W2066398715). They are widely used, but in the original study student teachers' efficacy scores were not related to supervisors' ratings of their teaching.",
+      "cites": [
+        "W2066398715",
+        "W4394758593"
+      ]
+    },
+    {
+      "tool": null,
+      "name": "Video-based tests of classroom management expertise (e.g., CME-Decide)",
+      "how": "PSTs watch short classroom clips and say how they would act; CME-Decide (12 clips, 284 PSTs) was associated with perception and interpretation skills and general pedagogical knowledge (W4389264473). Related tests of general pedagogical knowledge and classroom management expertise predicted observed instructional quality in mathematics classrooms (W3123109807).",
+      "cites": [
+        "W4389264473",
+        "W3123109807",
+        "W2004587743"
+      ]
+    },
+    {
+      "tool": null,
+      "name": "Professional vision of classroom management measures",
+      "how": "Video-based measures of what PSTs notice and how they reason about management events, used as outcomes in German intervention studies (W3092845031, W3120046631).",
+      "cites": [
+        "W3092845031",
+        "W3120046631"
+      ]
+    },
+    {
+      "tool": null,
+      "name": "Eye-tracking indices of classroom monitoring",
+      "how": "Mobile eye tracking produced a low-inference indicator of how evenly teachers spread their gaze across students; student teachers showed weaker classroom monitoring than experienced teachers in mathematics lessons, converging with CLASS ratings (W1981869448).",
+      "cites": [
+        "W1981869448"
+      ]
+    }
+  ],
+  "pst_research": [
+    {
+      "heading": "Video-based learning about management",
+      "paragraphs": [
+        "German teacher-education studies treat 'professional vision' of classroom management as something PSTs can learn and that can be measured with video. In a quasi-experiment with 134 student teachers, all trained groups gained strategic knowledge of management. Analyzing videos of their own, peers' and unknown teachers' lessons had the strongest effect on professional vision, and analyzing their own teaching from memory did better than analyzing stock videos (W3092845031). In an online blended course, PSTs who received expert feedback improved their professional vision of classroom management while a control group did not (W3120046631). A related intervention used structured online and video-based self-reflection and feedback during school placements (W2888524687); its abstract was not available. Filming students as well as the student teacher helped eight student teachers notice classroom interactions and, by their own account, improve their 'withitness' and management (W2103384921)."
+      ]
+    },
+    {
+      "heading": "Simulations as practice and assessment spaces",
+      "paragraphs": [
+        "Mixed-reality and virtual-reality simulations are used heavily for management practice. In a randomized study with 105 prospective teachers, those coached between simulation sessions improved their skills much more than those who only reflected, and their perceptions of student behavior changed too (W3008309614). Five follow-up replications found that brief, directive coaching effects held across tasks and delivery modes (W3203016949). Preservice special educators improved specific praise and error correction in the simulator and transferred them to their own classrooms with varying proficiency (W2517199833). A pilot with 10 PSTs using immersive VR reported faster and more effective handling of challenging behavior and some transfer to a real classroom (W4205788648). In a randomized comparison, a VR task raised student teachers' self-reported interest more than a video task did (W4285992919). Cautions include stress and performance anxiety (W2934620737) and the risk that simulations reinforce stereotypes about pupil behavior and narrow reflection (W4248150839)."
+      ]
+    },
+    {
+      "heading": "Self-efficacy, preparedness and course content",
+      "paragraphs": [
+        "Much PST research on management measures beliefs rather than practice. Classroom management efficacy is distinct from other teacher efficacy (W2066398715). A meta-analysis of 87 studies found small to large correlations between classroom management self-efficacy and teacher-, classroom- and school-level factors (W4394758593). Among German teacher candidates, low management self-efficacy predicted emotional exhaustion through classroom disturbances (W2100009882). Surveys of programs show that candidates are more often taught universal strategies than specific behavior skills (W2531117369), and state policy rarely requires evidence-based management content (W2129690772). Little of this work is specific to mathematics, and few studies link a PST's management scores in coursework to later observed practice."
+      ]
+    }
+  ],
+  "outcomes": [
+    "Across the MET project's observation instruments, classroom management is the dimension most consistently and strongly related to teachers' value-added scores, across instruments, subjects and grades (W2567017912, W1862185716). Student surveys point the same way: in MET data the Tripod 'Control' scale and a classroom-management factor carry much of the survey's relationship with value-added (W2214686562, W2548512122, W2767094318), and in Norwegian TIMSS data classroom management was the one dimension related to achievement in all groups (W4377861844). Upper-elementary teachers' classroom organization predicted students' self-reported behavior in class (W2528543628), and in a study of 20 primary teachers predominantly reactive strategies went with lower student on-task behavior and higher teacher stress (W2169216304).",
+    "For later teaching and retention, Tennessee data link novices' struggles with classroom management to early-career attrition, and teachers who stay improve on it (W4406244212). Among Dutch beginning teachers, negative emotions were associated with lower observed ICALT teaching quality, and discontent with attrition (W2801392632). CLASS-S ratings of classroom organization rose steadily from the teacher-education year into the first two years of practice (W2045944309). What is not known: few studies follow PSTs from a management intervention in coursework or simulation into their own classrooms and students' learning, and almost none do so for mathematics PSTs specifically. Observation ratings are also not neutral: ratings depend on classroom composition (W2276065988, W2556979109), which matters when management scores are used to judge candidates placed in different schools."
+  ],
+  "key_papers": [
+    {
+      "openalex": "https://openalex.org/W4406244212",
+      "why": "Tennessee: administrators most often flag classroom management for novices; struggling with it is associated with attrition"
+    },
+    {
+      "openalex": "https://openalex.org/W2567017912",
+      "why": "MET data: classroom management is the dimension most consistently related to value-added across five instruments"
+    },
+    {
+      "openalex": "https://openalex.org/W1982044043",
+      "why": "Review of classroom management research with implications for teacher education"
+    },
+    {
+      "openalex": "https://openalex.org/W2015654887",
+      "why": "Expert–novice differences in monitoring simultaneous classroom events"
+    },
+    {
+      "openalex": "https://openalex.org/W3008309614",
+      "why": "Randomized trial of coaching PSTs in mixed-reality simulations"
+    },
+    {
+      "openalex": "https://openalex.org/W3092845031",
+      "why": "Video-based training of PSTs' professional vision of classroom management"
+    },
+    {
+      "openalex": "https://openalex.org/W2004587743",
+      "why": "Validated test of teacher candidates' general pedagogical knowledge, including management"
+    },
+    {
+      "openalex": "https://openalex.org/W4389264473",
+      "why": "Video-based test of PSTs' classroom management decision-making"
+    },
+    {
+      "openalex": "https://openalex.org/W2100009882",
+      "why": "Management self-efficacy, disturbances and exhaustion among 1,227 teacher candidates"
+    },
+    {
+      "openalex": "https://openalex.org/W2129690772",
+      "why": "Gap between management research and state policy and program content"
+    },
+    {
+      "openalex": "https://openalex.org/W2045944309",
+      "why": "CLASS-S tracking of classroom organization from teacher education into practice"
+    }
+  ],
+  "verify": [
+    "FFT 2022 component names for management within Learning Environments are not stated in the harvested abstracts; check the current rubric before naming components.",
+    "CLASS Classroom Organization dimension names (behavior management, productivity, instructional learning formats) are from general knowledge, not the harvested abstracts.",
+    "CPAST's specific rows on the learning environment are inferred from its InTASC alignment; check the current form.",
+    "W2888524687, W1969407683 and W3036224777 have no abstracts; they were cited only for their titles or not used for findings."
+  ]
+}
