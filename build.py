@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the static site in site/.
+"""Build the static site in docs/ (served by GitHub Pages).
 
 Inputs:
   data/site.json                 site text
@@ -21,7 +21,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 D = ROOT / "data"
-OUT = ROOT / "site"
+OUT = ROOT / "docs"
 SITE = json.loads((D / "site.json").read_text())
 SEED = json.loads((D / "seed.json").read_text())
 DOMS = json.loads((D / "domains.json").read_text())
@@ -564,6 +564,7 @@ def main():
     build_anchor(by_id)
     build_lenses(ms)
     build_methods(ms)
+    (OUT / ".nojekyll").write_text("")
     print(f"built {len(ms)} tools, {len(DOM_BY_ID)} domains ({len(writeups)} written), {len(evid)} evidence pages")
 
 

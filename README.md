@@ -8,4 +8,4 @@ This is a static site cataloguing observation protocols, rubrics, assessments, a
 3. `python3 scripts/discover.py` runs broad sweeps for instruments that are not seeded and writes `data/discovery.json`.
 4. `python3 scripts/seminal.py` looks up named foundational works by title and writes `data/raw/_seminal.json`.
 5. `data/coded/<id>.json` holds the coded entries; see `CODEBOOK.md`. Citations must be OpenAlex ids from the harvested files.
-6. `python3 build.py` writes `site/`. Open `site/index.html`.
+6. `python3 build.py` writes `docs/`, which GitHub Pages serves at https://kellylboles.com/measuring-teaching/. Open `docs/index.html` to preview locally.
