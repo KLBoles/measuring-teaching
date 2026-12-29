@@ -218,11 +218,11 @@ def para(t):
     out, items = [], []
     for line in [l.strip() for l in t.split("\n") if l.strip()]:
         if line.startswith("- "):
-            items.append(f"<li>{inline_cites(line[2:])}</li>")
+            items.append(f"<li>{linkify(inline_cites(line[2:]), 1)}</li>")
             continue
         if items:
             out.append(f'<ul class="plist">{"".join(items)}</ul>'); items = []
-        out.append(f"<p>{inline_cites(line)}</p>")
+        out.append(f"<p>{linkify(inline_cites(line), 1)}</p>")
     if items:
         out.append(f'<ul class="plist">{"".join(items)}</ul>')
     return "".join(out)
@@ -397,7 +397,7 @@ def build_evidence(evid, by_id):
         v = evid[i]
         secs = "".join(f'<h2>{e(s["heading"])}</h2>{paras(s["paragraphs"])}' for s in v["sections"])
         tool_link = (f'<p class="counterpart">Catalog entry: {mchip(by_id[i], 1)}</p>' if i in by_id and i != "met" else "")
-        body = f"""<p class="crumbs"><a href="../evidence.html">Evidence</a></p><h1>{e(v['title'])}</h1><p class="lede">{e(v['lede'])}</p>{tool_link}
+        body = f"""<p class="crumbs"><a href="../evidence.html">Evidence</a></p><h1>{e(v['title'])}</h1><p class="lede">{e(v['lede'])}</p>{tool_link}{('<p class="counterpart">' + linkify(inline_cites(v['related']), 1) + '</p>') if v.get('related') else ''}
 {secs}{('<h2>Measures at a glance</h2>' + measured_table(v['measured'], by_id, 'What it measures and how')) if v.get('measured') else ''}<div class="implications"><h2>What this means for pre-service teacher education</h2>{lst(v.get('implications', []))}</div>
 <h2>Key papers</h2>{refs(v.get('key_papers', []))}{verify_box(v.get('verify', []))}"""
         (OUT / "evidence" / f"{i}.html").write_text(page(v["title"], body, depth=1, active="evidence.html"))
