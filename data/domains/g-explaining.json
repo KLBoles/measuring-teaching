@@ -2,7 +2,8 @@
   "id": "g-explaining",
   "overview": [
     "Explaining and modeling content means making ideas clear to students: stating what is being learned, sequencing it, using examples, and showing one's thinking while working through a problem. In the content-general literature this has mostly been studied as 'teacher clarity'. An early study is unusual because its teachers were PSTs: 32 pre-service teachers taught the same lesson to small groups, and both high- and low-inference measures of their clarity, from observers, students and the teachers themselves, were related to students' achievement and satisfaction (W2162837201). Two later meta-analyses found that teacher clarity has a moderate effect on student learning, larger for affective than cognitive learning, with substantial unexplained variation across studies (W1927134272). Experiments that manipulated clarity found that students taught by a clear teacher learned more and felt less apprehension (W1993437531, W2082192513).",
-    "Explanation also matters for novices in practice. When Tennessee administrators name one area of refinement for a novice teacher, presenting content is one of the two skills they flag most often, alongside classroom management (W4406244212). Research on learning from worked examples looks at how a teacher's instructional explanations interact with students' own self-explanations, and finds that they can support them or crowd them out (W2075057699, W2049693469), and an IES practice guide recommends combining worked examples with problems, and graphical with verbal descriptions (W2729170457). For mathematics pre-service teachers, a clear explanation must also be mathematically sound. Unclear language and misused representations were a main source of potential misconceptions in third-grade mathematics lessons, and they were more frequent among teachers with lower MKT (W2768444262). The mathematics counterpart, Representations, explanation and mathematical precision (m-representations), covers that subject-specific side."
+    "Explanation also matters for novices in practice. When Tennessee administrators name one area of refinement for a novice teacher, presenting content is one of the two skills they flag most often, alongside classroom management (W4406244212). Research on learning from worked examples looks at how a teacher's instructional explanations interact with students' own self-explanations, and finds that they can support them or crowd them out (W2075057699, W2049693469), and an IES practice guide recommends combining worked examples with problems, and graphical with verbal descriptions (W2729170457). For mathematics pre-service teachers, a clear explanation must also be mathematically sound. Unclear language and misused representations were a main source of potential misconceptions in third-grade mathematics lessons, and they were more frequent among teachers with lower MKT (W2768444262). The mathematics counterpart, Representations, explanation and mathematical precision (m-representations), covers that subject-specific side.",
+    "This page also covers tutoring and scaffolding. Explaining well to one student or a small group depends on working out what the student already understands and adjusting the support to match, and the tutoring and scaffolding literatures study exactly that. The boundary with [[domains/g-assessment.html|checking understanding, feedback and formative assessment]] and [[domains/g-activation.html|cognitive activation]] is soft: an explanation that does the thinking for the student can lower the challenge of a task."
   ],
   "measured": [
     {
@@ -97,6 +98,36 @@
         "W2095611016",
         "W2158894819"
       ]
+    },
+    {
+      "tool": null,
+      "name": "Contingent-teaching (scaffolding) coding",
+      "how": "Teacher–student interactions during small-group work are coded for the four steps of contingent teaching (diagnostic strategies, checking the diagnosis, contingent support, checking learning) and for complete cycles (W2143167536). Contingency is scored as the level of teacher control relative to the student's understanding, and students' uptake of support is coded in their later group work (W2902394069). A paper on measuring scaffolding in teacher–small-group interaction is in the harvest by title only (W1831942347).",
+      "cites": [
+        "W2143167536",
+        "W2902394069",
+        "W1831942347"
+      ]
+    },
+    {
+      "tool": null,
+      "name": "Tutoring dialogue coding",
+      "how": "Transcripts of tutoring sessions are coded for tutor moves (explanations, feedback, prompts, hints) and for students' own constructive responses (W2121477371, W2015289523, W2016122903). At scale, classifiers have labelled pedagogical strategies, such as asking guiding questions versus giving away the answer, in more than 550,000 tutoring chat messages (W4403885569). Candidates' questions during tutoring have been coded by type and by the completeness of students' responses (W4214873869).",
+      "cites": [
+        "W2121477371",
+        "W2015289523",
+        "W2016122903",
+        "W4403885569",
+        "W4214873869"
+      ]
+    },
+    {
+      "tool": null,
+      "name": "Tutoring quality ratings (structure, challenge, support)",
+      "how": "Students rated their private tutoring on the three dimensions used for classroom instructional quality, and confirmatory factor analysis supported the three-dimension model (W2939207363).",
+      "cites": [
+        "W2939207363"
+      ]
     }
   ],
   "pst_research": [
@@ -116,6 +147,29 @@
       "heading": "Explanation within dialogue",
       "paragraphs": [
         "Explanation does not have to be a teacher monologue. Analysis of a fifth-grade unit on functions showed instructional explanations co-constructed through dialogue, with central questions flagged and potential errors made public (W1979900255). This links to the discussion domains. It also affects how generic 'presenting content' indicators should be read for mathematics PSTs: a rubric that rewards a teacher's clear presentation may not credit an explanation built from students' ideas."
+      ]
+    },
+    {
+      "heading": "What makes an explanation work: lessons from tutoring",
+      "paragraphs": [
+        "Explanations often fail to help. Wittwer and Renkl's framework draws on research on classroom instruction, tutoring, cooperative learning, worked examples and multimedia. It starts from the finding that instructional explanations often do not contribute to learning, sets out what distinguishes those that do, offers guidelines for designing them, and describes what shapes how learners use them (W2084299944). With worked examples, a teacher's explanation can either support students' own self-explanations or crowd them out (W2075057699, W2049693469).",
+        "Tutoring research makes the same point from the other side. In Chi and colleagues' experiments, students learned just as much when tutors were stopped from giving explanations and feedback and instead prompted the students. The authors attribute this to students doing more of the constructing, through deeper and more frequent scaffolding episodes (W2121477371). Even unskilled tutors' sessions consisted mostly of collaborative problem solving, question answering and explanation tied to specific examples, rather than sophisticated pedagogical strategies (W2015289523). Expert tutors use hints, prompting a student to recall or infer what is needed, and they stop hinting when the student cannot respond (W2016122903).",
+        "Novice tutors lean toward telling. A review of peer tutoring found a pervasive 'knowledge-telling' bias: even trained peer tutors focused on delivering knowledge rather than helping students build it (W2105507325). Candidates show a version of this. Four pre-service special education teachers tutoring algebra one-on-one increased their questions that probed students' thinking, but when a student gave an incomplete answer they most often reduced the complexity of the question (W4214873869)."
+      ]
+    },
+    {
+      "heading": "Scaffolding: adapting support to the student",
+      "paragraphs": [
+        "The term scaffolding comes from a study of tutoring young children (W1970209023). A review of a decade of research identified three key characteristics: contingency (support adapted to the student's current understanding), fading, and transfer of responsibility to the learner. The review found few effectiveness studies, although those suggested that scaffolding works (W2156300785).",
+        "Van de Pol and colleagues built a model of contingent teaching with four steps: diagnostic strategies, checking the diagnosis, giving contingent support, and checking student learning. In an experiment with 30 social studies teachers, those in a professional development program built on the model improved their teaching quality more and completed more full cycles of contingent teaching. Less successful teachers gave less support because they mistakenly thought prompting was not part of scaffolding (W2143167536). Effects on students were not simple:\n- More contingent support raised achievement when groups worked on their own for longer. When help was frequent, less contingent support did better (W1946052551).\n- Students who applied a teacher's support in their later group work were more likely to reach accurate answers. Contingent support that was then gradually faded was the most effective in getting students to take it up (W2902394069).\n- Support can also be overdone. In a cross-age peer-tutoring program for emergent bilingual students, the curriculum tools over-scaffolded students' talk and pushed them into initiate–respond–evaluate exchanges (W2157736776).\nA 2023 review of 41 studies of teacher-implemented scaffolding in K–12 found that most were set in elementary language arts classrooms (W4383504093)."
+      ]
+    },
+    {
+      "heading": "Tutoring as a first teaching episode",
+      "paragraphs": [
+        "Tutoring is one of the most effective school interventions:\n- A meta-analysis of PreK–12 experiments found a pooled effect of 0.37 SD. Effects were larger for teacher and paraprofessional tutors than for volunteers and parents, and larger during the school day than after school (W3041179138).\n- Volunteer tutoring also improved K–8 achievement in a meta-analysis of randomized trials (W2164002296).\n- High-dosage mathematics tutoring by paraprofessionals in Chicago raised math scores by 0.18 to 0.40 SD, with more personalized instruction a likely mechanism (W3135190335).\n- An older meta-analysis of 65 programs found that the tutors themselves also gained understanding of the subject (W2117076205).\nQuality matters, and it can be measured. In German panel data, the quality of private tutoring could be described with the same three dimensions used for classroom teaching: structure, challenge and support. However, neither tutoring nor its quality predicted grades (W2939207363). In a randomized trial with 900 tutors, an AI tool that gave tutors expert-like suggestions in real time raised students' topic mastery by 4 percentage points, and by 9 for students of the lowest-rated tutors. Tutors with the tool asked more guiding questions and gave away answers less often (W4403885569).",
+        "In teacher preparation, tutoring is a common early field experience, especially in literacy. A review of 62 studies of literacy tutoring and mentoring in initial teacher preparation organized the research around design features, candidates' learning during and after tutoring, and the factors that shaped it (W2921221961). In one special-education program, candidates' knowledge of literacy instruction improved, and the second graders they tutored improved in reading and spelling (W1980498370). Candidates who tutored children in writing named one-on-one interaction with a child, along with structured critical reflection, as what deepened their understanding of culturally responsive teaching (W1970394337). In mathematics, the algebra tutoring study above is one of the few harvested examples (W4214873869).",
+        "For brand-new candidates, a tutoring session can work as a small but complete teaching episode. In one session with one student or a few, a candidate sets a goal, finds out what the student already understands, explains and models, gives support and then fades it, and checks what the student learned. The candidate then reviews the session with a teacher educator. Compared with a full class, there is no classroom management to absorb attention, and the student's thinking is visible move by move, which makes the episode easy to record, coach and score. The research above suggests what to watch for:\n- Whether the candidate diagnoses before helping and completes the cycle of contingent teaching (W2143167536).\n- Whether the candidate's questions probe the student's thinking or drop to simpler questions when the student struggles (W4214873869).\n- Whether the candidate tells or lets the student build, given novice tutors' pull toward knowledge-telling (W2105507325, W2121477371).\n- Whether the student takes up the support, and whether support fades as the student gains control (W2902394069).\n- What the student learned, on a short task before and after the session or series of sessions.\nReal-time support may matter most for beginners. In the Tutor CoPilot trial, students of the lowest-rated tutors gained the most when their tutors had in-the-moment guidance (W4403885569). Treating tutoring as the first rung of the program's approximations of practice is a design proposal. No harvested study tests whether skills learned in tutoring carry over to teaching a whole class."
       ]
     }
   ],
@@ -163,6 +217,26 @@
     {
       "openalex": "https://openalex.org/W2729170457",
       "why": "IES guide on worked examples and combining representations"
+    },
+    {
+      "openalex": "https://openalex.org/W2084299944",
+      "why": "Framework for why instructional explanations often fail and what makes them work"
+    },
+    {
+      "openalex": "https://openalex.org/W2156300785",
+      "why": "Review defining scaffolding by contingency, fading and transfer of responsibility"
+    },
+    {
+      "openalex": "https://openalex.org/W2143167536",
+      "why": "Experiment: professional development on a model of contingent teaching improved teachers' scaffolding"
+    },
+    {
+      "openalex": "https://openalex.org/W2121477371",
+      "why": "Students learned as much when tutors prompted instead of explaining"
+    },
+    {
+      "openalex": "https://openalex.org/W3041179138",
+      "why": "Meta-analysis of PreK–12 tutoring experiments (0.37 SD)"
     }
   ],
   "verify": [
@@ -170,6 +244,10 @@
     "The description of FFT 'communicating about purpose and content' and of CLASS concept development is from general knowledge; the harvested abstracts do not name these components.",
     "The UTOP indicators described are inferred from its section names in the catalog; check specific items.",
     "W2088986134, W2075057699 and W2217717575 have no abstracts and are cited only for their titles.",
-    "The domain harvest was noisy (many off-topic computer-science and literacy hits), so content-general PST studies of explaining may be missing."
+    "The domain harvest was noisy (many off-topic computer-science and literacy hits), so content-general PST studies of explaining may be missing.",
+    "OpenAlex's abstract for Wood, Bruner and Ross (W1970209023) belongs to a different paper, so the claim that the term 'scaffolding' comes from this study rests on the title and the paper's standing, not on a harvested abstract.",
+    "W1831942347 (measuring scaffolding) has no abstract and is cited by title only. Nickow et al. (W3041179138) is an NBER working paper, and Tutor CoPilot (W4403885569) is a preprint.",
+    "The tutoring effect sizes describe effects on tutored students, not on candidates who tutor. Most scaffolding experiments are from Dutch secondary social studies classrooms.",
+    "The 'first teaching episode' framing of tutoring and the list of things to watch for are a design synthesis drawn from the cited studies. They have not been tested as a sequence in teacher preparation."
   ]
 }

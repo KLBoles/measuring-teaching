@@ -64,6 +64,13 @@
         "use": "Formative. Video-based courses raised both knowledge and professional vision (W1924466084, W3027523811)."
       },
       {
+        "stage": "First teaching episodes: tutoring",
+        "learning": "Teaching one student or a small group: setting a goal, finding out what the student knows, explaining and scaffolding, then checking what the student learned.",
+        "measure": "Recorded sessions coded for complete cycles of contingent teaching, question types, telling versus prompting, and the student's uptake of support; the tutored student's learning on a short task before and after.",
+        "tools": [],
+        "use": "Formative, coached session by session. Tutoring keeps real students' thinking visible while removing whole-class demands (see [[domains/g-explaining.html#tutoring-as-a-first-teaching-episode|tutoring and scaffolding]]). This placement in the sequence is a design proposal."
+      },
+      {
         "stage": "Methods courses: approximations",
         "learning": "Enacting practices such as leading a discussion or responding to student thinking in rehearsals and simulations.",
         "measure": "Performance on standardized scenarios and rehearsals, scored for the targeted practice.",
@@ -192,14 +199,16 @@
     {
       "id": "approximations",
       "heading": "Approximations of practice",
-      "summary": "Rehearsals, mixed-reality and AI simulations, and conversations with standardized parents or colleagues let candidates try practices repeatedly, with coaching, before the stakes are real.",
+      "summary": "Tutoring, rehearsals, mixed-reality and AI simulations, and conversations with standardized parents or colleagues let candidates try practices repeatedly, with coaching, before the stakes are high.",
       "research": [
+        "In tutoring, candidates work with real students in the simplest setting. Tutoring programs have large effects on the students tutored (W3041179138), and candidates who tutored algebra learned to ask more questions that probed thinking, although they tended to simplify their questions when students struggled (W4214873869). Novice tutors lean toward telling rather than prompting (W2105507325).",
         "In simulation experiments, short, targeted and directive coaching improved candidates' targeted skills. Effects were smaller without related coursework and uneven when candidates moved to real classrooms (W3008309614, W3203016949, W2313200263, W2517199833).",
         "Classroom management is the most common target of mixed-reality simulations with candidates (W2517199833, W2934620737).",
         "Standardized conversations with parents and colleagues let educators observe how candidates partner with diverse families and respond to deficit talk (W2797114236, W3005002046).",
         "In AI-driven discussion simulations, expert human mentors gave more nuanced feedback than large language models (W4411015105)."
       ],
       "design": [
+        "Start brand-new candidates with tutoring as a small, complete teaching episode: one student or a few, a clear goal, diagnosis, explanation and scaffolding, and a check on learning, then a coached review of the recording. Move to rehearsals and simulations of whole-class practices after that.",
         "Tie each approximation to a practice taught in the methods course, and plan explicitly for transfer to the field placement.",
         "Run cycles: try, get coached, try again. Score the targeted practice the same way each time so growth is visible.",
         "Use standardized scenarios for fair comparisons across candidates, and to rehearse situations candidates may never meet in a placement, such as a difficult family conversation."
@@ -212,7 +221,8 @@
       ],
       "open": [
         "How much simulated practice transfers to real classrooms, and what helps it transfer.",
-        "How far AI-generated students and AI feedback can stand in for human-designed scenarios and expert coaches."
+        "How far AI-generated students and AI feedback can stand in for human-designed scenarios and expert coaches.",
+        "Whether what candidates learn in tutoring, such as diagnosing and giving contingent support, carries over to teaching a whole class."
       ],
       "pages": [
         {
@@ -226,6 +236,10 @@
         {
           "href": "measures/clinsim.html",
           "label": "Clinical simulations"
+        },
+        {
+          "href": "domains/g-explaining.html#tutoring-as-a-first-teaching-episode",
+          "label": "Tutoring and scaffolding"
         }
       ]
     },

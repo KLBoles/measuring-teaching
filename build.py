@@ -369,7 +369,7 @@ def build_domain(d, w, by_id):
 <h3>Literature found (OpenAlex)</h3><p class="note">{c['pst']} papers with pre-service terms; {c['pst_measure']} of these also use measurement terms; {c['outcomes']} with student-outcome terms.</p></aside>"""
     if w:
         measured = measured_table(w.get("measured", []), by_id, "How it captures this domain")
-        pst = "".join(f'<h3>{e(s["heading"])}</h3>{paras(s["paragraphs"])}' for s in w.get("pst_research", []))
+        pst = "".join(f'<h3 id="{re.sub(r"[^a-z0-9]+", "-", s["heading"].lower()).strip("-")}">{e(s["heading"])}</h3>{paras(s["paragraphs"])}' for s in w.get("pst_research", []))
         main = f"""{paras(w.get('overview', []))}</div>{aside}</div>
 <h2>How it has been measured</h2>{measured}
 <h2>Research with pre-service teachers</h2>{pst}
